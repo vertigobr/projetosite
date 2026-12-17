@@ -34,7 +34,6 @@ Sendo assim, as equipes que antes trabalhavam separadas agora operam de maneira 
 
 Dessa forma, é possível que todos os envolvidos no projeto estejam alinhados e considerem a segurança seja a prioridade máxima na empresa.
 
-[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## DevSecOps para APIs
 

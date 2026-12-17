@@ -177,4 +177,4 @@ For example, if you want to publish a legacy application as a web service, but t
 
 ## How do I implement APIs in my company? Talk to Vertigo.
 
-Vertigo Tecnologia specializes in implementing solutions involving API integration technology, thus generating growth opportunities for your company. Talk to our [team of experts](/en/sobre/) and learn about our solutions geared towards the API market.
+Vertigo Tecnologia specializes in implementing solutions involving API integration technology, thus generating growth opportunities for your company. Talk to our [team of experts](/en/contato/) and learn about our solutions geared towards the API market.

@@ -14,7 +14,6 @@ featuredImageAlt: "Blog Vertigo"
 seo:
   title: "Chegamos e temos muito para compartilhar - Vertigo"
   description: "Em cada cliente tivemos um projeto e um novo aprendizado. Vamos conversar sobre o que já fizemos, como fazemos e o que indicamos fazer"
-  canonical: "http://blog.vertigo.com.br/inauguracao-blog-vertigo/"
   ogImage: "2015/08/blog-chegamos-1.png"
   robots: "index, follow"
 ---

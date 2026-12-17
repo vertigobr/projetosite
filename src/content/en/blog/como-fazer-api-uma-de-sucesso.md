@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Building a **successful** [**API**](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) has become the guiding principle for developers most aligned with our current times. We live in an era where data is one of the most valuable assets a company can possess.
+Building a **successful** [**API**](/en/o-que-e-api-entenda-de-uma-maneira-simples/) has become the guiding principle for developers most aligned with our current times. We live in an era where data is one of the most valuable assets a company can possess.
 
 As a result, many companies have focused on finding new ways to facilitate and improve data exchange between internal applications. Another measure adopted is opening up their data reserves to enter the platform economy.
 

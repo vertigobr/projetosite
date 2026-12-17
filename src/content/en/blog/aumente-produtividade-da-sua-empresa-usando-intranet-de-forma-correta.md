@@ -31,7 +31,7 @@ One of the **social intranet** It significantly reduces the number of work-relat
 
 The information explosion also invades the corporate world (finding the right template, the right policy, the right people, the right data, the right form, etc.). On average, at least 19% of work time is spent searching for internal information. And that document, is it in its final version? Is there another document after “V6\_Final\_FINAL\_06/16” or is this really the last version?
 An intranet typically provides a single point of entry for company information, often including a **knowledge base** and facilitating the search through various search engines and information classification.
-There are several tools that can help you in this process: Oracle, [Liferay](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/)Microsoft, IBM, [Fluig](https://blog.vertigo.com.br/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/),
+There are several tools that can help you in this process: Oracle, [Liferay](/en/liferay-lider-em-portais-horizontais-pelo-sexto-ano/)Microsoft, IBM, [Fluig](/en/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/),
 
 ## **Simplify administrative processes.**
 

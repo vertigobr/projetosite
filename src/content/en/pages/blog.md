@@ -69,7 +69,6 @@ Customer service carries an expectation that has grown faster than most operatio
 
 [LEARN MORE](/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
-[](/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
 ## Vertigo
 
@@ -79,7 +78,6 @@ In accordance with the provisions of Law 14.611 of July 3, 2023, Vertigo publish
 
 [LEARN MORE](/en/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
 
-[](/en/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
 
 ## AI Agents, IA, Insurance Sector
 
@@ -89,7 +87,6 @@ Open Insurance expands the volume and complexity of data that insurers, banks, a
 
 [LEARN MORE](/en/open-insurance-agentes-de-ia-dados-regulatorios/)
 
-[](/en/open-insurance-agentes-de-ia-dados-regulatorios/)
 
 ## IA, Team Topologies
 
@@ -99,7 +96,6 @@ Redesigning squads and platforms solves the first bottleneck any large-scale com
 
 [LEARN MORE](/en/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/)
 
-[](/en/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/)
 
 # Team Topologies: The Forgotten Prerequisite for Scaling AI
 
@@ -107,7 +103,6 @@ Investment in technology by Brazilian companies has grown consistently in recent
 
 [LEARN MORE](/en/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)
 
-[](/en/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)
 
 1
 

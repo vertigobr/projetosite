@@ -50,6 +50,5 @@ The best platform for your needs is the one that best aligns with your business 
 Feel free to comment on the content presented in the box below. If you want to stay up-to-date with our blog, subscribe to our newsletter and personalize your content with us! By clicking on the image below, you will start receiving our blog's news in your email. All according to your subject preferences.
 
  
-[](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo)
 
 * * *

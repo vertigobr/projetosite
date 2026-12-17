@@ -120,7 +120,6 @@ Os parceiros de canal não precisam ser um personagem secundário negligenciado.
 - O suporte a grandes redes globais com funções granulares e permissões.
 - O incentivo à sua adoção, com experiências fáceis de autoatendimento.
 
-[](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
 ## **Um parceiro para o sucesso**
 
@@ -151,7 +150,6 @@ Para superar esse desafio, a AGIA usou o Liferay para:
 - Melhorar a usabilidade do site, tornando a experiência simples e otimizada.
 - Lançar mais de 300 sites em apenas 9 meses.
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## **Portais de Campus**
 

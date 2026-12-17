@@ -49,7 +49,7 @@ With all these benefits, you must be thinking: "What an incredible tool!". Well,
 
 In times of pandemic, where the *home office* As internet usage has increased considerably, faster and more secure deliveries have never been more important.
 Having integrated teams that keep your business running, even remotely, is of paramount importance for maintaining customer trust in your company, and to achieve this, you need effective solutions.
-Vertigo has a team of specialized consultants to enable the DevOps digital transformation your company needs. [Talk to our experts](/en/sobre/)! 
+Vertigo has a team of specialized consultants to enable the DevOps digital transformation your company needs. [Talk to our experts](/en/contato/)! 
 
 > "Don't automate a bad process, you end up with a bad automated process" – DOES 2018
 

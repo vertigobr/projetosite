@@ -100,4 +100,3 @@ Com a consultoria DevOps Vertigo você não só adquire auxílio na modernizaç�
 
 #### Baixe nosso material sobre Docker e a MetLife clicando na imagem abaixo!
 
-[](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

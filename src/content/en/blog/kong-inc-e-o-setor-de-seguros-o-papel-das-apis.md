@@ -102,4 +102,4 @@ As a strategic partner of Kong in Brazil, Vertigo delivers:
 
 Vertigo Tecnologia is one of the leading companies in Brazil in API Management projects using Kong, with a strong presence in the insurance sector. The company offers consulting, implementation, integration with legacy systems, and complete platform support, acting as a strategic partner for insurance companies seeking to accelerate their digital transformation.
 
-Get in [**touch with Vertigo Tecnologia**](/en/sobre/) and take your company to a new level of innovation.
+Get in [**touch with Vertigo Tecnologia**](/en/contato/) and take your company to a new level of innovation.

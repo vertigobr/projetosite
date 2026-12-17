@@ -132,7 +132,6 @@ Há controle rígido do acesso a segredos e chaves de criptografia por meio da a
 **Gestão de segredos:** armazena, acessa e distribui segredos dinâmicos, como tokens, senhas, certificados e chaves de criptografia, de maneira centralizada.
 **Proteção de dados:** mantêm seguros os dados das aplicações com gerenciamento centralizado de chaves e [APIs.](/como-fazer-api-uma-de-sucesso/)
 
-[](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
 
 ## Princípios do Hashicorp Vault
 

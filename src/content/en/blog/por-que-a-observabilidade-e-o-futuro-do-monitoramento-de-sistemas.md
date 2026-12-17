@@ -104,7 +104,7 @@ Conclusion
 
 When you apply observability, the benefits for your company are immense: faster innovation and implementation, less delay, reduced costs, and a better understanding of how to prioritize your time and attention within applications. Therefore, the [Observability is the future of systems monitoring.](https://materiais.vertigo.com.br/resiliencia-observabilidade)
 All of this leads to a much deeper understanding of your data, systems, and customers. In addition to improving your culture and driving business growth, it provides real-time insights into how systems function and how your customers engage with the software.
-Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts!](/en/sobre/) We will be happy to assist you.
+Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts!](/en/contato/) We will be happy to assist you.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

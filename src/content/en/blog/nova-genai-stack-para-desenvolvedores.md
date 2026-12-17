@@ -100,4 +100,4 @@ Therefore, our team is prepared to implement this technology, which continues to
 
 Integrate your database with artificial intelligence tools securely and efficiently.
 
-Speak to [our sales team](/en/sobre/) ; we're ready to answer your questions.
+Speak to [our sales team](/en/contato/) ; we're ready to answer your questions.

@@ -13,7 +13,6 @@ featuredImage: "2015/09/ata-preco-liferay.png"
 seo:
   title: "Ata de Regristro de Preço Liferay"
   description: "A intenção desse documento é a de facilitar a aquisição de produtos e serviços que já passaram por um processo licitató. Economia de tempo e dinheiro!"
-  canonical: "http://blog.vertigo.com.br/ata-de-registro-de-preco-liferay"
   ogImage: "2015/09/ata-preco-liferay.png"
   robots: "index, follow"
 ---
@@ -32,7 +31,6 @@ Economicidade deve ser sempre a principal motivação e argumentação para quem
 “Art. 22. Desde que devidamente justificada a vantagem, a ata de registro de preços, durante sua vigência, poderá ser utilizada por qualquer órgão ou entidade da administração pública federal que não tenha participado do certame licitatório, mediante anuência do órgão gerenciador.”
 Apesar do parágrafo acima citar especificamente a administração pública federal, as estaduais e municipais podem se valer do mesmo entendimento.
 
-[](http://materiais.vertigo.com.br/ata-de-registro-de-preco_liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaRegistroPreco&_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Conheça três justificativas para utilizar essa Ata de Registro de Preço:
 

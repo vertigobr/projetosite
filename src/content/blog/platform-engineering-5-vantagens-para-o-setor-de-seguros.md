@@ -54,7 +54,6 @@ Essa integração garante que as seguradoras possam implementar uma infraestrutu
 
 No setor de seguros, onde a confiança e a eficiência são fundamentais, a VeeCode Platform se posiciona como a escolha ideal para empresas que buscam modernizar suas operações, superar desafios tecnológicos e entregar valor de forma consistente aos seus clientes.
 
-[](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway)
 
 ## Platform Engineering: 5 Motivos para o Setor de Seguros de Saúde se Beneficiar
 

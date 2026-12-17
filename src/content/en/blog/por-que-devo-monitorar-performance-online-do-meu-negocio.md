@@ -32,7 +32,7 @@ Below, we will list some of the main advantages of implementing this management:
 
 ### **1\. Deep understanding of the environment**
 
-One of the main benefits of monitoring your business's online performance is having the ability to... [to understand the environments in depth](https://blog.vertigo.com.br/5-beneficios-da-virtualizacao-para-testar-sua-api/) Internal and external aspects of the applications. With this management, you can monitor how the application is running and how it is performing. [used by users](https://blog.vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api/).
+One of the main benefits of monitoring your business's online performance is having the ability to... [to understand the environments in depth](/en/5-beneficios-da-virtualizacao-para-testar-sua-api/) Internal and external aspects of the applications. With this management, you can monitor how the application is running and how it is performing. [used by users](https://blog.vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api/).
 All this data is valuable for better planning and organizing business demands, optimizing processes, functions, and working hours.
 
 ### **2\. Process and team optimization**
@@ -50,7 +50,7 @@ This scenario leads to better deliveries to customers, increasing satisfaction l
 
 When there is no organization and control, whenever a problem arises in a critical system, tempers flare and accusations begin to be exchanged between team members, the famous "blame game". Typically, the first action is to set up "war rooms," bringing together in the same room those responsible for all areas involved (Database, Network, Application, Storage, Security, etc.).
 In addition to creating a hostile work environment, these situations result in a huge loss of time that could be used more productively.
-When an APM solution is implemented, failures are flagged by the system itself, focusing attention on the solution rather than assigning blame. This allows you to assign one team member to solve the problem, while the rest can focus on other activities or even on other tasks. [collaborate on innovations and improvements](https://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) for the area and for the company.
+When an APM solution is implemented, failures are flagged by the system itself, focusing attention on the solution rather than assigning blame. This allows you to assign one team member to solve the problem, while the rest can focus on other activities or even on other tasks. [collaborate on innovations and improvements](/en/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) for the area and for the company.
 
 ### **Conclusion**
 

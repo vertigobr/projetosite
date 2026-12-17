@@ -138,7 +138,6 @@ Finalmente, o movimento em direção aos microsserviços está fundamentalmente 
 
 Com uma compreensão dos ESBs e das mudanças que estão ocorrendo na empresa moderna, é hora de olhar para um novo modelo de integração: o gateway de API.
 
-[](https://materiais.vertigo.com.br/ebook-integracao-de-apis-com-ia-playbook-para-uma-governanca-responsavel)
 
 ## **O gateway de API**
 

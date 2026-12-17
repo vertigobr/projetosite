@@ -122,6 +122,6 @@ Digital transformation involves much more than just technological changes. To th
 APIs are fundamental to this winning strategy. By producing and managing APIs as digital products and supporting an ecosystem, companies can unpack and bundle their business capabilities in a way that will dynamically meet the needs of the ever-evolving digital economy.
 Built on an open-source foundation, Kong Enterprise is a complete and extensible microservices and API management platform that manages their entire lifecycle. 
 We are official partners of Kong Inc. in Brazil, and our clients have access to a world-class platform for managing and delivering microservices and APIs. Combined with our existing products and solutions, we are prepared to deliver even more value and agility to the market.
-To learn more about RESTful APIs and how they can help your business, [talk to our experts](/en/sobre/)We'll be happy to help you.
+To learn more about RESTful APIs and how they can help your business, [talk to our experts](/en/contato/)We'll be happy to help you.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.

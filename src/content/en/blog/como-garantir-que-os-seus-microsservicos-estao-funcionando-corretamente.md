@@ -70,7 +70,7 @@ Signing Off**
 
 As with most advancements in the IT industry, microservices take a familiar concept and invert it. They rethink how large-scale applications should be designed, built, and maintained. With them come many benefits, but also new challenges. When we look at these five main challenges together, we can see that they all stem from the same idea: the need for observability.
 If your organization intends to migrate to a microservices architecture, keep in mind that it will be necessary to implement changes not only in the applications, but also in the way your teams work.
-Organizational and cultural changes can, in part, be considered challenges because each team will have its own implementation pace and will be responsible for a unique service. These may not be typical concerns for developers, but they will be essential for the success of the microservices architecture. To better understand how to work with microservices architecture and how this technology can help in the digital development of your business, [talk to our experts](/en/sobre/).
+Organizational and cultural changes can, in part, be considered challenges because each team will have its own implementation pace and will be responsible for a unique service. These may not be typical concerns for developers, but they will be essential for the success of the microservices architecture. To better understand how to work with microservices architecture and how this technology can help in the digital development of your business, [talk to our experts](/en/contato/).
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

@@ -84,4 +84,4 @@ The financial and insurance sector faces a unique combination of regulatory pres
 
 Vertigo Tecnologia positions itself as a trusted partner to support banks, insurance companies, and fintechs in overcoming challenges and creating safer, more scalable, and customer-centric digital ecosystems. Combining identity management, continuous monitoring, and the power of graphs for fraud prevention, the company delivers solutions that transform risks into opportunities.
 
-Contact [**Vertigo Tecnologia**](/en/sobre/) and discover how to transform security risks into a competitive advantage in the financial and insurance sectors.
+Contact [**Vertigo Tecnologia**](/en/contato/) and discover how to transform security risks into a competitive advantage in the financial and insurance sectors.

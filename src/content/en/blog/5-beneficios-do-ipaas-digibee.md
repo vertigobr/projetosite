@@ -77,4 +77,4 @@ Therefore, Vertigo Tecnologia presents itself as a strategic partner of Digibee,
 
 Therefore, our innovative approach, focused on cost reduction, adaptability, accessibility, and impact on business results, has a dedicated team for Digibee iPaaS, the right choice for companies that want to lead in their digital transformation journey.
 
-Speak to our [sales team](/en/sobre/) , we're ready to answer your questions!
+Speak to our [sales team](/en/contato/) , we're ready to answer your questions!

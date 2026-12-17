@@ -82,7 +82,7 @@ Another very common mistake is treating this issue as mere delivery pipeline aut
 
 Modern IT, with its continuous delivery, generates a better work experience for your team and is extremely advantageous for your business, since continuous evolution, quick fixes, and quality assurance help retain customers. However, the methodology must be implemented correctly. Otherwise, it can do more harm than good. 
 
-Did you enjoy our content? Want to learn more about modern IT, DevOps, continuous delivery, and how it can all help your business? [Talk to one of our experts](/en/sobre/) ! We'd be happy to assist you.
+Did you enjoy our content? Want to learn more about modern IT, DevOps, continuous delivery, and how it can all help your business? [Talk to one of our experts](/en/contato/) ! We'd be happy to assist you.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

@@ -67,4 +67,4 @@ Adopting cloud computing and staying aligned with key IT trends is a determining
 
 In 2023, the use of cloud-native solutions continues to have a strong presence in the technology sector.
 
-Therefore, having skilled partners to implement the leading technologies on the market is fundamental to success. Talk to the Vertigo Tecnologia [sales team](/en/sobre/) and see how to implement a new way of working to achieve better results.
+Therefore, having skilled partners to implement the leading technologies on the market is fundamental to success. Talk to the Vertigo Tecnologia [sales team](/en/contato/) and see how to implement a new way of working to achieve better results.

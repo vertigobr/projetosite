@@ -137,4 +137,4 @@ Implementing DevSecOps in the public sector requires team integration, automatio
 
 Furthermore, technologies such as Neo4j's graph databases are revolutionizing data governance, promoting transparency and smarter decision-making. Innovative solutions, combined with expert expertise, help public institutions overcome historical challenges and modernize their infrastructure.
 
-Speak with [**our team**](/en/sobre/) and discover how we can support your institution in digital transformation and DevOps implementation, increasing efficiency and transparency in the public sector. We are ready to assist you!
+Speak with [**our team**](/en/contato/) and discover how we can support your institution in digital transformation and DevOps implementation, increasing efficiency and transparency in the public sector. We are ready to assist you!

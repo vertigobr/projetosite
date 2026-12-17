@@ -130,7 +130,6 @@ There is strict control over access to encryption secrets and keys through authe
 **Managing secrets:** It stores, accesses, and distributes dynamic secrets, such as tokens, passwords, certificates, and encryption keys, in a centralized manner.
 **Data protection:** They keep application data secure with centralized key management and APIs.
 
-[](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
 
 ## Hashicorp Vault Principles
 
@@ -145,7 +144,7 @@ Constant security checks are necessary for automatic discovery and application m
 Furthermore, if microservices are protected by application configuration management tools, changes and exceptions to the configuration policy will be sent for evaluation and handling.
 When these changes are discovered, the tools further examine the container log to compare the configuration image to the last state and record the changes, which can then be shared among all the different Development and Operations teams for correction.
 To accelerate the delivery of new technologies, increase end-to-end security levels, and reduce the cost of IT operations, choose the ideal platform for DevOps deployment. 
-Rely on Vertigo's expertise to help you adopt a safe containerization conveyor system. [Talk to our experts](/en/sobre/).
+Rely on Vertigo's expertise to help you adopt a safe containerization conveyor system. [Talk to our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

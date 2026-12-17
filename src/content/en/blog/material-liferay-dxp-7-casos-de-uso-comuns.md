@@ -120,7 +120,6 @@ Channel partners don't have to be a neglected, secondary character. Instead, the
 - Support for large global networks with granular roles and permissions.
 - Encouraging its adoption through easy self-service experiences.
 
-[](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
 ## **A partner for success**
 
@@ -151,7 +150,6 @@ To overcome this challenge, AGIA used Liferay to:
 - To improve the website's usability, making the experience simple and optimized.
 - Launching over 300 websites in just 9 months.
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## **Campus Portals**
 
@@ -191,4 +189,4 @@ Vertigo Tecnologia is a pioneering company in Latin America and the second in th
 
 With over two decades of market experience, we have successfully helped companies in the public and private sectors to excel on the global stage.
 
-If you are looking for the best solution for your company, contact our [sales team](/en/sobre/) . We will be happy to help you!
+If you are looking for the best solution for your company, contact our [sales team](/en/contato/) . We will be happy to help you!

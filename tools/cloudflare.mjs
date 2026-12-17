@@ -10,7 +10,12 @@ rmSync("dist/redirects", { recursive: true });
 
 const dynamic = [
   "/feed/ / 301",
+  "/feed / 301",
+  "/comments/feed/ / 301",
   "/:a/feed/ / 301",
+  "/:a/feed / 301",
+  "/:a/:b/feed/ / 301",
+  "/:a/:b/:c/feed/ / 301",
   "/author/* / 301",
 ];
 const redirects = [...dynamic, ...images];

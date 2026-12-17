@@ -31,7 +31,7 @@ Antes de qualquer coisa é bom saber que existem vários tipos de bots: robôs d
 
 ## Por que os bots são a maioria?
 
-Alguns fatos simples explicam porque os bots são a maioria no tráfego. O primeiro deles é que aumentou muito o uso de motores de busca por parte de usuários humanos. Isso é bastante previsível em uma era na qual as [informações são vitais](http://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/). A importância da informação também faz os hackers programarem mais bots maliciosos para tentar roubar e utilizar mais dados que geram benefícios no mundo real. E isso também aumenta o número de robôs navegando por aí.
+Alguns fatos simples explicam porque os bots são a maioria no tráfego. O primeiro deles é que aumentou muito o uso de motores de busca por parte de usuários humanos. Isso é bastante previsível em uma era na qual as [informações são vitais](/o-governo-os-cidadaos-e-os-dados/). A importância da informação também faz os hackers programarem mais bots maliciosos para tentar roubar e utilizar mais dados que geram benefícios no mundo real. E isso também aumenta o número de robôs navegando por aí.
 O segundo fato é que os robôs não têm necessidades biológicas humanas, como as de comer e de dormir. Assim, podem ficar navegando na internet vinte e quatro horas por dia ininterruptamente. Então, eles ficam nesse período de tempo pulando de computador para computador. Alguns fazendo boas ações. Outros, nem tanto.
 
 ## Quais as formas de medir o real tráfego?

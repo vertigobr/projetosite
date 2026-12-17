@@ -137,4 +137,4 @@ The reduction in the cost of enabling new partners can easily exceed 60%, since 
 
 ## **Do you want to understand how we can help your insurance company solve these pain points in a structured way and generate measurable results?**
 
-Contact **[our sales team](/en/sobre/)** and schedule a no-obligation consultation. We'll analyze your specific challenges and show you how our experience can accelerate your digital transformation safely and efficiently.
+Contact **[our sales team](/en/contato/)** and schedule a no-obligation consultation. We'll analyze your specific challenges and show you how our experience can accelerate your digital transformation safely and efficiently.

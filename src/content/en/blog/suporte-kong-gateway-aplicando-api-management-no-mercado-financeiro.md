@@ -91,4 +91,4 @@ Modernizing the financial sector requires adopting advanced API Management solut
 
 Vertigo Tecnologia is a leader in implementing the Kong API for banks, fintechs, and other financial institutions, ensuring that their APIs are efficient, secure, and future-proof.
 
-If your company needs to modernize its API management and accelerate its digital transformation, contact [**Vertigo Tecnologia**](/en/sobre/) and discover how Kong Gateway can transform your business.
+If your company needs to modernize its API management and accelerate its digital transformation, contact [**Vertigo Tecnologia**](/en/contato/) and discover how Kong Gateway can transform your business.

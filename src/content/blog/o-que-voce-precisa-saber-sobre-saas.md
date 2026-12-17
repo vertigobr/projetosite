@@ -13,7 +13,6 @@ featuredImage: "2019/02/SaaS.png"
 seo:
   title: "Tudo o que você precisa saber sobre SaaS - Software as a Service"
   description: "O SaaS (Software as a Service) faz parte da rotina de muitas empresas e só tende a crescer cada vez mais - impulsionado pela crescente demanda do mercado. Neste conteúdo, vamos abordar o que é SaaS e quais os reais benefícios que este modelo trouxe, tanto para o mundo corporativo, quanto para os usuários."
-  canonical: "http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas"
   ogImage: "2019/02/SaaS.png"
   robots: "index, follow"
 ---

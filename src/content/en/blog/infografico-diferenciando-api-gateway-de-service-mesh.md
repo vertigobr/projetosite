@@ -89,7 +89,7 @@ Although both are used to manage aspects of microservices architecture, they ser
 
 ## **API Gateway or Service Mesh: Which is the best choice for your company?**
 
-Choosing between an [API Gateway](/en/melhores-praticas-para-uso-de-api-restful/) and a Service Mesh depends on the specific needs of each project. For projects requiring robust management of exposed APIs, especially in customer-facing environments, an API Gateway is the ideal choice. On the other hand, for architectures that require complex and secure internal communication between services, a Service Mesh offers a more suitable solution.
+Choosing between an [API Gateway](/en/as-melhores-praticas-de-seguranca-para-o-uso-de-api/) and a Service Mesh depends on the specific needs of each project. For projects requiring robust management of exposed APIs, especially in customer-facing environments, an API Gateway is the ideal choice. On the other hand, for architectures that require complex and secure internal communication between services, a Service Mesh offers a more suitable solution.
 
 Both technologies are fundamental for the development and efficient management of modern applications, allowing companies to adapt quickly to changes and maintain high availability and performance of services. If you wish to deepen your knowledge of these technologies, consider downloading our ebook "The Difference Between API Gateways and Service Mesh".
 
@@ -99,4 +99,4 @@ I hope this guide has helped clarify the main differences and uses of API Gatewa
 
 APIs are transforming business models with intelligent and secure solutions. Vertigo Tecnologia, in partnership with Kong, has implemented these solutions through full-stack platforms, integrating API management and Service Mesh.
 
-Our team is ready to guide companies in adopting multi-cloud hybrid microservices and driving digital transformation. The future of digital interactions depends on APIs, which are redefining our lives and work by breaking established paradigms. [Contact us](/en/sobre/) to explore how we can help your business evolve.
+Our team is ready to guide companies in adopting multi-cloud hybrid microservices and driving digital transformation. The future of digital interactions depends on APIs, which are redefining our lives and work by breaking established paradigms. [Contact us](/en/contato/) to explore how we can help your business evolve.

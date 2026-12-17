@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-After presenting [best practices for creating a portal](https://blog.vertigo.com.br/as-melhores-praticas-para-criacao-de-portal/)Now is the time for you to discover which business solutions a Digital Platform can provide.
+After presenting [best practices for creating a portal](/en/as-melhores-praticas-para-criacao-de-portal/)Now is the time for you to discover which business solutions a Digital Platform can provide.
 In this article, you'll see 10 examples of how to use a Digital Platform. They can inspire you when looking for a Portal solution that meets your business needs. Read on!
 
 ## Why is creating a portal important for your company?

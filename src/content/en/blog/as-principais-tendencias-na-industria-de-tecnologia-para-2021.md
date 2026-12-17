@@ -61,7 +61,7 @@ In this model, an intention is declared – a desired goal or end state – and 
 Security is a very important factor in generating customer loyalty, and is therefore one of the main technology investments an organization can make. After all, attacks on web applications are one of the leading causes of breaches.
 With more companies migrating to distributed architectures, technology teams need a scalable way to make security fail-safe while managing an increasing number of microservices and containers, which brings greater complexity.
 Companies should act as if every person and service (internal or external) could have malicious intent, and therefore implement security protocols to adequately protect their services, applications, and data. Failure to do so will result in more breaches, widespread disruptions, and inflated customer concerns. Prevention is better than cure.
-APIs, for example, can be a vulnerability for intrusions. We've already mentioned in another article that, according to Gartner, in 2022, [APIs will be the most frequent attack vector.](/en/melhores-praticas-para-uso-de-api-restful/) for data breaches of corporate web applications.
+APIs, for example, can be a vulnerability for intrusions. We've already mentioned in another article that, according to Gartner, in 2022, [APIs will be the most frequent attack vector.](/en/as-melhores-praticas-de-seguranca-para-o-uso-de-api/) for data breaches of corporate web applications.
 When APIs lack adequate security, they can be used to expose data, their communication can be intercepted, and back-end servers can experience downtime due to DoS attacks.
 It's essential to implement best practices to keep your integrations and data under strict key protection. Here's how to ensure this security:
 
@@ -114,7 +114,7 @@ download our [White Paper “Automating Kubernetes with GitOps”](https://mater
 Now, more than ever, it is important for organizations to begin their Digital Transformation so that they gain a broad view of their industry and become accelerators of growth and productivity in their respective areas.
 "For at least 15 years, solutions for integrating corporate systems have been various rehashes of the same thing: extremely expensive platforms that differ from each other only by their alphabet soup. From EAI to SOA, from ESB to API Gateway, from SOAP to REST, all these platforms share the same original flaw: they create yet another dysfunctional silo in IT because they centralize processes and subject tasks that should be routine and automated to the eternal nightmare of manual tickets."
 "The trend for 2021 is the spread in the corporate world of a decentralized approach to publishing and supporting APIs, inspired by DevSecOps practices, based on open source code and deployed at a very low cost by companies like Vertigo Tecnologia," says our CTIO, André Fernandes.
-Count on us to help you accelerate your business, overcome challenges, and transform your company into a market leader. [Talk to our experts!](/en/sobre/) 
+Count on us to help you accelerate your business, overcome challenges, and transform your company into a market leader. [Talk to our experts!](/en/contato/) 
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

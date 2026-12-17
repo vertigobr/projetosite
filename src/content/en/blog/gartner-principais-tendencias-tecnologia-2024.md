@@ -94,4 +94,4 @@ In addition to being a specialist in cloud solutions, Vertigo Tecnologia partner
 
 Our commitment is to offer the best approach to applying this tool in a personalized way, perfectly aligning it with the reality of your business.
 
-If you're looking for greater security and ease in developing your APIs, contact our [sales team](/en/sobre/) . We're ready to support your company, providing solutions that drive growth and efficiency in your projects.
+If you're looking for greater security and ease in developing your APIs, contact our [sales team](/en/contato/) . We're ready to support your company, providing solutions that drive growth and efficiency in your projects.

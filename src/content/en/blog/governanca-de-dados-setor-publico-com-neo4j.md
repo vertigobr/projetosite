@@ -114,4 +114,4 @@ Its technology, widely recognized in the private sector, is now proving essentia
 
 Partnerships like the one with Vertigo Tecnologia highlight the potential of this technology, paving the way for a future where connected data becomes the foundation of efficient, transparent, and innovative public administration. 
 
-Contact our [**sales team**](/en/sobre/) and discover how Neo4j solutions can transform data governance in your public institution. We're ready to help!
+Contact our [**sales team**](/en/contato/) and discover how Neo4j solutions can transform data governance in your public institution. We're ready to help!

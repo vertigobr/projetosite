@@ -31,7 +31,7 @@ Uma **intranet social** diminui significativamente o número de e-mails relacion
 
 A explosão da informação também invade o universo corporativo (buscar o template correto, a política correta, as pessoas certas, os dados corretos, o formulário correto, etc.). Em média, pelo menos 19% do tempo de trabalho é gasto com busca por informação interna. E aquele documento, está na versão final? Será que depois do “V6\_Final\_FINAL\_06/16” tem outro documento ou essa é a última versão mesmo?
 Uma Intranet normalmente fornece um ponto único de entrada para informações da empresa, muitas vezes incluindo uma **base de conhecimento** e facilitando a busca através dos vários motores de pesquisa e classificação das informações.
-Existem diversas ferramentas que podem te ajudar nesse processo: Oracle, [Liferay](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/), Microsoft, IBM, [Fluig](http://blog.vertigo.com.br/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/),
+Existem diversas ferramentas que podem te ajudar nesse processo: Oracle, [Liferay](/liferay-lider-em-portais-horizontais-pelo-sexto-ano/), Microsoft, IBM, [Fluig](/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/),
 
 ## **Facilite os processos administrativos**
 

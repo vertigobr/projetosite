@@ -37,5 +37,5 @@ Another reason for the IT team to participate in action planning is cost reducti
 
 ## **Conclusion**
 
-The success of an online promotion depends, among other factors, on the alignment of the marketing team with the IT team. Don't take unnecessary risks or leave the effectiveness of your website to chance. This planning guarantees the success of your sales project and the achievement of your campaign goals. If you want to understand more about how to increase collaboration and integration in your company, [click here](https://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/).
+The success of an online promotion depends, among other factors, on the alignment of the marketing team with the IT team. Don't take unnecessary risks or leave the effectiveness of your website to chance. This planning guarantees the success of your sales project and the achievement of your campaign goals. If you want to understand more about how to increase collaboration and integration in your company, [click here](/en/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/).
 Want to learn more about how an IT team can help increase your website's stability and your business results? Subscribe to our newsletter!

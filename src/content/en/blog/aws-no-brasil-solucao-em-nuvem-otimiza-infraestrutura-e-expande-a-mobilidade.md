@@ -54,7 +54,7 @@ Therefore, companies that invest in digital transformation with AWS can make the
 
 ### 2 – Reduce costs with your infrastructure
 
-By implementing a cloud infrastructure, it's possible to outsource server maintenance, thus having a skilled team like that of [Vertigo Tecnologia](/en/sobre/) , a specialist in AWS solutions.
+By implementing a cloud infrastructure, it's possible to outsource server maintenance, thus having a skilled team like that of [Vertigo Tecnologia](/en/contato/) , a specialist in AWS solutions.
 
 Furthermore, the cost of a cloud infrastructure is lower than maintaining an on-premises environment, saving not only money but also reducing the need for physical space that usually needs to be adapted.
 
@@ -70,4 +70,4 @@ Vertigo Tecnologia understands that large companies need to know more about thei
 
 With over 20 years of experience in the technology market, Vertigo specializes in AWS solutions to optimize results and help innovative leaders in the digital transformation process.
 
-Speak to [our sales team](/en/sobre/) ; we're ready to help your company migrate to the cloud.
+Speak to [our sales team](/en/contato/) ; we're ready to help your company migrate to the cloud.

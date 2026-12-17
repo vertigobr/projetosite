@@ -44,7 +44,6 @@ Native apps offer a good user experience. With access to features such as GPS, c
 
 Regardless of your company's choice, it should prepare to have a mobile strategy. Today, more than a third of web traffic comes from mobile devices. In the coming years, this number is expected to double with the popularization of smartphones.
 
-[](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 With a long-term strategy, companies can create good mobile websites. They should make use of best development practices, such as responsive layouts and always secure connections.
 

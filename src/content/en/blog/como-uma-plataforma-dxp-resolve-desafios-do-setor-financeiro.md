@@ -87,7 +87,7 @@ The financial market is dynamic, and demands change rapidly. Vertigo offers proa
 
 In a scenario where digital experience is crucial for customer loyalty and growth, having a strategically implemented DXP platform is essential. Vertigo Tecnologia combines technical expertise, business acumen, and a commitment to results to deliver secure, scalable, and personalized investment portals.
 
-If your company is looking to raise the standard of experience offered to investors, contact [**Vertigo**](/en/sobre/) and discover how to transform your portal into a true competitive advantage.
+If your company is looking to raise the standard of experience offered to investors, contact [**Vertigo**](/en/contato/) and discover how to transform your portal into a true competitive advantage.
 
 ## **FAQ – DXP Platform for Investment Portals**
 

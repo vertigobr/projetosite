@@ -77,7 +77,7 @@ If you're building a platform that merely exposes various technical features to 
 Multicloud is about risk management. Each asset deployed on a single cloud provider is now a different asset deployed on different cloud providers. These are the risks. The big factor that organizations forget at this point is control.
 This is something companies need to be able to do, a lesson they need to continually learn. In IT, we've known for a long time that the success of your business depends on maintaining a certain level of control over your IT assets.
 That's why our role in this process makes all the difference, because we understand the leading role the company must play in its Digital Transformation process, which is why we act as partners. After all, we have been helping innovative leaders transform the world for over 21 years.
-[Contact Us](/en/sobre/) To learn more about our suite of solutions for Cloud Native Transformation and gain access to new processes, practices, and tools that, combined with test and delivery automation, result in motivated teams and accelerate change in a more agile and secure way.
+[Contact Us](/en/contato/) To learn more about our suite of solutions for Cloud Native Transformation and gain access to new processes, practices, and tools that, combined with test and delivery automation, result in motivated teams and accelerate change in a more agile and secure way.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

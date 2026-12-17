@@ -63,7 +63,7 @@ Another step towards process modernization is to use cloud-native architectures 
 
 [DevOps](/en/o-que-e-devops/) practices are extremely important for making teams more agile. Supported by the three pillars of agile culture, tools, and processes, this practice leads to continuous improvement models and great results from low-cost actions. Furthermore, it helps to share responsibilities by giving teams autonomy and automating repetitive tasks.
 
-Want to know how to integrate all the benefits and processes of modern IT into your business? [Contact us.](/en/sobre/)
+Want to know how to integrate all the benefits and processes of modern IT into your business? [Contact us.](/en/contato/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

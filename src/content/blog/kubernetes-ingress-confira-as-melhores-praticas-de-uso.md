@@ -112,7 +112,6 @@ Já o [Caddy](https://github.com/caddyserver/ingress) é um controlador de Ingre
 
 Em geral, cada [controlador de Ingress](https://www.reddit.com/r/kubernetes/comments/x57uvn/what_are_the_most_popular_ingress_controllers/) tem suas próprias vantagens e desvantagens, e a escolha do controlador de Ingress depende das necessidades específicas do ambiente Kubernetes e dos recursos necessários para a implantação.
 
-[](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## Como utilizar o Ingress na sua empresa?
 

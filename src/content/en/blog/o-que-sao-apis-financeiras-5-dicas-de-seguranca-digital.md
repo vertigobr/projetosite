@@ -97,4 +97,4 @@ We understand that financial APIs are essential for digital transformation and i
 
 Our approach includes robust authentication, encryption, and continuous monitoring, ensuring that banks, fintechs, and other companies in the sector can fully leverage the benefits of financial APIs, promoting innovation and efficiency without compromising security.
 
-With over 25 years of experience, we offer customized security solutions that ensure the compliance and integrity of digital operations in the financial sector. To learn more about how we can support your company's security and innovation, contact our [**sales team**](/en/sobre/) . We are ready to help.
+With over 25 years of experience, we offer customized security solutions that ensure the compliance and integrity of digital operations in the financial sector. To learn more about how we can support your company's security and innovation, contact our [**sales team**](/en/contato/) . We are ready to help.

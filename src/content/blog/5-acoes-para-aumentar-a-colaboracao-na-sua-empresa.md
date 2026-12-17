@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-O objetivo desse post é mostrar a importância que a colaboração tem dentro das empresas. Importante lembrar que essa colaboração pode acontecer via eventos, portais, aplicativos móveis, mural e por ai vai. É bom ressaltar que uma plataforma de Portal ([saiba mais sobre Portal](http://blog.vertigo.com.br/portal-e-cms-qual-a-diferenca/)) com certeza pode ajudar bastante nesse processo de colaboração.
+O objetivo desse post é mostrar a importância que a colaboração tem dentro das empresas. Importante lembrar que essa colaboração pode acontecer via eventos, portais, aplicativos móveis, mural e por ai vai. É bom ressaltar que uma plataforma de Portal ([saiba mais sobre Portal](/portal-e-cms-qual-a-diferenca/)) com certeza pode ajudar bastante nesse processo de colaboração.
 Vamos falar sobre 5 iniciativas para aumentar a colaboração dentro da sua empresa.
 
 ## 1. Envie perguntas para sua equipe
@@ -33,7 +33,6 @@ Sempre que alguém de qualquer equipe, envia um relatório, responde a uma das p
 
 Use esse canal para comunicar coisas boas que estão acontecendo dentro da empresa (bons resultados financeiros, novos clientes, projetos entregues na data, feedback positivo do clientes e por ai vai), use a sua Intranet para isso, post uma mensagem na sua Intranet, compartilhe os bons resultados. Aproveite para fazer isso pessoalmente também.
 
-[](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 4. Lance projetos e iniciativas
 

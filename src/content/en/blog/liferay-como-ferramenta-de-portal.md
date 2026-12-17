@@ -18,12 +18,12 @@ seo:
   robots: "index, follow"
 ---
 
-Being connected means being available for new business opportunities, with greater contact with clients, business partners, and internal collaborators. Knowing how to build a good Portal ([Learn more about Portal](https://blog.vertigo.com.br/portal-e-cms-qual-a-diferenca/)A good intranet is fundamental to the competitiveness of any business. Furthermore, a good intranet increases integration between departments, boosts employee productivity, and facilitates the dissemination of information.
+Being connected means being available for new business opportunities, with greater contact with clients, business partners, and internal collaborators. Knowing how to build a good Portal ([Learn more about Portal](/en/portal-e-cms-qual-a-diferenca/)A good intranet is fundamental to the competitiveness of any business. Furthermore, a good intranet increases integration between departments, boosts employee productivity, and facilitates the dissemination of information.
 Check out this article to learn how to build your portal.
 
 ## Advantages of the Portal Platform
 
-A system can be either proprietary or open source, and the licensing method will define the freedom the company has to modify, redistribute, and compile the product. Proprietary software, such as Windows, cannot be modified or redistributed, while [free software](https://blog.vertigo.com.br/5-vantagens-de-usar-software-open-source/) , which usually has a lower cost, can be easily adapted to the user's needs. In the case of intranet and web systems, the advantages are even greater. Among them, we can highlight:
+A system can be either proprietary or open source, and the licensing method will define the freedom the company has to modify, redistribute, and compile the product. Proprietary software, such as Windows, cannot be modified or redistributed, while [free software](/en/5-vantagens-de-usar-software-open-source/) , which usually has a lower cost, can be easily adapted to the user's needs. In the case of intranet and web systems, the advantages are even greater. Among them, we can highlight:
 
 ### Simplified Interface Development
 
@@ -51,13 +51,13 @@ Some portal tools, being open source, become a solution that requires less inves
 
 ## Liferay in the construction of portals & intranets
 
-A [intranet](https://blog.vertigo.com.br/5-vantagens-de-utilizar-intranet-na-sua-empresa/) It has become a highly valuable tool for companies seeking to unite employees and partners in the pursuit of new solutions. It's important to emphasize that the centralization of information is also vital for those implementing an intranet. It allows employees to easily access company information, business rules, newsletters, and other relevant data. A good intranet, therefore, should have simple navigation and focus on efficiency and usability at all stages.
-In this scenario, the [Liferay](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) It allows companies to create their portals or intranets using a single tool. It enables modifications to be made directly to the source code, creation of portlets, making the system more suitable to their needs. Furthermore, it's possible to create multiple websites within the platform, integrate blogs, databases (whether Oracle, Microsoft, or IBM), communication protocols between departments, content approval rules, a document library, Salesforce integration, and much more.
+A [intranet](/en/5-vantagens-de-utilizar-intranet-na-sua-empresa/) It has become a highly valuable tool for companies seeking to unite employees and partners in the pursuit of new solutions. It's important to emphasize that the centralization of information is also vital for those implementing an intranet. It allows employees to easily access company information, business rules, newsletters, and other relevant data. A good intranet, therefore, should have simple navigation and focus on efficiency and usability at all stages.
+In this scenario, the [Liferay](/en/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) It allows companies to create their portals or intranets using a single tool. It enables modifications to be made directly to the source code, creation of portlets, making the system more suitable to their needs. Furthermore, it's possible to create multiple websites within the platform, integrate blogs, databases (whether Oracle, Microsoft, or IBM), communication protocols between departments, content approval rules, a document library, Salesforce integration, and much more.
 Companies can benefit from the high level of customization offered by this tool. Furthermore, administrators can edit the intranet interface to maintain the visual identity of each website; in other words, you can have 10 websites on a single platform, and they don't have to be identical.
 
 ## The best portal for your company.
 
-Liferay [Portal](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) is a robust portal tool, developed in Java and used by companies such as: [IplanRio (Carioca Digital)](http://www.liferay.com/pt/products/liferay-portal/stories/iplanrio) , [Allianz Seguros](http://www.liferay.com/pt/products/liferay-portal/stories/allianz-insurance) , [Azul](http://www.liferay.com/pt/products/liferay-portal/stories/azul-linhas-aereas) , [Lufthansa](http://www.liferay.com/pt/products/liferay-portal/stories/lufthansa) , [Mapfre](http://www.liferay.com/pt/products/liferay-portal/stories/mapfre-insurance) , [Banco do Nordeste](http://www.liferay.com/pt/products/liferay-portal/stories/banco-do-nordeste) , and [Carrefour](http://www.liferay.com/pt/products/liferay-portal/stories/carrefour) . This solution functions as a framework, allowing for easy management of blog, portal, and website content. Among Liferay's main features, we can highlight:
+Liferay [Portal](/en/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) is a robust portal tool, developed in Java and used by companies such as: [IplanRio (Carioca Digital)](http://www.liferay.com/pt/products/liferay-portal/stories/iplanrio) , [Allianz Seguros](http://www.liferay.com/pt/products/liferay-portal/stories/allianz-insurance) , [Azul](http://www.liferay.com/pt/products/liferay-portal/stories/azul-linhas-aereas) , [Lufthansa](http://www.liferay.com/pt/products/liferay-portal/stories/lufthansa) , [Mapfre](http://www.liferay.com/pt/products/liferay-portal/stories/mapfre-insurance) , [Banco do Nordeste](http://www.liferay.com/pt/products/liferay-portal/stories/banco-do-nordeste) , and [Carrefour](http://www.liferay.com/pt/products/liferay-portal/stories/carrefour) . This solution functions as a framework, allowing for easy management of blog, portal, and website content. Among Liferay's main features, we can highlight:
 
 - Integration with CRM platforms such as Salesforce and SugarCRM.
 - Connectivity with other ERPs such as IBM, Microsoft, and Oracle.
@@ -72,8 +72,7 @@ Liferay [Portal](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontai
 - Public and private pages;
 - Community pages.
 
-Liferay can be defined as a very complete portal tool, after all, it has appeared for the sixth consecutive year as a leader in Gartner's Magic Quadrant ( [click on this link to see the full publication ). Click on this link to learn about](https://www.liferay.com/pt/about-us/awards/gartnermq-portals) [Liferay](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) 's main features.
+Liferay can be defined as a very complete portal tool, after all, it has appeared for the sixth consecutive year as a leader in Gartner's Magic Quadrant ( [click on this link to see the full publication ). Click on this link to learn about](https://www.liferay.com/pt/about-us/awards/gartnermq-portals) [Liferay](/en/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) 's main features.
 
-[](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Are you looking to build a portal but need expert help to determine the best tool for you? Talk to us, we can help you with this task!

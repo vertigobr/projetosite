@@ -100,4 +100,4 @@ Vertigo is a company that stands out in the technology market for offering innov
 
 Such leaks are a serious problem that can have significant impacts on company costs. To address this issue, it is necessary to invest in cutting-edge security technologies, such as HashiCorp Vault Enterprise, and adopt best practices for data security.
 
-Vertigo is a company that can help businesses meet this challenge by offering cutting-edge software development and security solutions. [Contact us](/en/sobre/) to learn more about how we can help your company protect its most valuable information.
+Vertigo is a company that can help businesses meet this challenge by offering cutting-edge software development and security solutions. [Contact us](/en/contato/) to learn more about how we can help your company protect its most valuable information.

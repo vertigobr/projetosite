@@ -71,7 +71,7 @@ Three points determine whether the implementation will generate results or frust
 
 Insurance companies that structure the adoption of AI agents with technical planning and adequate governance can simultaneously reduce claims cycle time, lower operational costs per process, and strengthen regulatory compliance. The path doesn't require replacing the entire operation at once: it begins with identifying the most impactful steps, building a secure integration foundation, and gradually expanding the agent's capabilities over time.
 
-Vertigo supports insurance companies on this journey, from AI strategy to technical implementation with governance, secure integration, and alignment with regulatory requirements. Contact **[the Vertigo team](/en/sobre/)** and discover how to structure this transformation safely and effectively.
+Vertigo supports insurance companies on this journey, from AI strategy to technical implementation with governance, secure integration, and alignment with regulatory requirements. Contact **[the Vertigo team](/en/contato/)** and discover how to structure this transformation safely and effectively.
 
 ## **Frequently asked questions about AI agents in claims settlement.**
 

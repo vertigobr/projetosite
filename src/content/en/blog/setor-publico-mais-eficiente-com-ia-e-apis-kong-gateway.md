@@ -127,4 +127,4 @@ With 25 years of experience in highly complex projects, Vertigo Tecnologia is a 
 
 Our specialized team supports government agencies in building modern, scalable architectures that comply with legislation such as the LGPD (Brazilian General Data Protection Law). Using market-leading technologies like Kong Gateway, we help create resilient digital ecosystems ready to receive Artificial Intelligence solutions.
 
-If your company is looking to evolve its digital infrastructure with security, intelligence, and governance, [**talk to Vertigo Tecnologia**](/en/sobre/) and discover how to transform the delivery of public services through intelligent APIs and cutting-edge architecture.
+If your company is looking to evolve its digital infrastructure with security, intelligence, and governance, [**talk to Vertigo Tecnologia**](/en/contato/) and discover how to transform the delivery of public services through intelligent APIs and cutting-edge architecture.

@@ -91,4 +91,4 @@ While public APIs encourage collaboration and the creation of new solutions, pri
 
 Ultimately, integrating a robust API Gateway, such as the Kong API Gateway, can be the key to balancing innovation and security.
 
-Contact our sales team; they are ready to meet your needs and answer your questions[.](/en/sobre/)
+Contact our sales team; they are ready to meet your needs and answer your questions[.](/en/contato/)

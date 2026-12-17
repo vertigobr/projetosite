@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-The creation of **APIs (Application Programming Interfaces)** is becoming increasingly important for generating and scaling new businesses. It's important for both IT and business professionals. This is because, whether in your professional or personal life, you most likely consume several APIs daily. In this scenario, having problematic, confusing, or unintuitive interfaces (both from a programming and graphical perspective) can ultimately harm the user experience and, consequently, the usability and scalability of this type of service, not to mention reputation. In today's post, we'll share 7 tips on how to build a reliable API and do a good job for your client. Also read: [Public or private API, how to choose?](https://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
+The creation of **APIs (Application Programming Interfaces)** is becoming increasingly important for generating and scaling new businesses. It's important for both IT and business professionals. This is because, whether in your professional or personal life, you most likely consume several APIs daily. In this scenario, having problematic, confusing, or unintuitive interfaces (both from a programming and graphical perspective) can ultimately harm the user experience and, consequently, the usability and scalability of this type of service, not to mention reputation. In today's post, we'll share 7 tips on how to build a reliable API and do a good job for your client. Also read: [Public or private API, how to choose?](/en/api-publica-ou-privada-como-saber/)
 
 ![](../../../assets/img/2016/06/Open-APIs-v5.png)
 
@@ -42,7 +42,7 @@ Another point to consider is innovation. More of the same usually becomes outdat
 ## **4\. External tests**
 
 As mentioned earlier, it's necessary to research the target audience and understand their needs. Having done that, the development process requires testing your API before launching it, as it may contain errors that could compromise its image.
-A good way to conduct these tests is to launch a beta version, fostering and monitoring feedback through forums. This allows for quick error correction and also builds trust with the public. Another way is to hire companies that perform A/B testing, where specialized professionals will thoroughly examine the product, looking for usability issues, bugs, and security flaws, in order to improve the experience before releasing it to the end user. Take the opportunity to read about... [5 benefits of API virtualization!](https://blog.vertigo.com.br/5-beneficios-da-virtualizacao-para-testar-sua-api/)
+A good way to conduct these tests is to launch a beta version, fostering and monitoring feedback through forums. This allows for quick error correction and also builds trust with the public. Another way is to hire companies that perform A/B testing, where specialized professionals will thoroughly examine the product, looking for usability issues, bugs, and security flaws, in order to improve the experience before releasing it to the end user. Take the opportunity to read about... [5 benefits of API virtualization!](/en/5-beneficios-da-virtualizacao-para-testar-sua-api/)
 
 ## **5\. Documentation/Changelogs**
 
@@ -61,4 +61,4 @@ Consistent API documentation is essential, including its most relevant informati
 
 By following the tips above, you'll have a good guide on how to create a secure and stable API.
 Yes, there are factors that should always be monitored (speed, following good naming principles, etc.), but there are many others that will vary considerably, especially in relation to competitors. When you start to get a clear answer from the steps mentioned earlier, you will begin to have a picture of what your API should be like and what benefit it will bring to those who use it.
-If you're looking for help getting started with creating your API, see [8 websites to find the ideal API for you](https://blog.vertigo.com.br/8-sites-para-encontrar-apis-ideal-para-voce/) And get in touch with us, we have a team of experts who can definitely help you.
+If you're looking for help getting started with creating your API, see [8 websites to find the ideal API for you](/en/8-sites-para-encontrar-apis-ideal-para-voce/) And get in touch with us, we have a team of experts who can definitely help you.

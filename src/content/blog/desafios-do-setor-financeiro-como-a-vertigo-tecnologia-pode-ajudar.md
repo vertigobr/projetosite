@@ -101,7 +101,6 @@ APIs não são apenas condutores de dados: elas organizam, formatam e expõem os
 
 Diante de tantos desafios, contar com o parceiro certo faz toda a diferença. Uma consultoria Kong API com experiência no setor financeiro, como a Vertigo Tecnologia, consegue acelerar o processo de modernização, reduzir riscos e evitar armadilhas técnicas comuns nesse tipo de ambiente.
 
-[](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 ### **Por que escolher uma consultoria com experiência em API Management**
 

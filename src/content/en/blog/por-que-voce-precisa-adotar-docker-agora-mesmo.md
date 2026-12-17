@@ -74,5 +74,4 @@ For the JEE world, *containers* They represent a safe escape route from the mon
 > ### **Next articles**
 
 In the following articles we will discuss adoption strategies for *containers* In corporate environments. Want to know a way to not miss anything we talk about Docker? Customize your content. We promise to deliver only topics of interest to you to your inbox. If you want this, just click on the image below.
-[](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 Until later!

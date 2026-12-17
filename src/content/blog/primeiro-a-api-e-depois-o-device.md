@@ -46,11 +46,11 @@ Buscar quem seja especializado no assunto é sempre a melhor forma de desenvolve
 
 Para os leitores não familiarizados com as estratégias de negócios API, Bortenschlager dá quatro casos de uso demonstrando diferentes benefícios de oferecer uma API:
 
-API como fonte de receita adicional: O Google disponibiliza as APIS do Google Maps para que o Uber, 99 Taxi ou outras empresas usem essas dados para mostrar, para o passageiro, onde o carro solicitado se encontra, é possível ter um zoom no mapa e até saber a previsão de chegada. Isso tudo gera uma receita adicional para o Google. Saiba mais em: [Monetização das APIs](http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/)
+API como fonte de receita adicional: O Google disponibiliza as APIS do Google Maps para que o Uber, 99 Taxi ou outras empresas usem essas dados para mostrar, para o passageiro, onde o carro solicitado se encontra, é possível ter um zoom no mapa e até saber a previsão de chegada. Isso tudo gera uma receita adicional para o Google. Saiba mais em: [Monetização das APIs](/estrategia-de-monetizacao-das-apis/)
 
-API aumenta a notoriedade da marca: TripAdvisor usa API para disponibilizar fotos, comentários e dados de cada review, bem como um conjunto de APIs específicas para mostrar a disponibilidade de cada Hotel no período solicitado. Saiba mais em: [O que é uma API](http://blog.vertigo.com.br/entenda-o-que-e-uma-api/)
+API aumenta a notoriedade da marca: TripAdvisor usa API para disponibilizar fotos, comentários e dados de cada review, bem como um conjunto de APIs específicas para mostrar a disponibilidade de cada Hotel no período solicitado. Saiba mais em: [O que é uma API](/entenda-o-que-e-uma-api/)
 
-API promove a inovação aberta: Diversas cidades, ao redor do mundo, estão disponibilizam APIs para que desenvolvedores usem essas dados para criar apps e outras soluções que precisem de dados públicos. Saiba mais em: [O Governo o Cidadão e os Dados](http://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/)
+API promove a inovação aberta: Diversas cidades, ao redor do mundo, estão disponibilizam APIs para que desenvolvedores usem essas dados para criar apps e outras soluções que precisem de dados públicos. Saiba mais em: [O Governo o Cidadão e os Dados](/o-governo-os-cidadaos-e-os-dados/)
 
 ## Conclusão
 

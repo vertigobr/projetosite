@@ -27,7 +27,7 @@ In order to finally settle this issue, we decided to prepare this post that will
 
 SOA (Service Oriented Architecture) is a methodology that can lead to an architectural style. Contrary to what many believe, SOA is not a product, solution, or technology, but rather a methodology based on patterns for creating a fully integrated enterprise software framework capable of providing a rapid response to business changes.
 This approach provides the principles and guidelines needed to transform a complex and inflexible application or set of IT resources into integrated and streamlined resources that can be modified to support business goals or other initiatives.
-An API (Application Programming Interface) is a set of programming standards and instructions that provides access to a previously established piece of information. By making its API publicly available, a company allows other developers easier access to its products or information, facilitating the creation of other applications and even new businesses based on existing ones (click here to read about how). [Monetize your API](https://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/)).
+An API (Application Programming Interface) is a set of programming standards and instructions that provides access to a previously established piece of information. By making its API publicly available, a company allows other developers easier access to its products or information, facilitating the creation of other applications and even new businesses based on existing ones (click here to read about how). [Monetize your API](/en/estrategia-de-monetizacao-das-apis/)).
 
 ## **How do they differ?**
 
@@ -40,7 +40,7 @@ Thus, as with any SOA initiative, internal APIs need to be well-planned and desi
 **SOA**
 SOA is typically linked to enterprise service management. This management includes everything from the design and deployment of the service to its replacement with another, that is, the entire lifecycle of that service or system.
 **API**
-If we analyze the world of APIs, we will see that it conceptually contains aspects of SOA, but focused on specific needs. It's important to highlight that it presents additional components, such as: the API Portal and API Gateway (click here to learn more about them). [API Gateway or Manager).](https://blog.vertigo.com.br/api-gateway-ou-api-management/)
+If we analyze the world of APIs, we will see that it conceptually contains aspects of SOA, but focused on specific needs. It's important to highlight that it presents additional components, such as: the API Portal and API Gateway (click here to learn more about them). [API Gateway or Manager).](/en/api-gateway-ou-api-management/)
 
 ## Are you looking to create an internal API, but would you like to talk to a specialist?
 

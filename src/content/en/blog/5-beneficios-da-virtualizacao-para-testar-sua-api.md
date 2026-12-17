@@ -20,7 +20,7 @@ seo:
 
 ## API virtualization
 
-Developing a new **API** – whether [public or private](https://blog.vertigo.com.br/api-publica-ou-privada-como-saber/) – requires careful attention to ensure it can perform its function efficiently. Depending on the company's objective, an API might handle financial transactions or simply display information from a social media profile, but errors can have catastrophic consequences.
+Developing a new **API** – whether [public or private](/en/api-publica-ou-privada-como-saber/) – requires careful attention to ensure it can perform its function efficiently. Depending on the company's objective, an API might handle financial transactions or simply display information from a social media profile, but errors can have catastrophic consequences.
 
 Some simple problems that can compromise a company's security and operations can be easily prevented with a simple piece of advice: **test your API** . But to do that, you first need to fully implement it, right?
 

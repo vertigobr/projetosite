@@ -13,7 +13,6 @@ featuredImage: "2015/10/Liferay-Post.png"
 seo:
   title: "Liferay, líder em portais horizontais pelo sexto ano!"
   description: "Segundo o Gartnet, a Liferay é a única empresa de código aberto a aparecer no quadrante superior, tanto para visão quanto para capacidade de execução."
-  canonical: "http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano"
   ogImage: "2015/10/Liferay-Post.png"
   robots: "index, follow"
 ---

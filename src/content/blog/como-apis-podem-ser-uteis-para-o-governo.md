@@ -13,7 +13,6 @@ featuredImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
 seo:
   title: "O Governo e suas APIs - Elas também são úteis para o setor público!"
   description: "Com os avanços da informação dentro da iniciativa privada, podemos destacar algumas APIs do Governo que utilizam dados interessantes que podem ajudar no planejamento estratégico da sociedade e empresas. Saiba tudo sobre o assunto aqui!"
-  canonical: "http://blog.vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/"
   ogImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo.png"
   robots: "index, follow"
 ---

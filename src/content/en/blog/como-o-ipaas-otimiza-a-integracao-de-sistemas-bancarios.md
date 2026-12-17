@@ -118,4 +118,4 @@ Choosing Digibee's iPaaS means opting for an integration platform that not only 
 
 Vertigo Tecnologia, a strategic partner of Digibee, is able to implement this solution in an agile and customized way. With over 20 years of market experience, Vertigo offers an innovative approach focused on cost reduction, adaptability, and a positive impact on business results.
 
-Our dedicated Digibee iPaaS team is ready to answer your questions and guide you on your digital transformation journey. Contact [**our sales team**](/en/sobre/) and discover how this solution can transform your operations and position your company as a leader in the financial market.
+Our dedicated Digibee iPaaS team is ready to answer your questions and guide you on your digital transformation journey. Contact [**our sales team**](/en/contato/) and discover how this solution can transform your operations and position your company as a leader in the financial market.

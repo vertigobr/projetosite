@@ -75,4 +75,4 @@ Large companies need synergy between their development and infrastructure teams,
 
 To work with cloud-native technologies and implement solutions like Terraform, think of IT as an innovative project prepared for challenges. Invest in skilled professionals to achieve success in your company's digital transformation process.
 
-[Speak with our sales team](/en/sobre/) , learn more about Terraform, and find out how your company can benefit from the advantages of implementing a cloud infrastructure.
+[Speak with our sales team](/en/contato/) , learn more about Terraform, and find out how your company can benefit from the advantages of implementing a cloud infrastructure.

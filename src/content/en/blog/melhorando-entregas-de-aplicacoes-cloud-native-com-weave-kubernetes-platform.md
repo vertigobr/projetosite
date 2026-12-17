@@ -131,7 +131,7 @@ With control and management supported by Git, clusters are fully compatible with
 ## Conclusion
 
 Optimize cluster delivery and security while implementing proven best practices for development and policy management with GitOps workflow.
-Take advantage of flexible and repeatable Kubernetes cluster management across your entire infrastructure – in the cloud and on-premise. Reap the rewards of increased speed and reduced operational complexity with the support of... [our experts.](/en/sobre/) 
+Take advantage of flexible and repeatable Kubernetes cluster management across your entire infrastructure – in the cloud and on-premise. Reap the rewards of increased speed and reduced operational complexity with the support of... [our experts.](/en/contato/) 
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

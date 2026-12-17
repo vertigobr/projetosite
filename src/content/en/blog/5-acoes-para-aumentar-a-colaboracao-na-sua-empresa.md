@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-The goal of this post is to show the importance of collaboration within companies. It's important to remember that this collaboration can happen through events, portals, mobile applications, bulletin boards, and so on. It's good to emphasize that a portal platform ([Learn more about Portal](https://blog.vertigo.com.br/portal-e-cms-qual-a-diferenca/)This can certainly be very helpful in this collaboration process.
+The goal of this post is to show the importance of collaboration within companies. It's important to remember that this collaboration can happen through events, portals, mobile applications, bulletin boards, and so on. It's good to emphasize that a portal platform ([Learn more about Portal](/en/portal-e-cms-qual-a-diferenca/)This can certainly be very helpful in this collaboration process.
 Let's talk about 5 initiatives to increase collaboration within your company.
 
 ## 1\. Send questions to your team.
@@ -33,7 +33,6 @@ Whenever someone from any team submits a report, answers one of the posted quest
 
 Use this channel to communicate good things happening within the company (good financial results, new clients, projects delivered on time, positive client feedback, and so on). Use your intranet for this; post a message on your intranet and share the positive results. Take the opportunity to do this in person as well.
 
-[](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 4\. Launch projects and initiatives.
 

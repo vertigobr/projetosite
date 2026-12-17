@@ -85,4 +85,4 @@ For institutions that have already invested in API Management, incorporating an 
 
 Vertigo has been operating for over 25 years at the intersection of technology and business in the financial and insurance sectors. With consolidated expertise in API Management, AI Gateway, and AI strategy, Vertigo helps institutions incorporate AI traffic governance into their existing architecture, without operational disruption and in full compliance with regulatory requirements.
 
-If your organization already uses LLMs in production or plans to expand the use of generative AI, now is the time to structure this governance. Talk to the **[Vertigo sales team](/en/sobre/)** and discover how to evolve from API Gateway to AI Gateway in a secure, scalable way, aligned with your digital strategy.
+If your organization already uses LLMs in production or plans to expand the use of generative AI, now is the time to structure this governance. Talk to the **[Vertigo sales team](/en/contato/)** and discover how to evolve from API Gateway to AI Gateway in a secure, scalable way, aligned with your digital strategy.

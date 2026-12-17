@@ -117,4 +117,4 @@ The company combines technical expertise and business acumen to deliver complete
 
 As one of Liferay's main partners in Latin America, Vertigo offers strategic consulting, customized implementation, ongoing support, and constant platform evolution. This ensures that each project is prepared to scale safely, innovatively, and with good governance.
 
-If your insurance company is looking for tangible results with a robust platform and an experienced partner, [**talk to us**](/en/sobre/) and discover how to transform your digital operations with Liferay DXP.
+If your insurance company is looking for tangible results with a robust platform and an experienced partner, [**talk to us**](/en/contato/) and discover how to transform your digital operations with Liferay DXP.

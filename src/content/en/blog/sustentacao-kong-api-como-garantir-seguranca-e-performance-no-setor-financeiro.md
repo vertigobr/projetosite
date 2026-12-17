@@ -74,4 +74,4 @@ Vertigo Tecnologia is an example of a reliable partner in this scenario. With 25
 
 Whether for banks, insurance companies, or fintechs, the Kong API support offered by Vertigo has proven to be a strategic investment, capable of protecting digital assets, ensuring compliance, and accelerating the innovation journey with solidity and confidence.
 
-Speak to our [**sales team**](/en/sobre/) ; we're ready to answer your questions.
+Speak to our [**sales team**](/en/contato/) ; we're ready to answer your questions.

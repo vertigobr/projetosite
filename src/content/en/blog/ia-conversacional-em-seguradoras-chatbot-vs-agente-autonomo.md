@@ -74,7 +74,7 @@ Before scaling an autonomous agent across the entire policyholder base, it's wor
 
 ## **What to prioritize to exit pilot mode and climb safely.**
 
-Insurance companies that have already tested an autonomous agent pilot know that the challenge rarely lies in the AI ​​model itself. It lies in the integration with legacy systems, the quality of data exposed via API, and the clear definition of the agent's independent decision-making limits. Prioritizing this integration foundation before expanding the agent's scope is what separates a pilot that never scales from an operation that effectively reduces repetitive volume and improves the insured's experience. Learn about Vertigo's **[solutions for insurance companies](/en/business-tier-servicos-financeiros-seguradoras/)** and see how to structure this transition in your operation. Talk to our **[sales team](/en/sobre/)** to evaluate the next step in this journey.
+Insurance companies that have already tested an autonomous agent pilot know that the challenge rarely lies in the AI ​​model itself. It lies in the integration with legacy systems, the quality of data exposed via API, and the clear definition of the agent's independent decision-making limits. Prioritizing this integration foundation before expanding the agent's scope is what separates a pilot that never scales from an operation that effectively reduces repetitive volume and improves the insured's experience. Learn about Vertigo's **[solutions for insurance companies](/en/business-tier-servicos-financeiros-seguradoras/)** and see how to structure this transition in your operation. Talk to our **[sales team](/en/contato/)** to evaluate the next step in this journey.
 
 ## **FAQ**
 

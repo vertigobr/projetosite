@@ -46,4 +46,4 @@ The possibilities offered by digital experience platforms are endless. If you do
 
 Do you need to improve user engagement with your company? Perhaps it's time to invest in a platform that integrates you with your customer.
 
-[Talk to our consultants](/en/sobre/) ! They'll definitely come up with a solution for you!
+[Talk to our consultants](/en/contato/) ! They'll definitely come up with a solution for you!

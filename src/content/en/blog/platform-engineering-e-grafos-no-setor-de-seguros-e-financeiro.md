@@ -99,4 +99,4 @@ The insurance and finance sector faces the challenging combination of increasing
 
 Vertigo Tecnologia positions itself as a partner to guide this journey. With the VeeCode Platform, it offers automation, governance, and scalability in Platform Engineering. With Neo4j, it strengthens fraud prevention and the analysis of complex relationships in real time.
 
-Get in [**touch with Vertigo Tecnologia**](/en/sobre/) and discover how to transform complexity into efficiency and fraud into innovation opportunities in the insurance and financial sectors.
+Get in [**touch with Vertigo Tecnologia**](/en/contato/) and discover how to transform complexity into efficiency and fraud into innovation opportunities in the insurance and financial sectors.

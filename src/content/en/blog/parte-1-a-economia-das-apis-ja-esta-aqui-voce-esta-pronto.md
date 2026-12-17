@@ -19,7 +19,7 @@ seo:
 ---
 
 Let's talk about the magic that happens in the world of APIs, in two parts. By the end, you'll see that thinking about an API is more common than you might imagine. And thinking about the digital world without thinking about APIs might not be a good solution.
-Companies that originally developed in the digital world have benefited early on from the advantages that technology offers for business growth, but this is not a privilege exclusive to them. The API Economy ([What is an API?](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/)This marks a universe of opportunities for hundreds of organizations in a wide variety of sectors.
+Companies that originally developed in the digital world have benefited early on from the advantages that technology offers for business growth, but this is not a privilege exclusive to them. The API Economy ([What is an API?](/en/o-que-e-api-entenda-de-uma-maneira-simples/)This marks a universe of opportunities for hundreds of organizations in a wide variety of sectors.
 Social media is booming, user habits are changing, and individuals are increasingly connected through mobile devices, creating a scenario that companies need to learn to navigate. In this sense, APIs can be true growth engines, enabling companies to develop new channels, expand their reach, and further spread their brand. The question is: Is your company ready for this?
 
 ## A little of history
@@ -32,7 +32,7 @@ Englishman Alan Turing is largely responsible for developing a machine capable o
 
 ## APIs everywhere
 
-The use of APIs ([Understand what an API is.](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/)These technologies are more common than you might think, and they are present in the most routine user actions. They are not obvious because they don't operate in a visible way when you visit a website or use software, but their functions allow interaction between applications, providing access to some resource or simply enabling information.
+The use of APIs ([Understand what an API is.](/en/o-que-e-api-entenda-de-uma-maneira-simples/)These technologies are more common than you might think, and they are present in the most routine user actions. They are not obvious because they don't operate in a visible way when you visit a website or use software, but their functions allow interaction between applications, providing access to some resource or simply enabling information.
 When you enter a hotel's website, for example, and you see a [Google map](https://developers.google.com/maps/) Regarding the location of the place, it's an API that's behind it. When you want to calculate the shipping cost of a product in an online store, there's also a postal service API involved. It's important to note that APIs exist for both the B2B and B2C worlds.
 Although many of the examples involve large companies, the use of APIs brings real and distinct competitive advantages that are available to any organization prepared to implement them.
 
@@ -43,7 +43,7 @@ Applications communicate with each other seamlessly, without the user even reali
 Here are some examples of APIs that we use every day:
 
 - APIs that are part of a website's functionality, such as the [Take off](http://dev.despegar.com/);
-- APIs that are used in online software ([SaaS](https://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/));
+- APIs that are used in online software ([SaaS](/en/o-que-voce-precisa-saber-sobre-saas/));
 - APIs support mobile applications (Mobile Apps);
 - APIs and the Internet of Things are directly related;
 

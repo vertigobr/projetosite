@@ -185,4 +185,3 @@ See you next time!
 
 ### How about learning how to integrate Docker with Java as well?
 
-[](https://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

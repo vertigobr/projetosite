@@ -59,7 +59,7 @@ The journey begins with the **[Vertigo AI Maturity Model (VAIM)](https://diagnos
 
 ### **How to take the next step with Vertigo**
 
-For leaders who have already completed team redesigns or are considering the Masterclass as an entry point, the next step is to understand how the operating model applies to the specific reality of their operation. Talk to our **[sales team](/en/sobre/)** ; we're ready to answer your questions.
+For leaders who have already completed team redesigns or are considering the Masterclass as an entry point, the next step is to understand how the operating model applies to the specific reality of their operation. Talk to our **[sales team](/en/contato/)** ; we're ready to answer your questions.
 
 ## **FAQ**
 

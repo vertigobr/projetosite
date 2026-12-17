@@ -103,4 +103,4 @@ When we talk about optimizing a database structure and implementing it securely,
 
 In this way, Vertigo and [Neo4j](https://neo4j.com/) work together, combining forces to deliver intelligent solutions that help improve performance and reduce costs in your company.
 
-Speak with our [**sales team**](/en/sobre/) and get your questions about graph databases answered; we're ready to help you.
+Speak with our [**sales team**](/en/contato/) and get your questions about graph databases answered; we're ready to help you.

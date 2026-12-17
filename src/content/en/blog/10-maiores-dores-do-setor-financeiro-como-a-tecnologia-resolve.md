@@ -139,4 +139,4 @@ Therefore, the key difference lies not only in the tools, but in the ability to 
 
 The pain points in the financial sector described in this article are real, recurring, and, in most cases, more costly than they appear at first glance. But none of them are inevitable. With the right combination of appropriate technology, well-planned architecture, and a partner with real-world experience in the sector, it's possible to transform each of these bottlenecks into a competitive advantage.
 
-The starting point is always the same: to understand precisely where the problem lies before proposing any solution. If any of the pain points presented here resonate with what you experience in your institution, the next step is simple: speak with a **[Vertigo specialist](/en/sobre/)** and find out where to begin.
+The starting point is always the same: to understand precisely where the problem lies before proposing any solution. If any of the pain points presented here resonate with what you experience in your institution, the next step is simple: speak with a **[Vertigo specialist](/en/contato/)** and find out where to begin.

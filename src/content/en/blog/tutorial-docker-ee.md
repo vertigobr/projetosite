@@ -206,7 +206,6 @@ When you start tinkering, questions will arise. That's more than normal!
 
 **Also check out:**
 
-[](https://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 **To the next!**
 

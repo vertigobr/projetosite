@@ -35,7 +35,7 @@ Esse novo mercado não planeja ser uma pequena fatia dos investimentos por muito
 
 Com o investimento inicial em APIs que permitem a conectividade de diversos objetos e sistemas, empresas conseguem criar um ambiente pronto para que a Internet das Coisas seja mais aproveitada e que diversos desafios atuais possam ser superados. O momento atual incentiva desenvolvedores a experimentar esse meio e entender melhor como podem tirar proveito das suas capacidades, para que assim seja possível criar soluções inteligentes e lucrativas a partir dessas plataformas. 
 
-Esse ambiente deve crescer nos próximos anos para conseguir suportar os bilhões de objetos e aparelhos que devem estar conectados até o fim dessa década. Para isso, o uso de APIs facilita a criação de interfaces que permitam conexões entre uma rede com transferência intensa de dados e os diversos receptores que serão necessários. Algumas plataformas de API management (Mulesoft, WSO2, Redhat e outras),  já trabalham com opções em [Cloud](http://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/), a tendência é que o crescimento seja constante.
+Esse ambiente deve crescer nos próximos anos para conseguir suportar os bilhões de objetos e aparelhos que devem estar conectados até o fim dessa década. Para isso, o uso de APIs facilita a criação de interfaces que permitam conexões entre uma rede com transferência intensa de dados e os diversos receptores que serão necessários. Algumas plataformas de API management (Mulesoft, WSO2, Redhat e outras),  já trabalham com opções em [Cloud](/solucoes-em-nuvem-4-razoes-para-adotar/), a tendência é que o crescimento seja constante.
 
 ## O futuro da Internet das Coisas
 
@@ -43,10 +43,10 @@ Esse ambiente deve crescer nos próximos anos para conseguir suportar os bilhõe
 
 ## Conclusão
 
-A internet agora atingiu um patamar em que empreendedores conseguem utilizar diversas soluções inteligentes para seus negócios de forma simples: [SaaS](http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/) e [cloud computing](http://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/) são cada vez mais comuns, dispositivos móveis estão mudando a forma como as pessoas interagem com serviços e marcas. As maneiras tradicionais de fazer parceria também estão mudando, graças as [APIs](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/). As vantagens sempre estiveram com aqueles que conseguiram buscar soluções rápidas e eficientes, antecipando as necessidades do seu público, e com a Internet das Coisas não é diferente. 
+A internet agora atingiu um patamar em que empreendedores conseguem utilizar diversas soluções inteligentes para seus negócios de forma simples: [SaaS](/o-que-voce-precisa-saber-sobre-saas/) e [cloud computing](/solucoes-em-nuvem-4-razoes-para-adotar/) são cada vez mais comuns, dispositivos móveis estão mudando a forma como as pessoas interagem com serviços e marcas. As maneiras tradicionais de fazer parceria também estão mudando, graças as [APIs](/o-que-e-api-entenda-de-uma-maneira-simples/). As vantagens sempre estiveram com aqueles que conseguiram buscar soluções rápidas e eficientes, antecipando as necessidades do seu público, e com a Internet das Coisas não é diferente. 
 
 Agora é o momento de investir e preparar o ambiente para as novas tecnologias que estão surgindo, criar APIs para as suas plataformas se manterem otimizadas, e deixar dispositivos prontos para que eles sejam pioneiros nessa etapa da revolução tecnológica.
 
 Está começando a criar uma estratégia de API e já está pensando em Internet das Coisas? [Fale conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIeInternetDasCoisas), podemos conversar sobre o seu projeto.
 
-Gostou do post? Siga a nossa [Company Page no LinkedIn](https://www.linkedin.com/company/vertigo-tecnologia) e se cadastre no [Blog](http://blog.vertigo.com.br/) para receber mais conteúdo desse tipo!
+Gostou do post? Siga a nossa [Company Page no LinkedIn](https://www.linkedin.com/company/vertigo-tecnologia) e se cadastre no [Blog](/) para receber mais conteúdo desse tipo!

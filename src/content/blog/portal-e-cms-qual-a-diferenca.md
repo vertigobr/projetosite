@@ -13,7 +13,6 @@ featuredImage: "2015/10/portais-cms.png"
 seo:
   title: "Ferramentas de Portal e CMS: qual a diferença?"
   description: "Saber as diferenças entre ferramentas de Portal e de CMS, é fundamental para se ter uma boa estratégia online. Clique aqui e conheça quais são elas."
-  canonical: "http://blog.vertigo.com.br/portal-e-cms-qual-a-diferenca/"
   ogImage: "2015/10/portais-cms.png"
   robots: "index, follow"
 ---
@@ -37,7 +36,7 @@ Um portal é uma plataforma de software utilizada para a construção de sites e
 - Conexão com outros ERPs como: IBM, Microsoft e Oracle
 - Facilmente integrável com ferramentas de barramento: [Mulesoft](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), [WSO2](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a) e outras.
 
-Um exemplo de plataforma de portal é o [Liferay](http://www.liferay.com/pt?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), solução open source hoje [líder de mercado pelo sexto ano seguido](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/), que reúne um conjunto de ferramentas para desenvolver, produzir, publicar e gerenciar de forma bastante eficaz tanto os conteúdos como a interface gráfica de portais. Um dos aspectos importantes do Liferay é a estabilidade da plataforma e a segurança para transmitir e armazenar informação, empresas como [Azul](https://www.liferay.com/pt/products/liferay-portal/stories/azul-linhas-aereas?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), Avianca, Smiles, Cisco, Mapfre estão usando a solução de Portal Liferay.
+Um exemplo de plataforma de portal é o [Liferay](http://www.liferay.com/pt?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), solução open source hoje [líder de mercado pelo sexto ano seguido](/liferay-lider-em-portais-horizontais-pelo-sexto-ano/), que reúne um conjunto de ferramentas para desenvolver, produzir, publicar e gerenciar de forma bastante eficaz tanto os conteúdos como a interface gráfica de portais. Um dos aspectos importantes do Liferay é a estabilidade da plataforma e a segurança para transmitir e armazenar informação, empresas como [Azul](https://www.liferay.com/pt/products/liferay-portal/stories/azul-linhas-aereas?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), Avianca, Smiles, Cisco, Mapfre estão usando a solução de Portal Liferay.
 
 ## **A diferença entre os dois modelos**
 

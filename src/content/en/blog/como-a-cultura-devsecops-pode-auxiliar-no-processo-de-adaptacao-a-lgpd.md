@@ -63,7 +63,7 @@ When we address data security, specifically using containers, they contribute to
 
 Finally, we can affirm that the concept of DevSecOps is yet another important ally in building a security strategy across the entire organization, ensuring that the software produced is developed securely from its conception, which proves extremely necessary when we talk about working in accordance with the LGPD (Brazilian General Data Protection Law). 
 
-Did you enjoy our content? Want to learn more about [DevSecOps](/en/devsecops-e-seus-principais-indicadores-de-desempenho/) culture and how it can help your company deliver IT solutions with the agility needed to meet increasingly urgent demands, without compromising the security required by the LGPD (Brazilian General Data Protection Law) and other data security and protection laws around the world? [Talk to one of our specialists! We'll be happy to help you.](/en/sobre/)
+Did you enjoy our content? Want to learn more about [DevSecOps](/en/devsecops-e-seus-principais-indicadores-de-desempenho/) culture and how it can help your company deliver IT solutions with the agility needed to meet increasingly urgent demands, without compromising the security required by the LGPD (Brazilian General Data Protection Law) and other data security and protection laws around the world? [Talk to one of our specialists! We'll be happy to help you.](/en/contato/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

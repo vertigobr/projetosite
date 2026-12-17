@@ -62,4 +62,4 @@ Today, this company has evolved from a simple consulting firm into a software en
 *A cloud-native* transformation , when implemented thoughtfully and gradually, has reduced risk. Success also depends on the involvement of everyone in the organization and its partners.
 
 No matter what your business is, the way forward means embracing this idea – and learning from past mistakes. 
-[Talk to one of our experts](/en/sobre/) to learn about the digital transformation acceleration solutions that Vertigo can offer.
+[Talk to one of our experts](/en/contato/) to learn about the digital transformation acceleration solutions that Vertigo can offer.

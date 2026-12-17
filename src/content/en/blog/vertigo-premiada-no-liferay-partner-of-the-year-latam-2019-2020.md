@@ -45,7 +45,7 @@ Count on our expertise to co-create digital products and platforms with a person
 ## Digital Experience Platform / DXP: 
 
 Provide an incredible and personalized digital experience for multichannel strategies, enabling a unified view of the customer, whether web or mobile, new revenue streams, and new ways to connect and partner.
-Let us help you create an amazing digital experience for your customers and partners! Get started now! [Transformation](/en/sobre/).
+Let us help you create an amazing digital experience for your customers and partners! Get started now! [Transformation](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

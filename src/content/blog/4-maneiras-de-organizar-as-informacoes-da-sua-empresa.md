@@ -13,7 +13,6 @@ featuredImage: "2015/08/4ferramentas1.png"
 seo:
   title: "4 Maneiras de organizar as informações da sua empresa"
   description: "Conheça 4 maneiras de organizar as informações da sua empresa. Isso vai desde de uma planilha até a criação de Intranet. Clique no link e saiba mais."
-  canonical: "http://blog.vertigo.com.br/4-maneiras-de-organizar-as-informacoes-da-sua-empresa"
   ogImage: "2015/08/4ferramentas1.png"
   robots: "index, follow"
 ---

@@ -20,7 +20,7 @@ seo:
 
 ## **API**
 
-Behind some of the programs and systems we use, there's a set of routines and standards that allow them to connect to other systems without direct user intervention; this happens via [APIs](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) . These are developed by companies that want their software to be associated with other types of services. And this is the way many organizations are generating revenue and expanding their market power. Several companies are doing this: [UOL](http://mais.uol.com.br/static/dev.vm) , [Google](https://developers.google.com/apis-explorer/#p/) , [Philips](http://www.developers.meethue.com/philips-hue-api) , [Samsung](http://developer.samsung.com/web-api) , [BMW](http://data.hackthedrive.com/) , [Mailchimp](https://apidocs.mailchimp.com/) , and others of different sizes and sectors.
+Behind some of the programs and systems we use, there's a set of routines and standards that allow them to connect to other systems without direct user intervention; this happens via [APIs](/en/o-que-e-api-entenda-de-uma-maneira-simples/) . These are developed by companies that want their software to be associated with other types of services. And this is the way many organizations are generating revenue and expanding their market power. Several companies are doing this: [UOL](http://mais.uol.com.br/static/dev.vm) , [Google](https://developers.google.com/apis-explorer/#p/) , [Philips](http://www.developers.meethue.com/philips-hue-api) , [Samsung](http://developer.samsung.com/web-api) , [BMW](http://data.hackthedrive.com/) , [Mailchimp](https://apidocs.mailchimp.com/) , and others of different sizes and sectors.
 
 ## **Relationship between API and increased revenue**
 
@@ -32,7 +32,7 @@ We can also give a practical and real-world example of how much profit an API ca
 
 ### Direct Revenue
 
-This format is one of the best known and most widely used for charging for API access. It's commonly used by companies that offer their services via [SaaS (Software as a Service)](https://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/) . You create a clear limit stating that a certain number of API calls will cost a specific amount. It's a direct relationship between volume and the amount to be paid, and this amount can be fixed or variable. To encourage API usage, some companies offer a lower price or even free access for a period of time, allowing developers to verify their need for those APIs.
+This format is one of the best known and most widely used for charging for API access. It's commonly used by companies that offer their services via [SaaS (Software as a Service)](/en/o-que-voce-precisa-saber-sobre-saas/) . You create a clear limit stating that a certain number of API calls will cost a specific amount. It's a direct relationship between volume and the amount to be paid, and this amount can be fixed or variable. To encourage API usage, some companies offer a lower price or even free access for a period of time, allowing developers to verify their need for those APIs.
 
 [Click here to learn about](https://www.paypal-brasil.com.br/desenvolvedores/tutorial/integracao-com-a-api-de-pagamentos-recorrentes-paypal/) [PayPal's API](https://www.paypal-brasil.com.br/desenvolvedores/tutorial/integracao-com-a-api-de-pagamentos-recorrentes-paypal/) billing methods .
 
@@ -80,4 +80,4 @@ Keep two things clear when adopting an API monetization strategy:
 
 Like any IT initiative, ensure your monetization strategy is directly aligned with your business objectives. If it's not aligned with your objectives, don't waste your time; focus on other actions.
 
-Now, if your company is looking for information on how to create an API strategy, [contact us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=FaturamentoAdocaoAPI) ; we can certainly help you with this process. How about continuing to study the subject now? Discover below [how to increase your sales using APIs](https://blog.vertigo.com.br/aumente-suas-vendas-usando-api/) ! And if you have any questions, feel free to leave us a message here on the blog!
+Now, if your company is looking for information on how to create an API strategy, [contact us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=FaturamentoAdocaoAPI) ; we can certainly help you with this process. How about continuing to study the subject now? Discover below [how to increase your sales using APIs](/en/aumente-suas-vendas-usando-api/) ! And if you have any questions, feel free to leave us a message here on the blog!

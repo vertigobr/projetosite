@@ -24,7 +24,7 @@ Implementing automation through chatbot APIs is one of the main customer service
 
 Promoting Digital Transformation through bots has become a viable alternative in various sectors, including utilities, finance, and the public sector, among others.
 
-The challenge of providing quality services and ensuring higher lead conversion becomes much more feasible when chatbot integrations are implemented through [experienced market partners](/en/sobre/).
+The challenge of providing quality services and ensuring higher lead conversion becomes much more feasible when chatbot integrations are implemented through [experienced market partners](/en/contato/).
 
 We prepared this article to show you how chatbots optimize customer service and processes in various sectors through an efficient automation strategy.
 

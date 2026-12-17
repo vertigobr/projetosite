@@ -52,4 +52,4 @@ Vertigo Tecnologia has been operating in the technology market for over 20 years
 
 In 2023, we established a new partnership with Neo4j, a well-established company known worldwide for its expertise in graph databases, generating significant analytical capabilities and improved management of stored data.
 
-Therefore, if you are considering using databases in the financial sector, Vertigo Tecnologia is the ideal partner to help you. Integrate your database securely and efficiently. Talk to our [sales team](/en/sobre/) ; we are ready to answer your questions.
+Therefore, if you are considering using databases in the financial sector, Vertigo Tecnologia is the ideal partner to help you. Integrate your database securely and efficiently. Talk to our [sales team](/en/contato/) ; we are ready to answer your questions.

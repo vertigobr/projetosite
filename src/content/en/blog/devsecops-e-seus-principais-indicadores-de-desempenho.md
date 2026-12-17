@@ -69,6 +69,6 @@ CIOs, software architects, and DevOps specialists who want to pursue a container
 Many companies find it difficult to begin implementing **DevSecOps** , whether due to cultural issues, lack of manpower, resources, or tools.
 
 Regardless of the reason, a good option is to seek qualified partners to support the implementation project.
-Vertigo has a team of specialized consultants who deliver a perfect solution for companies and businesses seeking the advantages of culture. **DevSecOps** in your projects. [Speak to one of our specialists!](/en/sobre/)
+Vertigo has a team of specialized consultants who deliver a perfect solution for companies and businesses seeking the advantages of culture. **DevSecOps** in your projects. [Speak to one of our specialists!](/en/contato/)
 
 ### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.

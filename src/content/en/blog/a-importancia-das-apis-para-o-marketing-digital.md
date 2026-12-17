@@ -20,7 +20,7 @@ seo:
 
 API in Digital Marketing
 
-Anyone familiar with the world of software development and new technological solutions probably knows [what an API is](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) . This type of code allows different systems to exchange information, enabling one to use the other as a basis for its operation. With this simple possibility, an **API** opens up new business opportunities. You don't need to be a developer to take advantage of this market: **digital marketing** specialists already know that it's possible to leverage this solution in **advertising.**
+Anyone familiar with the world of software development and new technological solutions probably knows [what an API is](/en/o-que-e-api-entenda-de-uma-maneira-simples/) . This type of code allows different systems to exchange information, enabling one to use the other as a basis for its operation. With this simple possibility, an **API** opens up new business opportunities. You don't need to be a developer to take advantage of this market: **digital marketing** specialists already know that it's possible to leverage this solution in **advertising.**
 
 With the shift in advertising focus and the increasingly common use of **ads** within social networks and apps, knowing how to use an API to benefit your business and get ahead is essential. In this post, we'll show how this technology and advertising are related and why this is important. Keep reading!
 

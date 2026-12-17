@@ -44,6 +44,6 @@ The success of many business models depends on the number of people who view and
 
 ## Conclusion
 
-The ways in which an API can increase a company's revenue are numerous. A company with a good platform can expand its business, increase its revenue, and have more engaged customers. ( [click here to see examples of companies that use APIs](https://blog.vertigo.com.br/entenda-o-que-e-uma-api/) )
+The ways in which an API can increase a company's revenue are numerous. A company with a good platform can expand its business, increase its revenue, and have more engaged customers. ( [click here to see examples of companies that use APIs](/en/entenda-o-que-e-uma-api/) )
 
 If you intend to create your own API, it's a good idea to have the help of a specialist. They can guide you in choosing the best revenue management and collection models. There are several open-source tools ( [Mulesoft](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AumenteVendaAPI) , [WSO2](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AumenteVendaAPI) , Red Hat) and proprietary tools ( [Oracle](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AumenteVendaAPI) , IBM, SAP, Tibco, and others) that can assist in this task. Do you have any questions? Talk to us, write here what you thought about the article!

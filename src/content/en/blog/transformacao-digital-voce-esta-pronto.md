@@ -100,6 +100,6 @@ According to [Stephen Powers](https://go.forrester.com/blogs/solve-the-digital-t
 
 Here at Vertigo Tecnologia, we are always attentive to this subject. We are living through an intense moment of technological transition and evolution, and we are amazed by it. On our blog, we are constantly talking about innovative and disruptive technologies with the potential to boost the results of companies in a wide variety of niches.
 
-Interested? [Subscribe to our newsletter](/en/sobre/) and stay up-to-date with our content!
+Interested? [Subscribe to our newsletter](/en/contato/) and stay up-to-date with our content!
 
 Until later!

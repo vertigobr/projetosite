@@ -84,6 +84,5 @@ Além disso, com **DevOps** é necessário que as empresas invistam em conhecime
 
 Fique por dentro dos artigos do nosso blog e assine nossa newsletter. Para isso, basta você rolar essa página até embaixo. Fique a vontade também para comentar abaixo e em nossas redes sociais. Temos um material para você! **Clicando na imagem abaixo você confere as potencialidades do Docker EE e ainda vê um super case da seguradora MetLife.** Boa proveito!
 
-[](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee)
 
 Até mais!

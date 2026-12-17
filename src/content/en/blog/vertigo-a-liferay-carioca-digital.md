@@ -36,4 +36,4 @@ You can see these and other details of this excellent work in the video below. I
 
 We are [a Liferay Platinum Service Partner](/en/vertigo-liferay-platinum/) and we are very proud of this project that helps so many people every day. You too can write a story with us!
 
-**Does your company need digital experience platform** solutions to get closer to your customers? [Contact us](/en/sobre/) ! Our team of experts will certainly provide you with a solution!
+**Does your company need digital experience platform** solutions to get closer to your customers? [Contact us](/en/contato/) ! Our team of experts will certainly provide you with a solution!

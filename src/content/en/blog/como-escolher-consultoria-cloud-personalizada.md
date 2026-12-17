@@ -72,7 +72,6 @@ Companies with proven experience tend to have greater technical maturity and the
 
 A good consulting firm doesn't just deliver what's requested, but proposes solutions with a future-oriented vision. Evaluate whether the partner understands your business model, maps risks, and delivers a project that goes beyond technical migration.
 
-[](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## **Vertigo and Privacy Dynamics Case Study: Excellence in Cloud Infrastructure Automation**
 
@@ -126,4 +125,4 @@ The decision to hire a cloud consulting firm should not be based solely on price
 
 Consulting firms like Vertigo Tecnologia, with expertise in cloud-native solutions, DevOps, Kubernetes, and automation, demonstrate how it's possible to transform a technical challenge into a competitive advantage. Cases like that of Privacy Dynamics prove that the right choice promotes innovation with security, speed, and control.
 
-If your company is evaluating cloud adoption or wants to accelerate its modernization journey, rely on those with real experience, strategic vision, and technical expertise. [**Talk to our team**](/en/sobre/) and get better results for your business.
+If your company is evaluating cloud adoption or wants to accelerate its modernization journey, rely on those with real experience, strategic vision, and technical expertise. [**Talk to our team**](/en/contato/) and get better results for your business.

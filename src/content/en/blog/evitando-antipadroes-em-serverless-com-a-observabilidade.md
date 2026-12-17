@@ -50,7 +50,7 @@ Generally, the entire architecture should be mapped. Being aware of how the clou
 ## Granular functions
 
 By dividing large, compact businesses into smaller, independent functions, there is a possibility of reaching a level of granularity that may eventually prove detrimental.
-The need to communicate events between individual functions leads to thinking about [APIs](/en/melhores-praticas-para-uso-de-api-restful/)In other words, an increase in engineering efforts, security risks, and latency. 
+The need to communicate events between individual functions leads to thinking about [APIs](/en/as-melhores-praticas-de-seguranca-para-o-uso-de-api/)In other words, an increase in engineering efforts, security risks, and latency. 
 In these times when concerns multiply as the number of tasks increases, we utilize our solution of **Systems Integration & API Management** in our clients' projects. 
 The concept is simple: integrate your company's processes, organize your data, and make it available for other people or companies to use. In other words, create a new business within your business.
 As one of Kong's main partners in Brazil, we are prepared to connect your ecosystem of clients and partners, allowing your IT department to exchange information with your audience in a much easier, faster, and more secure way. Furthermore, see the other benefits of starting the integration of your systems and your API strategy:
@@ -70,7 +70,7 @@ Furthermore, as mentioned, the shift from a monolith to microservices and eventu
 
 The truth is that serverless is growing, but not without its own pitfalls. There are several best practices for avoiding anti-patterns. However, the ultimate solution is to combine them with observability. Those who adopt this approach need to be aware not only of the possible anti-patterns, but also of what to monitor.
 Observability is still a developing area. A specialized monitoring tool is needed to achieve true observability according to the three pillars of "metrics," "traces," and "logs." To learn more about how this methodology influences Modern IT and the Digital Transformation process, we suggest you read our Whitepaper “[Resilience and Observability](https://materiais.vertigo.com.br/resiliencia-observabilidade?_fs=cb445e0d-89fc-4623-8fbe-72abea1c06ea)".
-Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts](/en/sobre/)We'll be happy to help you.
+Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts](/en/contato/)We'll be happy to help you.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

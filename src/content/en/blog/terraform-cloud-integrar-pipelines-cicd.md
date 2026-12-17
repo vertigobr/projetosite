@@ -65,4 +65,4 @@ In cases like this, companies such as Vertigo Tecnologia are ideal partners to h
 
 With HashiCorp's solutions specialists, [Vertigo has already worked with Terraform](https://materiais.vertigo.com.br/case-privacy-dynamics) and other cloud computing solutions in various public and private sector companies, delivering modern solutions that provide better results through an agile culture that is always aligned with cutting-edge technology.
 
-Speak with our [sales team](/en/sobre/) ; we're ready to help your company achieve a satisfactory level of cloud-native maturity and answer all your questions.
+Speak with our [sales team](/en/contato/) ; we're ready to help your company achieve a satisfactory level of cloud-native maturity and answer all your questions.

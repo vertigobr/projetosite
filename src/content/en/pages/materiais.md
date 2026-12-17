@@ -37,7 +37,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
-[](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 Chatbot Automates 5 Monthly Customer Service Interactions: Vertigo and Blip Partnership
 
@@ -45,7 +44,6 @@ Blip's chatbot automates 5 monthly customer service interactions at the Franca C
 
 ](https://materiais.vertigo.com.br/case-chatbot-prefeitura-de-franca-estado-de-sao-paulo)
 
-[](https://materiais.vertigo.com.br/case-chatbot-prefeitura-de-franca-estado-de-sao-paulo)
 
 Digital Transformation in a Multinational Life Insurance Company
 
@@ -57,7 +55,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-multinacional-seguros)
 
-[](https://materiais.vertigo.com.br/case-multinacional-seguros)
 
 Digital Transformation in a Multinational Tobacco Company
 
@@ -65,7 +62,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-multinacional-tabagista)
 
-[](https://materiais.vertigo.com.br/case-multinacional-tabagista)
 
 DevOps culture in a national financial institution.
 
@@ -77,7 +73,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
-[](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 Digital Transformation in a multinational healthcare and personal hygiene company.
 
@@ -85,7 +80,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
-[](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
 1
 

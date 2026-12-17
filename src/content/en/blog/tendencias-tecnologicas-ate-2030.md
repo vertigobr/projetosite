@@ -105,4 +105,4 @@ Digital transformation will continue to evolve rapidly, driven by Artificial Int
 
 Vertigo Tecnologia is a leader in digital innovation, offering Cloud Native solutions, API integration, and Artificial Intelligence for companies seeking to scale their operations and modernize their infrastructure.
 
-Get in [**touch to discover**](/en/sobre/) how we can help prepare your company for the future of technology.
+Get in [**touch to discover**](/en/contato/) how we can help prepare your company for the future of technology.

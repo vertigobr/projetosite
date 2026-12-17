@@ -112,7 +112,7 @@ By incorporating Git as part of your cluster management strategy, you automatica
 
 Making your deployment smaller, more frequent, and faster reduces risk while simultaneously allowing development teams to deliver more efficiently.
 Automation also makes it more secure, allowing you to perform audits so you know who made which change and when.
-We can help you perform deployments more securely and with less overhead using GitOps! [Contact Us](/en/sobre/) to get a demonstration.
+We can help you perform deployments more securely and with less overhead using GitOps! [Contact Us](/en/contato/) to get a demonstration.
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 

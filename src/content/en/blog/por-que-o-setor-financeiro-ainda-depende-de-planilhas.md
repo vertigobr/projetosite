@@ -57,4 +57,4 @@ Vertigo has been operating in the Brazilian financial sector for over 25 years, 
 
 With solutions in API & Integration, financial process automation, API Management, and Platform Engineering, Vertigo connects the current reality of each institution to the operational model it needs. The starting point is always the same: to understand precisely where the real bottlenecks are before proposing any solution.
 
-Speak with a **[Vertigo specialist](/en/sobre/)** and discover where to begin the financial modernization of your institution.
+Speak with a **[Vertigo specialist](/en/contato/)** and discover where to begin the financial modernization of your institution.

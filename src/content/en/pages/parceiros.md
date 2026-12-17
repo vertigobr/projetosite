@@ -63,7 +63,7 @@ With Neo4j, Vertigo guides the modeling of relationships and the generation of c
 
 With VeeCode, Vertigo helps orchestrate and govern cloud environments with a low-code platform to modernize IT.
 
-[Talk to a Consultant](/en/sobre/)
+[Talk to a Consultant](/en/contato/)
 
 # Clients
 
@@ -189,4 +189,4 @@ Join the organizations that are accelerating their business with Vertigo.
 
 ## Ready to fly your business with Vertigo?
 
-[Talk to a Consultant](/en/sobre/)
+[Talk to a Consultant](/en/contato/)

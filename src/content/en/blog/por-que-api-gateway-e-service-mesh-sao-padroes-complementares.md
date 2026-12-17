@@ -117,7 +117,7 @@ They simplify the architecture, reducing unnecessary concerns for developers and
 Built on an open-source foundation, Kong Enterprise is a complete and extensible API management platform that manages the entire service lifecycle, allowing clients such as GLOBO, Natura, iFood, and others to protect, connect, monetize, and orchestrate their APIs.
 
 Since we are official partners of Kong Inc. in Brazil, our clients have access to a platform. *world-class* for managing and delivering APIs and Service Mesh. Combined with Vertigo's products and services, we are prepared to deliver even more value and agility to the market.
-To implement and manage the best integration standard for your application, [contact our experts](/en/sobre/).
+To implement and manage the best integration standard for your application, [contact our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

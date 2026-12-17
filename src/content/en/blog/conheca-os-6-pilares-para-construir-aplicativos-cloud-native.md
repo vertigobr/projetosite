@@ -101,7 +101,7 @@ It's necessary to decouple the data for the same reasons we know it's better to 
 
 Cloud Native transformation requires investment in a new way of thinking about technology with new development paradigms. However, many conventional concepts remain necessary, such as good design and automated testing.
 
-One important lesson is that **microservices should be prioritized** , even if they initially result in more extensive application development. The long-term efficiency gains make this the smartest investment your team can make, even if it means a temporary increase in budget. To better understand how to begin Cloud Native Transformation in your business, [talk to our experts.](/en/sobre/)
+One important lesson is that **microservices should be prioritized** , even if they initially result in more extensive application development. The long-term efficiency gains make this the smartest investment your team can make, even if it means a temporary increase in budget. To better understand how to begin Cloud Native Transformation in your business, [talk to our experts.](/en/contato/)
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

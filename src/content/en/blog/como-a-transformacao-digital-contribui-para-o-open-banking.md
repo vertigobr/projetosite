@@ -65,7 +65,7 @@ Furthermore, banks and financial institutions have already realized that the evo
 
 It's time for organizations to adopt a mature and secure software development process that goes beyond simply checking and fixing security flaws. And for that, nothing is more effective than using a [DevSecOps](/en/devsecops/) culture focused on intelligent authentication technology to help protect and simplify the potential risks associated with application platforms, both consumer-facing and internal company security platforms. In this way, your company will be able to deliver IT solutions with the agility needed to meet increasingly urgent demands.
 
-When it comes to security, various tools are in demand in the market, as it's necessary to protect, store, and rigorously control access to tokens, passwords, certificates, API keys, other secrets, and confidential data in dynamic cloud environments. To learn more about these tools, [talk to our experts.](/en/sobre/)
+When it comes to security, various tools are in demand in the market, as it's necessary to protect, store, and rigorously control access to tokens, passwords, certificates, API keys, other secrets, and confidential data in dynamic cloud environments. To learn more about these tools, [talk to our experts.](/en/contato/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

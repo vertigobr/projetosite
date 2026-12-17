@@ -94,7 +94,7 @@ Therefore, it is essential that financial companies seek to evolve their technol
 - To propel the entire company towards digital growth.
 
 Ultimately, a true Digital Transformation requires the adoption of new technologies and new working methods, as well as a commitment to experimentation and innovation. 
-When it comes to financial services, there are several tools that transform corporate IT into an accelerator of change. And to learn more about these solutions, [talk to our experts](/en/sobre/).
+When it comes to financial services, there are several tools that transform corporate IT into an accelerator of change. And to learn more about these solutions, [talk to our experts](/en/contato/).
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

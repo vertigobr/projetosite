@@ -58,7 +58,6 @@ The website is a leading reference in the technology world and is listed as one 
 
 The site's highlight is the possibility for mathematicians to make their algorithms available for the development of intelligent tools. Solutions for integrating applications using machine learning in the areas of audio, video, and mathematics are leveraged in other projects. This makes the site an excellent repository of APIs.
 
-[](https://algorithmia.com/algorithms)
 
 ## **5:** [**Product Hunt**](https://www.producthunt.com/#!/s/posts/api)
 
@@ -82,7 +81,6 @@ Browse IBM's API directories and discover solutions that meet your needs in a va
 
 The site is organized into lists and highlights the most popular APIs; in addition, it has a space for discussion between developers and GitHub projects.
 
-[](https://apiharmony-open.mybluemix.net/public)
 
 **8:** [**Azure Marketplace**](https://docs.microsoft.com/pt-br/azure/?product=featured) **by Microsoft**
 

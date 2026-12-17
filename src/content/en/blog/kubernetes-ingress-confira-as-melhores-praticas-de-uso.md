@@ -112,7 +112,6 @@ It is easy to use and integrate with any Kubernetes environment, and is also sup
 
 In general, each [Ingress controller](https://www.reddit.com/r/kubernetes/comments/x57uvn/what_are_the_most_popular_ingress_controllers/) has its own advantages and disadvantages, and the choice of Ingress controller depends on the specific needs of the Kubernetes environment and the resources required for deployment.
 
-[](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## How can you use Ingress in your company?
 

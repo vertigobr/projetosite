@@ -75,8 +75,8 @@ To achieve a high initial adoption rate for your API, it's essential to make it 
 
 By following these steps and offering consistent, high-quality support, your API will become the most widely adopted and loved. Developers will be able to easily create new solutions, and your platform will be used more and more.
 
-Are you planning to develop APIs within your company? [Contact us](/en/sobre/) , we can help you with this process!
+Are you planning to develop APIs within your company? [Contact us](/en/contato/) , we can help you with this process!
 
 Did you find this text interesting? Then click the blue button below and receive our content directly in your email, no spam, of course!
 
-[![NEWSLETTER HIPERLINK](../../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/en/sobre/)
+[![NEWSLETTER HIPERLINK](../../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/en/contato/)

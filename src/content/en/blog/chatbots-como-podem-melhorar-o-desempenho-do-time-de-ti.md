@@ -68,4 +68,4 @@ Here are some of the most common challenges in implementing chatbots:
 
 Companies embracing digital transformation know that integrating [chatbot](/en/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/) APIs represents a significant milestone in the pursuit of operational efficiency and service excellence. Despite initial challenges, the efficient implementation of chatbots promises to fundamentally reshape companies' business models. Vertigo has been implementing intelligent solutions for over 20 years in partnership with companies in the public and private sectors. During this time, it has established successful partnerships, one of which is with [Blip](/en/parceiros/) , specialists in chatbot services.
 
-Speak to our [sales team;](/en/sobre/) we're ready to help your company excel in using chatbot integrations.
+Speak to our [sales team;](/en/contato/) we're ready to help your company excel in using chatbot integrations.

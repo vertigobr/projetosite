@@ -133,7 +133,7 @@ Weaveworks has a container-focused vision, which is why it is constantly evolvin
 ## How can I learn more about the benefits and features of WKP?
 
 We at Vertigo Tecnologia, the official Weaveworks professional services partner in Brazil, can create a cloud-native reference architecture tailored to your business needs. 
-Do you have questions about what you need to manage your Kubernetes in an optimized and flexible way? [Contact Us](/en/sobre/) to get a demo of the Weave Kubernetes Platform.
+Do you have questions about what you need to manage your Kubernetes in an optimized and flexible way? [Contact Us](/en/contato/) to get a demo of the Weave Kubernetes Platform.
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 

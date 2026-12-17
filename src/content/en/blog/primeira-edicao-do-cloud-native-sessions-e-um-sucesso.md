@@ -45,7 +45,7 @@ In this way, he highlighted that companies that choose to migrate their infrastr
 
 ### Each company has its own level of cloud-native maturity and specific needs.
 
-Throughout the presentation, Richard highlighted that each company has its own unique characteristics when it comes to using a cloud-based operating model. It's important to conduct a [technical analysis](/en/sobre/) to understand the company's level of cloud-native maturity, as well as to develop a strategy for initiating cloud solution implementations.
+Throughout the presentation, Richard highlighted that each company has its own unique characteristics when it comes to using a cloud-based operating model. It's important to conduct a [technical analysis](/en/contato/) to understand the company's level of cloud-native maturity, as well as to develop a strategy for initiating cloud solution implementations.
 
 ## Challenges: main customer objections to adopting cloud solutions
 
@@ -67,7 +67,6 @@ At the end of the event, Vertigo held a raffle for a Fast Consulting session for
 
 The second Cloud Native Sessions meeting will be on May 04th at 15 PM and will feature our [partner Kong](/en/parceiros/) . If you want to know the latest trends in API management and integration, this edition is for you!
 
-[](https://bit.ly/3LZKoYL)
 
 Min Kyung Chung, Senior Customer Experience Manager at Kong, will be our guest speaker and will give a presentation on "Best Practices for Connectivity in API Management," a very relevant topic for the market.
 

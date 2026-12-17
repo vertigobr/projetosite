@@ -24,9 +24,9 @@ So, we've listed the main IT challenges for you to keep an eye on.
 
 ## **To develop products that integrate wearables into the daily lives of their users.**
 
-Just as mobile technology has become universal and is still becoming so for many companies, the trend is for wearable gadgets and other devices to become part of our daily lives. Regardless of whether you operate in B2B or B2C, the IT department that can develop solutions that integrate these devices and simplify the lives of its users will come out ahead. There are system integration solutions for this, businesses emerging to serve mobile device users, processes being integrated for these devices, and even the creation of [new business models.](https://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/)
+Just as mobile technology has become universal and is still becoming so for many companies, the trend is for wearable gadgets and other devices to become part of our daily lives. Regardless of whether you operate in B2B or B2C, the IT department that can develop solutions that integrate these devices and simplify the lives of its users will come out ahead. There are system integration solutions for this, businesses emerging to serve mobile device users, processes being integrated for these devices, and even the creation of [new business models.](/en/estrategia-de-monetizacao-das-apis/)
 
-There is enormous potential in the application monitoring market and another in the [API market](https://blog.vertigo.com.br/entenda-o-que-e-uma-api/) . Getting ahead here will make a big difference in your company's processes and revenue. Data shows that over [70% of Brazilian companies](http://computerworld.com.br/mais-de-70-das-empresas-brasileiras-usam-apis-em-suas-estrategias-de-apps/) already work with APIs.
+There is enormous potential in the application monitoring market and another in the [API market](/en/entenda-o-que-e-uma-api/) . Getting ahead here will make a big difference in your company's processes and revenue. Data shows that over [70% of Brazilian companies](http://computerworld.com.br/mais-de-70-das-empresas-brasileiras-usam-apis-em-suas-estrategias-de-apps/) already work with APIs.
 
 *Subscribe to our blog to be notified when we publish content like this!*
 
@@ -40,7 +40,7 @@ In 2018, monitoring is gaining momentum, and highlighting the benefits of monito
 
 ## **Convincing customers to increasingly adopt cloud computing.**
 
-[The cloud will not be forgotten in 2018](https://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/) , quite the contrary! Managers must strive to convince their clients of these benefits before it's too late and too much time or money has already been lost by not using this solution. Projects that utilize the benefits of cloud computing have shorter development cycles, can have lower costs, and offer the scalability to grow with your business, adapting quickly to the new needs of your processes.
+[The cloud will not be forgotten in 2018](/en/solucoes-em-nuvem-4-razoes-para-adotar/) , quite the contrary! Managers must strive to convince their clients of these benefits before it's too late and too much time or money has already been lost by not using this solution. Projects that utilize the benefits of cloud computing have shorter development cycles, can have lower costs, and offer the scalability to grow with your business, adapting quickly to the new needs of your processes.
 
 Being someone who understands the importance of and champions this tool makes all the difference when it comes to convincing your clients of the benefits of the cloud and moving digital businesses into the future.
 
@@ -62,4 +62,4 @@ Thinking of ways to reduce the distance between your company and its customers i
 
 Now more than ever, it is important that CIOs not only create innovation but also disseminate its possibilities, acquiring a broad vision of their industry and becoming accelerators of growth and productivity in their respective areas. One of the main IT challenges for 2016 is to reinvent itself.
 
-Keep up with everything happening in the IT world. Subscribe [to our newsletter](https://blog.vertigo.com.br/) and don't miss any updates!
+Keep up with everything happening in the IT world. Subscribe [to our newsletter](/en/) and don't miss any updates!

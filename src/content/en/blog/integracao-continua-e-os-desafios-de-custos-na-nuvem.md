@@ -60,7 +60,7 @@ Furthermore, monitoring the invoice is also interesting because it highlights ar
 Put these strategies into practice and you'll see that they can bring many benefits. 
 With them, it's easy to adjust performance in relation to price, teams can create forecasts of how much the test will cost over time, and the people paying the bill will know where all the money is really going.  
 Keeping costs under control and the finance department satisfied is also a sign of success in continuous cloud integration.
-Did you enjoy this content? Would you like to understand more about DevOps, continuous integration, cloud storage, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/sobre/).
+Did you enjoy this content? Would you like to understand more about DevOps, continuous integration, cloud storage, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

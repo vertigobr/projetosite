@@ -13,12 +13,11 @@ featuredImage: "2015/09/apis-publicas-privadas.png"
 seo:
   title: "API pública, privada e entre parceiros: qual a diferença?"
   description: "Compreender os diferentes benefícios e limitações que cada modelo de API oferece é primordial para o sucesso. Conheça essas diferenças, clique aqui!"
-  canonical: "http://blog.vertigo.com.br/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca"
   ogImage: "2015/09/apis-publicas-privadas.png"
   robots: "index, follow"
 ---
 
-Sistemas operacionais, navegadores, aplicativos para celular e sites. Todos esses programas trabalham de alguma forma com [APIs](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/), fazendo com que seja possível desenvolver ferramentas em cima de plataformas já existentes, sem que seja necessário construir funcionalidades secundárias do zero. É graças a elas que podemos ver localizações de negócios em mapas do Google, fazer login em diferentes sites utilizando a uma conta do Facebook, ou até mesmo pesquisar um CEP no site dos correios.
+Sistemas operacionais, navegadores, aplicativos para celular e sites. Todos esses programas trabalham de alguma forma com [APIs](/o-que-e-api-entenda-de-uma-maneira-simples/), fazendo com que seja possível desenvolver ferramentas em cima de plataformas já existentes, sem que seja necessário construir funcionalidades secundárias do zero. É graças a elas que podemos ver localizações de negócios em mapas do Google, fazer login em diferentes sites utilizando a uma conta do Facebook, ou até mesmo pesquisar um CEP no site dos correios.
 
 O mundo dos negócios começou a prestar mais atenção a essa ideia, e para conseguir desenvolver soluções com qualidade é necessário entender também que existem diferentes tipos dentro desse universo das APIs. Os mais comuns são: API pública, API privada, e API entre parceiros.
 
@@ -71,6 +70,6 @@ Alguns benefícios de uma API privada que podemos destacar são:
 
 ### Cada modelo tem suas vantagens
 
-Todos esse formatos de APIs têm suas vantagens estratégicas e práticas ao serem aplicadas. É importante analisar quais são as principais necessidades do seu negócio para conseguir escolher o modelo – ou os modelos – que oferecem as melhores soluções. Aproveite para continuar lendo sobre o assunto e veja [API interna ou privada, conheça 5 benefícios!](http://blog.vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/) Se você está desenhando um modelo negócio baseado em API ou se está precisando de ajuda para escolher com qual modelo começar, [converse conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro), pode te ajudar a desenvolver a melhor estratégia! 
+Todos esse formatos de APIs têm suas vantagens estratégicas e práticas ao serem aplicadas. É importante analisar quais são as principais necessidades do seu negócio para conseguir escolher o modelo – ou os modelos – que oferecem as melhores soluções. Aproveite para continuar lendo sobre o assunto e veja [API interna ou privada, conheça 5 benefícios!](/api-interna-e-privada-conheca-5-beneficios/) Se você está desenhando um modelo negócio baseado em API ou se está precisando de ajuda para escolher com qual modelo começar, [converse conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro), pode te ajudar a desenvolver a melhor estratégia! 
 
 **Gostou do post? Assine nossa neslwtter e** **acompanhe o blog** **por e-mail, sem spam, é claro!**

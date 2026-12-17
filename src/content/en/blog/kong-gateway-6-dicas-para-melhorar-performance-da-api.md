@@ -88,7 +88,7 @@ In this way, Vertigo Tecnologia presents itself as a specialist in API managemen
 
 As partners of Kong Inc., we are ready to offer specialized technical support, personalized consulting, and tailored adjustments to meet the unique requirements of your operation.
 
-Contact our [**sales team**](/en/sobre/) to clarify any doubts and discover how we can enhance your API projects.
+Contact our [**sales team**](/en/contato/) to clarify any doubts and discover how we can enhance your API projects.
 
 ## Frequently Asked Questions about Kong Gateway
 

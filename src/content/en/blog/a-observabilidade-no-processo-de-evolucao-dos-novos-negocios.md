@@ -79,7 +79,7 @@ With the transition to *cloud-native,* it is possible to significantly reduce th
 
 Implementing a culture that prioritizes shared responsibility for deliverables, greater visibility into system behavior, continuous improvement models, and the relentless pursuit of automation is at the heart of [DevSecOps](/en/devsecops/) practices , where testing and software release delivery are only part of the solution. Observability, therefore, becomes a critical component of modern IT.
 
-Did you enjoy our content? Want to learn more about observability and how it can help your business? [Talk to one of our experts](/en/sobre/) ! We'd be happy to assist you.
+Did you enjoy our content? Want to learn more about observability and how it can help your business? [Talk to one of our experts](/en/contato/) ! We'd be happy to assist you.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

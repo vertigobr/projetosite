@@ -81,4 +81,4 @@ More than just technology, Vertigo offers in-depth knowledge of the insurance an
 
 Insurance companies that postpone this transformation not only lose operational efficiency, but also leave room for competitors who already operate with mature digital ecosystems, well-managed channels, and partners enabled at scale. The question is no longer whether your operation needs a white-label platform, but how long it still makes sense to operate without one.
 
-Vertigo has been helping insurance companies modernize their operations, scale channels, and generate tangible results with technology for 26 years. **[Talk to our team](/en/sobre/)** and discover how we can accelerate your digital journey.
+Vertigo has been helping insurance companies modernize their operations, scale channels, and generate tangible results with technology for 26 years. **[Talk to our team](/en/contato/)** and discover how we can accelerate your digital journey.

@@ -120,4 +120,4 @@ Managing APIs effectively is crucial for successful digital transformation. With
 
 The VeeCode Platform not only simplifies the adoption of Kong Gateway, but also provides a complete solution for API management, from creation to security and monitoring. This allows development teams to focus on what really matters: delivering business value.
 
-To learn more about how the VeeCode Platform can help your organization achieve excellence in API management, contact **[us](/en/sobre/)** and discover all the possibilities our platform has to offer.
+To learn more about how the VeeCode Platform can help your organization achieve excellence in API management, contact **[us](/en/contato/)** and discover all the possibilities our platform has to offer.

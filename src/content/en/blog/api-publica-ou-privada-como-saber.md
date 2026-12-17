@@ -32,7 +32,7 @@ First and foremost, it's important to highlight that each model is better suited
 
 A **public API** is an interface designed to be easily accessible to the wider web population and mobile developers. This means it can be used both by developers within the organization that published the API and by any external developer who wants access to the interface.
 
-**Public APIs** improve companies' relationships with developers and create [new business models, increasing sales through APIs](https://blog.vertigo.com.br/aumente-suas-vendas-usando-api/) . This is because this technology generally aims to reach the growing community of free-agent application developers. This allows the organization to encourage the development of innovative applications or even innovative solutions that generate value for the core business, without directly investing in development efforts.
+**Public APIs** improve companies' relationships with developers and create [new business models, increasing sales through APIs](/en/aumente-suas-vendas-usando-api/) . This is because this technology generally aims to reach the growing community of free-agent application developers. This allows the organization to encourage the development of innovative applications or even innovative solutions that generate value for the core business, without directly investing in development efforts.
 
 The success of a **public API** depends on its ability to attract external developers and help them create new functionalities and connections. Therefore, for business managers and interface designers, the fundamental objective should be to increase the quantity and quality of API usage. In this regard, there are some points worth considering, such as:
 

@@ -83,4 +83,4 @@ This allows your company to modernize its infrastructure without complexity and 
 
 Do you want to transform your IT into an engine of innovation?
 
-Speak to the [**Vertigo Tecnologia sales team**](/en/sobre/) now and discover how the VeeCode Platform can scale with your company.
+Speak to the [**Vertigo Tecnologia sales team**](/en/contato/) now and discover how the VeeCode Platform can scale with your company.

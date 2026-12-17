@@ -43,4 +43,4 @@ There was also testing with the Docker Enterprise version, through a link exclus
 
 At the end of the workshop there was a question and answer session regarding Docker systems, where giveaways were distributed to the audience.  
 
-Here at Vertigo Tecnologia, we're passionate about technology and have several experts in the field. Would you like to learn more about Docker applications? [Contact us](/en/sobre/) and speak with one of our specialists!
+Here at Vertigo Tecnologia, we're passionate about technology and have several experts in the field. Would you like to learn more about Docker applications? [Contact us](/en/contato/) and speak with one of our specialists!

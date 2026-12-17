@@ -54,7 +54,6 @@ This integration ensures that insurers can implement an agile and resilient infr
 
 In the insurance sector, where trust and efficiency are paramount, the VeeCode Platform positions itself as the ideal choice for companies seeking to modernize their operations, overcome technological challenges, and consistently deliver value to their clients.
 
-[](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway)
 
 ## Platform Engineering: 5 Reasons Why the Healthcare Insurance Sector Should Benefit
 
@@ -112,4 +111,4 @@ With robust support from tools like Kong Gateway and an APIOps-centric approach,
 
 Ready to take your organization to the next level?
 
-Contact [**Vertigo Tecnologia**](/en/sobre/) and discover how the VeeCode Platform can help your team deliver value quickly and efficiently. Your business transformation starts now – talk to us and explore all the possibilities!
+Contact [**Vertigo Tecnologia**](/en/contato/) and discover how the VeeCode Platform can help your team deliver value quickly and efficiently. Your business transformation starts now – talk to us and explore all the possibilities!

@@ -67,7 +67,6 @@ However, effective DevOps security requires more than just new tools. It relies 
 
 This new approach requires a new mindset, a cultural shift that must be embraced and integrated by all sectors of the company.
 
-[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## **Integration and automation are key to the success of DevSecOps.**
 
@@ -140,7 +139,7 @@ Ideally, the concept of DevSecOps should already be incorporated during the impl
 
 Therefore, regardless of the reason, a good option for companies is to seek [qualified partners](/en/solucoes/) to support the implementation project.
 
-Vertigo has a [team of](/en/sobre/) specialized consultants who deliver a perfect solution for those starting out on the DevOps/DevSecOps path.
+Vertigo has a [team of](/en/contato/) specialized consultants who deliver a perfect solution for those starting out on the DevOps/DevSecOps path.
 
 Through the **DevOps Assessment,** we identified the gap in DevOps adoption considering Culture, Tools, and Processes, indicating a modernization path leveraged by the adoption of containers. All of this is based on *self-funding innovation, meaning* it's focused on achieving measurable ROI at each stage.
 

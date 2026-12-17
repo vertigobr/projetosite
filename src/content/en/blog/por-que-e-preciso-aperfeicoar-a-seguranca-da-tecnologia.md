@@ -107,7 +107,7 @@ A great solution for improving your IT security is... **Vault, a Hashicorp tool 
 - **Secure with any identity:** It allows the use of any trusted identity provider.
 
 By using this solution, Vertigo can support public clouds, private data centers, and a wide variety of endpoint applications.
-Did you like our content? **Want to learn more about how Vault can help improve security in your organization?** [Contact us](/en/sobre/) Talk to one of our specialists! We'll be happy to help you with your challenge.
+Did you like our content? **Want to learn more about how Vault can help improve security in your organization?** [Contact us](/en/contato/) Talk to one of our specialists! We'll be happy to help you with your challenge.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

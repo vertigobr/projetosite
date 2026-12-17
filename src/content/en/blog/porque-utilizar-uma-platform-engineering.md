@@ -36,7 +36,7 @@ Platform Engineering involves several activities, such as defining the platform 
 
 Furthermore, there is ongoing platform management, including monitoring, quality control, troubleshooting, and evolution. This ensures that the platform continues to meet the needs of applications and end users, as well as adapt to changes in the business and technological environment.
 
-In short, this is an essential and [complementary approach to DevOps](/en/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/) for companies that want to create and manage applications efficiently. With a [team specializing in Platform Engineering](/en/sobre/) and a systematic approach, companies can increase the efficiency and quality of software development, as well as reduce associated costs and risks.
+In short, this is an essential and [complementary approach to DevOps](/en/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/) for companies that want to create and manage applications efficiently. With a [team specializing in Platform Engineering](/en/contato/) and a systematic approach, companies can increase the efficiency and quality of software development, as well as reduce associated costs and risks.
 
 ## Benefits of Platform Engineering for your company
 
@@ -90,4 +90,4 @@ Vertigo specializes in establishing a modern approach to the DevOps Culture impl
 
 Through the [VeeCode Platform](/en/veecode-platform/) , we offer a solution that combines the advantages of Kong's Open Source tools, AWS, HashiCorp, and Kubernetes cluster configuration, in addition to a complete DevPortal, among other essential features for the daily operations of large enterprises.
 
-Contact our technical team to learn more about the VeeCode Platform and how [to](/en/sobre/) integrate a Platform Engineering approach into your company, with ongoing support from our experts who are always available to help.
+Contact our technical team to learn more about the VeeCode Platform and how [to](/en/contato/) integrate a Platform Engineering approach into your company, with ongoing support from our experts who are always available to help.

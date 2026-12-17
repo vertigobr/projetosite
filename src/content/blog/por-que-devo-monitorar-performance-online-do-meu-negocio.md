@@ -32,7 +32,7 @@ A seguir, listaremos algumas das principais vantagens em realizar essa gestão:
 
 ### **1. Compreensão profunda do ambiente**
 
-Um dos principais benefícios em acompanhar a performance online do seu negócio é ter a possibilidade de [compreender a fundo os ambientes](http://blog.vertigo.com.br/5-beneficios-da-virtualizacao-para-testar-sua-api/) internos e externos das aplicações. Com essa gestão, você consegue acompanhar a forma como a aplicação está rodando e como ela vem sendo [utilizada pelos usuários](http://blog.vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api/).
+Um dos principais benefícios em acompanhar a performance online do seu negócio é ter a possibilidade de [compreender a fundo os ambientes](/5-beneficios-da-virtualizacao-para-testar-sua-api/) internos e externos das aplicações. Com essa gestão, você consegue acompanhar a forma como a aplicação está rodando e como ela vem sendo [utilizada pelos usuários](http://blog.vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api/).
 Todos esses dados são valiosos para planejar e organizar melhor as demandas do negócio, otimizando processos, funções e horas de trabalho.
 
 ### **2. Otimização de processos e de equipes**
@@ -50,7 +50,7 @@ Esse cenário ocasiona melhores entregas aos clientes, aumentando o nível de sa
 
 Quando não há organização e controle, sempre que um problema  surge num sistema crítico, os ânimos se exaltam e as acusações começam a ser trocadas entre os membros da equipe, o famoso “empurra-empurra”. Normalmente, a primeira ação é montar as “salas de guerra” (war rooms), juntando numa mesma sala os responsáveis por todas as áreas envolvidas  (Banco de Dados, Rede, Aplicação, Storage, Segurança, etc.)
 Além de criar um ambiente hostil de trabalho, essas situações impactam em uma enorme perda de tempo que poderia estar sendo utilizado de forma mais produtiva.
-Quando uma solução de APM é implementada, as falhas são avisadas pelo próprio sistema, concentrando o foco na solução e não nos culpados. Com isso, basta você direcionar uma pessoa da equipe para solucionar o problema, enquanto as demais podem manter o foco em outras atividades ou, até mesmo, em [colaborar com inovações e melhorias](http://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) para a área e para a empresa.
+Quando uma solução de APM é implementada, as falhas são avisadas pelo próprio sistema, concentrando o foco na solução e não nos culpados. Com isso, basta você direcionar uma pessoa da equipe para solucionar o problema, enquanto as demais podem manter o foco em outras atividades ou, até mesmo, em [colaborar com inovações e melhorias](/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) para a área e para a empresa.
 
 ### **Conclusão**
 

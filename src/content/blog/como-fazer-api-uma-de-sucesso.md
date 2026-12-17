@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Construir uma [**API**](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/)**de sucesso** vem sendo o norte dos desenvolvedores mais alinhados com o nosso momento atual. Vivemos numa era em que os dados são um dos ativos mais valiosos que uma empresa pode possuir.
+Construir uma [**API**](/o-que-e-api-entenda-de-uma-maneira-simples/)**de sucesso** vem sendo o norte dos desenvolvedores mais alinhados com o nosso momento atual. Vivemos numa era em que os dados são um dos ativos mais valiosos que uma empresa pode possuir.
 
 Com isto, o foco de muitas empresas tem sido buscar novas formas de facilitar e aperfeiçoar a intercomunicação de dados entre aplicativos internos. Outra medida adotada é a de abrir as suas reservas de dados para entrar na economia de plataformas.
 

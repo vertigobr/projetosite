@@ -46,7 +46,7 @@ A verdade é que o varejo é um dos setores comerciais que mais precisa se adapt
 
 ## Marketplace
 
-Aproveitando que ninguém mais larga do seu smartphone, diversas empresas vêm apostando em iniciativas de e-commerce, especialmente focando em [mobile](http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-estrategia-mobile/) e na abertura de Marketplace como uma fórmula para inovar e garantir mais vendas devido à facilidade e comodidade proporcionada para novos parceiros e para o consumidor final. Mesmo empresas mais tradicionais estão entrando nessa nova lógica de vendas e a APIs é a principal solução para estruturar tais mudanças. Muitas empresas estão adotando a estratégia de [primeiro criar a API e depois se preocupar com o dispositivo](http://blog.vertigo.com.br/primeiro-a-api-e-depois-o-device/).
+Aproveitando que ninguém mais larga do seu smartphone, diversas empresas vêm apostando em iniciativas de e-commerce, especialmente focando em [mobile](/o-que-voce-precisa-saber-sobre-estrategia-mobile/) e na abertura de Marketplace como uma fórmula para inovar e garantir mais vendas devido à facilidade e comodidade proporcionada para novos parceiros e para o consumidor final. Mesmo empresas mais tradicionais estão entrando nessa nova lógica de vendas e a APIs é a principal solução para estruturar tais mudanças. Muitas empresas estão adotando a estratégia de [primeiro criar a API e depois se preocupar com o dispositivo](/primeiro-a-api-e-depois-o-device/).
 
 Hoje, cada vez mais empresas como startups, grandes e-commerces e fintech estão surgindo ou reinventando os seus negócios graças as APIs. Isso porque elas permitem flexibilidade e adaptação à diversos tipos de negócios.
 

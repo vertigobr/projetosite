@@ -49,7 +49,7 @@ APIs not only improve how companies exchange information, but also offer greater
 
 Of course, an API strategy isn't a binary decision (to use yes or no). There's the concept of **public and private APIs** , but when should you use one over the other?
 
-[Learn more about public or private APIs.](https://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
+[Learn more about public or private APIs.](/en/api-publica-ou-privada-como-saber/)
 
 There are **free APIs** (Google has some, although it charges in certain circumstances), some with a fixed fee, or others with revenue sharing from that API ( [How to monetize an API](/en/estrategia-de-monetizacao-das-apis/) ). There is no right or wrong, nor more or less modern. What exists are certain information and services that you want your partners to have access to. But other information, you want to keep only for yourself.
 

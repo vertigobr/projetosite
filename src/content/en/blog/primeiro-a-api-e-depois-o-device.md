@@ -46,12 +46,12 @@ Seeking out experts in the field is always the best way to develop a culture wit
 
 For readers unfamiliar with API business strategies, Bortenschlager provides four use cases demonstrating different benefits of offering an API:
 
-API as an additional revenue source: Google makes the Google Maps APIs available so that Uber, 99 Taxi, or other companies can use this data to show passengers the location of their requested car, zoom in on the map, and even see the estimated time of arrival. This all generates additional revenue for Google. Learn more at: [API Monetization](https://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/)
+API as an additional revenue source: Google makes the Google Maps APIs available so that Uber, 99 Taxi, or other companies can use this data to show passengers the location of their requested car, zoom in on the map, and even see the estimated time of arrival. This all generates additional revenue for Google. Learn more at: [API Monetization](/en/estrategia-de-monetizacao-das-apis/)
 
 API increases brand awareness: TripAdvisor uses an API to provide photos, comments, and data from each review, as well as a set of specific APIs to show the availability of each hotel during the requested period. Learn more at: [What is an API?
-](https://blog.vertigo.com.br/entenda-o-que-e-uma-api/)
+](/en/entenda-o-que-e-uma-api/)
 
-APIs promote open innovation: Several cities around the world are making APIs available so that developers can use this data to create apps and other solutions that require public data. Learn more at: [The Government, the Citizen, and the Data](https://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/)
+APIs promote open innovation: Several cities around the world are making APIs available so that developers can use this data to create apps and other solutions that require public data. Learn more at: [The Government, the Citizen, and the Data](/en/o-governo-os-cidadaos-e-os-dados/)
 
 ## Conclusion
 

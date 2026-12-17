@@ -47,7 +47,7 @@ The way you use this feedback will depend on the maturity of your cloud DevSecOp
 ## Conclusion
 
 When you automate, deliver, and integrate DevSecOps into the developer workflow, you make cloud security accessible to those who have the greatest impact on it, thus keeping your DevOps processes moving at full speed.
-Did you like it and want to know more about the subject? Count on us. Vertigo! We have a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/sobre/).
+Did you like it and want to know more about the subject? Count on us. Vertigo! We have a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

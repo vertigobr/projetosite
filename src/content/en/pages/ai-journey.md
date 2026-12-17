@@ -97,4 +97,4 @@ In just a few minutes, you'll leave with a clear vision of what already works, w
 
 # Ready to scale AI and go beyond the hype?
 
-[Talk to a consultant.](/en/sobre/)
+[Talk to a consultant.](/en/contato/)

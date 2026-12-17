@@ -114,4 +114,4 @@ Choosing the right **API gateway** goes beyond a technical decision; it's a stra
 
 Vertigo Tecnologia is the ideal partner for integrating and managing APIs with **Kong** , ensuring improved IT infrastructure and maximizing productivity and security.
 
-To explore how we can help your company achieve these goals and transform your digital strategy, **[contact our sales team](/en/sobre/)** . We are ready to support your business's digital transformation with innovative and strategic solutions.
+To explore how we can help your company achieve these goals and transform your digital strategy, **[contact our sales team](/en/contato/)** . We are ready to support your business's digital transformation with innovative and strategic solutions.

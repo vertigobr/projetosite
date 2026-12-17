@@ -429,7 +429,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
-[](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 Chatbot Automates 5 Monthly Customer Service Interactions: Vertigo and Blip Partnership
 
@@ -437,7 +436,6 @@ Blip's chatbot automates 5 monthly customer service interactions at the Franca C
 
 ](https://materiais.vertigo.com.br/case-chatbot-prefeitura-de-franca-estado-de-sao-paulo)
 
-[](https://materiais.vertigo.com.br/case-chatbot-prefeitura-de-franca-estado-de-sao-paulo)
 
 Digital Transformation in a Multinational Life Insurance Company
 
@@ -449,7 +447,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-multinacional-seguros)
 
-[](https://materiais.vertigo.com.br/case-multinacional-seguros)
 
 Digital Transformation in a Multinational Tobacco Company
 
@@ -457,7 +454,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-multinacional-tabagista)
 
-[](https://materiais.vertigo.com.br/case-multinacional-tabagista)
 
 DevOps culture in a national financial institution.
 
@@ -469,7 +465,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
-[](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 Digital Transformation in a multinational healthcare and personal hygiene company.
 
@@ -477,7 +472,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
-[](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
 How Araguaia increased lead generation using chatbots.
 
@@ -489,7 +483,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-araguaia-chatbot)
 
-[](https://materiais.vertigo.com.br/case-araguaia-chatbot)
 
 Digital Transformation in a Public Institution in Rio de Janeiro
 
@@ -497,7 +490,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 [
 
@@ -507,7 +499,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 Vertigo played a key role in the systems integration at a multinational company in the construction materials sector.
 
@@ -515,7 +506,6 @@ Get the case study for free and see how Vertigo helped the multinational constru
 
 ](https://materiais.vertigo.com.br/case-transformacao-digital-multinacional-construcao)
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-multinacional-construcao)
 
 API Management Platform Comparison Veecode VS Competitors
 
@@ -527,7 +517,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/material-ebook-api-management-platform-comparison-veecode-vs-competitors)
 
-[](https://materiais.vertigo.com.br/material-ebook-api-management-platform-comparison-veecode-vs-competitors)
 
 How Vertigo Technology Helped CNP Seguradora Scale Its Digital Operation in the Insurance Sector
 
@@ -535,7 +524,6 @@ CNP Seguradora, the representative of the French group CNP Assurances in Brazil,
 
 ](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
 
-[](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
 
 API Management And Security Transformation Using Open Source Tools
 
@@ -547,7 +535,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/material-ebook-api-management-and-security-transformation-using-open-source-tools)
 
-[](https://materiais.vertigo.com.br/material-ebook-api-management-and-security-transformation-using-open-source-tools)
 
 Implementing AI Projects in Highly Regulated Environments
 
@@ -555,7 +542,6 @@ The content of this eBook is aimed at technical leaders, solution architects, an
 
 ](https://materiais.vertigo.com.br/material-ebook-implementando-projetos-de-ia-em-setores-regulamentados)
 
-[](https://materiais.vertigo.com.br/material-ebook-implementando-projetos-de-ia-em-setores-regulamentados)
 
 Fraud, Compliance, and Interoperability: The Biggest Challenges for the FSI Market
 
@@ -567,7 +553,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/ebook-abm-fraudes-compliance-e-interoperabilidade-os-maiores-desafios-para-o-mercado-de-fsi)
 
-[](https://materiais.vertigo.com.br/ebook-abm-fraudes-compliance-e-interoperabilidade-os-maiores-desafios-para-o-mercado-de-fsi)
 
 How Financial Institutions Can Gain Efficiency with APIOps and DevSecOps
 
@@ -575,7 +560,6 @@ The content of this eBook is aimed at IT leaders, CTOs, and technology managers 
 
 ](https://materiais.vertigo.com.br/material-ebook-escalabilidade-como-institui%C3%A7%C3%B5es-financeiras-podem-ganhar-efici%C3%AAncia-com-apiops-e-devsecops)
 
-[](https://materiais.vertigo.com.br/material-ebook-escalabilidade-como-institui%C3%A7%C3%B5es-financeiras-podem-ganhar-efici%C3%AAncia-com-apiops-e-devsecops)
 
 Native Devsecops: How to Bring More Application Security to IDP
 
@@ -587,9 +571,8 @@ Read more
 
 ](https://materiais.vertigo.com.br/material-ebook-seguranca-em-aplicacoes-no-idp-estudo-de-caso-veecode)
 
-[](https://materiais.vertigo.com.br/material-ebook-seguranca-em-aplicacoes-no-idp-estudo-de-caso-veecode)
 
-[Talk to a Consultant](/en/sobre/)
+[Talk to a Consultant](/en/contato/)
 
 # certifications
 

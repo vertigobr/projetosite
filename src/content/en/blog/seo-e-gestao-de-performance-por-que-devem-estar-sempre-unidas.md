@@ -56,7 +56,7 @@ The performance monitoring strategy should include:
 - Constant innovation to keep up with the changing demands of search engines.
 
 Nowadays, even a few milliseconds can make the difference between an excellent, mediocre, or bad experience.
-In this scenario, another factor cannot be ignored: the website's mobile experience! Googlebot-Mobile is there all the time crawling the [mobile website performance](https://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-estrategia-mobile/) And a poor result in this aspect has a definite influence on the site's ranking.
+In this scenario, another factor cannot be ignored: the website's mobile experience! Googlebot-Mobile is there all the time crawling the [mobile website performance](/en/o-que-voce-precisa-saber-sobre-estrategia-mobile/) And a poor result in this aspect has a definite influence on the site's ranking.
 
 ## Why invest in performance?
 
@@ -67,5 +67,5 @@ Search engines, especially Google, are increasingly focused on providing users w
 ## Conclusion
 
 Companies, technology professionals, and digital marketing experts must constantly update their knowledge to prevent low budgets or misinformation from negatively impacting their online business performance.
-It is necessary that, just as performance management is essential for SEO results, the [professionals from these two areas are aligned.](https://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) and with common goals to identify problems in order to optimize business results.
+It is necessary that, just as performance management is essential for SEO results, the [professionals from these two areas are aligned.](/en/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) and with common goals to identify problems in order to optimize business results.
 Want to learn more about how to use performance management to improve company results and become an innovative professional within the company? Leave a comment telling us what you'd like to see here!

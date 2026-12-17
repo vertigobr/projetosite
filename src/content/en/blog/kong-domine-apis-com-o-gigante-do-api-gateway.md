@@ -86,7 +86,7 @@ If your company is looking for a powerful and efficient [API Gateway](https://ma
 
 Kong stands out for its high performance, ability to handle large volumes of traffic, and features such as authentication, authorization, caching, and load balancing. As Kong partners, we can offer technical support, consulting, and customization to meet your specific needs.
 
-Speak with our [sales team](/en/sobre/) and get your questions answered; see how to boost your API projects.
+Speak with our [sales team](/en/contato/) and get your questions answered; see how to boost your API projects.
 
 *This article is authored by our DevOps Practice Leader, Carlos Aiello.*
 

@@ -125,4 +125,4 @@ Artificial intelligence in credit analysis is transforming the [**financial sect
 
 If you want to implement Kong Gateway or learn more about how this technology can transform your financial business, contact the Vertigo Tecnologia technical team. With 25 years of market experience and recognized experts in Kong and the financial sector, Vertigo can help your company reach new levels of efficiency and innovation.
 
-Get in touch with our [**sales team**](/en/sobre/) and discover how to take your financial operations to the next level!
+Get in touch with our [**sales team**](/en/contato/) and discover how to take your financial operations to the next level!

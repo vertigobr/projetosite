@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-A forma como a Administração Pública lida com os dados que tem, e como esses dados são expostos ao público tem um grande impacto não só na transparência mas na qualidade dos serviços disponibilizadas aos cidadãos e até mesmo para as empresas e negócios locais. Esse assunto aponta para o que entendemos como [Cidades Inteligentes](http://blog.vertigo.com.br/o-que-e-smart-city/). Temos um post onde falamos sobre [Cidades Inteligentes e o que o Rio de Janeiro](http://blog.vertigo.com.br/o-que-e-smart-city/) está fazendo de diferentes nesse sentido, [clique aqui](http://blog.vertigo.com.br/o-que-e-smart-city/) para ler.
+A forma como a Administração Pública lida com os dados que tem, e como esses dados são expostos ao público tem um grande impacto não só na transparência mas na qualidade dos serviços disponibilizadas aos cidadãos e até mesmo para as empresas e negócios locais. Esse assunto aponta para o que entendemos como [Cidades Inteligentes](/o-que-e-smart-city/). Temos um post onde falamos sobre [Cidades Inteligentes e o que o Rio de Janeiro](/o-que-e-smart-city/) está fazendo de diferentes nesse sentido, [clique aqui](/o-que-e-smart-city/) para ler.
 Cada vez mais podemos usar a Tecnologia para resolver e prevenir problemas, existem diversas iniciativas acontecendo agora mesmo que seguem nessa direção.
 No mundo inteiro, muitas cidades estão descobrindo como usar os dados – através de APIs – a seu favor, estimulando a inovação ao mesmo tempo em que prestam serviços de utilidade pública. Alguns casos chamam bastante a atenção, como veremos a seguir.
 
@@ -57,5 +57,5 @@ A cidade do Rio possui um [Portal de dados abertos](http://data.rio//) que con
 
 O que todos esses casos têm em comum? Utilizam dados já disponíveis para prestar valiosos serviços à população. E todos consistem em ótimos exemplos de como o adequado tratamento e a disponibilização de dados, em particular com o uso de APIs e a integração entre sistemas a outros serviços,  podem gerar valor para uma sociedade e fazer a diferença na vida do cidadão.
 As APIs podem e devem ser usadas por empresas de diversos ramos de atuação. Novos negócios e novos serviços podem surgir através desse conceito de disponibilizar parte das suas informações para que alguém as consulte em determinado momento, é isso o que todas essas iniciativas estão fazendo, não tenha medo de disponibilizar parte da sua informação.
-Aproveite para ler sobre sobre outros exemplos de como as APIs podem ser usadas pelo Governo, nesse post “[O Governo e suas APIs](http://blog.vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/)“, falamos exatamente sobre isso.
+Aproveite para ler sobre sobre outros exemplos de como as APIs podem ser usadas pelo Governo, nesse post “[O Governo e suas APIs](/como-apis-podem-ser-uteis-para-o-governo/)“, falamos exatamente sobre isso.
 Cadaste seu endereço de e-mail para acompanhar o blog da Vertigo e não esqueça de escrever o seu comentário sobre esse post, vamos trocar informações. Se você tiver algum projeto que queria compartilhar, é só [entrar em contato.](/contato/)

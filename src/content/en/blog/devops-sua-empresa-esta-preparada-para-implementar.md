@@ -50,7 +50,7 @@ When implemented correctly, the delivery of software and services occurs quickly
 
 We know that each person has their own way of understanding and absorbing information, so the understanding and level of learning of this new methodology will not be the same for all members within its structure.
 
-Investing in cultural change and having the [right partner](/en/sobre/) during this transition process is the best way to ensure everyone is "on the same page."
+Investing in cultural change and having the [right partner](/en/contato/) during this transition process is the best way to ensure everyone is "on the same page."
 
 DevOps creates the ideal environment for skills development, constructive feedback, and encouraging collaboration, thereby integrating teams, solving problems, and delivering quality results.
 

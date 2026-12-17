@@ -140,4 +140,4 @@ If your financial institution is looking for a complete solution to transform AP
 
 With robust support from tools like Kong Gateway and an APIOps-centric approach, the VeeCode Platform ensures efficiency, security, and scalability, helping your team deliver value quickly and with excellence.
 
-Contact **[Vertigo Tecnologia](/en/sobre/)** and discover how the VeeCode Platform can accelerate innovation in your organization. The change starts now. Talk to us and explore all the possibilities!
+Contact **[Vertigo Tecnologia](/en/contato/)** and discover how the VeeCode Platform can accelerate innovation in your organization. The change starts now. Talk to us and explore all the possibilities!

@@ -87,4 +87,4 @@ APIs are the backbone of digital transformation in the insurance and financial s
 
 Vertigo Tecnologia positions itself as a strategic partner to help institutions overcome these challenges. With the [**Kong-based VeeCode API Manager**](/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/) , integrated into the VeeCode Platform, the company offers an approach that combines security, automation, and scalability, enabling banks, insurance companies, and fintechs to create more reliable and competitive digital ecosystems.
 
-Get in [**touch with Vertigo Tecnologia**](/en/sobre/) and discover how to transform API management into a competitive advantage for your insurance and financial services institution.
+Get in [**touch with Vertigo Tecnologia**](/en/contato/) and discover how to transform API management into a competitive advantage for your insurance and financial services institution.

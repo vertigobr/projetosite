@@ -118,7 +118,7 @@ If your API relies on third-party APIs, consider implementing a solution like Ko
 We are official partners of Kong and specialists in Kong Enterprise Edition (EE), working on implementation in large technological projects across various sectors such as industry, government, financial services, consumer goods, and more.
 Companies such as Icatu Seguros, Ipiranga, ABInBev, and the Public Prosecutor's Office of Rio de Janeiro have benefited from our systems integration and API management strategies.
 Count on us to design, create, and manage your digital projects, achieve more agile mobile applications, develop new business models, monetize your digital venture, connect your ecosystem, and lead your company to market success!
-To learn more about systems integration, API management and security, and how all of this can help your business, [talk to our experts](/en/sobre/)We'll be happy to help you.
+To learn more about systems integration, API management and security, and how all of this can help your business, [talk to our experts](/en/contato/)We'll be happy to help you.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

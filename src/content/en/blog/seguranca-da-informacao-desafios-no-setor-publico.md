@@ -78,7 +78,7 @@ In the future, it will be possible to allow users to migrate to new, demonstrabl
 
 Implementing DevSecOps is a simple yet elegant way to promote continuous security and reduce vulnerabilities released into the production environment.
 Public sector organizations benefit greatly from reducing errors and gaining confidence that relevant security checks have been performed.
-Did you enjoy our content? Would you like to learn more about how DevSecOps culture and Vault can help your organization meet increasingly urgent demands without compromising data security? [Talk to one of our experts!](/en/sobre/) We will be happy to assist you.
+Did you enjoy our content? Would you like to learn more about how DevSecOps culture and Vault can help your organization meet increasingly urgent demands without compromising data security? [Talk to one of our experts!](/en/contato/) We will be happy to assist you.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

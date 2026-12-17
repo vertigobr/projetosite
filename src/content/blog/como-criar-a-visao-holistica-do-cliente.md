@@ -13,7 +13,6 @@ featuredImage: "2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
 seo:
   title: "Como criar a visão holística do cliente?"
   description: "Criar a visão holística da jornada do seu consumidor pode ser um baita desafio, mas isso pode ser resolvido se a arquitetura de TI, certa, for utilizada."
-  canonical: "http://blog.vertigo.com.br/como-criar-a-visao-holistica-do-cliente"
   ogImage: "2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
   robots: "index, follow"
 ---

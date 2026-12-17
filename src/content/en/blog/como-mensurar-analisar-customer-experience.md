@@ -70,6 +70,6 @@ We hope that by the end of our content you will be able to answer the question a
 
 They provide contact between your company and your customers. We also recommend that you read [about Liferay DXP](/en/tag/liferay/) , for which we have produced [content discussing various features](/en/funcionalidades-liferay-dxp/) that can help your business strategy.
 
-We hope you enjoyed our content. Stay up-to-date with technology and [subscribe to our newsletter](/en/sobre/)!
+We hope you enjoyed our content. Stay up-to-date with technology and [subscribe to our newsletter](/en/contato/)!
 
 Until later!

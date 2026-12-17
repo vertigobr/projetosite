@@ -79,7 +79,7 @@ This allows you to protect confidential data with centralized key management and
 
 The expansion of the cloud-native approach is only set to increase! It accelerates the development of solutions and simplifies their maintenance. Organizations begin to build a new culture, practices, and tools that, combined with autonomous teams and software supply chain automation, promote frequent changes in an agile and secure way.
 We at Vertigo Tecnologia are here to guide you on this journey to the future of technology! As official Hashicorp partners, we utilize the most modern technologies to ensure the security of your cloud, transforming your IT into a catalyst for innovation.
-Count on our excellence to help you with your digital challenges in the digital transformation process. [talk to our experts.](/en/sobre/)
+Count on our excellence to help you with your digital challenges in the digital transformation process. [talk to our experts.](/en/contato/)
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

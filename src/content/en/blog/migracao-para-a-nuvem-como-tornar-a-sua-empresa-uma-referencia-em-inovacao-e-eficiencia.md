@@ -88,4 +88,4 @@ Our approach is customer-centric, focusing on understanding your company's chall
 
 Through strategic solutions, we provide a path to your sustainable success, driving growth and making your company a benchmark in innovation and efficiency.
 
-Count on Vertigo to be at the forefront of digital transformation, gaining a competitive advantage and exceptional results in the cloud. Talk to our experts by clicking [here](/en/sobre/) and embark on this innovative journey towards cloud excellence!
+Count on Vertigo to be at the forefront of digital transformation, gaining a competitive advantage and exceptional results in the cloud. Talk to our experts by clicking [here](/en/contato/) and embark on this innovative journey towards cloud excellence!

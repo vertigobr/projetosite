@@ -24,7 +24,7 @@ Zero Trust security is an approach based on the premise that all devices and use
 
 Companies that care about the privacy of their data embrace the [DevSecOps culture](/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/) , placing digital security at the center and as a cornerstone of their projects.
 
-Therefore, all development is shaped by the guidance of the [DevSecOps team of experts](/en/sobre/) , thereby increasing application security and preserving sensitive data.
+Therefore, all development is shaped by the guidance of the [DevSecOps team of experts](/en/contato/) , thereby increasing application security and preserving sensitive data.
 
 Has your company already implemented Zero Trust security alongside a DevSecOps strategy?
 
@@ -80,7 +80,7 @@ Invest in team training, as knowledge is the most important tool for making asse
 
 Modern companies aligned with best security practices prioritize the ongoing training of their teams; therefore, choose the ideal partners to carry out this process.
 
-Partner [with professionals](/en/sobre/) capable of training your team, as the knowledge gained will be passed on, and everyone will be able to contribute to the digital security strategy, plan the Zero Trust security plan, protect your APIs, and generate higher quality work.
+Partner [with professionals](/en/contato/) capable of training your team, as the knowledge gained will be passed on, and everyone will be able to contribute to the digital security strategy, plan the Zero Trust security plan, protect your APIs, and generate higher quality work.
 
 ## How can I implement Zero Trust Security?
 
@@ -88,4 +88,4 @@ Vertigo Tecnologia specializes in solutions that bring greater security to compa
 
 Our team of DevSecOps specialists can map your company's needs and provide a complete action plan so that the best decisions can be made.
 
-Want to provide greater security for your API development? Talk to our [sales team](/en/sobre/) ; we're ready to support your company.
+Want to provide greater security for your API development? Talk to our [sales team](/en/contato/) ; we're ready to support your company.

@@ -31,18 +31,18 @@ Application performance is fundamental to understanding what's working and what'
 
 ## 3\. Encouraging proactivity in your IT department
 
-APM will help your organization stimulate [a proactive environment](https://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) Among IT professionals, this is because when support calls decrease due to frequent failures and errors that need to be addressed one at a time, your team has time to work on continuous improvements, that is, on the evolution of your applications.
+APM will help your organization stimulate [a proactive environment](/en/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) Among IT professionals, this is because when support calls decrease due to frequent failures and errors that need to be addressed one at a time, your team has time to work on continuous improvements, that is, on the evolution of your applications.
 With this technique, you will see an increase in your team's proactivity, as they will be focused on anticipating problems and keeping systems running at their maximum potential. This change in approach can also impact revenue generation, as your IT team can be closer to the Business area to develop new solutions.
 
 ## 4\. Better visibility of the possibilities offered by your software.
 
-Visibility is key when discussing application performance. [data quality](https://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/)  Collected data is as important for building knowledge about the technologies used as it is for addressing situations that may arise from their use. This visibility is as important for understanding what is happening within your applications as it is for knowing how the end user behaves when interacting with your tool.
+Visibility is key when discussing application performance. [data quality](/en/o-governo-os-cidadaos-e-os-dados/)  Collected data is as important for building knowledge about the technologies used as it is for addressing situations that may arise from their use. This visibility is as important for understanding what is happening within your applications as it is for knowing how the end user behaves when interacting with your tool.
 With the right metrics and indicators, it's possible to find automation opportunities and foster innovation. Furthermore, it's possible to generate new revenue streams.
 
 ## 5\. Efficient resource management
 
 More assertive resource management will be a natural consequence of APM. This is because, through the collected data, it will be easy to safely filter which resources are needed. *with* quality *hardware* Resources need to be allocated. Furthermore, it's possible to determine the best way to solve the problem and optimize the system.
-Resizing resource usage is an effective way to save money without compromising business productivity. In other words, it's possible to reallocate part of the IT budget to new projects. The savings result from good monitoring and offer gains comparable to those made possible by... [cloud computing](https://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/).
+Resizing resource usage is an effective way to save money without compromising business productivity. In other words, it's possible to reallocate part of the IT budget to new projects. The savings result from good monitoring and offer gains comparable to those made possible by... [cloud computing](/en/solucoes-em-nuvem-4-razoes-para-adotar/).
 
 ## 6\. Ensuring user satisfaction with application performance.
 

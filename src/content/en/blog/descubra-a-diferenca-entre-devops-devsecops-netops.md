@@ -83,7 +83,7 @@ Learn how we've adopted DevSecOps in our projects:
 Regardless of the terms you use or the team you're part of, it's mandatory to incorporate, from the outset, a standard practice for inclusion, operations, policies, procedures, privacy, and security.
 Why is this vital? If you're building software, or even infrastructure deployments, it's necessary to help systems and services achieve their desired goals and continue providing solutions throughout their lifecycle. Therefore, it's important to leverage security, privacy, and standardization to achieve this. **resilience**.
 Knowing this, what are you waiting for to radically transform your Corporate IT into an accelerator of innovation and a key catalyst for change? Discover our modernization method that accelerates the development and launch of solutions and simplifies their maintenance.
-Besides official partners and representatives of Hashicorp in Brazil, We have a complete pipeline of DevOps solutions for every stage of your Digital Transformation. [Talk to one of our experts](/en/sobre/) to discover which solution is best suited to your current challenge.
+Besides official partners and representatives of Hashicorp in Brazil, We have a complete pipeline of DevOps solutions for every stage of your Digital Transformation. [Talk to one of our experts](/en/contato/) to discover which solution is best suited to your current challenge.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

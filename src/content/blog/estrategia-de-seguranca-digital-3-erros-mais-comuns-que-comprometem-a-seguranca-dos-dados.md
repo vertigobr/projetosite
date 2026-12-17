@@ -58,7 +58,6 @@ Veja como os processos de segurança de uma empresa devem ser tratados com serie
 
 Proteja os dados da sua empresa de hackers, [ataques ransomware](/devsecops-protecao-contra-ransomware/), fortaleça as barreiras de segurança para eliminar recursos ociosos e identificar limitações na sua infraestrutura.
 
-[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## Não custa lembrar: privacidade de dados agora é lei
 

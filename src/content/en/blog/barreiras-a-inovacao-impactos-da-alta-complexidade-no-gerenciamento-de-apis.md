@@ -102,4 +102,4 @@ In short, it is crucial that companies understand the importance of API manageme
 
 Don't let the innovation barrier stop you from achieving your business goals! Rely on the right solutions to help you overcome it and advance on your journey of innovation and growth.
 
-If you want to improve governance and security in managing your APIs, talk to our [sales team.](/en/sobre/) We're ready to support your company!
+If you want to improve governance and security in managing your APIs, talk to our [sales team.](/en/contato/) We're ready to support your company!

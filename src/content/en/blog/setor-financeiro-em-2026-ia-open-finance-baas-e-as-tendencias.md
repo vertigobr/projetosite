@@ -75,4 +75,4 @@ Analyzing trends in isolation is useful, but insufficient. What truly distinguis
 
 Vertigo operates precisely at this intersection, combining over 25 years of experience in the financial sector with technical expertise in API & Integration, AI Strategy & Operations, Go to Cloud, and Platform Engineering. The approach always begins with a precise diagnosis of the current environment and evolves in a structured way, with measurable impact at each stage.
 
-If the trends described in this article connect with your institution's challenges, the next step is to speak with an expert. **[Talk to Vertigo](/en/sobre/)** and discover how to transform these trends into a competitive advantage.
+If the trends described in this article connect with your institution's challenges, the next step is to speak with an expert. **[Talk to Vertigo](/en/contato/)** and discover how to transform these trends into a competitive advantage.

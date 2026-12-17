@@ -155,4 +155,4 @@ The evolution of Open Finance is accelerating, and open APIs are the engine that
 
 With 25 years of experience in developing secure, scalable, and regulated solutions for the financial sector, Vertigo Tecnologia is a leader in integration, API management, and digital transformation.
 
-If your institution wants to adopt or strengthen its Open Finance strategy, [**talk to our sales team**](/en/sobre/) . We are ready to help your company position itself as a player in the new financial ecosystem.
+If your institution wants to adopt or strengthen its Open Finance strategy, [**talk to our sales team**](/en/contato/) . We are ready to help your company position itself as a player in the new financial ecosystem.

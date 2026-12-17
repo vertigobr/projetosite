@@ -31,7 +31,6 @@ Dessa forma, exploramos aspectos cruciais como configuração, migração, e tes
 
 Agradecemos à Kong Inc. pela criação do conteúdo original que possibilitou esta tradução. Exploraremos como migrar um sistema instalado do OSS para o Enterprise.
 
-[](https://materiais.vertigo.com.br/ebook-apiops)
 
 ## **2 – Por que o Kong Gateway Enterprise?**
 
@@ -73,7 +72,6 @@ O processo geral de migração da Kong basicamente se resume a atualizar a vers�
 
 Ao usar um banco de dados, a migração das alterações para ele é automatizada via conjunto de comandos “kong migrations”, abordado na seção final deste artigo.
 
-[](https://materiais.vertigo.com.br/ebook-como-implantar-um-gateway-de-api-em-um-cluster-kubernetes)
 
 ## **4 – Instalando e Migrando Kong OSS para Kong Enterprise**
 
@@ -275,7 +273,6 @@ curl -X GET http://localhost:8001/services/example\_service/routes | jq
 
 curl -I -X GET <http://localhost:8000/mock>
 
-[](https://materiais.vertigo.com.br/ebook-migrando-para-kong-enterprise-api-gateway)
 
 ## **7 – Conclusão**
 

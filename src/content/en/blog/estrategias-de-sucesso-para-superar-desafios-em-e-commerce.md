@@ -70,7 +70,7 @@ However, most current systems are not capable of supporting these new initiative
 A [Vertigo's experience with implementing digital platforms.](/en/vertigo-premiada-no-liferay-partner-of-the-year-latam-2019-2020/)E-commerce and on-demand software development have enabled the standardization and unification of technologies for managing digital channels, as well as the acquisition of superior tools for system integration.
 We have participated in important projects providing e-commerce management and DXP for various clients such as B2W, AB InBev, Queiroz Galvão, among others.
 Vertigo Tecnologia is the first company in the Liferay partner ecosystem in Latin America and the second in the world to achieve this. [DXP Cloud Specialized Partner Seal](/en/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/)This recognition positions us as a global benchmark for large companies in the market seeking to create digital experiences for their Digital Transformation with the support of cloud solutions.
-We'll help you overcome the challenges of your e-commerce business. [contact](/en/sobre/)!
+We'll help you overcome the challenges of your e-commerce business. [contact](/en/contato/)!
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

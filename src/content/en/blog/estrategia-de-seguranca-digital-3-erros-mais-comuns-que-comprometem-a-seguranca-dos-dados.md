@@ -58,7 +58,6 @@ See how a company's security processes should be taken seriously and planned thr
 
 Protect your company's data from hackers and [ransomware attacks](/en/devsecops-protecao-contra-ransomware/) , strengthen security barriers to eliminate idle resources, and identify limitations in your infrastructure.
 
-[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## It's worth remembering: data privacy is now the law.
 

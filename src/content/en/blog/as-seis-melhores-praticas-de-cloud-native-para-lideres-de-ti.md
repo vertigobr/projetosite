@@ -62,7 +62,7 @@ It is important that everyone understands the trade-offs involved in both cases 
 We can summarize these best practices in a single word: **communication**The shift towards cloud-native environments is one of the biggest in the history of software development. 
 IT leaders need to work closely with technical teams to ensure everyone understands the business objectives and how the technology strategy fits into each situation or moment.
 Cloud-native technology requires investment in a [A new way of thinking about IT.](/en/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/)with new construction paradigms. However, many conventional concepts remain necessary, such as good design and automated testing.
-Did you like our content? [Talk to one of our experts](/en/sobre/) to discover how Vertigo can help transform your IT into a powerful enabler of innovation.
+Did you like our content? [Talk to one of our experts](/en/contato/) to discover how Vertigo can help transform your IT into a powerful enabler of innovation.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

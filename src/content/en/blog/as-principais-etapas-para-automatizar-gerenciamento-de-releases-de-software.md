@@ -86,7 +86,7 @@ Establishing monitoring definitions in pre-production allows for a safe and robu
 When agile methodologies are adopted, agility generally stops the moment the application reaches the final stage of development. However, the software provides no value until it is in production.
 Organizations cannot truly claim to be agile until they apply the principles and practices for the release and operations management process. The indicated approach is designed to make release management an integral part of the delivery process, ensuring that software is production-ready from the start of the project, so that releases become frequent, reliable, and low-risk.
 We have an agile development team for customized, containerized, and secure digital products, from planning to support. Count on our expertise to create incredible digital products. Leave the planning, execution, and support of your application to us, and achieve the full potential your project needs!
-[Talk to our experts](/en/sobre/) and achieve much more secure and effective deployments of customized applications.
+[Talk to our experts](/en/contato/) and achieve much more secure and effective deployments of customized applications.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

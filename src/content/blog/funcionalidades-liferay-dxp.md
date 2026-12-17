@@ -104,7 +104,6 @@ A sua empresa já tem algum app, portal ou intranet em Liferay, mas ainda não e
 
 Clicando na imagem abaixo você tem acesso ao nosso material com 36 perguntas que irão te ajudar a contratar uma plataforma digital!
 
-[](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Você deseja ter uma visão um pouco mais técnica com relação a sua demanda por plataformas digitais? Talvez seja interessante falar com um de nossos especialistas. Clique no botão abaixo e agende um contato com nossos especialistas.
 

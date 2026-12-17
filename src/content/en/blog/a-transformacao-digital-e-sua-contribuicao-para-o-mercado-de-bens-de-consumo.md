@@ -87,7 +87,7 @@ In addition to adapting new methodologies for DevOps success, it's also necessar
 The good news is that overcoming infrastructure challenges is easier than overcoming cultural barriers.
 As [DevOps solutions](/en/tag/devops/) Vertigo's features enable gains of **scalability and agility** for your business through the provisioning of cloud infrastructure and services. By taking the IT management model *cloud-native* to your *data center* By going private, you accelerate the delivery of value.
 The development of Plataformas Digitais Optimized solutions unify business models and digital experiences, connect customers, employees, and partners in one place, and enable insights from information about users' digital behavior. You will be able to provide a **A personalized digital experience for your audience and a complete view of your customer's entire journey.**.
-Therefore, contact us to learn more about these solutions and how we can help your company. [Talk to our experts.](/en/sobre/)
+Therefore, contact us to learn more about these solutions and how we can help your company. [Talk to our experts.](/en/contato/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

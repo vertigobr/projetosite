@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-[API](https://blog.vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) It's the hot topic right now, and many companies are benefiting from it, it's true, but some feel uncomfortable making services and data available via APIs to external partners or third-party developers. One way to start evaluating the benefits of an API-based business strategy is to begin using APIs internally.
+[API](/en/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) It's the hot topic right now, and many companies are benefiting from it, it's true, but some feel uncomfortable making services and data available via APIs to external partners or third-party developers. One way to start evaluating the benefits of an API-based business strategy is to begin using APIs internally.
 Companies like Google, Facebook, Twitter, Netflix, and Decolar, whose APIs were largely responsible for their growth and success, are gaining more and more space in the corporate world (we must remember that these companies have both private and public APIs).
 With an eye on the advantages of using APIs, such as customization, optimization, and integration – aiming to leverage business – companies have begun investing in the use of internal APIs or Private APIs. This type of API allows integration between the organization's legacy systems, without the need for public exposure of its services or data.
 In this article, we'll explore 5 benefits of having an internal or private API:

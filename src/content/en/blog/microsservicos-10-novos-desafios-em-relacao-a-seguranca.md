@@ -80,7 +80,7 @@ O *scrum* Agile may become the replacement for the authority silo in the microse
 
 DevOps and DevSecOps teams should consider all ten factors above to thrive and transform into a fully suitable, self-sufficient marriage between tools and security culture. 
 This holistic system needs to be able to act autonomously on known threats, from a continuous machine-learned contribution to the baseline of known threats for all these unique APIs, services, and containers, as well as some ability to predict where threats might appear in that specific environment, rather than just relying on the baseline and thus creating a false “normal environment” that doesn’t match the real one.
-To better understand how microservices architecture can help in the digital development of your business, [talk to our experts](/en/sobre/).
+To better understand how microservices architecture can help in the digital development of your business, [talk to our experts](/en/contato/).
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

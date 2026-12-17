@@ -37,5 +37,5 @@ Outra razão para a equipe de TI participar do planejamento das ações é a red
 
 ## **Conclusão**
 
-O sucesso de uma promoção online depende, dentre outros fatores, do alinhamento da equipe de marketing com a equipe de TI. Não corra riscos desnecessários ou condicione a efetividade de seu site ao acaso. Esse planejamento garante o sucesso de projeto de vendas e o alcance das metas da campanha. Se quiser entender mais sobre como aumentar a colaboração e integração na sua empresa, [clique aqui](http://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/).
+O sucesso de uma promoção online depende, dentre outros fatores, do alinhamento da equipe de marketing com a equipe de TI. Não corra riscos desnecessários ou condicione a efetividade de seu site ao acaso. Esse planejamento garante o sucesso de projeto de vendas e o alcance das metas da campanha. Se quiser entender mais sobre como aumentar a colaboração e integração na sua empresa, [clique aqui](/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/).
 Quer saber mais sobre como uma equipe de TI pode ajudar a aumentar a estabilidade de seu site e os resultados do seu negócio? Assine nossa newsletter!

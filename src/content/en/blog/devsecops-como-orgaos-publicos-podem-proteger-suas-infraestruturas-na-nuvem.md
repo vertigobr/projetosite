@@ -66,4 +66,4 @@ Your public institution needs to protect itself from criminal attacks, so planni
 
 Vertigo has the best professionals for implementing a DevSecOps culture, automating your application's security and protecting your project's confidential information.
 
-[Get in touch](/en/sobre/) with our team and manage and protect your data through our solutions. We'd be happy to help you become a more secure company and walk together on the path to Digital Transformation for innovative leaders!
+[Get in touch](/en/contato/) with our team and manage and protect your data through our solutions. We'd be happy to help you become a more secure company and walk together on the path to Digital Transformation for innovative leaders!

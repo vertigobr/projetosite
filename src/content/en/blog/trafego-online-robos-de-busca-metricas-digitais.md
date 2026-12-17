@@ -31,7 +31,7 @@ First of all, it's good to know that there are several types of bots: search eng
 
 ## Why are bots the majority?
 
-Several simple facts explain why bots dominate the traffic. The first is the significant increase in the use of search engines by human users. This is quite predictable in an era where... [Information is vital.](https://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/)The importance of information also leads hackers to program more malicious bots to try and steal and use more data that generates real-world benefits. And this also increases the number of robots browsing around.
+Several simple facts explain why bots dominate the traffic. The first is the significant increase in the use of search engines by human users. This is quite predictable in an era where... [Information is vital.](/en/o-governo-os-cidadaos-e-os-dados/)The importance of information also leads hackers to program more malicious bots to try and steal and use more data that generates real-world benefits. And this also increases the number of robots browsing around.
 The second fact is that robots don't have human biological needs, such as eating and sleeping. Therefore, they can browse the internet twenty-four hours a day without interruption. So, during that time, they jump from computer to computer. Some do good deeds. Others, not so much.
 
 ## What are the ways to measure actual traffic?

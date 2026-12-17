@@ -92,10 +92,9 @@ We are nearing the end of this content. We hope it has helped in your learning p
 
 Did you find this text interesting? If you enjoyed this content about **Mulesoft** , you'll also love our material on the **5 best Salesforce integration patterns** . To access it, simply click on the image below.
 
-[](https://materiais.vertigo.com.br/paper-mulesoft-os-5-melhores-padroes-de-integracao-com-salesforce?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 We at Vertigo Tecnologia are Mulesoft specialists. Companies like Ipiranga Petróleo, ABInbev, and B2W have already experienced the power of Mulesoft integrations with us. Do you have problems with system integrations or would you like to boost your business by enabling communication between different environments? Schedule a contact with us by clicking the icon below. Our specialists will certainly have a solution for your needs.
 
-[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/sobre/)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/contato/)
 
 Until later!

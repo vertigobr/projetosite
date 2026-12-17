@@ -129,7 +129,7 @@ Furthermore, the idea that you need to choose one approach and have only one API
 
 Therefore, understanding the differences between REST and gRPC can be incredibly useful when planning a new API and can help when working on features for existing APIs. After all, knowing how your clients will behave and what to expect from your APIs is fundamental in deciding which architecture to use.
 
-Did you enjoy our content? Want to learn more about systems integration and API management and how it can all help your business? [Talk to one of our experts](/en/sobre/) ! We'd be happy to assist you.
+Did you enjoy our content? Want to learn more about systems integration and API management and how it can all help your business? [Talk to one of our experts](/en/contato/) ! We'd be happy to assist you.
 
 #### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

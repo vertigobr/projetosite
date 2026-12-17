@@ -13,14 +13,13 @@ featuredImage: "2015/10/Magento-API-Integration-Computergeekblog-21.jpg"
 seo:
   title: "Estratégia de monetização das APIs"
   description: "Muitas empresas querem monetizar suas APIs, mas como escolher entre receita direta, pacotes/planos ou programa de afiliados? Entre no link e saiba mais!"
-  canonical: "http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis"
   ogImage: "2015/10/Magento-API-Integration-Computergeekblog-21.jpg"
   robots: "index, follow"
 ---
 
 ## **API**
 
-Por trás de alguns programas e sistemas que utilizamos, há um conjunto de rotinas e padrões que permite sua conexão com outros sistemas sem a intervenção direta do usuário, isso acontece via [API](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/). Elas são desenvolvidas por empresas que desejam que seus softwares possam ser associados a outros tipos de serviços. E é esse o caminho através do qual muitas organizações estão gerando dinheiro e ampliando seu poder de mercado. Diversas empresas estão fazendo isso: [UOL](http://mais.uol.com.br/static/dev.vm), [Google](https://developers.google.com/apis-explorer/#p/), [Philips](http://www.developers.meethue.com/philips-hue-api), [Samsung](http://developer.samsung.com/web-api), [BMW](http://data.hackthedrive.com/), [Mailchimp](https://apidocs.mailchimp.com/) e outras de diferentes tamanhos e segmentos.
+Por trás de alguns programas e sistemas que utilizamos, há um conjunto de rotinas e padrões que permite sua conexão com outros sistemas sem a intervenção direta do usuário, isso acontece via [API](/o-que-e-api-entenda-de-uma-maneira-simples/). Elas são desenvolvidas por empresas que desejam que seus softwares possam ser associados a outros tipos de serviços. E é esse o caminho através do qual muitas organizações estão gerando dinheiro e ampliando seu poder de mercado. Diversas empresas estão fazendo isso: [UOL](http://mais.uol.com.br/static/dev.vm), [Google](https://developers.google.com/apis-explorer/#p/), [Philips](http://www.developers.meethue.com/philips-hue-api), [Samsung](http://developer.samsung.com/web-api), [BMW](http://data.hackthedrive.com/), [Mailchimp](https://apidocs.mailchimp.com/) e outras de diferentes tamanhos e segmentos.
 
 ## **Relação entre API e aumento de faturamento**
 
@@ -32,7 +31,7 @@ Podemos dar também um exemplo prático e real do quanto uma API pode gerar lucr
 
 ### Receita Direta
 
-Esse formato é um dos mais conhecidos e mais utilizados também para cobrar pelo acesso a uma API. É bastante utilizado por empresas que disponibilizam seus serviços via [Saas (Software as a Service)](http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/). Você vai criar um limite claro que dizendo que tantas chamadas na sua API vão custar um determinado valor. É uma relação direta entre volume e valor a ser pago, podendo, esse valor, ser fixo ou não. Para incentivar o uso das API, algumas empresas deixam por um valor abaixo ou até de graça por um tempos, para que o desenvolvedor possa usar a atestar que de fato ele precisa ter acesso aquelas APIs.
+Esse formato é um dos mais conhecidos e mais utilizados também para cobrar pelo acesso a uma API. É bastante utilizado por empresas que disponibilizam seus serviços via [Saas (Software as a Service)](/o-que-voce-precisa-saber-sobre-saas/). Você vai criar um limite claro que dizendo que tantas chamadas na sua API vão custar um determinado valor. É uma relação direta entre volume e valor a ser pago, podendo, esse valor, ser fixo ou não. Para incentivar o uso das API, algumas empresas deixam por um valor abaixo ou até de graça por um tempos, para que o desenvolvedor possa usar a atestar que de fato ele precisa ter acesso aquelas APIs.
 
 [Clique aqui](https://www.paypal-brasil.com.br/desenvolvedores/tutorial/integracao-com-a-api-de-pagamentos-recorrentes-paypal/) e conheça a forma de cobrança da [API do paypal.](https://www.paypal-brasil.com.br/desenvolvedores/tutorial/integracao-com-a-api-de-pagamentos-recorrentes-paypal/)
 
@@ -82,4 +81,4 @@ Mantenha duas questão claras quando for adotar uma estratégia de monetização
 
 Como qualquer iniciativa de TI, certifique-se de que sua estratégia de monetização está diretamente alinhada com seus objetivos de negócio. Se não estiver alinhada com seus objetivos, não perca seu tempo, foque em outras ações.
 
-Agora, se sua empresa estiver buscando informações sobre como criar uma estratégia de API, [entre em contato conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=FaturamentoAdocaoAPI), com certeza podemos te ajudar nesse processo. Que tal agora continuar estudando sobre o assunto? Descubra na sequência [como aumentar suas vendas usando APIs](http://blog.vertigo.com.br/aumente-suas-vendas-usando-api/)! E caso tenha alguma dúvida, aproveite para nos deixar uma mensagem aqui no blog!
+Agora, se sua empresa estiver buscando informações sobre como criar uma estratégia de API, [entre em contato conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=FaturamentoAdocaoAPI), com certeza podemos te ajudar nesse processo. Que tal agora continuar estudando sobre o assunto? Descubra na sequência [como aumentar suas vendas usando APIs](/aumente-suas-vendas-usando-api/)! E caso tenha alguma dúvida, aproveite para nos deixar uma mensagem aqui no blog!

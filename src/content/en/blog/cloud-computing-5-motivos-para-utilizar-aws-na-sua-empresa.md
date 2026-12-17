@@ -81,4 +81,4 @@ Vertigo Tecnologia is an AWS partner and has qualified teams to implement innova
 
 Gain security, scalability, and better management of financial resources within your IT projects through intelligent solutions focused on optimizing results.
 
-[Speak to our sales team](/en/sobre/) , as we are ready to help you implement cloud computing solutions.
+[Speak to our sales team](/en/contato/) , as we are ready to help you implement cloud computing solutions.

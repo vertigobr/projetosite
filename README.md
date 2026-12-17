@@ -67,6 +67,6 @@ O site veio de um dump estático do WordPress/Elementor. Os scripts do dump, o H
 ## Pendências de conteúdo
 
 - `/sobre/` em português é texto de exemplo (lorem ipsum) e precisa de conteúdo real.
-- `/denuncias/` e `/ouvidoria/` prometem um formulário que não existe; falta o ID do formulário HubSpot ou reescrever o texto.
+- `/canal-de-denuncias/` e `/ouvidoria/` prometem um formulário que não existe; falta o ID do formulário HubSpot ou reescrever o texto.
 - Os formulários HubSpot continuam em português, exceto o do WhatsApp em `/en/`.
 - Texto alternativo de muitas imagens deriva do nome do arquivo.

@@ -74,4 +74,4 @@ Vertigo Tecnologia has been operating in the technology market for over two deca
 
 Among our major partners is [Neo4j](https://neo4j.com/) , a renowned company known worldwide for its graph database solutions, generating significant analytical capabilities and improved management of stored data.
 
-Integrate your database securely and efficiently. Talk to our [sales team](/en/sobre/) ; we're ready to answer your questions.
+Integrate your database securely and efficiently. Talk to our [sales team](/en/contato/) ; we're ready to answer your questions.

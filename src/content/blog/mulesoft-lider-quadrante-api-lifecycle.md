@@ -72,7 +72,6 @@ Foram muitos benefícios que vimos da Anypoint Platform da Mulesoft. Mas vamos n
 
 Você vai ficar maravilhado com nosso material que contém **cinco tipos diferentes de integração entre Salesforce e Mulesoft.** Parece até que prevemos o futuro, não é mesmo? Para acessar, basta clicar na imagem abaixo.
 
-[](https://goo.gl/nV3wQC)
 
 Você possui problemas de integração em sua empresa? Seus sistemas legados não conversam com seus ERPs ou CRM e isso está fritando seu circuito? Pressiona o botão abaixo e agende um contato com nossos especialistas! Com certeza teremos uma solução para você.
 

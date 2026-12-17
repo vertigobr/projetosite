@@ -71,7 +71,7 @@ Microservices-based software development creates single-function modules with we
 Due to containers' ability to package and isolate applications with their entire runtime environment, users can migrate containerized applications between clouds while maintaining all functionality intact. This gives companies the freedom to choose cloud providers based on universal standards such as uptime, storage space, and cost, without worrying about whether or not their workload will be supported due to proprietary restrictions, thus avoiding the dreaded "cloud lock-in".
 
 In other words, by implementing a management solution built with microservices, companies will find it easier to obtain the benefits that multicloud offers, without being hampered by its limitations. 
-Did you like this content? Want to understand more about multicloud, microservices, containers, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/sobre/).
+Did you like this content? Want to understand more about multicloud, microservices, containers, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

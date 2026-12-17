@@ -75,7 +75,7 @@ All major cloud providers support Kubernetes. Hundreds of solutions, from storag
 
 The use of Kubernetes is growing, and its advantages are clear. Organizations can benefit from the integration of security and simplified multi-cloud management, while simultaneously preparing their businesses for the future. This, along with other benefits that include enhanced automation, productivity, and scalability.
 If you're thinking about using Kubernetes, consider this article a sign to get started! As the main Mirantis partner in Brazil, and the company that owns Docker Enterprise, we at Vertigo Tecnologia are fully equipped to offer and implement the true Kubernetes solution. [cloud-native transformation](/en/solucoes/) and the best Kubernetes management for your company.
-Rely on our expertise, in partnership with Docker, to help you adopt a Kubernetes containerization pipeline. [Talk to our experts](/en/sobre/) Transform your IT by reducing the complexity of your cloud!
+Rely on our expertise, in partnership with Docker, to help you adopt a Kubernetes containerization pipeline. [Talk to our experts](/en/contato/) Transform your IT by reducing the complexity of your cloud!
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

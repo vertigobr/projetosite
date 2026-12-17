@@ -74,7 +74,6 @@ E aí, gostou destas dicas?
 
 Se sim, não deixe de conferir o ebook abaixo com as principais dúvidas que os líderes de TI tem sobre Docker!
 
-[](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---
 

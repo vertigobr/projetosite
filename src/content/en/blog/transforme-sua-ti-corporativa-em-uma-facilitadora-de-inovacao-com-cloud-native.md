@@ -113,7 +113,7 @@ Through process digitization, employee training, and performance management, it'
 Organizations are not only changing how their functions operate, but also redefining how teams interact with each other and even the scope of the company's activities. In other words, it is even possible to seek new business models through... *cloud-native*.
 Your company's transformation process can be executed with rapid results that justify this decision and its continuation. Corporate IT can cease to be the enemy of transformation and become its main catalyst.
 A **Cloud Native Transformation** It accelerates the development of solutions and simplifies their maintenance. Your company begins to develop a new culture, practices, and tools that, combined with autonomous teams and software supply chain automation, promote frequent changes in a more agile and secure way. 
-Did you like our content? [Talk to one of our experts](/en/sobre/) to discover how Vertigo can help you transform your IT into a powerful enabler of innovation.
+Did you like our content? [Talk to one of our experts](/en/contato/) to discover how Vertigo can help you transform your IT into a powerful enabler of innovation.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

@@ -13,7 +13,6 @@ featuredImage: "2015/09/stateOFtheWorld_9_B-Copia.png"
 seo:
   title: "Aumente suas vendas usando API!"
   description: "Apesar de normalmente serem associadas com o mercado B2C, as APIs também podem e integram empresas e diversos sistemas corporativos, clique aqui."
-  canonical: "http://blog.vertigo.com.br/aumente-suas-vendas-usando-api/"
   ogImage: "2015/09/stateOFtheWorld_9_B-Copia.png"
   robots: "index, follow"
 ---
@@ -44,6 +43,6 @@ O sucesso de muitos modelos de negócios depende do número de pessoas que visua
 
 ## Conclusão
 
-As maneiras como uma API podem aumentar a receita de uma empresa são inúmeras. Uma companhia com uma boa plataforma consegue expandir os seus negócios, aumentar as suas receitas e ter clientes mais engajados com a sua plataforma. ([clique aqui para ver exemplos de empresas que usam API](http://blog.vertigo.com.br/entenda-o-que-e-uma-api/)s)
+As maneiras como uma API podem aumentar a receita de uma empresa são inúmeras. Uma companhia com uma boa plataforma consegue expandir os seus negócios, aumentar as suas receitas e ter clientes mais engajados com a sua plataforma. ([clique aqui para ver exemplos de empresas que usam API](/entenda-o-que-e-uma-api/)s)
 
 Se você pretende criar a sua própria API, é bom contar com a ajuda de um especialista.Ele poderá te orientar na escolha dos melhores modelos de gestão e arrecadação de renda. Existem diversas ferramentas de código aberto ([Mulesoft](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AumenteVendaAPI), [WSO2](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AumenteVendaAPI), Red Hat) e proprietário ([Oracle](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AumenteVendaAPI), IBM, SAP, Tibco, e outras) que auxiliam nessa tarefa. Ficou com alguma dúvida? Fale conosco, escreva aqui o que você achou sobre o artigo!

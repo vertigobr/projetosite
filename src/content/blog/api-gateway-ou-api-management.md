@@ -63,7 +63,7 @@ Essas funções presentes no **API Gateway** permitem as mais diversas vantagens
 
 Além disso, a combinação das outras funções do gateway citadas nos tópicos acima, permite que todo esse tratamento seja realizado fora da sua API, reduzindo a complexidade da mesma. Isso proporciona a redução de custos em mantê-las no ar, abrindo portas para o desenvolvimento de ainda mais **APIs**.
 
-Para reduzir ainda mais o custo de expor diversas APIs no ar é comum que API Gateways unifiquem o acesso a APIs internas, quer sejam oriundas de sistemas legados ou de micro-serviços mais dinâmicos. Para implementar micro-serviços recomendamos a utilização do Docker, sobre o qual você pode saber mais no artigo [Por que você precisa adotar Docker agora mesmo.](http://blog.vertigo.com.br/por-que-voce-precisa-adotar-docker-agora-mesmo/)
+Para reduzir ainda mais o custo de expor diversas APIs no ar é comum que API Gateways unifiquem o acesso a APIs internas, quer sejam oriundas de sistemas legados ou de micro-serviços mais dinâmicos. Para implementar micro-serviços recomendamos a utilização do Docker, sobre o qual você pode saber mais no artigo [Por que você precisa adotar Docker agora mesmo.](/por-que-voce-precisa-adotar-docker-agora-mesmo/)
 
 ## **E o que é um API Manager?**
 

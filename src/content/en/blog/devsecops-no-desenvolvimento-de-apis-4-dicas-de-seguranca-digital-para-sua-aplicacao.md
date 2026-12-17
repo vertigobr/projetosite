@@ -34,7 +34,6 @@ Therefore, teams that previously worked separately now operate in an integrated 
 
 In this way, it is possible for everyone involved in the project to be aligned and consider safety to be the company's top priority.
 
-[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## DevSecOps for APIs
 
@@ -80,4 +79,4 @@ Vertigo Tecnologia has a team of [DevSecOps](/en/devsecops-5-passos-para-impleme
 
 Is your company ready for a DevSecOps culture? Digital security is fundamental to preventing API integration failures, so always stay aligned with best practices to protect application vulnerabilities.
 
-Get in [touch](/en/sobre/) with our team and protect your data through practical solutions based on a modern and intelligent culture.
+Get in [touch](/en/contato/) with our team and protect your data through practical solutions based on a modern and intelligent culture.

@@ -13,7 +13,6 @@ featuredImage: "2015/08/software-opensource.png"
 seo:
   title: "5 vantagens de usar software open source | Blog da Vertigo"
   description: "Conheça 5 vantagens de usar o open source na sua vida profissional. Diversas empresas já utilizam esse tipo de solução, clique e saiba os motivos!"
-  canonical: "http://blog.vertigo.com.br/5-vantagens-de-usar-software-open-source"
   ogImage: "2015/08/software-opensource.png"
   robots: "index, follow"
 ---

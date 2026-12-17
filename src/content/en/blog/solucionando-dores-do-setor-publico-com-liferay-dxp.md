@@ -102,4 +102,4 @@ Vertigo Tecnologia has expertise in implementing Liferay DXP, offering specializ
 
 With a strategic approach and cutting-edge technology, the digitalization of the public sector becomes an accessible and sustainable reality, providing benefits for both the administration and citizens.
 
-Looking to reduce costs and modernize your public institution? [**Talk to the Vertigo Tecnologia team**](/en/sobre/) ; our sales team is ready to help you.
+Looking to reduce costs and modernize your public institution? [**Talk to the Vertigo Tecnologia team**](/en/contato/) ; our sales team is ready to help you.

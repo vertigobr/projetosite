@@ -108,7 +108,7 @@ Conclusion
 Predicting the future can be a complicated task, but we already know that some features are being improved for the future of automation. Certainly, there will be increasing autonomy and, therefore, more intelligence integrated into these systems, which could expand to encompass more parts of the software.
 Imagine the possibility of a security risk being detected, reported, corrected, tested, and deployed, all automatically. Your system could self-recover, collect relevant information to uncover potential attacks, and notify the right professionals, all without you having to deal with it. *downtime*.
 Therefore, it is necessary to step out of your comfort zone, change your concepts about IT management, and learn how to work with Infrastructure as Code. With *IAC* It's possible to eliminate repetitive and manual processes that consume your team's time. This allows them to be more productive, reduces errors, improves collaboration, and frees up more time to invest in more meaningful and complex tasks.
-Vertigo has a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/sobre/).
+Vertigo has a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/contato/).
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

@@ -121,6 +121,6 @@ To innovate and evolve the way your company interacts with the public, a renewal
 
 To ensure competitiveness and achieve strategic business objectives, managers often need the support of specialized partners.
 
-**Vertigo Tecnologia is the only Brazilian company that is a Liferay Platinum Partner, with thousands of hours of experience in DXP projects. If you would like to learn more about our case studies, [please contact us.](/en/sobre/)**
+**Vertigo Tecnologia is the only Brazilian company that is a Liferay Platinum Partner, with thousands of hours of experience in DXP projects. If you would like to learn more about our case studies, [please contact us.](/en/contato/)**
 
 If your company is going through the Digital Transformation process, be sure to download this material:

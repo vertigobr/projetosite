@@ -20,7 +20,7 @@ seo:
 
 ## A virtualização das APIs
 
-A produção de uma nova **API** – seja ela [pública ou privada](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber/) – pede um certo cuidado na garantia de que ela consiga realizar sua função com eficiência. Dependendo do objetivo da empresa, uma API pode ser responsável por transações financeiras ou somente por exibir informações de um perfil de uma rede social, mas no caso de erros o resultado pode ser catastrófico.
+A produção de uma nova **API** – seja ela [pública ou privada](/api-publica-ou-privada-como-saber/) – pede um certo cuidado na garantia de que ela consiga realizar sua função com eficiência. Dependendo do objetivo da empresa, uma API pode ser responsável por transações financeiras ou somente por exibir informações de um perfil de uma rede social, mas no caso de erros o resultado pode ser catastrófico.
 
 Alguns problemas simples que podem comprometer a segurança e o funcionamento de uma empresa conseguem ser facilmente prevenidos com um conselho simples: **teste sua API**. Mas para que isso seja feito você precisa primeiro implantá-la completamente, certo? 
 

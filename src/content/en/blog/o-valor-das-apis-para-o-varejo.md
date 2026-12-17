@@ -46,7 +46,7 @@ The truth is that retail is one of the commercial sectors that most needs to ada
 
 ## Marketplace
 
-Taking advantage of the fact that no one is ever completely disconnected from their smartphone, many companies are investing in e-commerce initiatives, especially focusing on [mobile](https://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-estrategia-mobile/) and the opening of Marketplaces as a way to innovate and guarantee more sales due to the ease and convenience provided for new partners and the end consumer. Even more traditional companies are entering this new sales logic, and APIs are the main solution for structuring these changes. Many companies are adopting the strategy of [first creating the API and then worrying about the device](https://blog.vertigo.com.br/primeiro-a-api-e-depois-o-device/).
+Taking advantage of the fact that no one is ever completely disconnected from their smartphone, many companies are investing in e-commerce initiatives, especially focusing on [mobile](/en/o-que-voce-precisa-saber-sobre-estrategia-mobile/) and the opening of Marketplaces as a way to innovate and guarantee more sales due to the ease and convenience provided for new partners and the end consumer. Even more traditional companies are entering this new sales logic, and APIs are the main solution for structuring these changes. Many companies are adopting the strategy of [first creating the API and then worrying about the device](/en/primeiro-a-api-e-depois-o-device/).
 
 Today, more and more companies, such as startups, large e-commerce businesses, and fintech companies, are emerging or reinventing their businesses thanks to APIs. This is because APIs allow for flexibility and adaptation to various types of businesses.
 

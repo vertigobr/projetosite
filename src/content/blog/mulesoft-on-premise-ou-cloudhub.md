@@ -92,7 +92,6 @@ Estamos chegando ao final do conteúdo. Esperamos que tenha ajudado em seu proce
 
 O texto foi interessante para você? Se você gostou desse conteúdo sobre **Mulesoft**, vai adorar também nosso material que fala sobre **5 melhores padrões de integração Salesforce**. Para ter acesso basta clicar na imagem abaixo.
 
-[](http://materiais.vertigo.com.br/paper-mulesoft-os-5-melhores-padroes-de-integracao-com-salesforce?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Nós da Vertigo Tecnologia somos especialistas em Mulesoft. Empresas como a Ipiranga Petróleo, a ABInbev e a B2W já constataram conosco o poder das integrações feitas pela Mulesoft. Você tem problemas com integrações de sistemas ou gostaria potencializar seu negócio possibilitando a comunicação entre ambientes diferentes? Agende um contato conosco clicando no ícone abaixo. Nossos especialistas com total certeza terão um solução para sua dor.
 

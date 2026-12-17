@@ -96,4 +96,4 @@ Vertigo Tecnologia is a pioneering company in Latin America and the second in th
 
 With over 20 years of market experience, we have successfully helped companies in the public and private sectors to excel on the global stage.
 
-If you are looking for the best solution for your company, contact our [sales team](/en/sobre/) . We will be happy to help you!
+If you are looking for the best solution for your company, contact our [sales team](/en/contato/) . We will be happy to help you!

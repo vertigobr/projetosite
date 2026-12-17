@@ -71,7 +71,7 @@ Institutions that treat Open Insurance as an isolated regulatory requirement ten
 
 Integrating regulatory data with AI agents represents a game-changer: it moves away from reactive compliance and towards building more precise insurance products, faster decisions, and an operation prepared for the next stage of Open Insurance. For institutions that are still unclear about their starting point on this journey, Vertigo's VAIM diagnostic maps their current maturity level and indicates the most efficient path to integrate regulatory data securely and quickly.
 
-Speak with our **[sales team](/en/sobre/)** and discover how to structure this journey in your operation.
+Speak with our **[sales team](/en/contato/)** and discover how to structure this journey in your operation.
 
 **FAQ**
 

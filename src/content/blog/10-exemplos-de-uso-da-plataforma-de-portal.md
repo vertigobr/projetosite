@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Depois de apresentar [as melhores práticas para a criação de portal](http://blog.vertigo.com.br/as-melhores-praticas-para-criacao-de-portal/), chegou a hora de você conhecer para quais soluções de Negócio uma Plataforma Digital pode atender.
+Depois de apresentar [as melhores práticas para a criação de portal](/as-melhores-praticas-para-criacao-de-portal/), chegou a hora de você conhecer para quais soluções de Negócio uma Plataforma Digital pode atender.
 Neste artigo, você verá 10 exemplos de uso da Plataforma Digital. Eles podem te inspirar na hora de buscar uma solução de Portal que atenda às necessidades do seu negócio. Acompanhe!
 
 ## Por que a criação de um portal é importante para a sua empresa?

@@ -86,7 +86,7 @@ If you don't plan on hosting your own applications, be sure to verify that the p
 Examining each of the topics above and exploring their individualized implications for your own DevOps needs may yield some surprising insights and inspire much-needed changes in your understanding of your corporate IT culture.
 It is crucial to involve all stakeholders to understand how their individual and collective needs can simultaneously be best met by the right centralized monitoring tools.
 All the solutions presented in this article are available and implemented in our digital projects. Organizations such as B2W, Ipiranga, Grupo Petrópolis, Grupo Tigre, Sharecare, Icatu Seguros, the Public Prosecutor's Office of Rio de Janeiro, and the National Research Network have modernized their systems integration strategies with us.
-Become a success story too! If you don't take action now, your company will be left behind on the Digital Transformation journey. [Get in touch with our experts](/en/sobre/).
+Become a success story too! If you don't take action now, your company will be left behind on the Digital Transformation journey. [Get in touch with our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

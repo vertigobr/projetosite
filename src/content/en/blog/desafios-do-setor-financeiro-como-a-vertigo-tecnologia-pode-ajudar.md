@@ -101,7 +101,6 @@ APIs are not just data conduits: they organize, format, and expose the right dat
 
 Given so many challenges, having the right partner makes all the difference. A Kong API consultancy with experience in the financial sector, such as Vertigo Tecnologia, can accelerate the modernization process, reduce risks, and avoid common technical pitfalls in this type of environment.
 
-[](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 ### **Why choose a consulting firm with experience in API Management?**
 
@@ -135,4 +134,4 @@ The technological challenges faced by the financial sector are not trivial, but 
 
 Having [**Kong API consulting services from Vertigo Tecnologia**](/en/parceiros/) means accelerating this process with security, planning, and a high level of technical expertise. It's time to leave the pain points behind and move forward with an architecture prepared for the future.
 
-[**Speak with the Vertigo team**](/en/sobre/) and discover how to modernize your operation with security, intelligence, and performance. The innovation journey begins with the right partner by your side.
+[**Speak with the Vertigo team**](/en/contato/) and discover how to modernize your operation with security, intelligence, and performance. The innovation journey begins with the right partner by your side.

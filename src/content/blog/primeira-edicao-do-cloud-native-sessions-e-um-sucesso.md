@@ -67,7 +67,6 @@ Ao final do evento, a Vertigo preparou um sorteio de uma Fast Consulting para as
 
 O segundo encontro do Cloud Native Sessions será no dia 04 de maio, às 15h e terá a nossa [parceira Kong](/parceiros/).  Se quiser saber as últimas tendências sobre gestão e integração de APIs, essa edição é para você!
 
-[](https://bit.ly/3LZKoYL)
 
 Min Kyung Chung, Senior Customer Experience Manager na Kong, será nossa palestrante convidada e vai ministrar uma apresentação sobre as “Melhores Práticas de Conectividade na Gestão de APIs”, tema bastante relevante para o mercado.
 

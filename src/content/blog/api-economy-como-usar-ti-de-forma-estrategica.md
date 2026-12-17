@@ -49,7 +49,7 @@ As APIs não só melhoram a forma como as empresas trocam informações, mas tam
 
 Claro, uma estratégia de API não é uma decisão binária (para usar sim ou não). Existe o conceito de **API pública e privada**, mas quando utilizar uma em detrimento da outra?
 
-[Conheça mais sobre API pública ou Privada](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
+[Conheça mais sobre API pública ou Privada](/api-publica-ou-privada-como-saber/)
 
 Existem **APIs livres** (o Google, possui algumas, embora ele cobre em determinadas circunstâncias), algumas com taxa fixa ou outras com partilha de receita advinda daquela API ([Como monetizar uma API](/estrategia-de-monetizacao-das-apis)). Não existe certo ou errado e nem mais ou menos modernos. O que existe são determinadas informações e serviços que você quer que seus parceiros tenham acesso. Mas, outras informações, você quer manter apenas para você.
 

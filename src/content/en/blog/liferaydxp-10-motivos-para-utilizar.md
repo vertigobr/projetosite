@@ -90,4 +90,4 @@ Liferay DXP is the ideal platform for companies seeking to drive their digital t
 
 Vertigo Tecnologia, with over 20 years of experience, is a pioneer in Latin America and the second company in the world to obtain the Liferay DXP Cloud Specialized Partner seal. This certification reinforces Vertigo's expertise in carrying out mature and efficient digital transformations, helping large companies in the public and private sectors to stand out globally.
 
-If your company is ready to embark on this journey with Liferay DXP, Vertigo Tecnologia is the ideal partner. Contact our [**sales team**](/en/sobre/) to learn how we can support your company in adopting this powerful platform and boosting your business.
+If your company is ready to embark on this journey with Liferay DXP, Vertigo Tecnologia is the ideal partner. Contact our [**sales team**](/en/contato/) to learn how we can support your company in adopting this powerful platform and boosting your business.

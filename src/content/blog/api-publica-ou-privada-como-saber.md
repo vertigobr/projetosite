@@ -13,7 +13,6 @@ featuredImage: "2026/02/api-publica-ou-privada-como-saber.png"
 seo:
   title: "API Pública ou Privada - Saiba aqui qual é a melhor para você"
   description: "A escolha entre um modelo de API pública, privada ou mista muitas vezes confunde gestores e pode acabar prejudicando a empresa. Em nosso conteúdo você descobre a diferença entre ambos. Saiba mais sobre o assunto aqui conosco!"
-  canonical: "http://blog.vertigo.com.br/api-publica-ou-privada-como-saber"
   ogImage: "2026/02/api-publica-ou-privada-como-saber.png"
   robots: "index, follow"
 ---
@@ -32,7 +31,7 @@ Definir a estratégia no uso de **Interfaces de Programação de Aplicação** (
 
 Uma **API pública** é uma interface que foi projetada para ser de fácil acesso pela população mais ampla da Web e os desenvolvedores móveis. Isto significa que ela pode ser utilizada tanto por desenvolvedores dentro da organização que publicou essa API, quanto por qualquer desenvolvedor externo que deseja ter acesso à interface.
 
-As **APIs Públicas** melhoram o relacionamento de companhias com desenvolvedores e criam [novos modelos de negócios, aumentando suas vendas usando APIs](http://blog.vertigo.com.br/aumente-suas-vendas-usando-api/). Isso porque, geralmente, essa tecnologia busca atingir a crescente comunidade de desenvolvedores de aplicativos free-agent. Isso permite que a organização estimule o desenvolvimento de aplicativos inovadores ou até soluções inovadoras que gerem valor para o negócio principal, sem investir diretamente nos esforços de desenvolvimento.
+As **APIs Públicas** melhoram o relacionamento de companhias com desenvolvedores e criam [novos modelos de negócios, aumentando suas vendas usando APIs](/aumente-suas-vendas-usando-api/). Isso porque, geralmente, essa tecnologia busca atingir a crescente comunidade de desenvolvedores de aplicativos free-agent. Isso permite que a organização estimule o desenvolvimento de aplicativos inovadores ou até soluções inovadoras que gerem valor para o negócio principal, sem investir diretamente nos esforços de desenvolvimento.
 
 O sucesso de uma **API pública** depende da sua capacidade de atrair desenvolvedores externos e ajudá-los a criar novas funcionalidades e conexões. Portanto, para os gerentes de negócio e designers de interface, o objetivo fundamental deve ser o de aumentar a quantidade e a qualidade do uso da API. Com relação a isso existem alguns pontos que são interessantes para se atentar como:
 

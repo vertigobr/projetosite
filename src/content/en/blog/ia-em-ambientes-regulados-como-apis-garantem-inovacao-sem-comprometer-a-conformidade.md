@@ -144,4 +144,4 @@ With the right APIs, governance ceases to be an obstacle and becomes a bridge be
 Organizations that adopt this vision build a sustainable competitive advantage based on trust, transparency, and data security.
 This is how Artificial Intelligence establishes itself as a strategic ally, not only for efficiency but also for credibility.
 
-Get in touch with the [**Vertigo Tecnologia team**](/en/sobre/) and discover how to apply AI in regulated environments in a safe, scalable, and fully compliant way.
+Get in touch with the [**Vertigo Tecnologia team**](/en/contato/) and discover how to apply AI in regulated environments in a safe, scalable, and fully compliant way.

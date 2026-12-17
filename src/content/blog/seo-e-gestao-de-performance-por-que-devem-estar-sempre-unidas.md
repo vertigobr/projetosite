@@ -56,7 +56,7 @@ A estratégia de monitoramento de performance deve incluir:
 - Inovação constante para acompanhar as mudanças nas exigências dos mecanismos de buscas.
 
 Atualmente, poucos milissegundos já fazem a diferença entre uma experiência ótima, uma mediana ou uma ruim.
-Nesse cenário, outro fator não pode ser ignorado: a experiência mobile do site! O Googlebot-Mobile está aí o tempo todo rastreando o [desempenho de sites no mobile](http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-estrategia-mobile/) e um mal resultado neste aspecto tem uma influência definitiva no posicionamento do site.
+Nesse cenário, outro fator não pode ser ignorado: a experiência mobile do site! O Googlebot-Mobile está aí o tempo todo rastreando o [desempenho de sites no mobile](/o-que-voce-precisa-saber-sobre-estrategia-mobile/) e um mal resultado neste aspecto tem uma influência definitiva no posicionamento do site.
 
 ## Por que investir em performance?
 
@@ -67,5 +67,5 @@ As ferramentas de buscas, em especial o Google, estão mais preocupadas em ofere
 ## Conclusão
 
 Empresas, profissionais da área de tecnologia e marketing digital devem estar em constante atualização para não deixar que um orçamento baixo ou a desinformação tragam consequências ruins para o desempenho online do negócio.
-É preciso que, assim como a gestão de performance é essencial para os resultados do SEO, os [profissionais dessas duas áreas estejam alinhados](http://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) e com objetivos em comum para identificar problemas para otimizar o resultado do negócio.
+É preciso que, assim como a gestão de performance é essencial para os resultados do SEO, os [profissionais dessas duas áreas estejam alinhados](/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/) e com objetivos em comum para identificar problemas para otimizar o resultado do negócio.
 Quer saber mais sobre como usar a gestão de performance para melhorar os resultados da empresa e se tornar um profissional inovador dentro da companhia? Deixe um comentário falando o que você gostaria de ver por aqui!

@@ -64,7 +64,7 @@ As indicated by [AWS](https://aws.amazon.com/pt/blogs/aws-brasil/top-10-dicas-de
 
 When implementing your AWS environment, it is crucial to have experienced and qualified teams to manage the solution.
 
-Therefore, Vertigo Tecnologia [presents experienced professionals](/en/sobre/) in the cloud solutions market to accompany you throughout the entire process of implementing and maintaining your AWS infrastructure.
+Therefore, Vertigo Tecnologia [presents experienced professionals](/en/contato/) in the cloud solutions market to accompany you throughout the entire process of implementing and maintaining your AWS infrastructure.
 
 Investing in trusted partners is part of a business strategy that also involves digital security, as it will ensure that your company is constantly monitored for potential emergency actions.
 

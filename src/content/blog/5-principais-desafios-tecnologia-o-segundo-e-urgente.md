@@ -24,9 +24,9 @@ Assim, listamos os principais desafios de TI para você ficar de olho.
 
 ## **Desenvolver produtos que integrem os wearables à rotina de seus usuários**
 
-Assim como o mobile se tornou universal e para muitas empresas ainda está se tornando, a tendência é que os gadgets wearables e outros devices se tornem parte de nossa rotina. Não importando se você atue com B2B ou B2C. Sairá na frente o departamento de TI que conseguir desenvolver soluções que integrem estes dispositivos e simplifiquem a vida de seus usuários. Existem soluções de integração de sistema para isso, negócios surgindo para atender usuários de dispositivos móveis, processos sendo integrados para esses devices e até a criação de [novos modelos de Negócio.](http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/)
+Assim como o mobile se tornou universal e para muitas empresas ainda está se tornando, a tendência é que os gadgets wearables e outros devices se tornem parte de nossa rotina. Não importando se você atue com B2B ou B2C. Sairá na frente o departamento de TI que conseguir desenvolver soluções que integrem estes dispositivos e simplifiquem a vida de seus usuários. Existem soluções de integração de sistema para isso, negócios surgindo para atender usuários de dispositivos móveis, processos sendo integrados para esses devices e até a criação de [novos modelos de Negócio.](/estrategia-de-monetizacao-das-apis/)
 
-Um enorme potencial se encontra no mercado de monitoria de aplicações e outro no [mercado de APIs](http://blog.vertigo.com.br/entenda-o-que-e-uma-api/).Sair na frente aqui fará uma grande diferença nos processos e na receita de sua empresa. Existe um dado que de mais de [70% das empresas brasileira](http://computerworld.com.br/mais-de-70-das-empresas-brasileiras-usam-apis-em-suas-estrategias-de-apps/), já trabalham com APIs.
+Um enorme potencial se encontra no mercado de monitoria de aplicações e outro no [mercado de APIs](/entenda-o-que-e-uma-api/).Sair na frente aqui fará uma grande diferença nos processos e na receita de sua empresa. Existe um dado que de mais de [70% das empresas brasileira](http://computerworld.com.br/mais-de-70-das-empresas-brasileiras-usam-apis-em-suas-estrategias-de-apps/), já trabalham com APIs.
 
 *Inscreva-se no nosso blog para ser notificado quando publicarmos conteúdos como este!*
 
@@ -40,7 +40,7 @@ Em 2018, a monitoria ganha força e destacar os benefícios de monitorar os seus
 
 ## **Convencer os clientes a adotarem cada vez mais a cloud computing**
 
-[A nuvem não será esquecida em 2018](http://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/), muito pelo contrário! Gestores devem se aplicar em convencer seus clientes desses benefícios, antes que seja tarde demais e já tenha sido perdido muito tempo ou dinheiro pela não utilização dessa solução. Projetos que usam os benefícios do cloud computing têm menores ciclos de desenvolvimento, pode ter custo mais baixo e apresenta a escalabilidade para crescer com o seu negócio, se adaptando de forma veloz às novas necessidades dos seus processos.
+[A nuvem não será esquecida em 2018](/solucoes-em-nuvem-4-razoes-para-adotar/), muito pelo contrário! Gestores devem se aplicar em convencer seus clientes desses benefícios, antes que seja tarde demais e já tenha sido perdido muito tempo ou dinheiro pela não utilização dessa solução. Projetos que usam os benefícios do cloud computing têm menores ciclos de desenvolvimento, pode ter custo mais baixo e apresenta a escalabilidade para crescer com o seu negócio, se adaptando de forma veloz às novas necessidades dos seus processos.
 
 Ser alguém que entende a importância e que defende essa ferramenta faz toda a diferença na hora de convencer seus clientes dos benefícios da nuvem e de mover negócios digitais para o futuro.
 
@@ -62,4 +62,4 @@ Pensar maneiras de diminuir a distância entre sua empresa e clientes é um modo
 
 Agora mais que nunca é importante que CIOs sejam não apenas criadores de inovação mas também divulgadores de suas possibilidades, adquirindo uma visão ampla de sua indústria e se tornando aceleradores do crescimento e da produtividade em suas respectivas áreas. Um dos principais desafios de TI para 2016 é se reinventar.
 
-Continue acompanhando tudo o que está acontecendo nesse mundo da TI. Assine [nossa newsletter](http://blog.vertigo.com.br/) e não perca nenhuma atualização!
+Continue acompanhando tudo o que está acontecendo nesse mundo da TI. Assine [nossa newsletter](/) e não perca nenhuma atualização!

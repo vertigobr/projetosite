@@ -83,4 +83,4 @@ Furthermore, for institutions that have already invested in **[API Management](/
 
 Vertigo combines over 25 years of experience in the financial and insurance sectors with technical expertise in API Management, MCP Servers, and AI strategy. This combination allows institutions to incorporate the MCP Gateway layer into their architecture in a planned, secure manner, aligned with the regulatory requirements of the Brazilian market.
 
-If your organization is exploring AI agents or planning to put them into production, now is the time to build the right infrastructure. Talk to the **[Vertigo sales team](/en/sobre/)** and discover how to enable autonomous agents with governance, scalability, and full traceability.
+If your organization is exploring AI agents or planning to put them into production, now is the time to build the right infrastructure. Talk to the **[Vertigo sales team](/en/contato/)** and discover how to enable autonomous agents with governance, scalability, and full traceability.

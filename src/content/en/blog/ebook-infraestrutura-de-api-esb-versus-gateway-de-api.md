@@ -138,7 +138,6 @@ Finally, the move towards microservices is fundamentally at odds with the tradit
 
 With an understanding of ESBs and the changes occurring in the modern enterprise, it's time to look at a new integration model: the API gateway.
 
-[](https://materiais.vertigo.com.br/ebook-integracao-de-apis-com-ia-playbook-para-uma-governanca-responsavel)
 
 ## **The API gateway**
 
@@ -299,4 +298,4 @@ However, in the medium term, API contracts will become more long-lasting, creati
 
 This ebook is a translation of the [**original ebook**](https://konghq.com/resources/e-book/esb-vs-api-gateway#ebookpdf) written by the Kong team.
 
-To access other Kong content and implement API integration within your company, [**contact**](/en/sobre/) the Vertigo Tecnologia technical team. We're ready to help!
+To access other Kong content and implement API integration within your company, [**contact**](/en/contato/) the Vertigo Tecnologia technical team. We're ready to help!

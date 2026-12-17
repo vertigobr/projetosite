@@ -61,6 +61,5 @@ All three of these tools provided by the Dynatrace platform allow companies to h
 
 These are just some of the pieces of information that can serve as business metrics. Hence the importance of managers using, in addition to Google Analytics, the tools found on the Dynatrace platform, for example. This combination gives them a complete view of user experience and behavior and can help them better develop their strategies to achieve success in the digital world.
 
-[](https://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 #### So, what did you think of these tools? [Take the opportunity to get to know them better.](/en/tag/dynatrace/) Or write your questions or opinions about them in the comments section below!

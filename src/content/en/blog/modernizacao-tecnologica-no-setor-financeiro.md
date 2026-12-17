@@ -67,4 +67,4 @@ A specialized partner contributes not only the technical expertise to execute th
 
 Vertigo has been operating for over 25 years at the intersection of technology and the regulated sector. With expertise in architecture modernization, systems integration via APIs, Platform Engineering, and strategic consulting, the approach always begins with a realistic diagnosis of the current environment. Based on this diagnosis, modernization evolves in a structured way, with clear stages, mapped risks, and measurable impact in each delivery cycle.
 
-If internal resistance is limiting your institution's ability to advance in technological modernization, the next step is simple: speak with a [**Vertigo specialist**](/en/sobre/) and discover how to transform this barrier into a competitive advantage.
+If internal resistance is limiting your institution's ability to advance in technological modernization, the next step is simple: speak with a [**Vertigo specialist**](/en/contato/) and discover how to transform this barrier into a competitive advantage.

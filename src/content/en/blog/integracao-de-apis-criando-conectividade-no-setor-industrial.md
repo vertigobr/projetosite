@@ -71,4 +71,4 @@ Vertigo specializes in API integration and partners with [Kong Inc.](/en/parceir
 
 The industrial sector is one of the most receptive to new technologies, and as a result, API integration is an increasingly sought-after path for large corporations looking to optimize their processes and deliver better results.
 
-Speak with [our experts](/en/sobre/) ; we have a prepared and knowledgeable team in the industrial sector, ready to guide you and present the best solutions on the market.
+Speak with [our experts](/en/contato/) ; we have a prepared and knowledgeable team in the industrial sector, ready to guide you and present the best solutions on the market.

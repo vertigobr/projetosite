@@ -38,6 +38,6 @@ For many experts, an efficient multichannel strategy, underpinned by a [good DXP
 
 [Learn more about Digital Transformation.](https://materiais.vertigo.com.br/4-estrategias-transformacao-digital)
 
-So, how are your multichannel challenges going? Tell us in the comments. If you have any questions about digital platforms, click here [!](/en/sobre/) We have a super team of experts ready to help you!
+So, how are your multichannel challenges going? Tell us in the comments. If you have any questions about digital platforms, click here [!](/en/contato/) We have a super team of experts ready to help you!
 
 Until later!

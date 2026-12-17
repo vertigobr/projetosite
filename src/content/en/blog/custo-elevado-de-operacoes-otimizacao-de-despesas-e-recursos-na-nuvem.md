@@ -116,4 +116,4 @@ As an authority in cloud computing, Vertigo offers complete solutions for the tr
 
 Vertigo develops build and delivery pipelines, enabling continuous integration and delivery, and efficient deployment of your applications, services, and infrastructure. Reduce application maintenance expenses and efforts with Vertigo's expertise. Evolve your culture, processes, and tools while maintaining the legacy that underpins your business in compliance.
 
-Learn about our integration architecture and discover how we can enhance your cloud cost optimization strategy by clicking [here](/en/sobre/) to speak with a specialist.
+Learn about our integration architecture and discover how we can enhance your cloud cost optimization strategy by clicking [here](/en/contato/) to speak with a specialist.

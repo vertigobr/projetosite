@@ -31,18 +31,18 @@ A monitoria das **Performance de aplicações** (APM) tem imenso potencial na re
 
 ## 3. Estímulo à proatividade de sua TI
 
-O APM vai ajudar a sua organização a estimular [um ambiente proativo](http://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/)entre os profissionais de TI. Isso porque quando diminuem as chamadas por suporte, devido à falhas e erros frequentes que precisam ser endereçados um de cada vez, sua equipe tem tempo de trabalhar em melhorias contínuas, ou seja, na evolução das suas aplicações.
+O APM vai ajudar a sua organização a estimular [um ambiente proativo](/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/)entre os profissionais de TI. Isso porque quando diminuem as chamadas por suporte, devido à falhas e erros frequentes que precisam ser endereçados um de cada vez, sua equipe tem tempo de trabalhar em melhorias contínuas, ou seja, na evolução das suas aplicações.
 Com essa técnica, será possível perceber um aumento na proatividade de sua equipe, que estará focada em antecipar problemas e manter sistemas funcionando ao máximo de seu potencial. Essa mudança de postura também pode impactar na geração de receita, pois sua equipe de TI poderá estar mais próxima da área de Negócios para desenvolver novas soluções.
 
 ## 4. Melhor visibilidade das possibilidades de seus softwares
 
-Visibilidade é palavra de ordem quando tratamos de Performance de aplicações. A [qualidade dos dados](http://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/)recolhidos é tão importante para a construção de conhecimento sobre as tecnologias utilizadas quanto para endereçar situações que possam advir do seu uso. Essa visibilidade é tão importante para conhecer o que está acontecendo dentro das suas aplicações, como para saber como que o usuário final se comportar ao interagir com sua ferramenta
+Visibilidade é palavra de ordem quando tratamos de Performance de aplicações. A [qualidade dos dados](/o-governo-os-cidadaos-e-os-dados/)recolhidos é tão importante para a construção de conhecimento sobre as tecnologias utilizadas quanto para endereçar situações que possam advir do seu uso. Essa visibilidade é tão importante para conhecer o que está acontecendo dentro das suas aplicações, como para saber como que o usuário final se comportar ao interagir com sua ferramenta
 Com as métricas e indicadores certos é possível encontrar oportunidades de automatização e fomentar a inovação. Além disso, é possível gerar novas receitas.
 
 ## 5. Administração de recursos com eficiência
 
 A administração de recursos de forma mais assertiva será uma consequência natural do APM. Isso pois, por meio dos dados coletados, ficará fácil filtrar, com segurança, qual *software* e de *hardware* precisam ser alocados. Além disso é possível saber qual será a melhor maneira de sanar o problema e otimizar o sistema.
-Redimensionar o uso de recursos é uma forma efetiva de economizar sem comprometer a produtividade do negócio. Ou seja, é possível realocar parte da verba de TI para novos projetos. As economias resultam de um bom monitoramento e apresentam ganhos comparáveis aos possibilitados pela [computação em nuvem](http://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/).
+Redimensionar o uso de recursos é uma forma efetiva de economizar sem comprometer a produtividade do negócio. Ou seja, é possível realocar parte da verba de TI para novos projetos. As economias resultam de um bom monitoramento e apresentam ganhos comparáveis aos possibilitados pela [computação em nuvem](/solucoes-em-nuvem-4-razoes-para-adotar/).
 
 ## 6. Garantia da satisfação dos usuários de Performance de aplicações
 

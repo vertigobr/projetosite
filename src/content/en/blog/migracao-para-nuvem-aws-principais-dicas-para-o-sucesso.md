@@ -118,4 +118,4 @@ Vertigo Tecnologia understands the needs of large companies, and with that in mi
 
 With over 20 years of experience in the technology market, Vertigo specializes in AWS solutions to optimize results and help innovative leaders in the digital transformation process.
 
-Talk to [our sales team](/en/sobre/) ! We're ready to help your company migrate to the cloud.
+Talk to [our sales team](/en/contato/) ! We're ready to help your company migrate to the cloud.

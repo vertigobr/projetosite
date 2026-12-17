@@ -20,7 +20,7 @@ seo:
 
 API no Marketing Digital
 
-Quem convive com o mundo do desenvolvimento de software e novas soluções tecnológicas provavelmente sabe [o que é API](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/). Esse tipo de código faz com que sistemas diferentes troquem informações, permitindo a um deles que use o outro como base para o seu funcionamento. Com essa simples possibilidade, uma **API** abre novas oportunidades para negócios. Não é necessário ser um desenvolvedor para aproveitar esse mercado: especialistas em **marketing digital** já sabem que é possível aproveitar essa solução na **publicidade.**
+Quem convive com o mundo do desenvolvimento de software e novas soluções tecnológicas provavelmente sabe [o que é API](/o-que-e-api-entenda-de-uma-maneira-simples/). Esse tipo de código faz com que sistemas diferentes troquem informações, permitindo a um deles que use o outro como base para o seu funcionamento. Com essa simples possibilidade, uma **API** abre novas oportunidades para negócios. Não é necessário ser um desenvolvedor para aproveitar esse mercado: especialistas em **marketing digital** já sabem que é possível aproveitar essa solução na **publicidade.**
 
 Com a mudança do foco publicitário e o uso cada vez mais comum de **ads** dentro de redes sociais e aplicativos, saber como usar uma API para favorecer o seu negócio e sair na frente é essencial. Nesse post vamos mostrar como essa tecnologia e a publicidade estão relacionadas e porque isso é importante. Acompanhe!
 

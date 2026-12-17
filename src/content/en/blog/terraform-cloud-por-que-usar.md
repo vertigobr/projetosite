@@ -57,7 +57,7 @@ Within Terraform's paid plans, we have **Terraform Cloud Standard** , which is h
 
 Terraform **Cloud Plus** offers everything at the Standard level, plus additional features for continuous infrastructure management.
 
-For more details, speak to one of [our specialists](/en/sobre/).
+For more details, speak to one of [our specialists](/en/contato/).
 
 ### For customers already using Terraform Cloud.
 
@@ -73,4 +73,4 @@ Does your company need a cloud solution that helps reduce costs and offers a sec
 
 Vertigo Tecnologia specializes in cloud-native solutions like HashiCorp Cloud, bringing greater security and satisfaction to its partners.
 
-Speak to our [team of experts;](/en/sobre/) we're ready to answer your questions.
+Speak to our [team of experts;](/en/contato/) we're ready to answer your questions.

@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Operating systems, browsers, mobile applications, and websites. All these programs work in some way with [APIs](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) , making it possible to develop tools on top of existing platforms without having to build secondary functionalities from scratch. It is thanks to them that we can see business locations on Google Maps, log in to different websites using a Facebook account, or even search for a ZIP code on the postal service website.
+Operating systems, browsers, mobile applications, and websites. All these programs work in some way with [APIs](/en/o-que-e-api-entenda-de-uma-maneira-simples/) , making it possible to develop tools on top of existing platforms without having to build secondary functionalities from scratch. It is thanks to them that we can see business locations on Google Maps, log in to different websites using a Facebook account, or even search for a ZIP code on the postal service website.
 
 The business world has started paying more attention to this idea, and to develop quality solutions it's also necessary to understand that there are different types within the API universe. The most common are: public API, private API, and partner API.
 
@@ -71,6 +71,6 @@ Some key benefits of a private API include:
 
 ### Each model has its advantages.
 
-All these API formats have their strategic and practical advantages when applied. It's important to analyze the main needs of your business to choose the model – or models – that offer the best solutions. Take the opportunity to continue reading about the subject and see [Internal or Private APIs: Discover 5 Benefits!](https://blog.vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/) If you are designing a business model based on APIs or if you need help choosing which model to start with, [talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro) ; we can help you develop the best strategy!
+All these API formats have their strategic and practical advantages when applied. It's important to analyze the main needs of your business to choose the model – or models – that offer the best solutions. Take the opportunity to continue reading about the subject and see [Internal or Private APIs: Discover 5 Benefits!](/en/api-interna-e-privada-conheca-5-beneficios/) If you are designing a business model based on APIs or if you need help choosing which model to start with, [talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro) ; we can help you develop the best strategy!
 
 **Did you like the post? Subscribe to our newsletter and** **follow the blog** **by email, no spam, of course!**

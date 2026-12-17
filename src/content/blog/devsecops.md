@@ -69,7 +69,6 @@ Porém, a segurança eficiente do DevOps requer mais do que novas ferramentas. E
 
 Essa nova abordagem requer um novo mindset, mudança cultural a ser encarada e integrada por todos os setores da empresa.
 
-[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## **Integração e Automação são as chaves para o êxito do DevSecOps**
 

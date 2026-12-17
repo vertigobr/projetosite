@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Se você já está convencido de que irá adotar uma **Plataforma de** **Portal** para criar ou melhorar a **Experiência Digital** do seu cliente, agora é hora de se inteirar sobre quais são os pontos mais importantes em seu planejamento, para que possa executar o projeto da melhor forma possível. Aqui na [Vertigo](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal), usamos fortemente o [Liferay](http://blog.vertigo.com.br/liferay-como-ferramenta-de-portal/), como **Plataforma Digital.**
+Se você já está convencido de que irá adotar uma **Plataforma de** **Portal** para criar ou melhorar a **Experiência Digital** do seu cliente, agora é hora de se inteirar sobre quais são os pontos mais importantes em seu planejamento, para que possa executar o projeto da melhor forma possível. Aqui na [Vertigo](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal), usamos fortemente o [Liferay](/liferay-como-ferramenta-de-portal/), como **Plataforma Digital.**
 
 A seguir, vamos indicar alguns pontos que devem ser observados, com atenção, para que você obtenha sucesso na construção da sua plataforma digital:
 
@@ -28,7 +28,7 @@ Portais muitas vezes enfrentam o perigo de prometer muito e entregar pouco. Embo
 
 Por outro lado, um Portal que começa com esforços de um único departamento pode crescer para abranger um maior alcance, e assim mostrar para outras unidades de negócio dentro da empresa, as vantagens de aderir à utilização daquele portal, mas é bem verdade que os proprietários originais dificilmente vão encontrar mais alguém disposto a assumir a responsabilidade.
 
-Ambas as situações podem ser corrigidas pelo alinhamento das estratégias do portal com a visão da empresa, com a estratégia do negócio, assegurando patrocínios da gerência sênior. Na maioria dos casos, faz sentido definir o portal como a base para a política e estratégia de internet (incluindo o site, extranet, [intranet](http://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/)) da empresa.
+Ambas as situações podem ser corrigidas pelo alinhamento das estratégias do portal com a visão da empresa, com a estratégia do negócio, assegurando patrocínios da gerência sênior. Na maioria dos casos, faz sentido definir o portal como a base para a política e estratégia de internet (incluindo o site, extranet, [intranet](/o-que-nao-pode-faltar-na-sua-intranet/)) da empresa.
 
 Em resumo: **Qual objetivo de Negócio esse Portal vai atender?**
 
@@ -54,7 +54,7 @@ Para evitar estas situações, aconselha-se:
 
 ## 3. Trabalhe com software que você confie
 
-Aqui na Vertigo, quando o assunto é a criação de Plataforma de Portal, optamos pelo Liferay ([Líder no quadrante mágico pelo sexto ano](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/)) que é um software de código aberto que oferece benefícios como: baixo custo de aquisição, acesso ao código-fonte para customizar o software, ferramenta de busca, integração com ERP, página pública e privada, entre outros.
+Aqui na Vertigo, quando o assunto é a criação de Plataforma de Portal, optamos pelo Liferay ([Líder no quadrante mágico pelo sexto ano](/liferay-lider-em-portais-horizontais-pelo-sexto-ano/)) que é um software de código aberto que oferece benefícios como: baixo custo de aquisição, acesso ao código-fonte para customizar o software, ferramenta de busca, integração com ERP, página pública e privada, entre outros.
 
 É claro, encontrar um fornecedor que ofereça suporte, indenização e desenvolvimento contínuo é a chave para atingir o objetivo do seu Portal.
 
@@ -64,7 +64,6 @@ Empresas muitas vezes cometem o erro de tomar uma abordagem “big bang” para 
 
 O ideal é produzir partes e submete-las a avaliação dos usuários. Isto irá assegurar que eles estão recebendo o que eles querem/necessitam.
 
-[](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 5. Pense além do portal
 

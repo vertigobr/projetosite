@@ -121,4 +121,4 @@ We understand the importance of process automation for companies, as this practi
 
 Therefore, implementing solutions that utilize agile methodologies and encourage integration between teams is necessary for those who wish to achieve the best results.
 
-Speak with [our team of experts](/en/sobre/) ; we are ready to assist you and be your right-hand partner in the digital transformation process.
+Speak with [our team of experts](/en/contato/) ; we are ready to assist you and be your right-hand partner in the digital transformation process.

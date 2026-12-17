@@ -77,7 +77,7 @@ The Masterclass prepares technology, product, and business leadership to execute
 
 ### **Why start with a free Vertigo diagnosis?**
 
-For leaders who aren't yet sure exactly where their organization is on this journey, the **[Vertigo AI Maturity Model (VAIM)](https://diagnosticoai.vertigo.com.br/)** is a free diagnostic tool that maps the level of AI maturity and identifies structural gaps before any team redesign. It's the natural starting point for those who want to arrive at the Masterclass with clarity about priorities. Talk to **[our sales team](/en/sobre/)** ; we're ready to answer your questions.
+For leaders who aren't yet sure exactly where their organization is on this journey, the **[Vertigo AI Maturity Model (VAIM)](https://diagnosticoai.vertigo.com.br/)** is a free diagnostic tool that maps the level of AI maturity and identifies structural gaps before any team redesign. It's the natural starting point for those who want to arrive at the Masterclass with clarity about priorities. Talk to **[our sales team](/en/contato/)** ; we're ready to answer your questions.
 
 ## **FAQ**
 

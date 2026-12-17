@@ -88,4 +88,4 @@ Through our [partnership with Neo4j](/en/vertigo-tecnologia-e-neo4j-anunciam-par
 
 We partner with innovative leaders who seek to build an agile operation capable of implementing new strategies, experimenting with business models, and creating new solutions through the adoption of digital technologies.
 
-Speak to our [sales team](/en/sobre/) ; we are ready to answer your questions.
+Speak to our [sales team](/en/contato/) ; we are ready to answer your questions.

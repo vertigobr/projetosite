@@ -66,6 +66,6 @@ Role-based access control and workspaces allow users to assign administrative pr
 
 KE 2020 introduces significant improvements to Kong Manager and the Developer Portal to deliver a significantly updated user experience. Both products provide simplified permissions and simpler management workflows, as well as greater flexibility to facilitate maximum utilization. The latest version of the Developer Portal makes customization even easier and reduces integration friction to provide an optimal developer experience, both internally and externally. 
 
-To learn more about how this tool can help with your company's digital transformation, [speak to one of our experts](/en/sobre/).
+To learn more about how this tool can help with your company's digital transformation, [speak to one of our experts](/en/contato/).
 
 ## Fill out the form below to speak with our experts!

@@ -94,7 +94,7 @@ To reduce costs and save resources in the long term, the public sector needs to 
 Liferay has been a Leader in Gartner's Magic Quadrant for Digital Experience Platforms for over 11 years. Together with Liferay Analytics Cloud and Liferay Commerce, the platform boasts over 70 native features to optimize processes and improve experience delivery. 
 Vertigo Tecnologia, in addition to being a Liferay PLATINUM Partner, the highest level in the partnership program, was recognized as... [Liferay Partner of the Year Latam 2019/2020](/en/vertigo-premiada-no-liferay-partner-of-the-year-latam-2019-2020/) based on performance in sales and in the technical delivery of solutions on digital platforms.
 It is also the first Liferay partner in Latin America and the second in the world to achieve this. [DXP Cloud Specialized Partner Seal](/en/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/), by offering cloud solutions with the highest degree of excellence, delivering to clients the best recommended practices of the most modern Liferay stack for managing cloud experiences. 
-If you'd like to learn more about how our digital platform, DevSecOps, APIs, and Liferay services can help public institutions drive digital transformation, [contact us](/en/sobre/)We will be delighted to present our services!
+If you'd like to learn more about how our digital platform, DevSecOps, APIs, and Liferay services can help public institutions drive digital transformation, [contact us](/en/contato/)We will be delighted to present our services!
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 

@@ -13,7 +13,6 @@ featuredImage: "2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
 seo:
   title: "O que é API? Entenda de uma maneira simples"
   description: "Uma API permite que aconteça troca de informações entre dois ou mais sistemas. Nosso artigo mergulha no assunto, falando detalhadamente sobre a tecnologia e citando exemplos famosos. Além disso, temos um super material que te ensinará a modernizar seus sistemas legados com APIs. Venha com a gente!"
-  canonical: "http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples"
   ogImage: "2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
   robots: "index, follow"
 ---
