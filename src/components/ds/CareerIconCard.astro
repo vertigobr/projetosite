@@ -1,0 +1,27 @@
+---
+// Card com ícone do DS, título, texto e lista opcional (motivos e valores da página de carreiras).
+import Card from "./Card.astro";
+import Icon from "./Icon.astro";
+interface Props { icon: string; title: string; text?: string; items?: string[]; check?: boolean }
+const { icon, title, text, items = [], check = false } = Astro.props;
+---
+<Card padding={32} class="career-card">
+  <span class="chip"><Icon name={icon} size={28} /></span>
+  <h3 class="t-h4">{title}</h3>
+  {text && <p>{text}</p>}
+  {items.length > 0 && (
+    <ul class:list={{ checks: check }}>
+      {items.map((i) => <li>{check && <Icon name="check" size={20} />}<span>{i}</span></li>)}
+    </ul>
+  )}
+</Card>
+<style>
+  :global(.career-card) { height: 100%; gap: var(--space-4); }
+  .chip { display: grid; place-items: center; width: 52px; height: 52px; border-radius: var(--radius-md); background: var(--blue-50); color: var(--blue-700); }
+  h3, p { margin: 0; }
+  h3 { color: var(--text-strong); }
+  ul { margin: 0; padding-left: 1.2em; display: grid; gap: var(--space-2); font: var(--text-type-body); }
+  ul.checks { list-style: none; padding: 0; }
+  ul.checks li { display: flex; gap: var(--space-2); align-items: flex-start; }
+  ul.checks :global(.icon) { color: var(--text-accent); margin-top: 2px; }
+</style>
