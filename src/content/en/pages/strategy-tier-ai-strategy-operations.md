@@ -23,7 +23,7 @@ seo:
 
 The solution **AI Strategy & Operations** We support organizations in evolving from a structured technology base to smarter, data-driven, and AI-powered operations. We define strategies, governance, and roadmaps that connect AI to business operations and decision-making, increasing efficiency, control, and predictability. This solution leverages the value of technological modernization by transforming data, platforms, and observability into actionable intelligence.
 
-What challenges does it solve?
+## What challenges does it solve?
 
 - AI strategies that are fragmented or disconnected from business priorities.
 - The use of AI without clear governance increases operational and reputational risks.
@@ -31,7 +31,7 @@ What challenges does it solve?
 - Difficulty in transforming operational data and events into intelligent decisions.
 - Reactive operations, with high costs and low predictability.
 
-Benefits for your business
+## Benefits for your business
 
 - A clear strategy for AI adoption focused on real value and impact.
 - Smarter, more predictive, and more efficient operations.

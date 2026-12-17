@@ -26,7 +26,7 @@ The Ombudsman acts as a second instance. Before registering your complaint, we r
 
 Customer service inquiries can be made via email [**at ouvidoria@vertigo.com.br**](mailto:ouvidoria@vertigo.com.br) or through the form on this page.
 
-**Important**
+### Important
 
 The Customer Service Channel should not be used for technical support requests. For complaints, please use the appropriate page [**by clicking here**](/en/whistleblower-channel/).
 

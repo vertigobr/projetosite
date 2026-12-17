@@ -9,7 +9,9 @@ import { contentPaths } from "../lib/paths";
 export const getStaticPaths = () => contentPaths("pt");
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
+const isTier = /-tier-/.test(entry.data.url ?? "");
+const isDoc = /^\/(en\/)?(politica-de-privacidade|canal-de-denuncias|ouvidoria)\/$/.test(entry.data.url ?? "");
 ---
 {entry.collection.startsWith("blog") ? (
   <PostLayout post={entry}><Content /></PostLayout>
@@ -20,6 +22,9 @@ const { Content } = await render(entry);
     seo={entry.data.seo}
     formId={entry.data.hubspotForm}
     formTitle={entry.data.formTitle}
+    kind={isTier ? "tier" : isDoc ? "doc" : "page"}
+    path={entry.data.url}
+    headings={headings}
   >
     <Content />
   </PageLayout>

@@ -23,7 +23,7 @@ seo:
 
 A solução **Go to Cloud** orienta empresas em toda a jornada de migração e adoção de nuvem, desde o diagnóstico e readiness assessment até a arquitetura, governança, segurança e FinOps. Nosso objetivo é garantir uma transição segura, escalável e financeiramente eficiente, permitindo que a organização aproveite plenamente a elasticidade e a resiliência da nuvem.
 
-Quais desafios resolve?
+## Quais desafios resolve?
 
 - Ambientes on-premises caros, rígidos e pouco escaláveis
 - Falta de padronização e governança em múltiplas nuvens
@@ -31,7 +31,7 @@ Quais desafios resolve?
 - Operações manuais e sem observabilidade
 - Incerteza sobre custos, consumo e otimização operacional
 
-Ganhos para o seu negócio
+## Ganhos para o seu negócio
 
 - Ambientes cloud alinhados a boas práticas globais
 - Redução significativa de custos operacionais e desperdícios

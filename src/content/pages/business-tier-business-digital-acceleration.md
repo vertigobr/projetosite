@@ -23,7 +23,7 @@ seo:
 
 Conheça nossas soluções que aceleram a transformação digital de empresas com foco em automação, marketing digital, onboarding, experiência do usuário e inteligência operacional. Elas combinam plataformas modernas e práticas ágeis para melhorar a produtividade, reduzir custos e acelerar resultados de negócios.
 
-Quais desafios resolvem?
+## Quais desafios resolvem?
 
 - Lentidão nos processos internos e dependência de atividades manuais
 - Dificuldade para integrar marketing, vendas e operações
@@ -31,7 +31,7 @@ Quais desafios resolvem?
 - Baixa observabilidade dos fluxos digitais
 - Experiências inconsistentes que prejudicam retenção e conversão
 
-Ganhos para o seu negócio
+## Ganhos para o seu negócio
 
 - Processos automatizados com mais eficiência e menor custo
 - Aumento de conversão e engajamento em jornadas digitais

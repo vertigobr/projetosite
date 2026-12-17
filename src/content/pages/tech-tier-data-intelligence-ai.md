@@ -23,7 +23,7 @@ seo:
 
 Nossa solução de **Data, Intelligence & AI** reúne ofertas que estruturam dados, criam pipelines robustos, aplicam inteligência analítica e operacionalizam IA em escala. Através de Graph Database, Data Engineering, Machine Learning, IA Preditiva, LLM privada e automação de análises, garantimos que empresas extraiam valor real de seus dados com segurança e governança.
 
-Quais desafios resolve?
+## Quais desafios resolve?
 
 - Dados espalhados, não estruturados e sem padrão
 - Dificuldade em gerar insights confiáveis e acionáveis
@@ -31,7 +31,7 @@ Quais desafios resolve?
 - Falta de governança e risco de exposição indevida de dados
 - Baixa performance em consultas complexas e análises profundas
 
-Ganhos para o seu negócio
+## Ganhos para o seu negócio
 
 - Dados organizados, governados e prontos para uso
 - Insights aprofundados, inclusive com grafos e análises avançadas

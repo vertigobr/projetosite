@@ -23,7 +23,7 @@ seo:
 
 Nossa solução de **Platform Engineering** estrutura plataformas internas que habilitam times de tecnologia a entregar software com autonomia, segurança e velocidade. Por meio de um Internal Developer Portal (IDP), combinando GitOps, CI/CD, microsserviços, Kubernetes, observabilidade e SRE, criamos ambientes padronizados que reduzem a complexidade e suportam o Fast Flow em escala empresarial.
 
-Quais desafios resolve?
+## Quais desafios resolve?
 
 - Times sobrecarregados com infraestrutura complexa
 - Falta de padronização entre ambientes e pipelines
@@ -31,7 +31,7 @@ Quais desafios resolve?
 - Baixa confiabilidade e problemas frequentes em produção
 - Dificuldade para escalar microsserviços e arquiteturas modernas
 
-Ganhos para o seu negócio
+## Ganhos para o seu negócio
 
 - Autonomia dos times com um IDP completo
 - Deploys mais rápidos, seguros e observáveis

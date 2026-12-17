@@ -23,7 +23,7 @@ seo:
 
 Our solution **API & Integration** We ensure that companies build a robust, secure, and scalable API strategy, enabling integration between systems, microservices, and platforms. We deliver to your business API Management, API Gateway, APIOps, iPaaS, API discovery and catalog, interoperability, and complete governance of the integration lifecycle.
 
-What challenges does it solve?
+## What challenges does it solve?
 
 - Fragile, slow, or fault-prone integrations
 - Difficulty in scaling digital products due to a lack of standardized APIs.
@@ -31,7 +31,7 @@ What challenges does it solve?
 - Dependency on point-to-point integrations
 - Limitations in modernizing legacy systems
 
-Benefits for your business
+## Benefits for your business
 
 - Secure and highly scalable integration ecosystem
 - Standardized APIs that accelerate product delivery.
