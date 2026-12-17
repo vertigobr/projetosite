@@ -1,0 +1,17 @@
+---
+// Card de parceiro: logo em área fixa e o texto da parceria. `badge` marca o selo (quadrado) da Claude Partner Network.
+import Card from "./Card.astro";
+interface Props { name: string; logo: string; text: string; badge?: boolean }
+const { name, logo, text, badge = false } = Astro.props;
+---
+<Card padding={32} class="partner-card">
+  <div class="logo"><img class:list={{ badge }} src={logo} alt={name} loading="lazy" /></div>
+  <p>{text}</p>
+</Card>
+<style>
+  :global(.partner-card) { height: 100%; gap: var(--space-4); }
+  .logo { height: 96px; display: flex; align-items: center; }
+  .logo img { max-height: 80px; max-width: 200px; width: auto; object-fit: contain; }
+  .logo img.badge { height: 96px; max-height: 96px; width: auto; }
+  p { margin: 0; }
+</style>
