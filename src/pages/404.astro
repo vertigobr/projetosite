@@ -1,0 +1,22 @@
+---
+// Servida pelo Cloudflare Pages para qualquer URL inexistente, em qualquer idioma: texto nos dois.
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/ds/PageHero.astro";
+import Section from "../components/ds/Section.astro";
+import Button from "../components/ds/Button.astro";
+---
+<Layout title="Página não encontrada" seo={{ robots: "noindex, nofollow", title: "Página não encontrada - Vertigo" }}>
+  <PageHero eyebrow="404" title="Página não encontrada" lead="Page not found" />
+  <Section>
+    <p class="t-lead">O endereço pode ter mudado ou o conteúdo não existe mais. Comece pela página inicial ou busque no blog.</p>
+    <p class="t-lead">The address may have changed or the content no longer exists. Start from the home page or search the blog.</p>
+    <p class="actions">
+      <Button href="/" variant="primary">Página inicial</Button>
+      <Button href="/blog/" variant="secondary">Blog</Button>
+      <Button href="/en/" variant="secondary">English</Button>
+    </p>
+  </Section>
+</Layout>
+<style>
+  .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+</style>

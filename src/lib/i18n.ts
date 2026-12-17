@@ -17,7 +17,8 @@ export const href = (lang: Lang, path: string) =>
 export const stripLang = (path: string) => (path === "/en" ? "/" : path.replace(/^\/en(?=\/)/, ""));
 
 /** O mesmo caminho no outro idioma (bandeiras). */
-export const pathIn = (lang: Lang, path: string) => href(lang, stripLang(path));
+// /404.html não existe em /en/: o seletor de idioma da página de erro leva à home de cada idioma.
+export const pathIn = (lang: Lang, path: string) => href(lang, /^\/404(\.html|\/)?$/.test(path) ? "/" : stripLang(path));
 
 const pt = {
   htmlLang: "pt-BR",

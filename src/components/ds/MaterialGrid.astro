@@ -4,8 +4,8 @@ import MaterialCard from "./MaterialCard.astro";
 import MaterialFilter from "./MaterialFilter.astro";
 import { categoryOptions, type Material } from "../../lib/materiais";
 import { langOf } from "../../lib/i18n";
-interface Props { items: Material[]; allLabel: string; filterLabel: string; emptyText: string }
-const { items, allLabel, filterLabel, emptyText } = Astro.props;
+interface Props { items: Material[]; allLabel: string; filterLabel: string; emptyText: string; level?: 2 | 3 }
+const { items, allLabel, filterLabel, emptyText, level } = Astro.props;
 const en = langOf(Astro.url) === "en";
 const unit = en ? ["material", "materials"] : ["material", "materiais"];
 ---
@@ -15,7 +15,7 @@ const unit = en ? ["material", "materials"] : ["material", "materiais"];
     <p class="count t-small" role="status" aria-live="polite" data-count>{items.length} {items.length === 1 ? unit[0] : unit[1]}</p>
   </div>
   <div class="cards" data-grid>
-    {items.map((item) => <div class="cell" data-cats={item.categories.join(" ")}><MaterialCard item={item} /></div>)}
+    {items.map((item) => <div class="cell" data-cats={item.categories.join(" ")}><MaterialCard item={item} level={level} /></div>)}
   </div>
   <p class="empty" data-empty hidden>{emptyText}</p>
 </div>

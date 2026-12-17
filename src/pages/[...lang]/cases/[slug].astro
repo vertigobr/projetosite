@@ -12,14 +12,15 @@ const lang = langOf(Astro.url);
 const { Content } = await render(entry);
 const tr = lang === "en" ? (en as Record<string, { title: string; description: string }>)[entry.id] : undefined;
 const slug = entry.id;
+const description = (tr?.description ?? entry.data.description ?? entry.data.excerpt ?? "").replace(/\s*\[…\]$/, "…") || undefined;
 ---
 <CaseLayout
   title={tr?.title ?? entry.data.title}
-  seo={entry.data.seo}
+  seo={{ ...entry.data.seo, description: entry.data.seo.description ?? description }}
   categories={entry.data.caseCategories}
   image={entry.data.featuredImage}
   externalUrl={entry.data.externalUrl}
-  description={tr?.description}
+  description={description}
   slug={slug}
 >
   {!tr && <Content />}

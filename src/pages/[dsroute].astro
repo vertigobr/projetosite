@@ -21,7 +21,8 @@ import Pagination from "../components/ds/Pagination.astro";
 import { getCollection } from "astro:content";
 import PostCard from "../components/ds/PostCard.astro";
 
-export const getStaticPaths = () => [{ params: { dsroute: "_ds" } }];
+// Só existe em dev, ou no build com SITE_DS=1: o catálogo interno não vai para produção.
+export const getStaticPaths = () => (import.meta.env.DEV || process.env.SITE_DS === "1" ? [{ params: { dsroute: "_ds" } }] : []);
 const posts = (await getCollection("blog")).slice(0, 3);
 const tones = ["blue", "navy", "grey", "success", "warning", "error"] as const;
 ---

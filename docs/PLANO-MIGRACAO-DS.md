@@ -128,3 +128,11 @@ Checagens novas: `npm run check:tokens` falha quando um `var(--x)` não está de
 - `tools/prune-originals.mjs` roda após o build: o Astro emite o original de toda imagem importada por glob, e o script remove os não referenciados.
 - Redirects (nginx): `?p=`/`?page_id=` (`docker/legacy-ids.mjs`), `/wp-content/uploads/*` → versão otimizada (mapa gerado no build) ou 410, PDFs → `/files/`.
 - Removidos: `raw-html/`, `scripts/`, extratores Python, `public/wp-content`, `public/theme`, `src/data/pages.json`, manifestos do dump, `data/site-chrome.json`, serviço `tools` do compose.
+
+## Fase 5: resultado
+
+- Links internos quebrados: de 1433 para 0 (`npm run check:links` falha se houver). Links para posts em inglês que apontavam para slugs do site antigo foram religados ao conteúdo equivalente por similaridade de título (revisado); páginas que não existem mais (landing pages, categorias antigas) viraram texto sem link; `/parcerias/*` → `/parceiros/`, produtos (mulesoft, kong…) → arquivo de tag.
+- Hospedagem: Cloudflare Pages. Docker/nginx removidos; `_redirects`, `_headers` e a Function de `?p=` testados com `wrangler pages dev` (workerd).
+- `robots.txt`, sitemap, página 404 própria, meta description nos 14 cases que não tinham.
+- `/_ds/` fora da produção (`SITE_DS=1` inclui).
+- Lighthouse (mobile, servidor local): desempenho 99–100, acessibilidade 100, SEO 100, boas práticas 96 (a perda é só o erro de console por GTM/HubSpot bloqueados no sandbox).

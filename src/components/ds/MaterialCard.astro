@@ -4,14 +4,15 @@ import Icon from "./Icon.astro";
 import Img from "./Img.astro";
 import type { Material } from "../../lib/materiais";
 import { langOf, ui } from "../../lib/i18n";
-interface Props { item: Material }
-const { item } = Astro.props;
+interface Props { item: Material; level?: 2 | 3 }
+const { item, level = 3 } = Astro.props;
+const H = `h${level}`;
 const more = ui(langOf(Astro.url)).learnMore;
 ---
 <a class="vtg-card vtg-card--interactive mat" href={item.href} target={item.external ? "_blank" : undefined} rel={item.external ? "noopener" : undefined} data-cats={item.categories.join(" ")}>
   {item.image && <Img src={item.image} alt="" widths={[400, 800]} sizes="(min-width: 1024px) 384px, 100vw" />}
   <span class="body">
-    <h3 class="t-h4">{item.title}</h3>
+    <H class="t-h4">{item.title}</H>
     {item.description && <span class="desc">{item.description}</span>}
     <span class="more">{more}<Icon name="arrow_forward" size={16} /></span>
   </span>

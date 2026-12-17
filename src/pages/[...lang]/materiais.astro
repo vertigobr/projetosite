@@ -19,6 +19,6 @@ const all = lang === "en" ? "All" : "Todos";
 <Layout title={t.materials} seo={page?.data.seo}>
   <PageHero eyebrow={t.materials} title={lang === "en" ? "Our Case Studies and Ebooks" : "Nossos Cases e Ebooks"} />
   <Section>
-    <MaterialGrid items={items} allLabel={all} filterLabel={t.category} emptyText={t.noMaterials} />
+    <MaterialGrid items={items} allLabel={all} filterLabel={t.category} emptyText={t.noMaterials} level={2} />
   </Section>
 </Layout>

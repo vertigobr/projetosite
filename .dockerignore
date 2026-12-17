@@ -1,8 +1,0 @@
-.git
-node_modules
-dist
-.astro
-docs
-tools/.cache
-**/__pycache__
-.DS_Store
