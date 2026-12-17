@@ -1,6 +1,7 @@
 ---
 title: "The financial sector in 2026: AI, Open Finance, BaaS, and the trends that are already changing the rules."
-slug: "setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias"
+url: "/en/setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias/"
+lang: "en"
 date: "2026-04-14T10:00:00"
 modified: "2026-04-09T17:40:34"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["ia", "setor-financeiro"]
 tags: ["ia", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
 featuredImageAlt: "Setor Financeiro"
-wpId: 169659
-originalUrl: "https://vertigo.com.br/setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The financial sector in 2026: AI, Open Finance, BaaS, and the trends that are already changing the rules - Vertigo"
   description: "AI, Open Finance, and BaaS are already changing the rules of the financial sector. Understand the trends and how to position your institution ahead."

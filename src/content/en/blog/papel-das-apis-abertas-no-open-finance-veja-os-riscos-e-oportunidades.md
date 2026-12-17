@@ -1,6 +1,7 @@
 ---
 title: "The role of open APIs in Open Finance: see the risks and opportunities."
-slug: "papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades"
+url: "/en/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/"
+lang: "en"
 date: "2025-05-21T09:59:08"
 modified: "2026-02-02T20:42:29"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In the context of the financial sector's digital transformation, few c
 categories: ["apis", "setor-financeiro"]
 tags: ["apis", "open-finance"]
 featuredImage: "/wp-content/uploads/2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
-wpId: 166074
-originalUrl: "https://vertigo.com.br/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The Role of Open APIs in Open Finance: See the Risks and Opportunities - Vertigo"
   description: "See how Open APIs impact Open Finance. Learn about risks and opportunities in the financial sector."

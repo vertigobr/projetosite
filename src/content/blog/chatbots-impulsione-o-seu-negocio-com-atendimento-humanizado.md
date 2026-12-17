@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: impulsione o seu negócio com atendimento humanizado"
-slug: "chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado"
+url: "/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
+lang: "pt"
 date: "2022-02-03T14:57:29"
 modified: "2026-02-02T20:36:41"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Você já se perguntou a importância dos chatbots para a gerar excel�
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["chatbot", "take-blip"]
 featuredImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
-wpId: 157948
-originalUrl: "https://vertigo.com.br/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-contentSource: "rest"
 seo:
   title: "Chatbots: impulsione o seu negócio com atendimento humanizado - Vertigo"
   description: "Sua empresa utiliza chatbots para realizar um atendimento humanizado? Saiba as vantagens em aplicar essa metodologia no seu negócio."

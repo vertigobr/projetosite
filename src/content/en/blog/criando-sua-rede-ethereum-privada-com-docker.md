@@ -1,6 +1,7 @@
 ---
 title: "Creating Your Private Ethereum Network with Docker – Part 1"
-slug: "criando-sua-rede-ethereum-privada-com-docker"
+url: "/en/criando-sua-rede-ethereum-privada-com-docker/"
+lang: "en"
 date: "2018-08-20T14:08:37"
 modified: "2018-08-20T14:08:37"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "This is the first article in the series “Creating Your Private Ether
 categories: ["blog", "devops"]
 tags: ["docker", "docker-blockchain", "docker-blockchain-ethereum", "docker-ethereum"]
 featuredImage: "/wp-content/uploads/2018/08/homestead-ethereum2.png"
-wpId: 2810
-originalUrl: "https://vertigo.com.br/criando-sua-rede-ethereum-privada-com-docker/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Create your own private Ethereum network with Docker now!"
   description: "The Ethereum network features extreme levels of fault tolerance, guarantees availability (zero downtime), and ensures the inviolability, immutability, and non-censorship of stored data. Learn how to create one here!"

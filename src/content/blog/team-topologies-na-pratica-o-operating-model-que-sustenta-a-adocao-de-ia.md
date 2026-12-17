@@ -1,6 +1,7 @@
 ---
 title: "Team Topologies na prática: o operating model que sustenta a adoção de IA"
-slug: "team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia"
+url: "/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/"
+lang: "pt"
 date: "2026-08-25T12:52:22"
 modified: "2026-09-10T13:36:24"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["ia", "team-topologies"]
 tags: ["ia", "team-topologies"]
 featuredImage: "/wp-content/uploads/2026/08/Team-Topologies-na-pratica.jpg"
 featuredImageAlt: "Team Topologies na prática: o operating model que sustenta a adoção de IA"
-wpId: 169926
-originalUrl: "https://vertigo.com.br/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/"
-contentSource: "rest"
 seo:
   title: "Team Topologies na prática: operating model de IA | Vertigo"
   description: "Team Topologies redesenha squads. O módulo Vertigo transforma esse redesenho em um operating model de IA que a empresa opera todo dia."

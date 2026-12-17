@@ -1,6 +1,7 @@
 ---
 title: "Anypoint Platform: Discover the leading API Management solution according to Gartner."
-slug: "anypoint-platform"
+url: "/en/anypoint-platform/"
+lang: "en"
 date: "2019-02-26T15:50:29"
 modified: "2026-02-02T20:35:51"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "If you're looking for information about MuleSoft Anypoint Platform , y
 categories: ["plataformas-de-integracao"]
 tags: ["integracao-de-api", "integracao-de-sistema", "mulesoft", "mulesoft-anypoint-platform"]
 featuredImage: "/wp-content/uploads/2026/02/anypoint-platform.jpg"
-wpId: 4001
-originalUrl: "https://vertigo.com.br/anypoint-platform/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Anypoint Platform: Discover the leading API Management solution according to Gartner."
   description: "In this article, we will highlight the most important features for those considering implementing the Anypoint Platform, which is considered a leader by Gartner."

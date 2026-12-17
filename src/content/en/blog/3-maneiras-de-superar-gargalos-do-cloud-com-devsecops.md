@@ -1,6 +1,7 @@
 ---
 title: "3 ways to overcome cloud bottlenecks with DevSecOps"
-slug: "3-maneiras-de-superar-gargalos-do-cloud-com-devsecops"
+url: "/en/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
+lang: "en"
 date: "2020-11-30T14:11:13"
 modified: "2020-11-30T14:11:13"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "You already know that DevSecOps means thinking about application infra
 categories: ["devsecops"]
 tags: ["automatizacao", "devops", "devsecops", "infraestrutura-como-codigo", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/11/blog-11.png"
-wpId: 5374
-originalUrl: "https://vertigo.com.br/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "3 ways to overcome cloud bottlenecks with DevSecOps - Vertigo"
   description: "When you automate, deliver, and integrate DevSecOps into the developer workflow, you make cloud security accessible."

@@ -1,6 +1,7 @@
 ---
 title: "What should your intranet include?"
-slug: "o-que-nao-pode-faltar-na-sua-intranet"
+url: "/en/o-que-nao-pode-faltar-na-sua-intranet/"
+lang: "en"
 date: "2015-11-05T07:54:58"
 modified: "2026-02-02T20:42:13"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "An intranet should offer certain functionalities to maximize its poten
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "liferay", "plataforma-digital", "plataforma-digital-mobile-friendly"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
-wpId: 279
-originalUrl: "https://vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Here's what your company's intranet should include:"
   description: "An intranet offers several features to maximize efficiency. These applications will benefit company productivity, and that's why they're important. In this post, you'll discover what your intranet shouldn't be without!"

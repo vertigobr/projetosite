@@ -1,6 +1,7 @@
 ---
 title: "Docker, Kubernetes e Mesos – Descubra quem é quem?"
-slug: "docker-kubernetes-mesos-orquestracao-de-containers"
+url: "/docker-kubernetes-mesos-orquestracao-de-containers/"
+lang: "pt"
 date: "2017-08-18T14:44:41"
 modified: "2026-02-02T20:38:38"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Nos deparamos com muitas perguntas quando o assunto é DevOps e Orques
 categories: ["devops"]
 tags: ["apache-mesos", "devops", "docker", "kubernetes", "marathon", "orquestracao-de-containers", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
-wpId: 1596
-originalUrl: "https://vertigo.com.br/docker-kubernetes-mesos-orquestracao-de-containers/"
-contentSource: "rest"
 seo:
   title: "Containers | Docker, Kubernetes e Mesos - É hora de saber quem é quem"
   description: "Quais as diferenças entre os Orquestradores de Containers? Conheça os benefícios e diferenças entre o Docker, Kubernetes e Mesos. Veja qual é a melhor forma de utilização de cada um destes orquestradores e como podem ajudar na conteinerização de suas aplicações."

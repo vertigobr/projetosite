@@ -1,6 +1,7 @@
 ---
 title: "How can DevOps help accelerate digital transformation amid the coronavirus pandemic?"
-slug: "como-o-devops-pode-ajudar-na-aceleracao-da-transformacao-digital-em-meio-a-pandemia-do-coronavirus"
+url: "/en/como-o-devops-pode-ajudar-na-aceleracao-da-transformacao-digital-em-meio-a-pandemia-do-coronavirus/"
+lang: "en"
 date: "2020-06-25T13:04:08"
 modified: "2020-06-25T13:04:08"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "By: Felipe Cortês Amid the coronavirus pandemic, companies are facing
 categories: ["devops", "transformacao-digital"]
 tags: ["adotar-devops", "devops", "docker", "mobile", "transformacao-digital", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2020/06/devops.png"
-wpId: 4861
-originalUrl: "https://vertigo.com.br/como-o-devops-pode-ajudar-na-aceleracao-da-transformacao-digital-em-meio-a-pandemia-do-coronavirus/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How can DevOps help accelerate digital transformation amid the coronavirus pandemic? - Vertigo"
   description: "By: Felipe Cortês Amid the coronavirus pandemic, companies are facing several problems, most of them in the digital realm. What used to be easily remedied is now costly: digital transformation within companies was already fundamental and is now becoming mandatory. One of the pillars of digitally transforming companies is the […]"

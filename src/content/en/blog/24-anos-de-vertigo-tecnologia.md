@@ -1,6 +1,7 @@
 ---
 title: "24 Years of Vertigo Technology: A Journey of Innovation, Adaptation, and Achievements"
-slug: "24-anos-de-vertigo-tecnologia"
+url: "/en/24-anos-de-vertigo-tecnologia/"
+lang: "en"
 date: "2023-07-21T14:29:06"
 modified: "2023-07-21T14:29:06"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In the constantly evolving corporate market, Vertigo Tecnologia celebr
 categories: ["a-vertigo"]
 tags: ["vertigo", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2023/07/aniversario_vertigo_24.png"
-wpId: 162367
-originalUrl: "https://vertigo.com.br/24-anos-de-vertigo-tecnologia/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "24 Years of Vertigo Technology: A Journey of Innovation, Adaptation, and Achievements - Vertigo"
   description: "Vertigo Tecnologia celebrates 24 years! Thank you to everyone who has been a part of our history! Read more."

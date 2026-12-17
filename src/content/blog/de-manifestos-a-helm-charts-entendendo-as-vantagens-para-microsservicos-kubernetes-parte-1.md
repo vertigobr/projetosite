@@ -1,6 +1,7 @@
 ---
 title: "De Manifestos a Helm Charts: Entendendo as Vantagens para Microsserviços Kubernetes (parte 1)"
-slug: "de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1"
+url: "/de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1/"
+lang: "pt"
 date: "2023-05-17T09:11:40"
 modified: "2023-05-17T09:11:40"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Neste artigo, exploraremos o conceito de Helm Charts, demonstrando com
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
-wpId: 162059
-originalUrl: "https://vertigo.com.br/de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1/"
-contentSource: "rest"
 seo:
   title: "De Manifestos a Helm Charts: Entendendo as Vantagens para Microsserviços Kubernetes (parte 1) - Vertigo"
   description: "Veja o conceito de Helm Charts e como eles podem simplificar, melhorar a implantação e gerenciamento de microsserviços Kubernetes."

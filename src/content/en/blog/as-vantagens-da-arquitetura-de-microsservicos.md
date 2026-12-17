@@ -1,6 +1,7 @@
 ---
 title: "The advantages of Microservices architecture"
-slug: "as-vantagens-da-arquitetura-de-microsservicos"
+url: "/en/as-vantagens-da-arquitetura-de-microsservicos/"
+lang: "en"
 date: "2020-05-11T07:26:12"
 modified: "2020-05-11T07:26:12"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "Regardless of the sector you work in, you've already learned this or will soon: the era of monolithic service architectures is over. In other words, the time of a complex system where all business functions were implemented in a single process is gone. Therefore, as the need for greater agility takes priority, organizations of all […]"
 categories: ["microsservicos"]
 featuredImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
-wpId: 4716
-originalUrl: "https://vertigo.com.br/as-vantagens-da-arquitetura-de-microsservicos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The advantages of Microservices architecture - Vertigo"
   description: "Regardless of the sector you work in, you've already learned this or will soon: the era of monolithic service architectures is over. In other words, the time of a complex system where all business functions were implemented in a single process is gone. Therefore, as the need for greater agility takes priority, organizations […]"

@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps – Tudo que você precisa saber para sua estratégia de segurança digital"
-slug: "devsecops"
+url: "/devsecops/"
+lang: "pt"
 date: "2018-09-26T14:12:24"
 modified: "2018-09-26T14:12:24"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["blog", "devops"]
 tags: ["devops", "devsecops", "docker"]
 featuredImage: "/wp-content/uploads/2018/09/BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "DevSecOps: tudo sobre"
-wpId: 2992
-originalUrl: "https://vertigo.com.br/devsecops/"
-contentSource: "rest"
 seo:
   title: "Você já ouviu falar no conceito DevSecOps, a evolução do DevOps?"
   description: "Para muitos especialistas DevSecOps é uma evolução do DevOps, a medida em que traz para o método o fator-chave Segurança. Leia mais."

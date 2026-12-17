@@ -1,6 +1,7 @@
 ---
 title: "Como utilizar DevOps para aumentar a produtividade do seu time de TI"
-slug: "como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti"
+url: "/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
+lang: "pt"
 date: "2018-08-01T14:22:48"
 modified: "2026-02-02T20:37:26"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Dar agilidade nas entregas das demandas que ocorrem entre os profissio
 categories: ["blog", "devops"]
 tags: ["como-devops-pode-me-ajudar", "devops", "pratica-devops"]
 featuredImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
-wpId: 2607
-originalUrl: "https://vertigo.com.br/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
-contentSource: "rest"
 seo:
   title: "Como utilizar DevOps para aumentar a produtividade do seu time de TI?"
   description: "Dar agilidade nas entregas das demandas que ocorrem entre os profissionais da Tecnologia da Informação. Esse é um dos principais objetivos do DevOps. A prática vem para otimizar o trabalho de desenvolvedores de software e profissionais de operação e infra. Veja mais sobre o assunto!"

@@ -1,6 +1,7 @@
 ---
 title: "Cloud Computing: 5 tips to increase security in the AWS environment"
-slug: "cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws"
+url: "/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/"
+lang: "en"
 date: "2022-07-21T15:32:44"
 modified: "2026-02-02T20:36:49"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Implementing cloud computing solutions is an important step in a digit
 categories: ["cloud-native"]
 tags: ["aws", "cloud-computing", "cloud-native"]
 featuredImage: "/wp-content/uploads/2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
-wpId: 160652
-originalUrl: "https://vertigo.com.br/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud Computing: 5 tips to increase security in the AWS environment - Vertigo"
   description: "Learn how to increase the security of your AWS environment and take advantage of the benefits of your cloud environment. Read more!"

@@ -1,6 +1,7 @@
 ---
 title: "7 Steps to Creating a Trustworthy API"
-slug: "7-passos-para-criar-uma-api-confiavel"
+url: "/en/7-passos-para-criar-uma-api-confiavel/"
+lang: "en"
 date: "2016-06-03T07:34:35"
 modified: "2026-02-02T20:35:28"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The creation of APIs (Application Programming Interfaces) is becoming 
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade", "estavel", "mulesoft", "mundo-das-apis", "vertigo", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
-wpId: 1588
-originalUrl: "https://vertigo.com.br/7-passos-para-criar-uma-api-confiavel/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "7 Steps to Creating a Trusted API | Vertigo Technology"
   description: "This post outlines 7 steps to creating a reliable API. New businesses that need scalability may also need an API!"

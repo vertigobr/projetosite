@@ -1,6 +1,7 @@
 ---
 title: "The Government and its APIs"
-slug: "como-apis-podem-ser-uteis-para-o-governo"
+url: "/en/como-apis-podem-ser-uteis-para-o-governo/"
+lang: "en"
 date: "2018-03-12T15:00:39"
 modified: "2026-02-02T20:36:55"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Connectivity is truly impressive and is becoming increasingly widespre
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-e-governo", "api-federal", "api-governo-federal", "carioca-digital", "educacao", "transparencia"]
 featuredImage: "/wp-content/uploads/2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
-wpId: 567
-originalUrl: "https://vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The Government and its APIs - They are also useful for the public sector!"
   description: "With advancements in information technology within the private sector, we can highlight some government APIs that utilize interesting data that can aid in the strategic planning of society and businesses. Learn all about it here!"

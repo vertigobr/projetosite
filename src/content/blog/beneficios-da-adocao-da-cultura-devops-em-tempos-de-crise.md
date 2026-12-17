@@ -1,6 +1,7 @@
 ---
 title: "Benefícios da adoção da cultura Devops em tempos de crise"
-slug: "beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise"
+url: "/beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise/"
+lang: "pt"
 date: "2020-07-09T14:57:39"
 modified: "2020-07-09T14:57:39"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Por: Carlos Aiello Em meio a um cenário de tantas incertezas devido �
 categories: ["devops"]
 tags: ["devops", "microservices", "transformacao-digital", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2020/07/blog-3-1.png"
-wpId: 4987
-originalUrl: "https://vertigo.com.br/beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise/"
-contentSource: "rest"
 seo:
   title: "Benefícios da adoção da cultura Devops em tempos de crise - Vertigo"
   description: "Por: Carlos Aiello Em meio a um cenário de tantas incertezas devido à atual pandemia protagonizada pelo coronavírus (COVID-19), é natural que surjam dúvidas pela falta de previsibilidade econômica, problemas na saúde pública e falta de conhecimento de como o mundo se comportará a curto e médio prazo. É um cenário inédito na sociedade contemporânea, [&hellip;]"

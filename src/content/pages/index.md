@@ -1,16 +1,15 @@
 ---
 title: "Home"
-slug: "home"
+url: "/"
+lang: "pt"
 date: "2025-11-18T20:02:18"
 modified: "2026-09-23T19:22:23"
 status: "publish"
 author: "admin"
 excerpt: "Fly your business Mais de 25 anos de Inteligência Digital para acelerar a transformação de negócios. Converse com um Consultor Inteligente. Ágil. Digital. Somos uma consultoria de tecnologia que integra estratégia, dados, cloud e inteligência artificial para acelerar resultados de negócio. Há mais de 25 anos, apoiamos executivos que precisam mover suas organizações sem perder […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 65
-originalUrl: "https://vertigo.com.br/"
-contentSource: "live-html"
+heading: "Fly your business"
+heroImage: "/theme/bg/vertigo-hero-home.jpg"
 seo:
   title: "Vertigo - Digital Intelligence For Business"
   description: "Mais de 25 anos de Inteligência Digital, integrando estratégia, dados, cloud e inteligência artificial para acelerar resultados de negócio."
@@ -18,8 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-# Fly your business
 
 Mais de 25 anos de Inteligência Digital para acelerar a transformação de negócios.
 

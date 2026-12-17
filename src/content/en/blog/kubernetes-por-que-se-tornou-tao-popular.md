@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes – Why has it become so popular?"
-slug: "kubernetes-por-que-se-tornou-tao-popular"
+url: "/en/kubernetes-por-que-se-tornou-tao-popular/"
+lang: "en"
 date: "2021-08-05T09:40:21"
 modified: "2026-02-02T20:40:30"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Closely linked to DevOps practices, Kubernetes – or K8S, as it is al
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/kubernetes-por-que-se-tornou-tao-popular.png"
-wpId: 156997
-originalUrl: "https://vertigo.com.br/kubernetes-por-que-se-tornou-tao-popular/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kubernetes - Why has it become so popular? - Vertigo"
   description: "See why Kubernetes has become so popular for organizing code in containers. Read our blog and stay informed."

@@ -1,16 +1,16 @@
 ---
 title: "Blog"
-slug: "blog"
+url: "/blog/"
+lang: "pt"
 date: "2025-11-26T21:50:23"
 modified: "2026-02-20T01:19:39"
 status: "publish"
 author: "admin"
 excerpt: "BLOG Conteúdos exclusivos Fique por dentro de conteúdos sobre tecnologia e tendências sobre transformação digital para empresas. SAIBA MAIS SAIBA MAIS SAIBA MAIS SAIBA MAIS SAIBA MAIS SAIBA MAIS SAIBA MAIS SAIBA MAIS SAIBA MAIS"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 166578
-originalUrl: "https://vertigo.com.br/blog/"
-contentSource: "live-html"
+eyebrow: "BLOG"
+heading: "Conteúdos exclusivos"
+heroImage: "/theme/bg/portais-dxp-para-setor-financeiro.png"
 seo:
   title: "Vertigo - Blog"
   description: "No blog da Vertigo você fica por dentro de conteúdos sobre tecnologia e tendências sobre transformação digital para empresas."
@@ -18,10 +18,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### BLOG
-
-# Conteúdos exclusivos
 
 Fique por dentro de conteúdos sobre tecnologia e tendências sobre transformação digital para empresas.
 

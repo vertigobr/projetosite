@@ -1,6 +1,7 @@
 ---
 title: "O que são APIs Financeiras? 5 Dicas de Segurança Digital"
-slug: "o-que-sao-apis-financeiras-5-dicas-de-seguranca-digital"
+url: "/o-que-sao-apis-financeiras-5-dicas-de-seguranca-digital/"
+lang: "pt"
 date: "2024-10-31T17:23:08"
 modified: "2024-10-31T17:23:08"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["apis", "devsecops"]
 tags: ["api", "apis", "devsecops", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2024/10/O-que-sao-APIs-financeiras.png"
 featuredImageAlt: "O que são APIs financeiras para bancos e fintechs."
-wpId: 165442
-originalUrl: "https://vertigo.com.br/o-que-sao-apis-financeiras-5-dicas-de-seguranca-digital/"
-contentSource: "rest"
 seo:
   title: "O que são APIs Financeiras? 5 Dicas de Segurança Digital - Vertigo"
   description: "Entenda o que são APIs financeiras e veja 5 dicas de segurança digital para bancos e fintechs. Saiba mais em nosso blog!"

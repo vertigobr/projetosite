@@ -1,6 +1,7 @@
 ---
 title: "Vertigo premiada no Liferay Partner of the Year Latam 2019/2020"
-slug: "vertigo-premiada-no-liferay-partner-of-the-year-latam-2019-2020"
+url: "/vertigo-premiada-no-liferay-partner-of-the-year-latam-2019-2020/"
+lang: "pt"
 date: "2020-11-27T13:27:59"
 modified: "2020-11-27T13:27:59"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O Global Partner Summit 2019/2020, que esse ano teve o tema “Success
 categories: ["a-vertigo"]
 tags: ["dxp", "liferay", "liferay-partner-of-the-year", "plataformas-digitais", "transformacao-cloud-native", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2020/11/vertigoliferay.png"
-wpId: 5365
-originalUrl: "https://vertigo.com.br/vertigo-premiada-no-liferay-partner-of-the-year-latam-2019-2020/"
-contentSource: "rest"
 seo:
   title: "Vertigo premiada no Liferay Partner of the Year Latam 2019/2020 - Vertigo"
   description: "A conquista da Vertigo como Partner of The Year Latam foi anunciada por Anne Durey, Especialista em Relações Públicas da Liferay."

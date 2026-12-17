@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "./PageHero.astro";
 import PostCard from "./PostCard.astro";
 import Pagination from "./Pagination.astro";
-import { metaOf, type PostEntry } from "../lib/routes";
+import { pageAt, type PostEntry } from "../lib/routes";
 import { href, langOf } from "../lib/i18n";
 import { taxLabel, termPath, type TaxKind } from "../lib/taxonomy";
 
@@ -22,7 +22,7 @@ const seo = {
 };
 ---
 <BaseLayout title={name} seo={seo}>
-  <PageHero eyebrow={taxLabel(kind, lang)} title={name} image={metaOf("/blog/").heroImage} />
+  <PageHero eyebrow={taxLabel(kind, lang)} title={name} image={(await pageAt("/blog/", lang))?.data.heroImage} />
   <section class="section">
     <div class="container">
       <p class="count">{total} {en ? (total === 1 ? "article" : "articles") : (total === 1 ? "artigo" : "artigos")} · <a href={href(lang, "/blog/")}>{en ? "See all articles" : "Ver todos os artigos"}</a></p>

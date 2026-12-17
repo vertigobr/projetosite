@@ -1,6 +1,7 @@
 ---
 title: "IA conversacional em seguradoras: como sair do chatbot reativo para o agente com contexto"
-slug: "ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo"
+url: "/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/"
+lang: "pt"
 date: "2026-09-28T14:26:02"
 modified: "2026-09-28T14:26:04"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O atendimento ao segurado carrega uma expectativa que cresceu mais rá
 categories: ["agentes-de-ia", "setor-de-seguros"]
 tags: ["agentes-de-ia", "ia", "seguradoras"]
 featuredImage: "/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg"
-wpId: 170038
-originalUrl: "https://vertigo.com.br/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/"
-contentSource: "rest"
 seo:
   title: "IA conversacional em seguradoras: como sair do chatbot reativo para o agente com contexto - Vertigo"
   description: "Descubra como a IA conversacional em seguradoras evolui do chatbot de script fixo para agentes autônomos com contexto e governança."

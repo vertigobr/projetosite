@@ -1,6 +1,7 @@
 ---
 title: "Mulesoft On-Premise or Cloudhub – Which is the best scenario for your operation?"
-slug: "mulesoft-on-premise-ou-cloudhub"
+url: "/en/mulesoft-on-premise-ou-cloudhub/"
+lang: "en"
 date: "2018-08-21T14:23:57"
 modified: "2026-02-02T20:41:19"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "MuleSoft's Enterprise Service Bus (ESB) is offered in three main forms
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "cloudhub", "mulesoft", "mulesoft-cloudhub", "mulesoft-on-premise", "mulesoft-runtime", "review-mule-cloudhub", "review-mule-on-premise"]
 featuredImage: "/wp-content/uploads/2026/02/mulesoft-on-premise-ou-cloudhub.png"
-wpId: 2375
-originalUrl: "https://vertigo.com.br/mulesoft-on-premise-ou-cloudhub/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Mulesoft On-Premise or Cloudhub - Find out which scenario is best."
   description: "You probably already know, or have heard, about the quality of Mulesoft products. But what's the best scenario for your system integration needs? In our content, you'll find information that can help you find the best solution for your type of business. Come along!"

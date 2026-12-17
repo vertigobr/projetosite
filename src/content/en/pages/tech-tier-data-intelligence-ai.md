@@ -1,17 +1,18 @@
 ---
 title: "Data, Intelligence & AI"
-slug: "tech-tier-data-intelligence-ai"
+url: "/en/tech-tier-data-intelligence-ai/"
+lang: "en"
 date: "2025-12-16T02:49:29"
 modified: "2026-02-10T23:15:50"
 status: "publish"
 author: "admin"
 excerpt: "Our solution Data, Intelligence & AI We bring together offerings that structure data, create robust pipelines, apply analytical intelligence, and operationalize AI at scale. Through Graph Database, Data Engineering, Machine Learning, Predictive AI, private LLM, and analytics automation, we ensure that companies extract real value from their data with security and governance. What challenges does […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167243
-originalUrl: "https://vertigo.com.br/tech-tier-data-intelligence-ai/"
-contentSource: "live-html"
-lang: "en"
+eyebrow: "TECH TIER"
+heading: "Data, Intelligence & AI"
+formTitle: "Talk to us to learn more."
+heroImage: "/theme/bg/AI-StrategyOperations.jpg"
+hubspotForm: "b0b4484a-d610-41de-a886-4f18b3d57d3b"
 seo:
   title: "Vertigo - Solutions - TECH TIER - Data, Intelligence & AI"
   description: "Solutions for data structuring, building robust pipelines, applying analytical intelligence, and operationalizing AI at scale."
@@ -19,10 +20,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### TECH TIER
-
-# Data, Intelligence & AI
 
 Our solution **Data, Intelligence & AI** We bring together offerings that structure data, create robust pipelines, apply analytical intelligence, and operationalize AI at scale. Through Graph Database, Data Engineering, Machine Learning, Predictive AI, private LLM, and analytics automation, we ensure that companies extract real value from their data with security and governance.
 
@@ -41,5 +38,3 @@ Benefits for your business
 - Operational models that accelerate decision-making.
 - Secure AI infrastructure compliant with the LGPD (Brazilian General Data Protection Law).
 - Reducing operational costs through intelligent automation.
-
-# Talk to us to learn more.

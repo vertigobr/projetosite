@@ -1,6 +1,7 @@
 ---
 title: "AI agents in the insurance sector: how Team Topologies accelerates the delivery of intelligent automation."
-slug: "agentes-ia-seguradoras-team-topologies"
+url: "/en/agentes-ia-seguradoras-team-topologies/"
+lang: "en"
 date: "2026-01-07T17:51:27"
 modified: "2026-02-05T16:47:49"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["ia", "inteligencia-artificial", "team-topologies"]
 tags: ["ia", "setor-de-seguros", "team-topologies"]
 featuredImage: "/wp-content/uploads/2026/01/IA_Team_Topologies.jpg"
 featuredImageAlt: "IA com seguradoras e Team Topologies"
-wpId: 168777
-originalUrl: "https://vertigo.com.br/agentes-ia-seguradoras-team-topologies/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "AI agents in the insurance sector: Team Topologies"
   description: "AI agents in the insurance sector: how to structure teams with Team Topologies to scale automation, reduce costs, and accelerate innovation."

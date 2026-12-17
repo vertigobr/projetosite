@@ -1,6 +1,7 @@
 ---
 title: "Docker anuncia parceria com a MuleSoft"
-slug: "docker-anuncia-parceria-com-mulesoft"
+url: "/docker-anuncia-parceria-com-mulesoft/"
+lang: "pt"
 date: "2018-11-21T11:41:45"
 modified: "2026-02-02T20:38:34"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Docker e MuleSoft juntas? Parece que vem coisa boa por aí! Recentemen
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["docker", "mulesoft", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/docker-anuncia-parceria-com-mulesoft.png"
-wpId: 3198
-originalUrl: "https://vertigo.com.br/docker-anuncia-parceria-com-mulesoft/"
-contentSource: "rest"
 seo:
   title: "Docker anuncia parceria com a MuleSoft - Vertigo"
   description: "Recentemente a Docker anunciou uma parceria com a MuleSoft que promete potencializar o processo de transformação digital de seus clientes. Leia aqui o resumo completo desta novidade."

@@ -1,6 +1,7 @@
 ---
 title: "Gartner revela principais tendências de tecnologia para 2024"
-slug: "gartner-principais-tendencias-tecnologia-2024"
+url: "/gartner-principais-tendencias-tecnologia-2024/"
+lang: "pt"
 date: "2023-12-28T12:44:05"
 modified: "2026-02-02T20:39:35"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Recentemente, a Gartner Inc, analisou e definiu as principais tecnolog
 categories: ["cloud-native", "ia"]
 tags: ["cloud", "ia"]
 featuredImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
-wpId: 163270
-originalUrl: "https://vertigo.com.br/gartner-principais-tendencias-tecnologia-2024/"
-contentSource: "rest"
 seo:
   title: "Gartner revela principais tendências de tecnologia para 2024 - Vertigo"
   description: "Gartner revela as principais tendências de tecnologia para 2024. Confira quais são as indicadas e destaque a sua empresa!"

@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia celebra aniversário de 23 anos e expande sua atuação pela Europa"
-slug: "vertigo-tecnologia-celebra-aniversario-de-23-anos"
+url: "/vertigo-tecnologia-celebra-aniversario-de-23-anos/"
+lang: "pt"
 date: "2022-07-25T12:00:16"
 modified: "2026-02-02T20:44:29"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "No último sábado (23/07), a Vertigo Tecnologia completou 23 anos de 
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-celebra-aniversario-de-23-anos.png"
-wpId: 160656
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-celebra-aniversario-de-23-anos/"
-contentSource: "rest"
 seo:
   title: "Vertigo Tecnologia celebra aniversário de 23 anos e expande sua atuação pela Europa - Vertigo"
   description: "A Vertigo Tecnologia completa 23 anos de existência! Veja um pouco mais sobre a trajetória de sucesso no mercado de TI."

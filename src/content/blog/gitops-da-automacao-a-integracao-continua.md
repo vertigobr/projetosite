@@ -1,6 +1,7 @@
 ---
 title: "GitOps: da automação à integração contínua"
-slug: "gitops-da-automacao-a-integracao-continua"
+url: "/gitops-da-automacao-a-integracao-continua/"
+lang: "pt"
 date: "2021-08-18T11:41:46"
 modified: "2021-08-18T11:41:46"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Definida como uma abordagem para gerenciamento de infraestrutura e apl
 categories: ["devops", "kubernetes"]
 tags: ["devops", "gitops", "kubernetes"]
 featuredImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
-wpId: 157142
-originalUrl: "https://vertigo.com.br/gitops-da-automacao-a-integracao-continua/"
-contentSource: "rest"
 seo:
   title: "GitOps: da automação à integração contínua - Vertigo"
   description: "GitOps: veja como surgiu essa abordagem para gerenciamento de infraestrutura e aplicações que também é um modelo operacional para Kubernetes."

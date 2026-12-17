@@ -1,6 +1,7 @@
 ---
 title: "Cloud Native: Do you know the difference between the types of clouds?"
-slug: "cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens"
+url: "/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
+lang: "en"
 date: "2022-01-13T15:42:20"
 modified: "2022-01-13T15:42:20"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["cloud-native"]
 tags: ["cloud-native"]
 featuredImage: "/wp-content/uploads/2022/01/cloud_native_4_tipos_de_nuvem.png"
 featuredImageAlt: "4 tipos de nuvem"
-wpId: 157913
-originalUrl: "https://vertigo.com.br/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud Native: Do you know the difference between the types of clouds?"
   description: "Cloud Native: Are you familiar with the 4 types of cloud solutions and which one to apply? Access the blog and read the full article."

@@ -1,6 +1,7 @@
 ---
 title: "Como o iPaaS Otimiza a Integração de Sistemas Bancários Legados"
-slug: "como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios"
+url: "/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios/"
+lang: "pt"
 date: "2025-01-14T09:51:31"
 modified: "2026-02-02T20:37:12"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O iPaaS é uma solução essencial para bancos e fintechs que buscam m
 categories: ["ia", "ipaas", "setor-financeiro"]
 tags: ["digibee", "ipaas", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/02/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios.jpg"
-wpId: 165672
-originalUrl: "https://vertigo.com.br/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios/"
-contentSource: "rest"
 seo:
   title: "Como o iPaaS Otimiza a Integração de Sistemas Bancários"
   description: "Saiba como o iPaaS pode beneficiar o setor financeiro através de integrações e ajuda da inteligência artificial. Leia mais!"

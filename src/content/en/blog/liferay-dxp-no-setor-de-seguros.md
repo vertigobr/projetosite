@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP in the insurance industry: how the platform solves the most critical challenges."
-slug: "liferay-dxp-no-setor-de-seguros"
+url: "/en/liferay-dxp-no-setor-de-seguros/"
+lang: "en"
 date: "2025-05-12T15:36:57"
 modified: "2025-05-12T15:36:57"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["liferay"]
 tags: ["liferay", "seguradoras", "setor-de-seguros"]
 featuredImage: "/wp-content/uploads/2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
 featuredImageAlt: "Liferay DXP problemas seguradoras"
-wpId: 166066
-originalUrl: "https://vertigo.com.br/liferay-dxp-no-setor-de-seguros/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Liferay DXP in the insurance sector: how to solve key challenges."
   description: "Liferay DXP in the insurance sector: see how the platform generates efficiency, innovation, and cost savings with the support of Vertigo Tecnologia."

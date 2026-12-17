@@ -1,6 +1,7 @@
 ---
 title: "Digital Accessibility: A Quick Guide to Best Practices"
-slug: "acessibilidade-digital-melhores-praticas"
+url: "/en/acessibilidade-digital-melhores-praticas/"
+lang: "en"
 date: "2021-09-02T15:21:34"
 modified: "2021-09-02T15:21:34"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["a-vertigo", "acessibilidade"]
 tags: ["acessibilidade", "liferay", "liferay-dxp"]
 featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
 featuredImageAlt: "Acessibilidade Digital"
-wpId: 157190
-originalUrl: "https://vertigo.com.br/acessibilidade-digital-melhores-praticas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Accessibility: A quick guide to best practices."
   description: "Digital Accessibility: See how Liferay DXP can make your company more inclusive. Read the blog to learn more."

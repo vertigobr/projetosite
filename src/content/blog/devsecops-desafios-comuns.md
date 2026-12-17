@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: desafios comuns de implementação, como superá-los?"
-slug: "devsecops-desafios-comuns"
+url: "/devsecops-desafios-comuns/"
+lang: "pt"
 date: "2023-05-05T17:24:31"
 modified: "2026-02-02T20:38:09"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Nos últimos anos, o DevSecOps ganhou notoriedade na medida que o mode
 categories: ["devops", "devsecops"]
 tags: ["devops", "devsecops"]
 featuredImage: "/wp-content/uploads/2026/02/devsecops-desafios-comuns.png"
-wpId: 162031
-originalUrl: "https://vertigo.com.br/devsecops-desafios-comuns/"
-contentSource: "rest"
 seo:
   title: "DevSecOps: desafios comuns de implementação, como superá-los? - Vertigo"
   description: "Veja os principais desafios para implementar o DevSecOps e saiba como superá-los para aumentar o nível de segurança da sua empresa."

@@ -1,6 +1,7 @@
 ---
 title: "Por que a observabilidade é o futuro do monitoramento de sistemas?"
-slug: "por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas"
+url: "/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/"
+lang: "pt"
 date: "2020-10-23T16:31:49"
 modified: "2020-10-23T16:31:49"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A observabilidade vem ganhando atenção por conta da sua efetividade 
 categories: ["observabilidade"]
 tags: ["cloud-native", "devops", "monitoramento-de-sistema", "observabilidade", "ti-moderna", "ti-tradicional"]
 featuredImage: "/wp-content/uploads/2020/10/blog-2-1.png"
-wpId: 5224
-originalUrl: "https://vertigo.com.br/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/"
-contentSource: "rest"
 seo:
   title: "Por que a observabilidade é o futuro do monitoramento de sistemas? - Vertigo"
   description: "Quer saber porque observabilidade é o futuro do monitoramento de sistemas e como pode lhe ajudar a iniciar a Transformação Digital na sua empresa?"

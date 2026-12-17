@@ -1,6 +1,7 @@
 ---
 title: "API Economy: How to use IT strategically"
-slug: "api-economy-como-usar-ti-de-forma-estrategica"
+url: "/en/api-economy-como-usar-ti-de-forma-estrategica/"
+lang: "en"
 date: "2016-06-01T08:24:35"
 modified: "2016-06-01T08:24:35"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "You surely know the importance of Information Technology for your company. But have you ever stopped to think about whether your IT team is being used strategically? Often, companies believe that IT should focus solely on internal business activities and in a focused way, when in fact, they should also focus on what is external […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-manager", "mulesoft"]
-wpId: 902
-originalUrl: "https://vertigo.com.br/api-economy-como-usar-ti-de-forma-estrategica/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "API Economy: how to use IT strategically"
   description: "The world's largest companies leverage Information Technology to stay on top. How do you leverage your IT to help you reach the top?"

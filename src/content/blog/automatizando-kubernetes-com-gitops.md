@@ -1,6 +1,7 @@
 ---
 title: "Automatizando Kubernetes com GitOps"
-slug: "automatizando-kubernetes-com-gitops"
+url: "/automatizando-kubernetes-com-gitops/"
+lang: "pt"
 date: "2021-01-13T13:14:11"
 modified: "2021-01-13T13:14:11"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Empresas que querem se tornar mais rápidas, que precisam realizar dep
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "devops", "gitops", "kubernetes", "observabilidade", "weave-kubernetes"]
 featuredImage: "/wp-content/uploads/2021/01/blog2.png"
-wpId: 5422
-originalUrl: "https://vertigo.com.br/automatizando-kubernetes-com-gitops/"
-contentSource: "rest"
 seo:
   title: "Automatizando Kubernetes com GitOps - Vertigo"
   description: "O GitOps separa o CI do CD e esse é um dos motivos pelos quais é um método mais seguro de implantação de aplicações no Kubernetes"

@@ -1,6 +1,7 @@
 ---
 title: "Graph databases: 5 advantages over relational databases"
-slug: "banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional"
+url: "/en/banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional/"
+lang: "en"
 date: "2024-01-10T12:59:07"
 modified: "2024-01-10T12:59:07"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Graph databases are an alternative to traditional relational databases
 categories: ["banco-de-dados", "neo4j"]
 tags: ["banco-de-dados", "banco-de-dados-em-grafos"]
 featuredImage: "/wp-content/uploads/2024/01/BLOG_IMAGEM_DESTAQUE.png"
-wpId: 163279
-originalUrl: "https://vertigo.com.br/banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Graph databases: 5 advantages over relational databases - Vertigo"
   description: "Graph databases: discover 5 advantages over relational databases. Learn how they can help your company!"

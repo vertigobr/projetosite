@@ -1,6 +1,7 @@
 ---
 title: "Modernizing Applications with Containers – Myths and Truths"
-slug: "verdades-mitos-modernizacao-de-aplicacoes-com-conteiner"
+url: "/en/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner/"
+lang: "en"
 date: "2018-07-02T18:24:14"
 modified: "2026-02-02T20:43:50"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "DevOps, containers, and microservices are taking over the development 
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "conteinerizacao", "docker", "modernizacao-de-aplicacoes"]
 featuredImage: "/wp-content/uploads/2026/02/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner.png"
-wpId: 2548
-originalUrl: "https://vertigo.com.br/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Modernizing Applications with Containers - Myths and Truths"
   description: "The explosive growth in the use of containers and other methodologies for application modernization is making it increasingly difficult to separate fact from fiction. Our content explores the full potential of this incredible technology."

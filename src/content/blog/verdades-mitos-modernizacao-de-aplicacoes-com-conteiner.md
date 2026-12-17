@@ -1,6 +1,7 @@
 ---
 title: "Modernização de Aplicações com contêiner – Mitos e verdades"
-slug: "verdades-mitos-modernizacao-de-aplicacoes-com-conteiner"
+url: "/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner/"
+lang: "pt"
 date: "2018-07-02T18:24:14"
 modified: "2026-02-02T20:43:50"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "DevOps, contêineres e microsserviços estão tomando conta do campo d
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "conteinerizacao", "docker", "modernizacao-de-aplicacoes"]
 featuredImage: "/wp-content/uploads/2026/02/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner.png"
-wpId: 2548
-originalUrl: "https://vertigo.com.br/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner/"
-contentSource: "rest"
 seo:
   title: "Modernização de Aplicações com contêiner - Mitos e verdades"
   description: "O crescimento explosivo do uso de contêineres e de outras metodologias para modernização de aplicações está tornando cada vez mais difícil separar o que é verdade do que é falso. Em nosso conteúdo você vê todas as potencialidades dessa incrível tecnologia."

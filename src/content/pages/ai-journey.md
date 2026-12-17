@@ -1,16 +1,15 @@
 ---
 title: "AI Journey"
-slug: "ai-journey"
+url: "/ai-journey/"
+lang: "pt"
 date: "2026-06-29T20:09:34"
 modified: "2026-09-23T19:33:48"
 status: "publish"
 author: "admin"
 excerpt: "Vertigo AI Journey Vá além do hype. Implante, governe e escale com método. Registrada no Claude Partner Network Tudo o que oferecemos ao mercado, aplicamos primeiro dentro de casa. Os números provam nossos resultados. Colaboradores certificados em IA 0 % Agentes em produção + 0 Horas Economizadas 0 K Savings em 6 meses R$ 0 […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 169741
-originalUrl: "https://vertigo.com.br/ai-journey/"
-contentSource: "live-html"
+heading: "Vertigo AI Journey"
+heroImage: "/theme/bg/Abstract-corporate-tech-.jpg"
 seo:
   title: "AI Journey - Vertigo"
   description: "Vertigo AI Journey Vá além do hype. Implante, governe e escale com método. Registrada no Claude Partner Network Tudo o que oferecemos ao mercado, aplicamos primeiro dentro de casa. Os números provam nossos resultados. Colaboradores certificados em IA 0 % Agentes em produção + 0 Horas Economizadas 0 K Savings em 6 meses R$ 0 [&hellip;]"
@@ -18,8 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-# Vertigo AI Journey
 
 Vá além do hype. Implante, governe e escale com método.
 

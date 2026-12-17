@@ -5,7 +5,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
 import ImageCta from "../components/ImageCta.astro";
 import Icon from "../components/Icon.astro";
-import { metaOf, pageAt } from "../lib/routes";
+import { pageAt } from "../lib/routes";
 import { langOf } from "../lib/i18n";
 
 const lang = langOf(Astro.url);
@@ -89,7 +89,7 @@ const beneficios = [
 ];
 ---
 <BaseLayout title={T("Carreiras", "Careers")} seo={page?.data.seo}>
-  <PageHero eyebrow={T("Carreiras", "Careers")} title={T("Por que trabalhar na Vertigo?", "Why work at Vertigo?")} image={metaOf("/carreiras/").heroImage} animate size="display" />
+  <PageHero eyebrow={T("Carreiras", "Careers")} title={T("Por que trabalhar na Vertigo?", "Why work at Vertigo?")} image={page?.data.heroImage} animate size="display" />
 
   <section class="section">
     <div class="container">

@@ -1,6 +1,7 @@
 ---
 title: "Como montar uma estratégia de container bem-sucedida"
-slug: "estrategia-de-container"
+url: "/estrategia-de-container/"
+lang: "pt"
 date: "2018-10-22T18:05:44"
 modified: "2026-02-02T20:38:53"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Conteinerização de aplicações é uma tendência que vem crescendo 
 categories: ["blog", "devops"]
 tags: ["conteiner", "conteineres-docker", "devops", "docker"]
 featuredImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
-wpId: 3057
-originalUrl: "https://vertigo.com.br/estrategia-de-container/"
-contentSource: "rest"
 seo:
   title: "Como montar uma estratégia de container bem-sucedida - Vertigo"
   description: "Conteinerização de aplicações vem crescendo a passos largos conforme se consolidam os métodos ágeis de construção de software, DevOps e microserviços em containers. Porém, muitos times de TI tem dúvidas sobre como implantar uma estratégia de contêiner bem-sucedida. Conheça as melhores práticas aqui."

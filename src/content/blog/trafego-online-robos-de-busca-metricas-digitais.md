@@ -1,6 +1,7 @@
 ---
 title: "Tráfego Online: Robôs de Busca & Métricas Digitais"
-slug: "trafego-online-robos-de-busca-metricas-digitais"
+url: "/trafego-online-robos-de-busca-metricas-digitais/"
+lang: "pt"
 date: "2016-06-08T07:29:34"
 modified: "2016-06-08T07:29:34"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Existem usuários da rede que são robôs (bots) alguns de busca (Tipo
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance", "monitorar-aplicacao"]
 featuredImage: "/wp-content/uploads/2016/06/bots.png"
-wpId: 904
-originalUrl: "https://vertigo.com.br/trafego-online-robos-de-busca-metricas-digitais/"
-contentSource: "rest"
 seo:
   title: "Você sabia que mais da metade do tráfego on-line é gerado por robôs?"
   description: "É possível separar as visitas humanas daquelas feitas por robôs? Essas são algumas perguntas esclareceremos no artigo de hoje"

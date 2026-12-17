@@ -1,6 +1,7 @@
 ---
 title: "Implementando Microsserviços com Kubernetes: criando, testando e compartilhando Helm Charts (parte 2)"
-slug: "implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2"
+url: "/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
+lang: "pt"
 date: "2023-05-18T09:36:54"
 modified: "2023-05-18T09:36:54"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE2.png"
 featuredImageAlt: "Kubernetes"
-wpId: 162069
-originalUrl: "https://vertigo.com.br/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
-contentSource: "rest"
 seo:
   title: "Implementando Microsserviços com Kubernetes: criando, testando e compartilhando Helm Charts (parte 2)  - Vertigo"
   description: "Veja os principais componentes de um Helm Chart, como criar um Chart a partir do zero e como testá-lo e compartilhá-lo com outros desenvolvedores e equipes."

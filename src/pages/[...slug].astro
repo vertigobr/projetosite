@@ -3,16 +3,15 @@
 import { render } from "astro:content";
 import PageLayout from "../layouts/PageLayout.astro";
 import PostLayout from "../layouts/PostLayout.astro";
-import { metaOf, pathOf } from "../lib/routes";
+import { pathOf } from "../lib/routes";
 import { contentPaths } from "../lib/paths";
 import { stripLang } from "../lib/i18n";
 
 export const getStaticPaths = () => contentPaths("pt");
 
 const { entry } = Astro.props;
-const { Content, remarkPluginFrontmatter: fm } = await render(entry);
+const { Content } = await render(entry);
 const path = stripLang(pathOf(entry));
-const meta = metaOf(path);
 const motion = /^\/(strategy|business|tech)-tier-/.test(path) ? "tier"
   : ["/canal-de-denuncias/", "/ouvidoria/"].includes(path) ? "left"
   : undefined;
@@ -21,12 +20,12 @@ const motion = /^\/(strategy|business|tech)-tier-/.test(path) ? "tier"
   <PostLayout post={entry}><Content /></PostLayout>
 ) : (
   <PageLayout
-    title={fm.heroTitle ?? entry.data.title}
-    eyebrow={fm.heroEyebrow}
-    heroImage={meta.heroImage ?? entry.data.featuredImage}
+    title={entry.data.heading ?? entry.data.title}
+    eyebrow={entry.data.eyebrow}
+    heroImage={entry.data.heroImage ?? entry.data.featuredImage}
     seo={entry.data.seo}
-    formId={meta.hubspotForm}
-    formTitle={fm.formTitle}
+    formId={entry.data.hubspotForm}
+    formTitle={entry.data.formTitle}
     motion={motion}
   >
     <Content />

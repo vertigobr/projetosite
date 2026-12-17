@@ -1,6 +1,7 @@
 ---
 title: "How to measure and analyze Customer Experience"
-slug: "como-mensurar-analisar-customer-experience"
+url: "/en/como-mensurar-analisar-customer-experience/"
+lang: "en"
 date: "2018-05-28T15:29:19"
 modified: "2018-05-28T15:29:19"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Customer Experience is a term that is part of the daily lives of leade
 categories: ["blog", "plataformas-digitais"]
 tags: ["customer-experience", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
-wpId: 2427
-originalUrl: "https://vertigo.com.br/como-mensurar-analisar-customer-experience/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Understand how to measure and analyze Customer Experience."
   description: "Customer Experience is a term that's part of the daily lives of leaders at the world's leading companies. It's a key theme in many Digital Transformation manuals worldwide. Click here to learn more about it!"

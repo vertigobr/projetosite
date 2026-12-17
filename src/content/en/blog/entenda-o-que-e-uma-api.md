@@ -1,6 +1,7 @@
 ---
 title: "Understand what an API is!"
-slug: "entenda-o-que-e-uma-api"
+url: "/en/entenda-o-que-e-uma-api/"
+lang: "en"
 date: "2015-09-08T07:13:38"
 modified: "2026-02-02T20:38:49"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Do you know what an API is? Application Program Interface An API is an
 categories: ["mundo-das-apis"]
 tags: ["api", "integracao", "integracao-de-sistemas", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/entenda-o-que-e-uma-api.png"
-wpId: 108
-originalUrl: "https://vertigo.com.br/entenda-o-que-e-uma-api/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Understand what an API is! Learn from experts in the field."
   description: "When you hear the term API, think of it as a bridge connecting two or more points; it's an interface that allows communication between devices or systems. Click here for a brief and objective overview of what an API is. See also our other articles to learn everything you need to know about this technology."

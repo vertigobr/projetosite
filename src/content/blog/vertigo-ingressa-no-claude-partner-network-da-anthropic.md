@@ -1,6 +1,7 @@
 ---
 title: "Vertigo ingressa no Claude Partner Network da Anthropic"
-slug: "vertigo-ingressa-no-claude-partner-network-da-anthropic"
+url: "/vertigo-ingressa-no-claude-partner-network-da-anthropic/"
+lang: "pt"
 date: "2026-06-11T15:45:41"
 modified: "2026-07-28T14:27:16"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A Vertigo está em processo de ingresso no Claude Partner Network da A
 categories: ["ia"]
 featuredImage: "/wp-content/uploads/2026/06/header-claude-partner-network-sem-texto-scaled.png"
 featuredImageAlt: "parceria vertigo e claude"
-wpId: 169724
-originalUrl: "https://vertigo.com.br/vertigo-ingressa-no-claude-partner-network-da-anthropic/"
-contentSource: "rest"
 seo:
   title: "Vertigo ingressa no Claude Partner Network da Anthropic - Vertigo"
   description: "A Vertigo está em processo de ingresso no Claude Partner Network da Anthropic, programa oficial de parceiros da empresa americana responsável pelo modelo de inteligência artificial Claude. A adesão ao Services Track do programa marca mais um passo na expansão da consultoria para projetos de IA generativa em ambientes corporativos complexos, com foco nos setores [&hellip;]"

@@ -1,6 +1,7 @@
 ---
 title: "Ata de Registro de Preço Liferay"
-slug: "ata-de-registro-de-preco-liferay"
+url: "/ata-de-registro-de-preco-liferay/"
+lang: "pt"
 date: "2015-09-15T16:10:55"
 modified: "2015-09-15T16:10:55"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Este post está desatualizado. Para maiores informações sobre Ata de
 categories: ["a-vertigo", "plataformas-digitais"]
 tags: ["ata-de-registro-de-preco", "ata-de-registro-de-preco-liferay", "ata-liferay", "registro-de-preco-liferay"]
 featuredImage: "/wp-content/uploads/2015/09/ata-preco-liferay.png"
-wpId: 566
-originalUrl: "https://vertigo.com.br/ata-de-registro-de-preco-liferay/"
-contentSource: "rest"
 seo:
   title: "Ata de Regristro de Preço Liferay"
   description: "A intenção desse documento é a de facilitar a aquisição de produtos e serviços que já passaram por um processo licitató. Economia de tempo e dinheiro!"

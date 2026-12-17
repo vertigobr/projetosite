@@ -1,6 +1,7 @@
 ---
 title: "The impact of DevOps on your company's bottom line."
-slug: "impacto-de-devops-para-os-resultados-da-sua-empresa"
+url: "/en/impacto-de-devops-para-os-resultados-da-sua-empresa/"
+lang: "en"
 date: "2018-08-23T13:19:20"
 modified: "2026-02-02T20:39:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Many companies are searching for solutions for effective digital trans
 categories: ["blog", "devops"]
 tags: ["devops", "mta-docker", "o-impacto-de-devops"]
 featuredImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
-wpId: 2830
-originalUrl: "https://vertigo.com.br/impacto-de-devops-para-os-resultados-da-sua-empresa/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The impact of DevOps on your company's bottom line - It's time to evolve!"
   description: "It is the practice of DevOps that will transform an ordinary company into a software company. And yes, every company is a software company (or should become one to survive). Our content, developed by our CTIO - André Fernandes - addresses this issue in an interesting way. Check it out here!"

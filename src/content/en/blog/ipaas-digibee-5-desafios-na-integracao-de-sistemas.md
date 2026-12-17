@@ -1,6 +1,7 @@
 ---
 title: "iPaaS Digibee: 5 Challenges in Systems Integration and How to Overcome Them"
-slug: "ipaas-digibee-5-desafios-na-integracao-de-sistemas"
+url: "/en/ipaas-digibee-5-desafios-na-integracao-de-sistemas/"
+lang: "en"
 date: "2024-04-01T11:25:41"
 modified: "2026-02-02T20:40:01"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In today's technological landscape, IT professionals are seeking advan
 categories: ["ipaas"]
 tags: ["digibee", "integracao-de-sistemas", "ipaas"]
 featuredImage: "/wp-content/uploads/2026/02/ipaas-digibee-5-desafios-na-integracao-de-sistemas.png"
-wpId: 163376
-originalUrl: "https://vertigo.com.br/ipaas-digibee-5-desafios-na-integracao-de-sistemas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "iPaaS Digibee: 5 Challenges in Systems Integration and How to Overcome Them - Vertigo"
   description: "iPaaS Digibee: Discover the main challenges your company may face and how to overcome them practically. Read more!"

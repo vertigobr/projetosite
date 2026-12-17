@@ -1,6 +1,7 @@
 ---
 title: "Multicloud: facing the challenge of managing multiple clouds"
-slug: "multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens"
+url: "/en/multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens/"
+lang: "en"
 date: "2020-10-27T18:26:31"
 modified: "2020-10-27T18:26:31"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "According to a survey by Forrester Research , more than eight out of t
 categories: ["transformacao-cloud-native"]
 tags: ["arquitetura-de-microsservicos", "cloud", "cloud-native", "conteiner", "microsservicos", "multi-cloud"]
 featuredImage: "/wp-content/uploads/2020/10/blog-4-1.png"
-wpId: 5221
-originalUrl: "https://vertigo.com.br/multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Multicloud: Facing the challenge of managing multiple clouds - Vertigo"
   description: "As the name suggests, multicloud is an approach comprised of more than one service and cloud provider, whether public or private."

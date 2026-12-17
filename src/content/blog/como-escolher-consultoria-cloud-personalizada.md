@@ -1,6 +1,7 @@
 ---
 title: "Como escolher uma consultoria cloud personalizada para sua empresa"
-slug: "como-escolher-consultoria-cloud-personalizada"
+url: "/como-escolher-consultoria-cloud-personalizada/"
+lang: "pt"
 date: "2025-07-02T12:00:15"
 modified: "2025-07-02T12:00:15"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A computação em nuvem deixou de ser uma tendência e passou a ser um
 categories: ["cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
 featuredImage: "/wp-content/uploads/2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
-wpId: 166131
-originalUrl: "https://vertigo.com.br/como-escolher-consultoria-cloud-personalizada/"
-contentSource: "rest"
 seo:
   title: "Como escolher uma consultoria cloud personalizada"
   description: "Descubra como escolher a consultoria cloud ideal para seu negócio e conheça o case da Vertigo com a Privacy Dynamics em ambiente cloud native."

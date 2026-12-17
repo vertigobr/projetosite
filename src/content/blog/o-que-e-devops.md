@@ -1,6 +1,7 @@
 ---
 title: "O que é DevOps?"
-slug: "o-que-e-devops"
+url: "/o-que-e-devops/"
+lang: "pt"
 date: "2018-04-16T14:20:51"
 modified: "2018-04-16T14:20:51"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "“O que é DevOps” é uma pergunta mais difícil de se responder do
 categories: ["blog", "devops"]
 tags: ["definicao-de-devops", "devops", "docker", "o-que-e-devops", "significado-de-devops", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2018/04/O-que-e-DevOps_-.png"
-wpId: 2071
-originalUrl: "https://vertigo.com.br/o-que-e-devops/"
-contentSource: "rest"
 seo:
   title: "O que é DevOps? Chegou a hora de entender esse conceito inovador!"
   description: "Em nosso conteúdo você aprende o significado de DevOps de uma maneira simples. Além disso, damos a você um panorama de como era complicada a antiga maneira de produzir tecnologia. Saiba conosco sobre os objetivos da prática e sobre as etapas de implementação. Mergulhe no universo DevOps conosco!"

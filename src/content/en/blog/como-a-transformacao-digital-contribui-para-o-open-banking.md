@@ -1,6 +1,7 @@
 ---
 title: "How digital transformation contributes to open banking."
-slug: "como-a-transformacao-digital-contribui-para-o-open-banking"
+url: "/en/como-a-transformacao-digital-contribui-para-o-open-banking/"
+lang: "en"
 date: "2020-08-14T16:52:08"
 modified: "2020-08-14T16:52:08"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The days when financial institutions viewed the concept of open bankin
 categories: ["devops", "devsecops"]
 tags: ["devops", "docker", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2020/08/blog-5.png"
-wpId: 5104
-originalUrl: "https://vertigo.com.br/como-a-transformacao-digital-contribui-para-o-open-banking/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How digital transformation contributes to open banking - Vertigo"
   description: "Open banking represents a radical shift in the mindset of traditional banks, driven by digital transformation and DevOps culture."

@@ -1,6 +1,7 @@
 ---
 title: "A Transformação Digital e sua contribuição para o mercado de bens de consumo"
-slug: "a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo"
+url: "/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/"
+lang: "pt"
 date: "2020-10-30T12:20:47"
 modified: "2020-10-30T12:20:47"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A economia digital gira em torno da velocidade dos negócios, inovaç�
 categories: ["transformacao-digital"]
 tags: ["api", "devops", "lgpd", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/10/blog-1.jpg"
-wpId: 5250
-originalUrl: "https://vertigo.com.br/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/"
-contentSource: "rest"
 seo:
   title: "A Transformação Digital e sua contribuição para o mercado de bens de consumo - Vertigo"
   description: "Organizações com infraestrutura e processos ágeis para acelerar sua entrada no mercado estão à frente daquelas que não investiram em Transformação Digital."

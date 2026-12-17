@@ -1,6 +1,7 @@
 ---
 title: "6 motivos para começar a Monitorar a Performance de suas Aplicações"
-slug: "6-motivos-para-comecar-a-monitorar-a-performance-de-suas-aplicacoes"
+url: "/6-motivos-para-comecar-a-monitorar-a-performance-de-suas-aplicacoes/"
+lang: "pt"
 date: "2016-04-27T16:42:23"
 modified: "2026-02-02T20:35:23"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Não adianta nada informatizar toda sua empresa e introduzir um sistem
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "monitorar-aplicacao"]
 featuredImage: "/wp-content/uploads/2026/02/6-motivos-para-comecar-a-monitorar-a-performance-de-suas-aplicacoes.png"
-wpId: 886
-originalUrl: "https://vertigo.com.br/6-motivos-para-comecar-a-monitorar-a-performance-de-suas-aplicacoes/"
-contentSource: "rest"
 seo:
   title: "6 motivos para Monitorar a Performance de suas Aplicações"
   description: "Se você precisa conhecer o que está acontecendo dentro dos seus sistemas ou aplicações, é importante conhecer sobre Monitoramento de Aplicações (APM). Leia nosso artigo e saiba mais sobre esse importante assunto."

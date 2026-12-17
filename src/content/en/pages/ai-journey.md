@@ -1,17 +1,15 @@
 ---
 title: "Vertigo AI Journey"
-slug: "ai-journey"
+url: "/en/ai-journey/"
+lang: "en"
 date: "2026-06-29T20:09:34"
 modified: "2026-09-23T19:33:48"
 status: "publish"
 author: "admin"
 excerpt: "Go beyond the hype. Implement, govern, and scale with method. Anthropic Certified Partner Partners AI certified 100 % Agents in production \\+ 45 Hours Savings 4 K Savings in 6 months R$ 480 K VAIM Diagnosis AI Program: Foundation, Capability, and Direction Masterclass Team Topologies AI Fluency: AI Training Driven by Claude AI Agents Vertigo […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 169741
-originalUrl: "https://vertigo.com.br/ai-journey/"
-contentSource: "live-html"
-lang: "en"
+heading: "Vertigo AI Journey"
+heroImage: "/theme/bg/Abstract-corporate-tech-.jpg"
 seo:
   title: "AI Journey - Vertigo"
   description: "Vertigo AI Journey Go beyond the hype. Deploy, govern, and scale methodically. Certified Partner of Anthropic Everything we offer to the market, we apply first in-house. The numbers prove our results. AI certified employees 0% Agents in production + 0 Hours Saved 0K Savings in 6 months R$ 0K […]"
@@ -19,8 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-# Vertigo AI Journey
 
 Go beyond the hype. Implement, govern, and scale with method.
 

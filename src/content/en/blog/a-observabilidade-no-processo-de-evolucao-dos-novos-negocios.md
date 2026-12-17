@@ -1,6 +1,7 @@
 ---
 title: "Observability in the process of new business evolution."
-slug: "a-observabilidade-no-processo-de-evolucao-dos-novos-negocios"
+url: "/en/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/"
+lang: "en"
 date: "2020-08-28T16:42:48"
 modified: "2020-08-28T16:42:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The rapid growth of applications with microservices architectures and 
 categories: ["observabilidade"]
 tags: ["monitorar-performance", "observabilidade", "ti-moderna", "ti-tradicional"]
 featuredImage: "/wp-content/uploads/2020/08/01-Observabilidade_blog.png"
-wpId: 5128
-originalUrl: "https://vertigo.com.br/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Observability in the process of new business evolution - Vertigo"
   description: "Observability is an important concept for those working in IT infrastructure, but especially for teams that deliver software releases."

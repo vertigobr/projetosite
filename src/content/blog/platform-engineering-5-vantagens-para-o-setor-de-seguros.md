@@ -1,6 +1,7 @@
 ---
 title: "Platform Engineering: 5 vantagens para o setor de seguros"
-slug: "platform-engineering-5-vantagens-para-o-setor-de-seguros"
+url: "/platform-engineering-5-vantagens-para-o-setor-de-seguros/"
+lang: "pt"
 date: "2025-01-07T12:23:07"
 modified: "2026-02-02T20:42:32"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "No setor de seguros, a adoção de Platform Engineering está se torna
 categories: ["a-vertigo", "ia", "inteligencia-artificial", "platform-engineering"]
 tags: ["platform-engineering", "seguros", "setor-de-seguros", "veecode"]
 featuredImage: "/wp-content/uploads/2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
-wpId: 165642
-originalUrl: "https://vertigo.com.br/platform-engineering-5-vantagens-para-o-setor-de-seguros/"
-contentSource: "rest"
 seo:
   title: "Platform Engineering: 5 vantagens para o setor de seguros - Vertigo"
   description: "Descubra 5 vantagens da Platform Engineering para o setor de seguros e veja como sua empresa pode se beneficiar. Leia mais."

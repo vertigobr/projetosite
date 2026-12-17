@@ -1,6 +1,7 @@
 ---
 title: "Primeiro a API e depois o Device!"
-slug: "primeiro-a-api-e-depois-o-device"
+url: "/primeiro-a-api-e-depois-o-device/"
+lang: "pt"
 date: "2016-03-10T07:29:55"
 modified: "2016-03-10T07:29:55"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O desenvolvimento de aplicativos vem sendo moldado com tanta intensida
 categories: ["mundo-das-apis"]
 tags: ["api", "api-first", "internet-das-coisas", "iot", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2016/03/Xbox-Music-API-Integration.png"
-wpId: 1589
-originalUrl: "https://vertigo.com.br/primeiro-a-api-e-depois-o-device/"
-contentSource: "rest"
 seo:
   title: "Primeiro a API e depois o Device!"
   description: "Desenvolvedores apoiam fortemente a abordagem API-First, porque elimina configurações redundantes e retrabalho de projeto. Pense na API e depois no Device!"

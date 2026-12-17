@@ -1,6 +1,7 @@
 ---
 title: "Platform Engineering e grafos: como superar fraudes e complexidade no setor de seguros e financeiro"
-slug: "platform-engineering-e-grafos-no-setor-de-seguros-e-financeiro"
+url: "/platform-engineering-e-grafos-no-setor-de-seguros-e-financeiro/"
+lang: "pt"
 date: "2025-09-03T15:41:58"
 modified: "2025-09-03T15:41:58"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["platform-engineering", "setor-financeiro"]
 tags: ["banco-de-dados-em-grafos", "neo4j", "platform-engineering", "setor-de-seguros", "setor-financeiro", "veecode"]
 featuredImage: "/wp-content/uploads/2025/09/Platform-Engineering-e-grafos.jpg"
 featuredImageAlt: "Platform Engineering e grafos no setor de seguros e financeiro"
-wpId: 166180
-originalUrl: "https://vertigo.com.br/platform-engineering-e-grafos-no-setor-de-seguros-e-financeiro/"
-contentSource: "rest"
 seo:
   title: "Platform Engineering e grafos: como superar fraudes e complexidade no setor de seguros e financeiro - Vertigo"
   description: "Descubra como a Vertigo Tecnologia usa Platform Engineering e grafos para reduzir complexidade e prevenir fraudes no setor de seguros e financeiro."

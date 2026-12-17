@@ -1,6 +1,7 @@
 ---
 title: "The future of insurance: AI and APIs to accelerate claims and reduce risks."
-slug: "o-futuro-dos-seguros-ia-e-apis-para-acelerar-sinistros-e-reduzir-riscos"
+url: "/en/o-futuro-dos-seguros-ia-e-apis-para-acelerar-sinistros-e-reduzir-riscos/"
+lang: "en"
 date: "2025-10-16T14:52:21"
 modified: "2025-10-16T14:52:21"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "ia"]
 tags: ["api", "ia"]
 featuredImage: "/wp-content/uploads/2025/10/Futuro-API-e-IA.jpg"
 featuredImageAlt: "Veja como a IA e as APIs podem reduzir custos no setor de seguros."
-wpId: 166221
-originalUrl: "https://vertigo.com.br/o-futuro-dos-seguros-ia-e-apis-para-acelerar-sinistros-e-reduzir-riscos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The future of insurance: AI and APIs to speed up claims and reduce risks."
   description: "See how the insurance industry can use AI and APIs to reduce risks and accelerate business opportunities."

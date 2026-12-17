@@ -1,6 +1,7 @@
 ---
 title: "Vertigo, Liferay and Carioca Digital"
-slug: "vertigo-a-liferay-carioca-digital"
+url: "/en/vertigo-a-liferay-carioca-digital/"
+lang: "en"
 date: "2018-04-19T12:39:16"
 modified: "2026-02-02T20:43:53"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Technology, for the most part, is created and developed with the goal 
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "liferay", "liferay-dxp", "plataformas-digitais", "portais-inteligentes"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-a-liferay-carioca-digital.png"
-wpId: 2093
-originalUrl: "https://vertigo.com.br/vertigo-a-liferay-carioca-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo, Liferay, and Carioca Digital - A success story."
   description: "Technologies, for the most part, are created and evolved with the goal of improving our lives. This was the case when the wheel was invented. The Carioca Digital Portal was created with a similar objective: to optimize time and effort."

@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 na DigitalOcean – Parte I"
-slug: "digitalocean-parte-1"
+url: "/digitalocean-parte-1/"
+lang: "pt"
 date: "2018-11-28T16:42:51"
 modified: "2026-02-02T20:38:23"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Eu tenho profunda admiração pela DigitalOcean, sempre minha primeira
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/digitalocean-parte-1.png"
-wpId: 3279
-originalUrl: "https://vertigo.com.br/digitalocean-parte-1/"
-contentSource: "rest"
 seo:
   title: "Docker Enterprise 2.1 na DigitalOcean - Parte I - Vertigo"
   description: "Eu tenho profunda admiração pela DigitalOcean, sempre minha primeira escolha para bootstrapping de qualquer coisa, ou mesmo quando quero ensinar assuntos relacionados a computação em nuvem. Continue lendo este artigo."

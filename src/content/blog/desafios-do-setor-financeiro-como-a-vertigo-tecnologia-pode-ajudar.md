@@ -1,6 +1,7 @@
 ---
 title: "Desafios do setor financeiro, como a Vertigo Tecnologia pode ajudar"
-slug: "desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar"
+url: "/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/"
+lang: "pt"
 date: "2025-07-22T14:58:26"
 modified: "2025-07-22T14:58:26"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["setor-financeiro"]
 tags: ["api", "devsecops"]
 featuredImage: "/wp-content/uploads/2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
 featuredImageAlt: "Setor financeiro como a vertigo tecnologia pode ajudar"
-wpId: 166139
-originalUrl: "https://vertigo.com.br/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/"
-contentSource: "rest"
 seo:
   title: "Desafios do setor financeiro, como a Vertigo Tecnologia pode ajudar - Vertigo"
   description: "Saiba como a Vertigo Tecnologia pode ajudar a sua empresa do setor financeiro a superar os principais desafios tecnológicos."

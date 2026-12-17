@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes: 6 principais componentes da sua arquitetura"
-slug: "kubernetes-6-principais-componentes-da-sua-arquitetura"
+url: "/kubernetes-6-principais-componentes-da-sua-arquitetura/"
+lang: "pt"
 date: "2021-09-16T11:02:42"
 modified: "2026-02-02T20:40:21"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O Kubernetes é um sistema open source para orquestração de containe
 categories: ["kubernetes"]
 tags: ["docker", "kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
-wpId: 157267
-originalUrl: "https://vertigo.com.br/kubernetes-6-principais-componentes-da-sua-arquitetura/"
-contentSource: "rest"
 seo:
   title: "Kubernetes: 6 principais componentes da sua arquitetura -"
   description: "Veja os 6 principais componentes da arquitetura Kubernetes. Acesse o blog e fique por dentro das novidades do mundo da tecnologia."

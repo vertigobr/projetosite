@@ -1,6 +1,7 @@
 ---
 title: "Microservices: 10 new security challenges"
-slug: "microsservicos-10-novos-desafios-em-relacao-a-seguranca"
+url: "/en/microsservicos-10-novos-desafios-em-relacao-a-seguranca/"
+lang: "en"
 date: "2020-07-10T10:15:44"
 modified: "2020-07-10T10:15:44"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "For DevOps teams working with microservices architecture , the challen
 categories: ["devops", "devsecops", "microsservicos"]
 tags: ["devops", "devsecops", "microservices"]
 featuredImage: "/wp-content/uploads/2020/07/blog-4.png"
-wpId: 5010
-originalUrl: "https://vertigo.com.br/microsservicos-10-novos-desafios-em-relacao-a-seguranca/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Microservices: 10 new security challenges - Vertigo"
   description: "For DevOps teams working with microservices architecture, the challenges are constantly reinventing themselves, and they need to be prepared. To ensure that the microservices architecture works well for the business in relation to already common threat versions, and even evolving next-generation ones, perspectives need to be renewed and, […]"

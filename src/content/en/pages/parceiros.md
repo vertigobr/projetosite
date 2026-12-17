@@ -1,16 +1,15 @@
 ---
 title: "Partners"
-slug: "parceiros"
+url: "/en/parceiros/"
+lang: "en"
 date: "2026-02-09T19:23:42"
 modified: "2026-09-23T19:41:25"
 status: "publish"
 author: "Marketing Vertigo"
 excerpt: "Our technology partnerships strengthen the architecture of the solutions we deliver, ensuring interoperability, security, and scalability in critical environments. With GitLab, Vertigo brings AI powered DevSecOps to engineering processes, with pipelines, code quality, and software delivery all on a single platform. As a Certified Partner of the Claude Partner Network, Vertigo brings Claude to production […]"
-template: "elementor_header_footer"
-wpId: 169267
-originalUrl: "https://vertigo.com.br/parceiros/"
-contentSource: "live-html"
-lang: "en"
+eyebrow: "PARTNERS"
+heading: "Who supports our solutions?"
+heroImage: "/theme/bg/vertigo-parcerias-hero-new.jpeg"
 seo:
   title: "Technology Partners: GitLab, AWS, Claude and more | Vertigo"
   description: "Meet Vertigo's technology partners, such as GitLab, Claude, AWS, Kong, and Liferay, who support secure, integrated, and scalable solutions."
@@ -18,10 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/02/vertigo-parceiro-aws.png"
   robots: "index, follow"
 ---
-
-###### PARTNERS
-
-# Who supports our solutions?
 
 Our technology partnerships strengthen the architecture of the solutions we deliver, ensuring interoperability, security, and scalability in critical environments.
 

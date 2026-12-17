@@ -1,6 +1,7 @@
 ---
 title: "5 Benefícios do iPaaS Digibee"
-slug: "5-beneficios-do-ipaas-digibee"
+url: "/5-beneficios-do-ipaas-digibee/"
+lang: "pt"
 date: "2024-03-22T12:52:24"
 modified: "2024-03-22T12:52:24"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["ipaas"]
 tags: ["cloud", "cloud-native", "digibee", "ipaas"]
 featuredImage: "/wp-content/uploads/2024/03/5-Beneficios-do-iPasS-Digibee.png"
 featuredImageAlt: "5 beneficios do IpasS Digibee"
-wpId: 163343
-originalUrl: "https://vertigo.com.br/5-beneficios-do-ipaas-digibee/"
-contentSource: "rest"
 seo:
   title: "5 Benefícios do iPaaS Digibee - Vertigo"
   description: "Simplifique sua integração de sistemas com o iPaaS Digibee. Explore uma solução de nuvem que oferece inovação acelerada e redução de custos."

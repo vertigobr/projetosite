@@ -1,6 +1,7 @@
 ---
 title: "O que é Smart City?"
-slug: "o-que-e-smart-city"
+url: "/o-que-e-smart-city/"
+lang: "pt"
 date: "2016-02-16T07:24:16"
 modified: "2026-02-02T20:42:05"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Você já ouviu falar no conceito de Smart City? A ideia envolve sust
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "cidadao", "cidade", "cidade-inteligente", "gestor-publico", "infovia-digital", "liferay", "smart-citizen", "smart-city"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-smart-city.png"
-wpId: 449
-originalUrl: "https://vertigo.com.br/o-que-e-smart-city/"
-contentSource: "rest"
 seo:
   title: "O que é Smart City? A sua vida pode ficar mais fácil"
   description: "A ideia de Smart City é oferecer mais bem-estar e qualidade de vida aos cidadãos por meio da tecnologia e das vantagens que ela proporciona. Nós discutimos bastante sobre o conceito em nosso conteúdo. Confira tudo aqui!"

@@ -1,6 +1,7 @@
 ---
 title: "O que é Faas (function-as-a-service)?"
-slug: "o-que-e-faas-function-as-a-service-3"
+url: "/o-que-e-faas-function-as-a-service-3/"
+lang: "pt"
 date: "2018-05-27T09:37:15"
 modified: "2026-02-02T20:41:51"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Function as a Service (FaaS) é um serviço de computação em nuvem q
 categories: ["blog"]
 tags: ["faas"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
-wpId: 3103
-originalUrl: "https://vertigo.com.br/o-que-e-faas-function-as-a-service-3/"
-contentSource: "live-html"
 seo:
   title: "O que é Faas (function-as-a-service)? - Vertigo"
   description: "Function as a Service (FaaS) é um serviço de computação em nuvem que busca abstrair a questão de servidor e máquinas onde rodam os seus programas."
@@ -19,10 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
   robots: "index, follow"
 ---
-
-###### Blog
-
-# O que é Faas (function-as-a-service)?
 
 - 27 de maio de 2018
 

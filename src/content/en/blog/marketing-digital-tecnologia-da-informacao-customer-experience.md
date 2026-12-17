@@ -1,6 +1,7 @@
 ---
 title: "Digital Marketing + Information Technology = Customer Experience"
-slug: "marketing-digital-tecnologia-da-informacao-customer-experience"
+url: "/en/marketing-digital-tecnologia-da-informacao-customer-experience/"
+lang: "en"
 date: "2016-12-07T07:58:19"
 modified: "2016-12-07T07:58:19"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Digital Marketing and IT are powerful allies and together, they can ac
 categories: ["plataformas-digitais"]
 tags: ["customer-experience", "dynatrace", "experiencia-do-cliente", "gestao-de-performance", "gestao-de-performance-digital", "marketing", "omni-channel"]
 featuredImage: "/wp-content/uploads/2016/12/about_banner.png"
-wpId: 1279
-originalUrl: "https://vertigo.com.br/marketing-digital-tecnologia-da-informacao-customer-experience/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Marketing + Information Technology = Customer Experience"
   description: "Digital marketing and IT are powerful allies and together, they can achieve incredible results. Read our blog!"

@@ -1,6 +1,7 @@
 ---
 title: "Digital Security: Ministry of Economy launches guide on data privacy."
-slug: "seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados"
+url: "/en/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
+lang: "en"
 date: "2022-06-29T14:35:25"
 modified: "2026-02-02T20:42:54"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Data privacy is a recurring topic for any company concerned with the d
 categories: ["devsecops", "seguranca-digital"]
 tags: ["devsecops"]
 featuredImage: "/wp-content/uploads/2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
-wpId: 160594
-originalUrl: "https://vertigo.com.br/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Security: Ministry of Economy launches guide on data privacy - Vertigo"
   description: "Digital Security: Ministry of Economy launches guide on data privacy. Read the article and learn more details!"

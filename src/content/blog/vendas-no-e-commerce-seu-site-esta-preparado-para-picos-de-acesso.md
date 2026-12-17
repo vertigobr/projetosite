@@ -1,6 +1,7 @@
 ---
 title: "Vendas no e-commerce: seu site está preparado para picos de acesso?"
-slug: "vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso"
+url: "/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
+lang: "pt"
 date: "2016-06-22T07:42:21"
 modified: "2016-06-22T07:42:21"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Para muitos e-commerces, as vendas em datas especiais e promoções s�
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "liferay", "mulesoft", "performance-digital", "uem", "wso2"]
 featuredImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
-wpId: 910
-originalUrl: "https://vertigo.com.br/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
-contentSource: "rest"
 seo:
   title: "Vendas no e-commerce: seu site está preparado para picos de acesso? - Vertigo"
   description: "Para muitos e-commerces, as vendas em datas especiais e promoções são determinantes para a receita anual, seu site está preparado para isso?"

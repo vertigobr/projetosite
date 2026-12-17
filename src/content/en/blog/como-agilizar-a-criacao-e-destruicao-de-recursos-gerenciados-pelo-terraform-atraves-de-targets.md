@@ -1,6 +1,7 @@
 ---
 title: "How to streamline the creation and destruction of resources managed by Terraform using targets."
-slug: "como-agilizar-a-criacao-e-destruicao-de-recursos-gerenciados-pelo-terraform-atraves-de-targets"
+url: "/en/como-agilizar-a-criacao-e-destruicao-de-recursos-gerenciados-pelo-terraform-atraves-de-targets/"
+lang: "en"
 date: "2023-05-22T16:14:43"
 modified: "2023-05-22T16:14:43"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Nowadays, infrastructure environments are dynamic, as there is a const
 categories: ["hashicorp"]
 tags: ["hashicorp"]
 featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-3.png"
-wpId: 162077
-originalUrl: "https://vertigo.com.br/como-agilizar-a-criacao-e-destruicao-de-recursos-gerenciados-pelo-terraform-atraves-de-targets/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to streamline the creation and destruction of resources managed by Terraform using targets - Vertigo"
   description: "Nowadays, infrastructure environments are dynamic, as there is a constant need for changes within them, whether due to scope changes, the addition or removal of resources, experimentation, or even maintenance, whether in public or private clouds. These small needs for changes or corrections […]"

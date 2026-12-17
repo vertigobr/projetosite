@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia é a primeira a receber o selo DXP Cloud Specialized Partner na Latam"
-slug: "vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam"
+url: "/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/"
+lang: "pt"
 date: "2020-11-19T13:07:28"
 modified: "2020-11-19T13:07:28"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A Vertigo Tecnologia é a primeira empresa do ecossistema de parceiros
 categories: ["a-vertigo"]
 tags: ["cloud", "dxp", "liferay", "liferay-dxp", "plataforma-dxp", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2020/11/dxp-cloud.jpg"
-wpId: 5348
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/"
-contentSource: "rest"
 seo:
   title: "Vertigo Tecnologia é a primeira a receber o selo DXP Cloud Specialized Partner na Latam - Vertigo"
   description: "Foi bastante desafiador ter conseguido o Selo DXP Cloud Specialized Partner, mas certamente foi um grande orgulho para todo o time."

@@ -1,6 +1,7 @@
 ---
 title: "Data Governance in the Public Sector: Optimizing with Neo4j Graph Databases"
-slug: "governanca-de-dados-setor-publico-com-neo4j"
+url: "/en/governanca-de-dados-setor-publico-com-neo4j/"
+lang: "en"
 date: "2024-11-28T10:47:09"
 modified: "2026-02-02T20:39:42"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Data governance in the public sector is one of the pillars of digital 
 categories: ["banco-de-dados", "neo4j", "setor-publico"]
 tags: ["banco-de-dados-em-grafos", "neo4j", "setor-publico"]
 featuredImage: "/wp-content/uploads/2026/02/governanca-de-dados-setor-publico-com-neo4j.jpg"
-wpId: 165607
-originalUrl: "https://vertigo.com.br/governanca-de-dados-setor-publico-com-neo4j/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Data Governance in the Public Sector with Neo4j"
   description: "More efficient governance of public data with Neo4j. Discover how graphs drive innovation and promote administrative transparency."

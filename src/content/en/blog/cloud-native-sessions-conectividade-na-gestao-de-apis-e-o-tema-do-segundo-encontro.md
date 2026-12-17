@@ -1,6 +1,7 @@
 ---
 title: "Cloud Native Sessions: Connectivity in API Management is the theme of the second meeting."
-slug: "cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro"
+url: "/en/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/"
+lang: "en"
 date: "2022-05-09T15:35:50"
 modified: "2022-05-09T15:35:50"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "devops"]
 tags: ["api", "devops", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2022/05/BLOG_ImgDestaque_06-05-22.png"
 featuredImageAlt: "Cloud Native Sessions"
-wpId: 160507
-originalUrl: "https://vertigo.com.br/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud Native Sessions: Connectivity in API Management is the theme of the second meeting."
   description: "Learn how API management combined with DevOps culture can help your company stand out in the market."

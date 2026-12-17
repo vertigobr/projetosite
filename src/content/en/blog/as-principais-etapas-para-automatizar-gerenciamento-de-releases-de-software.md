@@ -1,6 +1,7 @@
 ---
 title: "The main steps to automate software release management."
-slug: "as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software"
+url: "/en/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
+lang: "en"
 date: "2020-12-18T17:36:07"
 modified: "2020-12-18T17:36:07"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Software developers face the difficult task of making decisions based 
 categories: ["desenvolvimento-de-software"]
 tags: ["cloud-native", "desenvolvimento-de-software", "produtos-digitais", "slo", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/12/gerenciamento-releases-software.png"
-wpId: 5406
-originalUrl: "https://vertigo.com.br/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The main steps to automate software release management - Vertigo"
   description: "Several questions arise when the risk of a new software release is assessed, and efforts are made to make this process more transparent and measurable."

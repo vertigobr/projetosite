@@ -1,6 +1,7 @@
 ---
 title: "A mulher no mundo da TI: desafios e oportunidades"
-slug: "a-mulher-na-ti"
+url: "/a-mulher-na-ti/"
+lang: "pt"
 date: "2019-03-08T12:00:54"
 modified: "2019-03-08T12:00:54"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A mulher é minoria no mundo da tecnologia e isso não é nenhuma novi
 categories: ["a-vertigo", "blog"]
 tags: ["a-mulher-no-mundo-ti", "mulheres-na-ti", "mulheres-na-vertigo", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2019/03/Mulher-na-TI.jpg"
-wpId: 4307
-originalUrl: "https://vertigo.com.br/a-mulher-na-ti/"
-contentSource: "rest"
 seo:
   title: "Conheça os desafios e oportunidades da mulher no mundo da TI"
   description: "Neste artigo falamos um pouco dos desafios e oportunidades da mulher no mundo da TI, usando um pouco da ótica das mulheres de nossa equipe."

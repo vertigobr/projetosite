@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia is now a Liferay Platinum Service Partner!"
-slug: "vertigo-liferay-platinum"
+url: "/en/vertigo-liferay-platinum/"
+lang: "en"
 date: "2018-04-02T15:13:00"
 modified: "2026-02-02T20:44:05"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Vertigo Tecnologia is once again proving that Brazilians also know how
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "plataformas-digitais"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-liferay-platinum.jpg"
-wpId: 2031
-originalUrl: "https://vertigo.com.br/vertigo-liferay-platinum/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo Tecnologia is now a Liferay Platinum Partner."
   description: "Vertigo Tecnologia has proven that Brazilians also know how to lead Digital Transformation projects. Vertigo Tecnologia is now a Liferay Platinum Partner."

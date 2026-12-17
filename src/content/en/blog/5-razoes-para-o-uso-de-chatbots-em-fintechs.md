@@ -1,6 +1,7 @@
 ---
 title: "5 reasons to use chatbots in Fintechs"
-slug: "5-razoes-para-o-uso-de-chatbots-em-fintechs"
+url: "/en/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
+lang: "en"
 date: "2023-03-17T13:09:48"
 modified: "2023-03-17T13:09:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The adoption of chatbots in the financial sector, especially in fintec
 categories: ["apis", "chatbot", "take-blip"]
 tags: ["chatbot"]
 featuredImage: "/wp-content/uploads/2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 161722
-originalUrl: "https://vertigo.com.br/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 reasons to use chatbots in Fintechs - Vertigo"
   description: "See how chatbots can help fintechs achieve better results. Access now and learn more details."

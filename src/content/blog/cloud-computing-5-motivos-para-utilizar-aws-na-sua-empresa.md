@@ -1,6 +1,7 @@
 ---
 title: "Cloud Computing: 5 motivos para utilizar Amazon Web Services (AWS) na sua empresa"
-slug: "cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa"
+url: "/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/"
+lang: "pt"
 date: "2022-07-14T16:04:22"
 modified: "2022-07-14T16:04:22"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["cloud-native"]
 tags: ["aws", "cloud-computing", "cloud-native"]
 featuredImage: "/wp-content/uploads/2022/07/5-motivos-para-utilizar.png"
 featuredImageAlt: "5 motivos para utilizar aws"
-wpId: 160615
-originalUrl: "https://vertigo.com.br/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/"
-contentSource: "rest"
 seo:
   title: "Cloud Computing: 5 motivos para utilizar Amazon Web Services (AWS) na sua empresa - Vertigo"
   description: "Veja 5 motivos para utilizar o AWS dentro da sua empresa. Saiba como iniciar sua estratégia de cloud computing. Leia mais!"

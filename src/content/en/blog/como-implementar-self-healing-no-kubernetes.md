@@ -1,6 +1,7 @@
 ---
 title: "How to implement Self-Healing in Kubernetes"
-slug: "como-implementar-self-healing-no-kubernetes"
+url: "/en/como-implementar-self-healing-no-kubernetes/"
+lang: "en"
 date: "2023-06-01T16:07:50"
 modified: "2026-02-02T20:37:05"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "During a long 25 year journey in the development industry, ranging fro
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/como-implementar-self-healing-no-kubernetes.png"
-wpId: 162106
-originalUrl: "https://vertigo.com.br/como-implementar-self-healing-no-kubernetes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to implement Self-Healing in Kubernetes - Vertigo"
   description: "Learn how to implement Self-Healing in Kubernetes and gain the ability to self-restore your pods. Read more on our blog."

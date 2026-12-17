@@ -1,16 +1,14 @@
 ---
 title: "Política de Privacidade"
-slug: "politica-de-privacidade"
+url: "/politica-de-privacidade/"
+lang: "pt"
 date: "2025-12-16T03:03:15"
 modified: "2026-09-24T20:17:40"
 status: "publish"
 author: "admin"
 excerpt: "Política de Privacidade Quais dados coletamos? Coletamos dados como nome, e-mail, telefone, CPF/CNPJ, IP, localização, histórico de navegação e preferências. Essas informações podem ser fornecidas diretamente por você ou coletadas automaticamente em nossos sites, por meio de cookies e ferramentas de análise. Para que usamos seus dados? Utilizamos seus dados para: Prestar nossos serviços; Entrar […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167294
-originalUrl: "https://vertigo.com.br/politica-de-privacidade/"
-contentSource: "live-html"
+heading: "Política de Privacidade"
 seo:
   title: "Política de Privacidade - Vertigo"
   description: "Política de Privacidade Quais dados coletamos? Coletamos dados como nome, e-mail, telefone, CPF/CNPJ, IP, localização, histórico de navegação e preferências. Essas informações podem ser fornecidas diretamente por você ou coletadas automaticamente em nossos sites, por meio de cookies e ferramentas de análise. Para que usamos seus dados? Utilizamos seus dados para: Prestar nossos serviços; Entrar [&hellip;]"
@@ -18,8 +16,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-# Política de Privacidade
 
 ## **Quais dados coletamos?**
 

@@ -1,6 +1,7 @@
 ---
 title: "Segurança Digital: 4 dicas para aumentar a proteção em órgãos públicos"
-slug: "seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos"
+url: "/seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos/"
+lang: "pt"
 date: "2022-08-23T11:59:51"
 modified: "2022-08-23T11:59:51"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["aws", "devsecops", "nuvem", "seguranca-digital", "setor-publico"]
 tags: ["aws", "devsecops", "nuvem", "setor-publico"]
 featuredImage: "/wp-content/uploads/2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
 featuredImageAlt: "Segurança Digital para o setor público"
-wpId: 160796
-originalUrl: "https://vertigo.com.br/seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos/"
-contentSource: "rest"
 seo:
   title: "Segurança Digital: 4 dicas para aumentar a proteção em órgãos públicos - Vertigo"
   description: "Veja 4 dicas para aumentar a segurança digital em órgãos públicos, aumentando a segurança e otimização dos serviços."

@@ -1,6 +1,7 @@
 ---
 title: "A Vertigo, a Liferay e o Carioca Digital"
-slug: "vertigo-a-liferay-carioca-digital"
+url: "/vertigo-a-liferay-carioca-digital/"
+lang: "pt"
 date: "2018-04-19T12:39:16"
 modified: "2026-02-02T20:43:53"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "As tecnologias, em grande partes das vezes, são criadas e evoluídas 
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "liferay", "liferay-dxp", "plataformas-digitais", "portais-inteligentes"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-a-liferay-carioca-digital.png"
-wpId: 2093
-originalUrl: "https://vertigo.com.br/vertigo-a-liferay-carioca-digital/"
-contentSource: "rest"
 seo:
   title: "A Vertigo, a Liferay e o Carioca Digital - Uma história de sucesso"
   description: "As tecnologias, em grande partes das vezes, são criadas e evoluídas com o objetivo de melhorar nossas vidas. Foi assim quando inventaram a roda. O Portal Carioca Digital foi criado com um objetivo semelhante: otimizar tempo e esforço."

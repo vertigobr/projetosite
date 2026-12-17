@@ -1,6 +1,7 @@
 ---
 title: "O novo modelo operacional de TI baseado em ativos reutilizáveis"
-slug: "novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis"
+url: "/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
+lang: "pt"
 date: "2019-06-25T14:30:52"
 modified: "2019-06-25T14:30:52"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O novo modelo operacional de TI emprega uma abordagem através da qual
 categories: ["plataformas-de-integracao"]
 tags: ["ativos-reutilizaveis", "escala-de-inovacao", "franchising", "novo-modelo-operacional-de-ti"]
 featuredImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
-wpId: 4445
-originalUrl: "https://vertigo.com.br/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
-contentSource: "rest"
 seo:
   title: "Conheça o modelo operacional de TI pautado nos príncipios de franchising"
   description: "Com o novo modelo operacional de TI cria ativos reutilizáveis para que os outros setores tenham autonomia. Isto ajuda a reduzir o gap de entrega da TI."

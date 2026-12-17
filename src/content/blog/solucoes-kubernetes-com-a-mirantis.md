@@ -1,6 +1,7 @@
 ---
 title: "Soluções Kubernetes com a Mirantis"
-slug: "solucoes-kubernetes-com-a-mirantis"
+url: "/solucoes-kubernetes-com-a-mirantis/"
+lang: "pt"
 date: "2021-10-27T13:46:40"
 modified: "2021-10-27T13:46:40"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["devops", "kubernetes", "mirantis"]
 tags: ["kubernetes", "mirantis"]
 featuredImage: "/wp-content/uploads/2021/10/BLOG_ImgDestaque_Mirantis_27-10-21.png"
 featuredImageAlt: "Soluções Kubernetes Vertigo e Mirantis"
-wpId: 157549
-originalUrl: "https://vertigo.com.br/solucoes-kubernetes-com-a-mirantis/"
-contentSource: "rest"
 seo:
   title: "Soluções Kubernetes com a Mirantis - Vertigo"
   description: "Soluções Kubernetes com a Mirantis. Conheça a nova parceira da Vertigo e prepare a melhor estratégia de Transformação Digital."

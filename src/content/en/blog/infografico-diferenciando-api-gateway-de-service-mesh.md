@@ -1,6 +1,7 @@
 ---
 title: "Infographic: Differentiating API Gateway from Service Mesh"
-slug: "infografico-diferenciando-api-gateway-de-service-mesh"
+url: "/en/infografico-diferenciando-api-gateway-de-service-mesh/"
+lang: "en"
 date: "2024-05-13T10:33:58"
 modified: "2024-05-13T10:33:58"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In the world of APIs and microservices, two concepts have stood out in
 categories: ["apis"]
 tags: ["api", "api-gateway", "kong", "service-mesh"]
 featuredImage: "/wp-content/uploads/2024/05/Diferenciando-API-Gateway-de-Service-Mesh-1.png"
-wpId: 163458
-originalUrl: "https://vertigo.com.br/infografico-diferenciando-api-gateway-de-service-mesh/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Infographic: Differentiating API Gateway from Service Mesh - Vertigo"
   description: "Discover the differences between API Gateway and Service Mesh in this guide and choose the best solution for your microservices architecture."

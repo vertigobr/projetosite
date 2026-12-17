@@ -1,6 +1,7 @@
 ---
 title: "DevOps – Os Benefícios de uma esteira de entregas contínuas"
-slug: "beneficios-de-ter-uma-esteira-de-entregas-continuas"
+url: "/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
+lang: "pt"
 date: "2018-07-11T15:07:42"
 modified: "2018-07-11T15:07:42"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Pipeline de projetos desafoga demandas das grandes empresas A necessid
 categories: ["blog", "devops"]
 tags: ["beneficios-pipeline-devops", "esteira-de-entregas-continuas", "esteira-devops"]
 featuredImage: "/wp-content/uploads/2018/07/DevOps-Os-Beneficios.png"
-wpId: 2580
-originalUrl: "https://vertigo.com.br/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
-contentSource: "rest"
 seo:
   title: "DevOps - Os Benefícios de uma esteira de entregas contínuas"
   description: "“O mais rápido possível, de forma eficiente e segura! ”, isso te lembra alguma coisa? Profissionais de TI estão acostumados com essa frase. É grande a pressão no setor. Mas você sabia que não precisa ser assim? Os benefícios de DevOps sanam diversas dores desse setor. Confira em nosso quais são!"

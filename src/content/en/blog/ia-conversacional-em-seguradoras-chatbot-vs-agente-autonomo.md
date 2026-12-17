@@ -1,6 +1,7 @@
 ---
 title: "Conversational AI in insurance companies: how to move from reactive chatbots to contextual agents."
-slug: "ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo"
+url: "/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/"
+lang: "en"
 date: "2026-09-28T14:26:02"
 modified: "2026-09-28T14:26:04"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Customer service carries an expectation that has grown faster than mos
 categories: ["agentes-de-ia", "setor-de-seguros"]
 tags: ["agentes-de-ia", "ia", "seguradoras"]
 featuredImage: "/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg"
-wpId: 170038
-originalUrl: "https://vertigo.com.br/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Conversational AI in insurance companies: how to move from reactive chatbots to contextual agents - Vertigo"
   description: "Discover how conversational AI in insurance companies is evolving from fixed-script chatbots to autonomous agents with context and governance."

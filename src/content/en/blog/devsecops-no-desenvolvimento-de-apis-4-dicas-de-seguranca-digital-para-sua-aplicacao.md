@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps in API development: 4 digital security tips for your application."
-slug: "devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao"
+url: "/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/"
+lang: "en"
 date: "2023-01-17T10:52:26"
 modified: "2026-02-02T20:38:12"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Does your company implement DevSecOps practices in API development? Wh
 categories: ["apis", "devops", "devsecops", "hashicorp", "seguranca-digital"]
 tags: ["apis", "devops", "devsecops"]
 featuredImage: "/wp-content/uploads/2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
-wpId: 161641
-originalUrl: "https://vertigo.com.br/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "DevSecOps in API Development: 4 Digital Security Tips for Your Application - Vertigo"
   description: "See how DevSecOps is important for the security of your APIs. Implement greater digital security today. Read more!"

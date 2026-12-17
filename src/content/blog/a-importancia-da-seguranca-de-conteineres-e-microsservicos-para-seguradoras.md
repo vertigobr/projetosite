@@ -1,6 +1,7 @@
 ---
 title: "A importância da segurança de contêineres e microsserviços para seguradoras"
-slug: "a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras"
+url: "/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
+lang: "pt"
 date: "2020-11-19T13:33:20"
 modified: "2020-11-19T13:33:20"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A responsabilidade pela segurança dos sistemas está, cada vez mais, 
 categories: ["microsservicos"]
 tags: ["api", "cloud", "devops", "devsecops", "hashicorp", "microsservicos", "seguradoras", "seguros", "vault"]
 featuredImage: "/wp-content/uploads/2020/11/seguranca-conteiner-microsservicos.png"
-wpId: 5351
-originalUrl: "https://vertigo.com.br/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
-contentSource: "rest"
 seo:
   title: "A importância da segurança de contêineres e microsserviços para seguradoras - Vertigo"
   description: "Uma ótima solução para promover a segurança em seus contêineres e microsserviços é o Vault, ferramenta da Hashicorp utilizada em projetos pela Vertigo."

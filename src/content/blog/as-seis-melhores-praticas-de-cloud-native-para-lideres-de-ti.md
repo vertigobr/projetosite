@@ -1,6 +1,7 @@
 ---
 title: "As seis melhores práticas de cloud native para líderes de TI"
-slug: "as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti"
+url: "/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
+lang: "pt"
 date: "2021-03-31T10:43:08"
 modified: "2021-03-31T10:43:08"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "À medida que adotam novas tecnologias de nuvem, muitas empresas come�
 categories: ["transformacao-cloud-native"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "devops", "microsservicos", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2021/03/cloud-native-1200x675-1.jpg"
-wpId: 5505
-originalUrl: "https://vertigo.com.br/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
-contentSource: "rest"
 seo:
   title: "As seis melhores práticas de cloud native para líderes de TI - Vertigo"
   description: "Principalmente porque há divergências entre líderes e desenvolvedores sobre quais são - ou deveriam ser - as prioridades para migrações cloud native"

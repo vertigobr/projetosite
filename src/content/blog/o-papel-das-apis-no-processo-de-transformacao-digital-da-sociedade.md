@@ -1,6 +1,7 @@
 ---
 title: "O papel das APIs no processo de Transformação Digital da sociedade"
-slug: "o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade"
+url: "/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/"
+lang: "pt"
 date: "2021-07-29T10:57:34"
 modified: "2026-02-02T20:41:44"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Desenvolver uma estratégia de APIs nos dias de hoje tornou-se um gran
 categories: ["mundo-das-apis"]
 tags: ["api", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade.png"
-wpId: 156851
-originalUrl: "https://vertigo.com.br/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/"
-contentSource: "rest"
 seo:
   title: "O papel das APIs no processo de Transformação Digital da sociedade - Vertigo"
   description: "Veja o papel que as APIs assumiram nos tempos atuais. A Vertigo tem experiência em soluções inteligentes para o seu negócio."

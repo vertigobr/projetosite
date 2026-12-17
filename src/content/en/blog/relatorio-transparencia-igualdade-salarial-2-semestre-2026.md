@@ -1,6 +1,7 @@
 ---
 title: "Vertigo publishes Transparency and Equal Pay Report between Men and Women – 2nd Semester 2026"
-slug: "relatorio-transparencia-igualdade-salarial-2-semestre-2026"
+url: "/en/relatorio-transparencia-igualdade-salarial-2-semestre-2026/"
+lang: "en"
 date: "2026-09-22T18:28:24"
 modified: "2026-09-22T18:28:26"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["a-vertigo"]
 tags: ["vertigo"]
 featuredImage: "/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg"
 featuredImageAlt: "Transparência salarial"
-wpId: 169976
-originalUrl: "https://vertigo.com.br/relatorio-transparencia-igualdade-salarial-2-semestre-2026/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Transparency and Pay Equality Report 2026"
   description: "Vertigo publishes the Transparency and Pay Equality Report between Men and Women for the second half of 2026. Check it out!"

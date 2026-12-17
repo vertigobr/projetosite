@@ -1,6 +1,7 @@
 ---
 title: "Why do public institutions need Digital Transformation?"
-slug: "por-que-instituicoes-publicas-precisam-de-transformacao-digital"
+url: "/en/por-que-instituicoes-publicas-precisam-de-transformacao-digital/"
+lang: "en"
 date: "2021-03-09T12:39:45"
 modified: "2021-03-09T12:39:45"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Digital transformation is not just about information technology. It is
 categories: ["transformacao-digital"]
 tags: ["cloud-native", "customer-experience", "devops", "dxp", "liferay", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2021/03/instituicao-publico-transf-digital-V2.png"
-wpId: 5490
-originalUrl: "https://vertigo.com.br/por-que-instituicoes-publicas-precisam-de-transformacao-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Why do public institutions need Digital Transformation? - Vertigo"
   description: "Digital transformation is a strategic theme for the development of nations and has occupied a prominent place on the agendas of governments and international organizations."

@@ -1,6 +1,7 @@
 ---
 title: "Portal Tool vs. CMS Tool: What's the difference?"
-slug: "portal-e-cms-qual-a-diferenca"
+url: "/en/portal-e-cms-qual-a-diferenca/"
+lang: "en"
 date: "2015-10-20T15:07:51"
 modified: "2015-10-20T15:07:51"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "It's very common for people to be unaware of the difference between CM
 categories: ["plataformas-digitais"]
 tags: ["cms", "liferay", "portal"]
 featuredImage: "/wp-content/uploads/2015/10/portais-cms.png"
-wpId: 154171
-originalUrl: "https://vertigo.com.br/portal-e-cms-qual-a-diferenca/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Portal and CMS tools: what's the difference?"
   description: "Knowing the differences between Portal and CMS tools is fundamental to having a good online strategy. Click here to learn what they are."

@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital – Você está pronto?"
-slug: "transformacao-digital-voce-esta-pronto"
+url: "/transformacao-digital-voce-esta-pronto/"
+lang: "pt"
 date: "2018-04-24T13:21:35"
 modified: "2018-04-24T13:21:35"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Transformação Digital é um dos termos mais quentes do mundo corpora
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["devops", "integracao-de-sistemas", "plataformas-digitais", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2018/04/transformacao-digital-voce-esta-pronto.jpg"
-wpId: 2420
-originalUrl: "https://vertigo.com.br/transformacao-digital-voce-esta-pronto/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital - Você está pronto para o presente?"
   description: "O conceito de Transformação Digital surge em um momento de super empoderamento do consumidor. Eu, você e possivelmente até sua avó, somos muito mais criteriosos no momento da compra de produtos e serviços. Nós pesquisamos e questionamos muito antes de decidir qual produto ou serviço vamos comprar."

@@ -1,6 +1,7 @@
 ---
 title: "Conheça os modelos de Serverless BaaS, FaaS e Contêiner!"
-slug: "conheca-serverless-baas-faas-e-conteiner"
+url: "/conheca-serverless-baas-faas-e-conteiner/"
+lang: "pt"
 date: "2018-08-15T14:23:37"
 modified: "2026-02-02T20:37:35"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Com a modernização dos recursos e a popularização de Cloud Computi
 categories: ["blog", "devops"]
 tags: ["docker", "serverless-container", "serverless-conteiner", "serverless-faas"]
 featuredImage: "/wp-content/uploads/2026/02/conheca-serverless-baas-faas-e-conteiner.png"
-wpId: 2752
-originalUrl: "https://vertigo.com.br/conheca-serverless-baas-faas-e-conteiner/"
-contentSource: "rest"
 seo:
   title: "Conheça aqui os modelos de Serverless BaaS, FaaS e Contêiner!"
   description: "Com a modernização dos recursos e a popularização de Cloud Computing, as empresas de TI perceberam a importância e as vantagens da adaptação a estes novos modelos de provisionamento, gestão e consumo. Serverless é um dos modelos que estão agradando muito os profissionais de TI. Saiba mais sobre o assunto aqui!"

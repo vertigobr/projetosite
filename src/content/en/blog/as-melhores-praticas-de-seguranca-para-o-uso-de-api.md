@@ -1,6 +1,7 @@
 ---
 title: "Best security practices for API usage."
-slug: "as-melhores-praticas-de-seguranca-para-o-uso-de-api"
+url: "/en/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
+lang: "en"
 date: "2020-11-30T17:51:27"
 modified: "2020-11-30T17:51:27"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "As organizations begin their digital transformation, the first step in
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "apis", "devops", "devsecops", "https", "kong", "seguranca", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/11/seguranca-aplicacoes.png"
-wpId: 5377
-originalUrl: "https://vertigo.com.br/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Best security practices for using the Vertigo API."
   description: "If these practices are not carefully considered, the agility of DevOps can result in hidden APIs, beyond the reach of corporate IT."

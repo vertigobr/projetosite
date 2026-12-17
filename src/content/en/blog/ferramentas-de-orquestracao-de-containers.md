@@ -1,6 +1,7 @@
 ---
 title: "Container orchestration tools: how to choose?"
-slug: "ferramentas-de-orquestracao-de-containers"
+url: "/en/ferramentas-de-orquestracao-de-containers/"
+lang: "en"
 date: "2019-01-30T10:37:48"
 modified: "2019-01-30T10:37:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In this article, we will compare the features of the three most popula
 categories: ["blog", "devops", "dockeree"]
 tags: ["docker", "docker-ee", "docker-swarm", "ferramentas-de-orquestracao-de-containers", "kubernetes"]
 featuredImage: "/wp-content/uploads/2019/01/orquestracao_de_containers.png"
-wpId: 3800
-originalUrl: "https://vertigo.com.br/ferramentas-de-orquestracao-de-containers/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Do you know what container orchestration tools are?"
   description: "Want to know how to choose a container orchestration tool? In this article, we'll compare the features of the three most popular container orchestration tools: Docker, Kubernetes, and Openshift."

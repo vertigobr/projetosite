@@ -1,6 +1,7 @@
 ---
 title: "Marketing Digital + Tecnologia da Informação = Customer Experience"
-slug: "marketing-digital-tecnologia-da-informacao-customer-experience"
+url: "/marketing-digital-tecnologia-da-informacao-customer-experience/"
+lang: "pt"
 date: "2016-12-07T07:58:19"
 modified: "2016-12-07T07:58:19"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Marketing Digital e TI são poderosos aliados e juntos, podem atingir 
 categories: ["plataformas-digitais"]
 tags: ["customer-experience", "dynatrace", "experiencia-do-cliente", "gestao-de-performance", "gestao-de-performance-digital", "marketing", "omni-channel"]
 featuredImage: "/wp-content/uploads/2016/12/about_banner.png"
-wpId: 1279
-originalUrl: "https://vertigo.com.br/marketing-digital-tecnologia-da-informacao-customer-experience/"
-contentSource: "rest"
 seo:
   title: "Marketing Digital + Tecnologia da Informação = Customer Experience"
   description: "Marketing Digital e TI são poderosos aliados e juntos, podem atingir resultados incríveis. Leia o nosso blog!"

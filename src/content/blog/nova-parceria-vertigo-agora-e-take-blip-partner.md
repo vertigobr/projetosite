@@ -1,6 +1,7 @@
 ---
 title: "Nova parceria: Vertigo agora é Take Blip Partner!"
-slug: "nova-parceria-vertigo-agora-e-take-blip-partner"
+url: "/nova-parceria-vertigo-agora-e-take-blip-partner/"
+lang: "pt"
 date: "2021-11-09T14:19:31"
 modified: "2026-02-02T20:41:31"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A Vertigo Tecnologia tem o prazer em anunciar a Take Blip como nova pa
 categories: ["a-vertigo", "mensageria", "take-blip"]
 tags: ["mensageria", "take-blip", "transformacao-digital", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
-wpId: 157680
-originalUrl: "https://vertigo.com.br/nova-parceria-vertigo-agora-e-take-blip-partner/"
-contentSource: "rest"
 seo:
   title: "Nova parceria: Vertigo agora é Take Blip Partner! - Vertigo"
   description: "A Vertigo agora é Take Blip Partner. Veja como os serviços de mensageria podem ajudar o seu negócio. Leia mais em nosso blog."

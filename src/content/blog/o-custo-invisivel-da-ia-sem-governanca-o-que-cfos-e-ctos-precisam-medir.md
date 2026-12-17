@@ -1,6 +1,7 @@
 ---
 title: "O custo invisível da IA sem governança: o que CFOs e CTOs precisam medir antes de escalar"
-slug: "o-custo-invisivel-da-ia-sem-governanca-o-que-cfos-e-ctos-precisam-medir"
+url: "/o-custo-invisivel-da-ia-sem-governanca-o-que-cfos-e-ctos-precisam-medir/"
+lang: "pt"
 date: "2026-07-16T12:38:04"
 modified: "2026-07-16T12:38:05"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["ia", "setor-de-seguros", "setor-financeiro"]
 tags: ["ia", "setor-de-seguros", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/07/O-custo-invisivel-da-IA-sem-governanca.png"
 featuredImageAlt: "Como resolver alto custo de escalar em IA"
-wpId: 169899
-originalUrl: "https://vertigo.com.br/o-custo-invisivel-da-ia-sem-governanca-o-que-cfos-e-ctos-precisam-medir/"
-contentSource: "rest"
 seo:
   title: "O custo invisível da IA sem governança: o que CFOs e CTOs precisam medir antes de escalar - Vertigo"
   description: "Sem governança de IA, empresas não sabem se a adoção gerou valor real. Veja o que CFOs e CTOs devem medir antes de escalar."

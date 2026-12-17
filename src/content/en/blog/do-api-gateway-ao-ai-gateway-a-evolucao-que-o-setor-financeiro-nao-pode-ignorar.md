@@ -1,6 +1,7 @@
 ---
 title: "From API Gateway to AI Gateway: the evolution the financial sector cannot ignore."
-slug: "do-api-gateway-ao-ai-gateway-a-evolucao-que-o-setor-financeiro-nao-pode-ignorar"
+url: "/en/do-api-gateway-ao-ai-gateway-a-evolucao-que-o-setor-financeiro-nao-pode-ignorar/"
+lang: "en"
 date: "2026-04-28T10:00:00"
 modified: "2026-04-09T21:39:39"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["setor-financeiro"]
 tags: ["api", "ia", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/04/Do-API-Gateway-ao-AI-Gateway-a-evolucao.jpg"
 featuredImageAlt: "AI Gateway setor financeiro"
-wpId: 169668
-originalUrl: "https://vertigo.com.br/do-api-gateway-ao-ai-gateway-a-evolucao-que-o-setor-financeiro-nao-pode-ignorar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "From API Gateway to AI Gateway: the evolution the financial sector cannot ignore - Vertigo"
   description: "AI Gateway: Learn how to govern calls to LLMs with cost control, security, and observability in the financial and insurance sectors."

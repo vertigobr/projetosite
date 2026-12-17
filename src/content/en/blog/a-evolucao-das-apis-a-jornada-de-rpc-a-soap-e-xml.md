@@ -1,6 +1,7 @@
 ---
 title: "The evolution of APIs: the journey from RPC to SOAP and XML."
-slug: "a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml"
+url: "/en/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
+lang: "en"
 date: "2022-11-18T16:44:01"
 modified: "2022-11-18T16:44:01"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis"]
 tags: ["apis"]
 featuredImage: "/wp-content/uploads/2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "A história das APIs."
-wpId: 161504
-originalUrl: "https://vertigo.com.br/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The evolution of APIs: the journey from RPC to SOAP and XML - Vertigo"
   description: "Learn the history of APIs and how they are vital for improving the application integration process. Read more on our blog."

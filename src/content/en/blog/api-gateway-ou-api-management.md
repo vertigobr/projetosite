@@ -1,6 +1,7 @@
 ---
 title: "API Gateway or API Manager? Find out who's who."
-slug: "api-gateway-ou-api-management"
+url: "/en/api-gateway-ou-api-management/"
+lang: "en"
 date: "2018-03-05T16:00:33"
 modified: "2026-02-02T20:35:56"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "They are the interpreters responsible for facilitating dialogue betwee
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-gateway", "api-management", "api-manager", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/api-gateway-ou-api-management.png"
-wpId: 1586
-originalUrl: "https://vertigo.com.br/api-gateway-ou-api-management/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "API Gateway or API Manager - Learn the difference here"
   description: "Did you know that APIs can have different types and functionalities? Understanding them makes all the difference. All this with security and efficiency, potentially boosting various types of businesses. Discover here what API Manager and API Gateway are!"

@@ -1,18 +1,15 @@
 ---
 title: "Send your statement."
-slug: "canal-de-denuncias"
+url: "/en/canal-de-denuncias/"
+lang: "en"
 date: "2025-12-16T01:25:34"
 modified: "2026-09-23T19:51:05"
 status: "publish"
 author: "admin"
 excerpt: "Vertigo believes that ethics, respect, and transparency are fundamental pillars for building a healthy and trustworthy work environment. The Whistleblowing Channel was created to ensure that employees, partners, customers, and suppliers have a safe and confidential means to report conduct that may violate ethical principles, internal policies, or applicable laws. Support can be provided via […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167145
-originalUrl: "https://vertigo.com.br/canal-de-denuncias/"
-contentSource: "live-html"
-forms: [{"id": null, "name": "Forms Denúncias", "fields": ["post_id", "form_id", "referer_title", "queried_id", "form_fields[identificar]", "form_fields[nome]", "form_fields[email_telefone]", "form_fields[manifestacao]", "form_fields[especifique]", "form_fields[manifestacao]", "form_fields[documentos]", "form_fields[envio][]", "form_fields[data]", "form_fields[retorno]", "form_fields[aceitacao]"]}]
-lang: "en"
+eyebrow: "Allegations"
+formTitle: "Send your statement."
 seo:
   title: "Vertigo - Whistleblowing Channel"
   description: "A safe and confidential channel for reporting conduct that may violate ethical principles, internal policies, or applicable laws."
@@ -20,8 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### Allegations
 
 ## Reporting Channel
 
@@ -46,5 +41,3 @@ Complaints made in bad faith, containing false or unfounded information, may res
 For complaints, suggestions, compliments, requests, and constructive criticism, please use the appropriate page [**by clicking here**](/en/ombudsman/).
 
 Your contribution is essential so that we can continue building a Vertigo that is honest, ethical, and respected.
-
-# Send your statement.

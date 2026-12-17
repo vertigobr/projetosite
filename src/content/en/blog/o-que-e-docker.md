@@ -1,6 +1,7 @@
 ---
 title: "What is Docker?"
-slug: "o-que-e-docker"
+url: "/en/o-que-e-docker/"
+lang: "en"
 date: "2018-07-10T12:09:19"
 modified: "2018-07-10T12:09:19"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Docker is an open source platform that allows applications to be packa
 categories: ["blog", "devops"]
 tags: ["container", "conteiner", "conteinerizacao", "docker", "o-que-e-docker"]
 featuredImage: "/wp-content/uploads/2018/07/o-que-e-docker.png"
-wpId: 2424
-originalUrl: "https://vertigo.com.br/o-que-e-docker/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Learn what Docker is - Modernize your company's IT!"
   description: "Docker is an open-source platform that allows applications to be packaged inside containers. From that point on, software can adapt and run on any machine that has this technology installed. Learn more about it here!"

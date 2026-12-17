@@ -1,6 +1,7 @@
 ---
 title: "8 sites para encontrar a API ideal para você"
-slug: "8-sites-para-encontrar-apis-ideal-para-voce"
+url: "/8-sites-para-encontrar-apis-ideal-para-voce/"
+lang: "pt"
 date: "2018-03-14T10:35:00"
 modified: "2026-02-02T20:35:32"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Elaboramos uma lista com 8 sites para te ajudar a encontrar APIs que e
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-for-that", "api-hound", "api-ideal", "apis-io", "azure-marketplace", "exicon", "google-apis-discovery-service", "programmableweb", "publicapis-com"]
 featuredImage: "/wp-content/uploads/2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
-wpId: 1577
-originalUrl: "https://vertigo.com.br/8-sites-para-encontrar-apis-ideal-para-voce/"
-contentSource: "rest"
 seo:
   title: "8 sites incríveis para encontrar a API ideal para seu negócio"
   description: "Vamos destacar 8 sites que te ajudam a encontrar APIs de diversas empresas, servindo as mais variadas funcionalidades. Para você que já sabe o que é API, esse conteúdo é um prato cheio. Confira aqui!"

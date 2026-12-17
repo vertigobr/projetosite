@@ -1,6 +1,7 @@
 ---
 title: "Best practices for securing microservices at scale."
-slug: "praticas-recomendadas-para-proteger-microsservicos-em-escala"
+url: "/en/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
+lang: "en"
 date: "2020-12-14T13:16:24"
 modified: "2020-12-14T13:16:24"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "DevOps culture is becoming increasingly widespread among companies, fo
 categories: ["microsservicos"]
 tags: ["api", "arquitetura-de-microsservicos", "devops", "docker", "kong", "microservices", "microsservicos", "plataformas-digitais"]
 featuredImage: "/wp-content/uploads/2020/12/microsservicos-3.png"
-wpId: 5386
-originalUrl: "https://vertigo.com.br/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Best practices for securing microservices at scale - Vertigo"
   description: "A more established and experienced company will not necessarily have an advantage when dealing with the security or threat ecosystem of interconnected microservices."

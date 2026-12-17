@@ -1,6 +1,7 @@
 ---
 title: "API Security: Check out the top 10 security flaws according to OWASP."
-slug: "seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp"
+url: "/en/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
+lang: "en"
 date: "2022-11-22T16:13:02"
 modified: "2022-11-22T16:13:02"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "OWASP stands for Open Web Application Security Project and represents 
 categories: ["apis"]
 tags: ["api"]
 featuredImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 161515
-originalUrl: "https://vertigo.com.br/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "API Security: Check out the top 10 security flaws from OWASP - Vertigo"
   description: "API Security. Check out the top 10 security flaws from OWASP. Access it now and read more on our blog."

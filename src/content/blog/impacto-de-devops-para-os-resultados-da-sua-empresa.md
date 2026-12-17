@@ -1,6 +1,7 @@
 ---
 title: "O impacto de DevOps para os resultados da sua empresa"
-slug: "impacto-de-devops-para-os-resultados-da-sua-empresa"
+url: "/impacto-de-devops-para-os-resultados-da-sua-empresa/"
+lang: "pt"
 date: "2018-08-23T13:19:20"
 modified: "2026-02-02T20:39:48"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Muitas empresas vivem em busca de soluções para uma transformação 
 categories: ["blog", "devops"]
 tags: ["devops", "mta-docker", "o-impacto-de-devops"]
 featuredImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
-wpId: 2830
-originalUrl: "https://vertigo.com.br/impacto-de-devops-para-os-resultados-da-sua-empresa/"
-contentSource: "rest"
 seo:
   title: "O impacto de DevOps nos resultados da sua empresa- É hora de evoluir!"
   description: "É a prática de DevOps que irá transformar uma empresa comum em uma empresa de software. E, sim, toda empresa é uma empresa de software (ou deve vir a ser para sobreviver). Nosso conteúdo, elaborado pelo nosso CTIO - André Fernandes - aborda a questão de forma interessante. Confira aqui!"

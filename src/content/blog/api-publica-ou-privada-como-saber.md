@@ -1,6 +1,7 @@
 ---
 title: "API Pública ou Privada – Saiba qual é a melhor para você"
-slug: "api-publica-ou-privada-como-saber"
+url: "/api-publica-ou-privada-como-saber/"
+lang: "pt"
 date: "2018-03-07T13:39:13"
 modified: "2026-02-02T20:36:02"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O uso de APIs está revolucionando o mercado mundial. A adoção da te
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-privada", "api-publica", "apis-internet-banking", "apis-privadas", "apis-publicas", "documentacao-api", "trello", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/api-publica-ou-privada-como-saber.png"
-wpId: 1570
-originalUrl: "https://vertigo.com.br/api-publica-ou-privada-como-saber/"
-contentSource: "rest"
 seo:
   title: "API Pública ou Privada - Saiba aqui qual é a melhor para você"
   description: "A escolha entre um modelo de API pública, privada ou mista muitas vezes confunde gestores e pode acabar prejudicando a empresa. Em nosso conteúdo você descobre a diferença entre ambos. Saiba mais sobre o assunto aqui conosco!"

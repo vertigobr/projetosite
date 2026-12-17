@@ -1,6 +1,7 @@
 ---
 title: "A evolução da Gestão da Experiência Digital"
-slug: "monitoria-da-experiencia-digital"
+url: "/monitoria-da-experiencia-digital/"
+lang: "pt"
 date: "2016-11-30T07:02:59"
 modified: "2026-02-02T20:41:09"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A experiência do cliente é um dos temas mais discutidos atualmente e
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "gestao-de-performance", "gestao-de-performance-digital"]
 featuredImage: "/wp-content/uploads/2026/02/monitoria-da-experiencia-digital.png"
-wpId: 1257
-originalUrl: "https://vertigo.com.br/monitoria-da-experiencia-digital/"
-contentSource: "rest"
 seo:
   title: "A evolução da Gestão da Experiência Digital"
   description: "A experiência do cliente é um tema importante, assim como a experiência digital. Saiba como as áreas de TI e Marketing estão integradas."

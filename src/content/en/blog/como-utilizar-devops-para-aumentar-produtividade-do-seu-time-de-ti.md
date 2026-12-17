@@ -1,6 +1,7 @@
 ---
 title: "How to use DevOps to increase your IT team's productivity."
-slug: "como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti"
+url: "/en/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
+lang: "en"
 date: "2018-08-01T14:22:48"
 modified: "2026-02-02T20:37:26"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "To expedite the delivery of tasks that arise among Information Technol
 categories: ["blog", "devops"]
 tags: ["como-devops-pode-me-ajudar", "devops", "pratica-devops"]
 featuredImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
-wpId: 2607
-originalUrl: "https://vertigo.com.br/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How can you use DevOps to increase the productivity of your IT team?"
   description: "To expedite the delivery of tasks that arise between Information Technology professionals. This is one of the main objectives of DevOps. The practice aims to optimize the work of software developers and operations and infrastructure professionals. Learn more about it!"

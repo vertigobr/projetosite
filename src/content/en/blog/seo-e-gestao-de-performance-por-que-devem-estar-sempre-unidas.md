@@ -1,6 +1,7 @@
 ---
 title: "SEO and Performance Management: Why should they always be linked?"
-slug: "seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas"
+url: "/en/seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas/"
+lang: "en"
 date: "2016-05-04T07:08:39"
 modified: "2016-05-04T07:08:39"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "An online presence is a reality for most companies, and those that are
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance-digital", "monitoramento-das-aplicacoes"]
 featuredImage: "/wp-content/uploads/2016/05/SEO-gestao-de-performance.png"
-wpId: 889
-originalUrl: "https://vertigo.com.br/seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "SEO and Performance Management: Why should they always be linked?"
   description: "Can you pinpoint exactly what's causing your website to slow down to the point where users abandon their purchase/browsing journey?"

@@ -1,6 +1,7 @@
 ---
 title: "What is application containerization?"
-slug: "o-que-e-conteinerizacao-de-aplicacao"
+url: "/en/o-que-e-conteinerizacao-de-aplicacao/"
+lang: "en"
 date: "2018-09-04T12:22:44"
 modified: "2018-09-04T12:22:44"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Agility and productivity are increasingly intertwined. This is thanks 
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "conteinerizacao-de-aplicacao", "docker", "modernizacao-de-aplicacao", "modernizacao-de-aplicacoes"]
 featuredImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL6.png"
-wpId: 2899
-originalUrl: "https://vertigo.com.br/o-que-e-conteinerizacao-de-aplicacao/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What is application containerization? Your IT department needs it!"
   description: "Agility and productivity are increasingly intertwined. This is thanks to the constant emergence of technologies designed to streamline business processes worldwide; application containerization is one such example. Check out our content that defines this concept and discusses its advantages!"

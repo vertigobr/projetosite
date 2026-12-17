@@ -1,6 +1,7 @@
 ---
 title: "API interna e privada, conheça 5 benefícios!"
-slug: "api-interna-e-privada-conheca-5-beneficios"
+url: "/api-interna-e-privada-conheca-5-beneficios/"
+lang: "pt"
 date: "2015-10-22T16:53:00"
 modified: "2015-10-22T16:53:00"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "API é o assunto do momento e muitas empresas estão se beneficiando, 
 categories: ["mundo-das-apis"]
 tags: ["api", "api-interna", "api-management", "api-privada", "soa"]
 featuredImage: "/wp-content/uploads/2015/10/api-banner-e1445528325826.gif"
-wpId: 1573
-originalUrl: "https://vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/"
-contentSource: "rest"
 seo:
   title: "API interna e privada, conheça 5 benefícios"
   description: "APIs privadas podem oferecer benefícios substanciais em eficiência e produtividade, de 20 até 25% segundo a McKinsey Global. Clique aqui para saber mais!"

@@ -1,6 +1,7 @@
 ---
 title: "The impact of personalization and monitoring on e-commerce."
-slug: "personalizacao-monitoria-ecommerce"
+url: "/en/personalizacao-monitoria-ecommerce/"
+lang: "en"
 date: "2017-01-19T07:47:24"
 modified: "2017-01-19T07:47:24"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Managing an e commerce business presents very different challenges tha
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "experiencia-digital", "gestao-de-performance", "gestao-de-performance-digital", "liferay", "liferay-portal", "monitar-aplicacao", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2017/01/Digi_Mktg_Map_Final_April_2015.gif"
-wpId: 1313
-originalUrl: "https://vertigo.com.br/personalizacao-monitoria-ecommerce/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The impact of personalization and monitoring on e-commerce."
   description: "Do you agree that personalization and contextualization are central issues, in addition to the performance and stability of an e-commerce site?"

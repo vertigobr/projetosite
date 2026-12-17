@@ -1,6 +1,7 @@
 ---
 title: "Como que os beacons estão revolucionando o comércio online"
-slug: "beacon-revolucionando-comercio-online"
+url: "/beacon-revolucionando-comercio-online/"
+lang: "pt"
 date: "2016-11-23T07:59:30"
 modified: "2026-02-02T20:36:30"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O conceito de IoT está redesenhando a maneira como nós interagimos c
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "beacons", "integracao-de-sistema", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/beacon-revolucionando-comercio-online.jpg"
-wpId: 1217
-originalUrl: "https://vertigo.com.br/beacon-revolucionando-comercio-online/"
-contentSource: "rest"
 seo:
   title: "Como que os beacons estão revolucionando o comércio online"
   description: "Beacons estão penas começando, mas a maneira como os bens e serviços são comprados, entregues e consumidos estar prestes a mudar para sempre."

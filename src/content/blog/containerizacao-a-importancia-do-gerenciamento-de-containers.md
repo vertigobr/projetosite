@@ -1,6 +1,7 @@
 ---
 title: "Containerização: a importância do gerenciamento de containers"
-slug: "containerizacao-a-importancia-do-gerenciamento-de-containers"
+url: "/containerizacao-a-importancia-do-gerenciamento-de-containers/"
+lang: "pt"
 date: "2021-09-17T13:54:59"
 modified: "2026-02-02T20:37:39"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Realizar a containerização das suas aplicações significa adotar um
 categories: ["devops", "dockeree", "kubernetes"]
 tags: ["conteineres-docker", "devops", "kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
-wpId: 157276
-originalUrl: "https://vertigo.com.br/containerizacao-a-importancia-do-gerenciamento-de-containers/"
-contentSource: "rest"
 seo:
   title: "Containerização: a importância do gerenciamento de containers - Vertigo"
   description: "Veja como a containerização pode acelerar e otimizar os resultados das suas aplicações. Leia o nosso blog e fique por dentro das novidades."

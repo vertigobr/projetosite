@@ -1,6 +1,7 @@
 ---
 title: "How can DevSecOps culture help in the process of adapting to the LGPD (Brazilian General Data Protection Law)?"
-slug: "como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd"
+url: "/en/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/"
+lang: "en"
 date: "2020-08-18T12:59:47"
 modified: "2020-08-18T12:59:47"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "Data is the most valuable asset of the 21st century, and therefore its security deserves utmost attention, especially when it comes to the development of technological solutions. Thus, it is no coincidence that the subject has never been discussed so much, and so much has been invested in systems and applications that keep organizational data […]"
 categories: ["devops", "devsecops"]
 featuredImage: "/wp-content/uploads/2020/08/05-blog.png"
-wpId: 5107
-originalUrl: "https://vertigo.com.br/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How DevSecOps culture can help in the LGPD compliance process - Vertigo"
   description: "Data are the most valuable assets of the 21st century and deserve full attention when it comes to developing technological solutions."

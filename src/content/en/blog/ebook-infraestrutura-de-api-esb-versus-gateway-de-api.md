@@ -1,6 +1,7 @@
 ---
 title: "eBook – API Infrastructure: ESB versus API Gateway"
-slug: "ebook-infraestrutura-de-api-esb-versus-gateway-de-api"
+url: "/en/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
+lang: "en"
 date: "2024-10-04T12:13:03"
 modified: "2026-02-02T20:38:45"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "For modern businesses, providing enjoyable experiences based on custom
 categories: ["nao-categorizado"]
 tags: ["api", "esb", "ia", "inteligencia-artificial"]
 featuredImage: "/wp-content/uploads/2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
-wpId: 165113
-originalUrl: "https://vertigo.com.br/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "eBook - API Infrastructure: ESB versus API Gateway - Vertigo"
   description: "Learn all about API Gateways versus ESBs. Check out the eBook and find out how your company can benefit."

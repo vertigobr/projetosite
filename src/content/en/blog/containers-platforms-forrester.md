@@ -1,6 +1,7 @@
 ---
 title: "Forrester highlights Docker as a Leader in the New Wave: Enterprise Container Platform report."
-slug: "containers-platforms-forrester"
+url: "/en/containers-platforms-forrester/"
+lang: "en"
 date: "2018-10-31T15:45:58"
 modified: "2026-02-02T20:37:43"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Forrester recently published the report Forrester New Wave™: Enterpr
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["container", "container-plataform", "plataforma-de-containers"]
 featuredImage: "/wp-content/uploads/2026/02/containers-platforms-forrester.png"
-wpId: 3099
-originalUrl: "https://vertigo.com.br/containers-platforms-forrester/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Forrester highlights Docker as a Leader in the New Wave: Enterprise Container Platform - Vertigo report."
   description: "As the adoption of container technologies continues to advance and mature, companies now recognize the importance of an enterprise container platform. Container technology goes beyond simply providing a runtime for applications."

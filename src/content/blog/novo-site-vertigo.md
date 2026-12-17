@@ -1,6 +1,7 @@
 ---
 title: "A Vertigo de Cara Nova"
-slug: "novo-site-vertigo"
+url: "/novo-site-vertigo/"
+lang: "pt"
 date: "2021-06-11T11:09:21"
 modified: "2026-02-02T20:41:35"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "Novo Site Vertigo É com muita empolgação que anuncio a todos vocês o nosso novo site. Ainda mais moderno, intuitivo e planejado para levar até vocês o que há de melhor no mundo da TI. A mudança abre caminho para uma nova abordagem estratégica da empresa com apelo ao mercado global, no qual estamos investindo […]"
 categories: ["a-vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/novo-site-vertigo.png"
-wpId: 155850
-originalUrl: "https://vertigo.com.br/novo-site-vertigo/"
-contentSource: "rest"
 seo:
   title: "A Vertigo de Cara Nova - Vertigo"
   description: "É com muita empolgação que anuncio a todos vocês o nosso novo site. Moderno e intuitivo. Acesse já e confira!"

@@ -1,6 +1,7 @@
 ---
 title: "5 Advantages of using an intranet in your company"
-slug: "5-vantagens-de-utilizar-intranet-na-sua-empresa"
+url: "/en/5-vantagens-de-utilizar-intranet-na-sua-empresa/"
+lang: "en"
 date: "2015-08-13T12:30:43"
 modified: "2015-08-13T12:30:43"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "In an era where information and time are precious commodities for a company, knowing how to use technology is certainly a differentiating factor. In this post, we will discuss the benefits of having an intranet. An intranet is a company portal accessible only to authorized users, and it can be used by different types of […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "liferay", "mobile"]
-wpId: 154162
-originalUrl: "https://vertigo.com.br/5-vantagens-de-utilizar-intranet-na-sua-empresa/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 Advantages of using an intranet in your company"
   description: "Every intranet is designed to meet two fundamental objectives: to solve communication problems and to facilitate access to information. Read about other advantages."

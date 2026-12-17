@@ -1,6 +1,7 @@
 ---
 title: "What is an API? Understand it in a simple way."
-slug: "o-que-e-api-entenda-de-uma-maneira-simples"
+url: "/en/o-que-e-api-entenda-de-uma-maneira-simples/"
+lang: "en"
 date: "2018-03-01T14:00:08"
 modified: "2018-03-01T14:00:08"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The acronym API stands for \" Application Programming Interface \". In
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-google", "integracao-de-sistemas", "mulesoft", "o-que-apis", "o-que-e-api", "o-que-sao-apis", "vertigo", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
-wpId: 155
-originalUrl: "https://vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What is an API? Understand it in a simple way."
   description: "An API allows for the exchange of information between two or more systems. Our article delves into the subject, discussing the technology in detail and citing famous examples. Furthermore, we have excellent material that will teach you how to modernize your legacy systems with APIs. Come along!"

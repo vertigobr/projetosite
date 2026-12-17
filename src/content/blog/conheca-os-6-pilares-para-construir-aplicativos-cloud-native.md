@@ -1,6 +1,7 @@
 ---
 title: "Conheça os 6 pilares para construir aplicativos cloud native"
-slug: "conheca-os-6-pilares-para-construir-aplicativos-cloud-native"
+url: "/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
+lang: "pt"
 date: "2020-09-10T14:55:17"
 modified: "2020-09-10T14:55:17"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A Transformação Cloud Native é um conjunto de abordagens digitais q
 categories: ["transformacao-cloud-native"]
 tags: ["aplicativos", "cloud", "cloud-native", "nuvem", "transformacao-cloud-native"]
 featuredImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
-wpId: 5137
-originalUrl: "https://vertigo.com.br/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
-contentSource: "rest"
 seo:
   title: "Conheça os 6 pilares para construir aplicativos cloud native - Vertigo"
   description: "Transformação Cloud Native requer investimento em uma nova maneira de pensar tecnologia com novos paradigmas de desenvolvimento."

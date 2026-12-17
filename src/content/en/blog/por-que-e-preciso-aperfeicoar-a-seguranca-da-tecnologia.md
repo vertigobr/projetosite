@@ -1,6 +1,7 @@
 ---
 title: "Why is it necessary to improve technology security?"
-slug: "por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia"
+url: "/en/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
+lang: "en"
 date: "2021-05-06T11:29:00"
 modified: "2021-05-06T11:29:00"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The multicloud environment has made human management even more complex
 categories: ["devops"]
 tags: ["devops", "devsecops", "multicloud", "seguranca-da-tecnologia", "transformacao-digital", "vault"]
 featuredImage: "/wp-content/uploads/2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
-wpId: 5522
-originalUrl: "https://vertigo.com.br/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Why is it necessary to improve technology security? - Vertigo"
   description: "A great solution for improving technology security in your IT is Vault, a Hashicorp tool used in projects by Vertigo."

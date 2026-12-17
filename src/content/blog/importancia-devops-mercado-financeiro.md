@@ -1,6 +1,7 @@
 ---
 title: "A Importância do DevOps para o Mercado Financeiro"
-slug: "importancia-devops-mercado-financeiro"
+url: "/importancia-devops-mercado-financeiro/"
+lang: "pt"
 date: "2020-03-09T18:28:17"
 modified: "2020-03-09T18:28:17"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "Hoje o mercado financeiro passou por uma séria turbulência e vários home brokers estão com dificuldades de operar. As falhas de infraestrutura em alguns sistemas geraram um grande prejuízo e vêm causando diversos transtornos para os investidores. Enquanto a TI de varejistas online já aprendeu a lidar com os picos recorrentes e conhecidos (Natal, Black […]"
 categories: ["devops"]
 featuredImage: "/wp-content/uploads/2020/03/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-Erro_Blog.png"
-wpId: 4674
-originalUrl: "https://vertigo.com.br/importancia-devops-mercado-financeiro/"
-contentSource: "rest"
 seo:
   title: "A Importância do DevOps para o Mercado Financeiro - Vertigo"
   description: "Veja como adotar a prática DevOps pode ajudar a sua empresa a ter mais segurança e evitar ataques e prejuízos no mercado financeiro."

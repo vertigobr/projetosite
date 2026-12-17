@@ -1,6 +1,7 @@
 ---
 title: "Kong API Support: How to Ensure Security and Performance in the Financial Sector"
-slug: "sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro"
+url: "/en/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/"
+lang: "en"
 date: "2025-04-04T11:19:15"
 modified: "2026-02-02T20:43:22"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In the dynamic and highly regulated landscape of the financial sector,
 categories: ["apis"]
 tags: ["api", "kong"]
 featuredImage: "/wp-content/uploads/2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
-wpId: 165852
-originalUrl: "https://vertigo.com.br/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kong API Support - Its importance in the financial sector"
   description: "Discover why Kong API support is essential for banks, fintechs, and insurance companies. Keep your operations stable, secure, and ready."

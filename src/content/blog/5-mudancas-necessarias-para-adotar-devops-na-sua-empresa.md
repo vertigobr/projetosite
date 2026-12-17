@@ -1,6 +1,7 @@
 ---
 title: "5 mudanças necessárias para adotar DevOps na sua empresa"
-slug: "5-mudancas-necessarias-para-adotar-devops-na-sua-empresa"
+url: "/5-mudancas-necessarias-para-adotar-devops-na-sua-empresa/"
+lang: "pt"
 date: "2018-08-08T13:49:25"
 modified: "2018-08-08T13:49:25"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "DevOps veio para unir a tradição com a inovação, de forma a contri
 categories: ["blog", "devops"]
 tags: ["adotar-devops", "implementar-devops", "mudancas-para-adotar-devops"]
 featuredImage: "/wp-content/uploads/2018/08/5-mudancas-necessarias-para-adotar-devops-na-sua-empresa.png"
-wpId: 2641
-originalUrl: "https://vertigo.com.br/5-mudancas-necessarias-para-adotar-devops-na-sua-empresa/"
-contentSource: "rest"
 seo:
   title: "5 mudanças necessárias para adotar DevOps na sua empresa"
   description: "DevOps é, atualmente, o tema mais quente da TI. Os benefícios dessa prática são incríveis e os resultados aparecem já durante o tempo de implementação. Mas mudanças são necessárias para que todos os procedimentos sejam executados da melhor maneira possível. É disso que falamos em nosso conteúdo. Descubra conosco!"

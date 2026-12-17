@@ -1,6 +1,7 @@
 ---
 title: "Black Friday: a importância do monitoramento"
-slug: "black-friday-apm"
+url: "/black-friday-apm/"
+lang: "pt"
 date: "2018-11-23T11:22:15"
 modified: "2026-02-02T20:36:35"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Algumas datas comemorativas são tão importantes para o varejo que co
 categories: ["blog", "gestao-de-performance-digital"]
 tags: ["apm", "black-friday", "dynatrace", "e-commerce", "monitoramento-de-performance", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/black-friday-apm.png"
-wpId: 3248
-originalUrl: "https://vertigo.com.br/black-friday-apm/"
-contentSource: "rest"
 seo:
   title: "Black Friday: a importância do monitoramento - Vertigo"
   description: "Algumas datas comemorativas são tão importantes para o varejo que colocam em cheque toda a operação de TI da companhia. Dentre elas, a Black Friday representa uma das datas mais importantes do ano, deixando muitos times de TI em ‘operação de guerra’ para garantir a disponibilidade de todos os sistemas."

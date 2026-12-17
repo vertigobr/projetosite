@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia celebra aniversário de 22 anos de olho no futuro"
-slug: "vertigo-tecnologia-aniversario-de-22-anos"
+url: "/vertigo-tecnologia-aniversario-de-22-anos/"
+lang: "pt"
 date: "2021-07-27T14:27:30"
 modified: "2026-02-02T20:44:25"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Uma história sempre ligada à formação de talentos e à Transforma�
 categories: ["a-vertigo"]
 tags: ["vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
-wpId: 156770
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-aniversario-de-22-anos/"
-contentSource: "rest"
 seo:
   title: "Vertigo Tecnologia celebra aniversário de 22 anos de olho no futuro  - Vertigo"
   description: "A Vertigo Tecnologia celebra 22 anos de história e sucesso no mercado de transformação digital para grandes empresas e líderes inovadores."

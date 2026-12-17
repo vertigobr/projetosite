@@ -1,6 +1,7 @@
 ---
 title: "As melhores práticas para criação de Portal"
-slug: "as-melhores-praticas-para-criacao-de-portal"
+url: "/as-melhores-praticas-para-criacao-de-portal/"
+lang: "pt"
 date: "2016-01-12T07:30:35"
 modified: "2016-01-12T07:30:35"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Se você já está convencido de que irá adotar uma Plataforma de Po
 categories: ["plataformas-digitais"]
 tags: ["digital-platform", "experiencia-digital", "liferay", "liferay-portal", "plataforma-digital"]
 featuredImage: "/wp-content/uploads/2016/01/portais-1.png"
-wpId: 1582
-originalUrl: "https://vertigo.com.br/as-melhores-praticas-para-criacao-de-portal/"
-contentSource: "rest"
 seo:
   title: "As melhores práticas para criação de Portal - Vertigo"
   description: "Se você já está convencido de que irá adotar uma Plataforma de Portal para criar ou melhorar a Experiência Digital do seu cliente, agora é hora de se inteirar sobre quais são os pontos mais importantes em seu planejamento, para que possa executar o projeto da melhor forma possível. Aqui na Vertigo, usamos fortemente o Liferay, [&hellip;]"

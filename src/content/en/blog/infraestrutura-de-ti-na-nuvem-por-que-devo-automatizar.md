@@ -1,6 +1,7 @@
 ---
 title: "Cloud IT infrastructure: why should I automate it?"
-slug: "infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar"
+url: "/en/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
+lang: "en"
 date: "2022-05-05T14:28:38"
 modified: "2026-02-02T20:39:54"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Does your company have an automated cloud infrastructure? It's quite c
 categories: ["hashicorp", "infraestrutura"]
 tags: ["hashicorp", "infraestrutura-como-codigo", "terraform"]
 featuredImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
-wpId: 160502
-originalUrl: "https://vertigo.com.br/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud IT infrastructure: why should I automate? - Vertigo"
   description: "Do you know why you should automate your IT infrastructure as code? See the advantages for your company. Read more."

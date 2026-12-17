@@ -1,6 +1,7 @@
 ---
 title: "High Operating Costs: Optimizing Expenses and Resources in the Cloud"
-slug: "custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem"
+url: "/en/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
+lang: "en"
 date: "2023-08-11T13:04:58"
 modified: "2023-08-11T13:04:58"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Cloud computing plays a fundamental role in digital transformation, of
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
 featuredImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
-wpId: 162423
-originalUrl: "https://vertigo.com.br/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "High Operating Costs: Optimizing Expenses and Resources in the Cloud - Vertigo"
   description: "High operating costs: Optimize expenses and resources in the cloud. See how to optimize. Read more on our blog."

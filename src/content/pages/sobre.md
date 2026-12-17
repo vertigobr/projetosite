@@ -1,16 +1,15 @@
 ---
 title: "Sobre"
-slug: "sobre"
+url: "/sobre/"
+lang: "pt"
 date: "2025-11-18T20:10:19"
 modified: "2026-01-19T23:13:03"
 status: "publish"
 author: "admin"
 excerpt: "Discover the Story Behind Printa’s Creative Manufacturing Journey Innovating the Art of 3D Printing Feugiat pellentesque habitasse elementum viverra orci natoque eros class fames senectus tincidunt nostra Who we are Pioneering the Future of Precision 3D Printing Innovation Risus maximus montes integer consectetur leo dignissim morbi facilisis posuere ornare sociosqu. Nec non platea massa hac […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 70
-originalUrl: "https://vertigo.com.br/sobre/"
-contentSource: "live-html"
+heading: "Sobre"
+heroImage: "/theme/bg/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Sobre - Vertigo"
   description: "Discover the Story Behind Printa’s Creative Manufacturing Journey Innovating the Art of 3D Printing Feugiat pellentesque habitasse elementum viverra orci natoque eros class fames senectus tincidunt nostra Who we are Pioneering the Future of Precision 3D Printing Innovation Risus maximus montes integer consectetur leo dignissim morbi facilisis posuere ornare sociosqu. Nec non platea massa hac [&hellip;]"
@@ -18,8 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-# Sobre
 
 #### Discover the Story Behind Printa’s Creative Manufacturing Journey
 

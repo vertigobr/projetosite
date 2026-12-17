@@ -1,6 +1,7 @@
 ---
 title: "Terraform: tenha sua infraestrutura cloud automatizada em forma de código"
-slug: "terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo"
+url: "/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/"
+lang: "pt"
 date: "2022-04-07T10:23:10"
 modified: "2022-04-07T10:23:10"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["cloud-native", "hashicorp"]
 tags: ["hashicorp", "terraform"]
 featuredImage: "/wp-content/uploads/2022/04/BLOG_ImgDestaque_06-04-22.png"
 featuredImageAlt: "Terraform, sua infraestrutura como código."
-wpId: 160435
-originalUrl: "https://vertigo.com.br/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/"
-contentSource: "rest"
 seo:
   title: "Terraform: tenha sua infraestrutura cloud automatizada em forma de código - Vertigo"
   description: "Terraform: tenha sua infraestrutura como código. Saiba as vantagens da ferramenta desenvolvida pela HashiCorp e como implementar."

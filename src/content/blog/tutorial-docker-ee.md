@@ -1,6 +1,7 @@
 ---
 title: "Tutorial Docker EE – Aprenda o passo a passo para começar a testar hoje mesmo"
-slug: "tutorial-docker-ee"
+url: "/tutorial-docker-ee/"
+lang: "pt"
 date: "2018-09-19T13:46:01"
 modified: "2026-02-02T20:43:41"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Você tem interesse em utilizar o Docker EE mas não sabe por onde com
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "devops", "docker"]
 featuredImage: "/wp-content/uploads/2026/02/tutorial-docker-ee.png"
-wpId: 2932
-originalUrl: "https://vertigo.com.br/tutorial-docker-ee/"
-contentSource: "rest"
 seo:
   title: "Tutorial Docker EE – Aprenda o passo a passo para começar a testar hoje mesmo - Vertigo"
   description: "Você tem interesse em utilizar o Docker EE mas não sabe por onde começar? Este artigo foi escrito para você! Aqui você encontra o passo-a-passo para explorar essa ferramenta incrível, usada pelas empresas mais inovadoras do mundo. Siga com a gente nesta jornada e aprenda como começar com o Docker hoje mesmo."

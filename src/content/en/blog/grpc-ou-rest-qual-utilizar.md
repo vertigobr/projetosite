@@ -1,6 +1,7 @@
 ---
 title: "gRPC or REST: which one to use?"
-slug: "grpc-ou-rest-qual-utilizar"
+url: "/en/grpc-ou-rest-qual-utilizar/"
+lang: "en"
 date: "2020-10-16T11:39:38"
 modified: "2020-10-16T11:39:38"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "For some time now, REST has been dominating the modern API landscape, 
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "api-rest", "arquitetura-de-microsservicos", "grpc", "microsservicos", "rest"]
 featuredImage: "/wp-content/uploads/2020/10/gRPC-ou-REST.png"
-wpId: 5195
-originalUrl: "https://vertigo.com.br/grpc-ou-rest-qual-utilizar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "gRPC or REST: which one to use? - Vertigo"
   description: "The most widely used architectural style for APIs is the REST API. However, gRPC APIs also exist. Check them out now."

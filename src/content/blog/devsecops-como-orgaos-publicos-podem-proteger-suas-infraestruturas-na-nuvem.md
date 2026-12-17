@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: Como órgãos públicos podem proteger suas infraestruturas na nuvem?"
-slug: "devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem"
+url: "/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
+lang: "pt"
 date: "2022-09-28T15:19:01"
 modified: "2026-02-02T20:38:04"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Será que o setor público tem adotado as melhores práticas de DevSec
 categories: ["aws", "devsecops", "hashicorp"]
 tags: ["aws", "cloud-native", "devsecops", "hashicorp", "nuvem"]
 featuredImage: "/wp-content/uploads/2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
-wpId: 160866
-originalUrl: "https://vertigo.com.br/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
-contentSource: "rest"
 seo:
   title: "DevSecOps: Como órgãos públicos podem proteger suas infraestruturas na nuvem? - Vertigo"
   description: "DevSecOps: veja com as instituições públicas podem proteger a sua infraestrutura em nuvem. Leia mais em nosso blog."

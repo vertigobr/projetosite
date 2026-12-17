@@ -1,6 +1,7 @@
 ---
 title: "O que é API? Entenda de uma maneira simples"
-slug: "o-que-e-api-entenda-de-uma-maneira-simples"
+url: "/o-que-e-api-entenda-de-uma-maneira-simples/"
+lang: "pt"
 date: "2018-03-01T14:00:08"
 modified: "2018-03-01T14:00:08"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A sigla API corresponde às palavras em inglês “Application Program
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-google", "integracao-de-sistemas", "mulesoft", "o-que-apis", "o-que-e-api", "o-que-sao-apis", "vertigo", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
-wpId: 155
-originalUrl: "https://vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/"
-contentSource: "rest"
 seo:
   title: "O que é API? Entenda de uma maneira simples"
   description: "Uma API permite que aconteça troca de informações entre dois ou mais sistemas. Nosso artigo mergulha no assunto, falando detalhadamente sobre a tecnologia e citando exemplos famosos. Além disso, temos um super material que te ensinará a modernizar seus sistemas legados com APIs. Venha com a gente!"

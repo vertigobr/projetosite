@@ -1,6 +1,7 @@
 ---
 title: "What is a CI/CD pipeline? Understand it."
-slug: "o-que-e-um-pipeline-de-ci-cd-entenda"
+url: "/en/o-que-e-um-pipeline-de-ci-cd-entenda/"
+lang: "en"
 date: "2021-08-12T13:10:01"
 modified: "2026-02-02T20:42:10"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "At the heart of every successful DevOps workflow is the continuous int
 categories: ["devops"]
 tags: ["devops"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
-wpId: 157058
-originalUrl: "https://vertigo.com.br/o-que-e-um-pipeline-de-ci-cd-entenda/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What is a CI/CD pipeline? Understand it - Vertigo"
   description: "What is CI/CD? Understand the continuous integration and continuous delivery process that is part of DevOps culture. Read more on our blog!"

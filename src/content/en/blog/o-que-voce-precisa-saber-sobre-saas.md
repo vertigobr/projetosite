@@ -1,6 +1,7 @@
 ---
 title: "What do you need to know about SaaS?"
-slug: "o-que-voce-precisa-saber-sobre-saas"
+url: "/en/o-que-voce-precisa-saber-sobre-saas/"
+lang: "en"
 date: "2019-02-19T00:00:40"
 modified: "2019-02-19T00:00:40"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "SaaS ( Software as a Service ) is part of the daily routine for many c
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["cloud", "novidades", "saas", "vertigo"]
 featuredImage: "/wp-content/uploads/2019/02/SaaS.png"
-wpId: 93
-originalUrl: "https://vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Everything you need to know about SaaS - Software as a Service"
   description: "SaaS (Software as a Service) is part of the routine of many companies and is only expected to grow even more – driven by increasing market demand. In this content, we will discuss what SaaS is and what real benefits this model has brought, both to the corporate world and to users."

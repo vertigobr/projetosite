@@ -1,6 +1,7 @@
 ---
 title: "Plataforma white label no setor de seguros: quando fazem sentido e quando viram risco"
-slug: "plataforma-white-label-seguros-quando-faz-sentido"
+url: "/plataforma-white-label-seguros-quando-faz-sentido/"
+lang: "pt"
 date: "2026-03-03T12:59:36"
 modified: "2026-03-03T12:59:37"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["setor-de-seguros"]
 tags: ["setor-de-seguros"]
 featuredImage: "/wp-content/uploads/2026/03/Plataformas-white-label-no-setor-de-seguros-quando-fazem-sentido-e-quando-viram-risco.jpg"
 featuredImageAlt: "Plataforma white label"
-wpId: 169611
-originalUrl: "https://vertigo.com.br/plataforma-white-label-seguros-quando-faz-sentido/"
-contentSource: "rest"
 seo:
   title: "Plataforma white label no setor de seguros: quando fazem sentido e quando viram risco - Vertigo"
   description: "Entenda quando uma plataforma white label para seguros faz sentido e quando ela representa risco operacional, regulatório e compliance."

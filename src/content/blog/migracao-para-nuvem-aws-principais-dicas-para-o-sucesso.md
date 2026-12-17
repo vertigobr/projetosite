@@ -1,6 +1,7 @@
 ---
 title: "Migração para nuvem AWS: principais dicas para o sucesso"
-slug: "migracao-para-nuvem-aws-principais-dicas-para-o-sucesso"
+url: "/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
+lang: "pt"
 date: "2023-08-30T17:30:38"
 modified: "2026-02-02T20:40:52"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Realizar a migração para uma infraestrutura em nuvem é sempre um de
 categories: ["aws", "nuvem", "transformacao-cloud-native"]
 tags: ["aws", "cloud-computing"]
 featuredImage: "/wp-content/uploads/2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
-wpId: 162442
-originalUrl: "https://vertigo.com.br/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
-contentSource: "rest"
 seo:
   title: "Migração para nuvem AWS: principais dicas para o sucesso - Vertigo"
   description: "Veja como migrar para nuvem AWS e consiga melhores resultados dentro do seu projeto. Leia mais informações em nosso blog."

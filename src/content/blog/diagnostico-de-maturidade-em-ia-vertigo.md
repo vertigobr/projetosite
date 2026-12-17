@@ -1,6 +1,7 @@
 ---
 title: "Diagnóstico de maturidade em IA: como avaliar sua empresa antes de escalar"
-slug: "diagnostico-de-maturidade-em-ia-vertigo"
+url: "/diagnostico-de-maturidade-em-ia-vertigo/"
+lang: "pt"
 date: "2026-06-22T16:31:05"
 modified: "2026-06-22T18:00:12"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["a-vertigo", "ia"]
 tags: ["ia", "vertigo"]
 featuredImage: "/wp-content/uploads/2026/06/grau_maturidade_ia.png"
 featuredImageAlt: "maturidade IA Vertigo"
-wpId: 169735
-originalUrl: "https://vertigo.com.br/diagnostico-de-maturidade-em-ia-vertigo/"
-contentSource: "rest"
 seo:
   title: "Diagnóstico de maturidade em IA em 5 minutos"
   description: "Diagnóstico de maturidade em IA em 5 minutos: avalie sua empresa nas 5 dimensões que definem ROI real com inteligência artificial. Acesse!"

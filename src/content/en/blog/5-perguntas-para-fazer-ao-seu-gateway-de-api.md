@@ -1,6 +1,7 @@
 ---
 title: "5 questions to ask your API gateway provider"
-slug: "5-perguntas-para-fazer-ao-seu-gateway-de-api"
+url: "/en/5-perguntas-para-fazer-ao-seu-gateway-de-api/"
+lang: "en"
 date: "2024-05-16T10:48:45"
 modified: "2024-05-16T10:48:45"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis"]
 tags: ["api", "api-gateway", "kong"]
 featuredImage: "/wp-content/uploads/2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
 featuredImageAlt: "Confira as 5 perguntas para fazer ao seu gateway de API"
-wpId: 163467
-originalUrl: "https://vertigo.com.br/5-perguntas-para-fazer-ao-seu-gateway-de-api/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 questions to ask your API gateway provider - Vertigo"
   description: "Check out these 5 questions you should ask your API gateway and get better results from your company's applications. Read more."

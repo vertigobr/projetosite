@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP – 10 reasons to use it in your company"
-slug: "liferaydxp-10-motivos-para-utilizar"
+url: "/en/liferaydxp-10-motivos-para-utilizar/"
+lang: "en"
 date: "2024-09-16T12:56:48"
 modified: "2024-09-16T12:56:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Digital transformation is increasingly present in companies' growth an
 categories: ["liferay"]
 tags: ["dxp", "liferay"]
 featuredImage: "/wp-content/uploads/2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
-wpId: 164323
-originalUrl: "https://vertigo.com.br/liferaydxp-10-motivos-para-utilizar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Liferay DXP - 10 reasons to use it in your company - Vertigo"
   description: "Does your company want to reduce costs and optimize results? Check out 10 reasons to use Liferay DXP and modernize your portal and customer service!"

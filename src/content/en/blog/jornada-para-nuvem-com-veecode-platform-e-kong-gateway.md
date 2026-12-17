@@ -1,6 +1,7 @@
 ---
 title: "How to optimize your journey to the cloud with VeeCode Platform and Kong Gateway."
-slug: "jornada-para-nuvem-com-veecode-platform-e-kong-gateway"
+url: "/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
+lang: "en"
 date: "2024-06-19T10:11:05"
 modified: "2026-02-02T20:40:05"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Digital transformation is a necessity for modern organizations that wi
 categories: ["apis", "cloud-native"]
 tags: ["api", "cloud-native", "platform-engineering"]
 featuredImage: "/wp-content/uploads/2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
-wpId: 163496
-originalUrl: "https://vertigo.com.br/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to Optimize Your Journey to the Cloud with VeeCode Platform and Kong Gateway - Vertigo"
   description: "Learn how your company can optimize its journey to the cloud with VeeCode Platform and Kong Gateway. Read more on our blog."

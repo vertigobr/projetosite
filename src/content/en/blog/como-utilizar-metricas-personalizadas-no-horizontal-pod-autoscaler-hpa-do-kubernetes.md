@@ -1,6 +1,7 @@
 ---
 title: "How to use custom metrics in Kubernetes Horizontal Pod Autoscaler (HPA)"
-slug: "como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes"
+url: "/en/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
+lang: "en"
 date: "2023-05-08T15:54:41"
 modified: "2026-02-02T20:37:30"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Custom metrics are user defined performance indicators that extend the
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
-wpId: 162035
-originalUrl: "https://vertigo.com.br/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to use custom metrics in Kubernetes Horizontal Pod Autoscaler (HPA) - Vertigo"
   description: "Learn how to use custom metrics in Kubernetes' Horizontal Pod Autoscaler (HPA). Read more on our blog."

@@ -1,6 +1,7 @@
 ---
 title: "What is needed to implement a chatbot? Check it out."
-slug: "o-que-e-necessario-para-implementar-um-chatbot-confira"
+url: "/en/o-que-e-necessario-para-implementar-um-chatbot-confira/"
+lang: "en"
 date: "2021-12-09T12:06:08"
 modified: "2026-02-02T20:42:01"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "We have already discussed in other articles the importance and benefit
 categories: ["chatbot", "take-blip", "transformacao-digital"]
 tags: ["chatbot", "take-blip", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-necessario-para-implementar-um-chatbot-confira.png"
-wpId: 157865
-originalUrl: "https://vertigo.com.br/o-que-e-necessario-para-implementar-um-chatbot-confira/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What is needed to implement a chatbot? Check it out."
   description: "Learn what your company needs to implement an efficient chatbot. Read the article and stay up-to-date on IT news."

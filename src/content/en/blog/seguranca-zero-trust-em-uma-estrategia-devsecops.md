@@ -1,6 +1,7 @@
 ---
 title: "Implementing Zero Trust Security in a DevSecOps strategy"
-slug: "seguranca-zero-trust-em-uma-estrategia-devsecops"
+url: "/en/seguranca-zero-trust-em-uma-estrategia-devsecops/"
+lang: "en"
 date: "2023-01-26T09:24:34"
 modified: "2026-02-02T20:42:57"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "When we talk about a DevSecOps culture and APIs, Zero Trust security f
 categories: ["devsecops", "hashicorp", "seguranca-digital"]
 tags: ["api", "devsecops", "seguranca-digital"]
 featuredImage: "/wp-content/uploads/2026/02/seguranca-zero-trust-em-uma-estrategia-devsecops.png"
-wpId: 161660
-originalUrl: "https://vertigo.com.br/seguranca-zero-trust-em-uma-estrategia-devsecops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Implementing Zero Trust Security in a DevSecOps Strategy - Vertigo"
   description: "Learn how to implement Zero Trust security within your DevSecOps strategy and ensure data privacy. Read more!"

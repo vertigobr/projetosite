@@ -1,6 +1,7 @@
 ---
 title: "IT Delivery Gap: The Challenges to Closing It"
-slug: "gap-de-entrega-da-ti"
+url: "/en/gap-de-entrega-da-ti/"
+lang: "en"
 date: "2019-06-18T13:43:25"
 modified: "2019-06-18T13:43:25"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The IT delivery gap affects all sectors of a company and directly impa
 categories: ["plataformas-de-integracao"]
 tags: ["4a-revolucao-industrial", "api-led-connectivity", "gap-de-entrega-da-ti", "mulesoft"]
 featuredImage: "/wp-content/uploads/2019/06/gap-de-entrega-da-TI.jpg"
-wpId: 4419
-originalUrl: "https://vertigo.com.br/gap-de-entrega-da-ti/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "IT delivery gap: understand what it is and discover how to eliminate it."
   description: "The IT delivery gap affects all sectors of a company and directly impacts short- and long-term results. Therefore, most companies have already realized that they need to address this gap in an agile manner."

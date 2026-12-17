@@ -1,6 +1,7 @@
 ---
 title: "Primeira edição do Cloud Native Sessions é um sucesso"
-slug: "primeira-edicao-do-cloud-native-sessions-e-um-sucesso"
+url: "/primeira-edicao-do-cloud-native-sessions-e-um-sucesso/"
+lang: "pt"
 date: "2022-04-28T13:53:18"
 modified: "2022-04-28T13:53:18"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["a-vertigo", "cloud-native", "hashicorp"]
 tags: ["cloud-native", "hashicorp", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2022/04/cloud-native_sessions_dia1.png"
 featuredImageAlt: "Cloud Native Sessions Dia 1"
-wpId: 160485
-originalUrl: "https://vertigo.com.br/primeira-edicao-do-cloud-native-sessions-e-um-sucesso/"
-contentSource: "rest"
 seo:
   title: "Primeira edição do Cloud Native Sessions é um sucesso - Vertigo"
   description: "Cloud Native Sessions: veja como foi o primeiro dia do evento promovido pela Vertigo Tecnologia. Saiba mais sobre soluções Cloud Native."

@@ -1,6 +1,7 @@
 ---
 title: "Melhorando entregas de aplicações cloud native com Weave Kubernetes Platform"
-slug: "melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform"
+url: "/melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform/"
+lang: "pt"
 date: "2020-12-02T13:44:49"
 modified: "2020-12-02T13:44:49"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Em cloud native você tem a possibilidade de navegar por uma vasta gam
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "git", "gitops", "kubernetes", "transformacao-cloud-native", "transformacao-digital", "weave-kubernetes", "weaveworks"]
 featuredImage: "/wp-content/uploads/2020/12/blog-12.png"
-wpId: 5381
-originalUrl: "https://vertigo.com.br/melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform/"
-contentSource: "rest"
 seo:
   title: "Melhorando entregas de aplicações cloud native com Weave Kubernetes Platform - Vertigo"
   description: "A chave é ter uma plataforma cloud native flexível e replicável que possa ser adotada rapidamente e implementada com as tecnologias corretas"

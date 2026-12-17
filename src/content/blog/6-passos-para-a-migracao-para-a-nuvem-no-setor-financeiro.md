@@ -1,6 +1,7 @@
 ---
 title: "6 passos para a Migração para a Nuvem no Setor Financeiro"
-slug: "6-passos-para-a-migracao-para-a-nuvem-no-setor-financeiro"
+url: "/6-passos-para-a-migracao-para-a-nuvem-no-setor-financeiro/"
+lang: "pt"
 date: "2024-05-27T14:12:13"
 modified: "2024-05-27T14:12:13"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["cloud-native", "nuvem"]
 tags: ["cloud-native", "nuvem", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
 featuredImageAlt: "Confira os 6 passos para migração para nuvem no setor financeiro"
-wpId: 163478
-originalUrl: "https://vertigo.com.br/6-passos-para-a-migracao-para-a-nuvem-no-setor-financeiro/"
-contentSource: "rest"
 seo:
   title: "6 passos para a Migração para a Nuvem no Setor Financeiro - Vertigo"
   description: "Veja 6 passos para migrar para a nuvem no setor financeiro, transformando sua operação com segurança, eficiência e tecnologias cloud native"

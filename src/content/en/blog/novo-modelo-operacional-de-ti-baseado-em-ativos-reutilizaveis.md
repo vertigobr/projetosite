@@ -1,6 +1,7 @@
 ---
 title: "The new IT operating model based on reusable assets."
-slug: "novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis"
+url: "/en/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
+lang: "en"
 date: "2019-06-25T14:30:52"
 modified: "2019-06-25T14:30:52"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The new IT operating model employs an approach whereby Central IT driv
 categories: ["plataformas-de-integracao"]
 tags: ["ativos-reutilizaveis", "escala-de-inovacao", "franchising", "novo-modelo-operacional-de-ti"]
 featuredImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
-wpId: 4445
-originalUrl: "https://vertigo.com.br/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover the IT operating model based on franchising principles."
   description: "With the new IT operating model, reusable assets are created so that other departments have autonomy. This helps to reduce the IT delivery gap."

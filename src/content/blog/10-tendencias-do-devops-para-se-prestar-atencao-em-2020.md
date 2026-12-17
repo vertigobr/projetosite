@@ -1,6 +1,7 @@
 ---
 title: "10 tendências do DevOps para se prestar atenção em 2020"
-slug: "10-tendencias-do-devops-para-se-prestar-atencao-em-2020"
+url: "/10-tendencias-do-devops-para-se-prestar-atencao-em-2020/"
+lang: "pt"
 date: "2020-04-02T13:46:12"
 modified: "2020-04-02T13:46:12"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Para onde o DevOps está indo este ano? Vamos examinar as principais t
 categories: ["devops"]
 tags: ["devops"]
 featuredImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
-wpId: 4585
-originalUrl: "https://vertigo.com.br/10-tendencias-do-devops-para-se-prestar-atencao-em-2020/"
-contentSource: "rest"
 seo:
   title: "10 tendências do DevOps para se prestar atenção em 2020 - Vertigo"
   description: "Para onde o DevOps está indo este ano? Vamos examinar as principais tendências em torno de tópicos como: treinamento, métricas e ferramentas."

@@ -1,6 +1,7 @@
 ---
 title: "5 Benefícios da virtualização para testar sua API"
-slug: "5-beneficios-da-virtualizacao-para-testar-sua-api"
+url: "/5-beneficios-da-virtualizacao-para-testar-sua-api/"
+lang: "pt"
 date: "2016-01-07T07:29:03"
 modified: "2016-01-07T07:29:03"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A virtualização das APIs A produção de uma nova API – seja ela 
 categories: ["mundo-das-apis"]
 tags: ["api", "mulesoft", "virtualizacao", "wso2"]
 featuredImage: "/wp-content/uploads/2016/01/BLOGPOST_Virtualizacao_API.png"
-wpId: 1581
-originalUrl: "https://vertigo.com.br/5-beneficios-da-virtualizacao-para-testar-sua-api/"
-contentSource: "rest"
 seo:
   title: "5 Benefícios da virtualização para testar sua API"
   description: "Nesse post você vai entender o que ele faz, e quais são as vantagens de utilizar a virtualização para testar uma API. Acompanhe:"

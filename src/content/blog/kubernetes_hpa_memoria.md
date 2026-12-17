@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes: Configurando o HPA com limites de CPU e memória"
-slug: "kubernetes_hpa_memoria"
+url: "/kubernetes_hpa_memoria/"
+lang: "pt"
 date: "2023-05-15T16:07:26"
 modified: "2026-02-02T20:40:34"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Fazer a gestão de recursos é um passo importante para que aplicaçõ
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/kubernetes_hpa_memoria.png"
-wpId: 162048
-originalUrl: "https://vertigo.com.br/kubernetes_hpa_memoria/"
-contentSource: "rest"
 seo:
   title: "Kubernetes: Configurando o HPA com limites de CPU e memória - Vertigo"
   description: "Kubernetes: Veja como configurar o HPA com limites de memória e ter o melhor desempenho nas suas aplicações."

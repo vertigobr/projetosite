@@ -1,6 +1,7 @@
 ---
 title: "ESB: everything you need to know to choose the best one"
-slug: "tudo-sobre-esb"
+url: "/en/tudo-sobre-esb/"
+lang: "en"
 date: "2019-02-01T15:22:14"
 modified: "2019-02-01T15:22:14"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "One of the most popular technologies for solving system integration pr
 categories: ["blog", "plataformas-de-integracao"]
 tags: ["esb", "esb-mulesoft", "integracao-de-sistemas", "mulesoft-anypoint-platform", "soa"]
 featuredImage: "/wp-content/uploads/2019/02/ESB-2.png"
-wpId: 3815
-originalUrl: "https://vertigo.com.br/tudo-sobre-esb/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Everything you need to know about the best ESB tool."
   description: "Learn about one of the most popular technologies for solving system integration problems, ESB (Enterprise Service Bus), in this comprehensive article. Understand how to choose the best ESB tool. Watch a demonstration of Mule ESB."

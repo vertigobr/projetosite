@@ -1,15 +1,15 @@
 ---
 title: "Carreiras"
-slug: "carreiras"
+url: "/carreiras/"
+lang: "pt"
 date: "2026-02-12T18:58:48"
 modified: "2026-09-23T19:46:12"
 status: "publish"
 author: "admin"
 excerpt: "CARREIRAS Por que trabalhar na Vertigo? Cresça, gere impacto e construa uma carreira na velocidade da transformação Cultura que cuida e desafia Você é apoiado como pessoa e provocado como profissional. Projetos que elevam sua carreira Problemas complexos que aceleram seu aprendizado. Equipes de alto nível Pessoas inteligentes, colaborativas e autônomas ao seu lado. Ambiente […]"
-template: "elementor_header_footer"
-wpId: 169349
-originalUrl: "https://vertigo.com.br/carreiras/"
-contentSource: "live-html"
+eyebrow: "CARREIRAS"
+heading: "Por que trabalhar na Vertigo?"
+heroImage: "/theme/bg/vertigo-carreiras-hero-img.jpeg"
 seo:
   title: "Vertigo - Carreiras"
   description: "Mentalidade Driven é assumir que a transformação faz parte do jogo. Cresça, gere impacto e construa uma carreira na velocidade da transformação."
@@ -17,10 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### CARREIRAS
-
-# Por que trabalhar na Vertigo?
 
 Cresça, gere impacto e construa uma carreira na velocidade da transformação
 

@@ -1,6 +1,7 @@
 ---
 title: "Modernize sua infraestrutura com Platform Engineering e DevPortal: Conheça a VeeCode Platform"
-slug: "veecode-platform"
+url: "/veecode-platform/"
+lang: "pt"
 date: "2023-02-22T16:45:13"
 modified: "2023-02-22T16:45:13"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["apis", "kong", "kubernetes"]
 tags: ["api", "cloud", "kong"]
 featuredImage: "/wp-content/uploads/2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "Vee Code Platform"
-wpId: 161693
-originalUrl: "https://vertigo.com.br/veecode-platform/"
-contentSource: "rest"
 seo:
   title: "Modernize sua infraestrutura com Platform Engineering e DevPortal: Conheça a VeeCode Platform - Vertigo"
   description: "VeeCode Platform: Conheça o hub de produtos desenvolvido para modernizar a gestão de TI de forma ágil. Leia mais."

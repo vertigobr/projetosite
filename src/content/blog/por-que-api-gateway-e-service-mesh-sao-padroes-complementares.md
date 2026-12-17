@@ -1,6 +1,7 @@
 ---
 title: "Por que API gateway e Service Mesh são padrões complementares?"
-slug: "por-que-api-gateway-e-service-mesh-sao-padroes-complementares"
+url: "/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
+lang: "pt"
 date: "2020-12-14T15:42:24"
 modified: "2020-12-14T15:42:24"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Por muitos anos, API Management (APIM), e a adoção de um API gateway
 categories: ["mundo-das-apis"]
 tags: ["api", "api-gateway", "api-management", "arquitetura-de-microsservicos", "microservices", "microsservicos", "service-mesh"]
 featuredImage: "/wp-content/uploads/2020/12/API-gateway.png"
-wpId: 5389
-originalUrl: "https://vertigo.com.br/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
-contentSource: "rest"
 seo:
   title: "Por que API gateway e Service Mesh são padrões complementares? - Vertigo"
   description: "O padrão de API gateway realiza um salto adicional na rede pelo qual cada solicitação terá que passar para consumir as APIs subjacentes."

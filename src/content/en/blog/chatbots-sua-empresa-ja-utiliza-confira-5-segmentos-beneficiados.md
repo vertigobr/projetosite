@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: Does your company already use them? Check out 5 sectors that benefit."
-slug: "chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados"
+url: "/en/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
+lang: "en"
 date: "2022-03-17T11:45:53"
 modified: "2026-02-02T20:36:44"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Companies with high quality customer service tend to stand out amidst 
 categories: ["chatbot"]
 tags: ["chatbot"]
 featuredImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
-wpId: 160205
-originalUrl: "https://vertigo.com.br/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Chatbots: Does your company already use them? Check out 5 sectors that benefit - Vertigo"
   description: "Chatbots: Does your company already use them? Check out 5 sectors that benefit from this solution that uses AI in their daily operations. Read more."

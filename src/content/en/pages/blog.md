@@ -1,17 +1,16 @@
 ---
 title: "Exclusive content"
-slug: "blog"
+url: "/en/blog/"
+lang: "en"
 date: "2025-11-26T21:50:23"
 modified: "2026-02-20T01:19:39"
 status: "publish"
 author: "admin"
 excerpt: "Stay up to date with content about technology and trends in digital transformation for businesses. Financial institutions that use AI agents to make credit decisions gain speed in lending and continuous insight into portfolio quality. Instead of relying on a static, calculated score… LEARN MORE AI agents operate on legacy systems through an integration layer […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 166578
-originalUrl: "https://vertigo.com.br/blog/"
-contentSource: "live-html"
-lang: "en"
+eyebrow: "BLOG"
+heading: "Exclusive content"
+heroImage: "/theme/bg/portais-dxp-para-setor-financeiro.png"
 seo:
   title: "Vertigo - Blog"
   description: "On the Vertigo blog, you can stay up-to-date on content about technology and trends in digital transformation for businesses."
@@ -19,10 +18,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### BLOG
-
-# Exclusive content
 
 Stay up-to-date with content about technology and trends in digital transformation for businesses.
 

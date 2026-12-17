@@ -24,8 +24,8 @@ export async function materiais(lang: Lang = "pt"): Promise<Material[]> {
     .filter(isPublished)
     .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0))
     .map((item) => ({
-      title: t(item.data.wpId)?.title ?? item.data.title,
-      description: t(item.data.wpId)?.description ?? (item.data.description ?? item.data.excerpt ?? "").replace(/\s*\[…\]$/, "…"),
+      title: t(item.id)?.title ?? item.data.title,
+      description: t(item.id)?.description ?? (item.data.description ?? item.data.excerpt ?? "").replace(/\s*\[…\]$/, "…"),
       image: item.data.featuredImage,
       href: item.data.externalUrl ?? href(lang, `/cases/${item.id}/`),
       external: !!item.data.externalUrl,

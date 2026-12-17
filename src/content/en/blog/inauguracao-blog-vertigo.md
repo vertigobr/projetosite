@@ -1,6 +1,7 @@
 ---
 title: "We've arrived and we have so much to share."
-slug: "inauguracao-blog-vertigo"
+url: "/en/inauguracao-blog-vertigo/"
+lang: "en"
 date: "2015-08-03T12:08:57"
 modified: "2015-08-03T12:08:57"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["a-vertigo", "novidades-na-ti", "plataformas-digitais"]
 tags: ["api", "bpm", "integracao-de-sistemas", "intranet", "mobile", "portais", "soa", "vertigo"]
 featuredImage: "/wp-content/uploads/2015/08/blog-chegamos-1.png"
 featuredImageAlt: "Blog Vertigo"
-wpId: 565
-originalUrl: "https://vertigo.com.br/inauguracao-blog-vertigo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "We've arrived and we have so much to share - Vertigo"
   description: "With each client, we had a unique project and learned something new. Let's talk about what we've done, how we do it, and what we recommend doing next."

@@ -1,6 +1,7 @@
 ---
 title: "O crescimento do uso das APIS"
-slug: "o-crescimento-do-uso-das-apis"
+url: "/o-crescimento-do-uso-das-apis/"
+lang: "pt"
 date: "2016-06-29T07:46:04"
 modified: "2026-02-02T20:41:38"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Desde os primórdios da computação, os sistemas já “conversavam�
 categories: ["mundo-das-apis"]
 tags: ["api-management", "api-manager", "economia-das-apis", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/o-crescimento-do-uso-das-apis.jpg"
-wpId: 912
-originalUrl: "https://vertigo.com.br/o-crescimento-do-uso-das-apis/"
-contentSource: "rest"
 seo:
   title: "O crescimento do uso das APIS por vários setores!"
   description: "O crescimento do uso das APIS. Elas estão revolucionando diversos negócios e criando novos negócios digitais!"

@@ -1,6 +1,7 @@
 ---
 title: "Docker, Kubernetes, and Mesos – Find out who's who?"
-slug: "docker-kubernetes-mesos-orquestracao-de-containers"
+url: "/en/docker-kubernetes-mesos-orquestracao-de-containers/"
+lang: "en"
 date: "2017-08-18T14:44:41"
 modified: "2026-02-02T20:38:38"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "We encounter many questions when the subject is... DevOps and Containe
 categories: ["devops"]
 tags: ["apache-mesos", "devops", "docker", "kubernetes", "marathon", "orquestracao-de-containers", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
-wpId: 1596
-originalUrl: "https://vertigo.com.br/docker-kubernetes-mesos-orquestracao-de-containers/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Containers | Docker, Kubernetes, and Mesos - It's time to find out who's who"
   description: "What are the differences between Container Orchestrators? Learn about the benefits and differences between Docker, Kubernetes, and Mesos. See the best way to use each of these orchestrators and how they can help containerize your applications."

@@ -1,6 +1,7 @@
 ---
 title: "What are the cloud security challenges for 2021?"
-slug: "quais-sao-os-desafios-de-seguranca-da-nuvem-para-2021"
+url: "/en/quais-sao-os-desafios-de-seguranca-da-nuvem-para-2021/"
+lang: "en"
 date: "2021-01-22T14:40:21"
 modified: "2021-01-22T14:40:21"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Security and compliance in the cloud are top concerns for IT organizat
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "hashicorp", "multicloud", "nuvem", "seguranca", "transformacao-cloud-native", "vault"]
 featuredImage: "/wp-content/uploads/2021/01/blog-13.png"
-wpId: 5460
-originalUrl: "https://vertigo.com.br/quais-sao-os-desafios-de-seguranca-da-nuvem-para-2021/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What are the cloud security challenges for 2021? - Vertigo"
   description: "Security teams are eager for solutions that provide clarity about the risks of their cloud presence. Read the article!"

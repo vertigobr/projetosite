@@ -1,6 +1,7 @@
 ---
 title: "4 Dicas para aumentar o engajamento na sua API"
-slug: "4-dicas-para-aumentar-o-engajamento-na-sua-api-2"
+url: "/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/"
+lang: "pt"
 date: "2018-06-04T15:06:09"
 modified: "2018-06-04T15:06:09"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "O desenvolvimento da tecnologia está possibilitando a integração de uma infinidade de sistemas que antes pareciam improváveis de se conectar. Um dos catalisadores desse movimento são as APIs e as estratégias executadas com elas.  | Clique aqui caso você ainda não saiba sobre APIs Com esse avanço, as novidades deixam de ser só interessantes e […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "documentacao-de-api", "soa"]
-wpId: 2418
-originalUrl: "https://vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/"
-contentSource: "rest"
 seo:
   title: "4 Dicas para turbinar o engajamento na sua API e acelerar seu negócio"
   description: "Atualmente uma infinidade de sistemas que antes pareciam improváveis de se conectar, conversam sem problema. Um dos catalisadores desse movimento são as APIs e as estratégias executadas com elas. Em nosso conteúdo você vê dicas de como turbinar suas APIs."

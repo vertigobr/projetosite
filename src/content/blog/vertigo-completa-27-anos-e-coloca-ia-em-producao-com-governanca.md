@@ -1,6 +1,7 @@
 ---
 title: "Vertigo completa 27 anos e coloca IA em produção com governança"
-slug: "vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca"
+url: "/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/"
+lang: "pt"
 date: "2026-07-23T12:33:54"
 modified: "2026-07-24T12:35:12"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["a-vertigo", "agentes-de-ia", "ia"]
 tags: ["ia", "vertigo"]
 featuredImage: "/wp-content/uploads/2026/07/vertigo-27-anos.png"
 featuredImageAlt: "Vertigo celebra 27 anos"
-wpId: 169909
-originalUrl: "https://vertigo.com.br/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/"
-contentSource: "rest"
 seo:
   title: "Vertigo completa 27 anos e coloca IA em produção com governança - Vertigo"
   description: "Vertigo completa 27 anos e consolida IA em produção com governança, integração e resultado de negócio mensurável."

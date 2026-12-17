@@ -1,6 +1,7 @@
 ---
 title: "Estratégia de API não é estratégia de SOA"
-slug: "estrategia-de-api-nao-e-estrategia-de-soa"
+url: "/estrategia-de-api-nao-e-estrategia-de-soa/"
+lang: "pt"
 date: "2016-03-24T10:31:47"
 modified: "2016-03-24T10:31:47"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "API e SOA são a mesma coisa? Nos últimos tempos, fóruns e redes soc
 categories: ["mundo-das-apis"]
 tags: ["api", "estrategia-api", "estrategia-soa", "mulesoft", "soa", "wso2"]
 featuredImage: "/wp-content/uploads/2016/03/enterprise-api-400.jpg"
-wpId: 1590
-originalUrl: "https://vertigo.com.br/estrategia-de-api-nao-e-estrategia-de-soa/"
-contentSource: "rest"
 seo:
   title: "Estratégia de API não é estratégia de SOA"
   description: "SOA e API são conceitos diferentes, com objetivos diferentes. Nesse post, vamos explorar as principais diferenças entre esses conceitos."

@@ -1,6 +1,7 @@
 ---
 title: "3 problems caused by increased traffic volume"
-slug: "3-problemas-gerados-pelo-aumento-de-trafego"
+url: "/en/3-problemas-gerados-pelo-aumento-de-trafego/"
+lang: "en"
 date: "2016-12-14T07:10:48"
 modified: "2016-12-14T07:10:48"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "What happens when there's an increase in website or application traffic? We aspire to exponential growth, and if possible, in a short period of time! However, how prepared are you if your application goes viral and your ordering systems, websites, and sales teams receive the workload resulting from this success? It's good to have a […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "gestao-de-performance", "gestao-de-performance-digital", "monitar-aplicacao", "monitoramento-das-aplicacoes"]
-wpId: 1301
-originalUrl: "https://vertigo.com.br/3-problemas-gerados-pelo-aumento-de-trafego/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "3 problems caused by increased traffic volume"
   description: "What happens when there's an increase in website or application traffic? Read our blog to find out! Subscribe to our newsletter."

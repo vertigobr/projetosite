@@ -1,6 +1,7 @@
 ---
 title: "Análises além do Google Analytics"
-slug: "analises-alem-do-google-analytics"
+url: "/analises-alem-do-google-analytics/"
+lang: "pt"
 date: "2016-09-14T16:15:58"
 modified: "2016-09-14T16:15:58"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "As novas tecnologias estão por todas as partes e quem souber transfor
 categories: ["gestao-de-performance-digital"]
 tags: ["black-friday", "dynatrace", "gestao-de-performance", "gestao-de-performance-digital", "google-analytics", "verigo"]
 featuredImage: "/wp-content/uploads/2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
-wpId: 1080
-originalUrl: "https://vertigo.com.br/analises-alem-do-google-analytics/"
-contentSource: "rest"
 seo:
   title: "Análises além do Google Analytics"
   description: "Conheça outras ferramentas que podem lhe ajudar a ter indicadores em tempo real da performance da sua área ou de todo o negócio."

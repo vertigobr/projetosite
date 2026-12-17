@@ -1,6 +1,7 @@
 ---
 title: "Creating a portal? Discover 3 Open Source platforms."
-slug: "criacao-de-portal-conheca-3-plataformas-open-source"
+url: "/en/criacao-de-portal-conheca-3-plataformas-open-source/"
+lang: "en"
 date: "2015-10-29T07:30:47"
 modified: "2026-02-02T20:37:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "You've certainly heard of various solutions for publishing and managin
 categories: ["plataformas-digitais"]
 tags: ["drupal", "joomla", "liferay", "portal"]
 featuredImage: "/wp-content/uploads/2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
-wpId: 154172
-originalUrl: "https://vertigo.com.br/criacao-de-portal-conheca-3-plataformas-open-source/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Portal Creation: Discover 3 Open Source Platforms"
   description: "Are you creating a corporate portal? We compare 3 open-source tools used for creating portals and websites. Click to learn the difference between them."

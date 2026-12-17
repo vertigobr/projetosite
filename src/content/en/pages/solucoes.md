@@ -1,17 +1,16 @@
 ---
 title: "Accelerate your business."
-slug: "solucoes"
+url: "/en/solucoes/"
+lang: "en"
 date: "2025-11-18T20:23:54"
 modified: "2026-09-23T19:36:39"
 status: "publish"
 author: "admin"
 excerpt: "Solutions that guide strategic decisions in technology, AI, and cloud computing. We help companies define direction, reduce risks, and align investments with what truly drives the business. • Architecture & Infrastructure: Strategic Diagnosis • Modernization Plan (Tech Radar + Cloud Fit) • Technological Evolution Roadmap • Technology Business Case Read more • AI Strategy and […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 83
-originalUrl: "https://vertigo.com.br/solucoes/"
-contentSource: "live-html"
-lang: "en"
+eyebrow: "Our Solutions"
+heading: "Accelerate your business."
+heroImage: "/theme/bg/Solucoes.jpg"
 seo:
   title: "Vertigo - Solutions"
   description: "Discover the solutions Vertigo offers to accelerate your business, using technology, AI, and cloud computing to modernize and automate operations."
@@ -19,10 +18,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### Our Solutions
-
-# Accelerate your business.
 
 ## Strategy Tier
 

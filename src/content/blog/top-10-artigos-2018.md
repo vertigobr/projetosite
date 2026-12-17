@@ -1,6 +1,7 @@
 ---
 title: "O TOP 10 do blog da Vertigo em 2018"
-slug: "top-10-artigos-2018"
+url: "/top-10-artigos-2018/"
+lang: "pt"
 date: "2019-01-10T10:42:21"
 modified: "2019-01-10T10:42:21"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "No ano passado a nossa produção de conteúdo do blog da Vertigo foi 
 categories: ["blog"]
 tags: ["blog-da-vertigo-apis", "devops", "docker"]
 featuredImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
-wpId: 3603
-originalUrl: "https://vertigo.com.br/top-10-artigos-2018/"
-contentSource: "rest"
 seo:
   title: "O TOP 10 do blog da Vertigo em 2018 - Vertigo"
   description: "No ano passado, nossa produção de conteúdo do blog da Vertigo foi bastante intensa, nossa equipe se empenhou em levar ao leitor todas as novidades do mundo da transformação digital. Temas como APIs, Kubernets e DevOps estão entre os conteúdos de maior interesse do nosso público."

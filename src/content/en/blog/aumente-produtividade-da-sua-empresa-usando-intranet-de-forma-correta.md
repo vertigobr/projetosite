@@ -1,6 +1,7 @@
 ---
 title: "Increase your company's productivity by using the Intranet correctly!"
-slug: "aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta"
+url: "/en/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/"
+lang: "en"
 date: "2016-06-15T07:36:32"
 modified: "2026-02-02T20:36:12"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Productivity in the workplace This is one of the main challenges for m
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "intranet-corporativa", "liferay", "liferay-portal", "plataforma-digital", "portal"]
 featuredImage: "/wp-content/uploads/2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
-wpId: 906
-originalUrl: "https://vertigo.com.br/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Increase your company's productivity by using the Intranet correctly!"
   description: "We are experiencing an endless explosion of information, so what is actually important and should be prioritized within your intranet?"

@@ -1,6 +1,7 @@
 ---
 title: "The 10 biggest pain points in the financial sector: how technology solves them all."
-slug: "10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve"
+url: "/en/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
+lang: "en"
 date: "2026-03-09T20:02:08"
 modified: "2026-03-09T20:02:09"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "cloud-native", "ia", "inteligencia-artificial", "setor-fin
 tags: ["api", "cloud-native", "ia", "platform-engineering", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
 featuredImageAlt: "Como resolver as 10 maiores dores do setor financeiro com tecnologia"
-wpId: 169617
-originalUrl: "https://vertigo.com.br/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The 10 biggest pain points in the financial sector: how technology solves them all - Vertigo"
   description: "Discover the 10 biggest pain points in the financial sector and see how technology solves each operational bottleneck in regulated environments."

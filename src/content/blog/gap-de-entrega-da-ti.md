@@ -1,6 +1,7 @@
 ---
 title: "Gap de entrega da TI: os desafios para eliminá-lo"
-slug: "gap-de-entrega-da-ti"
+url: "/gap-de-entrega-da-ti/"
+lang: "pt"
 date: "2019-06-18T13:43:25"
 modified: "2019-06-18T13:43:25"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O gap de entrega da TI afeta todos os setores de uma empresa e impacta
 categories: ["plataformas-de-integracao"]
 tags: ["4a-revolucao-industrial", "api-led-connectivity", "gap-de-entrega-da-ti", "mulesoft"]
 featuredImage: "/wp-content/uploads/2019/06/gap-de-entrega-da-TI.jpg"
-wpId: 4419
-originalUrl: "https://vertigo.com.br/gap-de-entrega-da-ti/"
-contentSource: "rest"
 seo:
   title: "Gap de entrega da TI: saiba o que é e descubra como eliminá-lo"
   description: "O gap de entrega da TI afeta todos os setores de uma empresa e impacta diretamente os resultados no curto e longo prazo. Por isso, a maioria das empresas já perceberam que precisam combater este gap de forma ágil."

@@ -1,6 +1,7 @@
 ---
 title: "API Economy: Como usar a TI de forma estratégica"
-slug: "api-economy-como-usar-ti-de-forma-estrategica"
+url: "/api-economy-como-usar-ti-de-forma-estrategica/"
+lang: "pt"
 date: "2016-06-01T08:24:35"
 modified: "2016-06-01T08:24:35"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "Você com certeza sabe da importância da Tecnologia da Informação para a sua empresa. Mas você já parou para pensar se sua equipe de TI está sendo utilizada de forma estratégica? Muitas vezes, as empresas entendem que o foco da TI deva ser residindo somente nas ações internas ao negócio e de forma pontual, quando […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-manager", "mulesoft"]
-wpId: 902
-originalUrl: "https://vertigo.com.br/api-economy-como-usar-ti-de-forma-estrategica/"
-contentSource: "rest"
 seo:
   title: "API Economy: como usar a TI de forma estratégica"
   description: "As maiores empresas do mundo se valem da Tecnologia da Informação para se manterem no topo. Como você estimula a sua TI para te ajudar a chegar no Topo?"

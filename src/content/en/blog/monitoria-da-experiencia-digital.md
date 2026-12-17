@@ -1,6 +1,7 @@
 ---
 title: "The evolution of Digital Experience Management"
-slug: "monitoria-da-experiencia-digital"
+url: "/en/monitoria-da-experiencia-digital/"
+lang: "en"
 date: "2016-11-30T07:02:59"
 modified: "2026-02-02T20:41:09"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Customer experience is one of the most discussed topics today, and thi
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "gestao-de-performance", "gestao-de-performance-digital"]
 featuredImage: "/wp-content/uploads/2026/02/monitoria-da-experiencia-digital.png"
-wpId: 1257
-originalUrl: "https://vertigo.com.br/monitoria-da-experiencia-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The evolution of Digital Experience Management"
   description: "Customer experience is an important topic, as is digital experience. Learn how IT and Marketing are integrated."

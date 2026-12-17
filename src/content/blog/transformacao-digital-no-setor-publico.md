@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor público"
-slug: "transformacao-digital-no-setor-publico"
+url: "/transformacao-digital-no-setor-publico/"
+lang: "pt"
 date: "2021-06-24T16:51:25"
 modified: "2021-06-24T16:51:25"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Governo Federal intermediará projetos de TI junto à Cofiex. O proces
 categories: ["blog", "transformacao-digital"]
 tags: ["devops", "transformacao-digital", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2021/06/Artboard_1.png"
-wpId: 156144
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital no setor público - Vertigo"
   description: "Veja como a Vertigo Tecnologia atua na transformação digital de grandes empresas do setor público e o projeto Brasil Mais Digital."

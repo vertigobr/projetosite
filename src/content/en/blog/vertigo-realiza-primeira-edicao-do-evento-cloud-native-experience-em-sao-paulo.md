@@ -1,6 +1,7 @@
 ---
 title: "Vertigo hosts the first edition of the Cloud Native Experience event in São Paulo."
-slug: "vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo"
+url: "/en/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo/"
+lang: "en"
 date: "2022-06-22T17:46:12"
 modified: "2026-02-02T20:44:19"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "On June 21, 2022, the city of São Paulo hosted the first edition of C
 categories: ["a-vertigo", "cloud-native", "microsservicos"]
 tags: ["cloud-native", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo.png"
-wpId: 160546
-originalUrl: "https://vertigo.com.br/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo hosts the first edition of the Cloud Native Experience event in São Paulo - Vertigo"
   description: "See what the Cloud Native Experience, an event promoted by Vertigo Tecnologia at the Fogo de Chão steakhouse in São Paulo, was like."

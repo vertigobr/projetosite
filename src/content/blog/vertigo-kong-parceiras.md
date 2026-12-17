@@ -1,6 +1,7 @@
 ---
 title: "Vertigo e Kong firmam parceria para acelerar a transformação digital na América Latina"
-slug: "vertigo-kong-parceiras"
+url: "/vertigo-kong-parceiras/"
+lang: "pt"
 date: "2020-03-12T15:14:35"
 modified: "2020-03-12T15:14:35"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "A Vertigo Tecnologia e Kong Inc. firmam parceria para oferecer ao mercado da América Latina suas soluções de gerenciamento de APIs para arquiteturas modernas de aplicações multi-nuvem e híbridas. Sendo a principal no segmento global, a solução Kong Enterprise está presente em mais de 190 empresas, contendo mais de 150 milhões de downloads.  Projetada sobre […]"
 categories: ["novidades-na-ti"]
 featuredImage: "/wp-content/uploads/2020/03/Vertigo-Post-Blog-Kong_Blog.png"
-wpId: 4683
-originalUrl: "https://vertigo.com.br/vertigo-kong-parceiras/"
-contentSource: "rest"
 seo:
   title: "Vertigo e Kong firmam parceria para acelerar a transformação digital na América Latina Vertigo"
   description: "A Vertigo Tecnologia e Kong Inc. firmam parceria para transformar digitalmente empresas do setor público e privado."

@@ -1,6 +1,7 @@
 ---
 title: "Práticas recomendadas para proteger microsserviços em escala"
-slug: "praticas-recomendadas-para-proteger-microsservicos-em-escala"
+url: "/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
+lang: "pt"
 date: "2020-12-14T13:16:24"
 modified: "2020-12-14T13:16:24"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A cultura DevOps está sendo cada vez mais disseminada entre as empres
 categories: ["microsservicos"]
 tags: ["api", "arquitetura-de-microsservicos", "devops", "docker", "kong", "microservices", "microsservicos", "plataformas-digitais"]
 featuredImage: "/wp-content/uploads/2020/12/microsservicos-3.png"
-wpId: 5386
-originalUrl: "https://vertigo.com.br/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
-contentSource: "rest"
 seo:
   title: "Práticas recomendadas para proteger microsserviços em escala - Vertigo"
   description: "Uma companhia mais sólida e experiente não necessariamente terá vantagens ao lidar com o ecossistema de segurança ou ameaça de microsserviços interligados."

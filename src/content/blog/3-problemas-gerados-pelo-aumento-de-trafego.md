@@ -1,6 +1,7 @@
 ---
 title: "3 problemas gerados pelo aumento do volume de tráfego"
-slug: "3-problemas-gerados-pelo-aumento-de-trafego"
+url: "/3-problemas-gerados-pelo-aumento-de-trafego/"
+lang: "pt"
 date: "2016-12-14T07:10:48"
 modified: "2016-12-14T07:10:48"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "O que ocorre quando já um aumento do volume de tráfego no site ou aplicação? Nós aspiramos o crescimento exponencial e se possível em um curto espaço de tempo! No entanto, o quão preparado você está caso a sua aplicação viralize e se seus sistemas de pedidos, sites, equipes de vendas recebam a carga de […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "gestao-de-performance", "gestao-de-performance-digital", "monitar-aplicacao", "monitoramento-das-aplicacoes"]
-wpId: 1301
-originalUrl: "https://vertigo.com.br/3-problemas-gerados-pelo-aumento-de-trafego/"
-contentSource: "rest"
 seo:
   title: "3 problemas gerados pelo aumento do volume de tráfego"
   description: "O que ocorre quando já um aumento do volume de tráfego no site ou aplicação? Leia o nosso blog e entenda! Assine a newsletter."

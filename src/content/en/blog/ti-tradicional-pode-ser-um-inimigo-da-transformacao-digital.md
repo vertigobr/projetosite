@@ -1,6 +1,7 @@
 ---
 title: "Traditional IT can be an enemy of digital transformation."
-slug: "ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital"
+url: "/en/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
+lang: "en"
 date: "2020-08-21T15:14:09"
 modified: "2020-08-21T15:14:09"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "By: Anne Durey and Vertigo What are the practical challenges of digita
 categories: ["transformacao-digital"]
 tags: ["devops", "liferay", "ti-tradicional", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/08/06-blog.png"
-wpId: 5115
-originalUrl: "https://vertigo.com.br/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Traditional IT can be an enemy of digital transformation - Vertigo"
   description: "One of the main tools for modernizing traditional IT are self-service platforms that allow provisioning and building."

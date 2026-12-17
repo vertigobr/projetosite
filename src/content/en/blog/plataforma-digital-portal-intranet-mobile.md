@@ -1,6 +1,7 @@
 ---
 title: "What is a Digital Platform and what are its functionalities?"
-slug: "plataforma-digital-portal-intranet-mobile"
+url: "/en/plataforma-digital-portal-intranet-mobile/"
+lang: "en"
 date: "2018-04-19T07:24:47"
 modified: "2018-04-19T07:24:47"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "If you don't know what a digital platform is , rest assured that you u
 categories: ["blog", "plataformas-digitais"]
 tags: ["amp", "ibm", "integracao-com-portal", "intranet", "liferay", "mobile", "oracle", "plataforma-digital", "portal"]
 featuredImage: "/wp-content/uploads/2018/04/O-que-e-Plataforma-Digital.png"
-wpId: 1591
-originalUrl: "https://vertigo.com.br/plataforma-digital-portal-intranet-mobile/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What is a Digital Platform and what are its functionalities?"
   description: "There are many digital platforms, tools, and concepts being coined on the subject, right? In this post, we'll explain our view on what a Digital Platform is."

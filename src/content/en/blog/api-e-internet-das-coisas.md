@@ -1,6 +1,7 @@
 ---
 title: "APIs and the Internet of Things – you need to understand this relationship."
-slug: "api-e-internet-das-coisas"
+url: "/en/api-e-internet-das-coisas/"
+lang: "en"
 date: "2015-11-10T07:08:56"
 modified: "2015-11-10T07:08:56"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The Internet of Things works with a simple yet ingenious concept: ever
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "api-management", "api-mobile", "cloud", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
-wpId: 1575
-originalUrl: "https://vertigo.com.br/api-e-internet-das-coisas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "APIs and the Internet of Things: understand this relationship."
   description: "Understand the relationship between APIs and the Internet of Things. These are complementary topics that are increasingly relevant. What used to be just an idea has now become a new market."

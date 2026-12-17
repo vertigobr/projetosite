@@ -1,6 +1,7 @@
 ---
 title: "Terraform Cloud: Por que usar?"
-slug: "terraform-cloud-por-que-usar"
+url: "/terraform-cloud-por-que-usar/"
+lang: "pt"
 date: "2023-06-01T17:22:36"
 modified: "2023-06-01T17:22:36"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["cloud-native", "hashicorp", "nao-categorizado"]
 tags: ["cloud", "terraform"]
 featuredImage: "/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "Terraform Cloud"
-wpId: 162124
-originalUrl: "https://vertigo.com.br/terraform-cloud-por-que-usar/"
-contentSource: "rest"
 seo:
   title: "Terraform Cloud: Por que usar? - Vertigo"
   description: "Veja porque utilizar o Terraform Cloud e saiba quais vantagens a sua empresa terá após a atualização do serviço. Leia mais!"

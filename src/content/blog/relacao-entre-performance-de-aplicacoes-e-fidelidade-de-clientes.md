@@ -1,6 +1,7 @@
 ---
 title: "A relação entre performance de aplicações e fidelidade de clientes"
-slug: "relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes"
+url: "/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
+lang: "pt"
 date: "2016-09-21T07:15:17"
 modified: "2016-09-21T07:15:17"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Até algum tempo atrás, a fidelidade dos clientes dependia basicament
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "falhas-na-aplicacao", "gestao-de-performance", "gestao-de-performance-digital"]
 featuredImage: "/wp-content/uploads/2016/09/0917.sdt-ruxit.gif"
-wpId: 1105
-originalUrl: "https://vertigo.com.br/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
-contentSource: "rest"
 seo:
   title: "A relação entre performance de aplicações e fidelidade de clientes"
   description: "Quando um canal digital falha, o negócio todo falha. Mantenha a fidelidade dos clientes. Leia já nosso blog. Assine a Newsletter!"

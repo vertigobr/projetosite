@@ -1,6 +1,7 @@
 ---
 title: "How can chatbots optimize your sales?"
-slug: "como-chatbots-podem-otimizar-suas-vendas"
+url: "/en/como-chatbots-podem-otimizar-suas-vendas/"
+lang: "en"
 date: "2021-12-02T14:48:06"
 modified: "2021-12-02T14:48:06"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["api", "chatbot", "mensageria", "take-blip"]
 featuredImage: "/wp-content/uploads/2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
 featuredImageAlt: "Como chatbots podem alavancar vendas"
-wpId: 157843
-originalUrl: "https://vertigo.com.br/como-chatbots-podem-otimizar-suas-vendas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How can chatbots optimize your sales? - Vertigo"
   description: "See how chatbots can optimize your company's sales. Visit our blog to read more content about technology."

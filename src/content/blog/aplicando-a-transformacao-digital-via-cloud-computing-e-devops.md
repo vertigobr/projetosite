@@ -1,6 +1,7 @@
 ---
 title: "Aplicando a Transformação Digital via Cloud Computing e DevOps"
-slug: "aplicando-a-transformacao-digital-via-cloud-computing-e-devops"
+url: "/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
+lang: "pt"
 date: "2021-11-25T12:24:27"
 modified: "2021-11-25T12:24:27"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["cloud-native", "devops"]
 tags: ["cloud", "cloud-native", "devops"]
 featuredImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
 featuredImageAlt: "DevOps e Cloud Computing."
-wpId: 157820
-originalUrl: "https://vertigo.com.br/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
-contentSource: "rest"
 seo:
   title: "Aplicando a Transformação Digital via Cloud Computing e DevOps -"
   description: "Veja como a Cloud Computing e o DevOps atual lado a lado para potencializar bons resultados da Transformação Digital do seu negócio. Leia."

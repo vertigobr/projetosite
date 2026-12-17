@@ -1,6 +1,7 @@
 ---
 title: "Integração contínua e os desafios de custos na nuvem"
-slug: "integracao-continua-e-os-desafios-de-custos-na-nuvem"
+url: "/integracao-continua-e-os-desafios-de-custos-na-nuvem/"
+lang: "pt"
 date: "2020-11-30T13:17:14"
 modified: "2020-11-30T13:17:14"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Encontrar e analisar os erros de forma mais ágil, melhorar a qualidad
 categories: ["devops"]
 tags: ["api", "arquitetura-de-microsservicos", "cloud", "cloud-native", "devops", "esteira-de-entregas-continuas", "nuvem"]
 featuredImage: "/wp-content/uploads/2020/11/integra-continua-nuvem-blog-V3.png"
-wpId: 5371
-originalUrl: "https://vertigo.com.br/integracao-continua-e-os-desafios-de-custos-na-nuvem/"
-contentSource: "rest"
 seo:
   title: "Integração contínua e os desafios de custos na nuvem - Vertigo"
   description: "E para otimizar esses recursos, evitar desperdícios e controlar seus custos na nuvem quando se está trabalhando com integração contínua."

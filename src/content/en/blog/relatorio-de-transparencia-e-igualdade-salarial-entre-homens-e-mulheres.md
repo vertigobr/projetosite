@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia releases report on transparency and equal pay between men and women."
-slug: "relatorio-de-transparencia-e-igualdade-salarial-entre-homens-e-mulheres"
+url: "/en/relatorio-de-transparencia-e-igualdade-salarial-entre-homens-e-mulheres/"
+lang: "en"
 date: "2024-04-18T10:59:22"
 modified: "2024-04-18T10:59:22"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2024/04/igualdade-salarial-entre-homens-x-mulheres.jpg"
 featuredImageAlt: "Relatorio salarial"
-wpId: 163427
-originalUrl: "https://vertigo.com.br/relatorio-de-transparencia-e-igualdade-salarial-entre-homens-e-mulheres/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo Tecnologia releases report on transparency and equal pay between men and women - Vertigo"
   description: "In accordance with the provisions of Law 14.611, of July 3, 2023, Vertigo Tecnologia publishes the Transparency and Salary Equity Report between Women and Men. This topic is very significant and of extreme importance to society as a whole, and we are happy to practice salary equality and value the […]"

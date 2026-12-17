@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation in the Public Sector: Federal Government Announces New Guidelines for Public Procurement Management"
-slug: "transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas"
+url: "/en/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas/"
+lang: "en"
 date: "2021-08-04T11:12:33"
 modified: "2026-02-02T20:43:30"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The acceleration of the Digital Transformation process in the public s
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
-wpId: 156990
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Transformation in the Public Sector: Federal Government Announces New Guidelines for Public Procurement Management - Vertigo"
   description: "New guidelines for public procurement management could boost Digital Transformation in the public sector. Check it out!"

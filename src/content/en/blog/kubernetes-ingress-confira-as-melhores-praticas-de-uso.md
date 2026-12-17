@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes Ingress: Check out the best usage practices"
-slug: "kubernetes-ingress-confira-as-melhores-praticas-de-uso"
+url: "/en/kubernetes-ingress-confira-as-melhores-praticas-de-uso/"
+lang: "en"
 date: "2023-09-26T16:31:24"
 modified: "2026-02-02T20:40:26"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Kubernetes Ingress is a powerful traffic management and routing tool f
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
-wpId: 162853
-originalUrl: "https://vertigo.com.br/kubernetes-ingress-confira-as-melhores-praticas-de-uso/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kubernetes Ingress: Check out the best usage practices - Vertigo"
   description: "Discover best practices for Kubernetes Ingress, a powerful traffic management and routing tool for a Kubernetes cluster."

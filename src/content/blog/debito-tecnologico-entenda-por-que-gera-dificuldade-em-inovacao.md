@@ -1,6 +1,7 @@
 ---
 title: "Débito Tecnológico: entenda por que gera dificuldade em inovação"
-slug: "debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao"
+url: "/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
+lang: "pt"
 date: "2022-09-20T15:57:23"
 modified: "2022-09-20T15:57:23"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O débito tecnológico é, ainda hoje, muito percebido em empresas de 
 categories: ["cloud-native"]
 tags: ["nuvem"]
 featuredImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
-wpId: 160844
-originalUrl: "https://vertigo.com.br/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-contentSource: "rest"
 seo:
   title: "Débito Tecnológico: entenda por que gera dificuldade em inovação - Vertigo"
   description: "Débito Tecnológico - Saiba porque as empresas têm dificuldades de inovação e geração de novos produtos. Leia mais em nosso blog."

@@ -1,6 +1,7 @@
 ---
 title: "The features of the Liferay DXP Digital Experience Platform!"
-slug: "funcionalidades-liferay-dxp"
+url: "/en/funcionalidades-liferay-dxp/"
+lang: "en"
 date: "2018-05-02T15:19:09"
 modified: "2026-02-02T20:39:31"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Liferay's Digital Experience Platform for building portals, intranets,
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-portal", "plataforma-de-experiencia-digital"]
 featuredImage: "/wp-content/uploads/2026/02/funcionalidades-liferay-dxp.png"
-wpId: 2422
-originalUrl: "https://vertigo.com.br/funcionalidades-liferay-dxp/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The features of the Liferay DXP Digital Experience Platform!"
   description: "Liferay's Digital Experience Platform for building portals, intranets, and mobile apps continues to revolutionize operations for numerous companies in Brazil and around the world, enabling business growth in countless segments."

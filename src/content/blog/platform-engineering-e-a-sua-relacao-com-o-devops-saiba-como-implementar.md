@@ -1,6 +1,7 @@
 ---
 title: "Platform Engineering e a sua relação com o DevOps. Saiba como implementar"
-slug: "platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar"
+url: "/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/"
+lang: "pt"
 date: "2023-04-03T09:51:47"
 modified: "2023-04-03T09:51:47"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Quando falamos de Platform Engineering, destacamos a prática que envo
 categories: ["apis", "devops"]
 tags: ["api", "devops"]
 featuredImage: "/wp-content/uploads/2023/04/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar.png"
-wpId: 161734
-originalUrl: "https://vertigo.com.br/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/"
-contentSource: "rest"
 seo:
   title: "Platform Engineering e a sua relação com o DevOps. Saiba como implementar - Vertigo"
   description: "Você sabe como uma Platform Engineering por tornar sua prática DevOps mais segura, estável e eficiente? Leia mais em nosso blog!"

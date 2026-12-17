@@ -1,6 +1,7 @@
 ---
 title: "Technological Trends to 2030: The Impact of AI, Platform Engineering, and APIs on Business Innovation"
-slug: "tendencias-tecnologicas-ate-2030"
+url: "/en/tendencias-tecnologicas-ate-2030/"
+lang: "en"
 date: "2025-02-25T10:32:14"
 modified: "2025-02-25T10:32:14"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "ia", "platform-engineering"]
 tags: ["api", "ia", "platform-engineering"]
 featuredImage: "/wp-content/uploads/2025/02/Tendancias-Tecnologicas-ate-2030-O-Impacto-da-IA-Platform-Engineering-e-APIs-na-Inovacao-Empresarial.jpg"
 featuredImageAlt: "Tendencias Tecnologicas até 2030. Gateways de APIs, IA e muito mais"
-wpId: 165789
-originalUrl: "https://vertigo.com.br/tendencias-tecnologicas-ate-2030/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Technology Trends until 2030 - API Gateways and much more"
   description: "The impact of AI, platform engineering, and APIs on business innovation are some of the trends in the technology market. Read more!"

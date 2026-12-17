@@ -1,6 +1,7 @@
 ---
 title: "Modernizando aplicações: Porque DevOps e Containers são para todos"
-slug: "modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos"
+url: "/modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos/"
+lang: "pt"
 date: "2017-11-29T12:34:31"
 modified: "2017-11-29T12:34:31"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Empresas tradicionais conceberam sua TI corporativa baseada em process
 categories: ["blog", "devops"]
 tags: ["devops", "docker", "mta"]
 featuredImage: "/wp-content/uploads/2017/11/Modernizando-aplicacoes-porque-DevOps-e-Containers-sao-para-todos.png"
-wpId: 1719
-originalUrl: "https://vertigo.com.br/modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos/"
-contentSource: "rest"
 seo:
   title: "Modernizando aplicações: Porque DevOps e Containers são para todos"
   description: "Descubra como DevOps e Contêineres ajudam na modernização da TI de empresas não nascidas na nuvem. Abra possibilidades para criação de valor e inovação! Nosso conteúdo aborda temas essenciais sobre o assunto e ainda traz um super material com cases incríveis da Docker. Vem com a gente!"

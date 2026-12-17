@@ -1,6 +1,7 @@
 ---
 title: "What does your multicloud approach reveal about your company?"
-slug: "o-que-sua-atitude-multicloud-revela-sobre-sua-empresa"
+url: "/en/o-que-sua-atitude-multicloud-revela-sobre-sua-empresa/"
+lang: "en"
 date: "2020-12-30T11:54:03"
 modified: "2020-12-30T11:54:03"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The multicloud model has been widely discussed recently. However, a su
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "devops", "multicloud", "ti-moderna", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/12/multicloud.png"
-wpId: 5436
-originalUrl: "https://vertigo.com.br/o-que-sua-atitude-multicloud-revela-sobre-sua-empresa/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What does your multicloud approach reveal about your company? - Vertigo"
   description: "There is a wealth of experience and interesting toolsets that can help simplify multicloud management for your organization."

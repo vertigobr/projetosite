@@ -1,6 +1,7 @@
 ---
 title: "International Women's Day: Discover the journey and achievements of Vertigo's female employees."
-slug: "dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo"
+url: "/en/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo/"
+lang: "en"
 date: "2022-03-08T14:33:50"
 modified: "2026-02-02T20:38:20"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "International Women's Day is celebrated on March 8th, and this commemo
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
-wpId: 158857
-originalUrl: "https://vertigo.com.br/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "International Women's Day: Discover the journey and achievements of Vertigo's female employees - Vertigo"
   description: "International Women's Day is celebrated on March 8th, and this commemorative date symbolizes women's struggle for equality in a structurally patriarchal society. Furthermore, it represents a milestone in the feminist fight for respect, equal working conditions to men, and the fight against violence against women."

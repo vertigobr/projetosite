@@ -1,6 +1,7 @@
 ---
 title: "DevOps and Kubernetes: an efficient and complementary duo."
-slug: "devops-e-kubernetes-uma-dupla-eficiente-e-complementar"
+url: "/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/"
+lang: "en"
 date: "2021-09-10T13:50:02"
 modified: "2021-09-10T13:50:02"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["cloud-native", "devops", "kubernetes"]
 tags: ["cloud-native", "devops", "kubernetes"]
 featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque-10-09-21.png"
 featuredImageAlt: "DevOps e Kubernetes"
-wpId: 157230
-originalUrl: "https://vertigo.com.br/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "DevOps and Kubernetes: an efficient and complementary duo."
   description: "See how Kubernetes and DevOps can work together to deliver better results for your business. Read more on our blog."

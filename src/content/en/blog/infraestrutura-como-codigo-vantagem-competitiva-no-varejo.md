@@ -1,6 +1,7 @@
 ---
 title: "Infrastructure as code: a competitive advantage in retail."
-slug: "infraestrutura-como-codigo-vantagem-competitiva-no-varejo"
+url: "/en/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
+lang: "en"
 date: "2020-11-06T14:34:14"
 modified: "2020-11-06T14:34:14"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "A fundamental process in the implementation of new projects and during
 categories: ["plataformas-digitais"]
 tags: ["api", "cloud-native", "devops", "infraestrutura-como-codigo", "plataformas", "plataformas-de-integracao-de-sistemas", "plataformas-digitais", "varejo"]
 featuredImage: "/wp-content/uploads/2020/11/infraestrutura-varejo-V3-1000x600-1.png"
-wpId: 5259
-originalUrl: "https://vertigo.com.br/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Infrastructure as code: a competitive advantage in retail - Vertigo"
   description: "One solution in this regard is Infrastructure as Code, a holistic approach to IT infrastructure automation."

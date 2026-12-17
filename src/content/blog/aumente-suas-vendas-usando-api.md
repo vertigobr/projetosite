@@ -1,6 +1,7 @@
 ---
 title: "Aumente suas vendas usando API!"
-slug: "aumente-suas-vendas-usando-api"
+url: "/aumente-suas-vendas-usando-api/"
+lang: "pt"
 date: "2015-09-10T18:48:43"
 modified: "2015-09-10T18:48:43"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "API (clique aqui para entender o que é uma API) é utilizada para fac
 categories: ["mundo-das-apis"]
 tags: ["api", "apps", "b2b", "b2c", "cloud", "integracao", "mulesoft", "oracle", "wso2"]
 featuredImage: "/wp-content/uploads/2015/09/stateOFtheWorld_9_B-Copia.png"
-wpId: 154173
-originalUrl: "https://vertigo.com.br/aumente-suas-vendas-usando-api/"
-contentSource: "rest"
 seo:
   title: "Aumente suas vendas usando API!"
   description: "Apesar de normalmente serem associadas com o mercado B2C, as APIs também podem e integram empresas e diversos sistemas corporativos, clique aqui."

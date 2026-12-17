@@ -1,6 +1,7 @@
 ---
 title: "5 problems in the insurance sector and how a white-label platform can solve them."
-slug: "5-problemas-setor-de-seguros-como-plataforma-white-label-pode-resolver"
+url: "/en/5-problemas-setor-de-seguros-como-plataforma-white-label-pode-resolver/"
+lang: "en"
 date: "2026-02-23T14:21:50"
 modified: "2026-02-23T14:29:30"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["setor-de-seguros", "setor-financeiro"]
 tags: ["setor-de-seguros", "setor-financeiro", "white-label"]
 featuredImage: "/wp-content/uploads/2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
 featuredImageAlt: "5 problemas no setor de seguros e como uma plataforma white label pode resolve-los"
-wpId: 169443
-originalUrl: "https://vertigo.com.br/5-problemas-setor-de-seguros-como-plataforma-white-label-pode-resolver/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 problems in the insurance industry and how a white-label platform can solve them - Vertigo"
   description: "Discover the top 5 problems in the insurance industry and how a white-label platform solves each one with scale, governance, and agility."

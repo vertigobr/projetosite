@@ -1,6 +1,7 @@
 ---
 title: "10 examples of how to use the Portal platform."
-slug: "10-exemplos-de-uso-da-plataforma-de-portal"
+url: "/en/10-exemplos-de-uso-da-plataforma-de-portal/"
+lang: "en"
 date: "2016-01-21T07:56:07"
 modified: "2016-01-21T07:56:07"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "After presenting best practices for creating a portalNow is the time f
 categories: ["plataformas-digitais"]
 tags: ["liferay", "liferay-portal", "plataforma-de-portal", "plataforma-digital"]
 featuredImage: "/wp-content/uploads/2016/01/Plataforma-de-Portal.jpg"
-wpId: 1584
-originalUrl: "https://vertigo.com.br/10-exemplos-de-uso-da-plataforma-de-portal/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "10 examples of how to use the Portal platform."
   description: "Discover 10 examples of how to use a Digital Platform. They can inspire you when looking for a Portal solution for your business."

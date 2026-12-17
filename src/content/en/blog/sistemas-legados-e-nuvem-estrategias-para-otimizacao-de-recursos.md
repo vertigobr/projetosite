@@ -1,6 +1,7 @@
 ---
 title: "Legacy Systems and Cloud: Strategies for Resource Optimization"
-slug: "sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos"
+url: "/en/sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos/"
+lang: "en"
 date: "2023-08-11T13:10:14"
 modified: "2023-08-11T13:10:14"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "Many companies find themselves trapped in legacy systems, either due to a lack of alternatives that meet their needs or a fear of migrating to new solutions and facing potential instability. However, even older systems can be revitalized and updated to meet current challenges. Although they weren't born in the cloud, companies should take advantage […]"
 categories: ["nao-categorizado"]
 featuredImage: "/wp-content/uploads/2023/08/BLOG_MIGRACAO_NUVEM_2.png"
-wpId: 162427
-originalUrl: "https://vertigo.com.br/sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Legacy Systems and Cloud: Strategies for Resource Optimization - Vertigo"
   description: "Legacy systems and the cloud. Discover strategies for optimizing resources in your company. Read more on our blog."

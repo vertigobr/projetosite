@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 on DigitalOcean – Part III"
-slug: "do-docker-enterprise-parte-3"
+url: "/en/do-docker-enterprise-parte-3/"
+lang: "en"
 date: "2018-11-29T17:49:08"
 modified: "2026-02-02T20:38:30"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In the first part of this series , we saw how to set up the new Docker
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/do-docker-enterprise-parte-3.png"
-wpId: 3369
-originalUrl: "https://vertigo.com.br/do-docker-enterprise-parte-3/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Docker Enterprise 2.1 on DigitalOcean – Part III - Vertigo"
   description: "Concluding the trilogy of articles on Docker Enterprise 2.1 on DigitalOcean, this article will discuss some ways to resolve HTTPS endpoints and certificates. It's worth checking out; the content is quite rich!"

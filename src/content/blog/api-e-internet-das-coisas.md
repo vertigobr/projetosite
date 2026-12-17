@@ -1,6 +1,7 @@
 ---
 title: "API e Internet das Coisas – você precisa conhecer esta relação"
-slug: "api-e-internet-das-coisas"
+url: "/api-e-internet-das-coisas/"
+lang: "pt"
 date: "2015-11-10T07:08:56"
 modified: "2015-11-10T07:08:56"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A Internet das Coisas trabalha com um conceito simples e genial: tudo 
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "api-management", "api-mobile", "cloud", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
-wpId: 1575
-originalUrl: "https://vertigo.com.br/api-e-internet-das-coisas/"
-contentSource: "rest"
 seo:
   title: "API e Internet das Coisas, entenda essa relação."
   description: "Entenda a relação entre API e nternet das coisas. São assuntos que se complementam e que estão cada vez mais em pauta. Ante era só idéia, agora se tornou um novo mercado."

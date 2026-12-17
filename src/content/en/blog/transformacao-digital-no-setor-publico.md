@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation in the Public Sector"
-slug: "transformacao-digital-no-setor-publico"
+url: "/en/transformacao-digital-no-setor-publico/"
+lang: "en"
 date: "2021-06-24T16:51:25"
 modified: "2021-06-24T16:51:25"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The Digital Transformation process in the public sector is gaining mom
 categories: ["blog", "transformacao-digital"]
 tags: ["devops", "transformacao-digital", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2021/06/Artboard_1.png"
-wpId: 156144
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Transformation in the Public Sector - Vertigo"
   description: "See how Vertigo Tecnologia works on the digital transformation of large companies in the public sector and the \"Brasil Mais Digital\" (More Digital Brazil) project."

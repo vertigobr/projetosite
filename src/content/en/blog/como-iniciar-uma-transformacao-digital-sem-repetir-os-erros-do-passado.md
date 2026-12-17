@@ -1,6 +1,7 @@
 ---
 title: "How can you start a digital transformation without repeating the mistakes of the past?"
-slug: "como-iniciar-uma-transformacao-digital-sem-repetir-os-erros-do-passado"
+url: "/en/como-iniciar-uma-transformacao-digital-sem-repetir-os-erros-do-passado/"
+lang: "en"
 date: "2020-06-04T18:19:20"
 modified: "2020-06-04T18:19:20"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "When a company undertakes a cloud native project , let alone a complete transformation, it already starts with many challenges. Many professionals still lack experience with these new technologies and have little understanding of the changes that need to be made to people and processes to obtain maximum benefit for the business; however, there are […]"
 categories: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/06/transformacao.png"
-wpId: 4814
-originalUrl: "https://vertigo.com.br/como-iniciar-uma-transformacao-digital-sem-repetir-os-erros-do-passado/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to start a digital transformation without repeating the mistakes of the past? - Vertigo"
   description: "When a company undertakes a cloud-native project, let alone a complete transformation, it already starts with many challenges. Many professionals still lack experience with these new technologies and have little understanding of the changes that need to be made to people and processes to obtain maximum benefit for the business; however, there are […]"

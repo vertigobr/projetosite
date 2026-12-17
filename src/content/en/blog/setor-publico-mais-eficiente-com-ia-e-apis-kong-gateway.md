@@ -1,6 +1,7 @@
 ---
 title: "A more efficient public sector with AI and APIs: discover how Kong Gateway can help."
-slug: "setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway"
+url: "/en/setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway/"
+lang: "en"
 date: "2025-06-05T11:14:30"
 modified: "2025-06-05T11:14:30"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "kong"]
 tags: ["ia", "kong"]
 featuredImage: "/wp-content/uploads/2025/06/kong-gateway-api-ia.png"
 featuredImageAlt: "Setor Público com Kong Gateway e IA"
-wpId: 166085
-originalUrl: "https://vertigo.com.br/setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "A more efficient public sector with AI, APIs, and Kong Gateway."
   description: "See how Kong Gateway and AI can help the public sector in various areas. Read on and discover how to reduce costs."

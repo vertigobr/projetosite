@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation and its contribution to the consumer goods market."
-slug: "a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo"
+url: "/en/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/"
+lang: "en"
 date: "2020-10-30T12:20:47"
 modified: "2020-10-30T12:20:47"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The digital economy revolves around the speed of business, continuous 
 categories: ["transformacao-digital"]
 tags: ["api", "devops", "lgpd", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/10/blog-1.jpg"
-wpId: 5250
-originalUrl: "https://vertigo.com.br/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Transformation and its contribution to the consumer goods market - Vertigo"
   description: "Organizations with agile infrastructure and processes to accelerate their market entry are ahead of those that have not invested in Digital Transformation."

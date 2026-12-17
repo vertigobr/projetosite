@@ -1,6 +1,7 @@
 ---
 title: "Solving Public Sector Pain Points with Liferay DXP"
-slug: "solucionando-dores-do-setor-publico-com-liferay-dxp"
+url: "/en/solucionando-dores-do-setor-publico-com-liferay-dxp/"
+lang: "en"
 date: "2025-03-07T12:12:14"
 modified: "2025-03-07T12:12:14"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["liferay"]
 tags: ["liferay", "setor-publico"]
 featuredImage: "/wp-content/uploads/2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
 featuredImageAlt: "Solucionando dores do Setor Público com Liferay DXP"
-wpId: 165813
-originalUrl: "https://vertigo.com.br/solucionando-dores-do-setor-publico-com-liferay-dxp/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Solving Public Sector Pain Points with Liferay DXP - Vertigo"
   description: "See how to solve public sector pain points with Liferay DXP. Read more on our website and see how to reduce costs."

@@ -1,6 +1,7 @@
 ---
 title: "Kong: Domine APIs com o Gigante do API Gateway"
-slug: "kong-domine-apis-com-o-gigante-do-api-gateway"
+url: "/kong-domine-apis-com-o-gigante-do-api-gateway/"
+lang: "pt"
 date: "2023-07-03T16:36:37"
 modified: "2026-02-02T20:40:10"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Quando ouvi falar do Kong pela primeira vez, confesso que minha primei
 categories: ["kong"]
 tags: ["kong"]
 featuredImage: "/wp-content/uploads/2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
-wpId: 162345
-originalUrl: "https://vertigo.com.br/kong-domine-apis-com-o-gigante-do-api-gateway/"
-contentSource: "rest"
 seo:
   title: "Kong: Domine APIs com o Gigante do API Gateway - Vertigo"
   description: "Veja como a Kong pode ajudar a sua empresa a gerenciar suas APIs de forma eficiente, trazendo melhores resultados. Leia mais."

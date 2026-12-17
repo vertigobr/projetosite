@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 na DigitalOcean – Parte II"
-slug: "digitalocean-parte-ii"
+url: "/digitalocean-parte-ii/"
+lang: "pt"
 date: "2018-11-29T16:59:13"
 modified: "2026-02-02T20:38:27"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Na primeira parte desta série nós aprendemos como fazer o setup do n
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/digitalocean-parte-ii.png"
-wpId: 3347
-originalUrl: "https://vertigo.com.br/digitalocean-parte-ii/"
-contentSource: "rest"
 seo:
   title: "Docker Enterprise 2.1 na DigitalOcean - Parte II - Vertigo"
   description: "Na primeira parte desta série nós aprendemos como fazer o setup do novo cluster do Docker Enterprise 2.1 na DigitalOcean com Terraform e Ansible. Continue lendo este artigo e aprenda mais sobre o assunto!"

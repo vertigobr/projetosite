@@ -1,6 +1,7 @@
 ---
 title: "The relationship between application performance and customer loyalty."
-slug: "relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes"
+url: "/en/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
+lang: "en"
 date: "2016-09-21T07:15:17"
 modified: "2016-09-21T07:15:17"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Until recently, customer loyalty depended primarily on their experienc
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "falhas-na-aplicacao", "gestao-de-performance", "gestao-de-performance-digital"]
 featuredImage: "/wp-content/uploads/2016/09/0917.sdt-ruxit.gif"
-wpId: 1105
-originalUrl: "https://vertigo.com.br/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The relationship between application performance and customer loyalty."
   description: "When one digital channel fails, the entire business fails. Maintain customer loyalty. Read our blog now. Subscribe to our newsletter!"

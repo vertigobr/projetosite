@@ -1,6 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import categories from "../../data/categories.json";
-import pageMeta from "../data/pages.json";
 import type { Lang } from "./i18n";
 
 type Entry = CollectionEntry<"pages" | "blog" | "cases" | "pagesEn" | "blogEn" | "casesEn">;
@@ -20,25 +19,13 @@ export const CUSTOM_ROUTES = new Set([
   "/carreiras/", "/ai-journey/", "/parceiros/",
 ]);
 
-/** Caminho público da entrada, idêntico ao WordPress (ex.: "/a-mulher-na-ti/"). */
-export function pathOf(entry: Entry): string {
-  const lp = entryLang(entry) === "en" ? "/en" : "";
-  if (entry.data.originalUrl) {
-    const p = decodeURI(new URL(entry.data.originalUrl).pathname);
-    return lp + (p.endsWith("/") ? p : `${p}/`);
-  }
-  const prefix = entry.collection.startsWith("cases") ? "/cases" : "";
-  return `${lp}${prefix}/${entry.id}/`;
-}
+/** Caminho público da entrada (campo `url` do frontmatter, com /en/ nos textos em inglês). */
+export const pathOf = (entry: Entry): string => entry.data.url;
 
 /** "/a/b/" -> "a/b" (param de rota rest) */
 export const toParam = (path: string) => path.replace(/^\/|\/$/g, "");
 
-export const isPublished = (e: Entry) => (e.data.status ?? "publish") === "publish";
-
-export type PageMeta = { heroImage?: string; hubspotForm?: string };
-/** Hero e formulário extraídos do Elementor (tools/extract_pages.py). */
-export const metaOf = (path: string): PageMeta => (pageMeta as Record<string, PageMeta>)[path] ?? {};
+export const isPublished = (e: Entry) => e.data.status === "publish";
 
 /** Entrada de `pages` no caminho dado (sem /en; o idioma escolhe a coleção). */
 export async function pageAt(path: string, lang: Lang = "pt"): Promise<PageEntry | undefined> {

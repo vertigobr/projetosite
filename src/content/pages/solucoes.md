@@ -1,16 +1,16 @@
 ---
 title: "Soluções"
-slug: "solucoes"
+url: "/solucoes/"
+lang: "pt"
 date: "2025-11-18T20:23:54"
 modified: "2026-09-23T19:36:39"
 status: "publish"
 author: "admin"
 excerpt: "Nossas Soluções Acelere o seu negócio Strategy Tier Soluções que orientam decisões estratégicas de tecnologia, IA e cloud. Ajudamos empresas a definir direção, reduzir riscos e alinhar investimentos ao que realmente move o negócio. Technology Strategy • Arquitetura & Infra: Diagnóstico Estratégico • Plano de Modernização (Tech Radar + Cloud Fit) • Roadmap de Evolução […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 83
-originalUrl: "https://vertigo.com.br/solucoes/"
-contentSource: "live-html"
+eyebrow: "Nossas Soluções"
+heading: "Acelere o seu negócio"
+heroImage: "/theme/bg/Solucoes.jpg"
 seo:
   title: "Vertigo - Soluções"
   description: "Conheça as soluções que a Vertigo oferece para acelerar seu negócio, com tecnologia, IA e cloud, modernizando e automatizando operações."
@@ -18,10 +18,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### Nossas Soluções
-
-# Acelere o seu negócio
 
 ## Strategy Tier
 

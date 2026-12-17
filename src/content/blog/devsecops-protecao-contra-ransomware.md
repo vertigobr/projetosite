@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: a chave de proteção contra ataques ransomware"
-slug: "devsecops-protecao-contra-ransomware"
+url: "/devsecops-protecao-contra-ransomware/"
+lang: "pt"
 date: "2021-08-26T15:52:28"
 modified: "2026-02-02T20:38:17"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A cultura DevSecOps tem se tornado uma grande aliada na proteção con
 categories: ["devsecops"]
 tags: ["devops", "devsecops"]
 featuredImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
-wpId: 157176
-originalUrl: "https://vertigo.com.br/devsecops-protecao-contra-ransomware/"
-contentSource: "rest"
 seo:
   title: "DevSecOps: a chave de proteção contra ataques ransomware - Vertigo"
   description: "Veja como a filosofia DevSecOps, presente nas soluções da Vertigo, pode salvar seus dados de ataques ransomware. Leia mais."

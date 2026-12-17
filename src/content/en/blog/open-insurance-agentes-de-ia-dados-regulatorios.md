@@ -1,6 +1,7 @@
 ---
 title: "Open Insurance and AI Agents: How to Accelerate Decisions with Integrated Regulatory Data"
-slug: "open-insurance-agentes-de-ia-dados-regulatorios"
+url: "/en/open-insurance-agentes-de-ia-dados-regulatorios/"
+lang: "en"
 date: "2026-09-10T21:03:03"
 modified: "2026-09-10T21:03:05"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["agentes-de-ia", "ia", "setor-de-seguros"]
 tags: ["agentes-de-ia", "ia", "seguradoras"]
 featuredImage: "/wp-content/uploads/2026/09/Open-Insurance-e-Agentes-de-IA.jpeg"
 featuredImageAlt: "Agentes de IA para seguradoras"
-wpId: 169937
-originalUrl: "https://vertigo.com.br/open-insurance-agentes-de-ia-dados-regulatorios/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Open Insurance and AI Agents: Regulatory Data"
   description: "Conversational AI in customer service: understand why autonomous agents with context are replacing rule-based chatbots."

@@ -1,6 +1,7 @@
 ---
 title: "The advantages of Microservices architecture"
-slug: "o-que-sao-microsservicos"
+url: "/en/o-que-sao-microsservicos/"
+lang: "en"
 date: "2019-02-08T13:51:05"
 modified: "2026-02-02T20:42:16"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Regardless of the sector you work in, you've already learned this or w
 categories: ["blog", "microsservicos"]
 tags: ["api-led-connectivity", "arquitetura-de-microsservicos", "devops", "microservices", "microsservicos", "mulesoft", "soa"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-sao-microsservicos.jpg"
-wpId: 3856
-originalUrl: "https://vertigo.com.br/o-que-sao-microsservicos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The advantages of Microservices architecture - Vertigo"
   description: "Regardless of the sector you work in, you've already learned this or will soon: the era of monolithic service architectures is over. In other words, the time of a complex system where all business functions were implemented in a single process is gone. Therefore, as the need for greater agility takes priority, organizations […]"

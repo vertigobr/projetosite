@@ -1,6 +1,7 @@
 ---
 title: "Microsserviços: tudo que você precisa saber"
-slug: "o-que-sao-microsservicos"
+url: "/o-que-sao-microsservicos/"
+lang: "pt"
 date: "2019-02-08T13:51:05"
 modified: "2026-02-02T20:42:16"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Arquitetura de Microsserviços é um modelo que vem ganhando força e 
 categories: ["blog", "microsservicos"]
 tags: ["api-led-connectivity", "arquitetura-de-microsservicos", "devops", "microservices", "microsservicos", "mulesoft", "soa"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-sao-microsservicos.jpg"
-wpId: 3856
-originalUrl: "https://vertigo.com.br/o-que-sao-microsservicos/"
-contentSource: "rest"
 seo:
   title: "Você sabe o que são e para o que servem os microsserviços?"
   description: "Embora o termo esteja “em alta”, muitos líderes de TI ainda não têm clareza sobre o que são microsserviços e como a adoção de uma arquitetura de microsserviços pode beneficiar a TI de sua empresa. Leia este artigo e aprenda de uma vez por todas o que são microsserviços e quais os seus benefícios."

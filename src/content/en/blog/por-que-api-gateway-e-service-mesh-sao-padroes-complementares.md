@@ -1,6 +1,7 @@
 ---
 title: "Why are API Gateway and Service Mesh complementary patterns?"
-slug: "por-que-api-gateway-e-service-mesh-sao-padroes-complementares"
+url: "/en/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
+lang: "en"
 date: "2020-12-14T15:42:24"
 modified: "2020-12-14T15:42:24"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "For many years, API Management (APIM), and the adoption of an API gate
 categories: ["mundo-das-apis"]
 tags: ["api", "api-gateway", "api-management", "arquitetura-de-microsservicos", "microservices", "microsservicos", "service-mesh"]
 featuredImage: "/wp-content/uploads/2020/12/API-gateway.png"
-wpId: 5389
-originalUrl: "https://vertigo.com.br/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Why are API Gateway and Service Mesh complementary patterns? - Vertigo"
   description: "The API gateway pattern performs an additional hop in the network that each request will have to go through to consume the underlying APIs."

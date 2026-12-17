@@ -1,6 +1,7 @@
 ---
 title: "Fábio Flister assumes the position of Chief Financial Officer at Vertigo Tecnologia."
-slug: "fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia"
+url: "/en/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia/"
+lang: "en"
 date: "2021-08-27T15:22:07"
 modified: "2026-02-02T20:39:17"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "After 2 years as Financial and Administrative Manager at Vertigo Tecno
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
-wpId: 157184
-originalUrl: "https://vertigo.com.br/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Fábio Flister assumes the position of Chief Financial Officer at Vertigo Tecnologia - Vertigo"
   description: "Vertigo Tecnologia introduces its new Chief Financial Officer and outlines new challenges. Read more on our blog."

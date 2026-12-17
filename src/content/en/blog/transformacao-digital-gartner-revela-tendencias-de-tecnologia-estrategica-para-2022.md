@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation: Gartner reveals strategic technology trends for 2022."
-slug: "transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022"
+url: "/en/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
+lang: "en"
 date: "2022-01-11T14:39:24"
 modified: "2022-01-11T14:39:24"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["transformacao-digital", "trends"]
 tags: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
 featuredImageAlt: "Vejas as tendências de tecnologias mapeadas pela Gartner."
-wpId: 157906
-originalUrl: "https://vertigo.com.br/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Transformation: Gartner reveals strategic technology trends for 2022 - Vertigo"
   description: "See the main technology trends for 2022, as mapped by Gartner. Read more on our blog."

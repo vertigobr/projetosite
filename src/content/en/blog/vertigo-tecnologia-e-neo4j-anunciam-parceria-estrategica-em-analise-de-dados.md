@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia and Neo4j announce partnership in data analytics."
-slug: "vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados"
+url: "/en/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/"
+lang: "en"
 date: "2023-11-16T09:48:09"
 modified: "2026-02-02T20:44:32"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Vertigo Tecnologia and Neo4j have formed a partnership that will offer
 categories: ["nao-categorizado"]
 tags: ["grafos", "neo4j", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
-wpId: 163200
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo Tecnologia and Neo4j announce partnership in data analytics - Vertigo"
   description: "Vertigo Tecnologia and Neo4j announce a partnership in data analytics. Find out how your company can achieve better results right away."

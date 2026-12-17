@@ -1,6 +1,7 @@
 ---
 title: "As principais tendências na indústria de tecnologia para 2021"
-slug: "as-principais-tendencias-na-industria-de-tecnologia-para-2021"
+url: "/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
+lang: "pt"
 date: "2021-02-23T17:16:23"
 modified: "2021-02-23T17:16:23"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Em 2020, a aceleração da Transformação Digital surgiu como priorid
 categories: ["a-vertigo"]
 tags: ["arquitetura-de-microsservicos", "automacao", "digital-ready", "gitops", "kong", "microsservicos", "seguranca-de-api"]
 featuredImage: "/wp-content/uploads/2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
-wpId: 5481
-originalUrl: "https://vertigo.com.br/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
-contentSource: "rest"
 seo:
   title: "As principais tendências na indústria de tecnologia para 2021 - Vertigo"
   description: "Conforme as empresas começam a sair das sombras dessa transição forçada, como será a realidade da tecnologia para 2021? Confira as previsões para este ano."

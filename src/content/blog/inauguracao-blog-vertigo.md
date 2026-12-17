@@ -1,6 +1,7 @@
 ---
 title: "Chegamos e temos muito para compartilhar"
-slug: "inauguracao-blog-vertigo"
+url: "/inauguracao-blog-vertigo/"
+lang: "pt"
 date: "2015-08-03T12:08:57"
 modified: "2015-08-03T12:08:57"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["a-vertigo", "novidades-na-ti", "plataformas-digitais"]
 tags: ["api", "bpm", "integracao-de-sistemas", "intranet", "mobile", "portais", "soa", "vertigo"]
 featuredImage: "/wp-content/uploads/2015/08/blog-chegamos-1.png"
 featuredImageAlt: "Blog Vertigo"
-wpId: 565
-originalUrl: "https://vertigo.com.br/inauguracao-blog-vertigo/"
-contentSource: "rest"
 seo:
   title: "Chegamos e temos muito para compartilhar - Vertigo"
   description: "Em cada cliente tivemos um projeto e um novo aprendizado. Vamos conversar sobre o que já fizemos, como fazemos e o que indicamos fazer"

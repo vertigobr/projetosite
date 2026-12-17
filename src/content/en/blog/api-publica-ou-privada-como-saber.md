@@ -1,6 +1,7 @@
 ---
 title: "Public or Private API – Find out which one is best for you."
-slug: "api-publica-ou-privada-como-saber"
+url: "/en/api-publica-ou-privada-como-saber/"
+lang: "en"
 date: "2018-03-07T13:39:13"
 modified: "2026-02-02T20:36:02"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The use of APIs is revolutionizing the global market. Adoption of the 
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-privada", "api-publica", "apis-internet-banking", "apis-privadas", "apis-publicas", "documentacao-api", "trello", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/api-publica-ou-privada-como-saber.png"
-wpId: 1570
-originalUrl: "https://vertigo.com.br/api-publica-ou-privada-como-saber/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Public or Private API - Find out here which one is best for you."
   description: "The choice between a public, private, or hybrid API model often confuses managers and can ultimately harm the company. In our content, you'll discover the difference between the two. Learn more about this topic with us!"

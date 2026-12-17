@@ -1,17 +1,14 @@
 ---
 title: "How Financial Institutions Can Gain Efficiency with APIOps and DevSecOps"
-slug: "como-instituicoes-financeiras-podem-ganhar-eficiencia-com-apiops-e-devsecops"
+url: "/en/cases/como-instituicoes-financeiras-podem-ganhar-eficiencia-com-apiops-e-devsecops/"
+lang: "en"
 date: "2025-12-16T03:45:58"
 modified: "2025-12-18T22:30:06"
 status: "publish"
 caseCategories: ["ebooks"]
 featuredImage: "/wp-content/uploads/2025/12/Case-02.webp"
-wpId: 167316
-originalUrl: "https://vertigo.com.br/cases/como-instituicoes-financeiras-podem-ganhar-eficiencia-com-apiops-e-devsecops/"
 externalUrl: "https://materiais.vertigo.com.br/material-ebook-escalabilidade-como-institui%C3%A7%C3%B5es-financeiras-podem-ganhar-efici%C3%AAncia-com-apiops-e-devsecops"
 description: "O conteúdo deste eBook é voltado para líderes de TI, CTOs e gestores de tecnologia em instituições financeiras que buscam otimizar processos através de metodologias modernas como APIOps e DevSecOps, garantindo eficiência operacional, segurança e conformidade regulatória."
-contentSource: "live-html"
-lang: "en"
 seo:
   title: "How Financial Institutions Can Gain Efficiency with APIOps and DevSecOps - Vertigo"
   canonical: "https://vertigo.com.br/en/cases/como-instituicoes-financeiras-podem-ganhar-eficiencia-com-apiops-e-devsecops/"
@@ -19,4 +16,3 @@ seo:
   robots: "index, follow"
 ---
 
-# How Financial Institutions Can Gain Efficiency with APIOps and DevSecOps

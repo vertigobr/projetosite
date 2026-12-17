@@ -1,6 +1,7 @@
 ---
 title: "Discover the future-proof system integration method."
-slug: "integracao-de-sistemas"
+url: "/en/integracao-de-sistemas/"
+lang: "en"
 date: "2019-01-24T14:32:02"
 modified: "2019-01-24T14:32:02"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Systems integration remains a major problem for many corporate IT depa
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-led-connectivity", "future-proof", "integracao-de-sistemas", "microservices", "mobile-api", "mulesoft", "web-api"]
 featuredImage: "/wp-content/uploads/2019/01/integracao-de-sistemas.png"
-wpId: 3741
-originalUrl: "https://vertigo.com.br/integracao-de-sistemas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Having system integration problems? Discover API-led connectivity."
   description: "System integration remains a challenge for many companies. We present the concept of API-led connectivity, a term coined by Mulesoft, for the state-of-the-art methodology in terms of integration. Check out our full article!"

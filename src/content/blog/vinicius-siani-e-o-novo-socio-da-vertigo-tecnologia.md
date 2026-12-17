@@ -1,6 +1,7 @@
 ---
 title: "Vinicius Siani é o novo sócio da Vertigo Tecnologia"
-slug: "vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia"
+url: "/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia/"
+lang: "pt"
 date: "2022-01-31T09:37:14"
 modified: "2026-02-02T20:44:37"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Anunciamos com imenso prazer e satisfação que Vinicius Siani, atual 
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia.png"
-wpId: 157934
-originalUrl: "https://vertigo.com.br/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia/"
-contentSource: "rest"
 seo:
   title: "Vinicius Siani é o novo sócio da Vertigo Tecnologia - Vertigo"
   description: "Vinicius Siani é o novo sócio proprietário da Vertigo Tecnologia. Leia mais e conheça um pouco sobre a sua trajetória na empresa."

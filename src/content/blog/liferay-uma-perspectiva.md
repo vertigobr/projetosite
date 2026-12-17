@@ -1,6 +1,7 @@
 ---
 title: "Liferay: Uma perspectiva da empresa e seus produtos"
-slug: "liferay-uma-perspectiva"
+url: "/liferay-uma-perspectiva/"
+lang: "pt"
 date: "2018-12-12T18:20:52"
 modified: "2026-02-02T20:40:42"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Na hora de escolher uma Plataforma de Experiência digital, como a Lif
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-dxp-7-1", "plataforma-de-experiencia-digital"]
 featuredImage: "/wp-content/uploads/2026/02/liferay-uma-perspectiva.png"
-wpId: 3540
-originalUrl: "https://vertigo.com.br/liferay-uma-perspectiva/"
-contentSource: "rest"
 seo:
   title: "Liferay: Uma perspectiva da empresa e seus produtos - Vertigo"
   description: "Na hora de escolher uma Plataforma de Experiência digital, como a Liferay, para a sua empresa, alguns fatores importantes devem ser observados. Em muitos casos, por uma questão de segurança, os gestores gostam de conhecer melhor a empresa responsável pela tecnologia que pretendem adotar. Continue lendo."

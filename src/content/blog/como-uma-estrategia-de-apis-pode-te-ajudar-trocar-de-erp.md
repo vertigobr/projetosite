@@ -1,6 +1,7 @@
 ---
 title: "Saiba como uma estratégia de APIs pode te ajudar a trocar de ERP"
-slug: "como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp"
+url: "/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp/"
+lang: "pt"
 date: "2018-04-11T09:31:30"
 modified: "2026-02-02T20:37:22"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Trocar de ERP – ou atualizar sua versão – costuma ser caótico p
 categories: ["blog", "mundo-das-apis"]
 tags: ["modernizar-legados", "modernizar-sistemas-legados", "oracle", "sap", "sap-erp", "substituir-erp", "trocar-erp"]
 featuredImage: "/wp-content/uploads/2026/02/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp.png"
-wpId: 2047
-originalUrl: "https://vertigo.com.br/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp/"
-contentSource: "rest"
 seo:
   title: "Como uma estratégia de APIs pode te ajudar a trocar de ERP"
   description: "Para minimizar os riscos e impactos da mudança, muitas empresas na vanguarda da Transformação Digital estão optando por encarar esse desafio adotando uma estratégia de APIs. Confira em nosso super conteúdo de que maneira isso é feito!"

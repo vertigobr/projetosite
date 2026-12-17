@@ -1,6 +1,7 @@
 ---
 title: "Conheça o método de integração de sistemas à prova de futuro"
-slug: "integracao-de-sistemas"
+url: "/integracao-de-sistemas/"
+lang: "pt"
 date: "2019-01-24T14:32:02"
 modified: "2019-01-24T14:32:02"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Integração de sistemas ainda é um super problema para muitas TIs co
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-led-connectivity", "future-proof", "integracao-de-sistemas", "microservices", "mobile-api", "mulesoft", "web-api"]
 featuredImage: "/wp-content/uploads/2019/01/integracao-de-sistemas.png"
-wpId: 3741
-originalUrl: "https://vertigo.com.br/integracao-de-sistemas/"
-contentSource: "rest"
 seo:
   title: "Problemas de integração de sistemas? Conheça o API-led connectivity"
   description: "Integração de sistemas ainda é um problema para muitas empresas. Apresentamos o conceito API-led connectivity, ou conectividade liderada por APIs, termo cunhado pela Mulesoft, para a metodologia que é o estado da arte em termos de integração. Confira nosso artigo completo!"

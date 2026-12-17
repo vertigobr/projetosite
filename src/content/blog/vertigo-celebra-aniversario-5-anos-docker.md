@@ -1,6 +1,7 @@
 ---
 title: "Vertigo celebra aniversário de 5 anos da Docker"
-slug: "vertigo-celebra-aniversario-5-anos-docker"
+url: "/vertigo-celebra-aniversario-5-anos-docker/"
+lang: "pt"
 date: "2018-03-27T15:29:28"
 modified: "2026-02-02T20:44:02"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "Março é o mês que celebramos o aniversário da Docker! Nesta edição, o evento foi conduzido por nosso CTIO, André Fernandes, que deu uma aula sobre o sistema para uma platéia sedenta por conhecimento sobre a tecnologia de contêiner, que ainda é novidade para muitas pessoas, conforme pudemos constatar no evento. A celebração de aniversário […]"
 categories: ["blog", "devops"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-celebra-aniversario-5-anos-docker.jpg"
-wpId: 2001
-originalUrl: "https://vertigo.com.br/vertigo-celebra-aniversario-5-anos-docker/"
-contentSource: "rest"
 seo:
   title: "Vertigo celebra aniversário de 5 anos da Docker - Vertigo"
   description: "Em Março celebramos o aniversário da Docker! O evento foi conduzido por nosso CTIO, André Fernandes, que deu uma aula sobre o sistema."

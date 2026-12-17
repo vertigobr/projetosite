@@ -1,6 +1,7 @@
 ---
 title: "Systems integration: changing the business approach"
-slug: "integracao-entre-sistemas-modificando-a-abordagem-dos-negocios"
+url: "/en/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
+lang: "en"
 date: "2019-07-02T13:47:57"
 modified: "2019-07-02T13:47:57"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "System integration is one of the most promising paths that leads IT te
 categories: ["plataformas-de-integracao"]
 tags: ["api-led-connectivity", "apis", "codigo-espaguete", "integracao-entre-sistemas", "mulesoft", "mulesoft-anypoint-platform"]
 featuredImage: "/wp-content/uploads/2019/07/integracao-entre-sistemas-.jpg"
-wpId: 4463
-originalUrl: "https://vertigo.com.br/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover how system integration transforms business."
   description: "Discover how system integration can help your team improve productivity by up to 300%, through agile and secure deliveries."

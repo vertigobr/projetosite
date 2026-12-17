@@ -1,6 +1,7 @@
 ---
 title: "A Transformação Digital no setor de Utilities"
-slug: "a-transformacao-digital-no-setor-de-utilities"
+url: "/a-transformacao-digital-no-setor-de-utilities/"
+lang: "pt"
 date: "2021-08-10T11:43:07"
 modified: "2026-02-02T20:35:42"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Como causa e efeito da crise provocada pela pandemia da Covid-19, dive
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/a-transformacao-digital-no-setor-de-utilities.png"
-wpId: 157021
-originalUrl: "https://vertigo.com.br/a-transformacao-digital-no-setor-de-utilities/"
-contentSource: "rest"
 seo:
   title: "A Transformação Digital no setor de Utilities - Vertigo"
   description: "A Transformação Digital no setor de Utilities chegou para tornar o mercado mais competitivo. Leia o artigo e confira!"

@@ -1,6 +1,7 @@
 ---
 title: "Digital Security Strategy: 3 Most Common Mistakes That Compromise Data Security"
-slug: "estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados"
+url: "/en/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
+lang: "en"
 date: "2022-03-30T15:31:29"
 modified: "2026-02-02T20:39:00"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Implementing a digital security policy within a company requires takin
 categories: ["devsecops"]
 tags: ["devsecops", "hashicorp"]
 featuredImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
-wpId: 160364
-originalUrl: "https://vertigo.com.br/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Security Strategy: 3 Most Common Mistakes That Compromise Data Security - Vertigo"
   description: "Digital Security: Discover the 3 most common mistakes found in large companies. Read the blog to learn more."

@@ -1,6 +1,7 @@
 ---
 title: "Você precisa adotar Docker agora mesmo, mesmo se a sua TI for uma Velhinha de Taubaté"
-slug: "por-que-voce-precisa-adotar-docker-agora-mesmo"
+url: "/por-que-voce-precisa-adotar-docker-agora-mesmo/"
+lang: "pt"
 date: "2015-12-15T07:17:34"
 modified: "2026-02-02T20:42:36"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A Velhinha de Taubaté é um clássico personagem do Veríssimo, criad
 categories: ["mundo-das-apis"]
 tags: ["container", "docker", "docker-container"]
 featuredImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
-wpId: 1580
-originalUrl: "https://vertigo.com.br/por-que-voce-precisa-adotar-docker-agora-mesmo/"
-contentSource: "rest"
 seo:
   title: "Você precisa adotar Docker agora mesmo! Saiba aqui os motivos"
   description: "Docker é uma tecnologia incrível! Em nosso artigo você vai ver as vantagens dessa ferramenta que amplifica a capacidade de entrega de software de diversas empresas ao redor do planeta. Confira aqui!"

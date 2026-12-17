@@ -1,6 +1,7 @@
 ---
 title: "eBook – Migrando Kong Open Source (OSS) para Kong Enterprise API Gateway"
-slug: "ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway"
+url: "/ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway/"
+lang: "pt"
 date: "2024-10-24T09:57:45"
 modified: "2024-10-24T09:57:45"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["apis", "kong", "kubernetes"]
 tags: ["api", "kong", "kubernetes"]
 featuredImage: "/wp-content/uploads/2024/10/Blog-migrando-kong-open-source.webp"
 featuredImageAlt: "Migrando Kong Open Source"
-wpId: 165242
-originalUrl: "https://vertigo.com.br/ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway/"
-contentSource: "rest"
 seo:
   title: "eBook - Migrando Kong Open Source (OSS) para Kong Enterprise API Gateway - Vertigo"
   description: "Veja como migrar do Kong Open Source para o Kong Enterprise e explore vantagens, novos plugins e recursos para um API Gateway robusto."

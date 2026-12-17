@@ -1,6 +1,7 @@
 ---
 title: "4 Steps to Modernize Public Sector Portals with Liferay DXP"
-slug: "4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp"
+url: "/en/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
+lang: "en"
 date: "2024-11-14T15:25:16"
 modified: "2024-11-14T15:25:16"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Modernizing institutional portals in the public sector is a fundamenta
 categories: ["liferay"]
 tags: ["dxp", "liferay-dxp", "setor-publico"]
 featuredImage: "/wp-content/uploads/2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
-wpId: 165574
-originalUrl: "https://vertigo.com.br/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "4 Steps to Modernize Public Sector Portals with Liferay DXP - Vertigo"
   description: "See how to modernize portals in public institutions with Liferay DXP and achieve better results. Learn more on our blog!"

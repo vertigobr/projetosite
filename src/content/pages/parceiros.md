@@ -1,15 +1,15 @@
 ---
 title: "Parceiros"
-slug: "parceiros"
+url: "/parceiros/"
+lang: "pt"
 date: "2026-02-09T19:23:42"
 modified: "2026-09-23T19:41:25"
 status: "publish"
 author: "Marketing Vertigo"
 excerpt: "PARCEIROS Quem apoia nossas soluções Nossas parcerias tecnológicas fortalecem a arquitetura das soluções que entregamos, garantindo interoperabilidade, segurança e escala em ambientes críticos. Com a AWS, a Vertigo provê suporte a computação em nuvem baseada em melhores práticas de arquitetura e operação. Com a Blip, a Vertigo auxilia a automação e personalização do seu atendimento […]"
-template: "elementor_header_footer"
-wpId: 169267
-originalUrl: "https://vertigo.com.br/parceiros/"
-contentSource: "live-html"
+eyebrow: "PARCEIROS"
+heading: "Quem apoia nossas soluções"
+heroImage: "/theme/bg/vertigo-parcerias-hero-new.jpeg"
 seo:
   title: "Vertigo - Parceiros"
   description: "Nossas parcerias tecnológicas fortalecem a arquitetura das soluções que entregamos, garantindo interoperabilidade, segurança e escala em ambientes críticos."
@@ -17,10 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/02/vertigo-parceiro-aws.png"
   robots: "index, follow"
 ---
-
-###### PARCEIROS
-
-# Quem apoia nossas soluções
 
 Nossas parcerias tecnológicas fortalecem a arquitetura das soluções que entregamos, garantindo interoperabilidade, segurança e escala em ambientes críticos.
 

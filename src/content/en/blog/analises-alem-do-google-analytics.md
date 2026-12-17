@@ -1,6 +1,7 @@
 ---
 title: "Analytics beyond Google Analytics"
-slug: "analises-alem-do-google-analytics"
+url: "/en/analises-alem-do-google-analytics/"
+lang: "en"
 date: "2016-09-14T16:15:58"
 modified: "2016-09-14T16:15:58"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "New technologies are everywhere, and those who know how to transform t
 categories: ["gestao-de-performance-digital"]
 tags: ["black-friday", "dynatrace", "gestao-de-performance", "gestao-de-performance-digital", "google-analytics", "verigo"]
 featuredImage: "/wp-content/uploads/2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
-wpId: 1080
-originalUrl: "https://vertigo.com.br/analises-alem-do-google-analytics/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Analytics beyond Google Analytics"
   description: "Discover other tools that can help you get real-time performance indicators for your area or your entire business."

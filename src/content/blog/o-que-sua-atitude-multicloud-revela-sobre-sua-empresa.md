@@ -1,6 +1,7 @@
 ---
 title: "O que sua atitude multicloud revela sobre sua empresa?"
-slug: "o-que-sua-atitude-multicloud-revela-sobre-sua-empresa"
+url: "/o-que-sua-atitude-multicloud-revela-sobre-sua-empresa/"
+lang: "pt"
 date: "2020-12-30T11:54:03"
 modified: "2020-12-30T11:54:03"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O modelo multicloud tem sido muito discutido atualmente. No entanto, u
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "devops", "multicloud", "ti-moderna", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/12/multicloud.png"
-wpId: 5436
-originalUrl: "https://vertigo.com.br/o-que-sua-atitude-multicloud-revela-sobre-sua-empresa/"
-contentSource: "rest"
 seo:
   title: "O que sua atitude multicloud revela sobre sua empresa? - Vertigo"
   description: "Há muita experiência e conjuntos interessantes de ferramentas que podem ajudar a simplificar o gerenciamento da multicloud para sua organização."

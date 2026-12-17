@@ -1,6 +1,7 @@
 ---
 title: "Mulesoft is a leader for the third time in Gartner's API Lifecycle quadrant."
-slug: "mulesoft-lider-quadrante-api-lifecycle"
+url: "/en/mulesoft-lider-quadrante-api-lifecycle/"
+lang: "en"
 date: "2018-06-06T14:15:24"
 modified: "2018-06-06T14:15:24"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Anyone who has problems integrating systems – whether with legacy sy
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-lifecycle", "mulesoft", "mulesoft-anypoint-platform"]
 featuredImage: "/wp-content/uploads/2018/06/IMAGEM-BLOG-1-1.png"
-wpId: 2234
-originalUrl: "https://vertigo.com.br/mulesoft-lider-quadrante-api-lifecycle/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Mulesoft is a leader for the third time in Gartner's API Lifecycle quadrant."
   description: "Anyone who has problems integrating systems – whether with legacy systems, ERPs, or CRMs – and has used Mulesoft API Anypoint Platform, will not be surprised by the news that the tool is a leader in Gartner's API Lifecycle quadrant. Numerous companies around the world use the technology."

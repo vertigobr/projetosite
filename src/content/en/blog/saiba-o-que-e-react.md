@@ -1,6 +1,7 @@
 ---
 title: "React: Learn what it is and why you might want to use it."
-slug: "saiba-o-que-e-react"
+url: "/en/saiba-o-que-e-react/"
+lang: "en"
 date: "2019-05-31T15:27:20"
 modified: "2019-05-31T15:27:20"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "As we well know, for a technology professional, whether a programmer o
 categories: ["devops"]
 tags: ["desenvolvedor", "developer", "development", "devops", "open-source", "programador", "react"]
 featuredImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-1.jpg"
-wpId: 4384
-originalUrl: "https://vertigo.com.br/saiba-o-que-e-react/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover what React is and learn why you might want to use it."
   description: "Some people are still unaware of the benefits of React. Therefore, we're going to introduce what React is and give you some reasons why you'll want to use it right now!"

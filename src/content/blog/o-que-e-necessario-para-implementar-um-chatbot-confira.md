@@ -1,6 +1,7 @@
 ---
 title: "O que é necessário para implementar um chatbot? Confira."
-slug: "o-que-e-necessario-para-implementar-um-chatbot-confira"
+url: "/o-que-e-necessario-para-implementar-um-chatbot-confira/"
+lang: "pt"
 date: "2021-12-09T12:06:08"
 modified: "2026-02-02T20:42:01"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Já abordamos em outros artigos a importância e benefícios na adoç�
 categories: ["chatbot", "take-blip", "transformacao-digital"]
 tags: ["chatbot", "take-blip", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-necessario-para-implementar-um-chatbot-confira.png"
-wpId: 157865
-originalUrl: "https://vertigo.com.br/o-que-e-necessario-para-implementar-um-chatbot-confira/"
-contentSource: "rest"
 seo:
   title: "O que é necessário para implementar um chatbot? Confira. -"
   description: "Saiba o que a sua empresa precisa para implementar um chatbot eficiente. Leia o artigo e fique por dentro das novidades de TI."

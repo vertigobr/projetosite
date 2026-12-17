@@ -1,6 +1,7 @@
 ---
 title: "Why use Platform Engineering and its importance for successful businesses"
-slug: "porque-utilizar-uma-platform-engineering"
+url: "/en/porque-utilizar-uma-platform-engineering/"
+lang: "en"
 date: "2024-02-16T18:17:25"
 modified: "2026-02-02T20:42:41"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The use of Platform Engineering is a practice that is becoming increas
 categories: ["platform-engineering"]
 tags: ["devops", "platform-engineering"]
 featuredImage: "/wp-content/uploads/2026/02/porque-utilizar-uma-platform-engineering.png"
-wpId: 163300
-originalUrl: "https://vertigo.com.br/porque-utilizar-uma-platform-engineering/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Why use Platform Engineering and its importance for successful businesses - Vertigo"
   description: "Learn why you should use Platform Engineering and how it can help your company achieve better results."

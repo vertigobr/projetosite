@@ -1,6 +1,7 @@
 ---
 title: "O que você precisa saber sobre Estratégia Mobile"
-slug: "o-que-voce-precisa-saber-sobre-estrategia-mobile"
+url: "/o-que-voce-precisa-saber-sobre-estrategia-mobile/"
+lang: "pt"
 date: "2016-01-19T07:38:01"
 modified: "2026-02-02T20:42:20"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "MOBILIDADE COMO ESTRATÉGIA Como a sua empresa está pensando em adota
 categories: ["mundo-das-apis", "plataformas-digitais"]
 tags: ["digital-plataform", "liferay", "mobile", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
-wpId: 1583
-originalUrl: "https://vertigo.com.br/o-que-voce-precisa-saber-sobre-estrategia-mobile/"
-contentSource: "rest"
 seo:
   title: "O que você precisa saber sobre Estratégia Mobile"
   description: "MOBILIDADE COMO ESTRATÉGIA Como a sua empresa está pensando em adotar a estratégia digital, e o mobile faz parte dessa iniciativa? Alguns dados, mais da metade do tráfego da web nos EUA e mais de um terço do trafego no mundo são realizados por um dispositivo móvel. O seu website está preparado para aproveitar esses [&hellip;]"

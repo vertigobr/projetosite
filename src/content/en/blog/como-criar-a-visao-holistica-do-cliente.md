@@ -1,6 +1,7 @@
 ---
 title: "How to create a unified customer view?"
-slug: "como-criar-a-visao-holistica-do-cliente"
+url: "/en/como-criar-a-visao-holistica-do-cliente/"
+lang: "en"
 date: "2015-09-03T07:50:16"
 modified: "2026-02-02T20:36:58"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "We live in a fast paced world where more and more information is reque
 categories: ["mundo-das-apis"]
 tags: ["cloud", "integracao", "mulesoft", "vertigo-tecnologia", "visao-unica-do-cliente", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
-wpId: 96
-originalUrl: "https://vertigo.com.br/como-criar-a-visao-holistica-do-cliente/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to create a holistic view of the customer?"
   description: "Creating a holistic view of your customer journey can be a huge challenge, but this can be solved if the right IT architecture is used."

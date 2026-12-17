@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP 7.1 – O que era bom, ficou ainda melhor!"
-slug: "liferay-dxp-7-1"
+url: "/liferay-dxp-7-1/"
+lang: "pt"
 date: "2018-08-27T13:42:50"
 modified: "2026-02-02T20:40:38"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A plataforma Liferay DXP é mundialmente conhecida pela sua gama de po
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay-dxp-7-1", "plataforma-de-experiencia-digital", "plataforma-dxp"]
 featuredImage: "/wp-content/uploads/2026/02/liferay-dxp-7-1.png"
-wpId: 2853
-originalUrl: "https://vertigo.com.br/liferay-dxp-7-1/"
-contentSource: "rest"
 seo:
   title: "Liferay DXP 7.1 - O que era bom, ficou ainda melhor!"
   description: "A plataforma Liferay DXP é mundialmente conhecida pela sua gama de potencialidades. Diversas empresas como a Airbus, Sky, Avianca, Embrapa, Gol, entre outras gigantes do mercado mundial, utilizam esta tecnologia para criar experiências incríveis para seus clientes. Veja mais em nosso super conteúdo!"

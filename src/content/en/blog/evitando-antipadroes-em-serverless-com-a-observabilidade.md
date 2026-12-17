@@ -1,6 +1,7 @@
 ---
 title: "Avoiding anti-patterns in serverless architecture with observability."
-slug: "evitando-antipadroes-em-serverless-com-a-observabilidade"
+url: "/en/evitando-antipadroes-em-serverless-com-a-observabilidade/"
+lang: "en"
 date: "2020-12-30T11:57:30"
 modified: "2026-02-02T20:39:12"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Serverless applications offer opportunities that are transforming the 
 categories: ["observabilidade"]
 tags: ["cloud-native", "observabilidade", "serverless", "serverless-container", "ti-moderna", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/evitando-antipadroes-em-serverless-com-a-observabilidade.png"
-wpId: 5441
-originalUrl: "https://vertigo.com.br/evitando-antipadroes-em-serverless-com-a-observabilidade/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Avoiding anti-patterns in serverless architecture with observability - Vertigo"
   description: "We analyze some of the key anti-patterns unique to serverless and describe how the right observability strategy can mitigate this impact."

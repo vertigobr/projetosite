@@ -1,6 +1,7 @@
 ---
 title: "Banco de dados de grafos no setor financeiro, como são utilizados?"
-slug: "banco-de-dados-grafos-setor-financeiro"
+url: "/banco-de-dados-grafos-setor-financeiro/"
+lang: "pt"
 date: "2024-01-24T09:38:23"
 modified: "2026-02-02T20:36:22"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Você sabe como o banco de dados  em grafos no setor financeiro é ut
 categories: ["banco-de-dados"]
 tags: ["banco-de-dados-em-grafos", "grafos", "neo4j", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/02/banco-de-dados-grafos-setor-financeiro.png"
-wpId: 163284
-originalUrl: "https://vertigo.com.br/banco-de-dados-grafos-setor-financeiro/"
-contentSource: "rest"
 seo:
   title: "Banco de dados de grafos no setor financeiro, como são utilizados? - Vertigo"
   description: "Confira como os banco de dados de grafos são utilizados dentro do setor financeiro e como ajudam na parte de segurança."

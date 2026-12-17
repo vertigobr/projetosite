@@ -1,6 +1,7 @@
 ---
 title: "Segurança de APIs: confira as top 10 falhas de segurança do OWASP"
-slug: "seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp"
+url: "/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
+lang: "pt"
 date: "2022-11-22T16:13:02"
 modified: "2022-11-22T16:13:02"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A sigla OWASP significa Open Web Application Security Project e repres
 categories: ["apis"]
 tags: ["api"]
 featuredImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 161515
-originalUrl: "https://vertigo.com.br/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
-contentSource: "rest"
 seo:
   title: "Segurança de APIs: confira as top 10 falhas de segurança do OWASP  - Vertigo"
   description: "Segurança das APIs. Confira as top 10 falhas de segurança do OWASP. Acesse agora e leia mais em nosso blog."

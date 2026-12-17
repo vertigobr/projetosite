@@ -1,6 +1,7 @@
 ---
 title: "How does MuleSoft Anypoint accelerate digital transformation?"
-slug: "mulesoft-tranformacao-digital"
+url: "/en/mulesoft-tranformacao-digital/"
+lang: "en"
 date: "2019-03-28T15:22:28"
 modified: "2026-02-02T20:41:22"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Anypoint Platform is considered one of the most complete tools in term
 categories: ["plataformas-de-integracao"]
 tags: ["apis", "gartner", "integracoes", "mulesoft", "mulesoft-anypoint-platform", "plataformas-de-integracao-de-sistemas"]
 featuredImage: "/wp-content/uploads/2026/02/mulesoft-tranformacao-digital.jpg"
-wpId: 4197
-originalUrl: "https://vertigo.com.br/mulesoft-tranformacao-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How does MuleSoft Anypoint accelerate digital transformation?"
   description: "The Anypoint Platform is considered by Gartner to be one of the most complete tools in terms of integration and APIs."

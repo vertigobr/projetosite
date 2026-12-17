@@ -1,6 +1,7 @@
 ---
 title: "4 Maneiras de organizar as informações da sua empresa"
-slug: "4-maneiras-de-organizar-as-informacoes-da-sua-empresa"
+url: "/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/"
+lang: "pt"
 date: "2015-08-20T07:30:59"
 modified: "2015-08-20T07:30:59"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "4 Ferramentas para organizar as informações da sua empresa.Cada vez 
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "organizar-informacoes", "planilhas", "portais"]
 featuredImage: "/wp-content/uploads/2015/08/4ferramentas1.png"
-wpId: 154163
-originalUrl: "https://vertigo.com.br/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/"
-contentSource: "rest"
 seo:
   title: "4 Maneiras de organizar as informações da sua empresa"
   description: "Conheça 4 maneiras de organizar as informações da sua empresa. Isso vai desde de uma planilha até a criação de Intranet. Clique no link e saiba mais."

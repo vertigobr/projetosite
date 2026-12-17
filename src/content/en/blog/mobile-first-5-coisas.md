@@ -1,6 +1,7 @@
 ---
 title: "Mobile first: 5 things you need to know"
-slug: "mobile-first-5-coisas"
+url: "/en/mobile-first-5-coisas/"
+lang: "en"
 date: "2018-11-14T15:35:54"
 modified: "2026-02-02T20:41:04"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Mobile first is becoming the watchword when designing companies' commu
 categories: ["blog", "plataformas-digitais"]
 tags: ["apps", "estrategia-mobile", "mobile-first", "mobile-strategy", "plataformas", "smartphone", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/mobile-first-5-coisas.png"
-wpId: 3149
-originalUrl: "https://vertigo.com.br/mobile-first-5-coisas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Mobile first: 5 things you need to know - Vertigo"
   description: "Mobile-first is becoming the watchword when designing companies' communication channels. Investing in a mobile-first strategy has become an increasingly common practice. And it's no wonder: smartphones are by far the most frequently used devices in Brazil."

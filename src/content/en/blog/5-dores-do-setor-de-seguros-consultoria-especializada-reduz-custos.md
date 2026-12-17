@@ -1,6 +1,7 @@
 ---
 title: "5 pain points in the insurance industry: how specialized consulting generates efficiency and reduces costs."
-slug: "5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos"
+url: "/en/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
+lang: "en"
 date: "2026-02-02T15:33:00"
 modified: "2026-02-02T15:33:01"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "ia", "inteligencia-artificial"]
 tags: ["setor-de-seguros"]
 featuredImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
 featuredImageAlt: "5 dores setor de seguros. Consultoria especializada"
-wpId: 168967
-originalUrl: "https://vertigo.com.br/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 pain points in the insurance industry: how specialized consulting generates efficiency and reduces costs - Vertigo"
   description: "Discover the 5 main pain points in the insurance industry and how specialized consulting generates operational efficiency and reduces costs."

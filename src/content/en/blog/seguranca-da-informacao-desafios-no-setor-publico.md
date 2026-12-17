@@ -1,6 +1,7 @@
 ---
 title: "Information security: challenges in the public sector"
-slug: "seguranca-da-informacao-desafios-no-setor-publico"
+url: "/en/seguranca-da-informacao-desafios-no-setor-publico/"
+lang: "en"
 date: "2021-03-01T15:53:27"
 modified: "2021-03-01T15:53:27"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The hacker attacks carried out in late 2020 on computer systems of var
 categories: ["devsecops"]
 tags: ["adotar-devops", "devops", "devsecops", "seguranca-da-informacao", "vault"]
 featuredImage: "/wp-content/uploads/2021/03/setor_publico_V2.png"
-wpId: 5485
-originalUrl: "https://vertigo.com.br/seguranca-da-informacao-desafios-no-setor-publico/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Information security: challenges in the public sector - Vertigo"
   description: "In this article, we will explore the reality of information security in the public sector and its main current challenges. Enjoy your reading!"

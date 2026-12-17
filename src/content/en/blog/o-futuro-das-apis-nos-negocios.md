@@ -1,6 +1,7 @@
 ---
 title: "The Future of APIs in Business"
-slug: "o-futuro-das-apis-nos-negocios"
+url: "/en/o-futuro-das-apis-nos-negocios/"
+lang: "en"
 date: "2018-09-07T13:44:58"
 modified: "2018-09-07T13:44:58"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The way technology changes the logic of our lives is impressive. Curre
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "apis", "apis-nos-negocios", "estrategia-de-api"]
 featuredImage: "/wp-content/uploads/2018/09/O-Futuro-das-APIs-nos-negocios.png"
-wpId: 2881
-originalUrl: "https://vertigo.com.br/o-futuro-das-apis-nos-negocios/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover the potential of APIs to propel businesses into the future!"
   description: "Technology has also changed the logic of doing business. To discuss this topic, in this text we will talk about a major protagonist in the technology agenda: APIs. In our article, we will discuss how these technologies are being used to boost businesses. Check it out here!"

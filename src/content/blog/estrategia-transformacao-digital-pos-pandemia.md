@@ -1,6 +1,7 @@
 ---
 title: "Como desenvolver uma estratégia de Transformação Digital pós-pandemia?"
-slug: "estrategia-transformacao-digital-pos-pandemia"
+url: "/estrategia-transformacao-digital-pos-pandemia/"
+lang: "pt"
 date: "2021-10-19T16:08:18"
 modified: "2026-02-02T20:39:05"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A pandemia de Covid-19 obrigou empresas de todos os portes a pensarem 
 categories: ["transformacao-digital"]
 tags: ["api", "cloud-native", "devops", "plataformas-digitais", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/estrategia-transformacao-digital-pos-pandemia.png"
-wpId: 157450
-originalUrl: "https://vertigo.com.br/estrategia-transformacao-digital-pos-pandemia/"
-contentSource: "rest"
 seo:
   title: "Como desenvolver uma estratégia de Transformação Digital pós-pandemia? -"
   description: "Veja a melhor estratégia para implementar a Transformação Digital pós pandemia de covid-19. Acesse o nosso blog e fique por dentro."

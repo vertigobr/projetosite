@@ -4,7 +4,7 @@ import PageHero from "../components/PageHero.astro";
 import HubSpotForm from "../components/HubSpotForm.astro";
 import Icon from "../components/Icon.astro";
 import { hubspot, site } from "../data/site";
-import { metaOf, pageAt } from "../lib/routes";
+import { pageAt } from "../lib/routes";
 import { langOf } from "../lib/i18n";
 
 const lang = langOf(Astro.url);
@@ -12,7 +12,7 @@ const en = lang === "en";
 const page = await pageAt("/contato/", lang);
 ---
 <BaseLayout title={en ? "Contact" : "Contato"} seo={page?.data.seo}>
-  <PageHero eyebrow={en ? "Contact Us" : "Fale Conosco"} title={en ? "Ready to fly your business with Vertigo?" : "Pronto para acelerar com a Vertigo?"} image={metaOf("/contato/").heroImage} />
+  <PageHero eyebrow={en ? "Contact Us" : "Fale Conosco"} title={en ? "Ready to fly your business with Vertigo?" : "Pronto para acelerar com a Vertigo?"} image={page?.data.heroImage} />
   <section class="section">
     <div class="container split">
       <div data-anim="fadeInLeft" data-delay="200">

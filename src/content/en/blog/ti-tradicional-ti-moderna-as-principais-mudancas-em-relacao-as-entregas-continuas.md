@@ -1,6 +1,7 @@
 ---
 title: "From traditional IT to modern IT: the main changes regarding continuous delivery."
-slug: "ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas"
+url: "/en/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
+lang: "en"
 date: "2020-09-21T16:01:05"
 modified: "2020-09-21T16:01:05"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In today's competitive landscape, a company's value delivery is closel
 categories: ["devops"]
 tags: ["cloud-native", "devops", "esteira-de-entregas-continuas", "ti-moderna", "ti-tradicional"]
 featuredImage: "/wp-content/uploads/2020/09/blog-6.png"
-wpId: 5162
-originalUrl: "https://vertigo.com.br/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "From traditional IT to modern IT: the main changes regarding continuous delivery - Vertigo"
   description: "After the automation of builds and integration tests in CI, continuous delivery automates the release of this validated code to a repository."

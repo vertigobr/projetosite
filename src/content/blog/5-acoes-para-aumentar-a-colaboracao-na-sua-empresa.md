@@ -1,6 +1,7 @@
 ---
 title: "5 ações para aumentar a colaboração na sua empresa"
-slug: "5-acoes-para-aumentar-a-colaboracao-na-sua-empresa"
+url: "/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/"
+lang: "pt"
 date: "2015-12-01T10:30:28"
 modified: "2026-02-02T20:35:14"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O objetivo desse post é mostrar a importância que a colaboração te
 categories: ["plataformas-digitais"]
 tags: ["colaboracao-liferay", "ferramenta-colaborativa", "fluig"]
 featuredImage: "/wp-content/uploads/2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
-wpId: 1578
-originalUrl: "https://vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/"
-contentSource: "rest"
 seo:
   title: "5 ações para aumentar a colaboração empresarial"
   description: "colaboração na sua empresa: Veja 5 dias para aumentar essa colaboração! Leia o nosso blog e fique por dentro."

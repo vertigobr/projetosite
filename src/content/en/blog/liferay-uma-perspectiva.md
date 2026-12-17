@@ -1,6 +1,7 @@
 ---
 title: "Liferay: A perspective on the company and its products."
-slug: "liferay-uma-perspectiva"
+url: "/en/liferay-uma-perspectiva/"
+lang: "en"
 date: "2018-12-12T18:20:52"
 modified: "2026-02-02T20:40:42"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "When choosing a digital experience platform, such as Liferay , for you
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-dxp-7-1", "plataforma-de-experiencia-digital"]
 featuredImage: "/wp-content/uploads/2026/02/liferay-uma-perspectiva.png"
-wpId: 3540
-originalUrl: "https://vertigo.com.br/liferay-uma-perspectiva/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Liferay: A perspective on the company and its products - Vertigo"
   description: "When choosing a digital experience platform, such as Liferay, for your company, several important factors should be considered. In many cases, for security reasons, managers like to learn more about the company responsible for the technology they intend to adopt. Keep reading."

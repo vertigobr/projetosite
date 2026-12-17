@@ -1,18 +1,15 @@
 ---
 title: "Send your statement."
-slug: "ouvidoria"
+url: "/en/ouvidoria/"
+lang: "en"
 date: "2025-12-16T01:32:58"
 modified: "2026-09-23T19:50:18"
 status: "publish"
 author: "admin"
 excerpt: "This channel is exclusively for registering and forwarding feedback such as complaints, suggestions, compliments, requests, and constructive criticism, ensuring transparency and efficiency in handling requests. The Ombudsman acts as a second instance. Before registering your complaint, we recommend that you use the primary service channels of the responsible area. If the issue has not been […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167152
-originalUrl: "https://vertigo.com.br/ouvidoria/"
-contentSource: "live-html"
-forms: [{"id": null, "name": "Forms Denúncias", "fields": ["post_id", "form_id", "referer_title", "queried_id", "form_fields[identificar]", "form_fields[nome]", "form_fields[email_telefone]", "form_fields[manifestacao]", "form_fields[especifique]", "form_fields[manifestacao]", "form_fields[documentos]", "form_fields[envio][]", "form_fields[data]", "form_fields[retorno]", "form_fields[aceitacao]"]}]
-lang: "en"
+eyebrow: "Ombudsman Office"
+formTitle: "Send your statement."
 seo:
   title: "Vertigo - Ombudsman"
   description: "Exclusive channel for registering and forwarding feedback such as complaints, suggestions, compliments, and requests."
@@ -20,8 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### Ombudsman Office
 
 ## Customer Service Channel
 
@@ -38,5 +33,3 @@ The Customer Service Channel should not be used for technical support requests. 
 Vertigo's Ombudsman's Office exists to guarantee transparency, respect, and continuous improvement in our processes and relationships.
 
 Your participation is essential for strengthening our organizational culture.
-
-# Send your statement.

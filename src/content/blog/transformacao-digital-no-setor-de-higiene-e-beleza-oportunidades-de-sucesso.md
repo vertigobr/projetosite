@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor de higiene e beleza: oportunidades de sucesso"
-slug: "transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso"
+url: "/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/"
+lang: "pt"
 date: "2021-11-19T14:17:26"
 modified: "2021-11-19T14:17:26"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["case", "transformacao-digital"]
 tags: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
 featuredImageAlt: "TD Digital saúde e beleza"
-wpId: 157798
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital no setor de higiene e beleza: oportunidades de sucesso - Vertigo"
   description: "Veja como a Transformação Digital no setor de higiene e beleza teve seu mercado aquecido mediante a pandemia. Leia mais!"

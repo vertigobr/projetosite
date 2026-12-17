@@ -1,6 +1,7 @@
 ---
 title: "WSO2 e a Internet das Coisas"
-slug: "wso2-e-a-internet-das-coisas"
+url: "/wso2-e-a-internet-das-coisas/"
+lang: "pt"
 date: "2015-11-24T07:00:48"
 modified: "2015-11-24T07:00:48"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Quando falamos sobre integração de API, podemos citar uma grande var
 categories: ["mundo-das-apis"]
 tags: ["api-management", "bps", "business-process-server", "data-services-server", "dss", "enterprise-service-bus", "esb", "message-broker-3-0", "wso2"]
 featuredImage: "/wp-content/uploads/2015/11/wso2-e-a-internet-das-coisas.png"
-wpId: 1576
-originalUrl: "https://vertigo.com.br/wso2-e-a-internet-das-coisas/"
-contentSource: "rest"
 seo:
   title: "WSO2 e a Internet das Coisas"
   description: "Quando falamos sobre integração de API, podemos citar uma grande variedade de tecnologias que fazem isso. Uma delas é a WSO2. Em nosso artigo você vê uma relatório aprofundado sobre essa ferramenta. Confira aqui!"

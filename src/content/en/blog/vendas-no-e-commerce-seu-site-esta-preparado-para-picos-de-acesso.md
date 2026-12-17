@@ -1,6 +1,7 @@
 ---
 title: "E-commerce sales: Is your website prepared for traffic spikes?"
-slug: "vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso"
+url: "/en/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
+lang: "en"
 date: "2016-06-22T07:42:21"
 modified: "2016-06-22T07:42:21"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "For many e commerce businesses, sales during special dates and promoti
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "liferay", "mulesoft", "performance-digital", "uem", "wso2"]
 featuredImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
-wpId: 910
-originalUrl: "https://vertigo.com.br/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "E-commerce sales: Is your website prepared for traffic spikes? - Vertigo"
   description: "For many e-commerce businesses, sales on special dates and promotions are crucial for annual revenue. Is your website prepared for this?"

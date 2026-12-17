@@ -1,6 +1,7 @@
 ---
 title: "Quais são os desafios de segurança da nuvem para 2021?"
-slug: "quais-sao-os-desafios-de-seguranca-da-nuvem-para-2021"
+url: "/quais-sao-os-desafios-de-seguranca-da-nuvem-para-2021/"
+lang: "pt"
 date: "2021-01-22T14:40:21"
 modified: "2021-01-22T14:40:21"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Segurança e conformidade na nuvem são as principais preocupações d
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "hashicorp", "multicloud", "nuvem", "seguranca", "transformacao-cloud-native", "vault"]
 featuredImage: "/wp-content/uploads/2021/01/blog-13.png"
-wpId: 5460
-originalUrl: "https://vertigo.com.br/quais-sao-os-desafios-de-seguranca-da-nuvem-para-2021/"
-contentSource: "rest"
 seo:
   title: "Quais são os desafios de segurança da nuvem para 2021? - Vertigo"
   description: "As equipes de segurança estão ávidas por soluções que forneçam clareza sobre os riscos de sua presença na nuvem. Leia o artigo!"

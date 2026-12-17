@@ -1,6 +1,7 @@
 ---
 title: "Liferay, líder em portais horizontais pelo sexto ano!"
-slug: "liferay-lider-em-portais-horizontais-pelo-sexto-ano"
+url: "/liferay-lider-em-portais-horizontais-pelo-sexto-ano/"
+lang: "pt"
 date: "2015-10-08T07:43:35"
 modified: "2015-10-08T07:43:35"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Somos parceiros da Liferay e temos o prazer de comunicar que pelo sext
 categories: ["plataformas-digitais"]
 tags: ["gartnet", "liferay", "liferay-portal", "portal-horizontal", "quadrante-magico", "vertigo"]
 featuredImage: "/wp-content/uploads/2015/10/Liferay-Post.png"
-wpId: 1568
-originalUrl: "https://vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/"
-contentSource: "rest"
 seo:
   title: "Liferay, líder em portais horizontais pelo sexto ano!"
   description: "Segundo o Gartnet, a Liferay é a única empresa de código aberto a aparecer no quadrante superior, tanto para visão quanto para capacidade de execução."

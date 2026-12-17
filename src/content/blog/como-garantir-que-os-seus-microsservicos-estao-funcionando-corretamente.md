@@ -1,6 +1,7 @@
 ---
 title: "Como garantir que os seus microsserviços estão funcionando corretamente?"
-slug: "como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente"
+url: "/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
+lang: "pt"
 date: "2020-10-13T12:10:52"
 modified: "2020-10-13T12:10:52"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Parece que todo mundo está falando e adotando estrutura de microsserv
 categories: ["microsservicos"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "conteineres-docker", "microsservicos", "observabilidade"]
 featuredImage: "/wp-content/uploads/2020/10/blog-8.png"
-wpId: 5190
-originalUrl: "https://vertigo.com.br/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
-contentSource: "rest"
 seo:
   title: "Como garantir que os seus microsserviços estão funcionando corretamente? - Vertigo"
   description: "Mas como saber se a sua arquitetura de microsserviços está sendo executada com êxito? Separamos 5 etapas para saber se seus microsserviços estão funcionando"

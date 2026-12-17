@@ -1,6 +1,7 @@
 ---
 title: "The importance of APIs for Digital Marketing"
-slug: "a-importancia-das-apis-para-o-marketing-digital"
+url: "/en/a-importancia-das-apis-para-o-marketing-digital/"
+lang: "en"
 date: "2015-12-08T07:42:28"
 modified: "2026-02-02T20:35:37"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "API in Digital Marketing Anyone familiar with the world of software de
 categories: ["mundo-das-apis"]
 tags: ["api", "marketing-digital", "monetizacao", "publicidade-digital"]
 featuredImage: "/wp-content/uploads/2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
-wpId: 1579
-originalUrl: "https://vertigo.com.br/a-importancia-das-apis-para-o-marketing-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The importance of APIs for Digital Marketing"
   description: "APIs in Digital Marketing: Digital marketing is being heavily impacted by the API economy. Click the link to learn more!"

@@ -1,17 +1,14 @@
 ---
 title: "Ouvidoria"
-slug: "ouvidoria"
+url: "/ouvidoria/"
+lang: "pt"
 date: "2025-12-16T01:32:58"
 modified: "2026-09-23T19:50:18"
 status: "publish"
 author: "admin"
 excerpt: "Ouvidoria Canal de Ouvidoria Este canal é exclusivo para o registro e o encaminhamento de manifestações como reclamações, sugestões, elogios, solicitações e críticas construtivas, garantindo transparência e agilidade no tratamento das demandas. A Ouvidoria atua como segunda instância. Antes de registrar sua manifestação, recomendamos que você utilize os canais primários de atendimento da área responsável. […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167152
-originalUrl: "https://vertigo.com.br/ouvidoria/"
-contentSource: "live-html"
-forms: [{"id": null, "name": "Forms Denúncias", "fields": ["post_id", "form_id", "referer_title", "queried_id", "form_fields[identificar]", "form_fields[nome]", "form_fields[email_telefone]", "form_fields[manifestacao]", "form_fields[especifique]", "form_fields[manifestacao]", "form_fields[documentos]", "form_fields[envio][]", "form_fields[data]", "form_fields[retorno]", "form_fields[aceitacao]"]}]
+eyebrow: "Ouvidoria"
 seo:
   title: "Vertigo - Ouvidoria"
   description: "Canal exclusivo para o registro e o encaminhamento de manifestações como reclamações, sugestões, elogios, solicitações."
@@ -19,8 +16,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### Ouvidoria
 
 ## Canal de Ouvidoria
 

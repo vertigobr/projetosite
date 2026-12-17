@@ -1,6 +1,7 @@
 ---
 title: "Barriers to innovation: impacts of high complexity on API management"
-slug: "barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis"
+url: "/en/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
+lang: "en"
 date: "2023-03-14T13:59:53"
 modified: "2026-02-02T20:36:27"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The technology market has developed at an accelerated pace in recent d
 categories: ["apis"]
 tags: ["api"]
 featuredImage: "/wp-content/uploads/2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
-wpId: 161709
-originalUrl: "https://vertigo.com.br/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Barriers to innovation: impacts of high complexity on API management - Vertigo"
   description: "In this article, we will discuss the impacts of high complexity in API management and how this can affect business innovation and scalability."

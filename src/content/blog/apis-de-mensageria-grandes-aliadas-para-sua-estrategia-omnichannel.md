@@ -1,6 +1,7 @@
 ---
 title: "APIs de Mensageria: grandes aliadas para sua estratégia omnichannel"
-slug: "apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel"
+url: "/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
+lang: "pt"
 date: "2021-11-17T15:37:09"
 modified: "2021-11-17T15:37:09"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["mensageria", "take-blip"]
 tags: ["mensageria", "omnichannel", "take-blip"]
 featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
 featuredImageAlt: "APIs de Mensageria"
-wpId: 157794
-originalUrl: "https://vertigo.com.br/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
-contentSource: "rest"
 seo:
   title: "APIs de Mensageria: grandes aliadas para sua estratégia omnichannel - Vertigo"
   description: "Utilizar APIs de mensageria é um grande passo para aplicar estratégias omnichannel na sua empresa. Leia nosso blog e entenda."

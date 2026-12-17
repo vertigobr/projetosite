@@ -1,6 +1,7 @@
 ---
 title: "Saiba as 5 vantagens de usar software Open Source"
-slug: "5-vantagens-de-usar-software-open-source"
+url: "/5-vantagens-de-usar-software-open-source/"
+lang: "pt"
 date: "2015-08-27T07:30:42"
 modified: "2015-08-27T07:30:42"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Você sabe quais as vantagens de usar software open source? Conforme o
 categories: ["blog", "plataformas-digitais"]
 tags: ["confiabilidade", "interoperabilidade", "open-source", "personalizacao", "suporte", "tco", "vertigo"]
 featuredImage: "/wp-content/uploads/2015/08/software-opensource.png"
-wpId: 166962
-originalUrl: "https://vertigo.com.br/5-vantagens-de-usar-software-open-source/"
-contentSource: "rest"
 seo:
   title: "5 vantagens de usar software open source | Blog da Vertigo"
   description: "Conheça 5 vantagens de usar o open source na sua vida profissional. Diversas empresas já utilizam esse tipo de solução, clique e saiba os motivos!"

@@ -1,6 +1,7 @@
 ---
 title: "API Governance: How to ensure management, high availability, and cost reduction for your services?"
-slug: "governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos"
+url: "/en/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/"
+lang: "en"
 date: "2023-03-16T09:41:51"
 modified: "2026-02-02T20:39:39"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In recent years, the use of APIs has become increasingly common in com
 categories: ["apis"]
 tags: ["api"]
 featuredImage: "/wp-content/uploads/2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
-wpId: 161718
-originalUrl: "https://vertigo.com.br/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "API Governance: How to ensure management, high availability, and cost reduction for your services? - Vertigo"
   description: "API Governance: How to ensure management, high availability, and cost reduction for your services. Read more on our blog."

@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "./PageHero.astro";
 import PostCard from "./PostCard.astro";
 import Pagination from "./Pagination.astro";
-import { metaOf, pageAt, type PostEntry } from "../lib/routes";
+import { pageAt, type PostEntry } from "../lib/routes";
 import { href, langOf, ui } from "../lib/i18n";
 
 interface Props { posts: PostEntry[]; current: number; last: number }
@@ -14,7 +14,7 @@ const page = await pageAt("/blog/", lang);
 const seo = current === 1 ? page?.data.seo : { ...page?.data.seo, title: t.blogPageTitle(current), canonical: undefined };
 ---
 <BaseLayout title="Blog" seo={seo}>
-  <PageHero eyebrow="Blog" title={t.blogTitle} image={metaOf("/blog/").heroImage} />
+  <PageHero eyebrow="Blog" title={t.blogTitle} image={page?.data.heroImage} />
   <section class="section list">
     <div class="container">
       <div class="intro">

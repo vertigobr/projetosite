@@ -1,6 +1,7 @@
 ---
 title: "O que é um MCP Gateway e como ele viabiliza agentes de IA em escala"
-slug: "o-que-e-um-mcp-gateway-e-como-ele-viabiliza-agentes-de-ia-em-escala"
+url: "/o-que-e-um-mcp-gateway-e-como-ele-viabiliza-agentes-de-ia-em-escala/"
+lang: "pt"
 date: "2026-04-23T10:00:00"
 modified: "2026-04-27T13:45:35"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["ia"]
 tags: ["api", "ia"]
 featuredImage: "/wp-content/uploads/2026/04/O-que-e-um-MCP-Gateway-e-como-ele-viabiliza-agentes-de-IA-em-escala.jpg"
 featuredImageAlt: "O que é um MCP"
-wpId: 169665
-originalUrl: "https://vertigo.com.br/o-que-e-um-mcp-gateway-e-como-ele-viabiliza-agentes-de-ia-em-escala/"
-contentSource: "rest"
 seo:
   title: "O que é um MCP Gateway e como ele viabiliza agentes de IA em escala - Vertigo"
   description: "MCP Gateway: entenda como essa camada de infraestrutura viabiliza agentes de IA em produção com segurança, rastreabilidade e controle."

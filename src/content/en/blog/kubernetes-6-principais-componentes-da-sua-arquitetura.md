@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes: 6 key components of its architecture"
-slug: "kubernetes-6-principais-componentes-da-sua-arquitetura"
+url: "/en/kubernetes-6-principais-componentes-da-sua-arquitetura/"
+lang: "en"
 date: "2021-09-16T11:02:42"
 modified: "2026-02-02T20:40:21"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Kubernetes is an open source container orchestration system that is in
 categories: ["kubernetes"]
 tags: ["docker", "kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
-wpId: 157267
-originalUrl: "https://vertigo.com.br/kubernetes-6-principais-componentes-da-sua-arquitetura/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kubernetes: 6 key components of its architecture -"
   description: "Discover the 6 main components of the Kubernetes architecture. Visit the blog and stay up-to-date on the latest news in the world of technology."

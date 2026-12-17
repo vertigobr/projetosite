@@ -1,16 +1,18 @@
 ---
 title: "TECH TIER – Data, Intelligence & AI"
-slug: "tech-tier-data-intelligence-ai"
+url: "/tech-tier-data-intelligence-ai/"
+lang: "pt"
 date: "2025-12-16T02:49:29"
 modified: "2026-02-10T23:15:50"
 status: "publish"
 author: "admin"
 excerpt: "TECH TIER Data, Intelligence & AI Nossa solução de Data, Intelligence & AI reúne ofertas que estruturam dados, criam pipelines robustos, aplicam inteligência analítica e operacionalizam IA em escala. Através de Graph Database, Data Engineering, Machine Learning, IA Preditiva, LLM privada e automação de análises, garantimos que empresas extraiam valor real de seus dados com […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167243
-originalUrl: "https://vertigo.com.br/tech-tier-data-intelligence-ai/"
-contentSource: "live-html"
+eyebrow: "TECH TIER"
+heading: "Data, Intelligence & AI"
+formTitle: "Fale com a gente para saber mais"
+heroImage: "/theme/bg/AI-StrategyOperations.jpg"
+hubspotForm: "b0b4484a-d610-41de-a886-4f18b3d57d3b"
 seo:
   title: "Vertigo - Soluções - TECH TIER - Data, Intelligence & AI"
   description: "Soluções para estruturação de dados, criação de pipelines robustos, aplicação de inteligência analítica e operacionalização de IA em escala."
@@ -18,10 +20,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### TECH TIER
-
-# Data, Intelligence & AI
 
 Nossa solução de **Data, Intelligence & AI** reúne ofertas que estruturam dados, criam pipelines robustos, aplicam inteligência analítica e operacionalizam IA em escala. Através de Graph Database, Data Engineering, Machine Learning, IA Preditiva, LLM privada e automação de análises, garantimos que empresas extraiam valor real de seus dados com segurança e governança.
 
@@ -40,5 +38,3 @@ Ganhos para o seu negócio
 - Modelos operacionais que aceleram tomadas de decisão
 - Infra de IA segura e aderente à LGPD
 - Redução de custos operacionais com automação inteligente
-
-# Fale com a gente para saber mais

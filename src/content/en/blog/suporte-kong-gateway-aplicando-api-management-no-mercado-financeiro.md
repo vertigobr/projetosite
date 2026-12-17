@@ -1,6 +1,7 @@
 ---
 title: "Kong Gateway Support: Applying API Management in the Financial Market"
-slug: "suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro"
+url: "/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/"
+lang: "en"
 date: "2025-03-07T14:18:50"
 modified: "2026-02-02T20:43:17"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Digital transformation in the financial sector demands robust solution
 categories: ["apis", "kong"]
 tags: ["api", "api-management", "kong", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
-wpId: 165817
-originalUrl: "https://vertigo.com.br/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kong Gateway Support: API Management in the Financial Market"
   description: "Vertito Tecnologia specializes in Kong Gateway support for the financial market. See how your company can benefit."

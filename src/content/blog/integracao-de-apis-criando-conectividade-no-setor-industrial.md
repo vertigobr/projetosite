@@ -1,6 +1,7 @@
 ---
 title: "Integração de APIs: criando conectividade no setor industrial"
-slug: "integracao-de-apis-criando-conectividade-no-setor-industrial"
+url: "/integracao-de-apis-criando-conectividade-no-setor-industrial/"
+lang: "pt"
 date: "2022-05-25T11:14:06"
 modified: "2022-05-25T11:14:06"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["apis"]
 tags: ["api"]
 featuredImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
 featuredImageAlt: "criando conectividade no setor industrial"
-wpId: 160520
-originalUrl: "https://vertigo.com.br/integracao-de-apis-criando-conectividade-no-setor-industrial/"
-contentSource: "rest"
 seo:
   title: "Integração de APIs: criando conectividade no setor industrial - Vertigo"
   description: "Veja como a conectividade entre APIs está cada vez mais presente no cotidiano do setor industrial. Leia mais em nosso blog!"

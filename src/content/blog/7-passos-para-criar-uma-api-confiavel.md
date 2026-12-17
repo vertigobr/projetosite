@@ -1,6 +1,7 @@
 ---
 title: "7 Passos para criar uma API confiável"
-slug: "7-passos-para-criar-uma-api-confiavel"
+url: "/7-passos-para-criar-uma-api-confiavel/"
+lang: "pt"
 date: "2016-06-03T07:34:35"
 modified: "2026-02-02T20:35:28"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A criação da API (Application Programming Interface) está se tornan
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade", "estavel", "mulesoft", "mundo-das-apis", "vertigo", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
-wpId: 1588
-originalUrl: "https://vertigo.com.br/7-passos-para-criar-uma-api-confiavel/"
-contentSource: "rest"
 seo:
   title: "7 Passos para criar uma API confiável | Vertigo Tecnologia"
   description: "Nesse post estamos 7 Passos para criar uma API confiável. Novos negócios que precisam de escalabilidade podem precisar de uma API também!"

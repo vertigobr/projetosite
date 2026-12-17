@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: How can they improve IT team performance?"
-slug: "chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti"
+url: "/en/chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti/"
+lang: "en"
 date: "2023-10-26T16:41:36"
 modified: "2023-10-26T16:41:36"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Chatbots have gained prominence with the popularization of artificial 
 categories: ["chatbot", "take-blip"]
 tags: ["chatbot"]
 featuredImage: "/wp-content/uploads/2023/10/blog_imagem_chatbots.jpg"
-wpId: 163090
-originalUrl: "https://vertigo.com.br/chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Chatbots: How can they improve IT team performance? - Vertigo"
   description: "Discover how chatbots can optimize IT team results through well-executed API integrations. Read more!"

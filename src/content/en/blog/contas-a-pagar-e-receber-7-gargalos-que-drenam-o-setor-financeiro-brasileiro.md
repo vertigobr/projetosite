@@ -1,6 +1,7 @@
 ---
 title: "Accounts payable and accounts receivable: 7 bottlenecks draining the Brazilian financial sector."
-slug: "contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro"
+url: "/en/contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro/"
+lang: "en"
 date: "2026-03-24T15:45:13"
 modified: "2026-03-24T15:45:15"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "setor-financeiro"]
 tags: ["setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
 featuredImageAlt: "7 gargalos setor financeiro brasileiro"
-wpId: 169632
-originalUrl: "https://vertigo.com.br/contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Accounts payable and accounts receivable: 7 bottlenecks draining the Brazilian financial sector - Vertigo"
   description: "Accounts payable and receivable are crippling the finance sector. See the 7 bottlenecks in accounts payable/receivable that compromise efficiency, compliance, and scalability."

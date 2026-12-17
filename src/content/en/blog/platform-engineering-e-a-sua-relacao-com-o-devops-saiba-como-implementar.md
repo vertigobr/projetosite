@@ -1,6 +1,7 @@
 ---
 title: "Platform Engineering and its relationship with DevOps. Learn how to implement it."
-slug: "platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar"
+url: "/en/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/"
+lang: "en"
 date: "2023-04-03T09:51:47"
 modified: "2023-04-03T09:51:47"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "When we talk about Platform Engineering, we highlight the practice of 
 categories: ["apis", "devops"]
 tags: ["api", "devops"]
 featuredImage: "/wp-content/uploads/2023/04/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar.png"
-wpId: 161734
-originalUrl: "https://vertigo.com.br/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Platform Engineering and its relationship with DevOps. Learn how to implement it - Vertigo"
   description: "Do you know how Platform Engineering can make your DevOps practices more secure, stable, and efficient? Read more on our blog!"

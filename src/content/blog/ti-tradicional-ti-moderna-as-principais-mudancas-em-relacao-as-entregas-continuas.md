@@ -1,6 +1,7 @@
 ---
 title: "Da TI tradicional para a TI moderna: as principais mudanças em relação às entregas contínuas"
-slug: "ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas"
+url: "/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
+lang: "pt"
 date: "2020-09-21T16:01:05"
 modified: "2020-09-21T16:01:05"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "No cenário competitivo moderno, a entrega de valor de uma companhia e
 categories: ["devops"]
 tags: ["cloud-native", "devops", "esteira-de-entregas-continuas", "ti-moderna", "ti-tradicional"]
 featuredImage: "/wp-content/uploads/2020/09/blog-6.png"
-wpId: 5162
-originalUrl: "https://vertigo.com.br/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
-contentSource: "rest"
 seo:
   title: "Da TI tradicional para a TI moderna: as principais mudanças em relação às entregas contínuas - Vertigo"
   description: "Após a automação de compilações e testes de integração na CI, as entregas contínuas automatizam o lançamento desse código validado em um repositório. "

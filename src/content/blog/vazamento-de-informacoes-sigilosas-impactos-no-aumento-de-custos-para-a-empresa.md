@@ -1,6 +1,7 @@
 ---
 title: "Vazamento de informações sigilosas: impactos no aumento de custos para a empresa"
-slug: "vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa"
+url: "/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa/"
+lang: "pt"
 date: "2023-04-20T17:29:27"
 modified: "2026-02-02T20:43:46"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O vazamento de informações sigilosas é um dos principais problemas 
 categories: ["blog"]
 tags: ["seguranca-digital"]
 featuredImage: "/wp-content/uploads/2026/02/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa.png"
-wpId: 161944
-originalUrl: "https://vertigo.com.br/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa/"
-contentSource: "rest"
 seo:
   title: "Vazamento de informações sigilosas: impactos no aumento de custos para a empresa - Vertigo"
   description: "O vazamento de informações sigilosas é um dos principais problemas enfrentados pelas empresas hoje em dia. Com a facilidade de acesso à tecnologia e a crescente necessidade de colaboração, as informações estão mais expostas do que nunca. O resultado disso é a exposição de dados confidenciais que podem prejudicar não apenas a imagem da empresa, [&hellip;]"

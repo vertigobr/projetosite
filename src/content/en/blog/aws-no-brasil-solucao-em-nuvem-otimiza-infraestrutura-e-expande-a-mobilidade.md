@@ -1,6 +1,7 @@
 ---
 title: "AWS in Brazil – Cloud solution optimizes infrastructure and expands mobility."
-slug: "aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade"
+url: "/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/"
+lang: "en"
 date: "2022-08-17T15:59:52"
 modified: "2026-02-02T20:36:18"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Digital transformation continues to accelerate within companies, and t
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["aws", "cloud-computing", "cloud-native", "nuvem"]
 featuredImage: "/wp-content/uploads/2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
-wpId: 160777
-originalUrl: "https://vertigo.com.br/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "AWS in Brazil - Cloud solution optimizes infrastructure and expands mobility - Vertigo"
   description: "Adopting a cloud solution can help your company achieve better results. See how AWS offers new business opportunities."

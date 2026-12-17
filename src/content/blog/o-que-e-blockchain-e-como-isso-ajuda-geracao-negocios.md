@@ -1,6 +1,7 @@
 ---
 title: "O que é Blockchain e como isso ajuda na geração de negócios"
-slug: "o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios"
+url: "/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios/"
+lang: "pt"
 date: "2018-04-25T13:56:52"
 modified: "2026-02-02T20:41:47"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Blockchain é uma tecnologia que funciona como um grande livro contáb
 categories: ["blog", "devops"]
 tags: ["blockchain", "seguranca-monetaria", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios.jpg"
-wpId: 2421
-originalUrl: "https://vertigo.com.br/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios/"
-contentSource: "rest"
 seo:
   title: "O que é Blockchain e como isso ajuda a geração negócios"
   description: "A tradução do termo significa “Cadeia de blocos”. Esses blocos estão replicados em diversos \"nós\", que são computadores ligados a web, com a missão de validar e propagar as transações."

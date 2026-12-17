@@ -1,16 +1,18 @@
 ---
 title: "STRATEGY TIER – AI Strategy & Operations"
-slug: "strategy-tier-ai-strategy-operations"
+url: "/strategy-tier-ai-strategy-operations/"
+lang: "pt"
 date: "2025-12-19T17:10:17"
 modified: "2026-02-10T23:15:20"
 status: "publish"
 author: "admin"
 excerpt: "STRATEGY TIER AI Strategy & Operations A solução AI Strategy & Operations apoia organizações a evoluírem da base tecnológica estruturada para operações mais inteligentes, orientadas por dados e IA. Definimos estratégias, governança e roadmaps que conectam IA à operação e à tomada de decisão do negócio, ampliando eficiência, controle e previsibilidade. Essa solução potencializa o […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 168379
-originalUrl: "https://vertigo.com.br/strategy-tier-ai-strategy-operations/"
-contentSource: "live-html"
+eyebrow: "STRATEGY TIER"
+heading: "AI Strategy & Operations"
+formTitle: "Fale com a gente para saber mais"
+heroImage: "/theme/bg/IA-em-ambientes-regulados.jpg"
+hubspotForm: "b0b4484a-d610-41de-a886-4f18b3d57d3b"
 seo:
   title: "Vertigo - Soluções - STRATEGY TIER - AI Strategy & Operations"
   description: "AI Strategy & Operations apoia organizações a evoluírem da base tecnológica estruturada para operações mais inteligentes, orientadas por dados e IA."
@@ -18,10 +20,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### STRATEGY TIER
-
-# AI Strategy & Operations
 
 A solução **AI Strategy & Operations** apoia organizações a evoluírem da base tecnológica estruturada para operações mais inteligentes, orientadas por dados e IA. Definimos estratégias, governança e roadmaps que conectam IA à operação e à tomada de decisão do negócio, ampliando eficiência, controle e previsibilidade. Essa solução potencializa o valor da modernização tecnológica ao transformar dados, plataformas e observabilidade em inteligência acionável.
 
@@ -40,5 +38,3 @@ Ganhos para o seu negócio
 - Governança e segurança integradas desde a estratégia de IA
 - Maior controle e visibilidade sobre ambientes e decisões operacionais
 - Base tecnológica preparada para escalar IA e automação de forma sustentável
-
-# Fale com a gente para saber mais

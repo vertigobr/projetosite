@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados"
-slug: "chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados"
+url: "/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
+lang: "pt"
 date: "2022-03-17T11:45:53"
 modified: "2026-02-02T20:36:44"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Empresas com atendimento de qualidade costumam se destacar em meio a g
 categories: ["chatbot"]
 tags: ["chatbot"]
 featuredImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
-wpId: 160205
-originalUrl: "https://vertigo.com.br/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
-contentSource: "rest"
 seo:
   title: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados - Vertigo"
   description: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados pela solução que utiliza IA em sua rotina. Leia mais."

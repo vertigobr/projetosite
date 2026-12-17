@@ -1,6 +1,7 @@
 ---
 title: "O que é um pipeline de CI/CD? Entenda"
-slug: "o-que-e-um-pipeline-de-ci-cd-entenda"
+url: "/o-que-e-um-pipeline-de-ci-cd-entenda/"
+lang: "pt"
 date: "2021-08-12T13:10:01"
 modified: "2026-02-02T20:42:10"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Na base de todo fluxo de trabalho bem sucedido em DevOps está o méto
 categories: ["devops"]
 tags: ["devops"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
-wpId: 157058
-originalUrl: "https://vertigo.com.br/o-que-e-um-pipeline-de-ci-cd-entenda/"
-contentSource: "rest"
 seo:
   title: "O que é um pipeline de CI/CD? Entenda - Vertigo"
   description: "O que é CI/CD? Entenda o processo integração e entrega contínua que faz parte da Cultura DevOps. Leia mais em nosso blog!"

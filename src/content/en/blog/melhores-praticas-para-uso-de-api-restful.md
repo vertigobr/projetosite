@@ -1,6 +1,7 @@
 ---
 title: "Best practices for using RESTful APIs"
-slug: "melhores-praticas-para-uso-de-api-restful"
+url: "/en/melhores-praticas-para-uso-de-api-restful/"
+lang: "en"
 date: "2021-02-17T11:45:01"
 modified: "2021-02-17T11:45:01"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Representational State Transfer REST is a software architecture model 
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "api-rest", "api-restful", "apis", "estrategia-soa", "kong", "rest", "soa"]
 featuredImage: "/wp-content/uploads/2021/02/869683e77646455c99958694fc1b6d78_original.png"
-wpId: 5478
-originalUrl: "https://vertigo.com.br/melhores-praticas-para-uso-de-api-restful/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Best practices for using RESTful APIs - Vertigo"
   description: "A RESTful API is the intermediary layer between these resources and the end user, which can be accessed through web browsers."

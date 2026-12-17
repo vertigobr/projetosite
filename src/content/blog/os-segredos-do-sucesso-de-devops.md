@@ -1,6 +1,7 @@
 ---
 title: "Quais os segredos do sucesso de DevOps?"
-slug: "os-segredos-do-sucesso-de-devops"
+url: "/os-segredos-do-sucesso-de-devops/"
+lang: "pt"
 date: "2018-08-13T17:21:33"
 modified: "2018-08-13T17:21:33"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A adoção de DevOps vem acelerando transformações significativas na
 categories: ["blog", "devops"]
 tags: ["devops", "pratica-devops", "segredos-do-sucesso-devops"]
 featuredImage: "/wp-content/uploads/2018/08/o-que-e-devops-2.png"
-wpId: 2710
-originalUrl: "https://vertigo.com.br/os-segredos-do-sucesso-de-devops/"
-contentSource: "rest"
 seo:
   title: "Descubra aqui os segredos do sucesso de DevOps"
   description: "A adoção de DevOps vem acelerando transformações significativas na área de TI. Essas mudanças vêm trazendo êxito a profissionais e empresas de tecnologia. Em nosso texto discutimos pontos essenciais a cerca da prática. Clique aqui e descubra quais!"

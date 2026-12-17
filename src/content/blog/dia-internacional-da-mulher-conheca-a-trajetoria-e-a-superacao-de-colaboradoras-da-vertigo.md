@@ -1,6 +1,7 @@
 ---
 title: "Dia Internacional da Mulher: conheça a trajetória e a superação de colaboradoras da Vertigo"
-slug: "dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo"
+url: "/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo/"
+lang: "pt"
 date: "2022-03-08T14:33:50"
 modified: "2026-02-02T20:38:20"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O Dia Internacional da Mulher é celebrado no dia 8 de março e a data
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
-wpId: 158857
-originalUrl: "https://vertigo.com.br/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo/"
-contentSource: "rest"
 seo:
   title: "Dia Internacional da Mulher: conheça a trajetória e a superação de colaboradoras da Vertigo - Vertigo"
   description: "O Dia Internacional da Mulher é celebrado no dia 8 de março e a data comemorativa simboliza a luta das mulheres para obterem igualdade em meio a uma sociedade estruturalmente machista. Além disso, representa um marco na luta feminina por respeito, condições de trabalho iguais às dos homens e o combate à violência contra a [&hellip;]"

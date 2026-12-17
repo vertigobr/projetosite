@@ -1,6 +1,7 @@
 ---
 title: "Transform your corporate IT into an enabler of innovation with Cloud Native."
-slug: "transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native"
+url: "/en/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/"
+lang: "en"
 date: "2020-10-30T14:42:28"
 modified: "2020-10-30T14:42:28"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Time is running faster and faster, and with it new technologies emerge
 categories: ["transformacao-cloud-native"]
 tags: ["devops", "devsecops", "multicloud", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/10/blog-5-1.png"
-wpId: 5254
-originalUrl: "https://vertigo.com.br/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Transform your corporate IT into an enabler of innovation with Cloud Native - Vertigo"
   description: "The cloud-native approach requires investment and a new way of thinking, with new development paradigms. Learn more about Cloud Native!"

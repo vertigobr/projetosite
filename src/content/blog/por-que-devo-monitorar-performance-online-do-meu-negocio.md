@@ -1,6 +1,7 @@
 ---
 title: "Por que devo monitorar a performance online do meu negócio?"
-slug: "por-que-devo-monitorar-performance-online-do-meu-negocio"
+url: "/por-que-devo-monitorar-performance-online-do-meu-negocio/"
+lang: "pt"
 date: "2016-05-11T17:53:32"
 modified: "2016-05-11T17:53:32"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Uma das melhoras formas de saber se o seu negócio está trazendo resu
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance", "monitar-aplicacao", "monitorar-performance", "performance"]
 featuredImage: "/wp-content/uploads/2016/05/business_performance.png"
-wpId: 894
-originalUrl: "https://vertigo.com.br/por-que-devo-monitorar-performance-online-do-meu-negocio/"
-contentSource: "rest"
 seo:
   title: "Por que devo monitorar a performance online do meu negócio?"
   description: "Comprovar e garantir a eficiência dos sistemas implementados seja ele qual for, em sua empresa é tão importante quanto implementá-los"

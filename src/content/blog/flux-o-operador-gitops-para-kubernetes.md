@@ -1,6 +1,7 @@
 ---
 title: "Flux, o operador GitOps para Kubernetes"
-slug: "flux-o-operador-gitops-para-kubernetes"
+url: "/flux-o-operador-gitops-para-kubernetes/"
+lang: "pt"
 date: "2021-10-14T14:45:15"
 modified: "2026-02-02T20:39:27"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Você já ouviu falar do operador de GitOps para Kubernetes, o Flux? A
 categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/flux-o-operador-gitops-para-kubernetes.png"
-wpId: 157423
-originalUrl: "https://vertigo.com.br/flux-o-operador-gitops-para-kubernetes/"
-contentSource: "rest"
 seo:
   title: "Flux, o operador GitOps para Kubernetes - Vertigo"
   description: "Conheça o Flux, o operador GitOps para Kubernetes. Saiba como configurar e utilizar. Acesse o nosso blog e leia mais."

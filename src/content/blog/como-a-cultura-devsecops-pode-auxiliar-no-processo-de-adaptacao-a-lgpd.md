@@ -1,6 +1,7 @@
 ---
 title: "Como a cultura DevSecOps pode auxiliar no processo de adaptação à LGPD"
-slug: "como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd"
+url: "/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/"
+lang: "pt"
 date: "2020-08-18T12:59:47"
 modified: "2020-08-18T12:59:47"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "Os dados são os ativos mais valiosos do século 21 e por isso a sua segurança é algo que merece toda atenção, principalmente quando se diz respeito ao desenvolvimento de soluções tecnológicas. Assim, não é por acaso que nunca se falou tanto sobre o assunto e se investiu tanto em sistemas e aplicativos que mantenham […]"
 categories: ["devops", "devsecops"]
 featuredImage: "/wp-content/uploads/2020/08/05-blog.png"
-wpId: 5107
-originalUrl: "https://vertigo.com.br/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/"
-contentSource: "rest"
 seo:
   title: "Como a cultura DevSecOps pode auxiliar no processo de adaptação à LGPD - Vertigo"
   description: "Os dados são os ativos mais valiosos do século 21 e merecem toda atenção no que diz respeito ao desenvolvimento de soluções tecnológicas."

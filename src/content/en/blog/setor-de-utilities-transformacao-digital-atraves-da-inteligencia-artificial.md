@@ -1,6 +1,7 @@
 ---
 title: "Utilities Sector: Digital Transformation through Artificial Intelligence"
-slug: "setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial"
+url: "/en/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/"
+lang: "en"
 date: "2021-12-14T15:21:34"
 modified: "2026-02-02T20:43:02"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Using artificial intelligence integrated with chatbots to promote more
 categories: ["chatbot", "inteligencia-artificial"]
 tags: ["chatbot", "inteligencia-artificial"]
 featuredImage: "/wp-content/uploads/2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
-wpId: 157874
-originalUrl: "https://vertigo.com.br/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Utilities Sector: Digital Transformation through Artificial Intelligence - Vertigo"
   description: "See how Artificial Intelligence is helping the utilities sector improve services for its customers. Read more on our blog."

@@ -1,6 +1,7 @@
 ---
 title: "Gartner reveals 5 key technology trends for 2023. Check it out!"
-slug: "gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira"
+url: "/en/gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira/"
+lang: "en"
 date: "2022-10-19T15:58:51"
 modified: "2022-10-19T15:58:51"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Gartner , a company specializing in technology consulting, has mapped 
 categories: ["aws", "cloud-native", "devops", "inteligencia-artificial", "novidades-na-ti", "nuvem", "transformacao-cloud-native"]
 tags: ["cloud", "cloud-computing", "cloud-native", "devops", "gartner", "nuvem"]
 featuredImage: "/wp-content/uploads/2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 160875
-originalUrl: "https://vertigo.com.br/gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Gartner reveals 5 key technology trends for 2023. Check it out! - Vertigo"
   description: "Discover the top technology trends for 2023, according to Gartner. Prepare your company to stand out in the market."

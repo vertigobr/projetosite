@@ -1,6 +1,7 @@
 ---
 title: "Como GitOps oferece alta velocidade para Kubernetes"
-slug: "como-gitops-oferece-alta-velocidade-para-kubernetes"
+url: "/como-gitops-oferece-alta-velocidade-para-kubernetes/"
+lang: "pt"
 date: "2021-02-11T12:49:50"
 modified: "2021-02-11T12:49:50"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "GitOps baseia-se em DevOps com o Git como uma única fonte para infrae
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "git", "gitops", "kubernetes", "observabilidade", "transformacao-cloud-native", "weave-kubernetes", "weaveworks", "wkp"]
 featuredImage: "/wp-content/uploads/2021/02/Gitops-kubernetes.png"
-wpId: 5471
-originalUrl: "https://vertigo.com.br/como-gitops-oferece-alta-velocidade-para-kubernetes/"
-contentSource: "rest"
 seo:
   title: "Como GitOps oferece alta velocidade para Kubernetes - Vertigo"
   description: "Gerenciar clusters de maneira consistente em uma infraestrutura heterogênea pode ser difícil - e sujeito a erros - sem a simplicidade e automação que o GitOps fornece."

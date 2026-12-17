@@ -1,6 +1,7 @@
 ---
 title: "Kong Enterprise General Availability 2020 – The platform that controls the complete service lifecycle."
-slug: "disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico"
+url: "/en/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
+lang: "en"
 date: "2020-07-01T17:52:18"
 modified: "2020-07-01T17:52:18"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "The general availability of the latest version of Kong Enterprise 2020 has been announced. At last year's Kong Summit, the creators of this solution expressed their vision for the service control platform as a tool that serves as an intelligent information provider for the enterprise . Now, it has been announced that they have taken […]"
 categories: ["kong", "plataformas-de-integracao"]
 featuredImage: "/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
-wpId: 4820
-originalUrl: "https://vertigo.com.br/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "General availability of Kong Enterprise 2020 - The platform that controls the complete service lifecycle - Vertigo"
   description: "The general availability of the latest version of Kong Enterprise 2020 has been announced. At last year's Kong Summit, the creators of this solution expressed their vision for the service control platform as a tool that serves as an intelligent information provider for the enterprise. Now, it has been announced that they have taken that vision further […]"

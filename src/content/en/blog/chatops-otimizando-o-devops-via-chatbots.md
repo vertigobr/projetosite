@@ -1,6 +1,7 @@
 ---
 title: "ChatOps: Optimizing DevOps via Chatbots"
-slug: "chatops-otimizando-o-devops-via-chatbots"
+url: "/en/chatops-otimizando-o-devops-via-chatbots/"
+lang: "en"
 date: "2021-12-16T12:34:23"
 modified: "2021-12-16T12:34:23"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["chatbot", "devops"]
 tags: ["chatbot", "devops"]
 featuredImage: "/wp-content/uploads/2021/12/chatops-otimizando-o-devops-via-chatbots.png"
 featuredImageAlt: "ChatOps e a integração de ferramentas"
-wpId: 157889
-originalUrl: "https://vertigo.com.br/chatops-otimizando-o-devops-via-chatbots/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "ChatOps: Optimizing DevOps via Chatbots - Vertigo"
   description: "Have you heard of ChatOps? Learn how to optimize DevOps processes using chatbots. Read more on our blog."

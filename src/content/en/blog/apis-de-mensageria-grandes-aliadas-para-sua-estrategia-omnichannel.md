@@ -1,6 +1,7 @@
 ---
 title: "Messaging APIs: powerful allies for your omnichannel strategy."
-slug: "apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel"
+url: "/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
+lang: "en"
 date: "2021-11-17T15:37:09"
 modified: "2021-11-17T15:37:09"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["mensageria", "take-blip"]
 tags: ["mensageria", "omnichannel", "take-blip"]
 featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
 featuredImageAlt: "APIs de Mensageria"
-wpId: 157794
-originalUrl: "https://vertigo.com.br/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Messaging APIs: powerful allies for your omnichannel strategy - Vertigo"
   description: "Using messaging APIs is a great step towards implementing omnichannel strategies in your company. Read our blog to understand why."

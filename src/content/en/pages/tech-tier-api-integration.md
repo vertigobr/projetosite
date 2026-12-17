@@ -1,17 +1,18 @@
 ---
 title: "API & Integration"
-slug: "tech-tier-api-integration"
+url: "/en/tech-tier-api-integration/"
+lang: "en"
 date: "2025-12-16T02:51:37"
 modified: "2026-02-10T23:15:40"
 status: "publish"
 author: "admin"
 excerpt: "Our solution API & Integration We ensure that companies build a robust, secure, and scalable API strategy, enabling integration between systems, microservices, and platforms. We deliver to your business API Management, API Gateway, APIOps, iPaaS, API discovery and catalog, interoperability, and complete governance of the integration lifecycle. What challenges does it solve? Fragile, slow, or […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167251
-originalUrl: "https://vertigo.com.br/tech-tier-api-integration/"
-contentSource: "live-html"
-lang: "en"
+eyebrow: "TECH TIER"
+heading: "API & Integration"
+formTitle: "Talk to us to learn more."
+heroImage: "/theme/bg/api-integration.jpg"
+hubspotForm: "b0b4484a-d610-41de-a886-4f18b3d57d3b"
 seo:
   title: "Vertigo - Solutions - Tech Tier - API & Integration"
   description: "It ensures that companies structure a robust, secure, and scalable API strategy, with integration between systems, microservices, and platforms."
@@ -19,10 +20,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### TECH TIER
-
-# API & Integration
 
 Our solution **API & Integration** We ensure that companies build a robust, secure, and scalable API strategy, enabling integration between systems, microservices, and platforms. We deliver to your business API Management, API Gateway, APIOps, iPaaS, API discovery and catalog, interoperability, and complete governance of the integration lifecycle.
 
@@ -41,5 +38,3 @@ Benefits for your business
 - Significant reduction of risks and inconsistencies.
 - Complete API lifecycle governance
 - Solid foundation for building digital platforms.
-
-# Talk to us to learn more.

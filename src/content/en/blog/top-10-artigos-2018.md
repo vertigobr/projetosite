@@ -1,6 +1,7 @@
 ---
 title: "Vertigo's Top 10 in 2018"
-slug: "top-10-artigos-2018"
+url: "/en/top-10-artigos-2018/"
+lang: "en"
 date: "2019-01-10T10:42:21"
 modified: "2019-01-10T10:42:21"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Last year, our blog content production at Vertigo was quite intense. O
 categories: ["blog"]
 tags: ["blog-da-vertigo-apis", "devops", "docker"]
 featuredImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
-wpId: 3603
-originalUrl: "https://vertigo.com.br/top-10-artigos-2018/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo's Top 10 in 2018 - Vertigo"
   description: "Last year, our Vertigo blog content production was quite intense, with our team dedicated to bringing readers all the latest news from the world of digital transformation. Topics such as APIs, Kubernetes, and DevOps were among the most interesting to our audience."

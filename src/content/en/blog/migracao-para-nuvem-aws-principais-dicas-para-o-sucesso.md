@@ -1,6 +1,7 @@
 ---
 title: "Migrating to the AWS cloud: key tips for success."
-slug: "migracao-para-nuvem-aws-principais-dicas-para-o-sucesso"
+url: "/en/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
+lang: "en"
 date: "2023-08-30T17:30:38"
 modified: "2026-02-02T20:40:52"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Migrating to a cloud infrastructure is always a challenge for infrastr
 categories: ["aws", "nuvem", "transformacao-cloud-native"]
 tags: ["aws", "cloud-computing"]
 featuredImage: "/wp-content/uploads/2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
-wpId: 162442
-originalUrl: "https://vertigo.com.br/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Migrating to the AWS cloud: key tips for success - Vertigo"
   description: "Learn how to migrate to the AWS cloud and achieve better results for your project. Read more on our blog."

@@ -1,6 +1,7 @@
 ---
 title: "Applying observability in Kubernetes"
-slug: "aplicando-a-observabilidade-no-kubernetes"
+url: "/en/aplicando-a-observabilidade-no-kubernetes/"
+lang: "en"
 date: "2021-09-23T13:29:01"
 modified: "2026-02-02T20:36:08"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Many technology professionals need to analyze the scenario and possibi
 categories: ["containers", "kubernetes", "observabilidade"]
 tags: ["kubernetes", "observabilidade"]
 featuredImage: "/wp-content/uploads/2026/02/aplicando-a-observabilidade-no-kubernetes.png"
-wpId: 157307
-originalUrl: "https://vertigo.com.br/aplicando-a-observabilidade-no-kubernetes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Applying observability in Kubernetes - Vertigo"
   description: "Learn how to apply observability in Kubernetes and automate real-time monitoring of your application. Access the blog and check it out!"

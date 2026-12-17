@@ -1,6 +1,7 @@
 ---
 title: "Banco de dados em grafos: 5 vantagens sobre o banco de dados relacional"
-slug: "banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional"
+url: "/banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional/"
+lang: "pt"
 date: "2024-01-10T12:59:07"
 modified: "2024-01-10T12:59:07"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O banco de dados em grafo é uma alternativa ao banco de dado relacion
 categories: ["banco-de-dados", "neo4j"]
 tags: ["banco-de-dados", "banco-de-dados-em-grafos"]
 featuredImage: "/wp-content/uploads/2024/01/BLOG_IMAGEM_DESTAQUE.png"
-wpId: 163279
-originalUrl: "https://vertigo.com.br/banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional/"
-contentSource: "rest"
 seo:
   title: "Banco de dados em grafos: 5 vantagens sobre o banco de dados relacional - Vertigo"
   description: "Banco de dados em grafos, veja 5 vantagens sobre o banco de dados relacional. Saiba como ele pode ajudar a sua empresa!"

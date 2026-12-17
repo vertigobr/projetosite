@@ -1,6 +1,7 @@
 ---
 title: "Benefits of hybrid cloud for the financial sector"
-slug: "beneficios-da-nuvem-hibrida-para-o-setor-financeiro"
+url: "/en/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
+lang: "en"
 date: "2021-02-11T13:23:30"
 modified: "2021-02-11T13:23:30"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The financial sector began its Digital Transformation very cautiously.
 categories: ["transformacao-cloud-native"]
 tags: ["adotar-devops", "conteineres-docker", "devops", "docker", "multi-cloud", "multicloud", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2021/02/Nuvem-hibrida.png"
-wpId: 5474
-originalUrl: "https://vertigo.com.br/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Benefits of hybrid cloud for the financial sector - Vertigo"
   description: "A hybrid cloud is the combination of more than one public or private cloud. Using tools and technologies, it's possible to achieve unified management, orchestration, integration, and portability of workloads."

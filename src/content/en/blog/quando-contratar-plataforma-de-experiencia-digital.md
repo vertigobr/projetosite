@@ -1,6 +1,7 @@
 ---
 title: "Digital experience platform: when to hire one?"
-slug: "quando-contratar-plataforma-de-experiencia-digital"
+url: "/en/quando-contratar-plataforma-de-experiencia-digital/"
+lang: "en"
 date: "2019-02-15T11:34:06"
 modified: "2026-02-02T20:42:44"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "When we think about a digital experience platform , we generally assoc
 categories: ["blog", "plataformas-digitais"]
 tags: ["dxp", "liferay-7-1", "omnichannel", "plataforma-de-experiencia-digital", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
-wpId: 3955
-originalUrl: "https://vertigo.com.br/quando-contratar-plataforma-de-experiencia-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "What is the best digital experience platform?"
   description: "Many companies have doubts about when it's time to migrate to a digital experience platform, or they aren't ready to face the digital transformation that this type of tool imposes. Read this article to the end and learn how to resolve these doubts."

@@ -1,17 +1,15 @@
 ---
 title: "Fly your business"
-slug: "home"
+url: "/en/"
+lang: "en"
 date: "2025-11-18T20:02:18"
 modified: "2026-09-23T19:22:23"
 status: "publish"
 author: "admin"
 excerpt: "Over 25 years of Digital Intelligence to accelerate business transformation. Talk to a Consultant Agile. Digital. We are a technology consulting firm that integrates strategy, data, cloud, and artificial intelligence to accelerate business results. For over 25 years , we have supported executives who need to move their organizations forward without losing control, applying digital […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 65
-originalUrl: "https://vertigo.com.br/"
-contentSource: "live-html"
-lang: "en"
+heading: "Fly your business"
+heroImage: "/theme/bg/vertigo-hero-home.jpg"
 seo:
   title: "Vertigo - Digital Intelligence For Business"
   description: "Over 25 years of Digital Intelligence, integrating strategy, data, cloud, and artificial intelligence to accelerate business results."
@@ -19,8 +17,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-# Fly your business
 
 Over 25 years of Digital Intelligence to accelerate business transformation.
 

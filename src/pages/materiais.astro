@@ -5,7 +5,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
 import CaseCard from "../components/CaseCard.astro";
 import categorias from "../../data/case-categorias.json";
-import { metaOf, pageAt } from "../lib/routes";
+import { pageAt } from "../lib/routes";
 import { materiais } from "../lib/materiais";
 import { langOf, ui } from "../lib/i18n";
 
@@ -15,7 +15,7 @@ const page = await pageAt("/materiais/", lang);
 const items = await materiais(lang);
 ---
 <BaseLayout title={t.materials} seo={page?.data.seo}>
-  <PageHero eyebrow={t.materials} title={lang === "en" ? "Our Case Studies and Ebooks" : "Nossos Cases e Ebooks"} image={metaOf("/materiais/").heroImage} />
+  <PageHero eyebrow={t.materials} title={lang === "en" ? "Our Case Studies and Ebooks" : "Nossos Cases e Ebooks"} image={page?.data.heroImage} />
   <section class="section list">
     <div class="container layout">
       <form class="filters" data-filters>

@@ -1,6 +1,7 @@
 ---
 title: "Integração entre sistemas: modificando a abordagem dos negócios"
-slug: "integracao-entre-sistemas-modificando-a-abordagem-dos-negocios"
+url: "/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
+lang: "pt"
 date: "2019-07-02T13:47:57"
 modified: "2019-07-02T13:47:57"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A integração entre sistemas é um dos caminhos mais promissores que 
 categories: ["plataformas-de-integracao"]
 tags: ["api-led-connectivity", "apis", "codigo-espaguete", "integracao-entre-sistemas", "mulesoft", "mulesoft-anypoint-platform"]
 featuredImage: "/wp-content/uploads/2019/07/integracao-entre-sistemas-.jpg"
-wpId: 4463
-originalUrl: "https://vertigo.com.br/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
-contentSource: "rest"
 seo:
   title: "Descubra como a integração entre sistemas transforma os negócios"
   description: "Descubra como a integração entre sistemas pode ajudar a sua equipe a melhorar a produtividade em até 300%, através de entregas agéis e seguras."

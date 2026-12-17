@@ -1,6 +1,7 @@
 ---
 title: "3 maneiras de superar gargalos do Cloud com DevSecOps"
-slug: "3-maneiras-de-superar-gargalos-do-cloud-com-devsecops"
+url: "/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
+lang: "pt"
 date: "2020-11-30T14:11:13"
 modified: "2020-11-30T14:11:13"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Você já sabe que DevSecOps significa pensar em infraestrutura e segu
 categories: ["devsecops"]
 tags: ["automatizacao", "devops", "devsecops", "infraestrutura-como-codigo", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/11/blog-11.png"
-wpId: 5374
-originalUrl: "https://vertigo.com.br/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
-contentSource: "rest"
 seo:
   title: "3 maneiras de superar gargalos do Cloud com DevSecOps - Vertigo"
   description: "Quando você automatiza, entrega e integra o DevSecOps ao fluxo de trabalho do desenvolvedor, você torna a segurança da nuvem acessível."

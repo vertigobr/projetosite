@@ -1,6 +1,7 @@
 ---
 title: "Estratégias de sucesso para superar desafios em e-commerce"
-slug: "estrategias-de-sucesso-para-superar-desafios-em-e-commerce"
+url: "/estrategias-de-sucesso-para-superar-desafios-em-e-commerce/"
+lang: "pt"
 date: "2021-03-16T09:32:41"
 modified: "2021-03-16T09:32:41"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Em um mundo cada vez mais digital e acelerado é de se esperar que emp
 categories: ["plataformas-digitais"]
 tags: ["api", "devops", "e-commerce", "liferay", "mobile", "plataformas-digitais", "seo"]
 featuredImage: "/wp-content/uploads/2021/03/estrategia-ecommerce_v2.png"
-wpId: 5495
-originalUrl: "https://vertigo.com.br/estrategias-de-sucesso-para-superar-desafios-em-e-commerce/"
-contentSource: "rest"
 seo:
   title: "Estratégias de sucesso para superar desafios em e-commerce - Vertigo"
   description: "A escalabilidade é um grande problema no e-commerce por ser muito ignorada pelos proprietários do site no momento da escolha por uma plataforma específica."

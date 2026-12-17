@@ -1,6 +1,7 @@
 ---
 title: "AI in regulated environments: how APIs ensure innovation without compromising compliance."
-slug: "ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade"
+url: "/en/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/"
+lang: "en"
 date: "2025-10-10T13:11:14"
 modified: "2025-10-10T13:11:14"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "ia"]
 tags: ["api", "ia", "inteligencia-artificial"]
 featuredImage: "/wp-content/uploads/2025/10/IA-em-ambientes-regulados.jpg"
 featuredImageAlt: "IA em ambientes regulamentados"
-wpId: 166208
-originalUrl: "https://vertigo.com.br/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "AI in regulated environments: how APIs ensure innovation without compromising compliance - Vertigo"
   description: "AI in regulated environments requires a balance of innovation. See how APIs ensure security, traceability, and operational efficiency."

@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: Como podem melhorar o desempenho do time de TI?"
-slug: "chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti"
+url: "/chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti/"
+lang: "pt"
 date: "2023-10-26T16:41:36"
 modified: "2023-10-26T16:41:36"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Os chatbots ganharam grande destaque com a popularização da intelig�
 categories: ["chatbot", "take-blip"]
 tags: ["chatbot"]
 featuredImage: "/wp-content/uploads/2023/10/blog_imagem_chatbots.jpg"
-wpId: 163090
-originalUrl: "https://vertigo.com.br/chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti/"
-contentSource: "rest"
 seo:
   title: "Chatbots: Como podem melhorar o desempenho do time de TI? - Vertigo"
   description: "Confira como os chatbots podem otimizar os resultados dos times de TI através de integrações de APIs bem executadas. Leia mais!"

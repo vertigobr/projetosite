@@ -1,6 +1,7 @@
 ---
 title: "Cloud migration: how to make your company a benchmark in innovation and efficiency."
-slug: "migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia"
+url: "/en/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
+lang: "en"
 date: "2023-08-11T12:57:58"
 modified: "2026-02-02T20:40:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In the Portuguese technology market, cloud migration has become a cruc
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
 featuredImage: "/wp-content/uploads/2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
-wpId: 162419
-originalUrl: "https://vertigo.com.br/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud migration: how to make your company a benchmark in innovation and efficiency - Vertigo"
   description: "Cloud migration: see how to make your company a benchmark in innovation and efficiency. Read more on our blog."

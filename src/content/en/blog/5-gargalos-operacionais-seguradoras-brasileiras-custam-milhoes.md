@@ -1,6 +1,7 @@
 ---
 title: "5 operational bottlenecks in Brazilian insurance companies that cost millions."
-slug: "5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes"
+url: "/en/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
+lang: "en"
 date: "2026-02-05T17:18:35"
 modified: "2026-02-05T17:26:09"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["setor-de-seguros"]
 tags: ["api", "setor-de-seguros", "vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
 featuredImageAlt: "5 gargalos de seguradoras brasileiras"
-wpId: 169249
-originalUrl: "https://vertigo.com.br/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 operational bottlenecks in Brazilian insurance companies that cost millions."
   description: "Discover the 5 operational bottlenecks that cost Brazilian insurance companies millions and how technology can transform costs into growth."

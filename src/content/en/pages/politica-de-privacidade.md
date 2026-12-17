@@ -1,17 +1,14 @@
 ---
 title: "Privacy Policy"
-slug: "politica-de-privacidade"
+url: "/en/politica-de-privacidade/"
+lang: "en"
 date: "2025-12-16T03:03:15"
 modified: "2026-09-24T20:17:40"
 status: "publish"
 author: "admin"
 excerpt: "We collect data such as name, email, phone number, CPF/CNPJ (Brazilian tax ID), IP address, location, browsing history, and preferences. This information may be provided directly by you or collected automatically on our websites through cookies and analytics tools. We use your data to: To provide our services; I will contact you; Send technical and […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 167294
-originalUrl: "https://vertigo.com.br/politica-de-privacidade/"
-contentSource: "live-html"
-lang: "en"
+heading: "Privacy Policy"
 seo:
   title: "Privacy Policy - Vertigo"
   description: "Privacy Policy What data do we collect? We collect data such as name, email, phone number, CPF/CNPJ (Brazilian tax ID), IP address, location, browsing history, and preferences. This information may be provided directly by you or collected automatically on our websites through cookies and analytics tools. What do we use your data for? We use your data to: Provide our services; Log in […]"
@@ -19,8 +16,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-# Privacy Policy
 
 ## **What data do we collect?**
 

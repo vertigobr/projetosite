@@ -1,6 +1,7 @@
 ---
 title: "Iniciando sua estratégia omnichannel"
-slug: "iniciando-sua-estrategia-omnichannel"
+url: "/iniciando-sua-estrategia-omnichannel/"
+lang: "pt"
 date: "2016-01-28T07:32:41"
 modified: "2016-01-28T07:32:41"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Novas tecnologias mudaram a forma como pessoas acessam informações e
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "integracao", "integracao-de-sistemas", "mulesoft", "omnichannel", "wso2"]
 featuredImage: "/wp-content/uploads/2016/01/Omni_Channel_Blog_Graphic.png"
-wpId: 1585
-originalUrl: "https://vertigo.com.br/iniciando-sua-estrategia-omnichannel/"
-contentSource: "rest"
 seo:
   title: "Iniciando sua estratégia omnichannel"
   description: "Estratégia omnichannel: clientes buscam produtos em e-commerces e fazem compras em lojas físicas. Isso é omnichannel."

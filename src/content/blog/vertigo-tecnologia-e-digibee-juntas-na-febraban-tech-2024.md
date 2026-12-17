@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia e Digibee Juntas na Febraban Tech 2024"
-slug: "vertigo-tecnologia-e-digibee-juntas-na-febraban-tech-2024"
+url: "/vertigo-tecnologia-e-digibee-juntas-na-febraban-tech-2024/"
+lang: "pt"
 date: "2024-06-13T09:44:29"
 modified: "2024-06-13T09:44:29"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["a-vertigo"]
 tags: ["digibee", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2024/06/FebrabanTech2024.png"
 featuredImageAlt: "Vertigo Tecnologia e Digibee no Febraban Tech 2024"
-wpId: 163488
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-e-digibee-juntas-na-febraban-tech-2024/"
-contentSource: "rest"
 seo:
   title: "Vertigo Tecnologia e Digibee Juntas na Febraban Tech 2024 - Vertigo"
   description: "Febraban Tech 2024: Vertigo Tecnologia e Digibee marcam presença no maior evento de tecnologia e inovação do mercado! Confira!"

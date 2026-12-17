@@ -1,6 +1,7 @@
 ---
 title: "Kong Gateway: 6 tips to improve your API performance."
-slug: "kong-gateway-6-dicas-para-melhorar-performance-da-api"
+url: "/en/kong-gateway-6-dicas-para-melhorar-performance-da-api/"
+lang: "en"
 date: "2024-04-19T11:09:15"
 modified: "2026-02-02T20:40:13"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In the competitive world of software development, the efficiency and p
 categories: ["apis", "kong"]
 tags: ["api", "kong"]
 featuredImage: "/wp-content/uploads/2026/02/kong-gateway-6-dicas-para-melhorar-performance-da-api.jpg"
-wpId: 163433
-originalUrl: "https://vertigo.com.br/kong-gateway-6-dicas-para-melhorar-performance-da-api/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kong Gateway: 6 tips to improve your API performance - Vertigo"
   description: "In the competitive world of software development, the efficiency and performance of APIs are fundamental to the success of any application. With the increasing complexity of technological infrastructures, companies seek solutions that simplify and optimize their operations. Therefore, Kong Gateway, a robust and versatile API management solution, emerges as a […]"

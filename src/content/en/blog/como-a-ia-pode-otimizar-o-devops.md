@@ -1,6 +1,7 @@
 ---
 title: "How AI can optimize DevOps in enterprises."
-slug: "como-a-ia-pode-otimizar-o-devops"
+url: "/en/como-a-ia-pode-otimizar-o-devops/"
+lang: "en"
 date: "2024-02-28T10:55:35"
 modified: "2024-02-28T10:55:35"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["devops", "ia"]
 tags: ["devops", "ia", "inteligencia-artificial"]
 featuredImage: "/wp-content/uploads/2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
 featuredImageAlt: "como a ia pode otimizar devops nas empresas"
-wpId: 163314
-originalUrl: "https://vertigo.com.br/como-a-ia-pode-otimizar-o-devops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How AI can optimize DevOps in enterprises - Vertigo"
   description: "See how AI can optimize DevOps through intelligent use within repetitive actions, increasing productivity and security."

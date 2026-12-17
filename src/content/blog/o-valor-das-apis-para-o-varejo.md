@@ -1,6 +1,7 @@
 ---
 title: "O valor das APIs para o Varejo Online"
-slug: "o-valor-das-apis-para-o-varejo"
+url: "/o-valor-das-apis-para-o-varejo/"
+lang: "pt"
 date: "2017-01-26T07:15:31"
 modified: "2026-02-02T20:42:25"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Vivemos em uma realidade digital em que as APIs vêm ganhando destaque
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-b2w", "api-banco-original", "api-cnova", "apm", "b2w", "banco-original", "bw2-markertplace", "cnova", "cnova-markertplace", "dynatrace", "integracao-de-sistemas", "smart-bot"]
 featuredImage: "/wp-content/uploads/2026/02/o-valor-das-apis-para-o-varejo.png"
-wpId: 908
-originalUrl: "https://vertigo.com.br/o-valor-das-apis-para-o-varejo/"
-contentSource: "rest"
 seo:
   title: "O valor das APIs para o Varejo - Veja exemplos dessa estratégia!"
   description: "Muitas empresas estão adotando a estratégia de primeiro criar a API e depois se preocupar com o dispositivo. Isso está facilita a criação dos Marketplaces! Conheça aqui vários exemplos de aplicação dessa tecnologia!"

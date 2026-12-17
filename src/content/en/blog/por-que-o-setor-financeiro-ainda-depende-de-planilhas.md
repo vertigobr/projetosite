@@ -1,6 +1,7 @@
 ---
 title: "Why the financial sector still relies on spreadsheets and what it costs your business."
-slug: "por-que-o-setor-financeiro-ainda-depende-de-planilhas"
+url: "/en/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
+lang: "en"
 date: "2026-04-10T10:00:00"
 modified: "2026-04-09T17:10:08"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["apis", "ia"]
 tags: ["ia", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
 featuredImageAlt: "Setor Financeiro"
-wpId: 169656
-originalUrl: "https://vertigo.com.br/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Why the financial sector still relies on spreadsheets and what it costs your business - Vertigo"
   description: "Discover why relying on spreadsheets is costly for the finance industry and how modernization with APIs and automation is transforming the reality."

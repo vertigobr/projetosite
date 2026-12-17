@@ -1,6 +1,7 @@
 ---
 title: "Connectivity Benchmarks Report 2019"
-slug: "relatorio-de-benchmarks-mulesoft"
+url: "/en/relatorio-de-benchmarks-mulesoft/"
+lang: "en"
 date: "2019-06-07T14:37:44"
 modified: "2019-06-07T14:37:44"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The connectivity benchmarks report – released by MuleSoft – includ
 categories: ["novidades-na-ti"]
 tags: ["api-lifecycle", "api-led-connectivity", "apis", "gartner", "mulesoft", "relatorio-benchmark"]
 featuredImage: "/wp-content/uploads/2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
-wpId: 4394
-originalUrl: "https://vertigo.com.br/relatorio-de-benchmarks-mulesoft/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Check out the MuleSoft 2019 Connectivity Benchmarks Report."
   description: "Discover the connectivity benchmark report by MuleSoft. The global research was based on leading technology countries."

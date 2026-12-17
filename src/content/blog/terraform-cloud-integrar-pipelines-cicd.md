@@ -1,6 +1,7 @@
 ---
 title: "Terraform Cloud: como integrar com pipelines de CI/CD"
-slug: "terraform-cloud-integrar-pipelines-cicd"
+url: "/terraform-cloud-integrar-pipelines-cicd/"
+lang: "pt"
 date: "2023-07-11T09:26:12"
 modified: "2023-07-11T09:26:12"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["cloud-native", "hashicorp", "terraform"]
 tags: ["cloud-computing", "cloud-native", "hashicorp", "terraform"]
 featuredImage: "/wp-content/uploads/2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
 featuredImageAlt: "Terraform Cloud pipelines"
-wpId: 162352
-originalUrl: "https://vertigo.com.br/terraform-cloud-integrar-pipelines-cicd/"
-contentSource: "rest"
 seo:
   title: "Terraform Cloud: como integrar com pipelines de CI/CD - Vertigo"
   description: "Veja como integrar pipelines de CI/CD com Terraform Cloud. Ganhe escalabilidade e otimize a entrega dos times. Leia mais."

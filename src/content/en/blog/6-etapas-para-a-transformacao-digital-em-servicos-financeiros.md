@@ -1,6 +1,7 @@
 ---
 title: "6 steps to Digital Transformation in financial services"
-slug: "6-etapas-para-a-transformacao-digital-em-servicos-financeiros"
+url: "/en/6-etapas-para-a-transformacao-digital-em-servicos-financeiros/"
+lang: "en"
 date: "2020-09-25T17:20:06"
 modified: "2020-09-25T17:20:06"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "For organizations in the financial sector, especially those that still
 categories: ["transformacao-digital"]
 tags: ["api", "cloud-native", "devops", "devsecops", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/09/blog-7.png"
-wpId: 5175
-originalUrl: "https://vertigo.com.br/6-etapas-para-a-transformacao-digital-em-servicos-financeiros/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "6 Steps to Digital Transformation in Financial Services - Vertigo"
   description: "Digital transformation aims to collect and analyze information that will assist in decision-making and strategy development."

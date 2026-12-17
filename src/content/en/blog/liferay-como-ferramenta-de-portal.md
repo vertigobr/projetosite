@@ -1,6 +1,7 @@
 ---
 title: "Liferay as a Portal Platform"
-slug: "liferay-como-ferramenta-de-portal"
+url: "/en/liferay-como-ferramenta-de-portal/"
+lang: "en"
 date: "2015-11-12T07:03:34"
 modified: "2015-11-12T07:03:34"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Being connected means being available for new business opportunities, 
 categories: ["plataformas-digitais"]
 tags: ["ibm", "integracao", "intranet", "liferay", "mobile", "plataforma-digital", "portal"]
 featuredImage: "/wp-content/uploads/2015/11/Liferay-Portal-01a.jpg"
-wpId: 1574
-originalUrl: "https://vertigo.com.br/liferay-como-ferramenta-de-portal/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Liferay as a Portal Platform"
   description: "Liferay is a Java-based portal platform. There are many features and applications you can develop using this platform. Click here to learn more!"

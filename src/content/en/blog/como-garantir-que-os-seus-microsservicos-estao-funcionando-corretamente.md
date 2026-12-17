@@ -1,6 +1,7 @@
 ---
 title: "How can you ensure your microservices are functioning correctly?"
-slug: "como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente"
+url: "/en/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
+lang: "en"
 date: "2020-10-13T12:10:52"
 modified: "2020-10-13T12:10:52"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "It seems like everyone is talking about and adopting microservices arc
 categories: ["microsservicos"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "conteineres-docker", "microsservicos", "observabilidade"]
 featuredImage: "/wp-content/uploads/2020/10/blog-8.png"
-wpId: 5190
-originalUrl: "https://vertigo.com.br/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to ensure your microservices are functioning correctly? - Vertigo"
   description: "But how do you know if your microservices architecture is running successfully? We've outlined 5 steps to determine if your microservices are working."

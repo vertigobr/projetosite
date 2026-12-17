@@ -1,6 +1,7 @@
 ---
 title: "4 Tips to Increase Engagement on Your API"
-slug: "4-dicas-para-aumentar-o-engajamento-na-sua-api-2"
+url: "/en/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/"
+lang: "en"
 date: "2018-06-04T15:06:09"
 modified: "2018-06-04T15:06:09"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "Technological development is enabling the integration of a multitude of systems that previously seemed unlikely to connect. One of the catalysts for this movement is APIs and the strategies implemented with them. With this advancement, innovations cease to be merely interesting and become necessary, as modernity drives new business models. Developers and users seek simple […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "documentacao-de-api", "soa"]
-wpId: 2418
-originalUrl: "https://vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "4 Tips to Boost Engagement on Your API and Accelerate Your Business"
   description: "Currently, a multitude of systems that previously seemed unlikely to connect are communicating seamlessly. One of the catalysts for this movement is APIs and the strategies implemented with them. In our content, you'll find tips on how to supercharge your APIs."

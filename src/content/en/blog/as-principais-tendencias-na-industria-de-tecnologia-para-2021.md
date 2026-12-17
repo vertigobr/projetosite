@@ -1,6 +1,7 @@
 ---
 title: "The main trends in the technology industry for 2021."
-slug: "as-principais-tendencias-na-industria-de-tecnologia-para-2021"
+url: "/en/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
+lang: "en"
 date: "2021-02-23T17:16:23"
 modified: "2021-02-23T17:16:23"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In 2020, accelerating Digital Transformation emerged as a priority for
 categories: ["a-vertigo"]
 tags: ["arquitetura-de-microsservicos", "automacao", "digital-ready", "gitops", "kong", "microsservicos", "seguranca-de-api"]
 featuredImage: "/wp-content/uploads/2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
-wpId: 5481
-originalUrl: "https://vertigo.com.br/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Key trends in the technology industry for 2021 - Vertigo"
   description: "As companies begin to emerge from the shadows of this forced transition, what will the reality of technology be like in 2021? Check out the predictions for this year."

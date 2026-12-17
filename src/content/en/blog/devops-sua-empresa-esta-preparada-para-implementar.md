@@ -1,6 +1,7 @@
 ---
 title: "DevOps: Is your company ready to implement it?"
-slug: "devops-sua-empresa-esta-preparada-para-implementar"
+url: "/en/devops-sua-empresa-esta-preparada-para-implementar/"
+lang: "en"
 date: "2021-11-04T14:11:38"
 modified: "2021-11-04T14:11:38"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["a-vertigo", "devops"]
 tags: ["devops"]
 featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque-04-11-21.png"
 featuredImageAlt: "DevOps: sua empresa está preparada?"
-wpId: 157572
-originalUrl: "https://vertigo.com.br/devops-sua-empresa-esta-preparada-para-implementar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "DevOps: Is your company ready to implement it?"
   description: "DevOps: Is your company ready to implement it? Discover the advantages of applying this methodology. Read more on our blog."

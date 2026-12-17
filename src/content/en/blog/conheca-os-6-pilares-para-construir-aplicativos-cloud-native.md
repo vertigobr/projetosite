@@ -1,6 +1,7 @@
 ---
 title: "Discover the 6 pillars for building cloud-native applications."
-slug: "conheca-os-6-pilares-para-construir-aplicativos-cloud-native"
+url: "/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
+lang: "en"
 date: "2020-09-10T14:55:17"
 modified: "2020-09-10T14:55:17"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Cloud Native Transformation is a set of digital approaches aimed at he
 categories: ["transformacao-cloud-native"]
 tags: ["aplicativos", "cloud", "cloud-native", "nuvem", "transformacao-cloud-native"]
 featuredImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
-wpId: 5137
-originalUrl: "https://vertigo.com.br/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover the 6 pillars for building cloud-native applications - Vertigo"
   description: "Cloud Native transformation requires investment in a new way of thinking about technology with new development paradigms."

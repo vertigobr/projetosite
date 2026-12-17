@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: Boost your business with humanized customer service."
-slug: "chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado"
+url: "/en/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
+lang: "en"
 date: "2022-02-03T14:57:29"
 modified: "2026-02-02T20:36:41"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Have you ever wondered about the importance of chatbots in generating 
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["chatbot", "take-blip"]
 featuredImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
-wpId: 157948
-originalUrl: "https://vertigo.com.br/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Chatbots: Boost your business with humanized customer service - Vertigo"
   description: "Does your company use chatbots to provide humanized customer service? Learn about the advantages of applying this methodology to your business."

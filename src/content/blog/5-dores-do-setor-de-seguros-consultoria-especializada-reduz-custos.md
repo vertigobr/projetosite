@@ -1,6 +1,7 @@
 ---
 title: "5 dores do setor de seguros: como uma consultoria especializada gera eficiência e reduz custos"
-slug: "5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos"
+url: "/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
+lang: "pt"
 date: "2026-02-02T15:33:00"
 modified: "2026-02-02T15:33:01"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["apis", "ia", "inteligencia-artificial"]
 tags: ["setor-de-seguros"]
 featuredImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
 featuredImageAlt: "5 dores setor de seguros. Consultoria especializada"
-wpId: 168967
-originalUrl: "https://vertigo.com.br/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
-contentSource: "rest"
 seo:
   title: "5 dores do setor de seguros: como uma consultoria especializada gera eficiência e reduz custos - Vertigo"
   description: "Descubra as 5 principais dores do setor de seguros e como consultoria especializada gera eficiência operacional e reduz custos."

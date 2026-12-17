@@ -1,6 +1,7 @@
 ---
 title: "Sistemas Legados e Nuvem: Estratégias para Otimização de Recursos"
-slug: "sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos"
+url: "/sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos/"
+lang: "pt"
 date: "2023-08-11T13:10:14"
 modified: "2023-08-11T13:10:14"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "Muitas empresas encontram-se aprisionadas em sistemas legados, seja pela falta de alternativas que atendam às suas necessidades ou pelo receio de migrar para novas soluções, enfrentando possíveis instabilidades. No entanto, até sistemas mais antigos podem ser revitalizados e atualizados para enfrentar os desafios atuais. Apesar de não terem nascido na nuvem, as empresas devem aproveitar […]"
 categories: ["nao-categorizado"]
 featuredImage: "/wp-content/uploads/2023/08/BLOG_MIGRACAO_NUVEM_2.png"
-wpId: 162427
-originalUrl: "https://vertigo.com.br/sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos/"
-contentSource: "rest"
 seo:
   title: "Sistemas Legados e Nuvem: Estratégias para Otimização de Recursos - Vertigo"
   description: "Sistemas legados e nuvem. Veja estratégias para otimização de recursos na sua empresa. Leia mais em nosso blog."

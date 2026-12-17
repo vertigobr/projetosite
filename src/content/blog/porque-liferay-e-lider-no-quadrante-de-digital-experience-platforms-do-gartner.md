@@ -1,6 +1,7 @@
 ---
 title: "A Liferay é eleita líder do Quadrante Mágico da Gartner pela 10ª vez consecutiva"
-slug: "porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner"
+url: "/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
+lang: "pt"
 date: "2020-03-06T11:58:33"
 modified: "2020-03-06T11:58:33"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A plataforma Liferay foi considerada pela décima vez consecutiva líd
 categories: ["plataformas-digitais"]
 tags: ["digital-experience-platforms", "liferay-dxp", "plataformas-digitais"]
 featuredImage: "/wp-content/uploads/2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
-wpId: 2426
-originalUrl: "https://vertigo.com.br/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
-contentSource: "rest"
 seo:
   title: "A Liferay é Líder no quadrante de DXP do Gartner - Saiba os motivos aqui!"
   description: "A plataforma da Liferay é utilizada por empresas ao redor do mundo. A NASA, a seguradora Allianz e a telecom Orange são exemplos. No Brasil, temos empresas como a Avianca e o Banco Santander. A plataforma ocupa uma posição notável no Gartner. Nosso texto descreve as razões para isso. Confira aqui!"

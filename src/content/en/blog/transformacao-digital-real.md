@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation for Show or Real Innovation?"
-slug: "transformacao-digital-real"
+url: "/en/transformacao-digital-real/"
+lang: "en"
 date: "2019-05-07T17:52:18"
 modified: "2019-05-07T17:52:18"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "As we know, technology has driven profound changes in society and busi
 categories: ["devops", "gestao-de-performance-digital", "plataformas-de-integracao", "plataformas-digitais"]
 tags: ["4ps", "api", "apm", "cultura-de-inovacao", "devops", "dxp", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2019/05/transformacao-digital.jpg"
-wpId: 4348
-originalUrl: "https://vertigo.com.br/transformacao-digital-real/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How can you implement true digital transformation in your company?"
   description: "Implementing your company's Digital Transformation is essential to remain competitive. Read this article and discover how to make this transition."

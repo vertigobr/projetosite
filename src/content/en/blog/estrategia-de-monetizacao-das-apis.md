@@ -1,6 +1,7 @@
 ---
 title: "API monetization strategy"
-slug: "estrategia-de-monetizacao-das-apis"
+url: "/en/estrategia-de-monetizacao-das-apis/"
+lang: "en"
 date: "2015-10-27T07:45:56"
 modified: "2015-10-27T07:45:56"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Behind some of the programs and systems we use, there's a set of routi
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "api-netflix", "bmw-api", "mulesoft", "philips-api", "uol-api", "wso2"]
 featuredImage: "/wp-content/uploads/2015/10/Magento-API-Integration-Computergeekblog-21.jpg"
-wpId: 1571
-originalUrl: "https://vertigo.com.br/estrategia-de-monetizacao-das-apis/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "API monetization strategy"
   description: "Many companies want to monetize their APIs, but how do you choose between direct revenue, packages/plans, or affiliate programs? Click the link to learn more!"

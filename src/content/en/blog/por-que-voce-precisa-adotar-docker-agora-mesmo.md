@@ -1,6 +1,7 @@
 ---
 title: "You need to adopt Docker right now, even if your IT department is a complete old lady from Taubaté."
-slug: "por-que-voce-precisa-adotar-docker-agora-mesmo"
+url: "/en/por-que-voce-precisa-adotar-docker-agora-mesmo/"
+lang: "en"
 date: "2015-12-15T07:17:34"
 modified: "2026-02-02T20:42:36"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The Old Lady of Taubaté is a classic character created by Veríssimo 
 categories: ["mundo-das-apis"]
 tags: ["container", "docker", "docker-container"]
 featuredImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
-wpId: 1580
-originalUrl: "https://vertigo.com.br/por-que-voce-precisa-adotar-docker-agora-mesmo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "You need to adopt Docker right now! Find out why here."
   description: "Docker is an amazing technology! In our article, you'll see the advantages of this tool that amplifies the software delivery capabilities of many companies around the world. Check it out here!"

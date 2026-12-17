@@ -1,6 +1,7 @@
 ---
 title: "Check out the top 5 programming languages ​​for DevOps."
-slug: "5-linguagens-de-programacao-para-devops"
+url: "/en/5-linguagens-de-programacao-para-devops/"
+lang: "en"
 date: "2022-12-26T12:15:30"
 modified: "2022-12-26T12:15:30"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["devops"]
 tags: ["devops"]
 featuredImage: "/wp-content/uploads/2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "top 5 linguagens de programação DevOps."
-wpId: 161626
-originalUrl: "https://vertigo.com.br/5-linguagens-de-programacao-para-devops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Check out the top 5 programming languages ​​for DevOps - Vertigo"
   description: "Discover the top 5 programming languages ​​for DevOps and learn about the advantages of each. Read more on our blog."

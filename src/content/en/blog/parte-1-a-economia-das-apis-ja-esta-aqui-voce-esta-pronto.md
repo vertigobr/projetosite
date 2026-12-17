@@ -1,6 +1,7 @@
 ---
 title: "The API Economy is already here! Are you ready?"
-slug: "parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto"
+url: "/en/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/"
+lang: "en"
 date: "2015-10-15T07:42:45"
 modified: "2015-10-15T07:42:45"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Let's talk about the magic that happens in the world of APIs, in two p
 categories: ["mundo-das-apis"]
 tags: ["api", "api-mobile", "economia-das-apis", "saas"]
 featuredImage: "/wp-content/uploads/2015/10/api_inter_pro.png"
-wpId: 1572
-originalUrl: "https://vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "[Part 1] The API Economy is already here! Are you ready?"
   description: "Let's talk about the magic that happens in the world of APIs, in two parts. By the end, you'll see that thinking about an API is more common than you might imagine."

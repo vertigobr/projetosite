@@ -1,6 +1,7 @@
 ---
 title: "Dynatrace & Liferay: 10 tips for getting the best results"
-slug: "dynatrace-liferay-gestao-performance-digital"
+url: "/en/dynatrace-liferay-gestao-performance-digital/"
+lang: "en"
 date: "2016-11-09T07:26:58"
 modified: "2026-02-02T20:38:42"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The words \"digital transformation\" can mean many things, right? And 
 categories: ["gestao-de-performance-digital", "plataformas-digitais"]
 tags: ["dasboards", "dynatrace", "liferay", "liferay-7", "liferay-portal", "monitar-aplicacao", "monitoramento-das-aplicacoes", "monitorar-performance", "portal"]
 featuredImage: "/wp-content/uploads/2026/02/dynatrace-liferay-gestao-performance-digital.png"
-wpId: 1157
-originalUrl: "https://vertigo.com.br/dynatrace-liferay-gestao-performance-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Dynatrace & Liferay: 10 tips for getting the best results"
   description: "We're here to share how you can monitor and understand the health of your applications running on Liferay. Check out this post and discover these 10 tips!"

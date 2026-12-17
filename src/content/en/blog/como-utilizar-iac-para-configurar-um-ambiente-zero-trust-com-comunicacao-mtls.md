@@ -1,6 +1,7 @@
 ---
 title: "How to use IAC to configure a Zero Trust environment with MTLS communication."
-slug: "como-utilizar-iac-para-configurar-um-ambiente-zero-trust-com-comunicacao-mtls"
+url: "/en/como-utilizar-iac-para-configurar-um-ambiente-zero-trust-com-comunicacao-mtls/"
+lang: "en"
 date: "2023-04-12T17:18:07"
 modified: "2023-04-12T17:18:07"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Implementing a Zero Trust environment can be the differentiating facto
 categories: ["apis", "devsecops"]
 tags: ["api", "devsecops"]
 featuredImage: "/wp-content/uploads/2023/04/Como-utilizar-IAC-para-configurar-um-ambiente-Zero-Trust-com-comunicacao-MTLS.png"
-wpId: 161740
-originalUrl: "https://vertigo.com.br/como-utilizar-iac-para-configurar-um-ambiente-zero-trust-com-comunicacao-mtls/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to use IAC to configure a Zero Trust environment with MTLS communication - Vertigo"
   description: "Learn how to use IAC to set up a Zero Trust environment with MTLS communication in your company and achieve better results."

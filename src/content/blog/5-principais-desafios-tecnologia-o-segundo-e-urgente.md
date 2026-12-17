@@ -1,6 +1,7 @@
 ---
 title: "5 principais desafios de TI"
-slug: "5-principais-desafios-tecnologia-o-segundo-e-urgente"
+url: "/5-principais-desafios-tecnologia-o-segundo-e-urgente/"
+lang: "pt"
 date: "2018-04-09T12:00:26"
 modified: "2026-02-02T20:35:19"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Pensar o futuro da TI é um desafio constante de gestores em todo o m
 categories: ["blog", "gestao-de-performance-digital", "mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "apm", "integracao-de-sistema", "monitorar-aplicacao", "monitorar-performance"]
 featuredImage: "/wp-content/uploads/2026/02/5-principais-desafios-tecnologia-o-segundo-e-urgente-2.jpg"
-wpId: 900
-originalUrl: "https://vertigo.com.br/5-principais-desafios-tecnologia-o-segundo-e-urgente/"
-contentSource: "rest"
 seo:
   title: "5 principais desafios de TI (O segundo é urgente! )"
   description: "Pensar o futuro da TI é um desafio constante de gestores em todo o mundo, estar conectado às principais tendências com o potencial de mudar a rotina desses profissionais e revolucionar processos internos é obrigatório se a sua empresa deseja se manter competitiva."

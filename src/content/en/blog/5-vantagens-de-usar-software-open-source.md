@@ -1,6 +1,7 @@
 ---
 title: "Discover the 5 advantages of using Open Source software."
-slug: "5-vantagens-de-usar-software-open-source"
+url: "/en/5-vantagens-de-usar-software-open-source/"
+lang: "en"
 date: "2015-08-27T07:30:42"
 modified: "2015-08-27T07:30:42"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Do you know the advantages of using open source software ? As the busi
 categories: ["blog", "plataformas-digitais"]
 tags: ["confiabilidade", "interoperabilidade", "open-source", "personalizacao", "suporte", "tco", "vertigo"]
 featuredImage: "/wp-content/uploads/2015/08/software-opensource.png"
-wpId: 166962
-originalUrl: "https://vertigo.com.br/5-vantagens-de-usar-software-open-source/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 advantages of using open source software | Vertigo Blog"
   description: "Discover 5 advantages of using open source in your professional life. Many companies already use this type of solution; click to find out why!"

@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation – Are you ready?"
-slug: "transformacao-digital-voce-esta-pronto"
+url: "/en/transformacao-digital-voce-esta-pronto/"
+lang: "en"
 date: "2018-04-24T13:21:35"
 modified: "2018-04-24T13:21:35"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Digital transformation is one of the hottest terms in the corporate wo
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["devops", "integracao-de-sistemas", "plataformas-digitais", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2018/04/transformacao-digital-voce-esta-pronto.jpg"
-wpId: 2420
-originalUrl: "https://vertigo.com.br/transformacao-digital-voce-esta-pronto/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Transformation - Are you ready for the present?"
   description: "The concept of Digital Transformation emerges at a time of heightened consumer empowerment. You, me, and possibly even your grandmother, are much more discerning when buying products and services. We research and ask many questions before deciding which product or service to buy."

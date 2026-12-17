@@ -1,6 +1,7 @@
 ---
 title: "AI Agent Governance and Team Reduction: The Risk Hidden by the Headcount Economy"
-slug: "governanca-de-agentes-de-ia-e-reducao-de-equipes"
+url: "/en/governanca-de-agentes-de-ia-e-reducao-de-equipes/"
+lang: "en"
 date: "2026-07-17T13:43:31"
 modified: "2026-07-17T13:43:32"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["agentes-de-ia", "ia", "setor-de-seguros", "setor-financeiro"]
 tags: ["agentes-de-ia", "ia", "setor-de-seguros", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
 featuredImageAlt: "Como fazer a Governança de Agentes de IA"
-wpId: 169903
-originalUrl: "https://vertigo.com.br/governanca-de-agentes-de-ia-e-reducao-de-equipes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "AI Agent Governance: Risk in Team Reduction"
   description: "Nowadays, it has become common to see cases of teams shrinking after AI agents took over some of the operational work previously done manually. Furthermore, these cases often appear as success metrics in board presentations, always with the same framework: fewer people, same deliverables. However, this isolated metric leaves out the […]"

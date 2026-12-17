@@ -1,6 +1,7 @@
 ---
 title: "Leak of confidential information: impacts on increased costs for the company."
-slug: "vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa"
+url: "/en/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa/"
+lang: "en"
 date: "2023-04-20T17:29:27"
 modified: "2026-02-02T20:43:46"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "The leakage of confidential information is one of the main problems fa
 categories: ["blog"]
 tags: ["seguranca-digital"]
 featuredImage: "/wp-content/uploads/2026/02/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa.png"
-wpId: 161944
-originalUrl: "https://vertigo.com.br/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Leaks of confidential information: impacts on increased costs for the company - Vertigo"
   description: "The leakage of confidential information is one of the main problems faced by companies today. With easy access to technology and the growing need for collaboration, information is more exposed than ever. The result is the exposure of confidential data that can harm not only the company's image, […]"

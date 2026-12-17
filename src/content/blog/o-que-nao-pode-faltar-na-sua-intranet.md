@@ -1,6 +1,7 @@
 ---
 title: "O que não pode faltar na sua intranet?"
-slug: "o-que-nao-pode-faltar-na-sua-intranet"
+url: "/o-que-nao-pode-faltar-na-sua-intranet/"
+lang: "pt"
 date: "2015-11-05T07:54:58"
 modified: "2026-02-02T20:42:13"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A Intranet deve apresentar algumas funcionalidades para fornecer o má
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "liferay", "plataforma-digital", "plataforma-digital-mobile-friendly"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
-wpId: 279
-originalUrl: "https://vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/"
-contentSource: "rest"
 seo:
   title: "Veja aqui o que não pode faltar na intranet da sua empresa?"
   description: "Intranet apresenta algumas funcionalidades para fornecer o máximo de aproveitamento possível. Essas aplicações trarão benefícios para a produtividade da empresa, e por isso são importantes. Neste post você vai descobrir o que não pode faltar na sua intranet!"

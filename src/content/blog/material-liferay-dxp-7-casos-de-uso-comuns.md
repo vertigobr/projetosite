@@ -1,6 +1,7 @@
 ---
 title: "Material Liferay DXP – 7 Casos de Uso Comuns"
-slug: "material-liferay-dxp-7-casos-de-uso-comuns"
+url: "/material-liferay-dxp-7-casos-de-uso-comuns/"
+lang: "pt"
 date: "2024-09-23T11:17:15"
 modified: "2024-09-23T11:17:15"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["liferay"]
 tags: ["liferay", "liferay-dxp"]
 featuredImage: "/wp-content/uploads/2024/09/7-Casos-comuns-de-uso-liferay.jpg"
 featuredImageAlt: "Liferay DXP, 7 casos para usar"
-wpId: 164402
-originalUrl: "https://vertigo.com.br/material-liferay-dxp-7-casos-de-uso-comuns/"
-contentSource: "rest"
 seo:
   title: "Material Liferay DXP - 7 Casos de Uso Comuns - Vertigo"
   description: "Veja o material que demonstra os 7 casos de uso mais comuns do Liferay DXP. Garanta um portal institucional moderno e seguro."

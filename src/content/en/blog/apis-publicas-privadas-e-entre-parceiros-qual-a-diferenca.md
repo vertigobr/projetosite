@@ -1,6 +1,7 @@
 ---
 title: "Public, private, and partner APIs: what's the difference?"
-slug: "apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca"
+url: "/en/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca/"
+lang: "en"
 date: "2015-09-19T07:24:51"
 modified: "2015-09-19T07:24:51"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Operating systems, browsers, mobile applications, and websites. All th
 categories: ["mundo-das-apis"]
 tags: ["api-entre-parceiros", "api-interna", "api-management", "api-privada", "api-publica", "mulesoft", "wso2"]
 featuredImage: "/wp-content/uploads/2015/09/apis-publicas-privadas.png"
-wpId: 283
-originalUrl: "https://vertigo.com.br/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Public, private, and partner APIs: what's the difference?"
   description: "Understanding the different benefits and limitations that each API model offers is paramount to success. Learn about these differences, click here!"

@@ -1,6 +1,7 @@
 ---
 title: "Summary of DockerCon 2017 – Perspective of a Brazilian Consulting Partner"
-slug: "resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro"
+url: "/en/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro/"
+lang: "en"
 date: "2017-11-06T17:47:28"
 modified: "2026-02-02T20:42:47"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "We're back to Vertigo Technology After a week in Copenhagen, Denmark, 
 categories: ["devops"]
 tags: ["docker"]
 featuredImage: "/wp-content/uploads/2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
-wpId: 1674
-originalUrl: "https://vertigo.com.br/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Summary of DockerCon 2017 - Perspective of a Brazilian Consulting Partner - Vertigo"
   description: "We're back at Vertigo Tecnologia after a week in Copenhagen, Denmark, where the European edition of DockerCon took place. Two backpacks full of goodies and stickers delighted our teams. Personally, I was a little worried that DockerCon EU wouldn't bring many new things, but since Vertigo didn't attend the American DockerCon (in Austin), we went […]"

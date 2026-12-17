@@ -1,6 +1,7 @@
 ---
 title: "O Governo, os cidadãos e os dados"
-slug: "o-governo-os-cidadaos-e-os-dados"
+url: "/o-governo-os-cidadaos-e-os-dados/"
+lang: "pt"
 date: "2016-02-24T07:41:09"
 modified: "2016-02-24T07:41:09"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A forma como a Administração Pública lida com os dados que tem, e c
 categories: ["mundo-das-apis", "plataformas-digitais"]
 tags: ["carioca-digital", "cidades-inteligentes", "rio-de-janeiro", "smart-city"]
 featuredImage: "/wp-content/uploads/2016/02/smart-city-2.png"
-wpId: 1587
-originalUrl: "https://vertigo.com.br/o-governo-os-cidadaos-e-os-dados/"
-contentSource: "rest"
 seo:
   title: "O Governo, os dados e as Cidades Inteligentes."
   description: "Muitas cidades estão descobrindo como usar os dados - através de APIs - a seu favor, estimulando a inovação à prestação de serviços públicos"

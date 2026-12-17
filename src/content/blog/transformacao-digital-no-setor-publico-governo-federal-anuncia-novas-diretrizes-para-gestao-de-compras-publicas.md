@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor público: Governo Federal anuncia novas diretrizes para gestão de compras públicas"
-slug: "transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas"
+url: "/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas/"
+lang: "pt"
 date: "2021-08-04T11:12:33"
 modified: "2026-02-02T20:43:30"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A aceleração no processo de Transformação Digital do setor públic
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
-wpId: 156990
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital no setor público: Governo Federal anuncia novas diretrizes para gestão de compras públicas - Vertigo"
   description: "Novas diretrizes para gestão de compras públicas pode aumentar a Transformação Digital no setor público. Confira!"

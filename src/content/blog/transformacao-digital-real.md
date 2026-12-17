@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital de Palco ou Inovação Real?"
-slug: "transformacao-digital-real"
+url: "/transformacao-digital-real/"
+lang: "pt"
 date: "2019-05-07T17:52:18"
 modified: "2019-05-07T17:52:18"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Como se sabe, a tecnologia tem impulsionado mudanças profundas na soc
 categories: ["devops", "gestao-de-performance-digital", "plataformas-de-integracao", "plataformas-digitais"]
 tags: ["4ps", "api", "apm", "cultura-de-inovacao", "devops", "dxp", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2019/05/transformacao-digital.jpg"
-wpId: 4348
-originalUrl: "https://vertigo.com.br/transformacao-digital-real/"
-contentSource: "rest"
 seo:
   title: "Como implementar na sua empresa a verdadeira transformação digital?"
   description: "Implementar a Transformação Digital da sua empresa é fundamental para se manter competitivo. Leia este artigo e descubra como fazer essa transição."

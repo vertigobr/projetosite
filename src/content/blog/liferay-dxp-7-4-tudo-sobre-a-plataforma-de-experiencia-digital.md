@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP 7.4: tudo sobre a plataforma de experiência digital"
-slug: "liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital"
+url: "/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
+lang: "pt"
 date: "2023-08-08T11:21:01"
 modified: "2023-08-08T11:21:01"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["liferay"]
 tags: ["liferay"]
 featuredImage: "/wp-content/uploads/2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
 featuredImageAlt: "Liferay DXP"
-wpId: 162410
-originalUrl: "https://vertigo.com.br/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
-contentSource: "rest"
 seo:
   title: "Liferay DXP 7.4: tudo sobre a plataforma de experiência digital - Vertigo"
   description: "Veja as novidades sobre Liferay DXP 7.4 e saiba como gerar a melhor experiência para os seus clientes. Leia mais."

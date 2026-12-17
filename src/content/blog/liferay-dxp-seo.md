@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP: Tenha um portal moderno, seguro e ideal para sua estratégia SEO"
-slug: "liferay-dxp-seo"
+url: "/liferay-dxp-seo/"
+lang: "pt"
 date: "2023-04-24T16:55:28"
 modified: "2023-04-24T16:55:28"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A plataforma Liferay DXP possui uma ferramenta robusta que possibilita
 categories: ["liferay"]
 tags: ["liferay"]
 featuredImage: "/wp-content/uploads/2023/04/Liferay-DXP_SEO_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 161975
-originalUrl: "https://vertigo.com.br/liferay-dxp-seo/"
-contentSource: "rest"
 seo:
   title: "Liferay DXP: Tenha um portal moderno, seguro e ideal para sua estratégia SEO - Vertigo"
   description: "Veja como Liferay DXP pode otimizar sua estratégia de SEO, proporcionando uma experiência de navegação completa e reduzindo custos."

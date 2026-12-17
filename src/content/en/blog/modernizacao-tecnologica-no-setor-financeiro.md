@@ -1,6 +1,7 @@
 ---
 title: "Technological modernization in the financial sector: how to overcome internal resistance."
-slug: "modernizacao-tecnologica-no-setor-financeiro"
+url: "/en/modernizacao-tecnologica-no-setor-financeiro/"
+lang: "en"
 date: "2026-04-17T10:00:00"
 modified: "2026-04-09T20:06:26"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["ia", "setor-financeiro"]
 tags: ["ia", "setor-financeiro"]
 featuredImage: "/wp-content/uploads/2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
 featuredImageAlt: "Modernização setor financeiro"
-wpId: 169662
-originalUrl: "https://vertigo.com.br/modernizacao-tecnologica-no-setor-financeiro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Technological modernization in the financial sector: how to overcome internal resistance - Vertigo"
   description: "Technological modernization in the financial sector is hampered by internal resistance. Learn how to overcome it with strategy and a specialized partner."

@@ -11,7 +11,7 @@ export const getStaticPaths = () => casePaths("pt");
 const { entry } = Astro.props;
 const lang = langOf(Astro.url);
 const { Content } = await render(entry);
-const tr = lang === "en" ? (en as Record<string, { title: string; description: string }>)[String(entry.data.wpId)] : undefined;
+const tr = lang === "en" ? (en as Record<string, { title: string; description: string }>)[entry.id] : undefined;
 const title = tr?.title ?? entry.data.title;
 const url = entry.data.externalUrl;
 ---

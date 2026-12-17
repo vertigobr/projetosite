@@ -1,6 +1,7 @@
 ---
 title: "Liferay or WordPress? See how to choose."
-slug: "liferay-ou-wordpress"
+url: "/en/liferay-ou-wordpress/"
+lang: "en"
 date: "2015-08-25T07:30:42"
 modified: "2015-08-25T07:30:42"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "A very common characteristic of comparisons is to analyze the pros and
 categories: ["plataformas-digitais"]
 tags: ["comparativo", "drupal", "intranet", "joomla", "liferay", "portal", "wordpress"]
 featuredImage: "/wp-content/uploads/2015/08/Liferay-ou-Wordpress-Veja-como-escolher-2-1.jpg"
-wpId: 154164
-originalUrl: "https://vertigo.com.br/liferay-ou-wordpress/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Liferay or WordPress? Learn how to choose."
   description: "Each one has a specific purpose, and in this post we'll help you understand the characteristics of each one. Click to learn more!"

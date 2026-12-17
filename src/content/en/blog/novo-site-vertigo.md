@@ -1,6 +1,7 @@
 ---
 title: "Vertigo with a New Look"
-slug: "novo-site-vertigo"
+url: "/en/novo-site-vertigo/"
+lang: "en"
 date: "2021-06-11T11:09:21"
 modified: "2026-02-02T20:41:35"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "It is with great excitement that I announce to you all our new website. Even more modern, intuitive, and designed to bring you the best that the IT world has to offer. This change paves the way for a new strategic approach for the company, appealing to the global market, in which we are investing […]"
 categories: ["a-vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/novo-site-vertigo.png"
-wpId: 155850
-originalUrl: "https://vertigo.com.br/novo-site-vertigo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo with a New Look - Vertigo"
   description: "I am very excited to announce our new website to you all. Modern and intuitive. Access it now and check it out!"

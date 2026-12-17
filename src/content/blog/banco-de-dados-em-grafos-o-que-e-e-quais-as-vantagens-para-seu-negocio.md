@@ -1,6 +1,7 @@
 ---
 title: "Banco de dados em grafos, o que é e quais as vantagens para seu negócio?"
-slug: "banco-de-dados-em-grafos-o-que-e-e-quais-as-vantagens-para-seu-negocio"
+url: "/banco-de-dados-em-grafos-o-que-e-e-quais-as-vantagens-para-seu-negocio/"
+lang: "pt"
 date: "2023-11-28T10:11:04"
 modified: "2023-11-28T10:11:04"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Um banco de dados em grafos representa uma abordagem sistêmica para d
 categories: ["nao-categorizado"]
 tags: ["banco-de-dados-em-grafos", "bando-de-dados", "neo4j"]
 featuredImage: "/wp-content/uploads/2023/11/BLOG_IMAGEM_DESTAQUE.png"
-wpId: 163235
-originalUrl: "https://vertigo.com.br/banco-de-dados-em-grafos-o-que-e-e-quais-as-vantagens-para-seu-negocio/"
-contentSource: "rest"
 seo:
   title: "Banco de dados em grafos, o que é e quais as vantagens para seu negócio? - Vertigo"
   description: "Você sabe o que é um banco de dados em grafos e qual a vantagem sobre o banco de dados relacional? Leia mais em nosso blog."

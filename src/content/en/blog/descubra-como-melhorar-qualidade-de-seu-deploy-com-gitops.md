@@ -1,6 +1,7 @@
 ---
 title: "Discover how to improve the quality of your deployment with GitOps."
-slug: "descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops"
+url: "/en/descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops/"
+lang: "en"
 date: "2021-04-26T11:54:36"
 modified: "2021-04-26T11:54:36"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "A good deployment is mandatory for the success of a development team. 
 categories: ["transformacao-cloud-native"]
 tags: ["adotar-devops", "cloud-native", "deploy", "gitops", "kubernetes"]
 featuredImage: "/wp-content/uploads/2021/04/deploy-com-gitops-1200x675-1.jpg"
-wpId: 5517
-originalUrl: "https://vertigo.com.br/descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover how to improve the quality of your deployment with GitOps - Vertigo."
   description: "For your IT to succeed, development teams need to perform a good deployment. Knowing this importance, learn how to improve its quality."

@@ -1,6 +1,7 @@
 ---
 title: "DevOps Tools: 5 tips for you to use in 2022"
-slug: "ferramentas-devops-5-dicas-para-voce-utilizar-em-2022"
+url: "/en/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/"
+lang: "en"
 date: "2022-03-10T13:32:39"
 modified: "2026-02-02T20:39:22"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Do you use DevOps tools? Adopting DevOps practices in IT project devel
 categories: ["devops"]
 tags: ["devops"]
 featuredImage: "/wp-content/uploads/2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
-wpId: 158925
-originalUrl: "https://vertigo.com.br/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "DevOps Tools: 5 tips for you to use in 2022 - Vertigo"
   description: "DevOps Tools: Check out 5 tips for using them in your company. Read more content about technology on our blog."

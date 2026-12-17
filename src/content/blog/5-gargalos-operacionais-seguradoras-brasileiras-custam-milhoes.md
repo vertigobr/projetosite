@@ -1,6 +1,7 @@
 ---
 title: "5 gargalos operacionais das seguradoras brasileiras, que custam milhões"
-slug: "5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes"
+url: "/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
+lang: "pt"
 date: "2026-02-05T17:18:35"
 modified: "2026-02-05T17:26:09"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["setor-de-seguros"]
 tags: ["api", "setor-de-seguros", "vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
 featuredImageAlt: "5 gargalos de seguradoras brasileiras"
-wpId: 169249
-originalUrl: "https://vertigo.com.br/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
-contentSource: "rest"
 seo:
   title: "5 gargalos operacionais de seguradoras brasileiras que custam milhões"
   description: "Descubra os 5 gargalos operacionais que custam milhões às seguradoras brasileiras e como a tecnologia pode transformar custos em crescimento."

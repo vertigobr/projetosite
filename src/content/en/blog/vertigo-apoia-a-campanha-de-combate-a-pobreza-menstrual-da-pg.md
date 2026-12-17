@@ -1,6 +1,7 @@
 ---
 title: "Vertigo supports P&G's campaign to combat period poverty."
-slug: "vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg"
+url: "/en/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg/"
+lang: "en"
 date: "2022-04-12T15:01:15"
 modified: "2026-02-02T20:43:59"
 status: "publish"
@@ -8,10 +9,6 @@ author: "admin"
 excerpt: "Have you ever heard of period poverty? Today, Vertigo Tecnologia is dedicating a special space within our technology related topics to address this super important issue. It's about the \"Girl Helping Girl\" campaign , focused on initiatives that help women and girls in vulnerable situations across various regions of Brazil to access sanitary pads and […]"
 categories: ["a-vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
-wpId: 160441
-originalUrl: "https://vertigo.com.br/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo supports P&G's campaign to combat period poverty."
   description: "Vertigo Tecnologia supported P&G and Always!'s campaign to combat period poverty. Check out more details about the campaign on the blog."

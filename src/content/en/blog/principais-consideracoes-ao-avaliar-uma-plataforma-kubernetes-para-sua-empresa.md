@@ -1,6 +1,7 @@
 ---
 title: "Key considerations when evaluating a Kubernetes platform for your business."
-slug: "principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa"
+url: "/en/principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa/"
+lang: "en"
 date: "2021-03-24T11:24:23"
 modified: "2021-03-24T11:24:23"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Kubernetes is revolutionizing how organizations run applications. This
 categories: ["transformacao-cloud-native"]
 tags: ["gitops", "kubernetes", "openshift", "transformacao-cloud-native", "transformacao-digital", "weave-kubernetes", "weaveworks", "wpk"]
 featuredImage: "/wp-content/uploads/2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
-wpId: 5499
-originalUrl: "https://vertigo.com.br/principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Key considerations when evaluating a Kubernetes platform for your business - Vertigo"
   description: "Throughout our years in the market, we have worked with diverse clients across various sectors to implement their Kubernetes platforms."

@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation in the Public Sector: 100% Digital Processes Will Be Mandatory"
-slug: "transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios"
+url: "/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
+lang: "en"
 date: "2021-10-07T11:28:14"
 modified: "2026-02-02T20:43:35"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Investment in innovation and digital transformation within the public 
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
-wpId: 157334
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Transformation in the Public Sector: 100% Digital Processes Will Be Mandatory"
   description: "Digital transformation in the public sector: digital processes will be mandatory, according to the CNJ! Read our article and find out!"

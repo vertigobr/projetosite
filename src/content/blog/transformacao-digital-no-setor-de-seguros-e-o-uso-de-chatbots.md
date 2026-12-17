@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor de seguros e o uso de chatbots"
-slug: "transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots"
+url: "/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/"
+lang: "pt"
 date: "2021-12-07T14:00:05"
 modified: "2021-12-07T14:00:05"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["chatbot", "transformacao-digital"]
 tags: ["chatbot", "take-blip", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2021/12/chatbot_setor_de_seguros.png"
 featuredImageAlt: "Chatbot setor se seguros"
-wpId: 157860
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital no setor de seguros e o uso de chatbots -"
   description: "Veja como implementar a Transformação Digital no setor de seguros realizando integrações com chatbots. Leia mais!"

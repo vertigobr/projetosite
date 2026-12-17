@@ -1,6 +1,7 @@
 ---
 title: "API: A experiência do desenvolvedor é muito importante!"
-slug: "api-a-experiencia-do-desenvolvedor-e-importante"
+url: "/api-a-experiencia-do-desenvolvedor-e-importante/"
+lang: "pt"
 date: "2016-10-11T07:52:56"
 modified: "2016-10-11T07:52:56"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Como saber se a API está realmente contribuindo para o trabalho do de
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade-da-api", "mulesoft", "nordic-api", "usabilidade", "wso2"]
 featuredImage: "/wp-content/uploads/2016/10/experiencia-desenvolvedor-1.png"
-wpId: 1123
-originalUrl: "https://vertigo.com.br/api-a-experiencia-do-desenvolvedor-e-importante/"
-contentSource: "rest"
 seo:
   title: "API: A experiência do desenvolvedor é importante!"
   description: "Está criando uma API? Já pensou em qual experiência você quer que o desenvolvedor tenha ao usar a sua API"

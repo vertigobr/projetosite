@@ -1,6 +1,7 @@
 ---
 title: "Workflows Bancários e Platform Engineering: Eficiência e Escalabilidade no Setor Financeiro"
-slug: "workflows-bancarios-e-platform-engineering-no-setor-financeiro"
+url: "/workflows-bancarios-e-platform-engineering-no-setor-financeiro/"
+lang: "pt"
 date: "2025-01-29T09:50:55"
 modified: "2026-02-02T20:44:40"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "À medida que os bancos enfrentam a pressão por maior eficiência, pe
 categories: ["platform-engineering"]
 tags: ["platform-engineering", "setor-financeiro", "veecode"]
 featuredImage: "/wp-content/uploads/2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
-wpId: 165685
-originalUrl: "https://vertigo.com.br/workflows-bancarios-e-platform-engineering-no-setor-financeiro/"
-contentSource: "rest"
 seo:
   title: "Workflows Bancários e Platform Engineering no Setor Financeiro"
   description: "Entenda como uma platform engineering pode otimizar os workflows bancários dentro do setor financeiro. Leia nosso artigo e saiba mais!"

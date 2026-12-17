@@ -1,6 +1,7 @@
 ---
 title: "Containerization: 6 common security mistakes"
-slug: "containerizacao-6-erros-comuns-de-seguranca"
+url: "/en/containerizacao-6-erros-comuns-de-seguranca/"
+lang: "en"
 date: "2021-09-21T11:32:12"
 modified: "2021-09-21T11:32:12"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["containers", "devops", "dockeree", "kubernetes"]
 tags: ["devops", "docker", "kubernetes", "orquestracao-de-containers"]
 featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
 featuredImageAlt: "6 erros na containerização"
-wpId: 157299
-originalUrl: "https://vertigo.com.br/containerizacao-6-erros-comuns-de-seguranca/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Containerization: 6 common security mistakes - Vertigo"
   description: "Containerization: See the 6 most common security mistakes when adopting this strategy. Read our blog and stay up-to-date with the best content."

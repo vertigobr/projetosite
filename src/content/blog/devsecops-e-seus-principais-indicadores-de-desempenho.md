@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps e seus principais indicadores de desempenho"
-slug: "devsecops-e-seus-principais-indicadores-de-desempenho"
+url: "/devsecops-e-seus-principais-indicadores-de-desempenho/"
+lang: "pt"
 date: "2020-06-18T13:15:34"
 modified: "2020-06-18T13:15:34"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Seja a sua organização de médio ou grande porte, você precisa das 
 categories: ["devsecops"]
 tags: ["conteineres-docker", "devops", "devsecops", "monitorar-performance", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/06/devsecops.png"
-wpId: 4835
-originalUrl: "https://vertigo.com.br/devsecops-e-seus-principais-indicadores-de-desempenho/"
-contentSource: "rest"
 seo:
   title: "DevSecOps e seus principais indicadores de desempenho - Vertigo"
   description: "Seja a sua organização de médio ou grande porte, você precisa das métricas corretas para determinar a eficácia da sua segurança, desempenho e operação de uma forma geral. Isso não é menos verdade quando se trata de medir o sucesso da abordagem DevSecOps na sua empresa. O DevSecOps precisa ser liderado pelos membros da equipe [&hellip;]"

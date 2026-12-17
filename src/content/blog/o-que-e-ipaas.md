@@ -1,6 +1,7 @@
 ---
 title: "O que é iPaaS? Tudo o que você precisa saber"
-slug: "o-que-e-ipaas"
+url: "/o-que-e-ipaas/"
+lang: "pt"
 date: "2019-01-17T14:35:43"
 modified: "2026-02-02T20:41:56"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O iPaaS é uma solução de integração de sistemas baseada em nuvem 
 categories: ["blog", "mundo-das-apis", "plataformas-digitais"]
 tags: ["api", "cloud", "ipaas", "mulesoft", "mulesoft-anypoint-platform", "mulesoft-on-premise"]
 featuredImage: "/wp-content/uploads/2026/02/o-que-e-ipaas.png"
-wpId: 3648
-originalUrl: "https://vertigo.com.br/o-que-e-ipaas/"
-contentSource: "rest"
 seo:
   title: "O que é iPaas? Conheça a solução de integração de sistemas em cloud"
   description: "O que é iPaas? Significa Integration Platform as a Service ou Integração de Sistemas como Serviço. É uma solução de integração de sistemas baseada em nuvem que é considerada a tecnologia de integração da próxima geração. Confira nosso artigo completo."

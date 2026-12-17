@@ -1,6 +1,7 @@
 ---
 title: "Successful API: Learn 7 fundamental steps to create yours."
-slug: "como-fazer-api-uma-de-sucesso"
+url: "/en/como-fazer-api-uma-de-sucesso/"
+lang: "en"
 date: "2019-05-22T15:18:07"
 modified: "2019-05-22T15:18:07"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Building a successful API has become the guiding principle for develop
 categories: ["plataformas-de-integracao"]
 tags: ["anypoint", "api", "api-de-sucesso", "mulesoft", "mulesoft-anypoint-platform"]
 featuredImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
-wpId: 4365
-originalUrl: "https://vertigo.com.br/como-fazer-api-uma-de-sucesso/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Successful API: Learn seven tips to create yours."
   description: "Large companies have already realized that an API strategy is essential to keeping them competitive. Check out 7 tips for creating a successful API."

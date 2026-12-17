@@ -1,6 +1,7 @@
 ---
 title: "Como agilizar a criação e destruição de recursos gerenciados pelo Terraform através de targets"
-slug: "como-agilizar-a-criacao-e-destruicao-de-recursos-gerenciados-pelo-terraform-atraves-de-targets"
+url: "/como-agilizar-a-criacao-e-destruicao-de-recursos-gerenciados-pelo-terraform-atraves-de-targets/"
+lang: "pt"
 date: "2023-05-22T16:14:43"
 modified: "2023-05-22T16:14:43"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Hoje em dia os ambientes de infraestrutura são vivos, pois existe a c
 categories: ["hashicorp"]
 tags: ["hashicorp"]
 featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-3.png"
-wpId: 162077
-originalUrl: "https://vertigo.com.br/como-agilizar-a-criacao-e-destruicao-de-recursos-gerenciados-pelo-terraform-atraves-de-targets/"
-contentSource: "rest"
 seo:
   title: "Como agilizar a criação e destruição de recursos gerenciados pelo Terraform através de targets - Vertigo"
   description: "Hoje em dia os ambientes de infraestrutura são vivos, pois existe a constante necessidade de mudanças dentro de infraestrutura dentro deles, seja por mudanças de escopo, adição ou remoção de recursos, por experimentação, ou até mesmo para a manutenção,  seja eles em clouds públicas ou em clouds privadas. Essas pequenas necessidades de mudanças ou correções [&hellip;]"

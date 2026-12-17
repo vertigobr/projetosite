@@ -1,6 +1,7 @@
 ---
 title: "TI tradicional pode ser um inimigo da transformação digital"
-slug: "ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital"
+url: "/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
+lang: "pt"
 date: "2020-08-21T15:14:09"
 modified: "2020-08-21T15:14:09"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Por: Anne Durey e Vertigo Quais são os desafios práticos de transfor
 categories: ["transformacao-digital"]
 tags: ["devops", "liferay", "ti-tradicional", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2020/08/06-blog.png"
-wpId: 5115
-originalUrl: "https://vertigo.com.br/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
-contentSource: "rest"
 seo:
   title: "TI tradicional pode ser um inimigo da transformação digital - Vertigo"
   description: "Uma das principais ferramentas para modernização da TI tradicional são as plataformas self-service que permitem provisionamento, construção"

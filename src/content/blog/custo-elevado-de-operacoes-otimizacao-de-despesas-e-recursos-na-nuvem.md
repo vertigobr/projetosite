@@ -1,6 +1,7 @@
 ---
 title: "Custo Elevado de Operações: Otimização de Despesas e Recursos na Nuvem"
-slug: "custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem"
+url: "/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
+lang: "pt"
 date: "2023-08-11T13:04:58"
 modified: "2023-08-11T13:04:58"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A computação em nuvem desempenha um papel fundamental na transforma�
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
 featuredImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
-wpId: 162423
-originalUrl: "https://vertigo.com.br/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
-contentSource: "rest"
 seo:
   title: "Custo Elevado de Operações: Otimização de Despesas e Recursos na Nuvem - Vertigo"
   description: "Custo elevado de operações: otimização de despesas e recursos na nuvem. Veja como otimizar. Leia mais em nosso blog."

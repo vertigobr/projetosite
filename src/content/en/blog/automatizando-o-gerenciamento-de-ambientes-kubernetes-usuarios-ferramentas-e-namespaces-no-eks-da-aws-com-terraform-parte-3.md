@@ -1,6 +1,7 @@
 ---
 title: "Automating Kubernetes Environment Management: Users, Tools, and Namespaces in AWS EKS with Terraform – Part 3"
-slug: "automatizando-o-gerenciamento-de-ambientes-kubernetes-usuarios-ferramentas-e-namespaces-no-eks-da-aws-com-terraform-parte-3"
+url: "/en/automatizando-o-gerenciamento-de-ambientes-kubernetes-usuarios-ferramentas-e-namespaces-no-eks-da-aws-com-terraform-parte-3/"
+lang: "en"
 date: "2023-05-25T09:16:40"
 modified: "2023-05-25T09:16:40"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In articles part 1 and part 2 , we delve deep into the world of Helm C
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2023/05/Parte-03_Automatizando-o-Gerenciamento-de-Ambientes-Kubernetes_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 162094
-originalUrl: "https://vertigo.com.br/automatizando-o-gerenciamento-de-ambientes-kubernetes-usuarios-ferramentas-e-namespaces-no-eks-da-aws-com-terraform-parte-3/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Automating Kubernetes Environment Management: Users, Tools, and Namespaces in AWS EKS with Terraform - Part 3 - Vertigo"
   description: "In this article, we discuss the importance of Helm and Helm Charts, as well as the common challenges that Helm Charts help overcome in the context of Kubernetes microservices."

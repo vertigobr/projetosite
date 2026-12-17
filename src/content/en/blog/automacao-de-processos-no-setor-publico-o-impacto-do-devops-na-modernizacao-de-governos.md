@@ -1,6 +1,7 @@
 ---
 title: "Process Automation in the Public Sector: The Impact of DevSecOps on Government Modernization"
-slug: "automacao-de-processos-no-setor-publico-o-impacto-do-devops-na-modernizacao-de-governos"
+url: "/en/automacao-de-processos-no-setor-publico-o-impacto-do-devops-na-modernizacao-de-governos/"
+lang: "en"
 date: "2024-12-18T16:36:31"
 modified: "2024-12-18T16:36:31"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["devops", "setor-publico"]
 tags: ["devops", "setor-publico"]
 featuredImage: "/wp-content/uploads/2024/12/Automacao-de-Processos-no-Setor-Publico.jpg"
 featuredImageAlt: "IA no setor público"
-wpId: 165629
-originalUrl: "https://vertigo.com.br/automacao-de-processos-no-setor-publico-o-impacto-do-devops-na-modernizacao-de-governos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Process Automation in the Public Sector: The Impact of DevSecOps on Government Modernization - Vertigo"
   description: "Explore the integration between DevOps and AI in the public sector to modernize workflows, ensure security, and deliver more agile services."

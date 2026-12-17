@@ -1,6 +1,7 @@
 ---
 title: "APIs no setor financeiro: veja 5 motivos para utilizar"
-slug: "apis-no-setor-financeiro-veja-5-motivos-para-utilizar"
+url: "/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/"
+lang: "pt"
 date: "2022-06-15T12:51:45"
 modified: "2022-06-15T12:51:45"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["apis", "kong", "transformacao-digital"]
 tags: ["api", "kong", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2022/06/api_no_setor_financeiro.png"
 featuredImageAlt: "APIs no setor Financeiro"
-wpId: 160540
-originalUrl: "https://vertigo.com.br/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/"
-contentSource: "rest"
 seo:
   title: "APIs no setor financeiro: veja 5 motivos para utilizar - Vertigo"
   description: "Veja motivos para utilização de APIs no setor financeiro e saiba como elas podem ajudar a criar negócios de valor. Leia mais!"

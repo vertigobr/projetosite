@@ -1,6 +1,7 @@
 ---
 title: "Cloud Native – 6 major mistakes when migrating your infrastructure to the cloud"
-slug: "cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem"
+url: "/en/cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem/"
+lang: "en"
 date: "2021-08-24T10:37:05"
 modified: "2021-08-24T10:37:05"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Cloud native is an application development model optimized for cloud c
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "transformacao-cloud-native"]
 featuredImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_Utilities_10-08-21-1.png"
-wpId: 157163
-originalUrl: "https://vertigo.com.br/cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "cloud-native-6-most-common-errors"
   description: "Cloud Native - Learn how to avoid the 6 most common mistakes when implementing a cloud solution. Read the article to find out more."

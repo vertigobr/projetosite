@@ -1,6 +1,7 @@
 ---
 title: "Team Topologies: The Forgotten Prerequisite for Scaling AI"
-slug: "team-topologies-o-pre-requisito-esquecido-para-escalar-ia"
+url: "/en/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/"
+lang: "en"
 date: "2026-08-12T13:50:38"
 modified: "2026-08-12T13:50:40"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["ia", "team-topologies"]
 tags: ["ia", "setor-de-seguros", "setor-financeiro", "team-topologies"]
 featuredImage: "/wp-content/uploads/2026/08/Tem-Topologies-escalar-IA.png"
 featuredImageAlt: "Tem Topologies escalar IA"
-wpId: 169922
-originalUrl: "https://vertigo.com.br/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Team Topologies: The Forgotten Prerequisite for Scaling AI - Vertigo"
   description: "Team Topologies is the organizational structure that was missing to scale AI with quality and without production bottlenecks."

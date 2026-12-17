@@ -1,6 +1,7 @@
 ---
 title: "SEO e Gestão de Performance: por que devem estar sempre unidas?"
-slug: "seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas"
+url: "/seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas/"
+lang: "pt"
 date: "2016-05-04T07:08:39"
 modified: "2016-05-04T07:08:39"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A presença online é uma realidade de grande parte das empresas e as 
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance-digital", "monitoramento-das-aplicacoes"]
 featuredImage: "/wp-content/uploads/2016/05/SEO-gestao-de-performance.png"
-wpId: 889
-originalUrl: "https://vertigo.com.br/seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas/"
-contentSource: "rest"
 seo:
   title: "SEO e Gestão de Performance: por que devem estar sempre unidas?"
   description: "Você consegue identificar, com certeza, o que faz o seu site ficar lento a ponto do usuário desistir da compra/navegação?"

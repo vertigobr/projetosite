@@ -1,6 +1,7 @@
 ---
 title: "Por que as empresas mais inovadoras do mundo adotam DevOps?"
-slug: "por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops"
+url: "/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
+lang: "pt"
 date: "2018-09-13T13:56:48"
 modified: "2018-09-13T13:56:48"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "É notável que a adoção de DevOps auxilia tanto empresas, quanto pr
 categories: ["blog", "devops"]
 tags: ["beneficios-de-devops", "devops", "empresas-que-adotam-devops", "motivos-para-adotar-devops"]
 featuredImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL.png"
-wpId: 2922
-originalUrl: "https://vertigo.com.br/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
-contentSource: "rest"
 seo:
   title: "Por que as empresas mais inovadoras adotam DevOps? Saiba aqui!"
   description: "É notável que a adoção de DevOps auxilia tanto empresas, quanto profissionais de TI com seus resultados e a experiência de desenvolvimento é compensadora. De fato, as empresas digitais de crescimento exponencial são \"campeãs\" de DevOps. Veja nosso artigo e entenda o motivo desse sucesso!"

@@ -1,6 +1,7 @@
 ---
 title: "Liferay ou WordPress? Veja como escolher"
-slug: "liferay-ou-wordpress"
+url: "/liferay-ou-wordpress/"
+lang: "pt"
 date: "2015-08-25T07:30:42"
 modified: "2015-08-25T07:30:42"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Uma característica muito comum dos comparativos é analisar prós e c
 categories: ["plataformas-digitais"]
 tags: ["comparativo", "drupal", "intranet", "joomla", "liferay", "portal", "wordpress"]
 featuredImage: "/wp-content/uploads/2015/08/Liferay-ou-Wordpress-Veja-como-escolher-2-1.jpg"
-wpId: 154164
-originalUrl: "https://vertigo.com.br/liferay-ou-wordpress/"
-contentSource: "rest"
 seo:
   title: "Liferay ou Wordpress? Saiba como escolher"
   description: "Cada um tem uma finalidade específica e neste post vamos te ajudar a entender quais são as características de cada uma delas. Clique e saiba mais!"

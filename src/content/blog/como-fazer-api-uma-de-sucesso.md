@@ -1,6 +1,7 @@
 ---
 title: "API de sucesso: aprenda 7 etapas fundamentais para criar a sua"
-slug: "como-fazer-api-uma-de-sucesso"
+url: "/como-fazer-api-uma-de-sucesso/"
+lang: "pt"
 date: "2019-05-22T15:18:07"
 modified: "2019-05-22T15:18:07"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Construir uma API de sucesso vem sendo o norte dos desenvolvedores m
 categories: ["plataformas-de-integracao"]
 tags: ["anypoint", "api", "api-de-sucesso", "mulesoft", "mulesoft-anypoint-platform"]
 featuredImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
-wpId: 4365
-originalUrl: "https://vertigo.com.br/como-fazer-api-uma-de-sucesso/"
-contentSource: "rest"
 seo:
   title: "API de sucesso: aprenda sete dicas para criar a sua"
   description: "Grandes empresas já perceberam que uma estratégia de API é fundamental para mantê-las competitivas. Confira 7 dicas para criar uma API de sucesso."

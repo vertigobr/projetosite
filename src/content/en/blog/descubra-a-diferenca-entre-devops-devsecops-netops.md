@@ -1,6 +1,7 @@
 ---
 title: "Discover the difference between DevOps, DevSecOps, and NetOps."
-slug: "descubra-a-diferenca-entre-devops-devsecops-netops"
+url: "/en/descubra-a-diferenca-entre-devops-devsecops-netops/"
+lang: "en"
 date: "2021-04-07T11:08:48"
 modified: "2021-04-07T11:08:48"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Each area of ​​IT has its own terms and acronyms. Often, their mea
 categories: ["devops"]
 tags: ["adotar-devops", "beneficios-de-devops", "devops", "devsecops", "netops"]
 featuredImage: "/wp-content/uploads/2021/04/DevOps-1200x675-1.jpg"
-wpId: 5509
-originalUrl: "https://vertigo.com.br/descubra-a-diferenca-entre-devops-devsecops-netops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover the difference between DevOps, DevSecOps, and NetOps - Vertigo"
   description: "DevOps is a combination of practices and tools that help increase your ability to continuously and efficiently evolve and improve products."

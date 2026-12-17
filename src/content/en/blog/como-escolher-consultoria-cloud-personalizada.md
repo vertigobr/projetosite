@@ -1,6 +1,7 @@
 ---
 title: "How to choose a customized cloud consulting solution for your company."
-slug: "como-escolher-consultoria-cloud-personalizada"
+url: "/en/como-escolher-consultoria-cloud-personalizada/"
+lang: "en"
 date: "2025-07-02T12:00:15"
 modified: "2025-07-02T12:00:15"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Cloud computing has moved beyond being a trend and has become a corner
 categories: ["cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
 featuredImage: "/wp-content/uploads/2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
-wpId: 166131
-originalUrl: "https://vertigo.com.br/como-escolher-consultoria-cloud-personalizada/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to choose a customized cloud consulting service"
   description: "Discover how to choose the ideal cloud consulting firm for your business and learn about Vertigo's case study with Privacy Dynamics in a cloud-native environment."

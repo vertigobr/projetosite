@@ -1,6 +1,7 @@
 ---
 title: "Women in the IT world: challenges and opportunities"
-slug: "a-mulher-na-ti"
+url: "/en/a-mulher-na-ti/"
+lang: "en"
 date: "2019-03-08T12:00:54"
 modified: "2019-03-08T12:00:54"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Women are a minority in the world of technology, and that's nothing ne
 categories: ["a-vertigo", "blog"]
 tags: ["a-mulher-no-mundo-ti", "mulheres-na-ti", "mulheres-na-vertigo", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2019/03/Mulher-na-TI.jpg"
-wpId: 4307
-originalUrl: "https://vertigo.com.br/a-mulher-na-ti/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Discover the challenges and opportunities for women in the IT world."
   description: "In this article we discuss some of the challenges and opportunities for women in the IT world, using the perspective of the women on our team."

@@ -1,6 +1,7 @@
 ---
 title: "Como utilizar métricas personalizadas no Horizontal Pod Autoscaler (HPA) do Kubernetes"
-slug: "como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes"
+url: "/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
+lang: "pt"
 date: "2023-05-08T15:54:41"
 modified: "2026-02-02T20:37:30"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Introdução às métricas personalizadas no HPA As métricas personal
 categories: ["kubernetes"]
 tags: ["kubernetes"]
 featuredImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
-wpId: 162035
-originalUrl: "https://vertigo.com.br/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
-contentSource: "rest"
 seo:
   title: "Como utilizar métricas personalizadas no Horizontal Pod Autoscaler (HPA) do Kubernetes - Vertigo"
   description: "Veja como utilizar as como utilizar métricas personalizadas no Horizontal Pod Autoscaler (HPA) do Kubernetes. Leia mais em nosso blog."

@@ -1,6 +1,7 @@
 ---
 title: "DevOps vs. ITIL 4 vs. SRE: Acabe com suas dúvidas!"
-slug: "devops-vs-itil4-vs-sre-acabe-com-suas-duvidas"
+url: "/devops-vs-itil4-vs-sre-acabe-com-suas-duvidas/"
+lang: "pt"
 date: "2020-04-17T11:47:49"
 modified: "2020-04-17T11:47:49"
 status: "publish"
@@ -8,9 +9,6 @@ author: "admin"
 excerpt: "Qual dessas abordagens utilizar na era da transformação digital? Não se trata da questão sobre qual delas é a melhor. Neste artigo, vamos comparar e contrastar as abordagens e os benefícios de cada uma dessas metodologias. Com a recente introdução do ITIL 4 e a crescente popularidade da Engenharia de Confiabilidade dos Sites, do inglês […]"
 categories: ["devops"]
 featuredImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
-wpId: 4599
-originalUrl: "https://vertigo.com.br/devops-vs-itil4-vs-sre-acabe-com-suas-duvidas/"
-contentSource: "rest"
 seo:
   title: "DevOps vs. ITIL 4 vs. SRE: Acabe com suas dúvidas! - Vertigo"
   description: "Devops vs Itil 4 vs SER. Tire as suas dúvidas e leia o artigo completo aqui em nosso Blog. Inscreva-se na newsletter!"

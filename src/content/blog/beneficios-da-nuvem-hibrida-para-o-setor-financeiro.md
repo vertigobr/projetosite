@@ -1,6 +1,7 @@
 ---
 title: "Benefícios da nuvem híbrida para o setor financeiro"
-slug: "beneficios-da-nuvem-hibrida-para-o-setor-financeiro"
+url: "/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
+lang: "pt"
 date: "2021-02-11T13:23:30"
 modified: "2021-02-11T13:23:30"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O setor financeiro começou a sua Transformação Digital com muita ca
 categories: ["transformacao-cloud-native"]
 tags: ["adotar-devops", "conteineres-docker", "devops", "docker", "multi-cloud", "multicloud", "transformacao-cloud-native", "transformacao-digital"]
 featuredImage: "/wp-content/uploads/2021/02/Nuvem-hibrida.png"
-wpId: 5474
-originalUrl: "https://vertigo.com.br/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
-contentSource: "rest"
 seo:
   title: "Benefícios da nuvem híbrida para o setor financeiro - Vertigo"
   description: "A nuvem híbrida é a combinação de mais de uma nuvem pública ou privada. Com o uso de ferramentas e tecnologias, é possível executar o gerenciamento unificado, orquestração, integração e portabilidade das cargas de trabalho."

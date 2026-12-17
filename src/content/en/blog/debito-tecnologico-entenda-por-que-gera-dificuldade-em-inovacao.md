@@ -1,6 +1,7 @@
 ---
 title: "Technology Debt: Understand why it hinders innovation."
-slug: "debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao"
+url: "/en/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
+lang: "en"
 date: "2022-09-20T15:57:23"
 modified: "2022-09-20T15:57:23"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Technological debt is still very much felt today in companies of all s
 categories: ["cloud-native"]
 tags: ["nuvem"]
 featuredImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
-wpId: 160844
-originalUrl: "https://vertigo.com.br/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Technology Debt: Understand why it hinders innovation - Vertigo"
   description: "Technology Debt - Learn why companies struggle with innovation and the creation of new products. Read more on our blog."

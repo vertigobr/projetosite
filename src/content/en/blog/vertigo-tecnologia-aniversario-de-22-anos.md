@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia celebrates its 22nd anniversary with an eye on the future."
-slug: "vertigo-tecnologia-aniversario-de-22-anos"
+url: "/en/vertigo-tecnologia-aniversario-de-22-anos/"
+lang: "en"
 date: "2021-07-27T14:27:30"
 modified: "2026-02-02T20:44:25"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Last Friday, July 23, 2021, Vertigo Tecnologia celebrated its 22nd ann
 categories: ["a-vertigo"]
 tags: ["vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
-wpId: 156770
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-aniversario-de-22-anos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo Technology celebrates its 22nd anniversary with an eye on the future - Vertigo"
   description: "Vertigo Tecnologia celebrates 22 years of history and success in the digital transformation market for large companies and innovative leaders."

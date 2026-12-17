@@ -1,6 +1,7 @@
 ---
 title: "Cloud computing: the 5 trends for businesses"
-slug: "computacao-em-nuvem-as-5-tendencias-para-empresas"
+url: "/en/computacao-em-nuvem-as-5-tendencias-para-empresas/"
+lang: "en"
 date: "2022-09-16T14:57:05"
 modified: "2022-09-16T14:57:05"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["aws", "cloud-native", "nuvem"]
 tags: ["aws", "cloud-computing", "nuvem"]
 featuredImage: "/wp-content/uploads/2022/09/5_Tendencias_computacao_nuvem.png"
 featuredImageAlt: "5 tendências computação em nuvem"
-wpId: 160836
-originalUrl: "https://vertigo.com.br/computacao-em-nuvem-as-5-tendencias-para-empresas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud computing: the 5 trends for businesses - Vertigo"
   description: "Cloud Computing: Discover 5 trends for companies that want to optimize results and implement digital transformation."

@@ -1,6 +1,7 @@
 ---
 title: "Migração para a nuvem: como tornar a sua empresa uma referência em inovação e eficiência"
-slug: "migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia"
+url: "/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
+lang: "pt"
 date: "2023-08-11T12:57:58"
 modified: "2026-02-02T20:40:48"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "No mercado de tecnologia em Portugal, a migração para a nuvem tornou
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
 featuredImage: "/wp-content/uploads/2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
-wpId: 162419
-originalUrl: "https://vertigo.com.br/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
-contentSource: "rest"
 seo:
   title: "Migração para a nuvem: como tornar a sua empresa uma referência em inovação e eficiência - Vertigo"
   description: "Migração para a nuvem, veja como tornar a sua empresa uma referência em inovação e eficiência. Leia mais em nosso blog."

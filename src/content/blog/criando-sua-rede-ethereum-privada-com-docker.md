@@ -1,6 +1,7 @@
 ---
 title: "Criando sua Rede Ethereum Privada com Docker – Parte 1"
-slug: "criando-sua-rede-ethereum-privada-com-docker"
+url: "/criando-sua-rede-ethereum-privada-com-docker/"
+lang: "pt"
 date: "2018-08-20T14:08:37"
 modified: "2018-08-20T14:08:37"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Este é o primeiro artigo da série “Criando Sua Rede Ethereum Priva
 categories: ["blog", "devops"]
 tags: ["docker", "docker-blockchain", "docker-blockchain-ethereum", "docker-ethereum"]
 featuredImage: "/wp-content/uploads/2018/08/homestead-ethereum2.png"
-wpId: 2810
-originalUrl: "https://vertigo.com.br/criando-sua-rede-ethereum-privada-com-docker/"
-contentSource: "rest"
 seo:
   title: "Crie agora a sua Rede Ethereum Privada com Docker!"
   description: "A Rede Ethereum apresenta níveis extremos de tolerância a falhas, garante disponibilidade (zero 'downtime') e assegura a inviolabilidade, imutabilidade e não-censura dos dados armazenados. Aprenda aqui como criar uma!"

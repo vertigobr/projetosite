@@ -1,6 +1,7 @@
 ---
 title: "Liferay Price Registration Record"
-slug: "ata-de-registro-de-preco-liferay"
+url: "/en/ata-de-registro-de-preco-liferay/"
+lang: "en"
 date: "2015-09-15T16:10:55"
 modified: "2015-09-15T16:10:55"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "This post is outdated. For more information about Liferay Price Regist
 categories: ["a-vertigo", "plataformas-digitais"]
 tags: ["ata-de-registro-de-preco", "ata-de-registro-de-preco-liferay", "ata-liferay", "registro-de-preco-liferay"]
 featuredImage: "/wp-content/uploads/2015/09/ata-preco-liferay.png"
-wpId: 566
-originalUrl: "https://vertigo.com.br/ata-de-registro-de-preco-liferay/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Liferay Price Registration Record"
   description: "The purpose of this document is to facilitate the acquisition of products and services that have already gone through a bidding process. Save time and money!"

@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: 5 steps to implement"
-slug: "devsecops-5-passos-para-implementar"
+url: "/en/devsecops-5-passos-para-implementar/"
+lang: "en"
 date: "2021-11-11T14:28:31"
 modified: "2026-02-02T20:38:00"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "At a time when the pandemic has forced large companies to rethink thei
 categories: ["devsecops"]
 tags: ["devsecops"]
 featuredImage: "/wp-content/uploads/2026/02/devsecops-5-passos-para-implementar.png"
-wpId: 157748
-originalUrl: "https://vertigo.com.br/devsecops-5-passos-para-implementar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "DevSecOps: 5 Steps to Implement - Vertigo"
   description: "DevSecOps: See 5 steps to implement it simply and efficiently. Read the blog for more details."

@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor público: processos 100% digitais serão obrigatórios"
-slug: "transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios"
+url: "/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
+lang: "pt"
 date: "2021-10-07T11:28:14"
 modified: "2026-02-02T20:43:35"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "O investimento nas áreas de inovação e Transformação Digital dent
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
 featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
-wpId: 157334
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital no setor público: processos 100% digitais serão obrigatórios -"
   description: "Transformação digital no setor público: processos digitais serão obrigatórios, segundo o CNJ! Leia o nosso artigo e confira!"

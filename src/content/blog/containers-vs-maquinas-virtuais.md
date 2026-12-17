@@ -1,6 +1,7 @@
 ---
 title: "Containers vs Máquinas Virtuais"
-slug: "containers-vs-maquinas-virtuais"
+url: "/containers-vs-maquinas-virtuais/"
+lang: "pt"
 date: "2019-04-11T17:34:03"
 modified: "2019-04-11T17:34:03"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "É inegável que as aplicações em Cloud são o destino para a maiori
 categories: ["devops"]
 tags: ["container", "conteinerizacao-de-aplicacoes", "devops", "docker", "maquinas-virtuais"]
 featuredImage: "/wp-content/uploads/2019/04/Container-vs-Maquinas-virtuais.jpg"
-wpId: 4316
-originalUrl: "https://vertigo.com.br/containers-vs-maquinas-virtuais/"
-contentSource: "rest"
 seo:
   title: "Por que os containers são a evolução das máquinas virtuais?"
   description: "Neste artigo, vamos analisar duas metodologias - os containers e as máquinas virtuais. Faremos uma análise sobre alguns as aspectos que as diferenciam e com isso, pretendemos ajudar ao leitor a responder a seguinte pergunta: Por que os containers estão substituindo as máquinas virtuais?"

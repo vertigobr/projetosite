@@ -1,6 +1,7 @@
 ---
 title: "Nova GenAI Stack para Desenvolvedores. O Poder da Inteligência Artificial Generativa"
-slug: "nova-genai-stack-para-desenvolvedores"
+url: "/nova-genai-stack-para-desenvolvedores/"
+lang: "pt"
 date: "2023-11-29T17:55:33"
 modified: "2026-02-02T20:41:26"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "A integração entre ferramentas inteligência artificial generativa (
 categories: ["ia", "neo4j"]
 tags: ["banco-de-dados", "ia", "inteligencia-artificial", "neo4j"]
 featuredImage: "/wp-content/uploads/2026/02/nova-genai-stack-para-desenvolvedores.jpg"
-wpId: 163241
-originalUrl: "https://vertigo.com.br/nova-genai-stack-para-desenvolvedores/"
-contentSource: "rest"
 seo:
   title: "Nova GenAI Stack para Desenvolvedores. O Poder da Inteligência Artificial Generativa - Vertigo"
   description: "Conheça a nova GenAI Stack desenvolvida pela Neo4j em colaboração com os parceiros Neo4j, LangChain e Ollama. Leia mais!"

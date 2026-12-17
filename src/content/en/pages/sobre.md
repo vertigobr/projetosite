@@ -1,17 +1,16 @@
 ---
 title: "Why work at Vertigo?"
-slug: "sobre"
+url: "/en/sobre/"
+lang: "en"
 date: "2025-11-18T20:10:19"
 modified: "2026-01-19T23:13:03"
 status: "publish"
 author: "admin"
 excerpt: "Grow, make an impact, and build a career at the speed of transformation. You are supported as a person and challenged as a professional. Complex problems that accelerate your learning. Intelligent, collaborative, and autonomous people by your side. Learning, experimenting, and evolving are part of everyday life. The Vertigo Driven mindset is about accepting that […]"
 featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 70
-originalUrl: "https://vertigo.com.br/sobre/"
-contentSource: "live-html"
-lang: "en"
+eyebrow: "CAREERS"
+heading: "Why work at Vertigo?"
+heroImage: "/theme/bg/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Vertigo - Careers"
   description: "A Driven mindset means accepting that transformation is part of the game. Grow, make an impact, and build a career at the speed of transformation."
@@ -19,10 +18,6 @@ seo:
   ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### CAREERS
-
-# Why work at Vertigo?
 
 Grow, make an impact, and build a career at the speed of transformation.
 

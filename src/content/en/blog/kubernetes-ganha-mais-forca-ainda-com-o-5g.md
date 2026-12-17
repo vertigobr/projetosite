@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes gains even more strength with the arrival of 5G."
-slug: "kubernetes-ganha-mais-forca-ainda-com-o-5g"
+url: "/en/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
+lang: "en"
 date: "2021-09-08T14:44:17"
 modified: "2021-09-08T14:44:17"
 status: "publish"
@@ -10,10 +11,6 @@ categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
 featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
 featuredImageAlt: "Kubernetes e o 5G"
-wpId: 157223
-originalUrl: "https://vertigo.com.br/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kubernetes gains even more strength with the arrival of 5G."
   description: "See how Kubernetes and 5G complement each other. Major telecommunications companies have already adopted them. Check out the blog!"

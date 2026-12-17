@@ -1,6 +1,7 @@
 ---
 title: "How to build a successful container strategy"
-slug: "estrategia-de-container"
+url: "/en/estrategia-de-container/"
+lang: "en"
 date: "2018-10-22T18:05:44"
 modified: "2026-02-02T20:38:53"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Application containerization is a growing trend as agile software deve
 categories: ["blog", "devops"]
 tags: ["conteiner", "conteineres-docker", "devops", "docker"]
 featuredImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
-wpId: 3057
-originalUrl: "https://vertigo.com.br/estrategia-de-container/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How to build a successful container strategy - Vertigo"
   description: "Application containerization is growing rapidly as agile software development methods, DevOps, and containerized microservices become more established. However, many IT teams have questions about how to implement a successful container strategy. Learn about best practices here."

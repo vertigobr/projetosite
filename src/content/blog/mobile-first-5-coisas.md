@@ -1,6 +1,7 @@
 ---
 title: "Mobile first: 5 coisas que você precisa saber"
-slug: "mobile-first-5-coisas"
+url: "/mobile-first-5-coisas/"
+lang: "pt"
 date: "2018-11-14T15:35:54"
 modified: "2026-02-02T20:41:04"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Mobile first está se tornando palavra de ordem na hora de projetar os
 categories: ["blog", "plataformas-digitais"]
 tags: ["apps", "estrategia-mobile", "mobile-first", "mobile-strategy", "plataformas", "smartphone", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2026/02/mobile-first-5-coisas.png"
-wpId: 3149
-originalUrl: "https://vertigo.com.br/mobile-first-5-coisas/"
-contentSource: "rest"
 seo:
   title: "Mobile first: 5 coisas que você precisa saber - Vertigo"
   description: "Mobile first está se tornando palavra de ordem na hora de projetar os canais de comunicação das empresas. Investir em mobile first strategy tem sido uma prática cada vez mais recorrente. E não é para menos: os smartphones são, de longe, os dispositivos usados com mais frequência no Brasil."

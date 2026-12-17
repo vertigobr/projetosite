@@ -1,6 +1,7 @@
 ---
 title: "Infraestrutura de TI na nuvem: por que devo automatizar?"
-slug: "infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar"
+url: "/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
+lang: "pt"
 date: "2022-05-05T14:28:38"
 modified: "2026-02-02T20:39:54"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Sua empresa tem uma infraestrutura na nuvem automatizada? É bastante 
 categories: ["hashicorp", "infraestrutura"]
 tags: ["hashicorp", "infraestrutura-como-codigo", "terraform"]
 featuredImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
-wpId: 160502
-originalUrl: "https://vertigo.com.br/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
-contentSource: "rest"
 seo:
   title: "Infraestrutura de TI na nuvem: por que devo automatizar? - Vertigo"
   description: "Você sabe porque deve automatizar sua infraestrutura de TI como um código? Veja as vantagens para a sua empresa. Leia mais."

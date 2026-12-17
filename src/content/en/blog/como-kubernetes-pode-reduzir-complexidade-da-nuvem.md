@@ -1,6 +1,7 @@
 ---
 title: "How Kubernetes can reduce cloud complexity."
-slug: "como-kubernetes-pode-reduzir-complexidade-da-nuvem"
+url: "/en/como-kubernetes-pode-reduzir-complexidade-da-nuvem/"
+lang: "en"
 date: "2021-01-22T14:58:23"
 modified: "2021-01-22T14:58:23"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "Thanks to contributions from the open source community, the use of Kub
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "kubernetes", "multicloud", "nuvem", "seguranca", "ti-moderna", "transformacao-cloud-native", "vault"]
 featuredImage: "/wp-content/uploads/2021/01/kubernetes.png"
-wpId: 5463
-originalUrl: "https://vertigo.com.br/como-kubernetes-pode-reduzir-complexidade-da-nuvem/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How Kubernetes can reduce cloud complexity - Vertigo"
   description: "Kubernetes has extensive features, which adds both power and complexity. This can be overwhelming and a real obstacle for those who are just starting to use it."

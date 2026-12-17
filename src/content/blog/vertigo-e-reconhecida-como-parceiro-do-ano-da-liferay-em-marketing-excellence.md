@@ -1,6 +1,7 @@
 ---
 title: "Vertigo é reconhecida como Parceiro do Ano da Liferay em Marketing Excellence"
-slug: "vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence"
+url: "/vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence/"
+lang: "pt"
 date: "2026-02-10T13:50:34"
 modified: "2026-02-10T13:53:13"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["a-vertigo", "liferay"]
 tags: ["liferay", "vertigo"]
 featuredImage: "/wp-content/uploads/2026/02/Vertigo-Parceiro-Liferay.jpeg"
 featuredImageAlt: "Vertigo recebe premio Liferay"
-wpId: 169288
-originalUrl: "https://vertigo.com.br/vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence/"
-contentSource: "rest"
 seo:
   title: "Vertigo é reconhecida como Parceiro do Ano da Liferay em Marketing Excellence - Vertigo"
   description: "Vertigo é reconhecida como Parceiro do Ano da Liferay em Marketing Excellence. Estratégia integrada para seguros levou ao prêmio recebido em Viena."

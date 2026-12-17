@@ -1,6 +1,7 @@
 ---
 title: "Computação em nuvem: 4 motivos para investir na cloud computing em 2023"
-slug: "computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023"
+url: "/computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023/"
+lang: "pt"
 date: "2022-10-26T14:45:12"
 modified: "2022-10-26T14:45:12"
 status: "publish"
@@ -10,9 +11,6 @@ categories: ["aws", "cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
 featuredImage: "/wp-content/uploads/2022/10/Computacao_em_nuvem.png"
 featuredImageAlt: "Computação em nuvem 2023"
-wpId: 161091
-originalUrl: "https://vertigo.com.br/computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023/"
-contentSource: "rest"
 seo:
   title: "Computação em nuvem: 4 motivos para investir na cloud computing em 2023 - Vertigo"
   description: "Computação em nuvem: veja os 4 principais motivos para implementar o cloud computing na sua empresa em 2023."

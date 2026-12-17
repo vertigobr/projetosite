@@ -1,6 +1,7 @@
 ---
 title: "Vertigo apresenta novo CTO e recém-criada área de Produtos"
-slug: "vertigo-apresenta-novo-cto-recem-criada-area-de-produtos"
+url: "/vertigo-apresenta-novo-cto-recem-criada-area-de-produtos/"
+lang: "pt"
 date: "2021-05-06T11:54:18"
 modified: "2021-05-06T11:54:18"
 status: "publish"
@@ -9,9 +10,6 @@ excerpt: "Após 4 anos dedicados à liderança do setor de Tecnologia & Inovaç�
 categories: ["a-vertigo"]
 tags: ["cto", "transformacao-digital", "vertigo", "vertigo-tecnologia"]
 featuredImage: "/wp-content/uploads/2021/05/linkedin-1200x627-1.png"
-wpId: 5526
-originalUrl: "https://vertigo.com.br/vertigo-apresenta-novo-cto-recem-criada-area-de-produtos/"
-contentSource: "rest"
 seo:
   title: "Vertigo apresenta novo CTO e recém-criada área de Produtos - Vertigo"
   description: "Neste contexto, temos o grande prazer em comunicar a chegada de Vinícius Siani, que desembarca na Vertigo para ocupar o cargo de novo CTO da empresa"

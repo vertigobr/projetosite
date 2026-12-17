@@ -1,6 +1,7 @@
 ---
 title: "Do you know what an API monetization strategy is?"
-slug: "estrategia-de-monetizacao-das-apis-2"
+url: "/en/estrategia-de-monetizacao-das-apis-2/"
+lang: "en"
 date: "2018-05-09T07:45:56"
 modified: "2026-02-02T20:38:56"
 status: "publish"
@@ -9,10 +10,6 @@ excerpt: "In some programs and systems we use, there is a set of routines and st
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-netflix", "bmw-api", "mulesoft", "philips-api", "uol-api", "wso2"]
 featuredImage: "/wp-content/uploads/2026/02/estrategia-de-monetizacao-das-apis-2.png"
-wpId: 2419
-originalUrl: "https://vertigo.com.br/estrategia-de-monetizacao-das-apis-2/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Do you know what an API monetization strategy is?"
   description: "Many organizations are generating revenue and expanding their market power in this way. Giants like UOL, Google, Philips, Samsung, BMW, Mailchimp, and Serasa are seeing significant gains from API monetization strategies."
