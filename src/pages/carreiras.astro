@@ -6,6 +6,7 @@ import Section from "../components/ds/Section.astro";
 import Button from "../components/ds/Button.astro";
 import Badge from "../components/ds/Badge.astro";
 import CareerIconCard from "../components/ds/CareerIconCard.astro";
+import LogoDriven from "../components/ds/LogoDriven.astro";
 import ContactCta from "../components/ds/ContactCta.astro";
 import { pageAt } from "../lib/routes";
 import { langOf } from "../lib/i18n";
@@ -106,6 +107,7 @@ const beneficios = [
     <div class="driven">
       <img src={drivenImg} alt="Vertigo Driven" loading="lazy" width="627" height="470" />
       <div class="copy">
+        <LogoDriven height={36} />
         <Badge tone="blue">{T("Mentalidade", "Mindset")}</Badge>
         <h2 class="t-h2">{T("Mentalidade Vertigo Driven", "Vertigo Driven Mindset")}</h2>
         {en ? (
