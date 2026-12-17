@@ -37,7 +37,7 @@ Then this article is for you. We've prepared 5 tips to boost your business with 
 
 **Learn more**
 
-- [ChatOps: Optimizing DevOps via Chatbots](/en/Chatbots-optimizing-DevOps-via-chatbots/)
+- [ChatOps: Optimizing DevOps via Chatbots](/en/chatops-otimizando-o-devops-via-chatbots/)
 
 ## Why are social media platforms great customer service channels?
 
@@ -45,7 +45,7 @@ Social media, once used exclusively for entertainment, has attracted the attenti
 
 Companies of all sizes have the opportunity to communicate with diverse audiences and help guide customers through the purchasing process. The ease and popularity of social media are one of the main arguments for corporations to adopt its use, but that's not all.
 
-Through [integration with chatbots](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./) , it's possible to automate the customer service process and provide support to each customer who gets in touch. Imagine a large flow of messages being answered manually at the same time?
+Through [integration with chatbots](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/) , it's possible to automate the customer service process and provide support to each customer who gets in touch. Imagine a large flow of messages being answered manually at the same time?
 
 There would certainly be a waiting list and many opportunities would be lost, but with the use of chatbots, this entire approach can be done efficiently.
 
@@ -89,7 +89,7 @@ The important thing is to maintain professionalism, not to confuse freedom with 
 
 Implementing chatbots is a great solution for offering 24/7 customer service and providing requested information in a practical way, without the need for a human agent.
 
-There are bots that are capable of learning new commands [through artificial intelligence](/en/utilities-sector-digital-transformation-through-artificial-intelligence/) , especially when we talk about solutions with a higher degree of complexity.
+There are bots that are capable of learning new commands [through artificial intelligence](/en/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/) , especially when we talk about solutions with a higher degree of complexity.
 
 iFood, for example, uses chatbots in its customer service strategy on social media; another company that does this is Uber.
 
@@ -113,4 +113,4 @@ Implement chatbots and messaging services with experienced teams in the market. 
 
 **Read also**
 
-- [Digital transformation in the insurance sector and the use of chatbots.](/en/Digital-transformation-in-the-insurance-sector-and-the-use-of-chatbots./)
+- [Digital transformation in the insurance sector and the use of chatbots.](/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/)

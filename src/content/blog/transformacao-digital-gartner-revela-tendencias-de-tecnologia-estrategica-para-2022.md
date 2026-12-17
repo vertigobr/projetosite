@@ -66,7 +66,7 @@ As plataformas cloud native são tecnologias que permitem construir novas arquit
 
 As plataformas cloud native aprimoram a abordagem tradicional de migração de uma estrutura para a nuvem, que por muitas vezes resulta em um processo não eficiente e falha em aproveitar os benefícios da computação em nuvem e adiciona complexidade à manutenção.
 
-Você pode conhecer mais sobre soluções cloud native, através desse [link](/solucoes/cloud_native/).
+Você pode conhecer mais sobre soluções cloud native, através desse [link](/solucoes/).
 
 **5 – Aplicações compositivas (Composable Applications)**
 

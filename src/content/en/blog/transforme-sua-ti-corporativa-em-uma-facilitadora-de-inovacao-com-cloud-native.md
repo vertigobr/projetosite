@@ -19,9 +19,9 @@ seo:
 ---
 
 Time is running faster and faster, and with it new technologies emerge while others become obsolete. Therefore, the need for any company to become digital is only growing!
-This digital acceleration is quite recent, since less than a decade ago organizations were focused on improving the *data mining* and virtual collaboration in their [Traditional IT.](/en/Traditional-IT-vs.-Modern-IT%3A-The-main-changes-in-relation-to-continuous-delivery./)
-For companies that are now entering the market and whose foundation is based on concepts related to [DevOps,](/en/What-is-DevOps/) The journey has been smoother because they don't have many obstacles like complex and often highly bureaucratic and rigid corporate networks. For those that have been established for some time and are based on traditional IT concepts, the transition can be more difficult.
-With Digital Transformation, companies are migrating from *data centers* Static and traditional, moving towards a more dynamic world with *cloud-native*, *private cloud, multicloud*, heavily based on technology platforms such as [Kubernetes](/en/Docker--Kubernetes--Mesos--container-orchestration./)Some of the reasons for this transition are:
+This digital acceleration is quite recent, since less than a decade ago organizations were focused on improving the *data mining* and virtual collaboration in their [Traditional IT.](/en/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/)
+For companies that are now entering the market and whose foundation is based on concepts related to [DevOps,](/en/o-que-e-devops/) The journey has been smoother because they don't have many obstacles like complex and often highly bureaucratic and rigid corporate networks. For those that have been established for some time and are based on traditional IT concepts, the transition can be more difficult.
+With Digital Transformation, companies are migrating from *data centers* Static and traditional, moving towards a more dynamic world with *cloud-native*, *private cloud, multicloud*, heavily based on technology platforms such as [Kubernetes](/en/docker-kubernetes-mesos-orquestracao-de-containers/)Some of the reasons for this transition are:
 
 - Seeking resource optimization;
 - The need for greater scalability and resilience;
@@ -82,7 +82,7 @@ A large portion of incidents are related to high network resource consumption. T
 
 ### monitoring and optimization
 
-To reach a [**A complete view of your IT.**](/en/Why-observability-and-the-future-of-systems-monitoring/) This should become routine to ensure improved data traffic and application response times. Decision-making by IT managers, network administrators, and developers is facilitated when the necessary visibility is available.
+To reach a [**A complete view of your IT.**](/en/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/) This should become routine to ensure improved data traffic and application response times. Decision-making by IT managers, network administrators, and developers is facilitated when the necessary visibility is available.
 This allows for the necessary corrections to be made, from properly allocating resources and isolating the root causes to strengthening security and ensuring user satisfaction.
 
 ## Solutions
@@ -113,10 +113,10 @@ Through process digitization, employee training, and performance management, it'
 Organizations are not only changing how their functions operate, but also redefining how teams interact with each other and even the scope of the company's activities. In other words, it is even possible to seek new business models through... *cloud-native*.
 Your company's transformation process can be executed with rapid results that justify this decision and its continuation. Corporate IT can cease to be the enemy of transformation and become its main catalyst.
 A **Cloud Native Transformation** It accelerates the development of solutions and simplifies their maintenance. Your company begins to develop a new culture, practices, and tools that, combined with autonomous teams and software supply chain automation, promote frequent changes in a more agile and secure way. 
-Did you like our content? [Talk to one of our experts](/en/us/) to discover how Vertigo can help you transform your IT into a powerful enabler of innovation.
+Did you like our content? [Talk to one of our experts](/en/sobre/) to discover how Vertigo can help you transform your IT into a powerful enabler of innovation.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

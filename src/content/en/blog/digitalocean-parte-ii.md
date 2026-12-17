@@ -20,7 +20,7 @@ seo:
 
 In the first part of this series, we learned how to set up a new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible.
 
-[If you haven't read the first part yet, click here.](/en/Digital-Ocean-Part-1/)
+If you haven't read the first part yet, click here.
 
 In this article we will discuss how to configure Docker Enterprise so that:
 

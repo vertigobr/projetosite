@@ -62,7 +62,7 @@ Ao aproveitar as métricas personalizadas, você pode otimizar a utilização de
 
 A Vertigo atua há mais de 20 anos no mercado, levando soluções inovadoras e ajudando a trazer melhores resultados para as empresas de diversos segmentos.
 
-Dentro do nosso portfólio de parcerias, a [Mirantis Kubernetes](/parcerias/mirantis/) entrega soluções containerizadas capazes de reduzir custos e melhorar a entrega das equipes.
+Dentro do nosso portfólio de parcerias, a [Mirantis Kubernetes](/parceiros/) entrega soluções containerizadas capazes de reduzir custos e melhorar a entrega das equipes.
 
 Converse com o nosso time de especialistas, tire suas dúvidas e tenha ao seu alcance as melhores soluções para impulsionar os projetos da sua empresa.
 

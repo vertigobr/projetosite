@@ -20,7 +20,7 @@ seo:
 
 The Liferay DXP platform is known worldwide for its wide range of capabilities. Numerous companies, such as Airbus, Sky, Avianca, Embrapa, Gol, and other global giants, use this technology to create incredible experiences for their customers.
 
-[If you don't know much about DXP, it's best to review this content before continuing to read.](/en/mobile-intranet-portal-digital-platform/)
+[If you don't know much about DXP, it's best to review this content before continuing to read.](/en/plataforma-digital-portal-intranet-mobile/)
 
 Liferay has decided to take another step. Liferay DXP version 7.1 is a product that provides a range of fantastic solutions for creating incredible digital experiences. Our text will discuss the highlights of this amazing platform.
 
@@ -32,7 +32,7 @@ Liferay Digital Experience Platform version 7.1 is even better. It can be the id
 
 This new version has been greatly improved by offering tailored solutions. Furthermore, it is compatible with third-party software and has complete integration through APIs and Web Services, which facilitates integration with legacy systems.
 
-[Customer experience has never been taken more seriously. Learn how to measure it here!](/en/How-to-measure-and-analyze-customer-experience./)
+[Customer experience has never been taken more seriously. Learn how to measure it here!](/en/como-mensurar-analisar-customer-experience/)
 
 The entire customer journey takes place on a single digital platform. This is achieved with stability, flexibility, scalability, and security, all within a high-level platform.
 
@@ -42,7 +42,7 @@ Below are some of the potential features of this tool in more detail:
 
 Liferay DXP 7.1 is an increasingly flexible and reliable platform, with excellent integration capabilities with backend systems – a key differentiator for horizontal portals. Backend APIs enable connections to digital assets, caching, comments, databases, document management, geolocation, access policies, message busing, permissions, recycle bin, task scheduler, dynamic scripts, contextual search, and workflow.
 
-[Liferay is a leader in Gartner's DXP quadrant – Find out why.](/en/Why-Liferay-is-a-leader-in-Gartner%27s-Digital-Experience-Platforms-quadrant/)
+[Liferay is a leader in Gartner's DXP quadrant – Find out why.](/en/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/)
 
 The setup process is quick, making tasks that are typically time-consuming, such as changing a page layout, much simpler within an intuitive and responsive interface.
 

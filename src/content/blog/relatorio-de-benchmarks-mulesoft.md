@@ -20,7 +20,7 @@ seo:
 
 **O relatório de benchmarks de conectividade – divulgado pela MuleSoft – contou com a participação dos principais países líderes de tecnologia.**
 
-O relatório de benchmarks tem como objetivo responder a questionamentos, como: “quais são os principais desafios que as organizações de TI enfrentam?”, “qual é o status atual das iniciativas em transformação digital?” e “qual o papel da TI em termos de evolução nessa nova era, centrada no cliente?” que a [MuleSoft](/mulesoft/), fornecedora da principal plataforma para a criação de redes de aplicativos, a Anypoint Platform, anunciou as conclusões do seu Relatório de Benchmarks de Conectividade – Connectivity Benchmarks Report de 2019, sobre a situação da TI, na atualidade.
+O relatório de benchmarks tem como objetivo responder a questionamentos, como: “quais são os principais desafios que as organizações de TI enfrentam?”, “qual é o status atual das iniciativas em transformação digital?” e “qual o papel da TI em termos de evolução nessa nova era, centrada no cliente?” que a [MuleSoft](/tag/mulesoft/), fornecedora da principal plataforma para a criação de redes de aplicativos, a Anypoint Platform, anunciou as conclusões do seu Relatório de Benchmarks de Conectividade – Connectivity Benchmarks Report de 2019, sobre a situação da TI, na atualidade.
 
 ## **A estrutura da pesquisa que originou o relatório de benchmarks**
 

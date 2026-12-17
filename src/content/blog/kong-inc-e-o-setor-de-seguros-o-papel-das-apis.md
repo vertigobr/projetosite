@@ -83,7 +83,7 @@ Além da expertise técnica, a Vertigo entende as demandas específicas do setor
 
 A transformação digital no setor de seguros não é mais uma iniciativa isolada, mas uma exigência estrutural para competitividade, eficiência e inovação. Nesse processo, as APIs se consolidam como elementos centrais para conectar sistemas, canais, parceiros e clientes de forma segura, escalável e estratégica.
 
-A Kong Inc se destaca como uma das plataformas mais robustas do mercado, combinando performance, segurança, visibilidade e flexibilidade. Seu ecossistema modular permite que [**seguradoras**](/landing-seguradoras/) avancem na modernização de maneira controlada, integrando o legado com o novo sem rupturas.
+A Kong Inc se destaca como uma das plataformas mais robustas do mercado, combinando performance, segurança, visibilidade e flexibilidade. Seu ecossistema modular permite que **seguradoras** avancem na modernização de maneira controlada, integrando o legado com o novo sem rupturas.
 
 Mais do que uma escolha tecnológica, adotar a Kong representa uma decisão estratégica de longo prazo, que posiciona a seguradora para inovar, crescer e atender a um mercado cada vez mais dinâmico e exigente.
 

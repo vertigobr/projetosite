@@ -57,7 +57,7 @@ Migrating your on-premise infrastructure to the cloud is a trend that large priv
 
 Therefore, cloud computing solutions should not be avoided, but rather investments should be made to make them more secure and provide greater safety and agility. In addition to cost reduction, the public sector will have the opportunity to invest in digital security.
 
-Through solutions with [AWS (Amazon Web Services)](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) , companies can have a more scalable cloud infrastructure to support their demands.
+Through solutions with [AWS (Amazon Web Services)](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) , companies can have a more scalable cloud infrastructure to support their demands.
 
 ### 2 - Increase security through automatic backups
 
@@ -65,13 +65,13 @@ It's essential to have an automated backup routine within your cloud infrastruct
 
 By implementing AWS, you will have a platform that supports security standards and compliance certifications that stand out in the market.
 
-In this way, public institutions will be able to have a copy of their files and restore access to information in cases of [ransomware attacks](/en/devsecops-ransomware-protection/) or other actions that compromise the functioning of their operations.
+In this way, public institutions will be able to have a copy of their files and restore access to information in cases of [ransomware attacks](/en/devsecops-protecao-contra-ransomware/) or other actions that compromise the functioning of their operations.
 
 ### 3 – Train your employees to increase digital security.
 
 Many data breaches are caused by misuse of infrastructure, with the employees themselves being responsible for compromising the information.
 
-Through [DevSecOps practices](/en/devsecops-5-steps-to-implement/) , it's possible to provide training within teams and promote their development. No matter how good the solutions are, if the teams don't adopt the correct approach, the chances of data leaks increase significantly.
+Through [DevSecOps practices](/en/devsecops-5-passos-para-implementar/) , it's possible to provide training within teams and promote their development. No matter how good the solutions are, if the teams don't adopt the correct approach, the chances of data leaks increase significantly.
 
 Promote educational approaches, create alerts and lectures that teach each employee to take responsibility and understand the importance of their behavior in the workplace.
 

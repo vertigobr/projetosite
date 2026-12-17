@@ -22,7 +22,7 @@ Marketing Digital e TI são poderosos aliados e juntos, podem atingir resultados
 
 Isso por que o que importa muito mais é a fidelização do cliente que, a cada dia, está mais exigente com relação à sua experiência de compra (CX). O consumidor que fecha uma compra hoje deve estar disposto a retornar para outra experiência com sua aplicação.
 
-Se a tecnologia falhar, apresentar lentidão no carregamento das aplicação [[Descubra o que é ser rápido o suficiente no mundo digital](/rapido-suficiente-mundo-digital)] e ele sair irritado do site/app, existe uma probabilidade alta dele não querer voltar a usar a asua aplicação.  Por isto, no artigo de hoje, explicaremos o que o pessoal de Marketing pode e deve aprender com o pessoal da TI. Acompanhe:
+Se a tecnologia falhar, apresentar lentidão no carregamento das aplicação [Descubra o que é ser rápido o suficiente no mundo digital] e ele sair irritado do site/app, existe uma probabilidade alta dele não querer voltar a usar a asua aplicação.  Por isto, no artigo de hoje, explicaremos o que o pessoal de Marketing pode e deve aprender com o pessoal da TI. Acompanhe:
 
 ## A parceria entre as áreas de Marketing, Vendas e TI
 
@@ -48,6 +48,6 @@ Três pontos são importantes nessa questão:
 
 É preciso lembrar, ainda, que essa experiência deve ser oferecida em todos os canais de venda, ou seja, por qualquer canal que o consumidor chegue, ele precisa ser bem recebido (lojas físicas ou meios virtuais, pelo computador do trabalho ou pelo celular na rua). Vivemos a era do [omni channel](/tag/omni-channel).
 
-Aqui na [Vertigo](/), nos trabalhamos com a [Dynatrace](/dynatrace)  para a ajudar a gerenciar a experiência digital dos clientes e aplicações. Existem outras ferramentas que fazem isso como as da Oracle, IBM, RedHat, mas após algumas análise, entendemos que [Dynatrace](/dynatrace) é a mais completa.
+Aqui na [Vertigo](/), nos trabalhamos com a [Dynatrace](/tag/dynatrace/)  para a ajudar a gerenciar a experiência digital dos clientes e aplicações. Existem outras ferramentas que fazem isso como as da Oracle, IBM, RedHat, mas após algumas análise, entendemos que [Dynatrace](/tag/dynatrace/) é a mais completa.
 
 Gostou do artigo de hoje? Notou que a sua área de Marketing Digital só tende ganhar ao se aproximar da área de TI? Se tiver alguma dúvida, deixe o seu comentário abaixo.

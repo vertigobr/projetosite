@@ -26,7 +26,7 @@ We've prepared this article to cover best practices for using Kubernetes Ingress
 
 ## How does Kubernetes Ingress work?
 
-Ingress acts as an intermediary layer between services running on the [Kubernetes](/en/DevOps-and-Kubernetes%3A-an-efficient-and-complementary-duo./) cluster and external requests, such as HTTP requests, allowing developers to configure rules and policies to route incoming traffic to the correct services based on various criteria, such as hostname, URL paths, HTTP methods, and more.
+Ingress acts as an intermediary layer between services running on the [Kubernetes](/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/) cluster and external requests, such as HTTP requests, allowing developers to configure rules and policies to route incoming traffic to the correct services based on various criteria, such as hostname, URL paths, HTTP methods, and more.
 
 This simplifies the implementation of complex scenarios, such as load balancing, authentication, authorization, and traffic routing for different application versions, all in a centralized and highly configurable way.
 
@@ -70,7 +70,7 @@ Kubernetes provides several tools for testing Ingress, including “kubectl port
 
 Logs are an important tool for troubleshooting and understanding Ingress behavior. Kubernetes provides several ways to view Ingress logs, including “kubectl logs” to display a pod's logs and “kubectl describe ingress” to display detailed information about Ingress.
 
-You can find more details about using [Ingress with Terraform](/en/Automating-the-management-of-Kubernetes-environments--users--tools--and-namespaces-in-AWS-EKS-with-Terraform---Part-3/) in another series of articles we've prepared.
+You can find more details about using [Ingress with Terraform](/en/automatizando-o-gerenciamento-de-ambientes-kubernetes-usuarios-ferramentas-e-namespaces-no-eks-da-aws-com-terraform-parte-3/) in another series of articles we've prepared.
 
 ## Kubernetes Ingress controllers: see the most popular ones
 
@@ -118,6 +118,6 @@ In general, each [Ingress controller](https://www.reddit.com/r/kubernetes/commen
 
 Using Kubernetes in large projects can be a facilitator, but in some situations, experienced partners like Vertigo Tecnologia become the best option to ensure processes are carried out securely.
 
-Vertigo has been operating in the technology market for over 20 years, bringing digital transformation [to companies in the public and private sectors](/en/materials/).
+Vertigo has been operating in the technology market for over 20 years, bringing digital transformation [to companies in the public and private sectors](/en/materiais/).
 
 Get in touch with our team of experts and use Kubernetes Ingress to be a catalyst for opportunities in your projects.

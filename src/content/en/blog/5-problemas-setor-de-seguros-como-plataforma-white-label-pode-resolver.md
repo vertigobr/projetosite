@@ -29,7 +29,7 @@ Most of the bottlenecks faced by insurance companies are not new. What has chang
 
 ### **1\. Difficulty in efficiently scaling indirect channels.**
 
-Brokers, retailers, **[banks, and fintechs represent a](/en/The-role-of-open-APIs-in-open-finance%3A-see-the-risks-and-opportunities./)** significant portion of sales in the insurance sector. However, enabling each new partner is often a slow, manual, and costly process. There is no standardized workflow, onboarding relies on overburdened teams, and each integration starts virtually from scratch.
+Brokers, retailers, **[banks, and fintechs represent a](/en/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/)** significant portion of sales in the insurance sector. However, enabling each new partner is often a slow, manual, and costly process. There is no standardized workflow, onboarding relies on overburdened teams, and each integration starts virtually from scratch.
 
 The outcome sometimes becomes predictable; expansion opportunities are lost due to a lack of operational agility. The insurance company, which could be present in dozens of different channels, remains limited by its own capacity to absorb new partners without compromising the quality of its service.
 
@@ -81,4 +81,4 @@ More than just technology, Vertigo offers in-depth knowledge of the insurance an
 
 Insurance companies that postpone this transformation not only lose operational efficiency, but also leave room for competitors who already operate with mature digital ecosystems, well-managed channels, and partners enabled at scale. The question is no longer whether your operation needs a white-label platform, but how long it still makes sense to operate without one.
 
-Vertigo has been helping insurance companies modernize their operations, scale channels, and generate tangible results with technology for 26 years. **[Talk to our team](/en/us/)** and discover how we can accelerate your digital journey.
+Vertigo has been helping insurance companies modernize their operations, scale channels, and generate tangible results with technology for 26 years. **[Talk to our team](/en/sobre/)** and discover how we can accelerate your digital journey.

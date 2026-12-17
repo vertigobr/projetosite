@@ -20,7 +20,7 @@ seo:
 
 Over 25 years of Digital Intelligence to accelerate business transformation.
 
-[Talk to a Consultant](/us)
+Talk to a Consultant
 
 ## Intelligent.
 Agile.
@@ -106,7 +106,7 @@ Solutions that guide strategic decisions in technology, AI, and cloud computing.
 • Cloud Security
 • Assisted Operation with FinOps
 
-[Read more](/en/Strategy-tier-go-to-cloud/)
+[Read more](/en/strategy-tier-go-to-cloud/)
 
 Solutions that accelerate business, modernize operations, and support sectors that need efficiency, compliance, and integrated digital experiences.
 
@@ -123,7 +123,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Smart Recommendations (Next Best Action)
 • FinOps-Driven Platformization
 
-[Read more](/en/Business-tier-financial-services-insurance-companies/)
+[Read more](/en/business-tier-servicos-financeiros-seguradoras/)
 
 ### Government & Public Sector
 
@@ -134,7 +134,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Digital Modernization of the Public Sector
 • Legal Search AI in Natural Language
 
-[Read more](/en/business-tier-government-judiciary/)
+[Read more](/en/business-tier-governo-judiciario/)
 
 ### Business Digital Acceleration
 
@@ -191,7 +191,7 @@ Liferay AI Assistant
 • iPaaS & Systems Integration
 • Interoperability
 
-[Read more](/en/Tech-Tier-API-Integration/)
+[Read more](/en/tech-tier-api-integration/)
 
 # Clients
 
@@ -369,7 +369,7 @@ Our technology partnerships strengthen the architecture of the solutions we deli
 
 ![veecode](../../../assets/img/2025/12/veecode.svg)
 
-[Read more](/partners)
+Read more
 
 # Vertigo AI Journey
 
@@ -589,7 +589,7 @@ Read more
 
 [](https://materiais.vertigo.com.br/material-ebook-seguranca-em-aplicacoes-no-idp-estudo-de-caso-veecode)
 
-[Talk to a Consultant](/en/us/)
+[Talk to a Consultant](/en/sobre/)
 
 # certifications
 
@@ -618,4 +618,4 @@ Our certifications reflect technical expertise, compliance with market standards
 Boost your potential at Vertigo by participating in innovative projects that generate real impact.
 Develop future-proof skills, grow in a collaborative environment, and build a career aligned with the speed of digital transformation.
 
-[Read more](/en/careers/)
+[Read more](/en/carreiras/)

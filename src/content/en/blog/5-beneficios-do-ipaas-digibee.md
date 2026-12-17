@@ -23,7 +23,7 @@ When we talk about an iPaaS, we are referring to an Identity and Access Manageme
 
 With iPaaS, companies can control who has access to which resources, when, and how, which is essential in a scenario where cloud migration is increasingly common. The iPaaS platform is cloud-based and offers a wide range of security features, including multi-factor authentication, password management, identity management, user provisioning, and much more.
 
-Therefore, solutions like [**Digibee's iPaaS**](/en/partnerships/digibee/) are highly scalable and can be easily integrated with other security and identity management solutions, in addition to allowing for faster implementation due to their low-code approach. We've prepared this article to demonstrate 5 benefits of Digibee's iPaaS and show how it can be useful for your company. Happy reading!
+Therefore, solutions like [**Digibee's iPaaS**](/en/parceiros/) are highly scalable and can be easily integrated with other security and identity management solutions, in addition to allowing for faster implementation due to their low-code approach. We've prepared this article to demonstrate 5 benefits of Digibee's iPaaS and show how it can be useful for your company. Happy reading!
 
 ## What is Digibee iPaaS?
 
@@ -33,11 +33,11 @@ With its low-code approach, it democratizes the ability to innovate, allowing pr
 
 ## 5 Reasons to Choose Digibee iPaaS
 
-In the quest to optimize [cloud services](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) , companies of all sizes and sectors are seeking solutions that not only simplify and streamline their operations, but also offer a sustainable path for growth and innovation.
+In the quest to optimize [cloud services](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) , companies of all sizes and sectors are seeking solutions that not only simplify and streamline their operations, but also offer a sustainable path for growth and innovation.
 
 In this context, Digibee iPaaS presents itself as a revolutionary solution, promising to transform the landscape of systems integration with its unique approach.
 
-Therefore, check out below 5 reasons why Digibee iPaaS stands out as the ideal choice for organizations that want to successfully navigate the turbulent waters of the digital age, from the accelerated innovation provided by [**low-code programming**](/en/liferay-dxp-7-4-all-about-the-digital-experience-platform/) to the tangible and positive impact on business results.
+Therefore, check out below 5 reasons why Digibee iPaaS stands out as the ideal choice for organizations that want to successfully navigate the turbulent waters of the digital age, from the accelerated innovation provided by [**low-code programming**](/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/) to the tangible and positive impact on business results.
 
 ### 1\. Accelerated Innovation with Low-Code
 
@@ -49,7 +49,7 @@ Adopting a low-code platform not only reduces the time needed to develop and lau
 
 Digibee's iPaaS offers a cloud-native solution that modernizes legacy systems and reduces the total cost of ownership (TCO). This is achieved by minimizing physical infrastructure, reducing the need for specialized maintenance, and leveraging reusable components, which together drastically lower development and operational costs.
 
-The strategy of using reusable components is another fundamental pillar of this solution, allowing IT professionals to maximize efficiency in developing new features and [**integrating systems**](/en/API-integration-creating-connectivity-in-the-industrial-sector/).
+The strategy of using reusable components is another fundamental pillar of this solution, allowing IT professionals to maximize efficiency in developing new features and [**integrating systems**](/en/integracao-de-apis-criando-conectividade-no-setor-industrial/).
 
 ### 3\. Rapid Adaptation to Organizational Changes
 
@@ -77,4 +77,4 @@ Therefore, Vertigo Tecnologia presents itself as a strategic partner of Digibee,
 
 Therefore, our innovative approach, focused on cost reduction, adaptability, accessibility, and impact on business results, has a dedicated team for Digibee iPaaS, the right choice for companies that want to lead in their digital transformation journey.
 
-Speak to our [sales team](/en/us/) , we're ready to answer your questions!
+Speak to our [sales team](/en/sobre/) , we're ready to answer your questions!

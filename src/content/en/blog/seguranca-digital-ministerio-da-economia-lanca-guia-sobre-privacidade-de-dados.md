@@ -24,7 +24,7 @@ Preserving data privacy is a constant challenge for organizations; after all, wi
 
 The public sector is undoubtedly one of the segments that has suffered the most from technological lag in recent years, resulting in a shortfall in the adoption of best practices in digital security. However, this scenario is changing with the advancement of digital transformation in the sector.
 
-The Federal Government, through initiatives such as [Brasil Mais Digital (More Digital Brazil](/en/digital-transformation-in-the-public-sector/) ), has been implementing efforts to increase the digital maturity of public services offered by municipalities. Initiatives such as the implementation of Conecte SUS (Connect SUS), the Digital Work Card, and other functionalities and services are some examples of this movement.
+The Federal Government, through initiatives such as [Brasil Mais Digital (More Digital Brazil](/en/transformacao-digital-no-setor-publico/) ), has been implementing efforts to increase the digital maturity of public services offered by municipalities. Initiatives such as the implementation of Conecte SUS (Connect SUS), the Digital Work Card, and other functionalities and services are some examples of this movement.
 
 Furthermore, the Ministry of Economy recently announced the creation of a guidance document with best practices for data protection and privacy.
 
@@ -48,7 +48,7 @@ According to the Digital Government website, the PPSI (Program for the Preventio
 
 The constant hacker attacks on the systems of various Brazilian public bodies, such as the Superior Court of Justice, the Government Procurement Portal, the Ministry of Health, Conecte SUS, the Government of the Federal District, among others, expose the fragility of digital security within the public sector.
 
-These cases reinforce the need for modernization actions and [DevSecOps](/en/devsecops-ransomware-protection/) best practices on the part of the authorities, and for them to urgently recognize the importance of investing in information security.
+These cases reinforce the need for modernization actions and [DevSecOps](/en/devsecops-protecao-contra-ransomware/) best practices on the part of the authorities, and for them to urgently recognize the importance of investing in information security.
 
 As the digitization of public services continues to increase, the necessary measures for data protection must also keep pace with this demand.
 

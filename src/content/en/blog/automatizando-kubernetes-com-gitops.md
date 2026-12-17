@@ -237,7 +237,7 @@ With all cluster configuration stored in Git and managed through GitOps, you can
 
 The team at Vertigo Tecnologia, an official Weaveworks professional services partner in Brazil, can help you navigate the vast landscape of cloud-native technologies, both open source and paid.
 Together, we can create a cloud-native reference architecture that adapts to your business needs. You can benefit from an already validated design model, or you can design, review, and select technology options with our help.  
-Do you have questions about what you need to create a cloud-native platform? [Contact us](/en/us/) Contact us to get a demo of the Weave Kubernetes Platform.
+Do you have questions about what you need to create a cloud-native platform? [Contact us](/en/sobre/) Contact us to get a demo of the Weave Kubernetes Platform.
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 

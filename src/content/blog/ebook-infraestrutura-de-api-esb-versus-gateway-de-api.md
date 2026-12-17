@@ -62,7 +62,7 @@ A conectividade sempre foi importante. No entanto, no passado, o foco estava na 
 
 Em um ambiente centralizado, o ESB tornou-se uma parte significativa, já que possibilita uma arquitetura empresarial monolítica. Para atender a necessidade de conectar grandes aplicações e bancos de dados locais, o ESB foi muito importante. Vejamos como ele realizou essa tarefa.
 
-[![ESB x gateway de api](../../assets/img/2024/10/Ebook-Infraestrutura-de-API-ESB-versus-Gateway-de-API_BANNER_INTERNO.png)](/project/infraestrutura-de-api-esb-versus-gateway-de-api/)
+[![ESB x gateway de api](../../assets/img/2024/10/Ebook-Infraestrutura-de-API-ESB-versus-Gateway-de-API_BANNER_INTERNO.png)](/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/)
 
 ## **O Barramento de Serviço Corporativo (ESB)**
 

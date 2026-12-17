@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-We are pleased and satisfied to announce that Vinicius Siani, current CTO of [Vertigo Tecnologia](/en/careers/) , is joining the company as a partner.
+We are pleased and satisfied to announce that Vinicius Siani, current CTO of [Vertigo Tecnologia](/en/carreiras/) , is joining the company as a partner.
 
 After 8 months on Vertigo's executive board, Vinicius was responsible for restructuring the customer service business unit, resulting in the creation of the Solutions Engineering and Project Delivery areas.
 

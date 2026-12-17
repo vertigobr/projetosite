@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-A Vertigo Tecnologia tem o prazer em anunciar a [Take Blip como nova parceira](/parcerias/take-blip/) de soluções para serviços de mensageria e interface conversacional.
+A Vertigo Tecnologia tem o prazer em anunciar a [Take Blip como nova parceira](/parceiros/) de soluções para serviços de mensageria e interface conversacional.
 
 Através dessa parceria, a Vertigo se qualifica como especialista na integração de APIs junto aos grandes serviços de mensagem instantânea como o WhatsApp, Google Business Messages, Apple Business Chat, Facebook Messenger, Google Assistant e muito mais.
 
@@ -62,7 +62,7 @@ Em um mundo cada vez mais globalizado, ter em mãos as ferramentas para se comun
 
 ## Vertigo e Take Blip: as melhores soluções para todos os segmentos
 
-Serviços de mensageria são versáteis e atendem a diversos segmentos, por exemplo, caso você trabalhe em uma [empresa do ramo de seguros](/landing-seguradoras/), pode perfeitamente realizar os seus atendimentos ao público através de chatbots otimizados para conduzir o atendimento.
+Serviços de mensageria são versáteis e atendem a diversos segmentos, por exemplo, caso você trabalhe em uma empresa do ramo de seguros, pode perfeitamente realizar os seus atendimentos ao público através de chatbots otimizados para conduzir o atendimento.
 
 Jornadas diferenciadas para o seu cliente, nascem de uma experiência única, que tem como premissa a missão de atender as necessidades do público de forma ágil, segura e intuitiva.
 

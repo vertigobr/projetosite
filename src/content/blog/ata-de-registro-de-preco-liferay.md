@@ -52,4 +52,4 @@ Conheça três justificativas para utilizar essa Ata de Registro de Preço:
 
 A Casa da Moeda do Brasil  concebeu esta ata no pregão eletrônico Nº0288/15 com o objetivo de fazer o registro de preços para futura prestação de serviços na plataforma de portal Liferay Enterprise Edtion.
 Você pode acessar através do [www.comprasnet.gov.br](http://www.comprasgovernamentais.gov.br/) ou [clique aqui e conheça a nossa ata de registro de preço!](http://materiais.vertigo.com.br/ata-de-registro-de-preco_liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaLiferay)
-Ficou com alguma dúvida sobre a nossa ata, fique a vontade, e [venha conversar conosco!](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaLiferay)
+Ficou com alguma dúvida sobre a nossa ata, fique a vontade, e [venha conversar conosco!](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaLiferay)

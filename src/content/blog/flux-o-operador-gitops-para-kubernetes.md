@@ -41,7 +41,7 @@ Ele é usado principalmente na comunidade Kubernetes, mas há esforços de outra
 
 Indo direto ao ponto, o Flux é o operador GitOps para Kubernetes.
 
-Originalmente desenvolvida pela [Weaveworks](/parcerias/weaveworks/), o Flux é uma ferramenta open source e que posteriormente foi absorvida pela Cloud Native Computing Foundation.
+Originalmente desenvolvida pela [Weaveworks](/parceiros/), o Flux é uma ferramenta open source e que posteriormente foi absorvida pela Cloud Native Computing Foundation.
 
 A sua execução é realizada no cluster que gerencia e a sua função é observar repositórios remotos que descrevem o estado do cluster, dessa forma, é feita a reconciliação das mudanças para a conversão de estado do cluster atual para o desejado.
 

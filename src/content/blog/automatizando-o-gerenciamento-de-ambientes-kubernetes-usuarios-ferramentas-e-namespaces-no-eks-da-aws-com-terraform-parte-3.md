@@ -277,7 +277,7 @@ Todo o código usado nesta série de artigos está disponível no nosso reposit�
 
 ## Implemente soluções Kubernetes com a Vertigo Tecnologia
 
-A Vertigo Tecnologia tem especialistas experientes na implementação de [soluções Kubernetes](/parcerias/mirantis/), assim como parcerias que são reconhecidas por sua excelência no mercado.
+A Vertigo Tecnologia tem especialistas experientes na implementação de [soluções Kubernetes](/parceiros/), assim como parcerias que são reconhecidas por sua excelência no mercado.
 
 Containerize suas aplicações e tenha uma infraestrutura automatizada, capaz de ser replicada para diversos ambientes, de forma prática e segura.
 

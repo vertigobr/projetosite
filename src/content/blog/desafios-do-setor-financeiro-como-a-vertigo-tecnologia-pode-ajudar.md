@@ -133,6 +133,6 @@ A consultoria especializada da Vertigo atua desde o diagnóstico dos sistemas le
 
 Os desafios tecnológicos enfrentados pelo setor financeiro não são triviais, mas também não são intransponíveis. Com uma abordagem moderna, baseada em APIs bem gerenciadas, integração escalável e foco em segurança e performance, é possível transformar gargalos em vantagem competitiva.
 
-Contar com a consultoria [**Kong API da Vertigo Tecnologia**](/parcerias/kong/) significa acelerar esse processo com segurança, planejamento e alto nível técnico. É hora de deixar as dores para trás e avançar com uma arquitetura preparada para o futuro.
+Contar com a consultoria [**Kong API da Vertigo Tecnologia**](/parceiros/) significa acelerar esse processo com segurança, planejamento e alto nível técnico. É hora de deixar as dores para trás e avançar com uma arquitetura preparada para o futuro.
 
 [**Fale com o time da Vertigo**](/contato/) e descubra como modernizar sua operação com segurança, inteligência e performance. A jornada da inovação começa com o parceiro certo ao seu lado.

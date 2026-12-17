@@ -34,7 +34,7 @@ APIs enable the integration of systems with completely different languages ​�
 
 The possibilities offered by the use of APIs provide software and application developers with the ability to connect heterogeneous technologies, such as different databases, for example. Furthermore, it is possible to make specific functionalities and tools of certain applications usable in others, without causing any difficulty, as we will see in the following topic.
 
-[APIs are essential for avoiding headaches during an **ERP system migration** ! Find out why here.](/en/How-can-an-API-strategy-help-you-switch-ERPs/?utm_source=post&utm_medium=post&utm_campaign=defini%C3%A7%C3%A3o-api&utm_term=estrat%C3%A9gia-apis&utm_content=post)
+[APIs are essential for avoiding headaches during an **ERP system migration** ! Find out why here.](/en/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp/?utm_source=post&utm_medium=post&utm_campaign=defini%C3%A7%C3%A3o-api&utm_term=estrat%C3%A9gia-apis&utm_content=post)
 
 ## **Advantages of API Integration**
 
@@ -52,13 +52,13 @@ By exposing an API, third parties could create an application specifically desig
 
 An **API gateway** is responsible for providing security and auditability for APIs.
 
-[Expand your knowledge on this topic with our article on **API Management and Gateways**!](/en/API-gateway-or-API-management/)
+[Expand your knowledge on this topic with our article on **API Management and Gateways**!](/en/api-gateway-ou-api-management/)
 
 ### **Monetization through access**
 
 Imagine being able to restrict access to your application's capabilities. Application Programming Interfaces that have some kind of access restriction are called **Private APIs.**
 
-[Understanding Public and Private APIs can be a strategic advantage for your business. Learn more here!](/en/public-or-private-API---how-to-know/)
+Understanding Public and Private APIs can be a strategic advantage for your business. Learn more here!
 
 **API monetization** can be done by charging for access to certain types of information. As an example, we can cite the streaming company Netflix, which only allows its content to be accessed by its subscribers, for a fee.
 
@@ -96,7 +96,7 @@ APIs **provide** this **system integration** with Google Maps, optimizing the us
 
 Application Programming Interfaces (APIs) can function within an e-commerce website, enabling the use of services involving banks and card payment providers. Companies like Buscapé, Google Shopping, and Decolar only exist because of APIs.
 
-[You need to see our content about APIs and online retail!](/en/the-value-of-APIs-for-retail/)
+[You need to see our content about APIs and online retail!](/en/o-valor-das-apis-para-o-varejo/)
 
 The application submits the data provided by the user to the appropriate APIs, ensuring that it is processed securely and quickly without the user noticing the complexity of the process, making their experience more fluid and pleasant and facilitating the completion of the transaction.
 
@@ -106,7 +106,7 @@ You've probably been to service pages where you could log in using social media 
 
 Any company can benefit from this process. When **APIs** enable integration between applications, they help the company that owns the platform being accessed by the user to have access to important information about who is browsing the environment.
 
-Social media, for example, stores information that can be useful for evaluating our consumption habits, such as age, gender, location, places frequented, etc. This information can be fundamental to a [digital marketing strategy](/en/Liferay-DXP-7.1/) and to the sales area of ​​an organization when developing personalized products for its customers, amplifying its results.
+Social media, for example, stores information that can be useful for evaluating our consumption habits, such as age, gender, location, places frequented, etc. This information can be fundamental to a [digital marketing strategy](/en/liferay-dxp-7-1/) and to the sales area of ​​an organization when developing personalized products for its customers, amplifying its results.
 
 ## **History of APIs**
 
@@ -138,7 +138,7 @@ We are reaching the end of our content, hoping it has been helpful for you who h
 
 The learning doesn't stop here!
 
-**[Take a look at the article "What is the difference between microservices and APIs?"](/en/difference-between-microservices-and-apis)**
+**[Take a look at the article "What is the difference between microservices and APIs?"](/en/diferenca-entre-microsservicos-e-apis/)**
 
 Feel free to comment on the content in the box below. **It's time to advance your knowledge of APIs.** We are providing a great resource that will give you a very strategic overview of this very important topic: " *How to use APIs to modernize your legacy systems* ". **Click on the image below to access the material.**
 
@@ -150,10 +150,10 @@ See you later!
 
 **More content about APIs:**
 
-- [What is the difference between microservices and APIs?](/en/difference-between-microservices-and-apis/)
-- [What is iPaaS? Everything you need to know.](/en/What-is-IPAAS/)
-- [API-Led: The Future-Proof Integration Method](/en/systems-integration/)
-- [The Government and its APIs](/en/How-APIs-can-be-useful-to-the-government.)
-- [Public or private API, how to tell?](/en/public-or-private-API---how-to-know)
-- [API Gateway or API Manager?](/en/API-gateway-or-API-management)
-- [The Value of APIs for Retail](/en/the-value-of-APIs-for-retail)
+- [What is the difference between microservices and APIs?](/en/diferenca-entre-microsservicos-e-apis/)
+- [What is iPaaS? Everything you need to know.](/en/o-que-e-ipaas/)
+- API-Led: The Future-Proof Integration Method
+- The Government and its APIs
+- Public or private API, how to tell?
+- [API Gateway or API Manager?](/en/api-gateway-ou-api-management/)
+- [The Value of APIs for Retail](/en/o-valor-das-apis-para-o-varejo/)

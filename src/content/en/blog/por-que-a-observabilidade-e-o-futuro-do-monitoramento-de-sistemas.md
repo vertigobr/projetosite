@@ -18,14 +18,14 @@ seo:
   robots: "index, follow"
 ---
 
-Observability has been gaining attention due to its effectiveness in allowing developers to raise the level of [*Customer Experience*](/en/How-to-measure-and-analyze-customer-experience./) in their software, often affected by the increasing complexity of digital ventures and the emergence of new technologies such as *cloud native* , DevOps, microservices, containers, and virtualization, for example.
+Observability has been gaining attention due to its effectiveness in allowing developers to raise the level of [*Customer Experience*](/en/como-mensurar-analisar-customer-experience/) in their software, often affected by the increasing complexity of digital ventures and the emergence of new technologies such as *cloud native* , DevOps, microservices, containers, and virtualization, for example.
 
 Monitoring allows development teams to intervene quickly when errors are detected in their systems, as the practice aims at the frequent collection of data that allows for the identification of failures. However, it is a reactive method.
 
-Using [traditional IT](/en/Traditional-IT-can-be-an-enemy-of-digital-transformation./) monitoring methods presents several obstacles that hinder your organization's growth due to a lack of scalability and intelligent analysis in the development environment, as well as inefficient and time-consuming problem detection.
+Using [traditional IT](/en/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/) monitoring methods presents several obstacles that hinder your organization's growth due to a lack of scalability and intelligent analysis in the development environment, as well as inefficient and time-consuming problem detection.
 
 In other words, problems arise in the application development environment that are unknown, and the team doesn't know how to manage them because they lack knowledge of what's happening behind the scenes in their IT department. 
-A observability, on the other hand, is the [The practice of instrumenting systems with tools to collect actionable data.](/en/Observability-in-the-process-of-new-business-evolution./) that provide not only warnings at the moment the problem occurs, but – more importantly – explain why. In addition to solving them at their root so they don't recur. There is a **Planning for failure prediction.**
+A observability, on the other hand, is the [The practice of instrumenting systems with tools to collect actionable data.](/en/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/) that provide not only warnings at the moment the problem occurs, but – more importantly – explain why. In addition to solving them at their root so they don't recur. There is a **Planning for failure prediction.**
 Given this type of situation, it is crucial to have a deep understanding of what is happening in your organization's applications and systems.
 
 Observability helps IT teams to:
@@ -40,7 +40,7 @@ Want to know why observability is the future of systems monitoring and how it ca
 
 ## Modern architectures demand a new approach to monitoring.
 
-IT teams face immense pressure to quickly and more frequently produce and release new features and experiences to market. [Cloud Native technology](/en/Discover-the-6-pillars-for-building-cloud-native-applications./) has ignited the competitive landscape by lowering the barrier to entry, enabling faster deliveries and adaptations than ever before.
+IT teams face immense pressure to quickly and more frequently produce and release new features and experiences to market. [Cloud Native technology](/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/) has ignited the competitive landscape by lowering the barrier to entry, enabling faster deliveries and adaptations than ever before.
 
 Consumer expectations have increased, and tolerance for errors has decreased. Slow, error-prone, or poorly designed digital platforms are a major obstacle to customer retention. Remember: if they can't get what they came for, they'll try elsewhere and simply won't return.
 
@@ -104,10 +104,10 @@ Conclusion
 
 When you apply observability, the benefits for your company are immense: faster innovation and implementation, less delay, reduced costs, and a better understanding of how to prioritize your time and attention within applications. Therefore, the [Observability is the future of systems monitoring.](https://materiais.vertigo.com.br/resiliencia-observabilidade)
 All of this leads to a much deeper understanding of your data, systems, and customers. In addition to improving your culture and driving business growth, it provides real-time insights into how systems function and how your customers engage with the software.
-Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts!](/en/us/) We will be happy to assist you.
+Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts!](/en/sobre/) We will be happy to assist you.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

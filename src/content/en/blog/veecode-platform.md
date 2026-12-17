@@ -25,7 +25,7 @@ VeeCode Platform is a complete API Platform, built to deliver much more than iso
 
 ## **Why is VeeCode Platform a strategic ally?**
 
-In a scenario where [**DevOps**](/en/How-can-AI-optimize-DevOps/) culture demands collaboration, dynamism, and continuous delivery, relying on specialists at each operational stage is no longer sustainable.
+In a scenario where [**DevOps**](/en/como-a-ia-pode-otimizar-o-devops/) culture demands collaboration, dynamism, and continuous delivery, relying on specialists at each operational stage is no longer sustainable.
 
 ### **Infrastructure as a product**
 
@@ -77,10 +77,10 @@ With expert support and a guaranteed SLA, VeeCode ensures high performance, avai
 
 ## **You don't need to reinvent the wheel. With the VeeCode Platform, you deliver more, with less effort and much more control.**
 
-VeeCode Platform brings together the best of [**Platform Engineering**](/en/Platform-engineering%3A-5-advantages-for-the-insurance-sector./) , API integration, DevOps and GitOps practices, and governance in one place.
+VeeCode Platform brings together the best of [**Platform Engineering**](/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/) , API integration, DevOps and GitOps practices, and governance in one place.
 
 This allows your company to modernize its infrastructure without complexity and in full alignment with the cloud-native model.
 
 Do you want to transform your IT into an engine of innovation?
 
-Speak to the [**Vertigo Tecnologia sales team**](/en/us/) now and discover how the VeeCode Platform can scale with your company.
+Speak to the [**Vertigo Tecnologia sales team**](/en/sobre/) now and discover how the VeeCode Platform can scale with your company.

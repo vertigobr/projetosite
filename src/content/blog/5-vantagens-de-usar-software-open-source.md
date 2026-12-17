@@ -54,7 +54,7 @@ Na grande maioria dos casos, podemos afirmar que o Open Source **é mais barato 
 
 ## **Concluindo**
 
-Entendeu por qual motivo que as empresas estão aderindo cada vez mais às políticas de open source? Nós da [Vertigo Tecnologia](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) usamos bastante soluções open source!
+Entendeu por qual motivo que as empresas estão aderindo cada vez mais às políticas de open source? Nós da [Vertigo Tecnologia](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) usamos bastante soluções open source!
 
 Com nosso conteúdo você já pode dizer que possui um bom conhecimento sobre open source. É hora de avançar um pouco. O mundo mobile costuma utilizar muitos softwares desse tipo.
 

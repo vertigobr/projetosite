@@ -45,7 +45,7 @@ Segundo a [regulamentação do Banco Central (BC)](https://www.bcb.gov.br/pre/no
 
 O open banking sugere aos bancos tradicionais que é hora de inovar para que consigam absorver os benefícios propiciados pela abertura de suas APIs e dos dados que sempre estiverem sob sua posse. É momento também de entregar aos consumidores opções e ofertas mais competitivas dentro de um mercado em franco crescimento com a chegada de novas empresas. Do contrário, os bancos, como conhecemos hoje, deixarão de existir. 
 
-Porém, para que ele funcione perfeitamente e seja capaz de agregar diferentes funções, a  [integração de sistemas legados e uma boa estratégia de APIs](/integracao-de-sistemas-e-gerenciamento-de-apis/) é fundamental. Afinal, é isso que irá permitir à instituição financeira manter integração com empresas e aplicativos de terceiros que, por sua vez oferecem serviços específicos integrados à instituição.
+Porém, para que ele funcione perfeitamente e seja capaz de agregar diferentes funções, a  integração de sistemas legados e uma boa estratégia de APIs é fundamental. Afinal, é isso que irá permitir à instituição financeira manter integração com empresas e aplicativos de terceiros que, por sua vez oferecem serviços específicos integrados à instituição.
 
 ## **Open banking e a segurança das APIs**
 
@@ -69,6 +69,6 @@ Quando o assunto é segurança, diversas ferramentas são requisitadas no mercad
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

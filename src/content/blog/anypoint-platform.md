@@ -142,6 +142,6 @@ O controle do código-fonte (ou controle de versões) é a prática de monitoram
 
 Neste sentido, contar com uma consultoria especializada conduz o processo de transformação digital de forma segura e assertiva e ainda diminui a curva de aprendizado da equipe.
 
-Com a expertise na plataforma da [Mulesoft](/mulesoft/), a [Vertigo](/) se tornou a empresa com mais cases de sucesso de implementação no Brasil.
+Com a expertise na plataforma da [Mulesoft](/tag/mulesoft/), a [Vertigo](/) se tornou a empresa com mais cases de sucesso de implementação no Brasil.
 
 Quer uma demonstração ao vivo da ferramenta? Preencha o formulário abaixo e um especialista logo fará contato.

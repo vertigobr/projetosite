@@ -74,6 +74,6 @@ Gostou do nosso conteúdo? Quer saber como introduzir o conceito de observabilid
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

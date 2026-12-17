@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Na hora de escolher uma Plataforma de Experiência digital, como a [Liferay](/liferay/), para a sua empresa, alguns fatores importantes devem ser observados. Em muitos casos, por uma questão de segurança, os gestores gostam de conhecer melhor a empresa responsável pela tecnologia que pretendem adotar.
+Na hora de escolher uma Plataforma de Experiência digital, como a [Liferay](/tag/liferay/), para a sua empresa, alguns fatores importantes devem ser observados. Em muitos casos, por uma questão de segurança, os gestores gostam de conhecer melhor a empresa responsável pela tecnologia que pretendem adotar.
 
 Pensando nisso, escrevemos este artigo que conta um pouco da história e da trajetória inspiradora da Liferay, desde sua criação, bem como a evolução dos seus produtos até as versões atuais.
 

@@ -22,11 +22,11 @@ In the competitive world of software development, the efficiency and performance
 
 Therefore, Kong Gateway, a robust and versatile API management solution, emerges as an ideal solution for IT managers who want to optimize application performance while ensuring security and high performance.
 
-In this article, we will explore how [**Kong Gateway**](/en/kong-dominate-apis-with-api-gateway-giant/) , a solution that is part of Vertigo Tecnologia's portfolio, can transform the way your company manages and executes APIs, ensuring superior performance and operational efficiency.
+In this article, we will explore how [**Kong Gateway**](/en/kong-domine-apis-com-o-gigante-do-api-gateway/) , a solution that is part of Vertigo Tecnologia's portfolio, can transform the way your company manages and executes APIs, ensuring superior performance and operational efficiency.
 
 ## Kong Gateway, what does the API manager do?
 
-Kong Gateway is an open-source [**API management platform that serves as a critical control point for handling API requests in complex microservices architectures.**](/en/Barriers-to-innovation%3A-impacts-of-high-complexity-in-API-management/)
+Kong Gateway is an open-source [**API management platform that serves as a critical control point for handling API requests in complex microservices architectures.**](/en/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/)
 
 The tool offers features such as routing, authentication, security, real-time monitoring, and much more, making it an essential part of modernizing API infrastructure.
 
@@ -36,7 +36,7 @@ Kong Gateway operates by positioning itself between the client and the API backe
 
 Kong Gateway is suitable for companies in various sectors that require efficient management of their APIs.
 
-From [**financial sector companies**](/en/APIs-in-the-financial-sector%3A-see-5-reasons-to-use-them./) that need to scale their operations securely, quickly, and robustly, to large corporations managing high volumes of API interactions, Kong Gateway offers the necessary tools to support growth and stability.
+From [**financial sector companies**](/en/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/) that need to scale their operations securely, quickly, and robustly, to large corporations managing high volumes of API interactions, Kong Gateway offers the necessary tools to support growth and stability.
 
 Therefore, [**Kong Inc.**](https://konghq.com/products/kong-gateway) 's solution is ideal for companies that adopt microservices architectures, where the need for efficient and secure communication between services is critical.
 
@@ -70,7 +70,7 @@ Kong Gateway's architecture allows for the integration of a variety of plugins t
 
 ## Applicability and Implementation
 
-Kong Gateway implementation can be tailored to meet the specific needs of any organization. It can be configured to operate in on-premise or [**cloud**](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) environments , offering flexibility for companies at different stages of their cloud journey. Furthermore, Kong integrates seamlessly with existing systems and is compatible with containers and orchestrators like [**Kubernetes**](/en/Kubernetes-Ingress%3A-Check-out-the-best-usage-practices./) , facilitating its adoption in modern infrastructures.
+Kong Gateway implementation can be tailored to meet the specific needs of any organization. It can be configured to operate in on-premise or [**cloud**](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) environments , offering flexibility for companies at different stages of their cloud journey. Furthermore, Kong integrates seamlessly with existing systems and is compatible with containers and orchestrators like [**Kubernetes**](/en/kubernetes-ingress-confira-as-melhores-praticas-de-uso/) , facilitating its adoption in modern infrastructures.
 
 Therefore, implementing Kong Gateway is a strategic decision that provides numerous benefits in terms of API performance, security, and scalability.
 
@@ -88,7 +88,7 @@ In this way, Vertigo Tecnologia presents itself as a specialist in API managemen
 
 As partners of Kong Inc., we are ready to offer specialized technical support, personalized consulting, and tailored adjustments to meet the unique requirements of your operation.
 
-Contact our [**sales team**](/en/us/) to clarify any doubts and discover how we can enhance your API projects.
+Contact our [**sales team**](/en/sobre/) to clarify any doubts and discover how we can enhance your API projects.
 
 ## Frequently Asked Questions about Kong Gateway
 

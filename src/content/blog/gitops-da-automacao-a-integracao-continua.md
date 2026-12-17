@@ -58,7 +58,7 @@ Então, durante uma das reuniões de equipe, Alexis Richardson, CEO da Weavework
 
 ## GitOps – A adoção em massa do mercado
 
-Era questão de tempo, a simplicidade da abordagem GitOps logo caiu nas graças das grandes empresas que oferecem serviços cloud como a [AWS](/parcerias/aws/), Azure e Google Cloud.
+Era questão de tempo, a simplicidade da abordagem GitOps logo caiu nas graças das grandes empresas que oferecem serviços cloud como a [AWS](/parceiros/), Azure e Google Cloud.
 
 O GitOps é um termo familiar para as equipes de desenvolvimento de software, em empresas de todos os portes. O fato dele simplificar as operações em Kubernetes e containers garante bastante confiança para as organizações que desejam implantar o código do repositório Git em um cluster Kubernetes.
 

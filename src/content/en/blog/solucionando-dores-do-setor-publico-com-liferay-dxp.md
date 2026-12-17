@@ -31,7 +31,7 @@ Institutional portals are the gateway to digital public services. Citizens and p
 
 Modernizing institutional portals is essential to ensure efficient and accessible service, as well as providing a secure and reliable environment for data storage and processing.
 
-Liferay [**DXP enables the creation of**](/en/4-steps-to-modernize-public-sector-portals-with-Liferay-DXP/) modern, adaptable, and customized institutional portals, ensuring:
+Liferay [**DXP enables the creation of**](/en/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/) modern, adaptable, and customized institutional portals, ensuring:
 
 - **Unified experience**Citizens can access different services in a single digital environment, reducing the need to navigate through multiple platforms.
 - **Accessibility and usability**Intuitive and responsive interfaces ensure that anyone, regardless of the device used, has easy access to services.
@@ -42,7 +42,7 @@ With these capabilities, the platform becomes an essential component in the mode
 
 ## **How can Liferay DXP solve the pain points of the public sector?**
 
-The public sector [**faces**](/en/Digital-transformation-in-the-public-sector%3A-digital-processes-will-be-mandatory./) complex challenges in modernizing its digital services. Issues such as legacy systems, information security, integration between different platforms, and the need for customization are some of the main barriers faced by government agencies. Liferay DXP acts as a solution to these challenges, bringing advanced and flexible technology to meet the sector's demands.
+The public sector [**faces**](/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/) complex challenges in modernizing its digital services. Issues such as legacy systems, information security, integration between different platforms, and the need for customization are some of the main barriers faced by government agencies. Liferay DXP acts as a solution to these challenges, bringing advanced and flexible technology to meet the sector's demands.
 
 ### **1\. Integration with legacy systems**
 
@@ -102,4 +102,4 @@ Vertigo Tecnologia has expertise in implementing Liferay DXP, offering specializ
 
 With a strategic approach and cutting-edge technology, the digitalization of the public sector becomes an accessible and sustainable reality, providing benefits for both the administration and citizens.
 
-Looking to reduce costs and modernize your public institution? [**Talk to the Vertigo Tecnologia team**](/en/us/) ; our sales team is ready to help you.
+Looking to reduce costs and modernize your public institution? [**Talk to the Vertigo Tecnologia team**](/en/sobre/) ; our sales team is ready to help you.

@@ -27,7 +27,7 @@ This article explains what an AI Gateway is, how it works, and why financial ins
 
 ## **What is an API Gateway and what is its current role?**
 
-Before moving on to the AI ​​Gateway, it's worth briefly recapping the role that the [**API Gateway**](/en/APIS-insurance-and-finance-sector-innovation-with-Vertigo-technology/) has played in enterprise architectures. This understanding is fundamental to understanding where the scope of the traditional gateway ends and where the need for a specialized AI layer begins.
+Before moving on to the AI ​​Gateway, it's worth briefly recapping the role that the **API Gateway** has played in enterprise architectures. This understanding is fundamental to understanding where the scope of the traditional gateway ends and where the need for a specialized AI layer begins.
 
 ### **Authentication, routing, and traditional traffic control**
 
@@ -85,4 +85,4 @@ For institutions that have already invested in API Management, incorporating an 
 
 Vertigo has been operating for over 25 years at the intersection of technology and business in the financial and insurance sectors. With consolidated expertise in API Management, AI Gateway, and AI strategy, Vertigo helps institutions incorporate AI traffic governance into their existing architecture, without operational disruption and in full compliance with regulatory requirements.
 
-If your organization already uses LLMs in production or plans to expand the use of generative AI, now is the time to structure this governance. Talk to the **[Vertigo sales team](/en/us/)** and discover how to evolve from API Gateway to AI Gateway in a secure, scalable way, aligned with your digital strategy.
+If your organization already uses LLMs in production or plans to expand the use of generative AI, now is the time to structure this governance. Talk to the **[Vertigo sales team](/en/sobre/)** and discover how to evolve from API Gateway to AI Gateway in a secure, scalable way, aligned with your digital strategy.

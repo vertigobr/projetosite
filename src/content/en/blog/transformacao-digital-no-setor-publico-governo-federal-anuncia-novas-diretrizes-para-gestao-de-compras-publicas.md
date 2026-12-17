@@ -18,9 +18,9 @@ seo:
   robots: "index, follow"
 ---
 
-The acceleration of the Digital Transformation process in the public sector is already a reality for the Federal Government. Proof of this is the intermediation carried out in IT projects by Cofiex, on which we dedicated a recent article, which you can read [here](/en/digital-transformation-in-the-public-sector/).
+The acceleration of the Digital Transformation process in the public sector is already a reality for the Federal Government. Proof of this is the intermediation carried out in IT projects by Cofiex, on which we dedicated a recent article, which you can read [here](/en/transformacao-digital-no-setor-publico/).
 
-With the pandemic, the search for technological solutions has increased considerably within companies, and this trend has taken an exponential growth path. The impacts of this demand have affected various sectors, and the [public sector](/en/Why-public-institutions-need-digital-transformation./) is no exception , seeking to modernize its systems to streamline processes and better serve society. Not surprisingly, there is a rigorous and lengthy list of guidelines to be respected when adopting ideal solutions and partners.
+With the pandemic, the search for technological solutions has increased considerably within companies, and this trend has taken an exponential growth path. The impacts of this demand have affected various sectors, and the [public sector](/en/por-que-instituicoes-publicas-precisam-de-transformacao-digital/) is no exception , seeking to modernize its systems to streamline processes and better serve society. Not surprisingly, there is a rigorous and lengthy list of guidelines to be respected when adopting ideal solutions and partners.
 
 In this article, you will learn about the new guidelines for managing public procurement, which marks a new era for the acquisition of digital products and services by institutions. Additionally, you will also find out about the impact on hiring qualified personnel for the implementation of digital transformation in the public sector.
 
@@ -50,11 +50,11 @@ To learn more about the new guidelines, the Secretariat of Management (SEGES) he
 
 With extensive experience in implementing complex projects aimed at the digital transformation of institutions, Vertigo Tecnologia has accumulated major success stories within the public sector, such as the Carioca Digital project for the Rio de Janeiro City Hall, the technological modernization of the Rio de Janeiro Public Prosecutor's Office (MPRJ), and the partnership with the National Education and Research Network (RNP).
 
-In 2014, Vertigo participated in the Carioca Digital project, which aimed to create a comprehensive platform for the city government to connect with its citizens. At the time, IplanRio, the company responsible for providing Information and Communication Technology services to Rio de Janeiro's municipal agencies, chose the Liferay Portal platform, and the project was implemented by Vertigo, Liferay's only Platinum Partner in Brazil. You can find more details about this success story [here](/en/digital-transformation-in-the-public-sector/).
+In 2014, Vertigo participated in the Carioca Digital project, which aimed to create a comprehensive platform for the city government to connect with its citizens. At the time, IplanRio, the company responsible for providing Information and Communication Technology services to Rio de Janeiro's municipal agencies, chose the Liferay Portal platform, and the project was implemented by Vertigo, Liferay's only Platinum Partner in Brazil. You can find more details about this success story [here](/en/transformacao-digital-no-setor-publico/).
 
 In 2016, Vertigo once again acted as the implementer of Liferay, the solution that replaced the platform responsible for managing the MPRJ's corporate portals, intranet, and website. The technological modernization work continued in 2019, when the implemented solutions generated savings of approximately R$ 2,7 million for public funds.
 
-You can follow these and other success stories by downloading [our materials](/en/materials/) and learn more about the work that Vertigo has been developing with excellence in the public and private sectors for over two decades.
+You can follow these and other success stories by downloading [our materials](/en/materiais/) and learn more about the work that Vertigo has been developing with excellence in the public and private sectors for over two decades.
 
 ## Are you ready for Digital Transformation?
 

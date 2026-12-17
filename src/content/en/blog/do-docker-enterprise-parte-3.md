@@ -18,9 +18,9 @@ seo:
   robots: "index, follow"
 ---
 
-[In the first part of this series](/en/Digital-Ocean-Part-1/) , we saw how to set up the new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible.
+In the first part of this series , we saw how to set up the new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible.
 
-[In the second part](/en/Digital-Ocean-Part-II/) , we configured Docker Enterprise to automatically provision volume blocks and load balancers on DigitalOcean.
+In the second part , we configured Docker Enterprise to automatically provision volume blocks and load balancers on DigitalOcean.
 
 In this article, we will discuss some ways to resolve HTTPS endpoints and certificates.
 
@@ -250,7 +250,7 @@ If the DNS resolution name continues to point to the previous DNS address, you c
 
 Once we deploy with the appropriate configurations and annotations, the ingress controller and the load balancer result should last forever. All other resources can come and go (pods, services, and deployments).
 
-This series of articles demonstrates in an easy and transparent way how Docker Enterprise can work in the DigitalOcean cloud. Kubernetes doesn't have to be a nightmare, nor should you give up on [Swarm mode](/en/docker-kubernetes-mesos/) just because everyone else is jumping off the bridge.
+This series of articles demonstrates in an easy and transparent way how Docker Enterprise can work in the DigitalOcean cloud. Kubernetes doesn't have to be a nightmare, nor should you give up on [Swarm mode](/en/docker-kubernetes-mesos-orquestracao-de-containers/) just because everyone else is jumping off the bridge.
 
 Have fun with Docker Enterprise on DigitalOcean!
 

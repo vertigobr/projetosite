@@ -26,7 +26,7 @@ Therefore, we have prepared this article to present solutions that can contribut
 
 **Read more**
 
-- [Containerization: the importance of container management](/en/Containerization%3A-The-Importance-of-Container-Management/)
+- [Containerization: the importance of container management](/en/containerizacao-a-importancia-do-gerenciamento-de-containers/)
 
 ## APIs – the foundation for Digital Transformation
 
@@ -34,7 +34,7 @@ The pandemic has certainly transformed and boosted the use of APIs to accelerate
 
 Extremely necessary for business automation, APIs enable data integration between corporate systems. Adopting their use leads to the integration and organization of your company's data, as well as alternative revenue streams within your own business.
 
-Vertigo offers three comprehensive [API solutions](/en/solutions/api/) tailored to your company's needs and maturity level:
+Vertigo offers three comprehensive [API solutions](/en/solucoes/) tailored to your company's needs and maturity level:
 
 **API Lighthouse –** Through a scalable and flexible platform that guarantees excellent performance, your company has access to a validated reference architecture that adopts agile and incremental, decentralized, and evolutionary approaches.
 
@@ -52,7 +52,7 @@ Incidents can happen, and the team of experts dedicated to troubleshooting will 
 
 Implementing the DevOps methodology transforms the entire culture within companies. Through it, process flows are optimized, providing greater productivity for teams.
 
-Through DevOps, communication between teams becomes more efficient, as the understanding of processes becomes clearer and directly impacts the improvement of project quality. See the [solutions available](/en/solutions/cloud_native/) in Vertigo's portfolio:
+Through DevOps, communication between teams becomes more efficient, as the understanding of processes becomes clearer and directly impacts the improvement of project quality. See the [solutions available](/en/solucoes/) in Vertigo's portfolio:
 
 **DevOps Lighthouse –** your company will achieve rapid deployment of cloud solutions through high knowledge transfer to teams.
 
@@ -62,23 +62,23 @@ Through DevOps, communication between teams becomes more efficient, as the under
 
 Get real-time support and consulting, 24 hours a day, and keep your cloud applications protected at all times.
 
-Explore more possibilities for transitioning your infrastructure to public clouds through [AWS](/en/partnerships/aws/) , available in our [solutions](/en/solutions/).
+Explore more possibilities for transitioning your infrastructure to public clouds through [AWS](/en/parceiros/) , available in our [solutions](/en/solucoes/).
 
-But if you're still unsure what stage your company is at, [click here](/en/projects/DevOps-maturity-index/) and take the free DevOps Maturity Index test.
+But if you're still unsure what stage your company is at, [click here](/en/materiais/) and take the free DevOps Maturity Index test.
 
 ## Offer the best experience for your customers through Digital Experience Platforms.
 
-Adopting a [Digital Experience Platform](/en/solutions/digital_products/) , or DXP, means acquiring an integrated set of technologies on a single platform.
+Adopting a [Digital Experience Platform](/en/solucoes/) , or DXP, means acquiring an integrated set of technologies on a single platform.
 
 Its main focus, as the name suggests, is to promote a better user experience, facilitating navigation on portals and providing greater security and robustness for its infrastructure.
 
-Vertigo specializes in implementing **Liferay DXP** , [a platform that has been chosen by Gartner](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/) as a leader in its segment 11 times.
+Vertigo specializes in implementing **Liferay DXP** , [a platform that has been chosen by Gartner](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/) as a leader in its segment 11 times.
 
 Through it, your company has an SDK for iOS and Android, for the development of versatile mobile applications.
 
 It creates new channels based on customer needs, improving your company's image, building customer loyalty, and generating new business opportunities.
 
-Want to learn more about the best digital experience platform? [Click here](/en/projects/7-common-use-cases-in-Liferay/) and download the free ebook “7 common use cases in Liferay”.
+Want to learn more about the best digital experience platform? [Click here](/en/material-liferay-dxp-7-casos-de-uso-comuns/) and download the free ebook “7 common use cases in Liferay”.
 
 ## Promote Digital Transformation with Vertigo Technology
 
@@ -90,4 +90,4 @@ Do you want to have more security and prepare your structure for the new reality
 
 **Read also**
 
-- [Digital Transformation in the Public Sector: 100% Digital Processes Will Be Mandatory](/en/Digital-transformation-in-the-public-sector%3A-digital-processes-will-be-mandatory./)
+- [Digital Transformation in the Public Sector: 100% Digital Processes Will Be Mandatory](/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/)

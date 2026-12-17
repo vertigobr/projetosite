@@ -18,13 +18,13 @@ seo:
   robots: "index, follow"
 ---
 
-An **intranet** should offer certain functionalities to maximize its potential and justify the investment. These applications will benefit the company's productivity and are therefore important. In this post, you'll discover what your [intranet](/en/5-advantages-of-using-an-intranet-in-your-company./) shouldn't be without!
+An **intranet** should offer certain functionalities to maximize its potential and justify the investment. These applications will benefit the company's productivity and are therefore important. In this post, you'll discover what your [intranet](/en/5-vantagens-de-utilizar-intranet-na-sua-empresa/) shouldn't be without!
 
 ## Intranet as a content management system
 
-Content management systems (CMS) are platforms that allow content publication. This is one of the functionalities of [Liferay](/en/Liferay-or-WordPress/) and [Fluig](/en/Increase-your-company%27s-productivity-by-using-your-intranet-correctly./) , for example. This ensures that content production is done as on a website. The result of this type of approach includes greater integration and adherence to internet use, since the posted content will become more interesting and focused on the interests of employees.
+Content management systems (CMS) are platforms that allow content publication. This is one of the functionalities of [Liferay](/en/liferay-ou-wordpress/) and [Fluig](/en/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/) , for example. This ensures that content production is done as on a website. The result of this type of approach includes greater integration and adherence to internet use, since the posted content will become more interesting and focused on the interests of employees.
 
-[Learn here what a CMS is.](/en/Portal-and-CMS%3A-what-is-the-difference/)
+[Learn here what a CMS is.](/en/portal-e-cms-qual-a-diferenca/)
 
 *Subscribe to our blog to be notified when we publish content like this!*
 

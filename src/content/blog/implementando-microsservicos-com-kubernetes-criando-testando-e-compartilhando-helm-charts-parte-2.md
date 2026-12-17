@@ -194,7 +194,7 @@ Na terceira parte desta série, exploraremos como automatizar o gerenciamento de
 
 ## Implemente Kubernetes na sua empresa
 
-O Kubernetes se apresenta como uma solução indispensável para a orquestração de containers, permitindo uma gestão mais eficiente de aplicações em ambientes de nuvem. Além disso, a utilização de [soluções containerizadas](/parcerias/mirantis/) permite que as empresas gerenciem suas aplicações de forma simplificada e escalável, garantindo maior disponibilidade e resiliência para as aplicações em produção.
+O Kubernetes se apresenta como uma solução indispensável para a orquestração de containers, permitindo uma gestão mais eficiente de aplicações em ambientes de nuvem. Além disso, a utilização de [soluções containerizadas](/parceiros/) permite que as empresas gerenciem suas aplicações de forma simplificada e escalável, garantindo maior disponibilidade e resiliência para as aplicações em produção.
 
 A Vertigo Tecnologia é uma parceira estratégica para empresas que desejam adotar o Kubernetes em suas operações, oferecendo expertise e suporte técnico para a implementação da tecnologia de forma segura e eficiente.
 

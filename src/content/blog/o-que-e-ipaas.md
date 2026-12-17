@@ -96,7 +96,7 @@ Finalmente, uma plataforma de integração deve ser preparada para o futuro e pr
 
 ## Mulesoft Anypoint: o primeiro iPaaS do mundo
 
-O [MuleSoft Anypoint](/mulesoft) é a primeira oferta de iPaaS a atender todos os requisitos descritos acima. É uma solução totalmente baseada em nuvem, permitindo que os clientes aproveitem a economia e a elasticidade da nuvem para sua infraestrutura de integração. O Anypoint Platform™ da MuleSoft é a única plataforma completa para SOA, integração SaaS e APIs. As soluções de integração adicionais, como Mule ESB, Anypoint Studio e API Manager, fornecem uma verdadeira plataforma de conectividade unificada para desenvolvedores criarem integrações de aplicações.
+O [MuleSoft Anypoint](/tag/mulesoft/) é a primeira oferta de iPaaS a atender todos os requisitos descritos acima. É uma solução totalmente baseada em nuvem, permitindo que os clientes aproveitem a economia e a elasticidade da nuvem para sua infraestrutura de integração. O Anypoint Platform™ da MuleSoft é a única plataforma completa para SOA, integração SaaS e APIs. As soluções de integração adicionais, como Mule ESB, Anypoint Studio e API Manager, fornecem uma verdadeira plataforma de conectividade unificada para desenvolvedores criarem integrações de aplicações.
 
 ## Integração com a Mulesoft
 

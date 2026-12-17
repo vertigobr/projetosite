@@ -75,7 +75,7 @@ Neste sentido, além de ter um canal de comunicação direto com os usuários da
 
 O ciclo de vida de uma API tem diversas fases, que vão desde o projeto, sua criação, testes, funcionamento até o acompanhamento e correção de eventuais erros. É fundamental notar que todas estas fases devem ser suportadas por uma boa infraestrutura de ferramentas que se alinhem com a cultura, metodologias e práticas da sua empresa.
 
-Existem no mercado algumas ferramentas como o [Anypoint Platform](/mulesoft/) que auxiliam as equipes de desenvolvimento a projetar e construir APIs em um ambiente colaborativo e seguro.
+Existem no mercado algumas ferramentas como o [Anypoint Platform](/tag/mulesoft/) que auxiliam as equipes de desenvolvimento a projetar e construir APIs em um ambiente colaborativo e seguro.
 
 ## **Etapa 5: defina os KPIs**
 
@@ -107,6 +107,6 @@ Como vimos, para a construção de uma API de sucesso é preciso ter o consumido
 Porém, é essencial ter uma ferramenta como o Anypoint Platform da MuleSoft, onde, além facilitar a construção, é possível gerenciar todo o ciclo de vida da API.
 
 Neste sentido, contar com uma equipe de especialistas em implementação do Mulesoft nas empresas é extremamente necessário para aproveitar ao máximo todos os benefícios oferecidos pela ferramenta.
-A expertise na plataforma [Mulesoft](/mulesoft/) nos tornou a empresa com mais cases de sucesso da implementação da ferramenta no Brasil.
+A expertise na plataforma [Mulesoft](/tag/mulesoft/) nos tornou a empresa com mais cases de sucesso da implementação da ferramenta no Brasil.
 
 Quer saber como podemos ajudar você também? Preencha o formulário abaixo e solicite uma demonstração ao vivo para um de nossos especialistas.

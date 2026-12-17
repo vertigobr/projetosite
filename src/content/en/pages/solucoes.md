@@ -49,7 +49,7 @@ Solutions that guide strategic decisions in technology, AI, and cloud computing.
 • Cloud Security
 • Assisted Operation with FinOps
 
-[Read more](/en/Strategy-tier-go-to-cloud/)
+[Read more](/en/strategy-tier-go-to-cloud/)
 
 ## Business Tier
 
@@ -68,7 +68,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Smart Recommendations (Next Best Action)
 • FinOps-Driven Platformization
 
-[Read more](/en/Business-tier-financial-services-insurance-companies/)
+[Read more](/en/business-tier-servicos-financeiros-seguradoras/)
 
 ### Government & Public Sector
 
@@ -79,7 +79,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Digital Modernization of the Public Sector
 • Legal Search AI in Natural Language
 
-[Read more](/en/business-tier-government-judiciary/)
+[Read more](/en/business-tier-governo-judiciario/)
 
 ### Business Digital Acceleration
 
@@ -138,4 +138,4 @@ Liferay AI Assistant
 • iPaaS & Systems Integration
 • Interoperability
 
-[Read more](/en/Tech-Tier-API-Integration/)
+[Read more](/en/tech-tier-api-integration/)

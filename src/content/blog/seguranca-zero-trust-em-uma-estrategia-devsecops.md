@@ -52,7 +52,7 @@ Uma [API](/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/) pr
 
 ## Qual solução Zero Trust adotar?
 
-Através das soluções da [HashiCorp](/parcerias/hashicorp/), presentes no portfólio de serviços da Vertigo Tecnologia, é possível dar início a sua estratégia de segurança Zero Trust, alinhado com a cultura DevSecOps.
+Através das soluções da [HashiCorp](/parceiros/), presentes no portfólio de serviços da Vertigo Tecnologia, é possível dar início a sua estratégia de segurança Zero Trust, alinhado com a cultura DevSecOps.
 
 Confira algumas soluções que podem ser utilizadas para implementar a estratégia de segurança na sua empresa.
 

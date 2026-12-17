@@ -33,7 +33,7 @@ Nesse artigo, vamos explicar os 6 principais componentes da arquitetura que comp
 
 ## Container: a base do Kubernetes
 
-Os containers são os blocos em que os códigos das aplicações são armazenados em nuvem ou data center privado. O Kubernetes foi criado justamente para gerenciar de forma efetiva esses blocos de construção. Ele pode se adaptar a diversas soluções, como as da [Liferay](/parcerias/liferay/) e da [Kong](/parcerias/kong/), nossos parceiros de negócios.
+Os containers são os blocos em que os códigos das aplicações são armazenados em nuvem ou data center privado. O Kubernetes foi criado justamente para gerenciar de forma efetiva esses blocos de construção. Ele pode se adaptar a diversas soluções, como as da [Liferay](/parceiros/) e da [Kong](/parceiros/), nossos parceiros de negócios.
 
 O container “empacota” o código da aplicação no seu tempo de execução e bibliotecas. A maior vantagem ao aplicar a conteinerização, é tornar a sua aplicação portátil, pois os containers podem ser compartilhados com outros membros da sua equipe e executar a aplicação em diferentes máquinas com mais facilidade.
 
@@ -89,7 +89,7 @@ Existem dados que fatalmente seriam perdidos quando um pod ou container tem erro
 
 Agora que você teve uma visão mais detalhada sobre os componentes do Kubernetes, é capaz de compreender de forma mais íntima, como a orquestração de containers pode agilizar a construção da sua aplicação.
 
-A Vertigo Tecnologia é especializada em promover a transformação digital no setor público e privado e conta com profissionais capacitados que conhecem a fundo a arquitetura do Kubernetes. Somos parceiros da [Weaveworks](/parcerias/weaveworks/) e da Docker, especialistas no processo de orquestração de aplicações, operando e gerenciando [Kubernetes com GitOps](/como-gitops-oferece-alta-velocidade-para-kubernetes/).
+A Vertigo Tecnologia é especializada em promover a transformação digital no setor público e privado e conta com profissionais capacitados que conhecem a fundo a arquitetura do Kubernetes. Somos parceiros da [Weaveworks](/parceiros/) e da Docker, especialistas no processo de orquestração de aplicações, operando e gerenciando [Kubernetes com GitOps](/como-gitops-oferece-alta-velocidade-para-kubernetes/).
 
 Sua empresa já utiliza Kubernetes e conta com todos os benefícios da sua aplicação? Se ainda não, então entre em contato com o nosso time, pois teremos o prazer em te ajudar.
 

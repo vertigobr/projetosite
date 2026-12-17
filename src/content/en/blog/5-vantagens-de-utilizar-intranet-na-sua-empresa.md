@@ -41,7 +41,7 @@ This results in more accurate and timely information in the hands of those who h
 
 You might be thinking that storing information in the cloud is great, but what about when you're away from your computer, doing an external task, or traveling?
 
-It was to resolve this type of situation that some platforms now have mobile versions. In the case of [Fluig](/en/partnerships/fluig?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) , for example, it's possible to know which actions need to be performed from the task center, which can be accessed via smartphone or tablet. In other words, the employee can check information, approve requests, request reimbursement, and update documents from anywhere.
+It was to resolve this type of situation that some platforms now have mobile versions. In the case of [Fluig](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) , for example, it's possible to know which actions need to be performed from the task center, which can be accessed via smartphone or tablet. In other words, the employee can check information, approve requests, request reimbursement, and update documents from anywhere.
 
 <iframe title="Fluig - Mobile" width="800" height="450" src="https://www.youtube.com/embed/2cyi_MlctEk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
 
@@ -51,7 +51,7 @@ Through Fluig Messaging, it's also possible to interact with the team, exchange 
 
 An intranet is capable of building a new organizational culture, based on the exchange of information and collaboration among everyone.
 
-Departments that rarely interacted can now collaborate on all projects without misunderstandings. Collaborative social networks, such as [Fluig](/en/partnerships/fluig?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) and [Liferay](/en/partnerships/Liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) , allow everyone to participate, enhancing knowledge and stimulating interaction not only horizontally but also vertically.
+Departments that rarely interacted can now collaborate on all projects without misunderstandings. Collaborative social networks, such as [Fluig](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) and [Liferay](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) , allow everyone to participate, enhancing knowledge and stimulating interaction not only horizontally but also vertically.
 
 ## **Latest version in hand**
 

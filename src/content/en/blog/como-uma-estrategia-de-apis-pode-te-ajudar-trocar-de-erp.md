@@ -22,7 +22,7 @@ Switching **ERP systems** – or upgrading their version – is usually chaotic 
 
 To minimize the risks and impacts of change, many companies at the forefront of **Digital Transformation** are choosing to face this challenge by adopting an **API strategy**.
 
-[We detail what an API is on our blog. Check out our article!](/en/What-is-API-Understand-it-in-a-simple-way./?utm_source=post&utm_medium=api_erp&utm_campaign=api_erp&utm_term=api_erp&utm_content=post)
+[We detail what an API is on our blog. Check out our article!](/en/o-que-e-api-entenda-de-uma-maneira-simples/?utm_source=post&utm_medium=api_erp&utm_campaign=api_erp&utm_term=api_erp&utm_content=post)
 
 Before we proceed, let's talk about **what ERPs (Enterprise Resource Planning) are** , how they work, and what motivates the replacement of an existing system.
 
@@ -58,7 +58,7 @@ But it doesn't have to be so chaotic. An ERP migration supported by an API strat
 
 Planning and prevention are the keys to success. We saw above how **changing ERP systems** tends to be quite traumatic for a company. In this case, having a good strategy to reduce the impact of changing an ERP system is fundamental to the health of the business. APIs are an excellent option.
 
-Integration **via APIs** plays a fundamental role, especially when dealing with legacy systems resulting from mergers and acquisitions, new digital initiatives of the company, or even the development of an ecosystem for suppliers and partners. In the case of an ERP, **Service Bus** and **API Management solutions, such as those offered by the** [**Mulesoft**](/en/mulesoft/?utm_source=post&utm_medium=api_erp&utm_campaign=api_erp&utm_term=api_erp&utm_content=post) platform , are highly recommended.
+Integration **via APIs** plays a fundamental role, especially when dealing with legacy systems resulting from mergers and acquisitions, new digital initiatives of the company, or even the development of an ecosystem for suppliers and partners. In the case of an ERP, **Service Bus** and **API Management solutions, such as those offered by the** [**Mulesoft**](/en/tag/mulesoft/?utm_source=post&utm_medium=api_erp&utm_campaign=api_erp&utm_term=api_erp&utm_content=post) platform , are highly recommended.
 
 ### **What is a Service Bus?**
 

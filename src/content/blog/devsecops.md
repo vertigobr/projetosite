@@ -146,7 +146,7 @@ A Vertigo tem uma [equipe de consultores](/contato/) especializados que entregam
 
 Através do **DevOps Assessment** identificamos o gap para adoção de DevOps considerando Cultura, Ferramentas e Processos, indicando um caminho de modernização alavancado na adoção de containers. Tudo isso baseado em *self-funding innovation, ou seja,* focado em obtenção de ROI mensurável a cada etapa.
 
-A Vertigo Tecnologia oferece de forma gratuita um [teste de índice de maturidade DevOps](/project/descubra-seu-indice-de-maturidade-devops/) para que gerentes de TI entendam de forma mais clara em que estágio a sua empresa se encontra.
+A Vertigo Tecnologia oferece de forma gratuita um [teste de índice de maturidade DevOps](/materiais/) para que gerentes de TI entendam de forma mais clara em que estágio a sua empresa se encontra.
 
 ### **Conclusão**
 

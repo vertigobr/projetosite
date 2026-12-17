@@ -42,7 +42,7 @@ Não é por acaso que a [Lei Geral de Proteção de Dados](/como-a-cultura-devse
 ## **Conexão e integração**
 
 Para empresas de bens de consumo, todos os esforços conduzidos com relação às soluções digitais devem ser em prol da **satisfação do cliente**. Desde a origem do produto até a forma como eles são entregues, por exemplo.
-A I[ntegração de sistemas e gerenciamento de APIs](/integracao-de-sistemas-e-gerenciamento-de-apis/) permitem que empresas de bens de consumo alavanquem seus negócios ao estruturar soluções móveis seguras e escaláveis e possibilitam a criação de parcerias entre empresas ou setores, além de novos canais de atendimento ao consumidor e desenvolvimento de novos modelos de receita. 
+A Integração de sistemas e gerenciamento de APIs permitem que empresas de bens de consumo alavanquem seus negócios ao estruturar soluções móveis seguras e escaláveis e possibilitam a criação de parcerias entre empresas ou setores, além de novos canais de atendimento ao consumidor e desenvolvimento de novos modelos de receita. 
 Os ganhos são expressivos na medida em que se aproveita todo o ecossistema da organização, como colaboradores, prestadores de serviço, cadeia de suprimentos, entre outros. Ao valorizar a experiência do consumidor encabeçada pela Transformação Digital, sua empresa se coloca em destaque.
 
 ## **Renovação da infraestrutura existente**
@@ -79,12 +79,12 @@ Além da adaptação de novas metodologias para o sucesso do DevOps, ainda é pr
 - Superação da resistência cultural contínua.
 
 A boa notícia é que superar os desafios de infraestrutura é mais fácil do que superar os entraves culturais.
-As [soluções DevOps](/devops/) da Vertigo possibilitam ganho de **escalabilidade e agilidade** para seu negócio através do provisionamento de infraestrutura e serviços em nuvem. Ao levar o modelo de gestão de TI *cloud native* para o seu *data center* privado, você acelera a entrega de valor.
+As [soluções DevOps](/tag/devops/) da Vertigo possibilitam ganho de **escalabilidade e agilidade** para seu negócio através do provisionamento de infraestrutura e serviços em nuvem. Ao levar o modelo de gestão de TI *cloud native* para o seu *data center* privado, você acelera a entrega de valor.
 O desenvolvimento de Plataformas Digitais otimizadas unificam modelos de negócios e experiência digital, conectam clientes, funcionários e parceiros em um só lugar e possibilitam ter insights com as informações do comportamento digital dos usuários. Você vai poder proporcionar uma **experiência digital personalizada para a sua audiência e ter uma visão completa de toda a jornada do seu cliente**.
 Sendo assim, entre em contato conosco para saber mais sobre estas soluções e como podemos ajudar a sua empresa. [Fale com nossos especialistas.](/contato/)
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

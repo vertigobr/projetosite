@@ -40,7 +40,7 @@ Apesar destes questionamentos, as vantagens do Kubernetes são múltiplas, inclu
 ## Desafios do monitoramento multicloud
 
 Embora muitas empresas tenham migrado para a nuvem por causa de sua visibilidade aprimorada, monitorar multicloud pode ser um desafio, afinal a adaptação de ferramentas específicas torna o gerenciamento da infraestrutura mais complexo do que o necessário.
-No entanto, os provedores estão ajudando a resolver esses problemas. Por exemplo, o [**Docker Enterprise**](/docker/) moderniza suas aplicações e facilita a migração para a nuvem. Além disso, promove a aceleração da entrega de novas tecnologias, aumenta os níveis de segurança ponta a ponta e reduz o custo da operação de TI com a plataforma ideal para a implantação de DevOps.
+No entanto, os provedores estão ajudando a resolver esses problemas. Por exemplo, o [**Docker Enterprise**](/tag/docker/) moderniza suas aplicações e facilita a migração para a nuvem. Além disso, promove a aceleração da entrega de novas tecnologias, aumenta os níveis de segurança ponta a ponta e reduz o custo da operação de TI com a plataforma ideal para a implantação de DevOps.
 Com a implementação desta solução, sua organização terá adotado medidas adicionais para aumentar a segurança ao utilizar ferramentas para medir e analisar dados de várias nuvens, além de uma equipe disponível que responderá rapidamente às ameaças.
 
 ## Aceleração do seu negócio
@@ -74,7 +74,7 @@ Todos os principais provedores de nuvem oferecem suporte ao Kubernetes. Centenas
 ## Conclusão
 
 O uso de Kubernetes está crescendo e suas vantagens são claras. As organizações podem se beneficiar da integração entre segurança e um gerenciamento facilitado de multicloud, ao mesmo tempo, em que preparam seus negócios para o futuro. Isso, junto com outros benefícios que incluem automação, produtividade e escalonamento aprimorados.
-Se você está pensando em usar Kubernetes, encare este artigo como um sinal para começar! Como o principal parceiro Mirantis no Brasil, empresa proprietária da Docker Enterprise, nós da Vertigo Tecnologia estamos totalmente aptos para oferecer e implantar a verdadeira [transformação cloud native](/solucoes/cloud_native/) e a melhor gestão de Kubernetes para a sua empresa.
+Se você está pensando em usar Kubernetes, encare este artigo como um sinal para começar! Como o principal parceiro Mirantis no Brasil, empresa proprietária da Docker Enterprise, nós da Vertigo Tecnologia estamos totalmente aptos para oferecer e implantar a verdadeira [transformação cloud native](/solucoes/) e a melhor gestão de Kubernetes para a sua empresa.
 Conte com a nossa expertise, em parceria com a Docker, para ajudá-lo a adotar uma esteira de conteinerização Kubernetes. [Fale com nossos especialistas](/contato/) e transforme a sua TI ao reduzir a complexidade da sua nuvem!
 
 ##

@@ -38,6 +38,6 @@ The Whistleblowing Channel **should not be used** for emergency communications, 
 
 Complaints made in bad faith, containing false or unfounded information, may result in **disciplinary action and legal liability**.
 
-For complaints, suggestions, compliments, requests, and constructive criticism, please use the appropriate page [**by clicking here**](/en/ombudsman/).
+For complaints, suggestions, compliments, requests, and constructive criticism, please use the appropriate page [**by clicking here**](/en/ouvidoria/).
 
 Your contribution is essential so that we can continue building a Vertigo that is honest, ethical, and respected.

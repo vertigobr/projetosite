@@ -26,7 +26,7 @@ Accepting and understanding that systems can fail, and that this will eventually
 
 To keep the article focused, we will concentrate on systems that run on servers, such as those responsible for banking operations, purchasing products or services, among others.
 
-About 20 years ago, I used to oversee the deployment of systems on Windows NT servers and even mainframes. Over the decades, we have had powerful tools at our disposal, such as stable and easy-to-use Linux servers, containers, and orchestrators (like [Kubernetes](/en/how-to-use-custom-metrics-in-kubernetes-horizontal-pod-autoscaler-hpa/) ).
+About 20 years ago, I used to oversee the deployment of systems on Windows NT servers and even mainframes. Over the decades, we have had powerful tools at our disposal, such as stable and easy-to-use Linux servers, containers, and orchestrators (like [Kubernetes](/en/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/) ).
 
 However, it is not uncommon to find IT teams still adopting behaviors similar to those of the distant past, such as: **observing and containing damage**.
 
@@ -54,7 +54,7 @@ We have already accepted that it is not possible to have total control over the 
 
 So what do you think about teaching these applications to recognize when they are not feeling well and to request assistance, just like an injured player in a football match asks to be substituted? Or empowering them to protect themselves from potential harm and even take care of themselves, administering their own medication, before their **condition worsens**?
 
-Believe me, **this is entirely feasible , and I'm about to share with you this strategy for keeping** **Vertigo** 's client applications always available without the cost of an on-call team, simply by using [Kubernetes](/en/Implementing-microservices-with-Kubernetes%3A-creating--testing--and-sharing-Helm-charts---Part-2/).
+Believe me, **this is entirely feasible , and I'm about to share with you this strategy for keeping** **Vertigo** 's client applications always available without the cost of an on-call team, simply by using [Kubernetes](/en/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/).
 
 **Self-healing** is the ability of an environment to automatically correct and prevent failures, ensuring the availability and reliability of its applications.
 
@@ -162,7 +162,7 @@ The maturity of this process can be enhanced when it is possible to rely on the 
 
 For over two decades, Vertigo has been operating in the market, providing revolutionary solutions and contributing to the improvement of companies' results in different sectors.
 
-Within our portfolio of collaborations, [Mirantis Kubernetes](/en/partnerships/Mirantis/) offers container-based solutions that can reduce costs and improve team efficiency.
+Within our portfolio of collaborations, [Mirantis Kubernetes](/en/parceiros/) offers container-based solutions that can reduce costs and improve team efficiency.
 
 Get in touch with our team of specialized professionals, clarify your doubts, and gain access to the most effective solutions to boost your company's projects.
 

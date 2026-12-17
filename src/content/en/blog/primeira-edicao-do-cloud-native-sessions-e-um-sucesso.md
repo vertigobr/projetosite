@@ -45,7 +45,7 @@ In this way, he highlighted that companies that choose to migrate their infrastr
 
 ### Each company has its own level of cloud-native maturity and specific needs.
 
-Throughout the presentation, Richard highlighted that each company has its own unique characteristics when it comes to using a cloud-based operating model. It's important to conduct a [technical analysis](/en/us/) to understand the company's level of cloud-native maturity, as well as to develop a strategy for initiating cloud solution implementations.
+Throughout the presentation, Richard highlighted that each company has its own unique characteristics when it comes to using a cloud-based operating model. It's important to conduct a [technical analysis](/en/sobre/) to understand the company's level of cloud-native maturity, as well as to develop a strategy for initiating cloud solution implementations.
 
 ## Challenges: main customer objections to adopting cloud solutions
 
@@ -55,7 +55,7 @@ Answering one of the questions asked by the participants, Richard commented on t
 
 > *“The migration movement already exists; at some point, the company will have to go to the cloud. It’s important to understand the need, the company’s ‘go-to marketing’ strategy. In other words, what are the challenges this company faces? What is its offering? Is it a transformative company, or does it want to reach that level?”* the speaker asked.
 
-Richard concluded by saying that many objections stem from fear and not knowing how to take the first step, and reinforced the importance of the [partnership with Vertigo](/en/partnerships/hashicorp/) , which offers all the know-how to implement solutions according to the client's maturity level.
+Richard concluded by saying that many objections stem from fear and not knowing how to take the first step, and reinforced the importance of the [partnership with Vertigo](/en/parceiros/) , which offers all the know-how to implement solutions according to the client's maturity level.
 
 Bruno Badini added that many companies have not yet begun to discuss the move to cloud migration, increasing the risk of substantial losses when using local data centers.
 
@@ -65,7 +65,7 @@ At the end of the event, Vertigo held a raffle for a Fast Consulting session for
 
 ### The second edition of Cloud Native Sessions will be in May and will feature our partner Kong as a guest, don't miss it!
 
-The second Cloud Native Sessions meeting will be on May 04th at 15 PM and will feature our [partner Kong](/en/partnerships/kong/) . If you want to know the latest trends in API management and integration, this edition is for you!
+The second Cloud Native Sessions meeting will be on May 04th at 15 PM and will feature our [partner Kong](/en/parceiros/) . If you want to know the latest trends in API management and integration, this edition is for you!
 
 [](https://bit.ly/3LZKoYL)
 
@@ -77,4 +77,4 @@ Min Kyung Chung, Senior Customer Experience Manager at Kong, will be our guest s
 
 Companies that are beginning to migrate their infrastructure to the cloud use open source solutions to take the first steps; however, as they grow, they become necessary to use enterprise solutions.
 
-[Speak with the](/en/partnerships/hashicorp/) Vertigo team of experts; we are prepared to implement the best solutions and be the right-hand partner for companies seeking to implement digital transformation.
+[Speak with the](/en/parceiros/) Vertigo team of experts; we are prepared to implement the best solutions and be the right-hand partner for companies seeking to implement digital transformation.

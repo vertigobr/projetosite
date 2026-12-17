@@ -27,8 +27,8 @@ We know that the start of each year signifies the renewal of cycles, representin
 
 **Read more**
 
-- [Utilities Sector: Digital Transformation through Artificial Intelligence](/en/utilities-sector-digital-transformation-through-artificial-intelligence/)
-- [Digital transformation in the insurance sector and the use of chatbots.](/en/Digital-transformation-in-the-insurance-sector-and-the-use-of-chatbots./)
+- [Utilities Sector: Digital Transformation through Artificial Intelligence](/en/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/)
+- [Digital transformation in the insurance sector and the use of chatbots.](/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/)
 
 ## A favorable scenario for new Digital Transformation strategies.
 
@@ -66,7 +66,7 @@ Cloud-native platforms are technologies that enable the construction of new, res
 
 Cloud-native platforms improve upon the traditional approach of migrating an infrastructure to the cloud, which often results in an inefficient process, fails to leverage the benefits of cloud computing, and adds complexity to maintenance.
 
-You can learn more about cloud-native solutions through this [link](/en/solutions/cloud_native/).
+You can learn more about cloud-native solutions through this [link](/en/solucoes/).
 
 **5 – Composable Applications**
 
@@ -128,5 +128,5 @@ Get in touch; our sales team is ready to help your company achieve Digital Trans
 
 **Read also**
 
-- [ChatOps: Optimizing DevOps via Chatbots](/en/Chatbots-optimizing-DevOps-via-chatbots/)
-- [Applying Digital Transformation via Cloud Computing and DevOps](/en/Applying-digital-transformation-via-cloud-computing-and-DevOps./)
+- [ChatOps: Optimizing DevOps via Chatbots](/en/chatops-otimizando-o-devops-via-chatbots/)
+- [Applying Digital Transformation via Cloud Computing and DevOps](/en/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/)

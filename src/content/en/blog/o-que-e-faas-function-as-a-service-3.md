@@ -20,7 +20,7 @@ seo:
 
 - 27 May 2018
 
-Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run. In detail, it derives from philosophy. [Serverless](/en/Learn-about-serverless-BAAS-FAAS-and-container./), which delegates to the cloud computing provider the responsibility of provisioning a platform that allows the client to develop, run, and manage applications. In this way, the complexity of a person having to assemble and maintain the infrastructure, the current standard in the entire corporate market, is reduced. By building an application with this pattern, we implement the Serverless theory and create a native microservices architecture.
+Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run. In detail, it derives from philosophy. [Serverless](/en/conheca-serverless-baas-faas-e-conteiner/), which delegates to the cloud computing provider the responsibility of provisioning a platform that allows the client to develop, run, and manage applications. In this way, the complexity of a person having to assemble and maintain the infrastructure, the current standard in the entire corporate market, is reduced. By building an application with this pattern, we implement the Serverless theory and create a native microservices architecture.
 
 ## **Function-as-a-Service Providers**
 
@@ -52,13 +52,13 @@ Share:
 
 #### Latest Articles
 
-[
 
 
 
-](/en/AI-agents-in-credit-analysis/)
 
-[AI agents in credit analysis: faster decisions, healthier portfolios.](/en/AI-agents-in-credit-analysis/)
+
+
+AI agents in credit analysis: faster decisions, healthier portfolios.
 
 November 25th, 2026
 
@@ -66,17 +66,17 @@ November 25th, 2026
 
 ](/en/AI-agents--legacy-systems--MCP-servers/)
 
-[How AI agents operate on legacy systems without requiring rewriting: the role of MCP Servers and the AI ​​Gateway.](/en/AI-agents--legacy-systems--MCP-servers/)
+How AI agents operate on legacy systems without requiring rewriting: the role of MCP Servers and the AI ​​Gateway.
 
 November 12th, 2026
 
-[
 
 
 
-](/en/AI-and-people-management--upskilling--reskilling/)
 
-[AI and People Management: The Imperative of Upskilling, Reskilling, and Organizational Redesign](/en/AI-and-people-management--upskilling--reskilling/)
+
+
+AI and People Management: The Imperative of Upskilling, Reskilling, and Organizational Redesign
 
 October 22th, 2026
 
@@ -84,7 +84,7 @@ October 22th, 2026
 
 ](/en/AI-financial-compliance-agents/)
 
-[AI agents in financial compliance: how to automate regulatory monitoring without sacrificing auditability.](/en/AI-financial-compliance-agents/)
+AI agents in financial compliance: how to automate regulatory monitoring without sacrificing auditability.
 
 October 14th, 2026
 
@@ -92,9 +92,9 @@ October 14th, 2026
 
 ![](../../../assets/img/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)
 
-](/en/Conversational-AI-in-insurance-companies%3A-chatbot-vs.-autonomous-agent/)
+](/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
-[Conversational AI in insurance companies: how to move from reactive chatbots to contextual agents.](/en/Conversational-AI-in-insurance-companies%3A-chatbot-vs.-autonomous-agent/)
+[Conversational AI in insurance companies: how to move from reactive chatbots to contextual agents.](/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
 September 28th, 2026
 
@@ -102,7 +102,7 @@ September 28th, 2026
 
 ](/en/Transparency-report-on-equal-pay--2nd-semester-2026/)
 
-[Vertigo publishes Transparency and Equal Pay Report between Men and Women – 2nd Semester 2026](/en/Transparency-report-on-equal-pay--2nd-semester-2026/)
+[Vertigo publishes Transparency and Equal Pay Report between Men and Women – 2nd Semester 2026](/en/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
 
 September 22th, 2026
 

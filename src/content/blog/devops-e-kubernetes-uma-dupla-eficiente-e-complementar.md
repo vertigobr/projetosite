@@ -46,7 +46,7 @@ Mas e quando as equipes ficam restritas por conta das suas ferramentas e o DevOp
 
 ## Kubernetes é ideal para migrar sua infraestrutura DevOps para a Nuvem
 
-O Kubernetes é um ótimo aliado para ajudar na transição da infraestrutura para nuvens públicas, como por exemplo a [AWS, presente em soluções da Vertigo](/parcerias/aws/).
+O Kubernetes é um ótimo aliado para ajudar na transição da infraestrutura para nuvens públicas, como por exemplo a [AWS, presente em soluções da Vertigo](/parceiros/).
 
 Quando o pipeline está implementado, ele pode agilizar os processos da sua empresa, contudo, muitos deles podem ser remendados a partir de uma variedade de ferramentas independentes. Para integrar essas ferramentas, a conteinerização é uma solução bastante eficiente.
 
@@ -68,7 +68,7 @@ Utilizar containers e microsserviços aceleram o desenvolvimento e permitem modi
 
 **Leia mais**
 
-- [Descubra o índice de maturidade DevOps da sua empresa](/indice-de-maturidade-devops/)
+- Descubra o índice de maturidade DevOps da sua empresa
 - [GitOps: da automação à integração contínua](/gitops-da-automacao-a-integracao-continua/)
 
 ## A Vertigo tem soluções para criar sua infraestrutura sob demanda
@@ -77,6 +77,6 @@ Escolher o parceiro ideal para realizar o processo de Transformação Digital na
 
 Já vimos que é de suma importância implementar o DevOps de forma correta. Além disso, o Kubernetes disponibiliza a funcionalidade de catálogo de autoatendimento, permitindo assim a criação de uma infraestrutura sob demanda.
 
-Aqui na Vertigo trabalhamos com parceiros qualificados como a [Weaveworks](/parcerias/weaveworks/) para realizar o gerenciamento de cluster Kubernetes, também somos especialistas em serviços em nuvem, proporcionando a utilização de recursos da [AWS](https://aws.amazon.com/pt/), que são expostos por meio de serviços abertos e padrões de API.
+Aqui na Vertigo trabalhamos com parceiros qualificados como a [Weaveworks](/parceiros/) para realizar o gerenciamento de cluster Kubernetes, também somos especialistas em serviços em nuvem, proporcionando a utilização de recursos da [AWS](https://aws.amazon.com/pt/), que são expostos por meio de serviços abertos e padrões de API.
 
 Sua empresa já utiliza Kubernetes e faz parte da cultura DevOps? Entre em contato com o nosso time, teremos o prazer em te ajudar.

@@ -46,7 +46,7 @@ Furthermore, legacy systems and weak integrations reduce responsiveness and dela
 ### **Integrating AI into regulated environments with secure APIs.**
 
 This is where APIs take on a strategic role.
-They standardize and control the [**data access**](/en/DevSecOps%3A-How-can-public-agencies-protect-their-cloud-infrastructure/), creating an auditable channel between AI systems and models.
+They standardize and control the [**data access**](/en/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/), creating an auditable channel between AI systems and models.
 
 With centralized authentication, versioning, and logs, it's possible to ensure that AI uses only authorized information, with complete traceability—something essential in sectors that depend on trust and compliance.
 
@@ -63,7 +63,7 @@ With APIs mediating access to clinical databases, the entire workflow remains se
 
 ### **AI in regulated environments for fraud detection.**
 
-No [**financial and insurance sector**](/en/Risks-and-complexity-in-the-financial-and-insurance-sector/)AI is already a key ally in the fight against fraud.
+No **financial and insurance sector**AI is already a key ally in the fight against fraud.
 Machine learning-based systems analyze thousands of transactions in real time, identifying suspicious patterns and preventing losses before they occur.
 When these solutions are integrated with secure APIs, the model learns continuously without exposing sensitive data, maintaining compliance with the LGPD (Brazilian General Data Protection Law) and other privacy regulations.
 
@@ -144,4 +144,4 @@ With the right APIs, governance ceases to be an obstacle and becomes a bridge be
 Organizations that adopt this vision build a sustainable competitive advantage based on trust, transparency, and data security.
 This is how Artificial Intelligence establishes itself as a strategic ally, not only for efficiency but also for credibility.
 
-Get in touch with the [**Vertigo Tecnologia team**](/en/us/) and discover how to apply AI in regulated environments in a safe, scalable, and fully compliant way.
+Get in touch with the [**Vertigo Tecnologia team**](/en/sobre/) and discover how to apply AI in regulated environments in a safe, scalable, and fully compliant way.

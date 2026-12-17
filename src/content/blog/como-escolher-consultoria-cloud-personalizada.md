@@ -30,7 +30,7 @@ A migração para a nuvem envolve muito mais do que mover servidores. Exige estr
 
 ### **Entendendo a consultoria cloud**
 
-Uma [**consultoria cloud**](/solucoes/cloud_native/) é o serviço especializado que apoia empresas no planejamento, implementação e otimização de soluções em nuvem. Uma consultoria eficaz atua desde o diagnóstico inicial até o acompanhamento pós-migração, promovendo governança, escalabilidade e segurança.
+Uma [**consultoria cloud**](/solucoes/) é o serviço especializado que apoia empresas no planejamento, implementação e otimização de soluções em nuvem. Uma consultoria eficaz atua desde o diagnóstico inicial até o acompanhamento pós-migração, promovendo governança, escalabilidade e segurança.
 
 ### **Por que personalizar é essencial**
 
@@ -110,7 +110,7 @@ Além dos ganhos técnicos, uma consultoria cloud personalizada pode transformar
 
 **Aceleração da transformação digital**
 
-Com uma [**consultoria cloud especializada**](/parcerias/aws/), sua empresa consegue acelerar lançamentos, escalar serviços, explorar novos mercados e responder com agilidade às mudanças do setor.
+Com uma [**consultoria cloud especializada**](/parceiros/), sua empresa consegue acelerar lançamentos, escalar serviços, explorar novos mercados e responder com agilidade às mudanças do setor.
 
 **Redução de custos e aumento de eficiência**
 

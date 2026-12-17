@@ -28,7 +28,7 @@ Boa leitura.
 
 Quando se fala em tendências de tecnologia, é bom saber que as empresas buscam se posicionar no mercado e ter um diferencial, considerando esse fator, é importante observar o que especialistas no assunto recomendam.
 
-[Soluções em nuvem](/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) seguem como um pilar dentro da estratégia de inovação para empresas. Migrar sua infraestrutura para a nuvem é um processo que requer [parceiros especializados](/solucoes/cloud_native/) na implementação.
+[Soluções em nuvem](/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) seguem como um pilar dentro da estratégia de inovação para empresas. Migrar sua infraestrutura para a nuvem é um processo que requer [parceiros especializados](/solucoes/) na implementação.
 
 Confira a seguir algumas das tendências indicadas pela Gartner e veja como é possível beneficiar a sua empresa.
 
@@ -66,7 +66,7 @@ Individualmente, essas tendências são projetadas para proporcionar novas oport
 
 ## Empresas seguirão aplicando a observabilidade
 
-De acordo com o estudo realizado pela Gartner, até 2026, aproximadamente 70% das organizações que aplicaram a [observabilidade](/project/resiliencia-observabilidade/) com sucesso terão mais agilidade na tomada de decisões.
+De acordo com o estudo realizado pela Gartner, até 2026, aproximadamente 70% das organizações que aplicaram a [observabilidade](/materiais/) com sucesso terão mais agilidade na tomada de decisões.
 
 O método de monitoramento utilizado na TI tradicional contém diversos entraves que dificultam o crescimento das empresas.
 

@@ -71,4 +71,4 @@ Virtualização das API traz alguns benefícios, tais como:
 - Testar cenários do mundo real, sem o risco;
 - Eliminar a necessidade de desenvolvedores individuais para escrever e reescrever suas próprias simulações.
 
-Experimente essa solução e teste sua API com a virtualização, assim você consegue mais eficiência e economia, com mais segurança para seus sistemas. E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital)  temos uma longa experiência em projetos dessa natureza.
+Experimente essa solução e teste sua API com a virtualização, assim você consegue mais eficiência e economia, com mais segurança para seus sistemas. E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital)  temos uma longa experiência em projetos dessa natureza.

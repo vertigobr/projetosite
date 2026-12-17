@@ -70,7 +70,7 @@ Dessa forma economiza-se muito com recursos de automação e entrega, além de r
 
 Por essas razões, adotar DevOps com o apoio de contêineres é uma decisão óbvia (ou mesmo imprescindível). E a Vertigo é a única Consulting Partner da Docker na América Latina, estamos prontos para te ajudar.
 
-[Confira nossa página sobre o Docker CE e EE! Saiba todos os benefícios dessa tecnologia!](/docker/)
+[Confira nossa página sobre o Docker CE e EE! Saiba todos os benefícios dessa tecnologia!](/tag/docker/)
 
 ## Como DevOps pode alavancar seus resultados
 

@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-As organizations begin their digital transformation, the first step in designing and executing their initiatives is often the adoption of... [API approach](/en/How-to-make-a-successful-API/)This, along with Agile and DevOps practices, is at the heart of the transformation. APIs provide a clear framework for implementing and driving DevOps, which brings agility to software releases.
+As organizations begin their digital transformation, the first step in designing and executing their initiatives is often the adoption of... API approachThis, along with Agile and DevOps practices, is at the heart of the transformation. APIs provide a clear framework for implementing and driving DevOps, which brings agility to software releases.
 However, it is necessary to ensure that APIs are validated and the application is not slow. With the agile methodology, the challenge arises of keeping all stakeholders in sync. Therefore, to stay up-to-date, it is necessary to verify and apply security protections dynamically.
 If these practices are not carefully considered, the agility of DevOps can result in hidden APIs, beyond the reach of corporate IT. This creates an opening for cybercrime: according to Mark O'Neill, Vice President Analyst at [Gartner Research](https://www.gartner.com)The misuse of APIs will be the most frequent attack vector in 2022.
 In other words, even if all your API usage is internal, security issues can still arise. With that in mind, we've compiled a list of best practices for securing an API or web service. Keep reading our article to find out more!
@@ -81,7 +81,7 @@ If a consumer of your API accidentally exposes their key or if it is misinterpre
 
 ## Standardize authentication across your services.
 
-We've seen major players like Google, Microsoft, and Amazon standardize the authorization and authentication process for their APIs. Follow their example and consider a centralized way to do this, such as using an [API gateway](/en/API-gateway-or-API-management/) , for example, or a dedicated entry point to handle authentication requests.
+We've seen major players like Google, Microsoft, and Amazon standardize the authorization and authentication process for their APIs. Follow their example and consider a centralized way to do this, such as using an [API gateway](/en/api-gateway-ou-api-management/) , for example, or a dedicated entry point to handle authentication requests.
 
 ## Monitor your APIs with Kong Manager.
 
@@ -118,10 +118,10 @@ If your API relies on third-party APIs, consider implementing a solution like Ko
 We are official partners of Kong and specialists in Kong Enterprise Edition (EE), working on implementation in large technological projects across various sectors such as industry, government, financial services, consumer goods, and more.
 Companies such as Icatu Seguros, Ipiranga, ABInBev, and the Public Prosecutor's Office of Rio de Janeiro have benefited from our systems integration and API management strategies.
 Count on us to design, create, and manage your digital projects, achieve more agile mobile applications, develop new business models, monetize your digital venture, connect your ecosystem, and lead your company to market success!
-To learn more about systems integration, API management and security, and how all of this can help your business, [talk to our experts](/en/us/)We'll be happy to help you.
+To learn more about systems integration, API management and security, and how all of this can help your business, [talk to our experts](/en/sobre/)We'll be happy to help you.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)'
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)'
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -31,7 +31,7 @@ Good reading!
 
 **Read more**
 
-- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./)
+- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/)
 
 ## The use of e-commerce encourages Digital Transformation in the hygiene and beauty sector.
 
@@ -43,7 +43,7 @@ The exponential increase in sales via e-commerce, according to global research, 
 
 Nationally, a survey by the Brazilian Association of Electronic Commerce (ABComm) indicated an increase [in e-commerce consumption](https://g1.globo.com/economia/noticia/2021/02/26/com-pandemia-comercio-eletronico-tem-salto-em-2020-e-dobra-participacao-no-varejo-brasileiro.ghtml) due to the quarantine, and this trend continued for months. The health and pharmaceutical sector saw a 6,3% increase in consumption.
 
-At this point, the adoption of technologies such as [messaging services and chatbots](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./) are strong allies in bridging the gap between the company and its customers. Through API integrations, present in [Takeblip's solutions](/en/partnerships/take-blip/) , there are ideal options for those who use e-commerce.
+At this point, the adoption of technologies such as [messaging services and chatbots](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/) are strong allies in bridging the gap between the company and its customers. Through API integrations, present in [Takeblip's solutions](/en/parceiros/) , there are ideal options for those who use e-commerce.
 
 ## Hygiene and beauty companies are becoming more connected with digital solutions.
 
@@ -97,4 +97,4 @@ Get in touch with our sales team; we'll be happy to help you close successful de
 
 **Read also**
 
-- [DXP, CMS, or Portal: Which is the best tool for creating impactful digital journeys?](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/)
+- [DXP, CMS, or Portal: Which is the best tool for creating impactful digital journeys?](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/)

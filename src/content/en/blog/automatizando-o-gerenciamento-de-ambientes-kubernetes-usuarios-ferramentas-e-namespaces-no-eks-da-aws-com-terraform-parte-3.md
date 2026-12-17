@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-In articles [part 1](/en/From-manifests-to-Helm-charts%3A-understanding-the-advantages-for-Kubernetes-microservices--part-1./) and [part 2](/en/Implementing-microservices-with-Kubernetes%3A-creating--testing--and-sharing-Helm-charts---Part-2/) , we delve deep into the world of Helm Charts, exploring their crucial role in simplifying and improving the deployment and management of Kubernetes microservices.
+In articles [part 1](/en/de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1/) and [part 2](/en/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/) , we delve deep into the world of Helm Charts, exploring their crucial role in simplifying and improving the deployment and management of Kubernetes microservices.
 
 We discussed the importance of Helm and Helm Charts, as well as the common challenges that Helm Charts help overcome in the context of Kubernetes microservices.
 
@@ -26,7 +26,7 @@ In the second part, we focus on creating and customizing Helm Charts, highlighti
 
 Now, in the third part of this series, we're going to take it a step further and explore how we can automate the management of Kubernetes environments.
 
-We will focus on using Terraform, an infrastructure-as-code tool, to manage Kubernetes resources on [AWS](/en/AWS-in-Brazil%3A-Cloud-solution-optimizes-infrastructure-and-expands-mobility./) EKS . We will cover topics such as creating an EKS cluster on AWS with Terraform, managing namespaces, creating users and assigning permissions, and deploying tools to the EKS cluster using Helm and Terraform.
+We will focus on using Terraform, an infrastructure-as-code tool, to manage Kubernetes resources on [AWS](/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) EKS . We will cover topics such as creating an EKS cluster on AWS with Terraform, managing namespaces, creating users and assigning permissions, and deploying tools to the EKS cluster using Helm and Terraform.
 
 ## Using Terraform to manage Kubernetes resources on AWS EKS
 
@@ -102,7 +102,7 @@ All the code used in this series of articles is available in our [GitHub](https:
 
 ## Implement Kubernetes solutions with Vertigo Tecnologia.
 
-Vertigo Tecnologia has experienced specialists in the implementation of [Kubernetes solutions](/en/partnerships/Mirantis/) , as well as partnerships with companies recognized for their excellence in the market.
+Vertigo Tecnologia has experienced specialists in the implementation of [Kubernetes solutions](/en/parceiros/) , as well as partnerships with companies recognized for their excellence in the market.
 
 Containerize your applications and have an automated infrastructure that can be replicated across various environments in a practical and secure way.
 

@@ -20,11 +20,11 @@ seo:
 
 Hoje em dia os ambientes de infraestrutura são vivos, pois existe a constante necessidade de mudanças dentro de infraestrutura dentro deles, seja por mudanças de escopo, adição ou remoção de recursos, por experimentação, ou até mesmo para a manutenção,  seja eles em clouds públicas ou em clouds privadas.
 
-Essas pequenas necessidades de mudanças ou correções constantes em ambientes já estabelecidos, consolidados e gerenciados pelo [**Terraform**](/parcerias/hashicorp/), muitas vezes quando não trabalhadas da melhor forma, podem causar dor de cabeça aos administradores de tais ambientes.
+Essas pequenas necessidades de mudanças ou correções constantes em ambientes já estabelecidos, consolidados e gerenciados pelo [**Terraform**](/parceiros/), muitas vezes quando não trabalhadas da melhor forma, podem causar dor de cabeça aos administradores de tais ambientes.
 
 ## **Terraform com AWS**
 
-Vamos pensar no seguinte cenário: Temos um grande ambiente gerenciado pelo **Terraform na** [**AWS**](/parcerias/aws/), com mais de **200 recursos** gerenciados pela Terraform, EBS, EC2, Lambda, Loadbalancer e etc.
+Vamos pensar no seguinte cenário: Temos um grande ambiente gerenciado pelo **Terraform na** [**AWS**](/parceiros/), com mais de **200 recursos** gerenciados pela Terraform, EBS, EC2, Lambda, Loadbalancer e etc.
 
 Com isso, temos um **EBS de 5TB** no qual foi solicitado o delete deste recurso que não será mais utilizado, bem como para evitar custos desncessaŕios. Por isso, vamos citar algumas práticas de remoção de recursos que podem nos causar problema e que normalmente são utilizadas:
 
@@ -86,7 +86,7 @@ Para mais informações podemos acesse o [tutorial da HashiCorp](https://develop
 
 A Vertigo Tecnologia tem parcerias de sucesso com as melhores provedoras de soluções inovadoras do mercado, sendo assim o braço direito de grandes empresas do setor público e privado.
 
-O [Terraform da HashiCorp](/parcerias/hashicorp/) está presente em nosso portfólio de soluções inteligentes, sendo ideal para empresas que precisam automatizar seus processos e sua infraestrutura.
+O [Terraform da HashiCorp](/parceiros/) está presente em nosso portfólio de soluções inteligentes, sendo ideal para empresas que precisam automatizar seus processos e sua infraestrutura.
 
 Quer gerar redução de custos e ter uma tecnologia de ponta para proteger sua empresa? A Vertigo tem as melhores soluções e atua há mais de 20 anos no mercado, com a expertise necessária para entregar os melhores resultados.
 

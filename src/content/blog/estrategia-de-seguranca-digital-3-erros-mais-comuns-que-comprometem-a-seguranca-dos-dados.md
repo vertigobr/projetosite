@@ -52,7 +52,7 @@ Neste [ebook](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecop
 
 Profissionais DevSecOps são responsáveis por implementar soluções bem fundamentadas e buscam ferramentas poderosas para ajudar nesse processo.
 
-Conheça as vantagens na implementação do [HashiCorp Vault](/parcerias/hashicorp/), presente nas soluções da Vertigo Tecnologia.
+Conheça as vantagens na implementação do [HashiCorp Vault](/parceiros/), presente nas soluções da Vertigo Tecnologia.
 
 Veja como os processos de segurança de uma empresa devem ser tratados com seriedade e planejados através de uma estratégia DevSecOps bem definida.
 

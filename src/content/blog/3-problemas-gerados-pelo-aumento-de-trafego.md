@@ -35,7 +35,7 @@ Esse é apenas um exemplo do que uma campanha de e-mail pode fazer no volume de 
 
 ## 2. Ineficiência das campanhas de marketing
 
-Se um usuário clica em um anúncio em uma rede social ou vai atras de um produto/serviço online e é direcionado para um site que está apresentando falhas ou lentidão, ele certamente o abandonará! É esse o nosso comportamento diário, é isso que nós fazemos todos os dias, é claro que dependendo da nossa necessidade vamos ter mais ou menos paciência para esperar aquela aplicação responder. Importante é saber o que é [ser rápido o suficiente no mundo digital](/rapido-suficiente-mundo-digital). Isso porque os usuários de internet, estão mais exigentes em relação ao desempenho de sites e aplicações devido ao fato de suas rotinas estarem mais agitadas. Já que eles não têm muito tempo sobrando para ficar esperando um aplicativo lento carregar.
+Se um usuário clica em um anúncio em uma rede social ou vai atras de um produto/serviço online e é direcionado para um site que está apresentando falhas ou lentidão, ele certamente o abandonará! É esse o nosso comportamento diário, é isso que nós fazemos todos os dias, é claro que dependendo da nossa necessidade vamos ter mais ou menos paciência para esperar aquela aplicação responder. Importante é saber o que é ser rápido o suficiente no mundo digital. Isso porque os usuários de internet, estão mais exigentes em relação ao desempenho de sites e aplicações devido ao fato de suas rotinas estarem mais agitadas. Já que eles não têm muito tempo sobrando para ficar esperando um aplicativo lento carregar.
 
 ## 3.Perda de recursos financeiros
 
@@ -53,6 +53,6 @@ Ter um alto volume de acessos significa que você não vai conseguir prever o co
 
 ## Conclusão
 
-Como você pôde perceber, o aumento do volume de tráfego pode gerar uma série de problemas, se a empresa não estiver devidamente preparada. Para evitá-los os gestores devem fazer com que os times de TI e marketing atuem de forma conjunta. Além disso, os problemas tendem a ser minimizados se eles adotarem um sistema de gestão de performance digital, como o [Dynatrace](/dynatrace), que alerte sobre os picos de tráfego, faça um teste de carga no site, dê rastreabilidade aos sistemas conectados e auxilie na preparação do site ou aplicação para as campanhas de marketing.
+Como você pôde perceber, o aumento do volume de tráfego pode gerar uma série de problemas, se a empresa não estiver devidamente preparada. Para evitá-los os gestores devem fazer com que os times de TI e marketing atuem de forma conjunta. Além disso, os problemas tendem a ser minimizados se eles adotarem um sistema de gestão de performance digital, como o [Dynatrace](/tag/dynatrace/), que alerte sobre os picos de tráfego, faça um teste de carga no site, dê rastreabilidade aos sistemas conectados e auxilie na preparação do site ou aplicação para as campanhas de marketing.
 
 ### E sua empresa, o que está fazendo para driblar os problemas gerados pelo aumento do volume de tráfego? Conte para a gente nos comentários!

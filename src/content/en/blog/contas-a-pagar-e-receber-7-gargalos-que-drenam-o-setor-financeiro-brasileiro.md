@@ -39,11 +39,11 @@ In many environments with legacy systems, reconciliation between internal record
 
 ### **2\. Lack of integration between ERP, banking systems, and payment APIs.**
 
-When financial management systems don't communicate with banking platforms and payment APIs in an automated way, the AP/AR flow becomes fragmented. Data needs to be exported, manually processed, and re-imported, which increases the risk of inconsistencies and lengthens the cycle time of each operation. The absence of a robust integration layer, such as a well-governed **[API Gateway](/en/APIS-insurance-and-finance-sector-innovation-with-Vertigo-technology/)** , is one of the main causes of this disconnect.
+When financial management systems don't communicate with banking platforms and payment APIs in an automated way, the AP/AR flow becomes fragmented. Data needs to be exported, manually processed, and re-imported, which increases the risk of inconsistencies and lengthens the cycle time of each operation. The absence of a robust integration layer, such as a well-governed **API Gateway** , is one of the main causes of this disconnect.
 
 ### **3\. Limited visibility of real-time cash flow.**
 
-Without a consolidated and up-to-date view of AP/AR (Accounts Payable/Receivables Management), managers operate with outdated information. This compromises decision-making regarding advances, negotiations with suppliers, fundraising, and liquidity management. In the **[financial sector](/en/Top-10-pain-points-in-the-financial-sector-and-how-technology-can-solve-them./)** , where timing is an asset, the lack of real-time visibility is a bottleneck with a direct impact on competitiveness.
+Without a consolidated and up-to-date view of AP/AR (Accounts Payable/Receivables Management), managers operate with outdated information. This compromises decision-making regarding advances, negotiations with suppliers, fundraising, and liquidity management. In the **[financial sector](/en/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/)** , where timing is an asset, the lack of real-time visibility is a bottleneck with a direct impact on competitiveness.
 
 ### **4\. Inefficient management of exceptions and disputes.**
 
@@ -71,7 +71,7 @@ The impact manifests itself in various ways, including increased Days Payable Ou
 
 Overcoming AP/AR bottlenecks requires a combination of process automation, API integration, data governance, and real-time monitoring. This approach eliminates the most high-risk manual steps, connects heterogeneous systems with traceability, and creates approval and reconciliation workflows that operate autonomously and are auditable.
 
-Adopting API Management platforms, such as **[Kong API Gateway](/en/Kong-API-support%3A-how-to-guarantee-security-and-performance-in-the-financial-sector./)** , is a structural step in this direction. It allows for centralized control over all AP/AR integrations, consistent application of security and compliance policies, and full visibility into data flows between internal and external systems. Combined with automation solutions and a microservices-oriented architecture, this layer transforms the AP/AR from an operational bottleneck into an efficiency asset.
+Adopting API Management platforms, such as **[Kong API Gateway](/en/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/)** , is a structural step in this direction. It allows for centralized control over all AP/AR integrations, consistent application of security and compliance policies, and full visibility into data flows between internal and external systems. Combined with automation solutions and a microservices-oriented architecture, this layer transforms the AP/AR from an operational bottleneck into an efficiency asset.
 
 The path is not simple, but it is possible with the right diagnosis, the right technology, and a partner with real experience in the financial sector.
 

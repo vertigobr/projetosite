@@ -52,7 +52,7 @@ Enquanto estiver no processo de migração, é essencial monitorar o desempenho 
 
 ## Como saber meu grau de maturidade em nuvem?
 
-A Vertigo Tecnologia disponibiliza o [Cloud Native Assessment](/cloud-native-assessment/), que indica o grau de maturidade em que a sua empresa se encontra e também por onde ela deve iniciar a sua estratégia de implementação.
+A Vertigo Tecnologia disponibiliza o Cloud Native Assessment, que indica o grau de maturidade em que a sua empresa se encontra e também por onde ela deve iniciar a sua estratégia de implementação.
 
 Através desse rápido teste, os gestores de TI serão capazes de ter uma noção básica do grau de maturidade em nuvem da empresa e saber como dar os primeiros passos para uma modernização.
 

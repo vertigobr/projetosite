@@ -42,7 +42,7 @@ A navegação é outro cuidado importante que deve ser tomado. Além da intuitiv
 
 ## 3. Guia de usabilidade da API
 
-Muitos problemas de usabilidade podem ser resolvidos com um documento **([confira 4 dicas para criar uma boa documentação](/4-dicas-para-aumentar-o-engajamento-na-sua-api))** que sirva de guia para o usuário. Por se tratar de um protocolo de livre configuração, se assim ela for programada, é importante disponibilizar um guia prático para solucionar dúvidas e ajudar o usuário a utilizar a API com maior eficiência. Focar na documentação também é um item importante.
+Muitos problemas de usabilidade podem ser resolvidos com um documento **([confira 4 dicas para criar uma boa documentação](/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/))** que sirva de guia para o usuário. Por se tratar de um protocolo de livre configuração, se assim ela for programada, é importante disponibilizar um guia prático para solucionar dúvidas e ajudar o usuário a utilizar a API com maior eficiência. Focar na documentação também é um item importante.
 
 ## 4. Testes frequentes
 

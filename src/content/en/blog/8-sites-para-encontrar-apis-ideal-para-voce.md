@@ -20,7 +20,7 @@ seo:
 
 We've compiled a list of 8 websites to help you find APIs that run various types of solutions in building your IT project. In addition, we've also reviewed each site to guide you.
 
-If you already know [what an API is](/en/What-is-API-Understand-it-in-a-simple-way./) , check out this content to learn how an [API Gateway and an API Manager](/en/API-gateway-or-API-management/) can enhance its use.
+If you already know [what an API is](/en/o-que-e-api-entenda-de-uma-maneira-simples/) , check out this content to learn how an [API Gateway and an API Manager](/en/api-gateway-ou-api-management/) can enhance its use.
 
 Also, check out our post about ["4 Tips to Increase Engagement on Your API"](https://blog.vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api/?_fs=c9fcaf60-1bbe-4917-9b91-b09869a8dc77) . If you're starting an **API** strategy , you need some models to use as a reference.
 
@@ -86,7 +86,7 @@ The site is organized into lists and highlights the most popular APIs; in additi
 
 **8:** [**Azure Marketplace**](https://docs.microsoft.com/pt-br/azure/?product=featured) **by Microsoft**
 
-These are APIs that revolve around Microsoft Azure, a platform dedicated to running various cloud applications for building innovative projects in pursuit of [digital transformation](/en/Digital-transformation%3A-are-you-ready/) . You can register for free on the platform.
+These are APIs that revolve around Microsoft Azure, a platform dedicated to running various cloud applications for building innovative projects in pursuit of [digital transformation](/en/transformacao-digital-voce-esta-pronto/) . You can register for free on the platform.
 
 The API can be accessed for various solutions, including Azure Kubernetes. If you are a developer, you will find quality material while browsing the website.
 

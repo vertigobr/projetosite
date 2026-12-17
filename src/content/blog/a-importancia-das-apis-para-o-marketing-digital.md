@@ -55,4 +55,4 @@ Dessa forma, é possível identificar o nicho dos visitantes de um blog e as emp
 
 Experimente ferramentas que possam unir a publicidade e APIs, teste diferentes soluções voltadas a ads, e continue analisando os resultados para conseguir alcançar o sucesso da sua campanha.
 
-E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital), além da parceria oficial com a WSO2 aqui no Brasil, a Vertigo possui know-how na plataforma da Mulesoft, o que nos dá longa experiência em projetos dessa natureza.
+E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital), além da parceria oficial com a WSO2 aqui no Brasil, a Vertigo possui know-how na plataforma da Mulesoft, o que nos dá longa experiência em projetos dessa natureza.

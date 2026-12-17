@@ -20,7 +20,7 @@ seo:
 
 Gartner , [a](https://www.gartner.com/en) company specializing in technology consulting, has mapped out the main technology trends for 2023. Organizations that want to get ahead of the competition and stay aligned with the best solutions on the market need to keep up-to-date on the main innovations in the sector.
 
-We can highlight that [cloud computing](/en/Cloud-IT-infrastructure%3A-why-should-I-automate-it/) continues as a strong trend, and through it, several other services also benefit and stand out on the list. We have prepared this article with the main technology trends to help companies seeking greater efficiency in their projects and cost reduction.
+We can highlight that [cloud computing](/en/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/) continues as a strong trend, and through it, several other services also benefit and stand out on the list. We have prepared this article with the main technology trends to help companies seeking greater efficiency in their projects and cost reduction.
 
 Good reading.
 
@@ -28,7 +28,7 @@ Good reading.
 
 When discussing technology trends, it's good to know that companies seek to position themselves in the market and have a competitive edge. Considering this factor, it's important to observe what experts in the field recommend.
 
-[Cloud solutions](/en/AWS-in-Brazil%3A-Cloud-solution-optimizes-infrastructure-and-expands-mobility./) remain a cornerstone of innovation strategies for companies. Migrating your infrastructure to the cloud is a process that requires specialized implementation [partners .](/en/solutions/cloud_native/)
+[Cloud solutions](/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) remain a cornerstone of innovation strategies for companies. Migrating your infrastructure to the cloud is a process that requires specialized implementation [partners .](/en/solucoes/)
 
 Below are some of the trends indicated by Gartner, and see how they can benefit your company.
 
@@ -36,9 +36,9 @@ Below are some of the trends indicated by Gartner, and see how they can benefit 
 
 According to Gartner, by 2027, more than 50% of companies will have their platforms in the cloud to accelerate their business initiatives.
 
-According to the consultancy, implementing a [cloud infrastructure](/en/Terraform%3A-Automate-your-cloud-infrastructure-in-code./) can enhance a company's business model, as the technology enables the integration of solutions that were previously implemented in isolation.
+According to the consultancy, implementing a [cloud infrastructure](/en/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/) can enhance a company's business model, as the technology enables the integration of solutions that were previously implemented in isolation.
 
-Adopting cloud infrastructures, such as those from [AWS](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) , provides greater organizational agility, speed of innovation, optimizes results, and strengthens a company's image in the market.
+Adopting cloud infrastructures, such as those from [AWS](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) , provides greater organizational agility, speed of innovation, optimizes results, and strengthens a company's image in the market.
 
 ## Integration between Superapps is emerging as part of technology trends.
 
@@ -66,7 +66,7 @@ Individually, these trends are designed to provide new opportunities and challen
 
 ## Companies will continue to apply observability.
 
-According to a study by Gartner, by 2026, approximately 70% of organizations that have successfully implemented [observability will have greater agility in decision-making.](/en/projects/resilience-observability/)
+According to a study by Gartner, by 2026, approximately 70% of organizations that have successfully implemented [observability will have greater agility in decision-making.](/en/materiais/)
 
 The monitoring method used in traditional IT has several drawbacks that hinder the growth of companies.
 
@@ -78,6 +78,6 @@ Companies that implement observability tend to achieve better results due to the
 
 Vertigo Tecnologia specializes in implementing cloud solutions for companies seeking better results.
 
-As companies need to innovate, there are teams that experience the daily routine of development based on methodologies such as [DevOps](/en/DevOps-tools%3A-5-tips-for-you-to-use-in-2022/) and [observability](/en/Applying-observability-in-Kubernetes/).
+As companies need to innovate, there are teams that experience the daily routine of development based on methodologies such as [DevOps](/en/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/) and [observability](/en/aplicando-a-observabilidade-no-kubernetes/).
 
 Speak with our team of experts; they are ready to answer your questions and help your company implement solutions that are trending in the IT market.

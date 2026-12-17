@@ -24,7 +24,7 @@ A necessidade de realizar entregas de alto impacto no menor tempo possível é p
 
 Para cumprir estes desafios, sem perder agilidade no desenvolvimento, é evidente a necessidade de adotar uma esteira de entrega contínua (pipeline).
 
-Metodologias ágeis como DevOps, aliadas a [ferramentas similares ao Docker](/docker/), ajudam a produzir uma esteira de entrega contínua inerentemente portável e simpática à adoção de qualquer nova tecnologia ou linguagem de programação.
+Metodologias ágeis como DevOps, aliadas a [ferramentas similares ao Docker](/tag/docker/), ajudam a produzir uma esteira de entrega contínua inerentemente portável e simpática à adoção de qualquer nova tecnologia ou linguagem de programação.
 
 Esse conjunto de procedimentos otimiza os departamentos de tecnologia das empresas, que antes estavam sobrecarregadas com demandas de atualização dos sistemas, estabilidade e disponibilidade desses ambientes.
 

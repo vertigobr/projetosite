@@ -55,7 +55,7 @@ Once this clarity of responsibility is defined, the next step is to ensure that 
 
 ### **Team Topologies as a Framework for Redesigning Work with AI Agents**
 
-The **[concept of Team Topologies](/en/agents-insurers-team-topologies/)** offers a structured path for this change by precisely defining team types and the interactions between them. Applied to operations with AI agents, this framework helps clarify who executes, who orchestrates, and who is responsible for critical decisions, reducing the ambiguity that typically arises when automation advances faster than governance.
+The **concept of Team Topologies** offers a structured path for this change by precisely defining team types and the interactions between them. Applied to operations with AI agents, this framework helps clarify who executes, who orchestrates, and who is responsible for critical decisions, reducing the ambiguity that typically arises when automation advances faster than governance.
 
 ### **AI Strategy and Governance as the Basis for Transition**
 

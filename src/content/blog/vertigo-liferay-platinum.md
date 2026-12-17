@@ -34,7 +34,7 @@ Um bom exemplo da robustez da plataforma é o case mundialmente aclamado [Carioc
 
 Muitas empresas já entenderam que o mundo mudou e a forma com a qual o cliente se comunica e consome também mudou. Hoje em dia os consumidores estão hiperconectados, de modo que ter uma excelente estratégia multicanais, já se tornou fator crítico de sucesso para muitas empresas.
 
-Para muitos especialistas uma eficiente estratégia multicanal, alicerçado por uma [boa ferramenta DXP](/liferay/), aliado a uma boa arquitetura de integração de sistemas, são as bases para a chamada Transformação Digital.
+Para muitos especialistas uma eficiente estratégia multicanal, alicerçado por uma [boa ferramenta DXP](/tag/liferay/), aliado a uma boa arquitetura de integração de sistemas, são as bases para a chamada Transformação Digital.
 
 [Saiba mais sobre Transformação Digital.](http://materiais.vertigo.com.br/4-estrategias-transformacao-digital)
 

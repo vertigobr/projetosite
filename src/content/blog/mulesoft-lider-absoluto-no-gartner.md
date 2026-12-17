@@ -17,7 +17,7 @@ seo:
   robots: "index, follow"
 ---
 
-A [MuleSoft](/mulesoft/), referência global em solução para conectividade entre sistemas e APIs, acabou de conquistar mais um grande feito. A empresa foi reconhecida como **líder no Quadrante Mágico do Gartner**, para **Plataforma de Integração Empresarial como Serviço** ([iPaaS](/o-que-e-ipaas/)). A empresa também foi nomeada três vezes consecutivas como líder no Quadrante Mágico do Gartner para **Full Life Cycle API Management**, tornando-se o único fornecedor reconhecido como líder em ambos os relatórios.
+A [MuleSoft](/tag/mulesoft/), referência global em solução para conectividade entre sistemas e APIs, acabou de conquistar mais um grande feito. A empresa foi reconhecida como **líder no Quadrante Mágico do Gartner**, para **Plataforma de Integração Empresarial como Serviço** ([iPaaS](/o-que-e-ipaas/)). A empresa também foi nomeada três vezes consecutivas como líder no Quadrante Mágico do Gartner para **Full Life Cycle API Management**, tornando-se o único fornecedor reconhecido como líder em ambos os relatórios.
 
 [Clique aqui e confira os relatórios na íntegra](https://www.mulesoft.com/lp/reports/gartner-magic-quadrant-leader)
 
@@ -38,7 +38,7 @@ A Anypoint Platform ™ da MuleSoft é uma plataforma de rede de aplicativos lí
 
 ## Quer saber mais sobre o Anypoint Platform da MuleSoft?
 
-Para saber mais sobre o Anypoint Platform da [MuleSoft](/mulesoft/), entre em contato com a Vertigo. Somos uma empresa com expertise na ferramenta da MuleSoft desde 2012. Além disso somos a empresa com mais cases de sucesso de implementação da plataforma no Brasil.
+Para saber mais sobre o Anypoint Platform da [MuleSoft](/tag/mulesoft/), entre em contato com a Vertigo. Somos uma empresa com expertise na ferramenta da MuleSoft desde 2012. Além disso somos a empresa com mais cases de sucesso de implementação da plataforma no Brasil.
 
 Nosso time possui a expertise necessária para tirar todas as suas dúvidas sobre a utilização do Anypoint e para ajudar no projeto de implementação da ferramenta que irá revolucionar a TI da sua empresa e aumentar exponencialmente os lucros do seu negócio.
 

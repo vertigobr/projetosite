@@ -23,7 +23,7 @@ You surely know the importance of Information Technology for your company. But h
 
 The concept of the *API Economy* is simple and shouldn't be limited to the IT department. In fact, it relates to the entire company's business. Thus, API can mean new partnerships, business models, new sales channels, new communication channels, and so on.
 
-[If you still don't know what an API is, check out our content and understand it in a simple way.](/en/What-is-API-Understand-it-in-a-simple-way./)
+[If you still don't know what an API is, check out our content and understand it in a simple way.](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 Every data transaction between two or more companies aims to generate benefits for the parties involved. The idea is to provide, consume, integrate, and add value to data (in some cases, also products and services) through application **programming interfaces** that create economic value, that is:
 
@@ -51,13 +51,13 @@ Of course, an API strategy isn't a binary decision (to use yes or no). There's t
 
 [Learn more about public or private APIs.](https://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
 
-There are **free APIs** (Google has some, although it charges in certain circumstances), some with a fixed fee, or others with revenue sharing from that API ( [How to monetize an API](/en/API-monetization-strategy) ). There is no right or wrong, nor more or less modern. What exists are certain information and services that you want your partners to have access to. But other information, you want to keep only for yourself.
+There are **free APIs** (Google has some, although it charges in certain circumstances), some with a fixed fee, or others with revenue sharing from that API ( [How to monetize an API](/en/estrategia-de-monetizacao-das-apis/) ). There is no right or wrong, nor more or less modern. What exists are certain information and services that you want your partners to have access to. But other information, you want to keep only for yourself.
 
 In short, your organization needs to discuss the various elements of an API strategy, and then you need a set of governance mechanisms to implement it. In other words, bring your IT department closer and talk about new business models and how IT can help you in this process.
 
 ## **Hardware**
 
-To help execute this process, there's nothing better than having tools that assist you in implementing and controlling this new business model you're creating. Here at Vertigo, to implement it for our clients, we use [Mulesoft](/en/partnerships/mulesoft) , a tool used by companies such as Ipiranga, ABInbev, eBay, Coca-Cola, and others. We implemented this solution at Ipiranga and ABInbev.
+To help execute this process, there's nothing better than having tools that assist you in implementing and controlling this new business model you're creating. Here at Vertigo, to implement it for our clients, we use [Mulesoft](/en/parceiros/) , a tool used by companies such as Ipiranga, ABInbev, eBay, Coca-Cola, and others. We implemented this solution at Ipiranga and ABInbev.
 
 In addition to the tool itself, it's always good to have the internal team exchanging information with another company or business area that has already done this type of work before. This exchange of information helps in the following ways:
 

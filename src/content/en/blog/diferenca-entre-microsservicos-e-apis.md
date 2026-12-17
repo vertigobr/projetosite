@@ -24,7 +24,7 @@ In this article, we will introduce the two concepts and examine the slight overl
 
 ## What is a microservice?
 
-The word "microservice" refers to individual services within a microservices architecture. In turn, a microservices architecture is a modern architectural style for web services. They are an example of " [Service-Oriented Architecture," or SOA.](/en/API-strategy-is-not-a-SOA-strategy.) SOA has become a popular alternative to the traditional approach of building singular, self-contained applications, which we call monoliths. When we talk about **microservices,** we are referring to functionality that can be **divided** into **smaller fragments.**
+The word "microservice" refers to individual services within a microservices architecture. In turn, a microservices architecture is a modern architectural style for web services. They are an example of " [Service-Oriented Architecture," or SOA.](/en/estrategia-de-api-nao-e-estrategia-de-soa/) SOA has become a popular alternative to the traditional approach of building singular, self-contained applications, which we call monoliths. When we talk about **microservices,** we are referring to functionality that can be **divided** into **smaller fragments.**
 
 *“At MuleSoft, we define microservices as an architectural pattern for building applications. Under this pattern, applications are structured as a collection of loosely linked services. This is different from traditional applications, or monoliths, which are structured as single, self-contained artifacts.”*
 
@@ -48,7 +48,7 @@ Of course, if you divide an application into parts, it's necessary that these pa
 
 ## What is an API?
 
-[API stands for Application Programming Interface](/en/What-is-API-Understand-it-in-a-simple-way.) , where the key word is interface. APIs are the gateways, so to speak, that allow developers to interact with an application.
+[API stands for Application Programming Interface](/en/o-que-e-api-entenda-de-uma-maneira-simples/) , where the key word is interface. APIs are the gateways, so to speak, that allow developers to interact with an application.
 
 APIs have existed since the dawn of computing, allowing computers to call repeating functions to reduce application bloat. When we talk about APIs in the digital economy, however, we are usually referring to **web APIs** , which facilitate B2B communication.
 
@@ -56,7 +56,7 @@ In general terms, **APIs allow developers** , both internal and external, **to a
 
 *“Using a social media account to authenticate on a website, having the weather service on your phone, accessing Google Maps from a separate application, or triggering Internet of Things (IoT) devices – all of these rely on APIs to function.”*
 
-Although many APIs are created for third parties to use, known as [Public APIs](/en/public-or-private-API---how-to-know) , the growing popularity of microservice architecture has led to the proliferation of more [private APIs](/en/What-is-the-difference-between-public--private--and-partner-based-APIs) . In this case, APIs act as a lightweight solution for individual microservices to communicate with each other.
+Although many APIs are created for third parties to use, known as Public APIs , the growing popularity of microservice architecture has led to the proliferation of more [private APIs](/en/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca/) . In this case, APIs act as a lightweight solution for individual microservices to communicate with each other.
 
 From a technical perspective, APIs typically send data via HTTP requests. These return a text file, usually in JSON format, which developers can use as they wish. Types of API design styles include REST, SOAP, GraphQL, gRPC, and others. Many use specification formats such as OpenAPI, RAML, or AsyncAPI to define machine- and human-friendly API interactions.
 
@@ -76,7 +76,7 @@ Microservices are a popular way to build web applications today, for the reasons
 
 APIs are twofold for most businesses. **APIs are often the means by which microservices communicate** . Furthermore, they can be used to expose an application's data and functionality to third parties, paving the way for powerful integrations.
 
-Especially in recent years, public APIs have established themselves as genuine business products, as integrations increase customer satisfaction and retention. That said, the APIs themselves can be [monetized](/en/Part-1%3A-The-API-economy-is-already-here--are-you-ready) directly, making them even more attractive as products.
+Especially in recent years, public APIs have established themselves as genuine business products, as integrations increase customer satisfaction and retention. That said, the APIs themselves can be [monetized](/en/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) directly, making them even more attractive as products.
 
 * * *
 

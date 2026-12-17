@@ -47,6 +47,6 @@ The internet has now reached a point where entrepreneurs can easily utilize vari
 
 Now is the time to invest and prepare the environment for emerging new technologies, create APIs to keep your platforms optimized, and get devices ready so they can be pioneers in this stage of the technological revolution.
 
-Are you starting to create an API strategy and already thinking about the Internet of Things? [Talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIeInternetDasCoisas) , we can discuss your project.
+Are you starting to create an API strategy and already thinking about the Internet of Things? [Talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIeInternetDasCoisas) , we can discuss your project.
 
 Did you enjoy the post? Follow our [Company Page on LinkedIn](https://www.linkedin.com/company/vertigo-tecnologia) and subscribe to the [Blog](https://blog.vertigo.com.br/) to receive more content like this!

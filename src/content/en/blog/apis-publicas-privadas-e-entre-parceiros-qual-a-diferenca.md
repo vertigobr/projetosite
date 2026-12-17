@@ -71,6 +71,6 @@ Some key benefits of a private API include:
 
 ### Each model has its advantages.
 
-All these API formats have their strategic and practical advantages when applied. It's important to analyze the main needs of your business to choose the model – or models – that offer the best solutions. Take the opportunity to continue reading about the subject and see [Internal or Private APIs: Discover 5 Benefits!](https://blog.vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/) If you are designing a business model based on APIs or if you need help choosing which model to start with, [talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro) ; we can help you develop the best strategy!
+All these API formats have their strategic and practical advantages when applied. It's important to analyze the main needs of your business to choose the model – or models – that offer the best solutions. Take the opportunity to continue reading about the subject and see [Internal or Private APIs: Discover 5 Benefits!](https://blog.vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/) If you are designing a business model based on APIs or if you need help choosing which model to start with, [talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro) ; we can help you develop the best strategy!
 
 **Did you like the post? Subscribe to our newsletter and** **follow the blog** **by email, no spam, of course!**

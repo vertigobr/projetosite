@@ -42,8 +42,8 @@ Check out the full Digital Experience Platforms 2020 report.
 
 ## **Do you need Portal, Intranet, or Mobile App solutions?**
 
-The possibilities offered by digital experience platforms are endless. If you don't yet fully understand them, I recommend [our complete content on the subject](/en/mobile-intranet-portal-digital-platform/) . We had already attested to the quality of [Liferay DXP by discussing its features and upgrades](/en/Liferay-DXP-features/) , and now we see this recognition in the Gartner report.
+The possibilities offered by digital experience platforms are endless. If you don't yet fully understand them, I recommend [our complete content on the subject](/en/plataforma-digital-portal-intranet-mobile/) . We had already attested to the quality of [Liferay DXP by discussing its features and upgrades](/en/funcionalidades-liferay-dxp/) , and now we see this recognition in the Gartner report.
 
 Do you need to improve user engagement with your company? Perhaps it's time to invest in a platform that integrates you with your customer.
 
-[Talk to our consultants](/en/us/) ! They'll definitely come up with a solution for you!
+[Talk to our consultants](/en/sobre/) ! They'll definitely come up with a solution for you!

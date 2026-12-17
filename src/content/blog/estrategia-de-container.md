@@ -32,7 +32,7 @@ A tendência é abrangente ao redor do mundo: até 2020 mais de 50% das empresas
 
 O Gartner também sinaliza que equipes de infraestrutura e operações (I&O) estão sob pressão para oferecer aplicativos com mais rapidez. Isso porque empresas perceberam que a criação de produtos e serviços de software se traduz em aumento da participação de mercado. 
 
-A utilização de containers é o caminho para a organização e a modernização do legado de aplicativos, e para permitir que se criem novos apps nativos da cloud, que são escaláveis e ágeis. Os frameworks de container, como [Docker](/docker), fornecem uma maneira padronizada de empacotar os aplicativos – incluindo código, tempo de execução e bibliotecas – e executá-los durante todo o ciclo de vida do desenvolvimento de software.
+A utilização de containers é o caminho para a organização e a modernização do legado de aplicativos, e para permitir que se criem novos apps nativos da cloud, que são escaláveis e ágeis. Os frameworks de container, como [Docker](/tag/docker/), fornecem uma maneira padronizada de empacotar os aplicativos – incluindo código, tempo de execução e bibliotecas – e executá-los durante todo o ciclo de vida do desenvolvimento de software.
 
 O **ecossistema dos containers** é maduro, garantindo uma redução considerável de custos no desenvolvimento e produção do projeto, bem como reduzindo o tempo de entrega e aumentando a eficiência com escalabilidade e alta disponibilidade.
 
@@ -58,7 +58,7 @@ Uma vez que os containers são transitórios, os dados devem ser desassociados d
 
 - ### **Orquestração de Container:**
 
-As ferramentas para gerenciamento de container são os “cérebros” de um sistema distribuído, tomando decisões sobre a descoberta de componentes da infraestrutura de um serviço, equilibrando as cargas de trabalho com recursos desse mesmo ambiente, fornecendo ou não infraestruturas, clusterizando serviços, failover automático. Você poderá se aprofundar melhor sobre orquestração [lendo nossos artigos específicos sobre esse assunto](/docker-kubernetes-mesos/).
+As ferramentas para gerenciamento de container são os “cérebros” de um sistema distribuído, tomando decisões sobre a descoberta de componentes da infraestrutura de um serviço, equilibrando as cargas de trabalho com recursos desse mesmo ambiente, fornecendo ou não infraestruturas, clusterizando serviços, failover automático. Você poderá se aprofundar melhor sobre orquestração [lendo nossos artigos específicos sobre esse assunto](/docker-kubernetes-mesos-orquestracao-de-containers/).
 
 - ### **Gerenciamento de ciclo de vida do container:**
 

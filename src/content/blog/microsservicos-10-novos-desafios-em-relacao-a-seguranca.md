@@ -84,6 +84,6 @@ Para entender melhor como a arquitetura de microsserviços pode ajudar no desenv
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Indice de Maturidade DevOps](../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)](/indice-de-maturidade-devops/)
+![Indice de Maturidade DevOps](../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)
 
 ### Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso.

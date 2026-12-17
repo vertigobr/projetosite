@@ -47,7 +47,7 @@ The lack of modern APIs and the inability to adopt microservices-based architect
 
 A consulting firm with in-depth industry knowledge does not propose a complete and immediate replacement of critical systems, which would be operationally unfeasible and financially risky. Instead, it works with progressive and pragmatic modernization strategies, creating layers of abstraction that allow legacy systems to coexist temporarily with modern architectures, ensuring operational continuity throughout the transition.
 
-Implementing **[robust APIs, intelligent gateways](/en/APIS-insurance-and-finance-sector-innovation-with-Vertigo-technology/)** , and microservices allows different systems to connect in a standardized and decoupled way. This enables faster integrations, reduces critical dependencies, and creates the flexibility needed to adopt new technologies without compromising operational stability. The result is an infrastructure that finally becomes a strategic asset capable of supporting innovation, and not a technical liability that limits growth.
+Implementing **robust APIs, intelligent gateways** , and microservices allows different systems to connect in a standardized and decoupled way. This enables faster integrations, reduces critical dependencies, and creates the flexibility needed to adopt new technologies without compromising operational stability. The result is an infrastructure that finally becomes a strategic asset capable of supporting innovation, and not a technical liability that limits growth.
 
 ### **Impact on efficiency and costs**
 
@@ -137,4 +137,4 @@ The reduction in the cost of enabling new partners can easily exceed 60%, since 
 
 ## **Do you want to understand how we can help your insurance company solve these pain points in a structured way and generate measurable results?**
 
-Contact **[our sales team](/en/us/)** and schedule a no-obligation consultation. We'll analyze your specific challenges and show you how our experience can accelerate your digital transformation safely and efficiently.
+Contact **[our sales team](/en/sobre/)** and schedule a no-obligation consultation. We'll analyze your specific challenges and show you how our experience can accelerate your digital transformation safely and efficiently.

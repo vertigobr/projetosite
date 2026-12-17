@@ -78,7 +78,7 @@ Essa categoria representa o cenário em que os membros da comunidade de seguran�
 
 ## Tenha as melhores práticas de implementação de APIs com a Vertigo Tecnologia
 
-A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parcerias/kong/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
+A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parceiros/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
 
 Ter as melhores práticas de segurança para a sua empresa é fundamental para sobreviver a uma rotina constante de vulnerabilidades que tendem a trazer prejuízos a sua operação.
 

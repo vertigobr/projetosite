@@ -22,7 +22,7 @@ Serverless applications offer opportunities that are transforming the way we thi
 However, as we place more responsibilities on third parties, we relinquish control and the ability to observe. This leads to a black box situation, where we become unaware of how and why our serverless architecture behaves in a certain way. This makes it more difficult to detect anti-patterns, which are certain patterns in software development that are considered bad programming practices.
 New users of serverless are more susceptible to anti-patterns, so being unaware of or not understanding this effect can be frustrating, as it creates a barrier to adopting this type of approach.
 The ability to observe mitigates this black box effect, and understanding potential anti-patterns allows us to monitor the correct metrics and thus take appropriate actions.
-In this article we analyze some of the main anti-patterns unique to serverless and describe how the right strategy for [observability](/en/Why-observability-and-the-future-of-systems-monitoring/) This can lessen the impact. Happy reading!
+In this article we analyze some of the main anti-patterns unique to serverless and describe how the right strategy for [observability](/en/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/) This can lessen the impact. Happy reading!
 
 ## Use synchronization.
 
@@ -33,7 +33,7 @@ This problem is even more evident when functions are chained. This is the proces
 
 The visible effects of an antipattern are potentially higher costs and a greater likelihood of timeout. Therefore, the first step is to keep an eye on it.
 Depending on your monitoring tool, the process can become more efficient by setting up alerts on these metrics. For in-depth analysis, investigating the widespread traces of your application can lead to better-informed insights. This is because, as the transition to microservices occurs, the system itself becomes distributed.
-Thus, the [observability](/en/Observability-in-the-process-of-new-business-evolution./) This facilitates a more holistic approach, in which each transaction flow must be tracked. An error or delay in a service can be caused by upstream, downstream, or both.
+Thus, the [observability](/en/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/) This facilitates a more holistic approach, in which each transaction flow must be tracked. An error or delay in a service can be caused by upstream, downstream, or both.
 
 ## Is sharing necessary?
 
@@ -50,7 +50,7 @@ Generally, the entire architecture should be mapped. Being aware of how the clou
 ## Granular functions
 
 By dividing large, compact businesses into smaller, independent functions, there is a possibility of reaching a level of granularity that may eventually prove detrimental.
-The need to communicate events between individual functions leads to thinking about [APIs](/en/best-security-practices-for-using-APIs/)In other words, an increase in engineering efforts, security risks, and latency. 
+The need to communicate events between individual functions leads to thinking about [APIs](/en/melhores-praticas-para-uso-de-api-restful/)In other words, an increase in engineering efforts, security risks, and latency. 
 In these times when concerns multiply as the number of tasks increases, we utilize our solution of **Systems Integration & API Management** in our clients' projects. 
 The concept is simple: integrate your company's processes, organize your data, and make it available for other people or companies to use. In other words, create a new business within your business.
 As one of Kong's main partners in Brazil, we are prepared to connect your ecosystem of clients and partners, allowing your IT department to exchange information with your audience in a much easier, faster, and more secure way. Furthermore, see the other benefits of starting the integration of your systems and your API strategy:
@@ -70,10 +70,10 @@ Furthermore, as mentioned, the shift from a monolith to microservices and eventu
 
 The truth is that serverless is growing, but not without its own pitfalls. There are several best practices for avoiding anti-patterns. However, the ultimate solution is to combine them with observability. Those who adopt this approach need to be aware not only of the possible anti-patterns, but also of what to monitor.
 Observability is still a developing area. A specialized monitoring tool is needed to achieve true observability according to the three pillars of "metrics," "traces," and "logs." To learn more about how this methodology influences Modern IT and the Digital Transformation process, we suggest you read our Whitepaper “[Resilience and Observability](https://materiais.vertigo.com.br/resiliencia-observabilidade?_fs=cb445e0d-89fc-4623-8fbe-72abea1c06ea)".
-Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts](/en/us/)We'll be happy to help you.
+Did you enjoy our content? Would you like to know how to introduce the concept of observability into your company? [Talk to one of our experts](/en/sobre/)We'll be happy to help you.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

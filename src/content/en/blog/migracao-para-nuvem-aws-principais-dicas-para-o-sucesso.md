@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Migrating to a cloud infrastructure is always a challenge for infrastructure managers, whether we're talking about [AWS](/en/AWS-in-Brazil%3A-Cloud-solution-optimizes-infrastructure-and-expands-mobility./) or another solution. Therefore, it's important to understand the necessary steps to ensure the entire process is structured and delivers satisfactory results.
+Migrating to a cloud infrastructure is always a challenge for infrastructure managers, whether we're talking about [AWS](/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) or another solution. Therefore, it's important to understand the necessary steps to ensure the entire process is structured and delivers satisfactory results.
 
 Even if your company isn't in the cloud, it can already adopt cloud-native practices so that the change is made through a solid culture, building the foundations to, perhaps in the future, take the final step of implementing the cloud.
 
@@ -36,7 +36,7 @@ Before diving into migration, it's crucial to have a clear understanding of your
 
 **Planned Migration Strategy**
 
-Based on the initial assessment, it's time to create a comprehensive migration strategy. Establish a priority sequence for the parts of the system to be migrated, define a realistic timeline, and identify which [AWS](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) tools and services will be best suited to assist in the process.
+Based on the initial assessment, it's time to create a comprehensive migration strategy. Establish a priority sequence for the parts of the system to be migrated, define a realistic timeline, and identify which [AWS](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) tools and services will be best suited to assist in the process.
 
 **Infrastructure Ready for Migration**
 
@@ -52,7 +52,7 @@ While in the migration process, it's essential to monitor the performance and se
 
 ## How do I know my level of maturity in cloud computing?
 
-Vertigo Tecnologia offers [Cloud Native Assessment](/en/cloud-native-assessment/) , which indicates the maturity level of your company and also where it should begin its implementation strategy.
+Vertigo Tecnologia offers Cloud Native Assessment , which indicates the maturity level of your company and also where it should begin its implementation strategy.
 
 Through this quick test, IT managers will be able to get a basic idea of ​​the company's cloud maturity level and know how to take the first steps towards modernization.
 
@@ -82,7 +82,7 @@ Evaluate the current configuration of your activities in terms of structure and 
 
 Before embarking on the full transition, it is advisable to conduct preliminary migration tests in test or pilot environments. This will allow for the early identification of potential problems and the possibility of adjusting the migration strategy, if necessary.
 
-Furthermore, it is crucial to consider exploring supplementary resources, such as the guidance provided by [AWS](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) and assistance from AWS migration specialists. These resources can provide targeted guidance and best practices for evaluating your current infrastructure.
+Furthermore, it is crucial to consider exploring supplementary resources, such as the guidance provided by [AWS](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) and assistance from AWS migration specialists. These resources can provide targeted guidance and best practices for evaluating your current infrastructure.
 
 [![Ebook Privacy Cloud AWS](../../../assets/img/2023/08/Banner_Ebook_Privacidade_Nuvem_AWS.jpg)](https://materiais.vertigo.com.br/ebook-como-manter-a-privacidade-dos-dados-na-nuvem-com-aws)
 
@@ -118,4 +118,4 @@ Vertigo Tecnologia understands the needs of large companies, and with that in mi
 
 With over 20 years of experience in the technology market, Vertigo specializes in AWS solutions to optimize results and help innovative leaders in the digital transformation process.
 
-Talk to [our sales team](/en/us/) ! We're ready to help your company migrate to the cloud.
+Talk to [our sales team](/en/sobre/) ! We're ready to help your company migrate to the cloud.

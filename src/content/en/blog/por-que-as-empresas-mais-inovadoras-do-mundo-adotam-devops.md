@@ -46,7 +46,7 @@ Companies born with a digital mindset have been able to create new provisioning 
 
 *We call this new set of agile practices, culture, tools, and processes DevOps.*
 
-[If you still don't know what DevOps is, click here to learn more about it.](/en/What-is-DevOps/)
+[If you still don't know what DevOps is, click here to learn more about it.](/en/o-que-e-devops/)
 
 ### **Looking to the future**
 
@@ -102,7 +102,7 @@ Time is money, and nobody throws money away. Therefore, valuing the time it take
 
 Having an action plan and maintaining an organized approach is paramount in any field, and IT is no exception. However, implementing DevOps practices – combined with essential technologies such as cloud computing, containers, and ***serverless*** models – makes corporate IT much more resilient.
 
-[Here you'll understand everything about Serverless.](/en/Learn-about-serverless-BAAS-FAAS-and-container./)
+[Here you'll understand everything about Serverless.](/en/conheca-serverless-baas-faas-e-conteiner/)
 
 Good choices ensure the ability to anticipate and solve problems, with a great capacity to react and apply appropriate solutions.
 

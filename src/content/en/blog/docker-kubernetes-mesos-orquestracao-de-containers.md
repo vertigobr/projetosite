@@ -31,7 +31,7 @@ Docker Inc. started as a *PaaS* (platform-as-a-service) startup and evolved into
 
 The solution they found was to base it on some of the features of *Linux Cgroups* . The goal was to build a packaging format that would make applications easier to use and allow them to run consistently on any infrastructure.
 
-[Check out our full content about Docker here.](/en/What-is-Docker/)
+[Check out our full content about Docker here.](/en/o-que-e-docker/)
 
 ### This package provides the following features:
 
@@ -53,7 +53,7 @@ Docker grew in popularity, and developers trusted running containers beyond lapt
 - Docker Swarm, (Docker Official);
 - Nomad
 
-[See our content here about myths and truths about containers. Are they safe?](/en/Truths--myths--modernization-of-containerized-applications/)
+See our content here about myths and truths about containers. Are they safe?
 
 Docker, which has at its core the simple and open-source "docker file," has developed several tools for the community to complement and support development, deployment, and maintenance. Check out some of them below:
 

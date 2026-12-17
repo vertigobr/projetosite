@@ -32,7 +32,7 @@ Para seguirmos adiante, vamos relembrar alguns conceitos juntos!  
 
 ## **O que é Docker?**
 
-Docker é uma tecnologia que, finalmente, permitiu um isolamento de processos de programas e hoje modernamente chamamos de “Apps”. Docker executa e gerencia aplicações dentro de invólucros chamados containers. Vai muito além do paradigma da Virtualização de Máquinas. [Aqui](/o-que-e-conteinerizacao-de-aplicacao/)  ou [aqui](/docker-kubernetes-mesos/) e mais [aqui](/o-que-e-docker/) você pode ver outros posts nossos que explicam em alto nível como funciona o Docker para alavancar todo o ciclo Desenvolvimento-Teste-Produção de sistemas.
+Docker é uma tecnologia que, finalmente, permitiu um isolamento de processos de programas e hoje modernamente chamamos de “Apps”. Docker executa e gerencia aplicações dentro de invólucros chamados containers. Vai muito além do paradigma da Virtualização de Máquinas. [Aqui](/o-que-e-conteinerizacao-de-aplicacao/)  ou [aqui](/docker-kubernetes-mesos-orquestracao-de-containers/) e mais [aqui](/o-que-e-docker/) você pode ver outros posts nossos que explicam em alto nível como funciona o Docker para alavancar todo o ciclo Desenvolvimento-Teste-Produção de sistemas.
 
 Projetos dos sistemas, agora conteinerizados, executam seu código com todos os requisitos (bibliotecas, engines ou literalmente o que ele precisar) para rodar, montados num “empacotamento” chamado de Imagem. Essa Imagem gerada, portando fica sendo a mesma usada em todos os níveis: do desenvolvimento até a produção. Isto acaba com os diversos problemas que “surgem inesperadamente” na hora de fazer a publicação em ambientes de Homologação e Produção.
 

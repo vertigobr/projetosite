@@ -29,17 +29,17 @@ In this content, we will explore what financial APIs are, how they work, the imp
 
 ## What are APIs in the financial sector and how do they work?
 
-In the financial sector, **financial APIs** enable banks, [**fintechs**](/en/5-reasons-for-using-chatbots-in-fintech-companies/) , and other players to share data and functionalities in a standardized and secure way. In other words, they act as digital bridges, allowing financial services, such as digital accounts, instant payments, and access to balances and transactions, to be offered directly to the end user.
+In the financial sector, **financial APIs** enable banks, [**fintechs**](/en/5-razoes-para-o-uso-de-chatbots-em-fintechs/) , and other players to share data and functionalities in a standardized and secure way. In other words, they act as digital bridges, allowing financial services, such as digital accounts, instant payments, and access to balances and transactions, to be offered directly to the end user.
 
 For example, by using a financial API, a fintech company can connect to a bank to offer services such as balance inquiries and transfers directly on its platform. This type of integration not only facilitates user access to financial services but also promotes a simplified experience without the need to switch between multiple platforms. 
 
-Furthermore, financial APIs are the driving force behind initiatives such as [**Open Banking**](/en/How-digital-transformation-contributes-to-open-banking./) , where financial data is shared with the user's consent, expanding the range of services offered.
+Furthermore, financial APIs are the driving force behind initiatives such as [**Open Banking**](/en/como-a-transformacao-digital-contribui-para-o-open-banking/) , where financial data is shared with the user's consent, expanding the range of services offered.
 
 These characteristics make APIs in the financial sector one of the main drivers of the sector's digitalization. They help reduce costs, improve operational agility, and create opportunities for the development of innovative products that meet the demands of modern consumers. However, the use of financial APIs comes with challenges and security risks that need to be addressed with preventive measures.
 
 ## API Security Challenges in the Financial Sector
 
-With the advancement of APIs in the financial sector, [**threats and vulnerabilities**](/en/devsecops-ransomware-protection/) that can compromise sensitive data and affect customer trust are also growing. In many cases, poorly protected APIs become entry points for cyberattacks, as they often contain banking and personal information.
+With the advancement of APIs in the financial sector, [**threats and vulnerabilities**](/en/devsecops-protecao-contra-ransomware/) that can compromise sensitive data and affect customer trust are also growing. In many cases, poorly protected APIs become entry points for cyberattacks, as they often contain banking and personal information.
 
 The main security risks include data interception, denial-of-service attacks, exploitation of vulnerabilities in APIs, and unauthorized access to systems. 
 
@@ -79,13 +79,13 @@ Furthermore, continuous monitoring allows security teams to be prepared to respo
 
 ### 4\. Implementing DevSecOps in API Development
 
-[**DevSecOps culture**](/en/devsecops-5-steps-to-implement/) is a practice that integrates security into the API development process, ensuring that data protection is present from the initial stages of the project. With DevSecOps, development and security teams work collaboratively to identify and fix vulnerabilities before financial APIs are released.
+[**DevSecOps culture**](/en/devsecops-5-passos-para-implementar/) is a practice that integrates security into the API development process, ensuring that data protection is present from the initial stages of the project. With DevSecOps, development and security teams work collaboratively to identify and fix vulnerabilities before financial APIs are released.
 
 This approach is especially advantageous in the financial sector, where the speed and frequency of updates are critical to keeping up with consumer demands and market evolution. By adopting DevSecOps practices, companies can perform secure and agile updates, maintaining the integrity and security of financial APIs at all stages of development and operation.
 
 ### 5\. Adopt the Zero Trust Access Policy
 
-The [**Zero Trust strategy**](/en/zero-trust-security-in-a-devsecops-strategy/) is a security model that treats all access as a potential threat, requiring rigorous authentication and verification for each request. In the context of financial APIs, this means that no device or user will have access to financial data without going through a robust verification process.
+The [**Zero Trust strategy**](/en/seguranca-zero-trust-em-uma-estrategia-devsecops/) is a security model that treats all access as a potential threat, requiring rigorous authentication and verification for each request. In the context of financial APIs, this means that no device or user will have access to financial data without going through a robust verification process.
 
 The Zero Trust policy reduces the attack surface and ensures that only authorized users and devices can interact with APIs. In the financial sector, this approach is especially effective for protecting financial data and ensuring compliance with security and data protection regulations.
 
@@ -97,4 +97,4 @@ We understand that financial APIs are essential for digital transformation and i
 
 Our approach includes robust authentication, encryption, and continuous monitoring, ensuring that banks, fintechs, and other companies in the sector can fully leverage the benefits of financial APIs, promoting innovation and efficiency without compromising security.
 
-With over 25 years of experience, we offer customized security solutions that ensure the compliance and integrity of digital operations in the financial sector. To learn more about how we can support your company's security and innovation, contact our [**sales team**](/en/us/) . We are ready to help.
+With over 25 years of experience, we offer customized security solutions that ensure the compliance and integrity of digital operations in the financial sector. To learn more about how we can support your company's security and innovation, contact our [**sales team**](/en/sobre/) . We are ready to help.

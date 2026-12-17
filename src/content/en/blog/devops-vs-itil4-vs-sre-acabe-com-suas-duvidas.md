@@ -54,7 +54,7 @@ SREs emphasize the development of systems and software that increase the reliabi
 
 DevOps integrates various teams and processes in software development and delivery. The goal of DevOps is to achieve better quality while managing the appropriate speed of software and services for the business line. The methodology is aligned with Lean and Agile principles.
 
-[Learn how to use DevOps to increase your IT team's productivity.](/en/How-to-use-DevOps-to-increase-your-IT-team%27s-productivity./)
+[Learn how to use DevOps to increase your IT team's productivity.](/en/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/)
 
 ## **What similarities do ITIL 4, SRE, and DevOps share?**
 
@@ -84,7 +84,7 @@ SRE can be adopted by introducing an SRE engineer as a formal team member within
 
 One of the main benefits of SRE teams is the creation of self-service tools and automation scripts to address the reliability and performance of applications and services, eliminating manual work. The adoption of DevOps, as well as ITIL 4, can occur at any time. The main triggers are demands for faster delivery and higher quality of software, products, and/or services for stakeholders.
 
-[Check out an article we wrote about the IT delivery gap: the challenges to closing it.](/en/IT-delivery-gap/)
+[Check out an article we wrote about the IT delivery gap: the challenges to closing it.](/en/gap-de-entrega-da-ti/)
 
 One important benefit is that DevOps brings about cultural transformation, improving the speed and quality of how software is developed and delivered. It is based on Agile software development and service management techniques, and encourages the use of automation to reduce manual work by skilled individuals, thus allowing them to focus on tasks and activities that add more value.
 
@@ -98,6 +98,6 @@ One important fact is that, regardless of the methodology chosen (or combination
 3) to make decisions and make them visible;
 4) Define metrics and measure them before you begin, while continuing to prove the value of your efforts to stakeholders.
 
-Finally, an important point to consider is that [digital transformation](/en/Digital-transformation%3A-are-you-ready/) is not achieved instantly in an organization. Established companies should start with best practices and methodologies suited to their needs, beginning on a smaller scale, and then learning and developing enough expertise to scale up.
+Finally, an important point to consider is that [digital transformation](/en/transformacao-digital-voce-esta-pronto/) is not achieved instantly in an organization. Established companies should start with best practices and methodologies suited to their needs, beginning on a smaller scale, and then learning and developing enough expertise to scale up.
 
 **Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**

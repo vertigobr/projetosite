@@ -27,4 +27,4 @@ Especialista em Transformação Digital, com expertise em desenvolver soluções
 “Estamos muito animados com esta parceria com a Kong Inc. Através dela, nossos clientes agora terão acesso a uma plataforma *world-class* para o gerenciamento e a entrega de APIs e microsserviços em implantações de nuvem híbrida e multi-nuvem, Service Mesh e tecnologias emergentes. Acreditamos que a abordagem da Kong para API e microsserviços é o caminho do futuro. Juntamente com os produtos e serviços da Vertigo, estamos muito entusiasmados em poder entregar ainda mais valor e agilidade ao mercado”, diz Bruno Badini, CEO da Vertigo. 
 
 A parceria entre a Vertigo e a Kong possibilitará a todas as empresas que buscam a Transformação Digital dos seus negócios acelerarem a transição com o que há de mais moderno na arquitetura híbrida de aplicações.
-Para saber mais sobre as soluções de gerenciamento de API da Kong, entre em contato com os consultores da Vertigo Tecnologia em [www.vertigo.com.br/kong](/kong)
+Para saber mais sobre as soluções de gerenciamento de API da Kong, entre em contato com os consultores da Vertigo Tecnologia em [www.vertigo.com.br/kong](/tag/kong/)

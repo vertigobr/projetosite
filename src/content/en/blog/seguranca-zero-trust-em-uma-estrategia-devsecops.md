@@ -22,9 +22,9 @@ When we talk about a DevSecOps culture and APIs, Zero Trust security fits perfec
 
 Zero Trust security is an approach based on the premise that all devices and users must be verified and authenticated before accessing resources; none of them will have free access to information before passing through a security layer.
 
-Companies that care about the privacy of their data embrace the [DevSecOps culture](/en/DevSecCops-in-API-Development%3A-4-Digital-Security-Tips-for-Your-Application/) , placing digital security at the center and as a cornerstone of their projects.
+Companies that care about the privacy of their data embrace the [DevSecOps culture](/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/) , placing digital security at the center and as a cornerstone of their projects.
 
-Therefore, all development is shaped by the guidance of the [DevSecOps team of experts](/en/us/) , thereby increasing application security and preserving sensitive data.
+Therefore, all development is shaped by the guidance of the [DevSecOps team of experts](/en/sobre/) , thereby increasing application security and preserving sensitive data.
 
 Has your company already implemented Zero Trust security alongside a DevSecOps strategy?
 
@@ -44,15 +44,15 @@ It's worth mentioning that for internal control purposes, this practice also ser
 
 Yes, API development becomes much more secure through the implementation of Zero Trust security.
 
-DevSecOps serves as a central point for defining the strategies to be used in [API](/en/API-security%3A-check-out-the-top-10-security-flaws-in-OWASP./) development , with Zero Trust as another element that strictly and effectively controls the access that collaborators will have.
+DevSecOps serves as a central point for defining the strategies to be used in [API](/en/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/) development , with Zero Trust as another element that strictly and effectively controls the access that collaborators will have.
 
-An [API](/en/API-security%3A-check-out-the-top-10-security-flaws-in-OWASP./) needs to be integrated with another application to then perform its designated function, which makes the whole process a very careful step-by-step procedure, requiring strict control over permissions.
+An [API](/en/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/) needs to be integrated with another application to then perform its designated function, which makes the whole process a very careful step-by-step procedure, requiring strict control over permissions.
 
 [![Importance of Security Zero Trust](../../../assets/img/2023/01/A-importancia-da-seguranca-Zero-Trust_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/a-importancia-da-seguranca-zero-trust-ebook)
 
 ## Which Zero Trust solution should I adopt?
 
-Through [HashiCorp](/en/partnerships/hashicorp/) 's solutions , available in Vertigo Tecnologia's service portfolio, it's possible to initiate your Zero Trust security strategy, aligned with the DevSecOps culture.
+Through [HashiCorp](/en/parceiros/) 's solutions , available in Vertigo Tecnologia's service portfolio, it's possible to initiate your Zero Trust security strategy, aligned with the DevSecOps culture.
 
 Check out some solutions that can be used to implement a security strategy in your company.
 
@@ -66,7 +66,7 @@ HashiCorp **Consul:** Through it, your company can manage access to network serv
 
 Think about your digital security strategy from the start; DevSecOps is the guiding principle that IT leaders need to follow.
 
-Thinking about DevSecOps culture means defining security policies using the collaborative principles of [DevOps](/en/5-programming-languages-%E2%80%8B%E2%80%8Bfor-DevOps/) , which represents considering the entire project lifecycle with greater reliability and delivery with less risk.
+Thinking about DevSecOps culture means defining security policies using the collaborative principles of [DevOps](/en/5-linguagens-de-programacao-para-devops/) , which represents considering the entire project lifecycle with greater reliability and delivery with less risk.
 
 In this way, development teams are able to apply good security practices to the construction of applications, providing a solid foundation for customers.
 
@@ -76,11 +76,11 @@ Therefore, think about your security strategy holistically, gather the best DevS
 
 ### How can I implement DevSecOps in my company?
 
-Invest in team training, as knowledge is the most important tool for making assertive decisions in a [DevSecOps strategy](/en/devsecops-5-steps-to-implement/).
+Invest in team training, as knowledge is the most important tool for making assertive decisions in a [DevSecOps strategy](/en/devsecops-5-passos-para-implementar/).
 
 Modern companies aligned with best security practices prioritize the ongoing training of their teams; therefore, choose the ideal partners to carry out this process.
 
-Partner [with professionals](/en/us/) capable of training your team, as the knowledge gained will be passed on, and everyone will be able to contribute to the digital security strategy, plan the Zero Trust security plan, protect your APIs, and generate higher quality work.
+Partner [with professionals](/en/sobre/) capable of training your team, as the knowledge gained will be passed on, and everyone will be able to contribute to the digital security strategy, plan the Zero Trust security plan, protect your APIs, and generate higher quality work.
 
 ## How can I implement Zero Trust Security?
 
@@ -88,4 +88,4 @@ Vertigo Tecnologia specializes in solutions that bring greater security to compa
 
 Our team of DevSecOps specialists can map your company's needs and provide a complete action plan so that the best decisions can be made.
 
-Want to provide greater security for your API development? Talk to our [sales team](/en/us/) ; we're ready to support your company.
+Want to provide greater security for your API development? Talk to our [sales team](/en/sobre/) ; we're ready to support your company.

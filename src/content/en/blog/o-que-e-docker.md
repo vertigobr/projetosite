@@ -34,7 +34,7 @@ At runtime, a container is a way of isolating a process (a running program) at t
 
 When built, containers define the entire file system that the application sees, making predictable (and immutable) how the application executes and what it encounters around it. The files stored in this packaging are called "images," which are a kind of distribution and delivery format for applications.
 
-[Check out our content on DevOps here! The topic is all about Docker.](/en/What-is-DevOps/)
+[Check out our content on DevOps here! The topic is all about Docker.](/en/o-que-e-devops/)
 
 In other words, images are the way to distribute an application and, at the same time, the guarantee that the application will always find the same unchanging environment around it.
 
@@ -58,19 +58,19 @@ Using images makes it trivial to reproduce the original environment defined by t
 
 ### **Reduction in resource use**
 
-Using [Docker](/en/docker/) simplifies the use of on-demand infrastructure. In other words, not only is server provisioning trivial, but any public cloud provider will also be able to run the applications.
+Using [Docker](/en/tag/docker/) simplifies the use of on-demand infrastructure. In other words, not only is server provisioning trivial, but any public cloud provider will also be able to run the applications.
 
 The low cost of isolating an application in a container ensures the optimization of the use of available hardware resources. Unlike VMs, which demand far more resources to operate (due to their operating systems), Docker uses only what is necessary for the application. This applies to both *bare metal* and cloud environments.
 
 ### **Scalability**
 
-Cloud systems are a boon for businesses and ordinary users, reducing provisioning and management costs. In the case of companies, they can maximize the scalability of their systems, taking advantage of the available elasticity. E-commerce sites can use Docker to enhance and control their systems. With orchestrators – [Kubernetes](/en/docker-kubernetes-mesos/) or Swarm Mode, for example – it is possible to create systems that would quickly and efficiently meet extra demands for a particular service.
+Cloud systems are a boon for businesses and ordinary users, reducing provisioning and management costs. In the case of companies, they can maximize the scalability of their systems, taking advantage of the available elasticity. E-commerce sites can use Docker to enhance and control their systems. With orchestrators – [Kubernetes](/en/docker-kubernetes-mesos-orquestracao-de-containers/) or Swarm Mode, for example – it is possible to create systems that would quickly and efficiently meet extra demands for a particular service.
 
 ## **How about trying out some Docker?**
 
 As we mentioned at the beginning of our content, Docker is an open-source platform. This means it's open to the community, free of charge. The company itself provides tutorials and free container environments on the [**Play with Docker**](https://labs.play-with-docker.com/) website.
 
-We at Vertigo Tecnologia also want to contribute to your learning. We know that Java is one of the most widely used programming languages ​​in the world. Recently, the Development Package received some upgrades that facilitate its integration with [Docker](/en/docker/).
+We at Vertigo Tecnologia also want to contribute to your learning. We know that Java is one of the most widely used programming languages ​​in the world. Recently, the Development Package received some upgrades that facilitate its integration with [Docker](/en/tag/docker/).
 
 We've prepared detailed material explaining the improvements in depth. This will undoubtedly further pique your curiosity about the technology. To download, simply click on the image.
 

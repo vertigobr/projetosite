@@ -32,7 +32,7 @@ To move forward, let's review some concepts together!  
 
 ## **What is Docker?**
 
-Docker is a technology that has finally enabled the isolation of program processes, which we now call "Apps." Docker runs and manages applications within wrappers called containers. It goes far beyond the paradigm of Machine Virtualization. [Here](/en/What-is-application-containerization/) , [here](/en/docker-kubernetes-mesos/) , and [here](/en/What-is-Docker/) you can see other posts of ours that explain at a high level how Docker works to leverage the entire Development-Testing-Production cycle of systems.
+Docker is a technology that has finally enabled the isolation of program processes, which we now call "Apps." Docker runs and manages applications within wrappers called containers. It goes far beyond the paradigm of Machine Virtualization. Here , [here](/en/docker-kubernetes-mesos-orquestracao-de-containers/) , and [here](/en/o-que-e-docker/) you can see other posts of ours that explain at a high level how Docker works to leverage the entire Development-Testing-Production cycle of systems.
 
 System projects, now containerized, execute their code with all the necessary requirements (libraries, engines, or literally whatever it needs) to run, assembled in a "package" called an Image. This generated Image, therefore, remains the same at all levels: from development to production. This eliminates the various problems that "unexpectedly arise" when publishing to staging and production environments.
 

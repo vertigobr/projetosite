@@ -26,7 +26,7 @@ Dessa forma, a sobrecarga sobre os profissionais permitiria a utilização de se
 
 Essa é apenas uma das situações que podem levar uma empresa a automatizar a sua infraestrutura de TI.
 
-Existem soluções como o [Terraform da HashiCorp](/parcerias/hashicorp/) que são poderosas aliadas para quem deseja replicar seu modelo de infraestrutura em nuvem para diversos locais e de forma automatizada.
+Existem soluções como o [Terraform da HashiCorp](/parceiros/) que são poderosas aliadas para quem deseja replicar seu modelo de infraestrutura em nuvem para diversos locais e de forma automatizada.
 
 Saiba mais sobre o tema conferindo o artigo que preparamos. Boa leitura!
 

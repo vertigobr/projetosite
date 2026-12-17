@@ -32,7 +32,7 @@ With a program rich in lectures, workshops, and networking opportunities, the ev
 Vertigo **Tecnologia** and **Digibee** will be present at booth D103, showcasing their innovative solutions that can transform your business. Both companies are recognized for their expertise in technology and innovation, offering solutions that optimize processes and increase operational efficiency.
 
 - **Vertigo Technology**With extensive experience in API integration solutions, Cloud Native, and best practices. [**DevOps**](https://materiais.vertigo.com.br/case-multinacional-seguros) Through digitalization, Vertigo Tecnologia helps companies transform digitally, improving connectivity between systems and processes.
-- **Digibee**Specialist in integration platforms as a service ([**iPaas**](/en/5-benefits-of-Digibee-IPAAS/)Digibee facilitates the integration between systems, applications, and data, promoting a more agile and connected operation.
+- **Digibee**Specialist in integration platforms as a service ([**iPaas**](/en/5-beneficios-do-ipaas-digibee/)Digibee facilitates the integration between systems, applications, and data, promoting a more agile and connected operation.
 
 ### **Benefits of Visiting the Vertigo Tecnologia and Digibee Booth**
 

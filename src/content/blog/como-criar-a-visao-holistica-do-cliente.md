@@ -32,9 +32,9 @@ Abaixo você pode acessar o vídeo em que Larry Dreves, fundador e CEO da Janrai
 
                         
 
-Existem algumas soluções no mercado ([Mulesoft](/parcerias/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente), [WSO2](/parcerias/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente), [Oracle](/parcerias/oracle?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente), IBM, SAP, Tibco, Red Hat e outras) que ajudam a integrar dados e sistemas legados da companhia, lembra que a dificuldade está em reunir os pedaços da informação do departamento de marketing, financeiro, trade, TI, P&D e por ai vai. A integração dessa informação pode ser feita via API e em Cloud e algumas das ferramentas citadas anteriormente, nasceram para atender esse objetivo!
+Existem algumas soluções no mercado ([Mulesoft](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente), [WSO2](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente), [Oracle](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente), IBM, SAP, Tibco, Red Hat e outras) que ajudam a integrar dados e sistemas legados da companhia, lembra que a dificuldade está em reunir os pedaços da informação do departamento de marketing, financeiro, trade, TI, P&D e por ai vai. A integração dessa informação pode ser feita via API e em Cloud e algumas das ferramentas citadas anteriormente, nasceram para atender esse objetivo!
 
-No caso da Janrain, eles utilizam o [Mulesoft (](/parcerias/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente)[Anypoint Platform)](/parcerias/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) como peça central nesse objetivo de integrar diversos dados para então criar uma visão única do cliente! Abordaremos duas visões aqui: Negócios e TI.
+No caso da Janrain, eles utilizam o [Mulesoft (](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente)[Anypoint Platform)](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) como peça central nesse objetivo de integrar diversos dados para então criar uma visão única do cliente! Abordaremos duas visões aqui: Negócios e TI.
 *Negócios:* Ele conseguiu reunir as principais informações do cliente, definiu quais seriam as informações mais importantes e começou por elas, mas existe um roadmap de evolução, onde novas informações farão parte dessa integração de dados.
 *TI:* Utilizando essa ferramenta, eles conseguiram reduzir, drasticamente, o tempo de criação de novos conectores, expandiram a comunidade de desenvolvedores e conseguiram incentivar o reuso dos serviços existentes.
 
@@ -44,7 +44,7 @@ Assista ao vídeo, é interessante e você aprenderá sobre:
 - Exemplos de conexão e sistemas
 - Fases da integração, requisitos, fundamentos, limitações e implementação.
 
-Está desenhando algum projeto de visão unificada do cliente e quer ajuda de um especialista? Entre em contato conosco da [Vertigo Tecnologia](/entre-em-contato?utm_source=Blog&utm_medium=Post&utm_campaign=LiferayOuWordpress), podemos te ajudar na escolha da melhor solução!
+Está desenhando algum projeto de visão unificada do cliente e quer ajuda de um especialista? Entre em contato conosco da [Vertigo Tecnologia](/contato/?utm_source=Blog&utm_medium=Post&utm_campaign=LiferayOuWordpress), podemos te ajudar na escolha da melhor solução!
 Gostou das nossas dicas sobre como começar uma estratégia de visão holística do cliente? Assine nossa newsletter e receba mais conteúdo direto no seu e-mail!
 
 *Texto traduzido e inspirado por:* [*blog.Mulesoft*](http://blogs.mulesoft.com/biz/saas/create-better-business-strategies-with-real-time-customer-intelligence/)

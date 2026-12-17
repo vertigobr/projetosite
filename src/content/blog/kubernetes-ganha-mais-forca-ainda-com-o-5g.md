@@ -91,8 +91,8 @@ Assim, as empresas de telefonia estão optando pelo Kubernetes e os seus recurso
 
 Alinhar a sua empresa às boas práticas de mercado e utilizar orquestração de containers é uma parte relevante no processo de transformação digital do seu negócio.
 
-A utilização de Kubernetes está diretamente ligada à [cultura DevOps](/indice-de-maturidade-devops/), um caminho que está cada vez mais pavimentado dentro do mercado global.
+A utilização de Kubernetes está diretamente ligada à cultura DevOps, um caminho que está cada vez mais pavimentado dentro do mercado global.
 
-A Vertigo é parceira estratégica da [Weaveworks](/parcerias/weaveworks/), uma empresa especializada no processo de orquestração de aplicações, operando e gerenciando [Kubernetes com GitOps](/como-gitops-oferece-alta-velocidade-para-kubernetes/).
+A Vertigo é parceira estratégica da [Weaveworks](/parceiros/), uma empresa especializada no processo de orquestração de aplicações, operando e gerenciando [Kubernetes com GitOps](/como-gitops-oferece-alta-velocidade-para-kubernetes/).
 
 Quer se preparar para o futuro? Ele já começou, então entre em contato com o nosso time de especialistas!

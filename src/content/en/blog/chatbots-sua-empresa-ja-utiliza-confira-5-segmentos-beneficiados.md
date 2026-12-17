@@ -24,7 +24,7 @@ Implementing automation through chatbot APIs is one of the main customer service
 
 Promoting Digital Transformation through bots has become a viable alternative in various sectors, including utilities, finance, and the public sector, among others.
 
-The challenge of providing quality services and ensuring higher lead conversion becomes much more feasible when chatbot integrations are implemented through [experienced market partners](/en/us/).
+The challenge of providing quality services and ensuring higher lead conversion becomes much more feasible when chatbot integrations are implemented through [experienced market partners](/en/sobre/).
 
 We prepared this article to show you how chatbots optimize customer service and processes in various sectors through an efficient automation strategy.
 
@@ -32,7 +32,7 @@ Good reading.
 
 **Read more**
 
-- [Boost your business: 5 tips for serving customers via chatbots](/en/Boost-your-business%3A-5-tips-for-serving-customers-via-chatbots/)
+- [Boost your business: 5 tips for serving customers via chatbots](/en/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/)
 
 ## Automating customer service has come to address shortcomings.
 
@@ -50,7 +50,7 @@ According to a report by [Juniper Research](https://www.juniperresearch.com/pres
 
 It's no wonder, after all, that technologies are being implemented to improve security and customer service, addressing what have been some of the most important issues for customers in recent years.
 
-Through the implementation of chatbots, present in [Vertigo Tecnologia's solutions](/en/solutions/) , it is possible to segment customers through credit scoring, manage budgets, recommend the best alternatives to the customer through the use of artificial intelligence, and provide financial consulting for managing cash flow.
+Through the implementation of chatbots, present in [Vertigo Tecnologia's solutions](/en/solucoes/) , it is possible to segment customers through credit scoring, manage budgets, recommend the best alternatives to the customer through the use of artificial intelligence, and provide financial consulting for managing cash flow.
 
 ### Chatbots in the Industrial Sector
 
@@ -94,7 +94,7 @@ Citizens now have access to information on public health guidelines, SMS alerts 
 
 ## Vertigo specializes in chatbot solutions for various sectors.
 
-Vertigo has been implementing intelligent solutions for over 20 years in partnership with companies in the public and private sectors. During this time, it has established successful partnerships, one of which is with [Take Blip](/en/partnerships/take-blip/) , specialists in chatbot services.
+Vertigo has been implementing intelligent solutions for over 20 years in partnership with companies in the public and private sectors. During this time, it has established successful partnerships, one of which is with [Take Blip](/en/parceiros/) , specialists in chatbot services.
 
 Does your company want to reduce costs, optimize processes, and automate communication with customers? Implementing chatbots is part of a Digital Transformation strategy to boost your results.
 
@@ -102,4 +102,4 @@ Put your customer first, talk to one of our consultants and experience the possi
 
 **Read also**
 
-- [ChatOps: Optimizing DevOps via Chatbots](/en/Chatbots-optimizing-DevOps-via-chatbots/)
+- [ChatOps: Optimizing DevOps via Chatbots](/en/chatops-otimizando-o-devops-via-chatbots/)

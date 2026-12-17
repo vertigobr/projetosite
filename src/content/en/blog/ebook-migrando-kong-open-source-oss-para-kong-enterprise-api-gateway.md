@@ -286,4 +286,4 @@ Try this exercise on a simple virtual machine today, or contact Kong to discuss 
 
 *This ebook is a translation of the* [*original article*](https://konghq.com/blog/engineering/how-and-why-to-migrate-from-kong-open-source-to-kong-enterprise-api-gateway) *written by the Kong team.*
 
-*To access other Kong content and implement API integration within your company, contact the Vertigo Tecnologia* [*technical team*](/en/us/) *. We're ready to help!*
+*To access other Kong content and implement API integration within your company, contact the Vertigo Tecnologia* [*technical team*](/en/sobre/) *. We're ready to help!*

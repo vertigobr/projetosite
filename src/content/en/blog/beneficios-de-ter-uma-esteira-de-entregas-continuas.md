@@ -24,13 +24,13 @@ The need to deliver high-impact results in the shortest possible time is practic
 
 To meet these challenges without sacrificing development agility, the need to adopt a continuous delivery pipeline is evident.
 
-Agile methodologies like DevOps, combined with [tools similar to Docker](/en/docker/) , help produce a continuous delivery pipeline that is inherently portable and receptive to the adoption of any new technology or programming language.
+Agile methodologies like DevOps, combined with [tools similar to Docker](/en/tag/docker/) , help produce a continuous delivery pipeline that is inherently portable and receptive to the adoption of any new technology or programming language.
 
 This set of procedures optimizes the technology departments of companies, which were previously overwhelmed with demands for system updates, stability, and availability of these environments.
 
 Discover benefits that can positively impact your business and innovation capabilities. To learn all about them, keep reading.
 
-[Click here and learn all about DevOps in our super article.](/en/What-is-DevOps/)
+[Click here and learn all about DevOps in our super article.](/en/o-que-e-devops/)
 
 Right Scale – an IT consulting firm – points to the use of technologies that optimize application development. The study indicates that Docker adoption grew by 40% in 2017 compared to the previous year. Of those surveyed, 96% use some type of cloud. The data points to a shift in the technology sector towards modern operations. It seems that old IT is finally being abandoned. The graph below shows the motivations of companies for adopting DevOps.
 
@@ -82,7 +82,7 @@ If you've made it this far, you're probably amazed by the advantages DevOps offe
 
 As we mentioned, many companies are adopting technologies that enable a continuous delivery pipeline. This operating model is essential for being a modern company, capable of adapting to new business models. Here at Vertigo Tecnologia, we offer a methodology for modernizing corporate IT through the implementation of DevOps and Docker. This methodology certainly addresses the indispensable aspects of culture, processes, and tools, but above all, it is quite pragmatic, ensuring that the innovation process is self-funded ("self-funding innovation").
 
-[In this content you will understand what Docker is in a very simple way.](/en/What-is-Docker/)
+[In this content you will understand what Docker is in a very simple way.](/en/o-que-e-docker/)
 
 Learning doesn't have to end here! Docker is a crucial tool for implementing DevOps practices! In our material, you can see the results of using Docker in various companies around the world! **Just click on the image to download your material.**
 

@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-A integração entre ferramentas inteligência artificial generativa (GenAI) e as soluções de banco de dados estão transformando fundamentalmente a abordagem no desenvolvimento de aplicações em um cenário de transformação digital. Com a recente introdução da GenAI Stack, fruto de uma colaboração inovadora entre [Neo4j](/parcerias/neo4j/), Docker, LangChain e Ollama, surgem horizontes completamente novos, simplificando e aprimorando a capacidade de desenvolver aplicações impulsionadas pela IA.
+A integração entre ferramentas inteligência artificial generativa (GenAI) e as soluções de banco de dados estão transformando fundamentalmente a abordagem no desenvolvimento de aplicações em um cenário de transformação digital. Com a recente introdução da GenAI Stack, fruto de uma colaboração inovadora entre [Neo4j](/parceiros/), Docker, LangChain e Ollama, surgem horizontes completamente novos, simplificando e aprimorando a capacidade de desenvolver aplicações impulsionadas pela IA.
 
 **Dessa forma, traduzimos e adaptamos o** [**artigo escrito pelo CEO da Neo4j**](https://neo4j.com/blog/introducing-genai-stack-developers/)**, parceiro estratégico da Vertigo Tecnologia, explicando de maneira mais detalhada como funciona a nova GenAI Stack para desenvolvedores.**
 

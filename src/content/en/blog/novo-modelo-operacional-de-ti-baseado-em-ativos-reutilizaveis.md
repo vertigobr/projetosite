@@ -28,7 +28,7 @@ Before discussing the topic, we would like to emphasize that this article is par
 
 In case you missed it, the first article addressed the topic " **IT Delivery Gap: The Challenges to Eliminating It** ," where we discussed the challenges companies are facing and the technological changes they need to undertake to remain competitive through delivery optimization.
 
-[Missed this article? No problem, just click here to read the full article.](/en/IT-delivery-gap/)
+[Missed this article? No problem, just click here to read the full article.](/en/gap-de-entrega-da-ti/)
 
 Below we will discuss in more detail a proposed structural redesign of IT. To do this, we will shed light on the following question: how can we reassess the model used and how is this transformation possible?
 
@@ -123,7 +123,7 @@ This would save the MuleSoft team, and any other team that had access to it, fro
 In the next article, we will talk about... **A shift in approach to business systems integration.**Explaining what is needed for this process to happen quickly, reducing the risk of impact on ongoing business operations.
 
 MuleSoft is the choice of the world's most innovative companies. Because, with the integrations made possible by MuleSoft's Anypoint Platform, companies can optimize their demands and increase their productivity and scalability. 
-Vertigo's expertise on the platform [MuleSoft](/en/mulesoft/) This has made us the company with the most successful case studies of implementing the tool in Brazil.  
+Vertigo's expertise on the platform [MuleSoft](/en/tag/mulesoft/) This has made us the company with the most successful case studies of implementing the tool in Brazil.  
 
 Subscribe to our blog to keep up with our content and learn more about the benefits of MuleSoft.
 **By filling out the form below**You have the opportunity to speak with one of our qualified experts and even request a live demonstration of the tool.

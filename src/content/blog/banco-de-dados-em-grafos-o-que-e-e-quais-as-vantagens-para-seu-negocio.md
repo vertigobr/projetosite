@@ -26,7 +26,7 @@ No contexto de um banco de dados de grafos, os relacionamentos são mais intuiti
 
 Além disso, os grafos são compatíveis com aplicações baseadas em modelos de dados, onde a integração é importante. Modelando dados através de vértices e arestas, esses bancos facilitam a representação de contextos complexos e naturalmente definem as relações existentes entre as entidades na base de dados.
 
-A Vertigo Tecnologia e a [Neo4j](/parcerias/neo4j/) deram início a uma parceria que visa oferecer ao mercado soluções de análise de dados orientados a grafos para desenvolvimento de aplicações em alto desempenho.
+A Vertigo Tecnologia e a [Neo4j](/parceiros/) deram início a uma parceria que visa oferecer ao mercado soluções de análise de dados orientados a grafos para desenvolvimento de aplicações em alto desempenho.
 
 Confira o nosso artigo e entenda como o banco de dados em grafos pode ser útil. Boa leitura!
 
@@ -84,7 +84,7 @@ As distinções fundamentais entre um banco de dados baseado em grafos e um banc
 
 A Vertigo Tecnologia atua no mercado de tecnologia há mais de 20 anos levando a transformação digital para empresas do setor público e privado.
 
-Através da [parceria com a Neo4](/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/)j, disponibilizamos o nosso time de especialistas, com foco em boas práticas de desenvolvimento utilizando metodologias ágeis e implementação de plataformas de experiência digitais e soluções em nuvem por meio da cultura DevSecOps e [Platform Engineering](/parcerias/veecode-platform/).
+Através da [parceria com a Neo4](/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/)j, disponibilizamos o nosso time de especialistas, com foco em boas práticas de desenvolvimento utilizando metodologias ágeis e implementação de plataformas de experiência digitais e soluções em nuvem por meio da cultura DevSecOps e [Platform Engineering](/parceiros/).
 
 Somos parceiros de líderes inovadores que buscam constituir uma operação ágil e capaz de implantar novas estratégias, experimentar modelos de negócios e criar novas soluções pela adoção de tecnologias digitais.
 

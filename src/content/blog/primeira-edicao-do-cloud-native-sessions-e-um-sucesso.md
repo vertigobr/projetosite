@@ -55,7 +55,7 @@ Respondendo a uma das perguntas feitas pelos participantes, Richard comentou sob
 
 > *“O movimento de migração já existe, em algum momento a empresa terá de ir para a nuvem. É importante entender a necessidade, o “go to marketing” da empresa. Ou seja, quais são os desafios dessa empresa? Qual a oferta dela? Ela é uma empresa transformadora ou quer chegar nesse nível?”*, questionou o palestrante.
 
-Richard encerrou ainda dizendo que muitas das objeções são por medo e não saber como dar o primeiro passo e reforçou a importância da [parceria com a Vertigo](/parcerias/hashicorp/), que oferece todo know how para implementar as soluções de acordo com a maturidade do cliente.
+Richard encerrou ainda dizendo que muitas das objeções são por medo e não saber como dar o primeiro passo e reforçou a importância da [parceria com a Vertigo](/parceiros/), que oferece todo know how para implementar as soluções de acordo com a maturidade do cliente.
 
 Bruno Badini complementou dizendo que muitas empresas ainda não começaram a discutir o movimento para migração em nuvem, potencializando o risco de perdas substanciais ao utilizarem data centers locais.
 
@@ -65,7 +65,7 @@ Ao final do evento, a Vertigo preparou um sorteio de uma Fast Consulting para as
 
 ### A segunda edição do Cloud Native Sessions será em maio e terá o parceiro Kong como convidado, não perca!
 
-O segundo encontro do Cloud Native Sessions será no dia 04 de maio, às 15h e terá a nossa [parceira Kong](/parcerias/kong/).  Se quiser saber as últimas tendências sobre gestão e integração de APIs, essa edição é para você!
+O segundo encontro do Cloud Native Sessions será no dia 04 de maio, às 15h e terá a nossa [parceira Kong](/parceiros/).  Se quiser saber as últimas tendências sobre gestão e integração de APIs, essa edição é para você!
 
 [](https://bit.ly/3LZKoYL)
 
@@ -77,4 +77,4 @@ Min Kyung Chung, Senior Customer Experience Manager na Kong, será nossa palestr
 
 Empresas que estão começando a migrar sua infraestrutura para nuvem utilizam soluções open source para dar os primeiros passos, contudo, de acordo com o crescimento se faz necessário a utilização de soluções enterprise.
 
-[Fale com o time de especialistas](/parcerias/hashicorp/) da Vertigo, estamos preparados para implementar as melhores soluções e ser o braço direito de empresas que buscam a implementação da transformação digital.
+[Fale com o time de especialistas](/parceiros/) da Vertigo, estamos preparados para implementar as melhores soluções e ser o braço direito de empresas que buscam a implementação da transformação digital.

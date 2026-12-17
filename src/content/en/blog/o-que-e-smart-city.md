@@ -26,7 +26,7 @@ Have you ever heard of the concept of **a Smart *City*** ? The idea involves sus
 
 We don't want to coin an academic concept, but the idea of ​​creating a smart city encompasses a huge number of factors/services that improve the lives of residents. Basically, everything, from a large project to small adjustments, can and should fit together to help create a **Smart** ***City** .* However, it is very important to emphasize that, like any Smart City project *, where the citizen is the focus* , it is very complicated to develop all the useful functionalities at once. In this case, the most important thing is: Think big, but start small and quickly scale your results.
 
-[API is also an important topic in relation to the public sector. See our article on the subject!](/en/How-APIs-can-be-useful-to-the-government./)
+API is also an important topic in relation to the public sector. See our article on the subject!
 
 - **Map the services most used by citizens;**
 - **Divide the project into phases;**

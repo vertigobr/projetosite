@@ -49,5 +49,5 @@ This ease of exposing data allows the company to identify problems in a business
 ## Conclusion
 
 As you've noticed, there are numerous benefits to using an internal and private API. Considering the benefits mentioned earlier, private APIs may very well be the best way for some companies to begin their API strategies. API management tools and specialists can help identify the best path for integration and influence the design of a strategy that encourages commitment from the entire business operation. Several companies already adopt this concept; talk to a specialist to understand the best way to navigate and benefit from implementing an API strategy for your business.
-And you? Did you think of any benefits that weren't mentioned here? We'd love to hear your opinion. Leave your comment on the post and... [contact us!](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaInterna)
+And you? Did you think of any benefits that weren't mentioned here? We'd love to hear your opinion. Leave your comment on the post and... [contact us!](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaInterna)
 

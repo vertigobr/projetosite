@@ -101,4 +101,4 @@ But the journey toward modernization doesn't necessarily have to be a marathon. 
 
 At Vertigo, we not only embrace cloud migration, but we also lead it masterfully. Our experience is the foundation of your success, and our passion for digital transformation is the fuel that accelerates your journey. Join us and discover how your operations can be transformed, how legacy systems can be easily resolved, and how the cloud can be a lever for innovation!
 
-Click [here](/en/us/) to contact our experts and schedule a consultation.
+Click [here](/en/sobre/) to contact our experts and schedule a consultation.

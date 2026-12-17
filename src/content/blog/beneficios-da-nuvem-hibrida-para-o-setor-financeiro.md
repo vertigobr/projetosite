@@ -35,7 +35,7 @@ As empresas também podem aproveitar os recursos específicos das aplicações, 
 
 O setor bancário, principalmente quando falamos de bancos e instituições que oferecem soluções diversificadas, têm enfrentado dificuldades com a segmentação de sua carga de trabalho. A nuvem híbrida oferece uma orquestração comum que conecta tarefas em toda a empresa para criar fluxos de trabalho coesos, independentemente do ambiente de execução.
 Assim, elas podem oferecer uma melhor integração entre as unidades de negócios, conectando aplicações a fontes de dados críticas, resultando  em decisões unificadas e bem informadas.
-Uma solução como [**Docker Enterprise**](/docker/) proporciona a orquestração de contêineres necessária para os bancos que querem provisionar ou implantar servidores automaticamente, aumentar capacidade de armazenamento, criar máquinas virtuais e gerenciar redes em várias unidades de negócios e ambientes cloud.
+Uma solução como [**Docker Enterprise**](/tag/docker/) proporciona a orquestração de contêineres necessária para os bancos que querem provisionar ou implantar servidores automaticamente, aumentar capacidade de armazenamento, criar máquinas virtuais e gerenciar redes em várias unidades de negócios e ambientes cloud.
 
 ## Operações resilientes e seguras
 

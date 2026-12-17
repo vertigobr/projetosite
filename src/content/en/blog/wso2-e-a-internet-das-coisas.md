@@ -69,7 +69,7 @@ With the version **3.5, WSO2 BPS** adds *motor Activiti BPM*, which supports BPM
 
 WSO2-*Data Services Server* allows database programmers to manage *web services* using company data.
 Version 3.5 enables the use of RESTful APIs to query data from a variety of sources. In addition to relational databases, it allows previously inaccessible data sources to be exposed as APIs. This includes SQL (NoSQL) databases, file systems, content management systems, and others. Using the **OAuth 2.0** for authorization, the **WSO2 DSS 3.5** It adds the ability to access data from Google Sheets through an API. The open APIs, available through OData 4.0 and OAuth 2.0, work across the many platforms that organizations use.
-We hope you enjoyed this comprehensive fact sheet about WSO2. As mentioned at the beginning of this content, there are several tools that handle integrations and APIs. Sensedia has extensive expertise in this area. [mulesoft](/en/mulesoft/), two excellent API platforms.
+We hope you enjoyed this comprehensive fact sheet about WSO2. As mentioned at the beginning of this content, there are several tools that handle integrations and APIs. Sensedia has extensive expertise in this area. [mulesoft](/en/tag/mulesoft/), two excellent API platforms.
 **We have some great material to offer you.** Since you seem interested in APIs, check out this great content about Mulesoft's API Any Point. Access it by clicking the image below!
 
 [![Anypoint Platform Guia de Inicio Rapido CTA](../../../assets/img/2015/11/Anypoint-Platform-Guia-de-Inicio-Rapido-CTA.png)](https://materiais.vertigo.com.br/mulesoft-anypoint-platform-guia-rapido?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

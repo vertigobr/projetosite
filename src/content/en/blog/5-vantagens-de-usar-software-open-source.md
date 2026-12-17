@@ -56,7 +56,7 @@ In most cases, we can say that Open Source **is cheaper than proprietary softwar
 
 ## **Signing Off**
 
-Do you understand why companies are increasingly adopting open source policies? We at [Vertigo Tecnologia](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) use open source solutions extensively!
+Do you understand why companies are increasingly adopting open source policies? We at [Vertigo Tecnologia](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) use open source solutions extensively!
 
 With our content, you can already say you have a good understanding of open source. It's time to take it a step further. The mobile world frequently uses this type of software.
 

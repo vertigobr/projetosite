@@ -44,7 +44,7 @@ The commercialization of new businesses through the concept of developing APIs f
 
 ## **Examples of APIs**
 
-For those considering creating APIs, there are open-source tools ( [Mulesoft](/en/partnerships/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI) , [WSO2](/en/partnerships/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI) ) and proprietary tools (Oracle, IBM, SAP, Tibco, RedHat, and others) that assist in this task. APIs can be public, paid, or even for private or limited use. This will depend on the company's objective and the type of solution it wants to deliver. We have listed some famous examples of APIs:
+For those considering creating APIs, there are open-source tools ( [Mulesoft](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI) , [WSO2](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI) ) and proprietary tools (Oracle, IBM, SAP, Tibco, RedHat, and others) that assist in this task. APIs can be public, paid, or even for private or limited use. This will depend on the company's objective and the type of solution it wants to deliver. We have listed some famous examples of APIs:
 
 ### **Famous APIs
 **
@@ -69,12 +69,12 @@ We are always releasing content about APIs in [our blog](/en/blog/)Subscribe to 
 Until later!
 **See also these other articles about APIs:**
 
-- [What is the difference between microservices and APIs?](/en/difference-between-microservices-and-apis/)
-- [What is iPaaS? Everything you need to know.](/en/What-is-IPAAS/)
-- [API-Led: The Future-Proof Integration Method](/en/Integration-between-systems--modifying-the-business-approach./)
-- [The Government and its APIs](/en/How-APIs-can-be-useful-to-the-government./)
-- [Public or private API, how to tell?](/en/public-or-private-API---how-to-know/)
-- [API Gateway or API Manager?](/en/API-gateway-or-API-management/)
-- [The Value of APIs for Retail](/en/the-value-of-APIs-for-retail/)
+- [What is the difference between microservices and APIs?](/en/diferenca-entre-microsservicos-e-apis/)
+- [What is iPaaS? Everything you need to know.](/en/o-que-e-ipaas/)
+- API-Led: The Future-Proof Integration Method
+- The Government and its APIs
+- Public or private API, how to tell?
+- [API Gateway or API Manager?](/en/api-gateway-ou-api-management/)
+- [The Value of APIs for Retail](/en/o-valor-das-apis-para-o-varejo/)
 
 * * *

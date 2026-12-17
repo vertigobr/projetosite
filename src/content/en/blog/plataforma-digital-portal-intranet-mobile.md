@@ -34,15 +34,15 @@ As **Plataformas Digitais** They function as relationship facilitators, bringing
 
 The concept of a **digital platform** has been evolving. Previously, it was more focused on the developer experience, ensuring optimal usability within the environment. Conversely, it was quite limited from the user's perspective.
 
-The concept evolves into a **Digital Experience Platform** . This new approach follows the path of **Digital Transformation** , [focusing more on the user experience](/en/digital-marketing-information-technology-customer-experience/) and striving to be as efficient and interactive as possible.
+The concept evolves into a **Digital Experience Platform** . This new approach follows the path of **Digital Transformation** , [focusing more on the user experience](/en/marketing-digital-tecnologia-da-informacao-customer-experience/) and striving to be as efficient and interactive as possible.
 
-According to **Liferay** – a company with which we are [a Platinum Partner –](/en/Vertigo-Liferay-Platinum/) **a Digital Experience Platform (** DXP) is an emerging category of enterprise software that seeks to meet the needs of corporations undergoing **Digital Transformation** , with the ultimate goal of providing better experiences to their audiences. **DXPs** can be a single solution, but are often a suite of products that work together.
+According to **Liferay** – a company with which we are [a Platinum Partner –](/en/vertigo-liferay-platinum/) **a Digital Experience Platform (** DXP) is an emerging category of enterprise software that seeks to meet the needs of corporations undergoing **Digital Transformation** , with the ultimate goal of providing better experiences to their audiences. **DXPs** can be a single solution, but are often a suite of products that work together.
 
 #### Advantages of running a digital experience platform in a containerized environment.
 
 <iframe src="https://www.youtube.com/embed/OjCmuzw_h5Y" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
-But what can you expect when using a tool positioned to help you deliver **digital experiences** ? What can you do using software like **[Liferay](/en/Liferay/)** **DXP** ? Let's answer that question by discussing three solutions this type of technology offers: Portals, Intranets, and Mobile Apps!
+But what can you expect when using a tool positioned to help you deliver **digital experiences** ? What can you do using software like **[Liferay](/en/tag/liferay/)** **DXP** ? Let's answer that question by discussing three solutions this type of technology offers: Portals, Intranets, and Mobile Apps!
 
 ## **Portals**
 
@@ -58,7 +58,7 @@ There are different types of portals. Let's see them below!
 
 ### Customer portals
 
-Allow your customers to conduct transactions, access documents, contract new services, and obtain information online. Companies such as Avianca, Smiles, Azul, Santander, the Rio de Janeiro City Hall, and others are using the [**Liferay DXP**](/en/Liferay-DXP-features/) digital experience platform as a portal platform to generate new business.
+Allow your customers to conduct transactions, access documents, contract new services, and obtain information online. Companies such as Avianca, Smiles, Azul, Santander, the Rio de Janeiro City Hall, and others are using the [**Liferay DXP**](/en/funcionalidades-liferay-dxp/) digital experience platform as a portal platform to generate new business.
 
 ### Partner portals
 
@@ -66,11 +66,11 @@ It helps people, partners, or agents to be more effective by offering them perso
 
 ## **intranets**
 
-Depending on the size of your company, [you will need an intranet](/en/What-should-your-intranet-include) . They are important for creating a **healthy digital environment** that encourages collaboration and innovation. In simple terms, intranets are networks similar to the internet, but for private use, exclusively for the company.
+Depending on the size of your company, you will need an intranet . They are important for creating a **healthy digital environment** that encourages collaboration and innovation. In simple terms, intranets are networks similar to the internet, but for private use, exclusively for the company.
 
 Intranets are essential for increasing productivity, but they are often underestimated and not used effectively due to poor design during implementation. This impacts managers' perception of quality and productivity, not to mention the lack of training and updates for employees.
 
-Investing in this type of solution can improve the efficiency of your activities and have a direct impact on your business results. Who hasn't ever searched for the most up-to-date version of a particular document? Or looked for a presentation that was archived in their email? Or couldn't find the template to create that business proposal? Archiving problems are frequent, but they can be solved with the organization that an [intranet has the potential to offer](/en/5-advantages-of-using-an-intranet-in-your-company.).
+Investing in this type of solution can improve the efficiency of your activities and have a direct impact on your business results. Who hasn't ever searched for the most up-to-date version of a particular document? Or looked for a presentation that was archived in their email? Or couldn't find the template to create that business proposal? Archiving problems are frequent, but they can be solved with the organization that an [intranet has the potential to offer](/en/5-vantagens-de-utilizar-intranet-na-sua-empresa/).
 
 A corporate intranet offers several benefits:
 
@@ -88,7 +88,7 @@ The use of mobile devices to access online content is constantly increasing. The
 
 Creating a native experience, tailored to each mobile operating system, or even a responsive web experience, and the ease of building these applications is another important point. When thinking about your **Digital Experience Platform strategy** , also consider the product roadmap. You absolutely cannot forget to optimize your UI for navigation on mobile devices.
 
-Just as important as thinking about **User Experience** is thinking about [monitoring digital performance](/en/monitoring-the-digital-experience/) , paying attention to the numbers and indicators of your online environment. So, observe, evaluate, and measure the growth of interactions and engagement coming through this type of device. Google itself takes this into account when ranking in the search engine, and nobody wants to be on the second page of Google because their site isn't optimized for mobile browsing, right? Use these links to test if your site is optimized: [TestMySite Google](https://testmysite.thinkwithgoogle.com/) | [Mobile-friendliness](https://search.google.com/search-console/mobile-friendly)
+Just as important as thinking about **User Experience** is thinking about monitoring digital performance , paying attention to the numbers and indicators of your online environment. So, observe, evaluate, and measure the growth of interactions and engagement coming through this type of device. Google itself takes this into account when ranking in the search engine, and nobody wants to be on the second page of Google because their site isn't optimized for mobile browsing, right? Use these links to test if your site is optimized: [TestMySite Google](https://testmysite.thinkwithgoogle.com/) | [Mobile-friendliness](https://search.google.com/search-console/mobile-friendly)
 
 ## **Want to know more about DXPs?**
 

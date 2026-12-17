@@ -40,7 +40,7 @@ O open source é uma filosofia alternativa de negócios, e não apenas a disponi
 
 Nos deparamos com muitas perguntas quando o assunto é DevOps, certo? Quando o assunto é colocar em prática os conceitos abordados pelo tema, entra em discussão o papel de cada ferramenta e qual é a melhor de todas. A verdade é que existem diversas ferramentas no mercado e, a cada momento, um novo release é lançado. Grandes empresas apostam numa determinada tecnologia, outras criam o próprio combo de ferramenta. A parte boa é que não existe a melhor ferramenta. É importante conhecer os principais aspectos e qual a diferença entre: Docker, Kubernetes e Apache Mesos.
 
-[https://vertigo.com.br/docker-kubernetes-mesos/](/docker-kubernetes-mesos/)
+[https://vertigo.com.br/docker-kubernetes-mesos/](/docker-kubernetes-mesos-orquestracao-de-containers/)
 
 ## #07 8 sites para encontrar a API ideal para você
 

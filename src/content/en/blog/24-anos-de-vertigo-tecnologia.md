@@ -64,4 +64,4 @@ We believe that the key to success is investing in talent that is willing to emb
 
 Our 24-year history is marked by a culture of respect, dedication, and excellence, and we are proud to offer opportunities for people who want to be part of our high-performing team and contribute their expertise in digital transformation.
 
-Don't miss the chance to make history with us and drive the future of business through innovation and technology. [Join Vertigo Tecnologia](/en/careers/) and be part of this journey of growth and success!
+Don't miss the chance to make history with us and drive the future of business through innovation and technology. [Join Vertigo Tecnologia](/en/carreiras/) and be part of this journey of growth and success!

@@ -57,4 +57,4 @@ Managing the API is just as important as developing it; after all, abandoning th
 
 With the increased use of mobile devices and applications, the API Economy is quite developed, and there is still much to be done in this area! Of course, the company's segment and business model will influence the strategy it can develop, but preparing as early as possible to deal with these new perspectives is fundamental.
 Stay tuned, in the next post on this topic, we'll talk about how an API works in a more technical way.
-So, do you still think API Economics is a topic of the future or exclusive to large companies? Share your questions with us, leave a comment, and get in touch! [contact us!](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EconomiaAPI1)
+So, do you still think API Economics is a topic of the future or exclusive to large companies? Share your questions with us, leave a comment, and get in touch! [contact us!](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EconomiaAPI1)

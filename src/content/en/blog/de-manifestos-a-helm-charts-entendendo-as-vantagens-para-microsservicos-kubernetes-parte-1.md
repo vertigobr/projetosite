@@ -20,7 +20,7 @@ seo:
 
 In this article, we will explore the concept of Helm Charts, demonstrating how they can simplify and improve the deployment and management of Kubernetes microservices compared to traditional manifests.
 
-We will discuss the importance of Helm and Helm Charts, as well as the common problems that Helm Charts solve in the context of Kubernetes [microservices .](/en/The-importance-of-container-security-and-microservices-for-insurance-companies./)
+We will discuss the importance of Helm and Helm Charts, as well as the common problems that Helm Charts solve in the context of Kubernetes [microservices .](/en/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/)
 
 This text is the first in a series that divides the topic into 3 parts.
 
@@ -106,9 +106,9 @@ In the next part of this series, we'll cover how to create, test, and share Helm
 
 ## How can I use Kubernetes in my company?
 
-Vertigo is recognized as an innovative company that helps leaders transform their businesses. For this reason, it was selected as the first authorized partner of [Mirantis in Brazil](/en/Kubernetes-solutions-with-Mirantis/) , a company specializing in Kubernetes solutions, which reinforces its position as a benchmark in container orchestration solutions.
+Vertigo is recognized as an innovative company that helps leaders transform their businesses. For this reason, it was selected as the first authorized partner of [Mirantis in Brazil](/en/solucoes-kubernetes-com-a-mirantis/) , a company specializing in Kubernetes solutions, which reinforces its position as a benchmark in container orchestration solutions.
 
-If your company is looking for Kubernetes solutions to accelerate the deployment of a [DevOps strategy](/en/Platform-engineering-and-its-relationship-with-DevOps%3A-learn-how-to-implement-it./) and thus embrace Digital Transformation, you will find all the necessary support in our portfolio.
+If your company is looking for Kubernetes solutions to accelerate the deployment of a [DevOps strategy](/en/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/) and thus embrace Digital Transformation, you will find all the necessary support in our portfolio.
 
 Speak with our team of experts, get your questions answered, and have access to the best solutions to boost your company's projects.
 

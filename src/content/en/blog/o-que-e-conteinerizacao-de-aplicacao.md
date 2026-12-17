@@ -20,7 +20,7 @@ seo:
 
 Agility and productivity are increasingly intertwined. This is thanks to the constant emergence of technologies designed to facilitate business processes worldwide. Application containerization is one of them. Application containerization is one of the paths to implementing DevOps.
 
-[Check out our complete content on What is DevOps?](/en/What-is-DevOps/)
+[Check out our complete content on What is DevOps?](/en/o-que-e-devops/)
 
 DevOps is commonly associated with the three pillars of new processes, culture, and tools that result in continuous delivery models for high-quality software. In this text, we will delve into this subject in more detail. You will learn the definition of application containerization and its benefits. Stay with us!
 
@@ -52,7 +52,7 @@ Another advantageous feature of containers lies in their ability to promote secu
 
 The widespread acceptance of using containers in the creation of automated testing pipelines allows for faster updates and customizations to security policies in deliverables.
 
-[**Check out our article about myths and truths about containers!**](/en/Truths--myths--modernization-of-containerized-applications/)
+**Check out our article about myths and truths about containers!**
 
 However, not everything is entirely risk-free or safe. Containerization can also present new security challenges, but many threats can be detected through scanning tools and analysis of container images.
 
@@ -68,7 +68,7 @@ One of its greatest strengths is its ability to work on any platform, be it comp
 
 This technology, when used in conjunction with DevOps methods, works very well for those who need security and require the application of technological tools in a company accustomed to older methods. In fact, adopting containers is an excellent shortcut for those who are adopting DevOps late in the year.
 
-**Check out our page about [Docker](/en/partnerships/Mirantis/) and [DevOps](/en/solutions/) . Here you'll find the expertise you need!**
+**Check out our page about [Docker](/en/parceiros/) and [DevOps](/en/solucoes/) . Here you'll find the expertise you need!**
 
 ## **Conclusion**
 

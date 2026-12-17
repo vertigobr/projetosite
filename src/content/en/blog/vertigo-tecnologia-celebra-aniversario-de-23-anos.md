@@ -42,4 +42,4 @@ Recently, we expanded our vertical growth with our newest project, Vee Academy, 
 
 Is your company looking for a right-hand partner to implement the digital transformation of your business? Vertigo specializes in innovation solutions and, throughout its 23 years of existence, has delivered business results for a wide variety of segments.
 
-Furthermore, we are a constantly growing company, and we have [opportunities](/en/careers/) for people who are aligned with our institutional values, always focused on growth, with great respect and a strong will to make a difference.
+Furthermore, we are a constantly growing company, and we have [opportunities](/en/carreiras/) for people who are aligned with our institutional values, always focused on growth, with great respect and a strong will to make a difference.

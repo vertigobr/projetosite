@@ -76,7 +76,7 @@ Atualmente, é preciso ferramentas e métodos inteligentes para prevenir, detect
 
 ## O melhor da Transformação Digital
 
-O [**Liferay Digital Experience Platform (DXP)**](/parcerias/liferay/) continua revolucionando operações de diversas instituições públicas brasileiras, possibilitando crescimento de seus negócios. Nós, da Vertigo Tecnologia, acompanhamos de perto essas potencialidades com o trabalho que executamos no portal [Carioca Digital](/vertigo-a-liferay-carioca-digital/), da Prefeitura do Rio e em plataforma da Rede Nacional de Pesquisa (RNP), além de cases de sucesso junto ao TJRJ, MPRJ, TST, TRT1, entre outras casas públicas
+O [**Liferay Digital Experience Platform (DXP)**](/parceiros/) continua revolucionando operações de diversas instituições públicas brasileiras, possibilitando crescimento de seus negócios. Nós, da Vertigo Tecnologia, acompanhamos de perto essas potencialidades com o trabalho que executamos no portal [Carioca Digital](/vertigo-a-liferay-carioca-digital/), da Prefeitura do Rio e em plataforma da Rede Nacional de Pesquisa (RNP), além de cases de sucesso junto ao TJRJ, MPRJ, TST, TRT1, entre outras casas públicas
 O software oferece suporte ao seus clientes, parceiros e funcionários com uma única plataforma flexível de experiência digital que entrega valor aos seus negócios e usuários.
 Sua instituição consegue fornecer experiências digitais conectadas, personalizadas e omnichannel; intranets nas quais funcionários possam compartilhar informações de maneira fácil, ágil e centralizada; além de portais web e aplicativos móveis integrados de maneira moderna e responsiva.
 Conheça alguns dos benefícios da DXP:
@@ -98,6 +98,6 @@ Se você quiser saber mais sobre como nossos serviços de plataformas digitais, 
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

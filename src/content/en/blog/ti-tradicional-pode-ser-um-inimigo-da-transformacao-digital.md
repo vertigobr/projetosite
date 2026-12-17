@@ -23,7 +23,7 @@ What are the practical challenges of digitally transforming an existing company 
 
 Fernandes pointed out that the process of identifying the challenges for digital transformation begins with what can be summarized in a phrase by Peter Drucker in the essay *Managing For Business Effectiveness* : "There is nothing more useless than doing with great efficiency that which should not be done at all." In other words, there is no point in insisting on traditional IT management practices when they prevent the delivery of value to the business.
 
-Focusing on this, [digital transformation](/en/How-to-start-a-digital-transformation-without-repeating-the-mistakes-of-the-past./) should be the innovative use of digital technologies in the creation of new products and business models that are potentially disruptive and experience exponential growth.
+Focusing on this, [digital transformation](/en/como-iniciar-uma-transformacao-digital-sem-repetir-os-erros-do-passado/) should be the innovative use of digital technologies in the creation of new products and business models that are potentially disruptive and experience exponential growth.
 
 ## **
 The role of corporate IT in digital transformation.**
@@ -55,18 +55,18 @@ To do this, new IT management models must seek three basic premises:
 ## **
 How to do this?**
 
-One of the main tools for modernizing traditional IT are self-service platforms that allow for the integrated provisioning, building, consumption, and monitoring of services. These platforms encourage experimentation and achieve a balance between innovation and maturity. Container orchestrators are examples of this type of platform, as are [DevOps](/en/benefits-of-having-a-continuous-delivery-conveyor-belt/) automation pipelines and Observability practices for delivering visibility to the team.
+One of the main tools for modernizing traditional IT are self-service platforms that allow for the integrated provisioning, building, consumption, and monitoring of services. These platforms encourage experimentation and achieve a balance between innovation and maturity. Container orchestrators are examples of this type of platform, as are DevOps automation pipelines and Observability practices for delivering visibility to the team.
 
 Changing team structures is also important. Operational silos should be transformed into knowledge areas, prioritizing the creation of autonomous and multidisciplinary product teams, even for the longest-running internal systems.
 
 Another step towards process modernization is to use cloud-native architectures that allow for the redesign of infrastructure, systems architecture, and organizational culture to maximize operational gains.
 
-[DevOps](/en/What-is-DevOps/) practices are extremely important for making teams more agile. Supported by the three pillars of agile culture, tools, and processes, this practice leads to continuous improvement models and great results from low-cost actions. Furthermore, it helps to share responsibilities by giving teams autonomy and automating repetitive tasks.
+[DevOps](/en/o-que-e-devops/) practices are extremely important for making teams more agile. Supported by the three pillars of agile culture, tools, and processes, this practice leads to continuous improvement models and great results from low-cost actions. Furthermore, it helps to share responsibilities by giving teams autonomy and automating repetitive tasks.
 
-Want to know how to integrate all the benefits and processes of modern IT into your business? [Contact us.](/en/us/)
+Want to know how to integrate all the benefits and processes of modern IT into your business? [Contact us.](/en/sobre/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-[One of the most popular technologies for solving system integration](/en/systems-integration) problems is ESB (Enterprise Service Bus). This technology operates at the service orchestration layer, in SOA (Service Oriented Architecture)-oriented architectures.
+One of the most popular technologies for solving system integration problems is ESB (Enterprise Service Bus). This technology operates at the service orchestration layer, in SOA (Service Oriented Architecture)-oriented architectures.
 
 Although the trend is for this technology to gradually be replaced by the microservices model, ESB is far from being a legacy. On the contrary, ESB technologies continue to be the solution for the problems of many companies that need to integrate their internal systems at the bus layer.
 
@@ -46,7 +46,7 @@ To better understand what an ESB tool does, we need to understand how an ESB arc
 
 - **Orchestration**It brings together various components in the construction of a fundamental service. It is important to balance the "granularity" of services to promote reuse and increase resource management.
 - **Transformation**Data transformation between canonical data formats and specific data formats required by each ESB connector. An example of this would be the transformation between CSV, Cobol copybook, or EDI formats to SOAP/XML or JSON. Canonical data formats can greatly simplify the transformation requirements associated with a large ESB implementation, where there are many consumers and providers, each with their own data formats and definitions.
-- **Transport**: Transport protocol negotiation between various formats (such as HTTP, JMS, JDBC). Note: The [MuleSoft](/en/mulesoft) It treats databases as just another "service," turning JDBC into simply another transport (or terminal) where data can be accessed.
+- **Transport**: Transport protocol negotiation between various formats (such as HTTP, JMS, JDBC). Note: The [MuleSoft](/en/tag/mulesoft/) It treats databases as just another "service," turning JDBC into simply another transport (or terminal) where data can be accessed.
 - **Mediation**To provide multiple interfaces for the purpose of:
     1.  To support multiple versions of a service for backward compatibility or alternatively;
     2.  Allow multiple channels for the same underlying component implementation.

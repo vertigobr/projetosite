@@ -24,7 +24,7 @@ They are the interpreters responsible for facilitating dialogue between differen
 
 If you follow our blog regularly, you already know the potential of this technology.
 
-[What is an API: Understand it in a simple way. Learn the concept once and for all.](/en/What-is-API-Understand-it-in-a-simple-way./)
+[What is an API: Understand it in a simple way. Learn the concept once and for all.](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 Check out the illustrative video below about the technology. It will be very helpful for continuing with our content on **API Gateway** and **API Manager.**
 
@@ -52,7 +52,7 @@ But first, subscribe to our blog to receive more content like this.
 
 The Portuguese translation of the word "Gateway" is Portão (Gate). The name is not accidental, as this API product operates similarly. This Application Programming Interface serves to filter the types of requests that will occur with the API.
 
-This technology is already adopted by several companies worldwide and is offered by various companies, such as [Mulesoft API . Here are some](/en/mulesoft/) **API Gateway** functions :
+This technology is already adopted by several companies worldwide and is offered by various companies, such as [Mulesoft API . Here are some](/en/tag/mulesoft/) **API Gateway** functions :
 
 - *Single point of access to all APIs*, positioning itself between its APIs and their respective users.
 - *Input data filtering*It can redirect the API call to the correct location based on various input parameters, and even ignore the request if desired, without sending traffic to your API. It's the sentinel at your gate.
@@ -82,13 +82,13 @@ In addition to gateway functions, the **API Manager** can offer a wide range of 
 
 We have a lot of excellent content on our page that helps you understand the world of APIs. See the list below:
 
-- [What is the difference between microservices and APIs?](/en/difference-between-microservices-and-apis/)
-- [What is iPaaS? Everything you need to know.](/en/What-is-IPAAS/)
-- [API-Led: The Future-Proof Integration Method](/en/systems-integration/)
-- [The Government and its APIs](/en/How-APIs-can-be-useful-to-the-government.)
-- [Public or private API, how to tell?](/en/public-or-private-API---how-to-know)
-- [API Gateway or API Manager?](/en/API-gateway-or-API-management)
-- [The Value of APIs for Retail](/en/the-value-of-APIs-for-retail)
+- [What is the difference between microservices and APIs?](/en/diferenca-entre-microsservicos-e-apis/)
+- [What is iPaaS? Everything you need to know.](/en/o-que-e-ipaas/)
+- API-Led: The Future-Proof Integration Method
+- The Government and its APIs
+- Public or private API, how to tell?
+- [API Gateway or API Manager?](/en/api-gateway-ou-api-management/)
+- [The Value of APIs for Retail](/en/o-valor-das-apis-para-o-varejo/)
 
 Feel free to comment on the content in the box below. Since you've made it this far, **we have a great gift for you!** Advance your knowledge of APIs with our paper: How APIs can modernize your legacy systems. **Click the image below to download!**
 

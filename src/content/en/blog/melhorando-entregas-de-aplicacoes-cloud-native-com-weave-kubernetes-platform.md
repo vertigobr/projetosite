@@ -22,7 +22,7 @@ In cloud-native environments, you have the possibility to navigate a vast range 
 
 Setting up and managing these custom platforms and ensuring that applications and their add-ons work together so that they can be reliably replicated without slowing down is a huge challenge for development teams.
 
-The key is to have a flexible and replicable [cloud-native](/en/Discover-the-6-pillars-for-building-cloud-native-applications./) platform that can be quickly adopted and deployed with the right technologies for your workflows, but operated wherever you want (on-premise, in public clouds, or in a hybrid cloud).
+The key is to have a flexible and replicable [cloud-native](/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/) platform that can be quickly adopted and deployed with the right technologies for your workflows, but operated wherever you want (on-premise, in public clouds, or in a hybrid cloud).
 
 Solving these problems requires more than just a cluster installer. It requires not only a framework to manage them throughout their lifecycle, but ideally, doing so with familiar tools that development teams use daily.
 
@@ -131,10 +131,10 @@ With control and management supported by Git, clusters are fully compatible with
 ## Conclusion
 
 Optimize cluster delivery and security while implementing proven best practices for development and policy management with GitOps workflow.
-Take advantage of flexible and repeatable Kubernetes cluster management across your entire infrastructure – in the cloud and on-premise. Reap the rewards of increased speed and reduced operational complexity with the support of... [our experts.](/en/us/) 
+Take advantage of flexible and repeatable Kubernetes cluster management across your entire infrastructure – in the cloud and on-premise. Reap the rewards of increased speed and reduced operational complexity with the support of... [our experts.](/en/sobre/) 
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

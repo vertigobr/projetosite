@@ -76,6 +76,6 @@ Vertigo has a team of certified Kong platform specialists qualified to work on o
 
 Vertigo also offers the VeeCode Platform solution, which implements Kong's API gateway, leveraging the tool's main functionalities and integrating them into a hub of services tailored for companies seeking solutions that meet their specific needs.
 
-If your company needs support in managing, developing, and other stages of API Governance, then contact [our team of experts](/en/us/).
+If your company needs support in managing, developing, and other stages of API Governance, then contact [our team of experts](/en/sobre/).
 
 We're ready to help your business on its digital modernization journey!

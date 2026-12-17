@@ -74,7 +74,7 @@ Ele se diferencia das soluções tradicionais ao oferecer um modelo de integraç
 
 A Vertigo Tecnologia, parceira estratégica da Digibee, traz sua experiência de mais de 20 anos no mercado para implementar soluções de integração que potencializam resultados e aceleram a transformação digital.
 
-A [**Digibee**](/parcerias/digibee/) é uma das principais provedoras de soluções iPaaS no mercado, com uma plataforma projetada para simplificar a integração de sistemas em ambientes complexos como o financeiro.
+A [**Digibee**](/parceiros/) é uma das principais provedoras de soluções iPaaS no mercado, com uma plataforma projetada para simplificar a integração de sistemas em ambientes complexos como o financeiro.
 
 Veja algumas das vantagens em adotar a solução de iPaaS da Digibee no setor financeiro.
 

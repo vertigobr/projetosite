@@ -20,7 +20,7 @@ seo:
 
 Many technology professionals need to analyze the scenario and possibilities when implementing observability in their projects, as well as its degree of difficulty. When it comes to monitoring and managing a Kubernetes cluster, even an experienced IT professional can encounter the complexity of the process.
 
-Kubernetes [is an efficient system](/en/Why-has-Kubernetes-become-so-popular/) , but applying observability isn't so simple. While the [pillars of observability](/en/Why-observability-and-the-future-of-systems-monitoring/) like metrics, logs, and traces are relevant in Kubernetes, simply collecting and analyzing this data is rarely enough for implementation. Therefore, it's necessary to understand what's really happening in your project's clusters.
+Kubernetes [is an efficient system](/en/kubernetes-por-que-se-tornou-tao-popular/) , but applying observability isn't so simple. While the [pillars of observability](/en/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/) like metrics, logs, and traces are relevant in Kubernetes, simply collecting and analyzing this data is rarely enough for implementation. Therefore, it's necessary to understand what's really happening in your project's clusters.
 
 We prepared this article to help you overcome the challenges and understand how the observability process should be done to manage your Kubernetes clusters.
 
@@ -28,14 +28,14 @@ Stay tuned, we'll soon have more content covering this broad topic.
 
 **Read also**
 
-- [Containerization: 6 common security mistakes](/en/Containerization%3A-6-common-security-mistakes/)
-- [Observability in the process of new business evolution.](/en/Observability-in-the-process-of-new-business-evolution./)
+- [Containerization: 6 common security mistakes](/en/containerizacao-6-erros-comuns-de-seguranca/)
+- [Observability in the process of new business evolution.](/en/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/)
 
 ## Peculiarities of Kubernetes
 
 When we analyze a Kubernetes cluster, we see that it is a complex network of constantly changing resources and services, composed of several layers.
 
-The ability to implement observability in this context requires not only collecting logs, metrics, and traces from individual applications and services within the cluster, but also relating these various data points to understand the complexity of the events occurring within them. The development team must seek the necessary information from the [CI/CD pipelines](/en/What-is-a-CD-ROM-pipeline-Understand-it./) that feed the Kubernetes clusters and the GitOps workflows that drive them.
+The ability to implement observability in this context requires not only collecting logs, metrics, and traces from individual applications and services within the cluster, but also relating these various data points to understand the complexity of the events occurring within them. The development team must seek the necessary information from the [CI/CD pipelines](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) that feed the Kubernetes clusters and the GitOps workflows that drive them.
 
 ## Implementing observability in Kubernetes
 
@@ -59,13 +59,13 @@ If there is an increase in cluster CPU usage, the developer should be able to de
 
 ## Implement observability with Vertigo.
 
-Observability is not a new concept; it has existed for several years, but it continues to grow rapidly due to applications with microservices architectures and distribution across [cloud providers.](/en/The-six-best-cloud-native-practices-for-IT-leaders/)
+Observability is not a new concept; it has existed for several years, but it continues to grow rapidly due to applications with microservices architectures and distribution across [cloud providers.](/en/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/)
 
 Through it, it is possible to identify problems that show how the application services actually perform.
 
 Vertigo has been a strategic partner to large companies for over 20 years and understands the importance of observability in the process of building successful business model projects.
 
-Implement Kubernetes for container orchestration in your projects using solutions from [Docker](/en/partnerships/docker/) and [Weaveworks](/en/partnerships/weaveworks/) , our partners in the digital transformation process for large enterprises.
+Implement Kubernetes for container orchestration in your projects using solutions from [Docker](/en/parceiros/) and [Weaveworks](/en/parceiros/) , our partners in the digital transformation process for large enterprises.
 
 Contact our sales team, we'll be happy to help you.
 
@@ -73,5 +73,5 @@ Contact our sales team, we'll be happy to help you.
 
 **Read more**
 
-- [Avoiding anti-patterns in serverless architecture with observability.](/en/Avoiding-antipatterns-in-serverless-environments-with-observability./)
-- [Discover how to improve the quality of your deployment with GitOps.](/en/Discover-how-to-improve-the-quality-of-your-deployment-with-Git-Tops./)
+- Avoiding anti-patterns in serverless architecture with observability.
+- Discover how to improve the quality of your deployment with GitOps.

@@ -22,7 +22,7 @@ seo:
 
 For **DevOps** to be adopted in a company, a change in organizational culture is necessary. This is because the practice aims to simplify and automate development processes as much as possible.
 
-[If you don't know much about the subject, check out our article "What is DevOps?"](/en/What-is-DevOps/)
+[If you don't know much about the subject, check out our article "What is DevOps?"](/en/o-que-e-devops/)
 
 Keep reading this article and discover the five changes needed to adopt **DevOps** in your company. Happy reading!
 
@@ -48,7 +48,7 @@ Therefore, companies that operate in silos, with specialized and isolated teams,
 
 The idea is that the DevOps model should be agile and promote frequent deliveries, allowing users to experience new features and provide feedback to the team. Any team need should be met promptly, in an automated environment that provisions what is requested immediately.
 
-[Learn here how DevOps can increase your IT productivity.](/en/How-to-use-DevOps-to-increase-your-IT-team%27s-productivity./)
+[Learn here how DevOps can increase your IT productivity.](/en/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/)
 
 ## **Multidisciplinary teams**
 

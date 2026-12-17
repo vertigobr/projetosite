@@ -65,7 +65,7 @@ Através dela, é possível identificar problemas que mostram como os serviços 
 
 A Vertigo atua há mais de 20 anos como parceira estratégica de grandes empresas e compreende a importância da observabilidade no processo de construção de projetos em modelo de negócio de sucesso.
 
-Implemente o Kubernetes para orquestração de containers dos seus projetos através das soluções da [Docker](/parcerias/docker/) e da [Weaveworks](/parcerias/weaveworks/), nossos parceiros no processo de transformação digital para grandes empresas.
+Implemente o Kubernetes para orquestração de containers dos seus projetos através das soluções da [Docker](/parceiros/) e da [Weaveworks](/parceiros/), nossos parceiros no processo de transformação digital para grandes empresas.
 
 Entre em contato com o nosso time comercial, teremos o prazer em te ajudar.
 

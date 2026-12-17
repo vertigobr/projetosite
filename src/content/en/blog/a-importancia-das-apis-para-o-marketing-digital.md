@@ -55,4 +55,4 @@ In this way, it's possible to identify the niche of a blog's visitors, and integ
 
 Experiment with tools that can combine advertising and APIs, test different ad-focused solutions, and continue analyzing the results to achieve campaign success.
 
-Are you considering adopting an API solution? Are you structuring a project and want help from a specialist? [Talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital) . In addition to our official partnership with WSO2 here in Brazil, Vertigo has expertise in the Mulesoft platform, giving us extensive experience in projects of this nature.
+Are you considering adopting an API solution? Are you structuring a project and want help from a specialist? [Talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital) . In addition to our official partnership with WSO2 here in Brazil, Vertigo has expertise in the Mulesoft platform, giving us extensive experience in projects of this nature.

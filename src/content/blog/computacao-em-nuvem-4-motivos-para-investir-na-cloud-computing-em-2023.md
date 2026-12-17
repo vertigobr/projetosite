@@ -33,7 +33,7 @@ A busca por maior segurança e privacidade de dados segue como um tema de grande
 
 Diante de ataques constantes, os [investimentos](https://www.convergenciadigital.com.br/Cloud-Computing/Nuvem-vai-sustentar-alta-de-5%25-nos-gastos-com-TI-apesar-da-recessao-global-61768.html) em soluções de cloud computing estão cada vez maiores apesar da recessão mundial. Afinal, o que representaria a interrupção do serviços da sua empresa durante algumas horas, dias e semanas?
 
-Líderes e gestores de TI buscam [parceiros](/solucoes/cloud_native/) para potencializar a sua capacidade de entrega, mas sem abrir mão de boas práticas de segurança e também um melhor aproveitamento dos recursos técnicos e financeiros.
+Líderes e gestores de TI buscam [parceiros](/solucoes/) para potencializar a sua capacidade de entrega, mas sem abrir mão de boas práticas de segurança e também um melhor aproveitamento dos recursos técnicos e financeiros.
 
 Dessa forma, confira alguns motivos para a sua empresa adotar soluções de cloud computing em 2023.
 

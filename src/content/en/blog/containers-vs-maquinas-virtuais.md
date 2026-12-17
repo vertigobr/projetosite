@@ -19,7 +19,7 @@ seo:
 ---
 
 It's undeniable that cloud applications are the destination for most businesses. In 2019, who isn't planning to face the journey that... **Transformation** This impulse is certainly doomed to fail soon!
-But of course, you, the reader of our [blog](/en/blog/)\[Company name\] is at another level of maturity. And it is certainly deepening its knowledge and seeking to better understand the tools that can leverage the implementation of... [DevOps](/en/benefits-of-having-a-continuous-delivery-conveyor-belt/) in your company.
+But of course, you, the reader of our [blog](/en/blog/)\[Company name\] is at another level of maturity. And it is certainly deepening its knowledge and seeking to better understand the tools that can leverage the implementation of... DevOps in your company.
 
 In this article, we will analyze two methodologies – containers and virtual machines. We will analyze some aspects that differentiate them and, with this, we intend to help the reader answer the following question: **Why are containers replacing virtual machines?**
 ![](../../../assets/img/2019/04/imagens-internas2_1.jpg)
@@ -70,12 +70,12 @@ Docker containers running on bare metal have the same high-level restrictions ap
 When choosing Docker to containerize their applications, the organization has the freedom to choose where it will run: virtual machine or basic hardware. The user will find this same freedom in all other data center options.
 
 It's important to emphasize that technology is designed and developed to enhance your business. In this sense, it's a flexible tool that helps shorten the path between your goals and priorities and their execution.
-\[idea\][Click here and check out this article on how to build a successful container strategy.](/en/container-strategy/)\[idea\]
+\[idea\]Click here and check out this article on how to build a successful container strategy.\[idea\]
 
 ## How can I get more information about Docker?
 
-Vertigo was visionary in becoming the first Consulting Partner of [Docker](/en/docker/) in Latin America, in 2015.
-For Vertigo, this is a partnership, as we believe that adopting containers is the best way to accelerate the deployment of [DEVOPS](/en/What-is-DevOps/).
+Vertigo was visionary in becoming the first Consulting Partner of [Docker](/en/tag/docker/) in Latin America, in 2015.
+For Vertigo, this is a partnership, as we believe that adopting containers is the best way to accelerate the deployment of [DEVOPS](/en/o-que-e-devops/).
 
 We've made a video summarizing and explaining some of Docker's functions and how this application can impact your company's results.
 

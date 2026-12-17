@@ -46,7 +46,7 @@ Para entender melhor o que faz uma ferramenta ESB, precisamos entender como uma 
 
 - **Orquestração**: reúne vários componentes na construção de um serviço fundamental. É importante balancear a “granularidade” dos serviços para promover reuso e aumentar a gerência dos recursos.
 - **Transformação**: Transformação de dados entre formatos de dados canônicos e formatos de dados específicos, exigidos por cada conector ESB. Um exemplo disso seria a transformação entre CSV, copybook Cobol ou formatos EDI para SOAP / XML ou JSON. Os formatos de dados canônicos podem simplificar bastante os requisitos de transformação associados a uma grande implementação do ESB, em que há muitos consumidores e provedores, cada um com seus próprios formatos e definições de dados.
-- **Transporte**: Negociação de protocolo de transporte entre vários formatos (como HTTP, JMS, JDBC). Nota: O [MuleSoft](/mulesoft) trata bancos de dados como outro “serviço”, transformando o JDBC em apenas outro transporte (ou terminal) onde os dados podem ser acessados.
+- **Transporte**: Negociação de protocolo de transporte entre vários formatos (como HTTP, JMS, JDBC). Nota: O [MuleSoft](/tag/mulesoft/) trata bancos de dados como outro “serviço”, transformando o JDBC em apenas outro transporte (ou terminal) onde os dados podem ser acessados.
 - **Mediação**: Fornecer múltiplas interfaces com o propósito de:
   1. suportar múltiplas versões de um serviço para compatibilidade com versões anteriores ou alternativamente;
   2. permitir múltiplos canais para a mesma implementação de componente subjacente.

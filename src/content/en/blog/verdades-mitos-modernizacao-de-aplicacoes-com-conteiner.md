@@ -20,13 +20,13 @@ seo:
 
 DevOps, containers, and microservices are taking over the development field, just as software is dominating the world. But with the explosive growth of these technologies and methodologies for application modernization, it's becoming increasingly difficult to separate truth from falsehood. This is especially true when it comes to container security.
 
-[If you're not yet familiar with the term "container," check out our article "What is Docker?", where we explain the concept.](/en/What-is-Docker/)
+[If you're not yet familiar with the term "container," check out our article "What is Docker?", where we explain the concept.](/en/o-que-e-docker/)
 
 In this article, we will take a specific look at the myths regarding security and the opportunities that container technology presents for integrating a reliable environment at each stage of an application's lifecycle, which would be difficult to achieve without packaging technology.
 
 The facts you're about to see are essential for anyone thinking about modernizing their applications through agile methodologies like DevOps. These are crucial tips for anyone looking to boost their operations.
 
-[Check out our article if you still don't know what DevOps is and understand everything about the methodology.](/en/What-is-DevOps/)
+[Check out our article if you still don't know what DevOps is and understand everything about the methodology.](/en/o-que-e-devops/)
 
 ## **Myth 1: Containers are unsafe.**
 
@@ -88,7 +88,7 @@ A container platform can help achieve this goal by protecting containers and app
 
 As more companies adopt container platforms, we reach a consensus that the technology presents a unique opportunity to strengthen security throughout the application lifecycle. This allows for the creation of a strong governance model.
 
-That's why many companies that work with personal and sensitive data use [Docker Enterprise Edition](/en/docker/) to build a progressive trust workflow for their application development process.
+That's why many companies that work with personal and sensitive data use [Docker Enterprise Edition](/en/tag/docker/) to build a progressive trust workflow for their application development process.
 
 This content was translated and adapted from the [CSO blog](https://www.csoonline.com/article/3272830/containers/fact-vs-fiction-6-myths-about-container-security.html) . We are always producing and bringing relevant content like this to our page. How about receiving it directly in your email as soon as it's released?
 

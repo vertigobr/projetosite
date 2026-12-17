@@ -24,13 +24,13 @@ In this blog, we'll explore 10 reasons why Liferay DXP is the right choice for y
 
 ## 1\. Liferay DXP – A Complete and Integrated Platform
 
-Liferay [**DXP**](/en/Liferay-DXP-SEO/) is a complete digital platform that offers a variety of functionalities in a unified solution. Built with open source technology, it provides CMS (Content Management System), DAM (Digital Asset Management), forms, workflows, personalization, segmentation, and much more.
+Liferay [**DXP**](/en/liferay-dxp-seo/) is a complete digital platform that offers a variety of functionalities in a unified solution. Built with open source technology, it provides CMS (Content Management System), DAM (Digital Asset Management), forms, workflows, personalization, segmentation, and much more.
 
 This allows your company to centralize the management of different areas, increasing efficiency and ensuring a cohesive experience for your users, all on a secure and reliable platform.
 
 ## 2\. Headless APIs and Omnichannel Support
 
-With [**Liferay DXP**](/en/liferay-dxp-7-4-all-about-the-digital-experience-platform/) , your company can deliver consistent and engaging experiences across all channels and devices, thanks to headless APIs.
+With [**Liferay DXP**](/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/) , your company can deliver consistent and engaging experiences across all channels and devices, thanks to headless APIs.
 
 This gives front-end developers the flexibility needed to work independently of back-end limitations, ensuring a seamless and immersive customer experience, whether on a website, mobile app, wearable, kiosk, or any other IoT device.
 
@@ -42,7 +42,7 @@ This not only improves efficiency, but also ensures that all of your company's d
 
 ## 4\. Intelligent Integration and Interoperability
 
-The ability to integrate systems is crucial for digital transformation, and Liferay DXP facilitates this with its robust [**APIs**](/en/Kong-Gateway%3A-6-tips-to-improve-API-performance./) , web services, and messaging services.
+The ability to integrate systems is crucial for digital transformation, and Liferay DXP facilitates this with its robust [**APIs**](/en/kong-gateway-6-dicas-para-melhorar-performance-da-api/) , web services, and messaging services.
 
 With it, you can unify all your systems and data on a single platform, easily connecting third-party software and legacy technologies without having to worry about incompatibilities.
 
@@ -50,7 +50,7 @@ With it, you can unify all your systems and data on a single platform, easily co
 
 ## 5\. Advanced Personalization and Segmentation
 
-In highly competitive times, offering a personalized experience is fundamental to acquiring and retaining customers. [**Liferay DXP**](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/) allows you to create personalized experiences for different user segments, using advanced segmentation tools. This helps increase customer acquisition, improve conversion and retention, and open up new sales opportunities.
+In highly competitive times, offering a personalized experience is fundamental to acquiring and retaining customers. [**Liferay DXP**](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/) allows you to create personalized experiences for different user segments, using advanced segmentation tools. This helps increase customer acquisition, improve conversion and retention, and open up new sales opportunities.
 
 ## 6\. Low-Code Tools for Application Development
 
@@ -90,4 +90,4 @@ Liferay DXP is the ideal platform for companies seeking to drive their digital t
 
 Vertigo Tecnologia, with over 20 years of experience, is a pioneer in Latin America and the second company in the world to obtain the Liferay DXP Cloud Specialized Partner seal. This certification reinforces Vertigo's expertise in carrying out mature and efficient digital transformations, helping large companies in the public and private sectors to stand out globally.
 
-If your company is ready to embark on this journey with Liferay DXP, Vertigo Tecnologia is the ideal partner. Contact our [**sales team**](/en/us/) to learn how we can support your company in adopting this powerful platform and boosting your business.
+If your company is ready to embark on this journey with Liferay DXP, Vertigo Tecnologia is the ideal partner. Contact our [**sales team**](/en/sobre/) to learn how we can support your company in adopting this powerful platform and boosting your business.

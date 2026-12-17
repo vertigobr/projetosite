@@ -24,7 +24,7 @@ The DevSecOps strategy is increasingly present in the planning and strategy for 
 
 The strategy increases data protection and keeps it out of the reach of criminals.
 
-In this sense, adopting [cloud-native solutions](/en/Cloud-native%3A-do-you-know-the-difference-between-the-types-of-clouds/) is the path to digital transformation, but security is essential. For example, databases need to be protected against scams and system vulnerabilities.
+In this sense, adopting [cloud-native solutions](/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/) is the path to digital transformation, but security is essential. For example, databases need to be protected against scams and system vulnerabilities.
 
 But how can we increase a company's data security and privacy?
 
@@ -52,11 +52,11 @@ In this [ebook](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsec
 
 DevSecOps professionals are responsible for implementing well-founded solutions and seek powerful tools to aid in this process.
 
-Discover the advantages of implementing [HashiCorp Vault](/en/partnerships/hashicorp/) , a feature of Vertigo Tecnologia's solutions.
+Discover the advantages of implementing [HashiCorp Vault](/en/parceiros/) , a feature of Vertigo Tecnologia's solutions.
 
 See how a company's security processes should be taken seriously and planned through a well-defined DevSecOps strategy.
 
-Protect your company's data from hackers and [ransomware attacks](/en/devsecops-ransomware-protection/) , strengthen security barriers to eliminate idle resources, and identify limitations in your infrastructure.
+Protect your company's data from hackers and [ransomware attacks](/en/devsecops-protecao-contra-ransomware/) , strengthen security barriers to eliminate idle resources, and identify limitations in your infrastructure.
 
 [](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
@@ -84,4 +84,4 @@ Speak to our team of experts, because we're ready to help you!
 
 **Read also**
 
-- [DevOps Tools: 5 tips for you to use in 2022](/en/DevOps-tools%3A-5-tips-for-you-to-use-in-2022/)
+- [DevOps Tools: 5 tips for you to use in 2022](/en/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/)

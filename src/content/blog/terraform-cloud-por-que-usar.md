@@ -31,7 +31,7 @@ Sendo assim, o Terraform permite provisionar facilmente a infraestrutura em data
 
 Recentemente, a HashiCorp implementou uma lista de atualizações no Terraform Cloud, com funcionalidades que contemplam até mesmo um plano gratuito, veja mais detalhes neste artigo.
 
-Empresas que considerem implementar uma solução que utilize um ambiente de nuvem híbrida ou multi-cloud, terão bastante interesse em conhecer e experimentar o Terraform, presente no [portfólio de soluções](/parcerias/hashicorp/) da Vertigo Tecnologia.
+Empresas que considerem implementar uma solução que utilize um ambiente de nuvem híbrida ou multi-cloud, terão bastante interesse em conhecer e experimentar o Terraform, presente no [portfólio de soluções](/parceiros/) da Vertigo Tecnologia.
 
 ## Vantagens de automatizar sua infraestrutura com Terraform
 

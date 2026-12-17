@@ -35,17 +35,17 @@ Its main objectives are:
 - Managing the container lifecycle autonomously, uploading and distributing them according to our specifications or demands;
 - Manage volumes and network, which can be local or in the cloud provider of your choice.
 
-The popularity of this type of solution has grown in recent years, following the growth of application containerization practices, microservices, and the adoption of [DevOps](/en/devops).
+The popularity of this type of solution has grown in recent years, following the growth of application containerization practices, microservices, and the adoption of [DevOps](/en/tag/devops/).
 
-Still have questions about what [DevOps is](/en/What-is-DevOps) ? Check out our article and learn more.
+Still have questions about what [DevOps is](/en/o-que-e-devops/) ? Check out our article and learn more.
 
-At the end of 2017, a survey by the Cloud Native Computing Foundation sought to find out which container orchestration tools were most used by companies. Although [Kubernetes](/en/Docker--Kubernetes--Mesos--container-orchestration.) leads the ranking in usage, the survey revealed that companies often use more than one solution, as evidenced by the graph below:
+At the end of 2017, a survey by the Cloud Native Computing Foundation sought to find out which container orchestration tools were most used by companies. Although [Kubernetes](/en/docker-kubernetes-mesos-orquestracao-de-containers/) leads the ranking in usage, the survey revealed that companies often use more than one solution, as evidenced by the graph below:
 
 ![](../../../assets/img/2019/01/grafico-ferramentas-de-orquestracao-768x512-1.png)
 
 ## The importance of choosing a good container orchestration tool.
 
-[The adoption of Docker](/en/docker) containers in various companies has considerably increased the level of security and technological robustness requirements. Docker has proven perfect for creating system environments that meet different stages of development (testing, homologation, and production). Despite all this infrastructure, the question remained: could Docker manage the **production** environment?
+[The adoption of Docker](/en/tag/docker/) containers in various companies has considerably increased the level of security and technological robustness requirements. Docker has proven perfect for creating system environments that meet different stages of development (testing, homologation, and production). Despite all this infrastructure, the question remained: could Docker manage the **production** environment?
 
 Imagine the following situation:
 
@@ -61,7 +61,7 @@ Companies like Google, Red Hat, and Docker realized they needed to solve these p
 
 In this content, we will focus on the most important technologies: Kubernetes, OpenShift, Docker EE, and Swarm.
 
-[Read also: DevOps – The Benefits of a Continuous Delivery Pipeline](/en/benefits-of-having-a-continuous-delivery-conveyor-belt)
+Read also: DevOps – The Benefits of a Continuous Delivery Pipeline
 
 Subscribe to our blog to be notified when we publish more content like this.
 
@@ -131,7 +131,7 @@ Docker entered the container orchestration tools market targeting two different 
 
 Docker Swarm, being an open-source tool, competes on an "equal footing" with Kubernetes and OpenShift, sharing some similar limitations. However, it offers more user-friendly configurations, resulting in a shorter learning curve.
 
-[Docker Enterprise Edition](/en/Docker-EE-tutorial) , on the other hand, is a much more complete layer than other existing solutions. It is geared towards the enterprise solutions market and offers a subscription that provides the following features:
+Docker Enterprise Edition , on the other hand, is a much more complete layer than other existing solutions. It is geared towards the enterprise solutions market and offers a subscription that provides the following features:
 
 - Support service
 - Certified images

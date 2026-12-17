@@ -57,4 +57,4 @@ Gerenciar a API é tão importante quanto desenvolvê-la, afinal, abandonar a in
 
 Com o aumento no uso de dispositivos móveis e de aplicativos, a Economia das APIs anda bastante desenvolvida e ainda existe muita coisa para ser feita nessa área! É claro que o segmento de atuação e modelo de negócio da empresa vão influenciar a estratégia que a empresa pode desenvolver, mas preparar-se o quanto antes para lidar com essas novas perspectivas é fundamental.
 Fique atento, no próximo post desse tema, vamos falar sobre como funciona uma API de forma mais técnica.
-E então? Ainda acha que Economia das APIs é um assunto do futuro ou exclusivo de grandes empresas? Compartilhe suas dúvidas conosco, mande o seu comentário e entre em [contato conosco!](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EconomiaAPI1)
+E então? Ainda acha que Economia das APIs é um assunto do futuro ou exclusivo de grandes empresas? Compartilhe suas dúvidas conosco, mande o seu comentário e entre em [contato conosco!](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EconomiaAPI1)

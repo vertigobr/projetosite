@@ -68,7 +68,7 @@ Technology debt prevents companies from completing their digital transformation.
 
 ## Zero Trust Security: the security everyone should have.
 
-Zero [Trust Security](/en/projects/The-importance-of-zero-trust-security-when-migrating-to-microservices./) is a network security model. Using it, no person or device inside or outside an organization's network will receive access to connect to IT systems or services until they are authenticated and continuously verified.
+Zero [Trust Security](/en/materiais/) is a network security model. Using it, no person or device inside or outside an organization's network will receive access to connect to IT systems or services until they are authenticated and continuously verified.
 
 The Zero Trust model is based on five basic principles:
 

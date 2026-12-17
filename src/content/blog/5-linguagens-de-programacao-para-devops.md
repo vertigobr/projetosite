@@ -69,6 +69,6 @@ Muito utilizada dentro da Cultura DevOps, o  C++ apresenta grande flexibilidade
 
 Sua empresa já deu início a adoção da cultura DevOps? Sabemos a importância de automatizar processos, integrar equipes e facilitar o processo de desenvolvimento entre os setores.
 
-Dessa forma, é importante ter um time especializado na implementação do DevOps dentro da empresa e que faça a capacitação dos times. Faça o [teste do índice de maturidade](/indice-de-maturidade-devops/) DevOps e saiba em que estágio a sua empresa se encontra.
+Dessa forma, é importante ter um time especializado na implementação do DevOps dentro da empresa e que faça a capacitação dos times. Faça o teste do índice de maturidade DevOps e saiba em que estágio a sua empresa se encontra.
 
 Fale com o nosso time comercial e tire suas dúvidas sobre o processo de implementação da cultura DevOps na sua empresa.

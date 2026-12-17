@@ -52,4 +52,4 @@ Here are three reasons why you should use this Price Registration Agreement:
 
 The Brazilian Mint created this document in electronic auction No. 0288/15 with the objective of registering prices for future provision of services on the Liferay Enterprise Edition portal platform.
 You can access it through [www.comprasnet.gov.br](http://www.comprasgovernamentais.gov.br/) ou [Click here to view our price registration document!](https://materiais.vertigo.com.br/ata-de-registro-de-preco_liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaLiferay)
-If you have any questions about our minutes, feel free to ask. [Come talk to us!](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaLiferay)
+If you have any questions about our minutes, feel free to ask. [Come talk to us!](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaLiferay)

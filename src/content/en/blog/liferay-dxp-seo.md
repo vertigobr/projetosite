@@ -30,7 +30,7 @@ Check out the article written by our software architect, Henrique Andrade, and l
 
 ## Setting up Liferay DXP for your SEO strategy
 
-Once the page is created and its content is ready to begin your SEO strategy with [Liferay DXP](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/) , the manager can access the area for defining the attributes that will be specifically used by search engines.
+Once the page is created and its content is ready to begin your SEO strategy with [Liferay DXP](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/) , the manager can access the area for defining the attributes that will be specifically used by search engines.
 
 The example below shows some of the fields that can be filled in to customize how the page should be displayed:
 

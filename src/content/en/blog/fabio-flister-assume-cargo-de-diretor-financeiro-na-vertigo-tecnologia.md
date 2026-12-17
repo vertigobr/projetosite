@@ -20,7 +20,7 @@ seo:
 
 ## Internal movement generates high expectations for the next 3 years.
 
-After 2 years as Financial and Administrative Manager at [Vertigo Tecnologia](/en/Vertigo-Liferay-Platinum/) , Fábio Flister assumes the important role of Financial Director of the company.
+After 2 years as Financial and Administrative Manager at [Vertigo Tecnologia](/en/vertigo-liferay-platinum/) , Fábio Flister assumes the important role of Financial Director of the company.
 
 With a degree in Business Administration and Finance from UERJ, Fábio Flister has extensive professional experience, having worked at companies such as IRB – Brasil Resseguros, HP, and Itautec, before joining our team.
 

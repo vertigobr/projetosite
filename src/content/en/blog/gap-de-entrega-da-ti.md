@@ -65,7 +65,7 @@ For 60% of professionals who were unable to meet all the demands, the main reaso
 
 They also acknowledged that if the **Digital Transformation goals** were not met, revenues would be negatively impacted within six months or less. In this case, the biggest obstacle they identified in achieving these goals was the **limited time available**.
 
-It's not hard to understand why. Companies need to adapt to the endless transformations in strategy. The interactions forced by technological trends – such as cloud computing, mobile devices, and [SaaS](/en/What-you-need-to-know-about-SaaS/) – compel IT to take responsibility for implementing these responses.
+It's not hard to understand why. Companies need to adapt to the endless transformations in strategy. The interactions forced by technological trends – such as cloud computing, mobile devices, and [SaaS](/en/o-que-voce-precisa-saber-sobre-saas/) – compel IT to take responsibility for implementing these responses.
 
 Because there are so many forces at play and IT has only a finite amount of resources, what usually happens is a gap between what IT needs to do and what it can do.
 
@@ -107,4 +107,4 @@ It is essential to rethink the role of IT in the company, from a sole project de
 In the next article, we will delve into the new IT operating model.
 Meanwhile, tell us how the IT department is doing at your company?
 Have you identified any of these challenges within your team and are unsure what to do to resolve them?
-Fill out the form below and talk to our experts about... [MuleSoft](/en/mulesoft/), which is the most capable tool on the market for eliminating the IT delivery gap.
+Fill out the form below and talk to our experts about... [MuleSoft](/en/tag/mulesoft/), which is the most capable tool on the market for eliminating the IT delivery gap.

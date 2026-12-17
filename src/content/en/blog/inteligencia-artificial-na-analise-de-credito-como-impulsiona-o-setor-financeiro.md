@@ -27,7 +27,7 @@ In this blog, we explore how AI for credit analysis is reshaping the financial s
 
 ## **What is Artificial Intelligence in Credit Analysis?**
 
-AI for credit analysis, when applied to credit analysis, represents a revolution in how financial institutions evaluate and manage credit-related [**data .**](/en/financial-sector-graph-database/)
+AI for credit analysis, when applied to credit analysis, represents a revolution in how financial institutions evaluate and manage credit-related [**data .**](/en/banco-de-dados-grafos-setor-financeiro/)
 
 Using advanced technologies such as machine learning, big data analytics, and artificial neural networks, AI enables a deeper and more accurate understanding of consumers' financial behavior.
 
@@ -99,7 +99,7 @@ The combination of **AI for credit analysis** with the infrastructure offered by
 
 AI **for credit analysis** will allow financial institutions to reach historically excluded audiences, such as informal workers and young people without a credit history, by analyzing non-traditional data, such as digital behavior and alternative payment methods.
 
-Kong [**Gateway**](/en/kong-dominate-apis-with-api-gateway-giant/) ensures that these operations are carried out in an integrated, scalable, and efficient manner, allowing institutions to connect diverse data sources and automate the analysis process without sacrificing security and agility.
+Kong [**Gateway**](/en/kong-domine-apis-com-o-gigante-do-api-gateway/) ensures that these operations are carried out in an integrated, scalable, and efficient manner, allowing institutions to connect diverse data sources and automate the analysis process without sacrificing security and agility.
 
 ### **2\. Advances in the Accuracy of Predictive Models**
 
@@ -109,7 +109,7 @@ Kong Gateway plays a crucial role in facilitating access to data from multiple s
 
 ### **3\. Strategic Partnerships with Fintechs**
 
-The modern infrastructure offered by Kong Gateway accelerates the integration between [**traditional banks and fintechs**](/en/What-are-financial-APIs-5-digital-security-tips/) , promoting innovation and agility.
+The modern infrastructure offered by Kong Gateway accelerates the integration between [**traditional banks and fintechs**](/en/o-que-sao-apis-financeiras-5-dicas-de-seguranca-digital/) , promoting innovation and agility.
 
 These partnerships will be crucial for offering more accessible financial products, such as digital wallets and customized credit lines, while maintaining data security.
 
@@ -121,8 +121,8 @@ Kong **Gateway** offers tools to encrypt data, monitor API usage in real time, a
 
 ## **Kong Gateway and the Credit Analysis Revolution**
 
-Artificial intelligence in credit analysis is transforming the [**financial sector**](/en/6-steps-for-cloud-migration-in-the-financial-sector/) , offering faster, more personalized, and safer decisions. Kong Gateway, integrated into Vertigo Tecnologia's portfolio, plays an essential role by providing the necessary infrastructure to enable these solutions, with high scalability, security, and efficiency.
+Artificial intelligence in credit analysis is transforming the [**financial sector**](/en/6-passos-para-a-migracao-para-a-nuvem-no-setor-financeiro/) , offering faster, more personalized, and safer decisions. Kong Gateway, integrated into Vertigo Tecnologia's portfolio, plays an essential role by providing the necessary infrastructure to enable these solutions, with high scalability, security, and efficiency.
 
 If you want to implement Kong Gateway or learn more about how this technology can transform your financial business, contact the Vertigo Tecnologia technical team. With 25 years of market experience and recognized experts in Kong and the financial sector, Vertigo can help your company reach new levels of efficiency and innovation.
 
-Get in touch with our [**sales team**](/en/us/) and discover how to take your financial operations to the next level!
+Get in touch with our [**sales team**](/en/sobre/) and discover how to take your financial operations to the next level!

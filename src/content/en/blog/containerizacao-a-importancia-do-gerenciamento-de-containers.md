@@ -20,7 +20,7 @@ seo:
 
 Containerizing your applications means adopting a set of practices that isolate sections of code into containers. Container management tools automate the entire process of creating, deploying, destroying, and scaling application containers.
 
-The main [difference between Virtual Machines (VMs) and containers](/en/Containers-vs.-Virtual-Machines/) is that VMs require their own operating system and link their application libraries and dependencies into a deployable unit, while the container management process isolates processes that share an operating system kernel.
+The main [difference between Virtual Machines (VMs) and containers](/en/containers-vs-maquinas-virtuais/) is that VMs require their own operating system and link their application libraries and dependencies into a deployable unit, while the container management process isolates processes that share an operating system kernel.
 
 As a result, containers naturally become lighter to run. They only require application configuration information and host operating system code, and it's also possible to scale application functions autonomously, regardless of demand.
 
@@ -28,18 +28,18 @@ Check out our article to understand the advantages of managing your applications
 
 **Read also**
 
-- [Kubernetes: 6 key components of its architecture](/en/Kubernetes%3A-6-main-components-of-its-architecture./)
-- [Container orchestration tools: how to choose?](/en/container-orchestration-tools/)
+- [Kubernetes: 6 key components of its architecture](/en/kubernetes-6-principais-componentes-da-sua-arquitetura/)
+- [Container orchestration tools: how to choose?](/en/ferramentas-de-orquestracao-de-containers/)
 
 ## Containerization became popular with the support of market giants.
 
-Docker was responsible for kickstarting the popularization of Linux container technology in 2013. The container management process soon expanded to more complex functions such as efficient deployment and containerization[.](/en/partnerships/docker/)
+Docker was responsible for kickstarting the popularization of Linux container technology in 2013. The container management process soon expanded to more complex functions such as efficient deployment and containerization[.](/en/parceiros/)
 
 In 2015, Google also contributed to the improvement of containerization-based solutions through the launch of the Kubernetes container orchestration platform, based on its data center management software. At its most basic level, Kubernetes automates the process of running, scheduling, scaling, and managing a group of Linux containers.
 
-Starting in 2017, [Kubernetes gained popularity](/en/Why-has-Kubernetes-become-so-popular/) and became one of the most widely used containerization tools on the market.
+Starting in 2017, [Kubernetes gained popularity](/en/kubernetes-por-que-se-tornou-tao-popular/) and became one of the most widely used containerization tools on the market.
 
-Development teams have adopted containers to run cloud-native, distributed, and often [microservices-based](/en/The-importance-of-container-security-and-microservices-for-insurance-companies./) applications , packaging legacy applications for greater portability and efficient deployment.
+Development teams have adopted containers to run cloud-native, distributed, and often [microservices-based](/en/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/) applications , packaging legacy applications for greater portability and efficient deployment.
 
 The adoption of the DevOps methodology has helped popularize containerization, as it aligns with the rapid deployment of applications. Organizations can store application code in containers, from development to testing and deployment.
 
@@ -71,19 +71,19 @@ This is a question that all technology professionals would like to have at their
 
 Planning the container lifecycle is a key aspect of efficient management. This management can be automated through continuous integration and other automation tools.
 
-**Container orchestration –** It seems obvious, but using Kubernetes solutions, such as [Docker](/en/partnerships/docker/) (present in Vertigo solutions), is necessary for your container management strategy. Orchestrating containers is like defining a brain for the system, as it can integrate information, provide the necessary infrastructure for development, and distribute workloads in a balanced way.
+**Container orchestration –** It seems obvious, but using Kubernetes solutions, such as [Docker](/en/parceiros/) (present in Vertigo solutions), is necessary for your container management strategy. Orchestrating containers is like defining a brain for the system, as it can integrate information, provide the necessary infrastructure for development, and distribute workloads in a balanced way.
 
 ## Vertigo has the best solutions for container management.
 
 As a specialist in containerization, Vertigo offers a variety of solutions for managing containers in your company's projects.
 
-[One of the solutions in the portfolio is Weaveworks](/en/partnerships/weaveworks/) ' WKP , a robust Kubernetes platform for building applications, with GitOps management workflows for a modern approach to operations.
+[One of the solutions in the portfolio is Weaveworks](/en/parceiros/) ' WKP , a robust Kubernetes platform for building applications, with GitOps management workflows for a modern approach to operations.
 
 Configuration and management are simplified thanks to GitOps, which forms the underlying architecture for configuring and managing Kubernetes.
 
 WKP is a pure API solution that uses the open Cluster API standard, ensuring compatibility with various cloud and on-premise environments.
 
-At a time when we are seeing numerous cyberattacks targeting large companies, [HashiCorp Vault](/en/partnerships/hashicorp/) becomes a valuable ally. This solution is also part of Vertigo Tecnologia's portfolio of products and services, responsible for the data security of your application. Through it, you can implement an access and permissions policy, as well as create encrypted keys to protect confidential data.
+At a time when we are seeing numerous cyberattacks targeting large companies, [HashiCorp Vault](/en/parceiros/) becomes a valuable ally. This solution is also part of Vertigo Tecnologia's portfolio of products and services, responsible for the data security of your application. Through it, you can implement an access and permissions policy, as well as create encrypted keys to protect confidential data.
 
 We are also partners with Docker, which is ideal for migrating your solutions to the cloud, automating development pipelines, and eliminating conflicts from the use of different applications. Through it, you can obtain processes, practices, and tools to improve team performance through a DevOps culture.
 
@@ -93,5 +93,5 @@ Speak with our team; we'd be happy to be your right-hand partner in the containe
 
 **Read more**
 
-- [Digital Transformation in the Public Sector](/en/digital-transformation-in-the-public-sector/)
-- [Why is it necessary to improve technology security?](/en/Why-is-it-necessary-to-improve-technology-security/)
+- [Digital Transformation in the Public Sector](/en/transformacao-digital-no-setor-publico/)
+- [Why is it necessary to improve technology security?](/en/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/)

@@ -29,7 +29,7 @@ Artificial Intelligence is redefining how businesses operate, promoting automati
 
 ### **The Explosion of Generative AI**
 
-[**Generative AI**](/en/Artificial-intelligence-in-credit-analysis%3A-how-it-drives-the-financial-sector./) is revolutionizing sectors such as marketing, customer service, and software development. With advanced machine learning models, companies are automating creative and analytical tasks, reducing costs and increasing operational efficiency.
+[**Generative AI**](/en/inteligencia-artificial-na-analise-de-credito-como-impulsiona-o-setor-financeiro/) is revolutionizing sectors such as marketing, customer service, and software development. With advanced machine learning models, companies are automating creative and analytical tasks, reducing costs and increasing operational efficiency.
 
 Prediction: By 2028, 60% of digital operations will be driven by generative AI, minimizing the need for human intervention in repetitive tasks.
 
@@ -47,7 +47,7 @@ With the increasing complexity of digital ecosystems, efficient and secure integ
 
 ### **The Role of API Gateways in Digital Transformation**
 
-[**API gateways**](/en/5-questions-to-ask-your-API-gateway/) enable secure connections between applications and services, facilitating interoperability and ensuring scalability. Adopting this technology allows for more efficient communication between different platforms, accelerating innovation.
+[**API gateways**](/en/5-perguntas-para-fazer-ao-seu-gateway-de-api/) enable secure connections between applications and services, facilitating interoperability and ensuring scalability. Adopting this technology allows for more efficient communication between different platforms, accelerating innovation.
 
 Prediction: By 2026, 80% of companies that implement intelligent API gateways will reduce the time required to integrate new digital services by 40%.
 
@@ -59,7 +59,7 @@ Prediction: By 2027, 75% of companies will invest in API security solutions, ens
 
 ## **Platform Engineering: The New Era of Digital Infrastructure**
 
-Platform [**engineering**](/en/Banking-workflows-and-platform-engineering-in-the-financial-sector./) is emerging as one of the main pillars for companies seeking efficiency and scalability in software development and delivery.
+Platform [**engineering**](/en/workflows-bancarios-e-platform-engineering-no-setor-financeiro/) is emerging as one of the main pillars for companies seeking efficiency and scalability in software development and delivery.
 
 ### **The Growth of Platform Engineering**
 
@@ -77,7 +77,7 @@ Opportunity: Companies that invest in automated platforms will have greater cont
 
 ## **AI and the Revolution in Customer Experience**
 
-[**Artificial intelligence**](/en/new-Genai-stack-for-developers/) is not only optimizing internal processes, but also transforming how companies interact with their customers. Large-scale personalization and automation of customer service will be strategic differentiators in the coming years.
+[**Artificial intelligence**](/en/nova-genai-stack-para-desenvolvedores/) is not only optimizing internal processes, but also transforming how companies interact with their customers. Large-scale personalization and automation of customer service will be strategic differentiators in the coming years.
 
 ### **Personalized and Intelligent Service**
 
@@ -93,7 +93,7 @@ Prediction: By 2027, 75% of digital content will be created with the aid of **AI
 
 ## **How Can Companies Prepare for 2030?**
 
-To remain competitive in the coming years, companies will need to invest in AI, [**platform engineering**](/en/Platform-engineering%3A-5-advantages-for-the-insurance-sector./) , data governance, and API integration. Data-driven strategies and automation will be essential to optimize processes and ensure continuous innovation.
+To remain competitive in the coming years, companies will need to invest in AI, [**platform engineering**](/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/) , data governance, and API integration. Data-driven strategies and automation will be essential to optimize processes and ensure continuous innovation.
 
 Competitive advantage: Organizations that adopt platform engineering and API gateways will have more flexibility to scale operations and ensure greater efficiency in the integration of digital services.
 
@@ -105,4 +105,4 @@ Digital transformation will continue to evolve rapidly, driven by Artificial Int
 
 Vertigo Tecnologia is a leader in digital innovation, offering Cloud Native solutions, API integration, and Artificial Intelligence for companies seeking to scale their operations and modernize their infrastructure.
 
-Get in [**touch to discover**](/en/us/) how we can help prepare your company for the future of technology.
+Get in [**touch to discover**](/en/sobre/) how we can help prepare your company for the future of technology.

@@ -76,7 +76,7 @@ Para que tudo isso ocorra de forma correta, trazendo um real benefício e result
 
 Você tem essa resposta? Não se preocupe, aqui na Vertigo, temos a qualificação necessária para te orientar nesse processo, confira abaixo.
 
-## [Meça o índice de Maturidade DevOps da sua Empresa](/indice-de-maturidade-devops/)
+## Meça o índice de Maturidade DevOps da sua Empresa
 
 É importante entender em que estágio de maturidade a sua empresa se encontra, para implementar a verdadeira Transformação Digital através do DevOps.
 
@@ -90,7 +90,7 @@ Tratar com especialistas no assunto é primordial para implementar o DevOps na s
 
 Nosso time de profissionais conta com especialistas em metodologias ágeis, alinhados com as principais tendências de mercado e com a mente aberta para aprendizados constantes.
 
-Conheça nossas [soluções em DevOps](/solucoes/cloud_native/) Lighthouse, DevOps Adoption e DevOps Sustain entre outras frentes que serão o braço direito no processo de desenvolvimento de aplicações.
+Conheça nossas [soluções em DevOps](/solucoes/) Lighthouse, DevOps Adoption e DevOps Sustain entre outras frentes que serão o braço direito no processo de desenvolvimento de aplicações.
 
 Essa cultura, que faz parte do dia a dia da Vertigo, também é passada adiante para os nossos parceiros, o que reflete em uma capacitação por completo. Não mudamos apenas a parte tecnológica, que é sim importante, mas também passamos adiante o conhecimento necessário para que a cultura DevOps seja natural dentro da sua equipe.
 

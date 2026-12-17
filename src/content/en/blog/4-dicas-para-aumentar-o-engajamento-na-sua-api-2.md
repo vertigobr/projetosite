@@ -19,7 +19,7 @@ seo:
 
 Technological development is enabling the integration of a multitude of systems that previously seemed unlikely to connect. One of the catalysts for this movement is **APIs** and the strategies implemented with them.
 
-#### **|** [*Click here if you don't already know about APIs.*](/en/What-is-API-Understand-it-in-a-simple-way./)
+#### **|** [*Click here if you don't already know about APIs.*](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 With this advancement, innovations cease to be merely interesting and become necessary, as modernity drives new business models.
 
@@ -75,8 +75,8 @@ To achieve a high initial adoption rate for your API, it's essential to make it 
 
 By following these steps and offering consistent, high-quality support, your API will become the most widely adopted and loved. Developers will be able to easily create new solutions, and your platform will be used more and more.
 
-Are you planning to develop APIs within your company? [Contact us](/en/us) , we can help you with this process!
+Are you planning to develop APIs within your company? [Contact us](/en/sobre/) , we can help you with this process!
 
 Did you find this text interesting? Then click the blue button below and receive our content directly in your email, no spam, of course!
 
-[![NEWSLETTER HIPERLINK](../../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)
+[![NEWSLETTER HIPERLINK](../../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/en/sobre/)

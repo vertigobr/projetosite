@@ -95,7 +95,7 @@ A Transformação Digital e estruturas cloud native estão cada vez mais present
 
 Atuamos há mais de 20 anos no mercado de tecnologias, sendo parceiros de empresas do setor público e privado, implementando as melhores soluções e sendo braço direito de referências no segmento de TI.
 
-Quer implementar [soluções cloud native](/solucoes/cloud_native/) com maior segurança e confiabilidade? Entre em contato, o nosso time de especialistas está pronto para ajudar a sua empresa a realizar a Transformação Digital.
+Quer implementar [soluções cloud native](/solucoes/) com maior segurança e confiabilidade? Entre em contato, o nosso time de especialistas está pronto para ajudar a sua empresa a realizar a Transformação Digital.
 
 **Leia também**
 

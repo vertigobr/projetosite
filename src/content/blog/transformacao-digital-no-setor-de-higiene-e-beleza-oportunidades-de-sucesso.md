@@ -43,7 +43,7 @@ O aumento exponencial de vendas via e-commerce, de acordo com pesquisas globais,
 
 No cenário nacional, houve o levantamento da Associação Brasileira de Comércio Eletrônico (ABComm) que indicou o aumento [do consumo via e-commerce](https://g1.globo.com/economia/noticia/2021/02/26/com-pandemia-comercio-eletronico-tem-salto-em-2020-e-dobra-participacao-no-varejo-brasileiro.ghtml) em decorrência da quarentena e a tendência seguiu por meses à frente. A área de saúde e farmácia aumentou o seu consumo em 6,3%.
 
-Nesse ponto, a adoção de tecnologias como [serviços de mensageria e chatbots](/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/), são fortes aliados para fazer a ponte entre a empresa e seus clientes. Através de integrações de APIs, presentes nas [soluções da Takeblip](/parcerias/take-blip/), ideias para quem utiliza comércio eletrônico.
+Nesse ponto, a adoção de tecnologias como [serviços de mensageria e chatbots](/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/), são fortes aliados para fazer a ponte entre a empresa e seus clientes. Através de integrações de APIs, presentes nas [soluções da Takeblip](/parceiros/), ideias para quem utiliza comércio eletrônico.
 
 ## Empresas de higiene e beleza estão mais conectadas com soluções digitais
 

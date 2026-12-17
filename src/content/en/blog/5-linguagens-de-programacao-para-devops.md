@@ -69,6 +69,6 @@ Widely used within DevOps culture, C++ offers great flexibility because it utili
 
 Has your company already started adopting a DevOps culture? We understand the importance of automating processes, integrating teams, and facilitating the development process across departments.
 
-Therefore, it's important to have a team specialized in implementing DevOps within the company and that trains the teams. Take the DevOps [maturity index test](/en/DevOps-maturity-index/) and find out what stage your company is at.
+Therefore, it's important to have a team specialized in implementing DevOps within the company and that trains the teams. Take the DevOps maturity index test and find out what stage your company is at.
 
 Speak with our sales team and get your questions answered about the process of implementing a DevOps culture in your company.

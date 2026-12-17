@@ -22,7 +22,7 @@ As tecnologias, em grande partes das vezes, são criadas e evoluídas com o obje
 
 É um consenso de que a burocracia é um dos problemas do nosso país. Serviços públicos não são famosos pela sua eficiência, e filas são locais horrorosos. Por essa razão, o **Portal Carioca Digital**, da prefeitura da cidade do Rio de Janeiro, buscou reunir o máximo de serviços que pudessem ser feitos online. Em sua fase inicial, em 2013, eram 35 ao todo.
 
-A ferramenta que criou essa “mão na roda” na vida dos cariocas tem nome e chama-se [Plataforma de Experiência Digital Liferay](/liferay/). Ela permite a criação de Portais, Intranets e Soluções Mobile. Caso queira saber a fundo sobre plataformas digitais, [clique aqui](/plataforma-digital-portal-intranet-mobile/).
+A ferramenta que criou essa “mão na roda” na vida dos cariocas tem nome e chama-se [Plataforma de Experiência Digital Liferay](/tag/liferay/). Ela permite a criação de Portais, Intranets e Soluções Mobile. Caso queira saber a fundo sobre plataformas digitais, [clique aqui](/plataforma-digital-portal-intranet-mobile/).
 
 Entre os serviços proporcionados pelo **Portal Carioca Digital** está a abertura de empresas. De acordo com o Fernando Ivo Cavalcante, Diretor de Planejamento de Novos Negócios da **IPLANRIO** – empresa responsável pela TI no Rio de Janeiro – esse processo apresentou grande melhoria na capital. Segundo ele, o processo de abertura de empresas passou de 3 meses para, em 57% dos casos, apenas 10 minutos, sem nenhuma necessidade de peregrinar em repartição pública. Impressionante, né?
 

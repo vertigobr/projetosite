@@ -26,7 +26,7 @@ It is necessary to develop a clear evaluation strategy considering the context o
 
 This is just one of the situations that can lead a company to automate its IT infrastructure.
 
-There are solutions like [HashiCorp's Terraform](/en/partnerships/hashicorp/) that are powerful allies for those who want to replicate their cloud infrastructure model across multiple locations in an automated way.
+There are solutions like [HashiCorp's Terraform](/en/parceiros/) that are powerful allies for those who want to replicate their cloud infrastructure model across multiple locations in an automated way.
 
 Learn more about this topic by checking out the article we've prepared. Happy reading!
 
@@ -75,4 +75,4 @@ Large companies need synergy between their development and infrastructure teams,
 
 To work with cloud-native technologies and implement solutions like Terraform, think of IT as an innovative project prepared for challenges. Invest in skilled professionals to achieve success in your company's digital transformation process.
 
-[Speak with our sales team](/en/us/) , learn more about Terraform, and find out how your company can benefit from the advantages of implementing a cloud infrastructure.
+[Speak with our sales team](/en/sobre/) , learn more about Terraform, and find out how your company can benefit from the advantages of implementing a cloud infrastructure.

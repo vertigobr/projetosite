@@ -29,7 +29,7 @@ If you're ready to transform your business with the latest cloud technologies, d
 
 ## Understanding the Need for Cloud in the Financial Sector
 
-Migrating to the cloud allows financial institutions to improve operational efficiency, reduce costs, and increase security. The adoption of [**cloud solutions**](/en/solutions/cloud_native/) in the financial sector is driven by several factors, including the need to adapt quickly to market changes, manage large volumes of data, and meet customer demands for faster and more reliable services.
+Migrating to the cloud allows financial institutions to improve operational efficiency, reduce costs, and increase security. The adoption of [**cloud solutions**](/en/solucoes/) in the financial sector is driven by several factors, including the need to adapt quickly to market changes, manage large volumes of data, and meet customer demands for faster and more reliable services.
 
 ## Initial Migration Phase: Understanding the Concept
 
@@ -39,7 +39,7 @@ Digital transformation in the financial sector can be divided into two main phas
 
 #### **Benefits of the Cloud for IT**
 
-The cloud offers an ideal environment for IT modernization, allowing IT teams to focus less on operational demands and more on strategic decisions. The elastic infrastructure provided by cloud providers, such as [**AWS**](/en/AWS-cloud-migration%3A-key-tips-for-success/) , allows for the conversion of fixed IT investments into variable costs, improving cost-effectiveness through pay-as-you-go models.
+The cloud offers an ideal environment for IT modernization, allowing IT teams to focus less on operational demands and more on strategic decisions. The elastic infrastructure provided by cloud providers, such as [**AWS**](/en/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/) , allows for the conversion of fixed IT investments into variable costs, improving cost-effectiveness through pay-as-you-go models.
 
 ## Preparedness for Migration: Connecting Migration and Modernization
 
@@ -97,7 +97,7 @@ Automating tasks reduces the need for human intervention, increasing efficiency 
 
 #### **Containerization**
 
-Containerization [**allows**](/en/Containerization%3A-6-common-security-mistakes/) applications to run in isolated and portable environments, improving the effectiveness and security of applications.
+Containerization [**allows**](/en/containerizacao-6-erros-comuns-de-seguranca/) applications to run in isolated and portable environments, improving the effectiveness and security of applications.
 
 #### **Safety**
 
@@ -139,4 +139,4 @@ Cloud migration in the financial sector is a complex but highly rewarding proces
 
 Therefore, Vertigo Tecnologia has specialists focused on implementing solutions for those who want to adopt the cloud in the financial sector.
 
-Speak with [**our team**](/en/us/) and take a crucial step towards ensuring the speed, security, and efficiency needed for success in today's financial market.
+Speak with [**our team**](/en/sobre/) and take a crucial step towards ensuring the speed, security, and efficiency needed for success in today's financial market.

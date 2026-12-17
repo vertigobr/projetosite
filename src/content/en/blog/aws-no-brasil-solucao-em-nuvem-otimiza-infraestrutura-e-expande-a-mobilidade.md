@@ -28,7 +28,7 @@ The key differentiator is using the cloud as a competitive advantage to have a m
 
 Another important factor was the maturation process of 5G, which further expands the possibilities for new business opportunities, since through the Internet of Things (IoT) it is possible to invest in vehicle automation, new techniques for the medical field, the financial sector, and data analysis.
 
-See how [AWS](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) can help in the process of migrating your infrastructure to the cloud and how companies can benefit from taking this important step in digital transformation.
+See how [AWS](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) can help in the process of migrating your infrastructure to the cloud and how companies can benefit from taking this important step in digital transformation.
 
 ## The financial sector is expanding its scope of action through the AWS cloud.
 
@@ -54,7 +54,7 @@ Therefore, companies that invest in digital transformation with AWS can make the
 
 ### 2 – Reduce costs with your infrastructure
 
-By implementing a cloud infrastructure, it's possible to outsource server maintenance, thus having a skilled team like that of [Vertigo Tecnologia](/en/us/) , a specialist in AWS solutions.
+By implementing a cloud infrastructure, it's possible to outsource server maintenance, thus having a skilled team like that of [Vertigo Tecnologia](/en/sobre/) , a specialist in AWS solutions.
 
 Furthermore, the cost of a cloud infrastructure is lower than maintaining an on-premises environment, saving not only money but also reducing the need for physical space that usually needs to be adapted.
 
@@ -62,7 +62,7 @@ Furthermore, the cost of a cloud infrastructure is lower than maintaining an on-
 
 By hosting on AWS servers, those responsible for company security can define the frequency of backups and have them performed automatically.
 
-In addition to the [security](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) of files in the cloud, another important factor is the elimination of physical damage to the database infrastructure. It's common to see cases of fires, floods, or physical damage to local servers, but by having a server in the cloud and with backups configured, companies ensure the preservation of their information.
+In addition to the [security](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) of files in the cloud, another important factor is the elimination of physical damage to the database infrastructure. It's common to see cases of fires, floods, or physical damage to local servers, but by having a server in the cloud and with backups configured, companies ensure the preservation of their information.
 
 ## How can I hire AWS for my company? Talk to Vertigo Tecnologia.
 
@@ -70,4 +70,4 @@ Vertigo Tecnologia understands that large companies need to know more about thei
 
 With over 20 years of experience in the technology market, Vertigo specializes in AWS solutions to optimize results and help innovative leaders in the digital transformation process.
 
-Speak to [our sales team](/en/us/) ; we're ready to help your company migrate to the cloud.
+Speak to [our sales team](/en/sobre/) ; we're ready to help your company migrate to the cloud.

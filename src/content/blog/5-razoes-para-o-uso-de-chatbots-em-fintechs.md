@@ -22,7 +22,7 @@ A adoção de chatbots no setor financeiro, especialmente nas fintechs, é uma t
 
 O uso de inteligência artificial (IA) junto com chatbots é um diferencial competitivo para fintechs, uma vez que o algoritmo consegue identificar constantemente novas variáveis e padrões, a partir do histórico de conversas durante as interações com os usuários, aprimorando sua capacidade de fornecer respostas precisas e relevantes.
 
-Já podemos ver grandes empresas adotando essa prática, como por exemplo a [Take Blip](/parcerias/take-blip/), parceira da Vertigo Tecnologia em soluções de interfaces conversacionais.
+Já podemos ver grandes empresas adotando essa prática, como por exemplo a [Take Blip](/parceiros/), parceira da Vertigo Tecnologia em soluções de interfaces conversacionais.
 
 Preparamos esse artigo para mostrar como o setor financeiro e as fintechs podem se beneficiar do uso de chatbots integrados com inteligência artificial e assim, potencializar o seu modelo de negócios. Boa leitura!
 
@@ -66,7 +66,7 @@ A parceira da Vertigo Tecnologia, já utiliza a tecnologia GPT-3 em seu chatbot,
 
 Dessa forma, fintechs e outras instituições financeiras podem integrar um chatbot com tecnologia de inteligência artificial, dentro da sua operação.
 
-A [Vertigo Tecnologia tem equipes especialistas](/parcerias/take-blip/) na implementação desse tipo de solução com chatbots, proporcionando assim sugestões de respostas precisas e ágeis, que têm como base o histórico da conversa entre cliente e agente, gerando assim um fluxo de atendimento satisfatório, agregando assim a melhor relação com o cliente.
+A [Vertigo Tecnologia tem equipes especialistas](/parceiros/) na implementação desse tipo de solução com chatbots, proporcionando assim sugestões de respostas precisas e ágeis, que têm como base o histórico da conversa entre cliente e agente, gerando assim um fluxo de atendimento satisfatório, agregando assim a melhor relação com o cliente.
 
 ## A importância dos chatbots para Fintechs
 
@@ -78,6 +78,6 @@ Desta forma, a adoção de chatbots agrega benefícios para as empresas do setor
 
 A Vertigo Tecnologia atua há mais de 2 décadas no mercado de tecnologias e tem profissionais especialistas na implementação de chatbots.
 
-Através da [parceria com a Take Blip](/parcerias/take-blip/), nosso time de técnicos realiza toda a implementação de forma rápida e segura, além de oferecer pacotes de sustentação de acordo com as necessidades de cada negócio.
+Através da [parceria com a Take Blip](/parceiros/), nosso time de técnicos realiza toda a implementação de forma rápida e segura, além de oferecer pacotes de sustentação de acordo com as necessidades de cada negócio.
 
 Fale com o nosso time comercial, estamos preparados para te ajudar.

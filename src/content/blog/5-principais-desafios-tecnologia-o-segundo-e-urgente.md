@@ -46,7 +46,7 @@ Ser alguém que entende a importância e que defende essa ferramenta faz toda a 
 
 ## **Garantir a performance das aplicações**
 
-Controlar, analisar e entender como seus usuários interagem com as soluções oferecidas será cada vez mais importante na Ambiente de TI e e Marketing. O [monitoramento de aplicações](/parcerias/dynatrace) é a forma mais fácil de saber exatamente o que está acontecendo com as suas aplicações, o que o seu usuário está fazendo – em tempo real – e assim descobrir falhas no seu software de forma antecipada, ou seja, antes de grandes problemas aconteçam.
+Controlar, analisar e entender como seus usuários interagem com as soluções oferecidas será cada vez mais importante na Ambiente de TI e e Marketing. O [monitoramento de aplicações](/parceiros/) é a forma mais fácil de saber exatamente o que está acontecendo com as suas aplicações, o que o seu usuário está fazendo – em tempo real – e assim descobrir falhas no seu software de forma antecipada, ou seja, antes de grandes problemas aconteçam.
 
 Escolher uma ferramenta capaz de acompanhar a saúde das aplicações é essencial para uma rotina tranquila, pois elas conseguem evidenciar os principais problemas e analisar as métricas referentes ao uso de seus sistemas e de sua infraestrutura corporativa, possibilitando ajustes de performance que vão te ajudar a oferecer soluções satisfatórios e a reduzir o número de reclamações dos usuários, pois essas reclamações podem causar queda no arrecadamento.
 

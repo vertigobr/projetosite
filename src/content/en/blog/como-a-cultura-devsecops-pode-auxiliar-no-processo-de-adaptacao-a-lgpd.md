@@ -37,7 +37,7 @@ If you are a company, regardless of your revenue or number of employees, that ha
 
 One of the major questions raised by the LGPD (Brazilian General Data Protection Law) is how to comply with its rules when it comes to developing systems and technologies, ensuring the privacy and security of personal data. However, the answer is simpler than you might think: DevSecOps!
 
-Ultimately, [DevSecOps](/en/devsecops/) means considering application security and the security infrastructure involved in the project from its inception, within a [DevOps](/en/What-is-DevOps/) approach to agile development.
+Ultimately, [DevSecOps](/en/devsecops/) means considering application security and the security infrastructure involved in the project from its inception, within a [DevOps](/en/o-que-e-devops/) approach to agile development.
 
 The DevSecOps culture places security practices not only at the end of the software development lifecycle, but at every stage of the process to ensure a secure and smooth workflow from end to end. In other words, it's more than just a software development model; it's also a culture for driving change through continuous integration and continuous delivery, with security as a non-negotiable condition.
 
@@ -63,10 +63,10 @@ When we address data security, specifically using containers, they contribute to
 
 Finally, we can affirm that the concept of DevSecOps is yet another important ally in building a security strategy across the entire organization, ensuring that the software produced is developed securely from its conception, which proves extremely necessary when we talk about working in accordance with the LGPD (Brazilian General Data Protection Law). 
 
-Did you enjoy our content? Want to learn more about [DevSecOps](/en/Devsecops-and-its-main-performance-indicators./) culture and how it can help your company deliver IT solutions with the agility needed to meet increasingly urgent demands, without compromising the security required by the LGPD (Brazilian General Data Protection Law) and other data security and protection laws around the world? [Talk to one of our specialists! We'll be happy to help you.](/en/us/)
+Did you enjoy our content? Want to learn more about [DevSecOps](/en/devsecops-e-seus-principais-indicadores-de-desempenho/) culture and how it can help your company deliver IT solutions with the agility needed to meet increasingly urgent demands, without compromising the security required by the LGPD (Brazilian General Data Protection Law) and other data security and protection laws around the world? [Talk to one of our specialists! We'll be happy to help you.](/en/sobre/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Indice de Maturidade DevOps](../../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
+![Indice de Maturidade DevOps](../../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

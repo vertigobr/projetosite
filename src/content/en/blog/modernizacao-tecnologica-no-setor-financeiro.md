@@ -45,7 +45,7 @@ Recognizing the origins of resistance is the starting point. The next step is to
 
 ### **Progressive modernization: iterating instead of replacing everything at once.**
 
-The most effective strategy for simultaneously reducing resistance and operational risk is progressive modernization. Instead of proposing a complete and immediate replacement of critical systems, this approach creates layers of abstraction that allow legacy systems to coexist temporarily with modern architectures. [**Microservices and**](/en/AI-in-regulated-environments-such-as-APIs-ensures-innovation-without-compromising-compliance./) decoupled APIs enable this transition: each component can be modernized independently, with isolated and reversible impact. The progress accumulated over short cycles generates concrete evidence of success, which, in turn, reduces institutional skepticism.
+The most effective strategy for simultaneously reducing resistance and operational risk is progressive modernization. Instead of proposing a complete and immediate replacement of critical systems, this approach creates layers of abstraction that allow legacy systems to coexist temporarily with modern architectures. [**Microservices and**](/en/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/) decoupled APIs enable this transition: each component can be modernized independently, with isolated and reversible impact. The progress accumulated over short cycles generates concrete evidence of success, which, in turn, reduces institutional skepticism.
 
 ### **Governance and communication as part of the methodology**
 
@@ -67,4 +67,4 @@ A specialized partner contributes not only the technical expertise to execute th
 
 Vertigo has been operating for over 25 years at the intersection of technology and the regulated sector. With expertise in architecture modernization, systems integration via APIs, Platform Engineering, and strategic consulting, the approach always begins with a realistic diagnosis of the current environment. Based on this diagnosis, modernization evolves in a structured way, with clear stages, mapped risks, and measurable impact in each delivery cycle.
 
-If internal resistance is limiting your institution's ability to advance in technological modernization, the next step is simple: speak with a [**Vertigo specialist**](/en/us/) and discover how to transform this barrier into a competitive advantage.
+If internal resistance is limiting your institution's ability to advance in technological modernization, the next step is simple: speak with a [**Vertigo specialist**](/en/sobre/) and discover how to transform this barrier into a competitive advantage.

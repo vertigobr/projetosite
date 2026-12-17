@@ -180,4 +180,4 @@ Don't lose your unique qualities to fit in; use them to your advantage to achiev
 
 We are a team that respects the individuality of each person and we believe that everyone has the same opportunity for personal and professional growth.
 
-Check out our [careers page](/en/careers/) and apply for the position that matches your profile. We'd love to chat and have you on our team!
+Check out our [careers page](/en/carreiras/) and apply for the position that matches your profile. We'd love to chat and have you on our team!

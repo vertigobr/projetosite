@@ -20,7 +20,7 @@ seo:
 
 Forrester recently published the report **Forrester New Wave™: Enterprise Container Platform Software Suites, Q4 2018.** The report presents the leading vendors of so-called **Enterprise Container Platforms (ECP)**.
 
-Eight of the most significant vendors in the category were identified – [Docker](/en/docker/) , IBM, Mesosphere, Pivotal, Platform9, Rancher Labs, Red Hat, and SUSE. Docker was ranked as a *Leader*.
+Eight of the most significant vendors in the category were identified – [Docker](/en/tag/docker/) , IBM, Mesosphere, Pivotal, Platform9, Rancher Labs, Red Hat, and SUSE. Docker was ranked as a *Leader*.
 
 This report details each vendor's performance against 10 criteria and where they compare to one another. Enterprise architects can use this review to select the right partner for their **enterprise container platform needs.**
 

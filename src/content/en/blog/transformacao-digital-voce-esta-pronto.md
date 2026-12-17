@@ -62,7 +62,7 @@ A significant cultural shift is necessary, and this implies defining different K
 - Increasing the number of offers that meet customer needs.
 - Establishing new business lines that leverage digital technologies, to name a few.
 
-Some organizations will develop a business integration model between consumers, suppliers, and employees to create or exchange goods, services, and social interaction. Others may interact with [**digital platforms**](/en/mobile-intranet-portal-digital-platform/) that will interface with legacy systems from other institutions.
+Some organizations will develop a business integration model between consumers, suppliers, and employees to create or exchange goods, services, and social interaction. Others may interact with [**digital platforms**](/en/plataforma-digital-portal-intranet-mobile/) that will interface with legacy systems from other institutions.
 
 Regardless of the configuration, the strategy should be designed to integrate business and IT needs, as well as establish a vision of collective leadership. Companies must decide what makes sense for their organization and long-term business objectives.
 
@@ -76,19 +76,19 @@ Time to get more practical. Now that you have an overview of the concept discuss
 
 Future technologies often work in a complementary/additional way to each other. Famous technology companies already operate in this manner. Spotify and Facebook are examples of this. The music streaming app allows login to its platform using a social network account.
 
-Creating business ecosystems or a marketplace should be a top priority for CIOs. It's essential to have an environment that fosters positive interaction between business stakeholders, whether suppliers, customers, or internal systems. A good [API strategy](/en/How-can-an-API-strategy-help-you-switch-ERPs/) can be crucial for this.
+Creating business ecosystems or a marketplace should be a top priority for CIOs. It's essential to have an environment that fosters positive interaction between business stakeholders, whether suppliers, customers, or internal systems. A good [API strategy](/en/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp/) can be crucial for this.
 
 ### **2 - Plan the IT**
 
-Here we are again with the word "integration." Digital transformation is about exchange between areas. Having the infrastructure and development teams working together is essential for this. [Implementing DevOps can certainly help with this](/en/What-is-DevOps/).
+Here we are again with the word "integration." Digital transformation is about exchange between areas. Having the infrastructure and development teams working together is essential for this. [Implementing DevOps can certainly help with this](/en/o-que-e-devops/).
 
 When planning, it is necessary to be aware of which business and IT strategic planning scenarios are likely to occur and to review the implications, limitations, interdependencies, and risks of the strategy as a whole.
 
 ### **3 – Deliver value**
 
-In this regard, [**digital platforms**](/en/mobile-intranet-portal-digital-platform/) are the main players. CIOs should pay close attention to them. They are one of the key tools for creating value for employees, customers, and partners.
+In this regard, [**digital platforms**](/en/plataforma-digital-portal-intranet-mobile/) are the main players. CIOs should pay close attention to them. They are one of the key tools for creating value for employees, customers, and partners.
 
-They need to have a user-friendly and attractive interface for customers. Creating such an environment is not simple if you don't have [the right tools](/en/Liferay/) . CIOs should create a multidisciplinary team focused on strengthening the digital platform strategy and identifying potential monetization tactics and risk impacts.
+They need to have a user-friendly and attractive interface for customers. Creating such an environment is not simple if you don't have [the right tools](/en/tag/liferay/) . CIOs should create a multidisciplinary team focused on strengthening the digital platform strategy and identifying potential monetization tactics and risk impacts.
 
 ### **4 – Evolve the business architecture**
 
@@ -100,6 +100,6 @@ According to [Stephen Powers](https://go.forrester.com/blogs/solve-the-digital-t
 
 Here at Vertigo Tecnologia, we are always attentive to this subject. We are living through an intense moment of technological transition and evolution, and we are amazed by it. On our blog, we are constantly talking about innovative and disruptive technologies with the potential to boost the results of companies in a wide variety of niches.
 
-Interested? [Subscribe to our newsletter](/en/us/) and stay up-to-date with our content!
+Interested? [Subscribe to our newsletter](/en/sobre/) and stay up-to-date with our content!
 
 Until later!

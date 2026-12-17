@@ -24,7 +24,7 @@ Esta primeira edição virtual teve participação importante de Bryan Cheung, C
 
 ## Global Partner Summit
 
-Dada a situação atual de pandemia, a [Liferay](/liferay/) decidiu organizar pela primeira vez um evento em formato 100% online num único dia para todo o seu ecossistema de parceiros globais, facilitando assim a acessibilidade e conseguindo um maior alcance. A cerimônia reuniu cerca de 300 empresas especializadas ao redor do mundo.
+Dada a situação atual de pandemia, a [Liferay](/tag/liferay/) decidiu organizar pela primeira vez um evento em formato 100% online num único dia para todo o seu ecossistema de parceiros globais, facilitando assim a acessibilidade e conseguindo um maior alcance. A cerimônia reuniu cerca de 300 empresas especializadas ao redor do mundo.
 
 Sobre a parceria de longa data com a Vertigo, Flávio Moitinho, Sales Manager da [Liferay](https://www.liferay.com/pt/) no Brasil, comentou: “Eles acompanharam o desenvolvimento da Liferay e sempre estiveram ao nosso lado oferecendo as mais modernas soluções de experiência digital para diversos segmentos de mercado como indústria, governo, serviços financeiros, bens de consumo e mais. A nuvem é uma das principais tendências globais em gestão de experiência online, e representa uma área prioritária para a Liferay. A  Vertigo está preparada para acompanhar mais esta tendência conosco.”.
 
@@ -49,6 +49,6 @@ Vamos ajudá-lo a criar uma experiência digital incrível para seus clientes e 
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

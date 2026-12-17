@@ -29,7 +29,7 @@ Da mesma forma, microsserviços obsoletos podem ser removidos da pilha mais faci
 
 ### **Qual é o objetivo dos microsserviços?**
 
-Na corrida para manter a competitividade, as empresas estão adotando cada vez mais novas metodologias de TI: [Agile](/agile-software-development/), [DevOps](/devops/), modelos de teste contínuo ou alguma combinação dessas três. No entanto, suas estruturas monolíticas de TI simplesmente não suportam essas atualizações. 
+Na corrida para manter a competitividade, as empresas estão adotando cada vez mais novas metodologias de TI: Agile, [DevOps](/tag/devops/), modelos de teste contínuo ou alguma combinação dessas três. No entanto, suas estruturas monolíticas de TI simplesmente não suportam essas atualizações. 
 
 Desse modo, estruturas monolíticas são mais difíceis de escalar, atualizar e manter, especialmente à medida que uma empresa cresce e evolui. Os usuários finais de hoje, além disso, esperam por experiências dinâmicas e consistentes em vários  de seus dispositivos. E para que isso aconteça, organizações de todos os tamanhos estão adotando uma arquitetura de microsserviços.
 
@@ -37,7 +37,7 @@ Desse modo, estruturas monolíticas são mais difíceis de escalar, atualizar e 
 
 ### **Mais oportunidades para experiências exclusivas**
 
-Os microsserviços dividem cada aplicativo em conjuntos de serviços menores e interconectados, reduzindo o tempo necessário para que um departamento de TI construa, mantenha e atualize cada um deles. Portanto, isso dá a qualquer equipe de desenvolvimento mais oportunidades para personalizar essas experiências exclusivas do usuário final, conseguindo manter ainda o cronograma mais rígido exigido pelas versões do [Agile](/agile-software-development/).
+Os microsserviços dividem cada aplicativo em conjuntos de serviços menores e interconectados, reduzindo o tempo necessário para que um departamento de TI construa, mantenha e atualize cada um deles. Portanto, isso dá a qualquer equipe de desenvolvimento mais oportunidades para personalizar essas experiências exclusivas do usuário final, conseguindo manter ainda o cronograma mais rígido exigido pelas versões do Agile.
 
 ###
 
@@ -115,7 +115,7 @@ Por outro lado, a arquitetura de microsserviço é mais sobre a maneira como o a
 
 ### **Quais problemas podem surgir ao usar microsserviços?**
 
-Embora os microsserviços ofereçam ao [DevOps](/devops/) uma maior autonomia e responsabilidade, eles também aumentam a complexidade entre os sistemas e suas práticas. Portanto, para equipes acostumadas a sistemas legados e arquiteturas monolíticas, pode-se esperar uma certa quantidade de “choque cultural”.
+Embora os microsserviços ofereçam ao [DevOps](/tag/devops/) uma maior autonomia e responsabilidade, eles também aumentam a complexidade entre os sistemas e suas práticas. Portanto, para equipes acostumadas a sistemas legados e arquiteturas monolíticas, pode-se esperar uma certa quantidade de “choque cultural”.
 
 As equipes devem esperar maior complexidade na descoberta, bem como monitoramento, teste e rede de serviços. Desse modo essas equipes têm a tarefa de manter a paridade de desempenho entre cada serviço e gerenciar o fluxo de informações em toda a empresa. Para exemplificar, entre esses deveres novos ou ampliados estão:
 
@@ -132,7 +132,7 @@ Portanto, quanto mais cedo as equipes se acostumarem aos requisitos de uma arqui
 
 Os aplicativos de microsserviços apresentam dezenas, até centenas, de componentes separados. Eles geralmente estão rodando sob ciclos rápidos de produção e orçamentos apertados. Desse modo, os métodos rígidos, centralizados e de desenvolvimento de “caixa preta” simplesmente não oferecem a flexibilidade e adaptabilidade que o código aberto oferece.
 
-Além disso, como as soluções de código aberto permitem que seus aplicativos sejam modulares desde o início, eles liberam sua equipe de [DevOps](/devops/) para personalizar e estender seus aplicativos. Assim sendo, qualquer equipe pode desenvolver o serviço, modificando o código-fonte aberto para repará-lo ou melhorá-lo. O resultado: maior oportunidade de inovação e velocidade de solução.
+Além disso, como as soluções de código aberto permitem que seus aplicativos sejam modulares desde o início, eles liberam sua equipe de [DevOps](/tag/devops/) para personalizar e estender seus aplicativos. Assim sendo, qualquer equipe pode desenvolver o serviço, modificando o código-fonte aberto para repará-lo ou melhorá-lo. O resultado: maior oportunidade de inovação e velocidade de solução.
 
 Quer saber mais ?
 [Fale com nossos consultores](/contato/)! Eles com certeza vão propor uma solução para você!

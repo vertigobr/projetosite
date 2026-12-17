@@ -68,11 +68,11 @@ A bank needs to manage banking operations, Spotify needs to play your music, and
 
 The advantage of this, besides the cost, is that you only need to worry about your core business. There's no need to create an IT department within your company to manage a data center. The focus is entirely on your business.
 
-In conclusion, we would like to draw attention to the risks and obstacles of having your own infrastructure, as well as the techniques for migrating to the cloud. Tools that optimize infrastructure use and work both in the data center and in the cloud, such as [Docker](/en/What-is-Docker/) , can be of great help in this process.
+In conclusion, we would like to draw attention to the risks and obstacles of having your own infrastructure, as well as the techniques for migrating to the cloud. Tools that optimize infrastructure use and work both in the data center and in the cloud, such as [Docker](/en/o-que-e-docker/) , can be of great help in this process.
 
 If you're unfamiliar with Docker, we highly recommend the article we've written on the subject. It's very informative.
 
-*[Learn what Docker is in our super article.](/en/What-is-Docker/)*
+*[Learn what Docker is in our super article.](/en/o-que-e-docker/)*
 
 Stay up-to-date with our blog content. Subscribe to our newsletter!
 

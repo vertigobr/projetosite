@@ -83,7 +83,7 @@ Através de canais de atendimento, como [chatbots](/chatbots-sua-empresa-ja-util
 
 Empresas do setor financeiro podem implementar novas soluções através da integração de APIs e abraçando a transformação digital.
 
-A Vertigo Tecnologia é parceira da [Kong](/parcerias/kong/), empresa líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
+A Vertigo Tecnologia é parceira da [Kong](/parceiros/), empresa líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
 
 Através de equipes altamente capacitadas, a Vertigo atua há mais de 2 décadas levando a transformação digital para grandes empresas e também promovendo negócios de valor para clientes do setor público e privado, através da integração de APIs.
 

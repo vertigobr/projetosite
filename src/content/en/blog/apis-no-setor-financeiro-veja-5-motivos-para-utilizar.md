@@ -19,7 +19,7 @@ seo:
   robots: "index, follow"
 ---
 
-The [financial sector](/en/Cloud-native-solutions-for-the-financial-sector%3A-the-challenges-of-digital-security./) is known for being a major driver of intelligent and innovative solutions in the market, prioritizing the digital experience and security of customer information through various APIs. Among the latest developments, services such as Pix and Open Finance stand out, expanding the range of financial transaction possibilities for customers.
+The [financial sector](/en/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital/) is known for being a major driver of intelligent and innovative solutions in the market, prioritizing the digital experience and security of customer information through various APIs. Among the latest developments, services such as Pix and Open Finance stand out, expanding the range of financial transaction possibilities for customers.
 
 With the advancement of digital transformation in the sector, customers are becoming increasingly integrated with technologies and migrating to digital financial services in search of convenience, but without losing focus on security.
 
@@ -55,7 +55,7 @@ Therefore, integrating APIs allows companies to have more opportunities to acqui
 
 ## Use APIOps to improve the quality and lifespan of APIs.
 
-Through an implementation that combines concepts from GitOps and [DevOps culture](/en/DevOps-in-the-financial-sector%3A-an-opportunity-to-make-the-market-more-competitive./) , [APIOps](/en/Cloud-Native-Sessions%3A-Connectivity-in-API-Management-is-the-topic-of-the-second-meeting./) is able to drive the entire lifecycle chain in the development, design, and deployment of APIs to ensure the quality of project specifications.
+Through an implementation that combines concepts from GitOps and [DevOps culture](/en/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo/) , [APIOps](/en/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/) is able to drive the entire lifecycle chain in the development, design, and deployment of APIs to ensure the quality of project specifications.
 
 Through APIOps, it's possible to implement policies for managing APIs while simultaneously maintaining communication with the rest of the team, sharing information about all the changes that have been implemented.
 
@@ -77,13 +77,13 @@ Through a continuous workflow, companies can achieve greater agility in accessin
 
 Furthermore, APIs are capable of promoting improved communication between people, not only by transforming organizational culture, but also through the ability to generate new service channels.
 
-Through customer service channels, such as [chatbots](/en/Does-your-company-already-use-chatbots-Check-out-5-sectors-that-benefit-from-them./) , API integration allows companies in the financial sector to develop an omnichannel customer service strategy.
+Through customer service channels, such as [chatbots](/en/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/) , API integration allows companies in the financial sector to develop an omnichannel customer service strategy.
 
 ## Implement digital transformation with APIs through Vertigo Tecnologia.
 
 Companies in the financial sector can implement new solutions through API integration and by embracing digital transformation.
 
-Vertigo Tecnologia is a partner of [Kong](/en/partnerships/kong/) , a leading company in Gartner's Magic Quadrant for two consecutive years in API management.
+Vertigo Tecnologia is a partner of [Kong](/en/parceiros/) , a leading company in Gartner's Magic Quadrant for two consecutive years in API management.
 
 Through highly skilled teams, Vertigo has been driving digital transformation for large companies for over two decades, as well as promoting valuable business for public and private sector clients through API integration.
 

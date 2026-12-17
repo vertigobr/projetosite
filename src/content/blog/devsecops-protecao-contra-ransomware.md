@@ -58,7 +58,7 @@ Como forma de aumentar a segurança e integridade das aplicações indica-se ins
 
 É muito comum funcionários de dentro da empresa serem os responsáveis por vazar informações sigilosas, como senha, tokens de API, trechos da aplicação em repositórios de código, arquivos de configuração ou registro.
 
-A Vertigo utiliza em seus projetos uma ótima solução para promover a segurança via containers e microsserviços através do Vault, ferramenta da [Hashicorp](/parcerias/hashicorp/). Através dessa solução, é possível proteger, armazenar e controlar rigidamente o acesso dos colaboradores aos tokens, senhas, certificados e chaves de criptografia para proteger segredos.
+A Vertigo utiliza em seus projetos uma ótima solução para promover a segurança via containers e microsserviços através do Vault, ferramenta da [Hashicorp](/parceiros/). Através dessa solução, é possível proteger, armazenar e controlar rigidamente o acesso dos colaboradores aos tokens, senhas, certificados e chaves de criptografia para proteger segredos.
 
 [**Pipeline CI/CD**](/o-que-e-um-pipeline-de-ci-cd-entenda/) **–** Ter uma cadeia das etapas de integração e entrega contínuas até que a versão final de um software seja disponibilizado é um componente crítico para proteger a sua empresa. Ao considerar a segurança dentro do pipeline, devemos nos concentrar em minimizar a superfície de ataques cibernéticos dentro da própria infraestrutura de desenvolvimento. Assim, garantimos que as verificações automatizadas e manuais ocorram conforme os vários estágios são executados.
 

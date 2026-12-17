@@ -18,9 +18,9 @@ seo:
   robots: "index, follow"
 ---
 
-When we talk about Platform Engineering, we highlight the practice of reducing the time spent on manual operations by the application development team, representing a [natural evolution of DevOps](/en/Veecode-platform/).
+When we talk about Platform Engineering, we highlight the practice of reducing the time spent on manual operations by the application development team, representing a [natural evolution of DevOps](/en/veecode-platform/).
 
-In this context, for example, the use of Platform Engineering and [Kubernetes](/en/DevOps-and-Kubernetes%3A-an-efficient-and-complementary-duo./) go hand in hand, since container orchestration is directly linked to the automation of processes related to hosting, creating, and running applications and websites.
+In this context, for example, the use of Platform Engineering and [Kubernetes](/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/) go hand in hand, since container orchestration is directly linked to the automation of processes related to hosting, creating, and running applications and websites.
 
 On the other hand, it's also worth mentioning that implementing a platform that optimizes infrastructure development and maintenance processes doesn't literally mean there will be no manual operations in your team; it simply means the development team doesn't need to worry about that process.
 
@@ -32,7 +32,7 @@ Platform Engineering is directly linked to DevOps and is a platform composed of 
 
 Therefore, Platform Engineering is based on a set of techniques and tools that automate tasks such as infrastructure provisioning, application deployment, and performance monitoring.
 
-Included within this entire package is the core culture of DevOps practices, such as continuous integration and continuous delivery [(CI/CD)](/en/What-is-a-CD-ROM-pipeline-Understand-it./) , the use of containers and their orchestrators like [Mirantis Kubernetes](/en/partnerships/Mirantis/) , and the automation of infrastructure configuration and management, such as the use of [Infrastructure as Code](/en/partnerships/hashicorp/) (IaC) tools.
+Included within this entire package is the core culture of DevOps practices, such as continuous integration and continuous delivery [(CI/CD)](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) , the use of containers and their orchestrators like [Mirantis Kubernetes](/en/parceiros/) , and the automation of infrastructure configuration and management, such as the use of [Infrastructure as Code](/en/parceiros/) (IaC) tools.
 
 ## How does Platform Engineering complement DevOps culture?
 
@@ -60,14 +60,14 @@ One of the determining factors for DevOps not being implemented in the ideal way
 
 ### DevOps: Vertigo Tecnologia eliminates learning gaps for IT teams.
 
-Therefore, Vertigo Tecnologia has [VeeCode Platform](/en/Veecode-platform/) as one of its partners , a hub of products developed to reduce the barriers to companies transitioning to a cloud infrastructure, as well as reducing the cognitive load required of professionals who make up IT teams.
+Therefore, Vertigo Tecnologia has [VeeCode Platform](/en/veecode-platform/) as one of its partners , a hub of products developed to reduce the barriers to companies transitioning to a cloud infrastructure, as well as reducing the cognitive load required of professionals who make up IT teams.
 
-In this way, companies will be able to build a [solid foundation for DevOps](/en/solutions/cloud_native/) and naturally benefit from the functionalities of Platform Engineering, with the ease of a complete solution capable of automating a large part of the processes.
+In this way, companies will be able to build a [solid foundation for DevOps](/en/solucoes/) and naturally benefit from the functionalities of Platform Engineering, with the ease of a complete solution capable of automating a large part of the processes.
 
 ## Implement the evolution of DevOps culture in your company.
 
-Vertigo specializes in implementing DevOps in a robust and consistent manner, partnering with the [VeeCode Platform](/en/Veecode-platform/) to streamline operations for large companies.
+Vertigo specializes in implementing DevOps in a robust and consistent manner, partnering with the [VeeCode Platform](/en/veecode-platform/) to streamline operations for large companies.
 
 In this way, through the VeeCode Platform, you have a solution that combines the benefits of Open Source tools from Kong, AWS, HashiCorp, Kubernetes cluster configuration, a complete DevPortal, among others, which are necessary for the day-to-day operations of large companies, providing full support for these stacks through a team of experts.
 
-Speak with our technical team, learn more about [VeeCode Platform](/en/partnerships/Veecode-platform/) , and have Platform Engineering within your company, along with support from our team of experts, ready to assist whenever needed.
+Speak with our technical team, learn more about [VeeCode Platform](/en/parceiros/) , and have Platform Engineering within your company, along with support from our team of experts, ready to assist whenever needed.

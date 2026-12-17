@@ -48,7 +48,7 @@ By 2027, it is projected that 25% of information technology directors will have 
 
 ## platform engineering
 
-According to Gartner, [Platform Engineering](/en/Veecode-platform/) is a discipline dedicated to building and operating internal self-service platforms. Each platform is conceived as a distinct layer, developed and maintained by a specialized product team, with the purpose of meeting user needs through interfaces with tools and processes.
+According to Gartner, [Platform Engineering](/en/veecode-platform/) is a discipline dedicated to building and operating internal self-service platforms. Each platform is conceived as a distinct layer, developed and maintained by a specialized product team, with the purpose of meeting user needs through interfaces with tools and processes.
 
 By 2026, it is anticipated that 80% of software engineering organizations will establish platform teams, functioning as internal providers of reusable services, components, and tools. This approach aims to optimize application deployment, promoting operational efficiency and maximizing the value delivered to end users.
 
@@ -62,7 +62,7 @@ It is projected that by 2028, approximately 75% of enterprise software engineers
 
 According to Gartner, the approach consists of driving specific business outcomes for the sector by integrating core Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS) services into a comprehensive product offering with combinable capabilities.
 
-It is predicted that, by 2027, more than 50% of companies will adopt cloud-based industry platforms to drive their business initiatives. This increase represents a significant rise compared to the less than 15% recorded in 2023. The growing adoption of these integrated platforms highlights the importance of [cloud solutions](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) for accelerating transformations and achieving operational efficiency in the business environment.
+It is predicted that, by 2027, more than 50% of companies will adopt cloud-based industry platforms to drive their business initiatives. This increase represents a significant rise compared to the less than 15% recorded in 2023. The growing adoption of these integrated platforms highlights the importance of [cloud solutions](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) for accelerating transformations and achieving operational efficiency in the business environment.
 
 ## Smart applications
 
@@ -74,7 +74,7 @@ It is predicted that by 2026, approximately 30% of new applications will incorpo
 
 Democratized Generative AI refers to the ability to create new, fluid content, such as images, speech, text, and more, and its widespread availability, which democratizes access to information and skills, emerging as one of the most important trends of this decade.
 
-Looking ahead to the future, by 2026, it is estimated that over 80% of companies will have incorporated [generative AI-](/en/new-Genai-stack-for-developers/) based application programming interfaces , in addition to having implemented generative AI-enabled models and/or applications in production environments. This increase is substantial compared to the less than 5% currently recorded, highlighting the rapid adoption and significant transformation driven by generative AI in enterprise environments.
+Looking ahead to the future, by 2026, it is estimated that over 80% of companies will have incorporated [generative AI-](/en/nova-genai-stack-para-desenvolvedores/) based application programming interfaces , in addition to having implemented generative AI-enabled models and/or applications in production environments. This increase is substantial compared to the less than 5% currently recorded, highlighting the rapid adoption and significant transformation driven by generative AI in enterprise environments.
 
 ## Increased connected workforce
 
@@ -90,8 +90,8 @@ It is predicted that, by 2028, the rise of machine-customers will result in the 
 
 ## Vertigo Tecnologia follows the trend of key technologies for 2024.
 
-In addition to being a specialist in cloud solutions, Vertigo Tecnologia partners with [Veecode Platform](/en/partnerships/Veecode-platform/) , a platform engineering solution with a specialized team capable of meticulously mapping the specific needs of your company.
+In addition to being a specialist in cloud solutions, Vertigo Tecnologia partners with [Veecode Platform](/en/parceiros/) , a platform engineering solution with a specialized team capable of meticulously mapping the specific needs of your company.
 
 Our commitment is to offer the best approach to applying this tool in a personalized way, perfectly aligning it with the reality of your business.
 
-If you're looking for greater security and ease in developing your APIs, contact our [sales team](/en/us/) . We're ready to support your company, providing solutions that drive growth and efficiency in your projects.
+If you're looking for greater security and ease in developing your APIs, contact our [sales team](/en/sobre/) . We're ready to support your company, providing solutions that drive growth and efficiency in your projects.

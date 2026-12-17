@@ -45,7 +45,7 @@ Since absolutely no one knows the real needs of the end-to-end delivery process,
 ## **DevOps and ITIL**
 
 No matter how many times you try until you succeed, your delivery processes will only be valuable when they support frequent deliveries. Preventing changes only guarantees that they will be held back, increasing the risk of each delivery. *How to ensure continuous deliveries are of high quality.* This is where efforts should be focused.
-[Check out our great content about DevOps and understand this practice right now!](/en/What-is-DevOps/)
+[Check out our great content about DevOps and understand this practice right now!](/en/o-que-e-devops/)
 To the dismay of those who make a living from consulting, ITIL has failed miserably in its mission to bring efficiency to corporate IT. The DevOps model is a natural reaction to this failure. The success of cloud delivery adoption (and its low cost) is largely due to the fact that its processes solemnly ignored the ITIL model. And of all the technologies available for a corporate IT department to begin a transition to the DevOps model, Docker is by far the most convenient, efficient, and inexpensive.
 
 ## **Here we have Docker.**

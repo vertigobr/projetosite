@@ -31,7 +31,7 @@ The goal of everyone involved is for the structure to function efficiently, meet
 
 ## What is DevOps?
 
-[**DevOps**](/en/Why-the-world%27s-most-innovative-companies-adopt-DevOps./) **It is a combination of practices and tools that help an organization increase its ability to continuously and efficiently evolve and improve products.**as well as providing high-speed IT services.
+[**DevOps**](/en/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/) **It is a combination of practices and tools that help an organization increase its ability to continuously and efficiently evolve and improve products.**as well as providing high-speed IT services.
 It is a **crop** Essentially, it has a team of developers who design, build, implement, and maintain all types of software. The goal is to perform this work efficiently and in a way that aligns with the standards defined by the organization.
 Because it is a **holistic approach**Speed ​​and security are part of it, and developers work based on these two pillars.
 
@@ -58,7 +58,7 @@ Learn how we've adopted DevOps in our projects:
 ## What is DevSecOps?
 
 [**DevSecOps**](/en/devsecops/) **This means incorporating security into the agility of DevOps, right from the beginning of the software development lifecycle.**so that the value of the deal is delivered with the least possible risk.
-In this approach, development teams carry out the [best security practices](/en/Devsecops-and-its-main-performance-indicators./) with the goal of creating resilient software for consumers. All solutions must include security and privacy from the outset to be considered holistic and inclusive.
+In this approach, development teams carry out the [best security practices](/en/devsecops-e-seus-principais-indicadores-de-desempenho/) with the goal of creating resilient software for consumers. All solutions must include security and privacy from the outset to be considered holistic and inclusive.
 Creating something different from this does not adequately meet the requirements and needs of the digital age. After all, it is necessary to respect the confidential information that teams have access to through the software.
 
 ## How do we use DevSecOps?
@@ -83,10 +83,10 @@ Learn how we've adopted DevSecOps in our projects:
 Regardless of the terms you use or the team you're part of, it's mandatory to incorporate, from the outset, a standard practice for inclusion, operations, policies, procedures, privacy, and security.
 Why is this vital? If you're building software, or even infrastructure deployments, it's necessary to help systems and services achieve their desired goals and continue providing solutions throughout their lifecycle. Therefore, it's important to leverage security, privacy, and standardization to achieve this. **resilience**.
 Knowing this, what are you waiting for to radically transform your Corporate IT into an accelerator of innovation and a key catalyst for change? Discover our modernization method that accelerates the development and launch of solutions and simplifies their maintenance.
-Besides official partners and representatives of Hashicorp in Brazil, We have a complete pipeline of DevOps solutions for every stage of your Digital Transformation. [Talk to one of our experts](/en/us/) to discover which solution is best suited to your current challenge.
+Besides official partners and representatives of Hashicorp in Brazil, We have a complete pipeline of DevOps solutions for every stage of your Digital Transformation. [Talk to one of our experts](/en/sobre/) to discover which solution is best suited to your current challenge.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

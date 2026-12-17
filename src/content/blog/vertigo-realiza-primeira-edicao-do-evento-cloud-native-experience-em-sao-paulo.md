@@ -58,7 +58,7 @@ Ao final do evento, os presentes ainda participaram de um sorteio de 3 livros �
 
 ### Sua empresa quer desenvolver a maturidade Cloud Native? Conheça as soluções da Vertigo Tecnologia
 
-Atuar na implementação de [soluções de cloud computing](/solucoes/cloud_native/) para empresas do setor público e privado, é uma missão que faz parte do cotidiano da Vertigo.
+Atuar na implementação de [soluções de cloud computing](/solucoes/) para empresas do setor público e privado, é uma missão que faz parte do cotidiano da Vertigo.
 
 Através de grandes parceiros e um time técnico altamente capacitado, líderes inovadores têm a sua disposição um braço direito para geração de novos negócios e otimização de resultados através da transformação digital.
 

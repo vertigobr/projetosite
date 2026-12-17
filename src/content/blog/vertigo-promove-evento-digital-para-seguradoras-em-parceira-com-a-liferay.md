@@ -28,7 +28,7 @@ Confira abaixo como foi esse evento tão importante na jornada da [Transformaç�
 
 **Leia mais**
 
-- [7 Casos de Uso Comuns em Liferay](/project/7-casos-de-uso-comuns-em-liferay/)
+- [7 Casos de Uso Comuns em Liferay](/material-liferay-dxp-7-casos-de-uso-comuns/)
 
 ## Palestrantes fazem raio-x do mercado e apresentam soluções para o segmento
 
@@ -40,7 +40,7 @@ O evento teve como palestrantes o **Gustavo Figueiredo, CTO da 88i Seguradora Di
 
 O palestrante também fez um paralelo entre startups que “já nasceram digitais”, comparando com empresas tradicionais do mercado que já atuam há décadas e precisam de uma estratégia diferente para mudar a sua atuação de negócios tradicionais e adaptá-la ao digital.
 
-Segundo Gustavo, tudo passa por um estágio de [maturidade digital](/project/indice-de-maturidade-devops/) dentro de cada empresa, mas o ponto principal é ter o usuário no centro de sua estratégia.
+Segundo Gustavo, tudo passa por um estágio de [maturidade digital](/materiais/) dentro de cada empresa, mas o ponto principal é ter o usuário no centro de sua estratégia.
 
 Na sequência, **Bárbara Silva** fez uma apresentação da DXP, a plataforma de experiência digital da Liferay, mostrando como a ferramenta pode apoiar seguradoras na criação de melhores experiências digitais para os usuários.
 

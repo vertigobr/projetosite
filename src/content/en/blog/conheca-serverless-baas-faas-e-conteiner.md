@@ -71,7 +71,7 @@ Their inherent portability and predictable behavior make containers a fundamenta
 
 Containers also work in hybrid environments (public and private clouds) and across multiple platforms, making it possible to manage environments that span multiple clouds ( *multi-cloud* ).
 
-[Are containers unsafe? Of course not! Learn more in our content!](/en/Truths--myths--modernization-of-containerized-applications/)
+Are containers unsafe? Of course not! Learn more in our content!
 
 Several cloud providers have responded to the great popularity of containers by offering container orchestration in various provisioning and billing models (which we could call **CaaS** – *Containers as a Service* ). Currently, virtually all of them offer some proprietary way to publish containers (such as Amazon ECS), but there is a noticeable consolidation around container offerings managed by the most widespread orchestrator, Kubernetes.
 
@@ -81,7 +81,7 @@ A new generation of cloud provider-managed Kubernetes cluster offerings is emerg
 
 For a company to transition to the use of disruptive and high-impact productivity technologies (such as various *serverless approaches), IT teams need to prepare for the new changes. This is because traditional IT is usually sized and designed based on roles that will be transformed, both by the adoption of* *serverless* infrastructure models and by development and delivery models known as DevOps.
 
-[Learn all about DevOps here! This practice is boosting software delivery for many companies.](/en/What-is-DevOps/)
+[Learn all about DevOps here! This practice is boosting software delivery for many companies.](/en/o-que-e-devops/)
 
 Planning is important because there's a risk that the company may not be technologically adapted or equipped for new practices. However, over-planning without action is detrimental, and these practices and models are absorbed "in the field," making their adoption a constant learning process. Training employees in Serverless and DevOps without them practicing on real projects is a waste of time and money.
 

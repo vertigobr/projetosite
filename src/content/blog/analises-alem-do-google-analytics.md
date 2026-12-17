@@ -63,4 +63,4 @@ Essas são apenas algumas das informações que podem servir como métricas de n
 
 [](http://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
-#### E então, o que achou dessas ferramentas? [Aproveite para conhecê-las melhor](/dynatrace) ou escrever as suas dúvidas ou opiniões sobre elas no campo de comentários abaixo!
+#### E então, o que achou dessas ferramentas? [Aproveite para conhecê-las melhor](/tag/dynatrace/) ou escrever as suas dúvidas ou opiniões sobre elas no campo de comentários abaixo!

@@ -48,7 +48,7 @@ Users now expect companies to offer the solutions they seek in a user-friendly w
 
 Digital Experience Platforms (DXPs) are inherently designed to integrate all business stakeholders, providing users with a pleasant and secure experience.
 
-Liferay , [a](/en/Liferay) leading company in Gartner's Magic Quadrant for DXP Platforms, has the motto *"Make the real digital transformation happen* ." This is because using a DXP platform can cause a real transformation of a company's business operations. A DXP platform helps to put the customer at the center of the strategy and to have a much more complete view of the customer profile, their expectations, and behaviors.
+Liferay , [a](/en/tag/liferay/) leading company in Gartner's Magic Quadrant for DXP Platforms, has the motto *"Make the real digital transformation happen* ." This is because using a DXP platform can cause a real transformation of a company's business operations. A DXP platform helps to put the customer at the center of the strategy and to have a much more complete view of the customer profile, their expectations, and behaviors.
 
 In a presentation titled “More Than Meets the Eye: Partnering Strategies for Real Digital Transformation,” Forrester analyst Liz Herbet states that:
 
@@ -98,7 +98,7 @@ In this part of the process, many companies encounter enormous difficulties, as 
 
 For many companies, their virtual environment is critical to the survival of the business. In these cases, the ideal solution is to mitigate risks by hiring a specialized consulting firm to help with the planning and execution of the project.
 
-Vertigo Tecnologia specializes in planning, modeling, and supporting Digital Experience Platforms. One of their famous DXP success stories was the implementation of Carioca Digital, a citizen service portal for Rio de Janeiro. [You can check out this case study here.](/en/Vertigo--a-liferay-from-Rio-de-Janeiro--digital./)
+Vertigo Tecnologia specializes in planning, modeling, and supporting Digital Experience Platforms. One of their famous DXP success stories was the implementation of Carioca Digital, a citizen service portal for Rio de Janeiro. [You can check out this case study here.](/en/vertigo-a-liferay-carioca-digital/)
 
 ## Liferay DXP 7.4
 
@@ -121,6 +121,6 @@ To innovate and evolve the way your company interacts with the public, a renewal
 
 To ensure competitiveness and achieve strategic business objectives, managers often need the support of specialized partners.
 
-**Vertigo Tecnologia is the only Brazilian company that is a Liferay Platinum Partner, with thousands of hours of experience in DXP projects. If you would like to learn more about our case studies, [please contact us.](/en/us/)**
+**Vertigo Tecnologia is the only Brazilian company that is a Liferay Platinum Partner, with thousands of hours of experience in DXP projects. If you would like to learn more about our case studies, [please contact us.](/en/sobre/)**
 
 If your company is going through the Digital Transformation process, be sure to download this material:

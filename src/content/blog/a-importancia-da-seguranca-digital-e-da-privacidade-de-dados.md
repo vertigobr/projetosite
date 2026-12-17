@@ -66,7 +66,7 @@ Mas por onde começar? Veja.
 
 ## Hashicorp Vault: privacidade de dados e proteção para o seu projeto
 
-É possível implementar soluções de segurança digital de forma inteligente e através de empresas consolidadas no mercado. A Vertigo Tecnologia tem dentro do seu portfólio de serviços e produtos o [Vault da Hashicorp](/parcerias/hashicorp/), solução voltada para segurança e gerenciamento de dados confidenciais.
+É possível implementar soluções de segurança digital de forma inteligente e através de empresas consolidadas no mercado. A Vertigo Tecnologia tem dentro do seu portfólio de serviços e produtos o [Vault da Hashicorp](/parceiros/), solução voltada para segurança e gerenciamento de dados confidenciais.
 
 **Conheça algumas vantagens e funcionalidade do Hashicorp Vault:**
 
@@ -100,7 +100,7 @@ Desse modo, a solução permite que as organizações simplifiquem o gerenciamen
 
 ## A Vertigo Tecnologia é especialista em estratégias de segurança digital
 
-Implementar a segurança digital para a sua empresa é um passo importante e deve ser dado com bastante cuidado, por isso, escolher o implementador com capacidade técnica e que seja parceiro oficial das soluções [Hashicorp](/parcerias/hashicorp/) é fundamental.
+Implementar a segurança digital para a sua empresa é um passo importante e deve ser dado com bastante cuidado, por isso, escolher o implementador com capacidade técnica e que seja parceiro oficial das soluções [Hashicorp](/parceiros/) é fundamental.
 
 A Vertigo Tecnologia atua há mais de 20 anos no mercado de tecnologias, sendo o braço direito na construção de sólidas estratégias de proteção de dados através das suas soluções.
 

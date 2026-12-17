@@ -25,11 +25,11 @@ Read our article and discover the right strategies to overcome the challenges in
 ## Website with optimized performance.
 
 Make sure your website pages load quickly, as this impacts usability and search engine ranking. A 100-millisecond delay in page load time can reduce conversion rates by 7%. If the wait is two seconds, the bounce rate can increase by more than 100%.
-Google and other search engines consider page load time as a ranking factor for SERPs. Therefore, choose a high-performance e-commerce platform to address this issue, such as \[platform name\]. [**Liferay Commerce**](/en/Liferay/), which is fast and capable of handling millions of simultaneous users. during periods of high traffic.
+Google and other search engines consider page load time as a ranking factor for SERPs. Therefore, choose a high-performance e-commerce platform to address this issue, such as \[platform name\]. [**Liferay Commerce**](/en/tag/liferay/), which is fast and capable of handling millions of simultaneous users. during periods of high traffic.
 
 ## integrated platform
 
-Often, users face a poor experience on websites due to disparate systems. In other words, creating a seamless connection between different systems is mandatory in... [Transformation](/en/Digital-transformation-and-its-contribution-to-the-consumer-goods-market./)Using integration features such as [API](/en/grpc-or-rest--which-one-to-use/)Many different systems can be combined to create a higher-quality ecosystem so that it can properly fulfill any function.
+Often, users face a poor experience on websites due to disparate systems. In other words, creating a seamless connection between different systems is mandatory in... [Transformation](/en/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/)Using integration features such as [API](/en/grpc-ou-rest-qual-utilizar/)Many different systems can be combined to create a higher-quality ecosystem so that it can properly fulfill any function.
 All systems used on a platform have a wide range of architecture, uses, and deployments. However, most of the time they are built with outdated technology, leading to stagnation. Therefore, it is better to opt for advanced technological platforms that are flexible enough to connect different components.
 
 ## High availability and scalability
@@ -67,13 +67,13 @@ Additionally, check if your platform is SEO-friendly, which allows your products
 
 By implementing the strategies presented, e-commerce technologies are leveraged, and industry professionals can then begin to tackle common business challenges.
 However, most current systems are not capable of supporting these new initiatives. Therefore, leaders need to consider other approaches.
-A [Vertigo's experience with implementing digital platforms.](/en/vertigo-awarded-at-liferay-partner-of-the-year-latam-2019-2020/)E-commerce and on-demand software development have enabled the standardization and unification of technologies for managing digital channels, as well as the acquisition of superior tools for system integration.
+A [Vertigo's experience with implementing digital platforms.](/en/vertigo-premiada-no-liferay-partner-of-the-year-latam-2019-2020/)E-commerce and on-demand software development have enabled the standardization and unification of technologies for managing digital channels, as well as the acquisition of superior tools for system integration.
 We have participated in important projects providing e-commerce management and DXP for various clients such as B2W, AB InBev, Queiroz Galvão, among others.
-Vertigo Tecnologia is the first company in the Liferay partner ecosystem in Latin America and the second in the world to achieve this. [DXP Cloud Specialized Partner Seal](/en/Vertigo-Tecnologia-is-the-first-to-receive-the-DXP-Cloud-Specialized-Partner-seal-in-Latin-America./)This recognition positions us as a global benchmark for large companies in the market seeking to create digital experiences for their Digital Transformation with the support of cloud solutions.
-We'll help you overcome the challenges of your e-commerce business. [contact](/en/us/)!
+Vertigo Tecnologia is the first company in the Liferay partner ecosystem in Latin America and the second in the world to achieve this. [DXP Cloud Specialized Partner Seal](/en/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/)This recognition positions us as a global benchmark for large companies in the market seeking to create digital experiences for their Digital Transformation with the support of cloud solutions.
+We'll help you overcome the challenges of your e-commerce business. [contact](/en/sobre/)!
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

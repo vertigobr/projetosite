@@ -93,7 +93,7 @@ A Vertigo Tecnologia é especialista na implementação da Transformação Digit
 
 Empresas que buscam humanizar o seu atendimento, através da integração de APIs de atendimento, com soluções de chatbots humanizados precisam de parceiros com a qualificação necessária para conseguir os resultados desejados.
 
-Em 2021, firmamos mais uma parceria de sucesso, junto a [Take Blip](/parcerias/take-blip/), especialistas em serviços de interface conversacional.
+Em 2021, firmamos mais uma parceria de sucesso, junto a [Take Blip](/parceiros/), especialistas em serviços de interface conversacional.
 
 Implemente chatbots humanizados com equipes experientes no mercado. Entre em contato agora mesmo com o nosso time de especialistas!
 

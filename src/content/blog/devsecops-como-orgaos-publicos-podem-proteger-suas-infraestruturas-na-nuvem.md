@@ -40,9 +40,9 @@ Grandes empresas estão migrando sua infraestrutura local para a nuvem, o setor 
 
 Além da redução de custos, o setor público tem a possibilidade de otimizar a sua infraestrutura e investir em segurança digital.
 
-Soluções como a [AWS (Amazon Web Services)](/parcerias/aws/), geram maior escalabilidade para suportar as suas demandas, além de proporcionar um ambiente seguro e estável.
+Soluções como a [AWS (Amazon Web Services)](/parceiros/), geram maior escalabilidade para suportar as suas demandas, além de proporcionar um ambiente seguro e estável.
 
-Além disso, é possível implementar estratégias DevSecOps com soluções da [HashiCorp](/parcerias/hashicorp/):
+Além disso, é possível implementar estratégias DevSecOps com soluções da [HashiCorp](/parceiros/):
 
 **API-driven:** a automação e o uso de CI/CD são habilitados através do uso de APIs enquanto é preparada a política para codificação, proteção e controle do acesso a segredos.
 

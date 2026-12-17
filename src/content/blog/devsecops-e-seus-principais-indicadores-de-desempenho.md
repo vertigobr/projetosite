@@ -20,7 +20,7 @@ seo:
 
 Seja a sua organização de médio ou grande porte, você precisa das métricas corretas para determinar a eficácia da sua segurança, desempenho e operação de uma forma geral. Isso não é menos verdade quando se trata de medir o sucesso da abordagem **DevSecOps** na sua empresa.
 
-O [**DevSecOps**](/devsecops/) precisa ser liderado pelos membros da equipe de segurança, porque eles são os responsáveis ​​pela postura de segurança cibernética da companhia. Os encarregados por implementá-lo devem esperar uma curva de aprendizado, à medida que se conectam às equipes de [**DevOps**](/devops/), se familiarizam com conceitos como entrega contínua, ferramentas como [Docker](/docker/), e determinam a melhor maneira de implementar o DevSecOps em suas organizações.
+O [**DevSecOps**](/devsecops/) precisa ser liderado pelos membros da equipe de segurança, porque eles são os responsáveis ​​pela postura de segurança cibernética da companhia. Os encarregados por implementá-lo devem esperar uma curva de aprendizado, à medida que se conectam às equipes de [**DevOps**](/tag/devops/), se familiarizam com conceitos como entrega contínua, ferramentas como [Docker](/tag/docker/), e determinam a melhor maneira de implementar o DevSecOps em suas organizações.
 
 ## Integração e Automação são as chaves para o êxito do DevSecOps
 

@@ -57,7 +57,7 @@ Em suma, a sua organização precisa debater os vários elementos de uma estrat�
 
 ## **Ferramenta**
 
-Para ajudar a executar esse processo, nada melhor do que ter ferramentas que te ajudem na implantação e controle desse novo modelo de negócio que você está criando. Aqui na Vertigo, para implementar nos nossos clientes, nós utilizamos o [Mulesoft](/parcerias/mulesoft), que é uma ferramenta utilizada por empresas como: Ipiranga, ABInbev, Ebay, Coca-Cola, e outras. Nós implementamos essa solução na Ipiranga e na ABInbev.
+Para ajudar a executar esse processo, nada melhor do que ter ferramentas que te ajudem na implantação e controle desse novo modelo de negócio que você está criando. Aqui na Vertigo, para implementar nos nossos clientes, nós utilizamos o [Mulesoft](/parceiros/), que é uma ferramenta utilizada por empresas como: Ipiranga, ABInbev, Ebay, Coca-Cola, e outras. Nós implementamos essa solução na Ipiranga e na ABInbev.
 
 Além da ferramenta, é sempre bom ter a equipe interna trocando informação com alguma outra empresa, ou área de negócio que já tenha feito esse tipo de trabalho antes. Essa troca de informação ajuda da seguinte forma:
 

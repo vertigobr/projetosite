@@ -30,7 +30,7 @@ Cloud migration involves much more than simply moving servers. It requires strat
 
 ### **Understanding cloud consulting**
 
-[**Cloud consulting**](/en/solutions/cloud_native/) is a specialized service that supports companies in planning, implementing, and optimizing cloud solutions. Effective consulting operates from the initial diagnosis to post-migration support, promoting governance, scalability, and security.
+[**Cloud consulting**](/en/solucoes/) is a specialized service that supports companies in planning, implementing, and optimizing cloud solutions. Effective consulting operates from the initial diagnosis to post-migration support, promoting governance, scalability, and security.
 
 ### **Why customization is essential**
 
@@ -38,7 +38,7 @@ Every company has a unique infrastructure, culture, and business model. Customiz
 
 ### **What differentiates a strategic approach?**
 
-While some consulting firms still adopt traditional methods, the most modern ones embrace a cloud-native mindset, which prioritizes automation, containerization, [**DevSecOps**](/en/Process-automation-in-the-public-sector%3A-the-impact-of-DevOps-on-government-modernization./) , and intensive use of infrastructure as code (IaC). These elements ensure flexibility and speed in delivery.
+While some consulting firms still adopt traditional methods, the most modern ones embrace a cloud-native mindset, which prioritizes automation, containerization, [**DevSecOps**](/en/automacao-de-processos-no-setor-publico-o-impacto-do-devops-na-modernizacao-de-governos/) , and intensive use of infrastructure as code (IaC). These elements ensure flexibility and speed in delivery.
 
 ## **Traditional cloud consulting vs. cloud native consulting: what really changes?**
 
@@ -62,7 +62,7 @@ Selecting the ideal consulting firm requires more than just evaluating a portfol
 
 ### **Evaluate the specialization in cloud native.**
 
-Verify that the consulting firm is proficient in technologies such as Kubernetes, managed services on AWS, Azure, or GCP, as well as DevOps methodologies and [**CI/CD pipelines**](/en/What-is-a-CD-ROM-pipeline-Understand-it./) . These skills are fundamental for creating modern, secure, and scalable architectures.
+Verify that the consulting firm is proficient in technologies such as Kubernetes, managed services on AWS, Azure, or GCP, as well as DevOps methodologies and [**CI/CD pipelines**](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) . These skills are fundamental for creating modern, secure, and scalable architectures.
 
 ### **Look for relevant success stories.**
 
@@ -80,7 +80,7 @@ To illustrate how specialized consulting can make a difference, we highlight the
 
 ### **The Privacy Dynamics Challenge**
 
-Privacy Dynamics needed to securely and efficiently replicate its containerized application in the [**AWS cloud**](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) , meeting the demands of clients requiring self-hosted solutions. The previous model involved manual configurations and poor scalability, which limited the growth of the operation.
+Privacy Dynamics needed to securely and efficiently replicate its containerized application in the [**AWS cloud**](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) , meeting the demands of clients requiring self-hosted solutions. The previous model involved manual configurations and poor scalability, which limited the growth of the operation.
 
 ### **The solution proposed by Vertigo Tecnologia**
 
@@ -110,7 +110,7 @@ Beyond the technical benefits, customized cloud consulting can transform a compa
 
 **Accelerating digital transformation**
 
-With [**specialized cloud consulting**](/en/partnerships/aws/) , your company can accelerate launches, scale services, explore new markets, and respond quickly to industry changes.
+With [**specialized cloud consulting**](/en/parceiros/) , your company can accelerate launches, scale services, explore new markets, and respond quickly to industry changes.
 
 **Cost reduction and increased efficiency**
 
@@ -126,4 +126,4 @@ The decision to hire a cloud consulting firm should not be based solely on price
 
 Consulting firms like Vertigo Tecnologia, with expertise in cloud-native solutions, DevOps, Kubernetes, and automation, demonstrate how it's possible to transform a technical challenge into a competitive advantage. Cases like that of Privacy Dynamics prove that the right choice promotes innovation with security, speed, and control.
 
-If your company is evaluating cloud adoption or wants to accelerate its modernization journey, rely on those with real experience, strategic vision, and technical expertise. [**Talk to our team**](/en/us/) and get better results for your business.
+If your company is evaluating cloud adoption or wants to accelerate its modernization journey, rely on those with real experience, strategic vision, and technical expertise. [**Talk to our team**](/en/sobre/) and get better results for your business.

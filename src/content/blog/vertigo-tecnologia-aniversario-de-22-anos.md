@@ -38,7 +38,7 @@ Com o crescimento exponencial dos últimos anos, a empresa tem como objetivo est
 
 ## Transformação Digital no centro das parcerias estratégicas
 
-Ao longo da nossa jornada, a Vertigo Tecnologia firmou [parcerias](/parcerias/) comerciais estratégicas com intuito de acelerar a entrega de nossas soluções. Grandes empresas como a Kong, Hashicorp, Docker, AWS, Weaveworks e a [Liferay](https://www.liferay.com/pt/), que nos reconheceu com o selo de único Platinum Service Partner da América Latina, bem como Partner of the Year Latam 2019/2020, são parceiros de alto valor agregado para nosso negócio.
+Ao longo da nossa jornada, a Vertigo Tecnologia firmou [parcerias](/parceiros/) comerciais estratégicas com intuito de acelerar a entrega de nossas soluções. Grandes empresas como a Kong, Hashicorp, Docker, AWS, Weaveworks e a [Liferay](https://www.liferay.com/pt/), que nos reconheceu com o selo de único Platinum Service Partner da América Latina, bem como Partner of the Year Latam 2019/2020, são parceiros de alto valor agregado para nosso negócio.
 
 Seguiremos com o nosso propósito de ajudar líderes a transformarem o mundo e a criarem negócios inteligentes para a construção de uma sociedade melhor através da tecnologia e o seu verdadeiro propósito.
 

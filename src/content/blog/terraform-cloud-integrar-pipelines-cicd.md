@@ -47,7 +47,7 @@ A solução da HashiCorp ode ser executada através de automação, e existem di
 
 Outra abordagem é utilizar o diretório de cache de plugins do Terraform para armazenar as versões dos provedores de nuvem. Se suportado pela ferramenta de CI/CD, o cache compartilhado pode reduzir significativamente a carga operacional, pois todos os ambientes de tempo de execução do pipeline podem usá-lo para obter as versões do provedor necessárias.
 
-A [HashiCorp](/parcerias/hashicorp/) disponibiliza modelos de [pipeline](https://www.terraform.io/use-cases/integrate-with-existing-workflows) para o Terraform Cloud e o Terraform Enterprise, que vêm com uma ferramenta de linha de comando para configurar e executar um fluxo de trabalho do Terraform Cloud dentro de um pipeline de CI/CD.
+A [HashiCorp](/parceiros/) disponibiliza modelos de [pipeline](https://www.terraform.io/use-cases/integrate-with-existing-workflows) para o Terraform Cloud e o Terraform Enterprise, que vêm com uma ferramenta de linha de comando para configurar e executar um fluxo de trabalho do Terraform Cloud dentro de um pipeline de CI/CD.
 
 Esses modelos de pipeline fornecem exemplos prescritivos para outras plataformas de CI/CD sobre como integrar o Terraform.
 

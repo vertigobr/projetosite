@@ -28,7 +28,7 @@ These are some of the advantages of implementing DevOps culture, tools, and proc
 
 Let's start with a brief explanation of what DevOps is and what changes it brings to IT.
 
-[You can find a more complete explanation of the subject here.](/en/What-is-DevOps/)
+[You can find a more complete explanation of the subject here.](/en/o-que-e-devops/)
 
 Traditionally, software engineering and IT infrastructure professionals belonged to distinct worlds (separate operational silos and diametrically opposed cultures). As a result, the routine of software delivery was a task surrounded by bureaucratic procedures based on obsolete risk management models. Consequently, there were recurring errors and rework, as well as delays and excessive deadlines, which were the norm in IT.
 
@@ -46,7 +46,7 @@ Adopting DevOps is a long journey – believing there's a "magic box" of DevOps 
 
 To achieve good results with DevOps, it's necessary to be aware of potential obstacles. Check out the most common and harmful obstacles for your IT company below.
 
-[Are Docker containers secure? We discuss this topic in the content at this link.](/en/Truths--myths--modernization-of-containerized-applications/)
+Are Docker containers secure? We discuss this topic in the content at this link.
 
 ### **1: Erroneous automation**
 

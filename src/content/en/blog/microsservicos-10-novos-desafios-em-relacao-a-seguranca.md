@@ -18,11 +18,11 @@ seo:
   robots: "index, follow"
 ---
 
-**For DevOps** teams working with [**microservices architecture**](/en/the-advantages-of-microservices-architecture/) , the challenges are constantly reinventing themselves, and they need to be prepared. To ensure that the microservices architecture works well for the business in relation to already common threat versions, and even evolving next-generation ones, perspectives need to be renewed and, at the same time, intuitive.
+**For DevOps** teams working with [**microservices architecture**](/en/as-vantagens-da-arquitetura-de-microsservicos/) , the challenges are constantly reinventing themselves, and they need to be prepared. To ensure that the microservices architecture works well for the business in relation to already common threat versions, and even evolving next-generation ones, perspectives need to be renewed and, at the same time, intuitive.
 
 When dealing with microservices, we're talking about **code** . More lines of code mean greater vulnerability. This approach involves much more complexity when it comes to security, and that's where **DevSecOps comes in**.
 
-**The role of** [**DevSecOps**](/en/Devsecops-and-its-main-performance-indicators./) **is to provide integrated information security at all application levels** , automating security tasks so that workflow doesn't slow down, selecting the right tools, and building a new foundation for DevOps culture within the company.
+**The role of** [**DevSecOps**](/en/devsecops-e-seus-principais-indicadores-de-desempenho/) **is to provide integrated information security at all application levels** , automating security tasks so that workflow doesn't slow down, selecting the right tools, and building a new foundation for DevOps culture within the company.
 
 The microservices approach could be described simply as an architectural style, but complexity is its distinguishing feature. Let's present ten challenges that microservices can pose to information security:
 
@@ -80,10 +80,10 @@ O *scrum* Agile may become the replacement for the authority silo in the microse
 
 DevOps and DevSecOps teams should consider all ten factors above to thrive and transform into a fully suitable, self-sufficient marriage between tools and security culture. 
 This holistic system needs to be able to act autonomously on known threats, from a continuous machine-learned contribution to the baseline of known threats for all these unique APIs, services, and containers, as well as some ability to predict where threats might appear in that specific environment, rather than just relying on the baseline and thus creating a false “normal environment” that doesn’t match the real one.
-To better understand how microservices architecture can help in the digital development of your business, [talk to our experts](/en/us/).
+To better understand how microservices architecture can help in the digital development of your business, [talk to our experts](/en/sobre/).
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Indice de Maturidade DevOps](../../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
+![Indice de Maturidade DevOps](../../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)
 
 ### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.

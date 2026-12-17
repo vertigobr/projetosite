@@ -22,13 +22,13 @@ Docker and MuleSoft together?
 
 It looks like something good is coming!
 
-Recently the [Docker](/en/docker/) announced a partnership with [MuleSoft](/en/mulesoft/) which promises to enhance the digital transformation process for its clients.
+Recently the [Docker](/en/tag/docker/) announced a partnership with [MuleSoft](/en/tag/mulesoft/) which promises to enhance the digital transformation process for its clients.
 
 A convergence of forces between SaaS, IoT, Cloud, and Mobile has brought unprecedented demands for companies to accelerate their innovation and meet constantly changing needs.
 
 *It's not the big fish that eats the small fish. It's the fast fish that eats the slow fish.*
 
-Several solutions have already been made available for this problem of acceleration – from harder work to outsourcing and... [**DevOps**](/en/What-is-DevOps/)However, none of these solutions truly offered the necessary levels of acceleration. And the reason is clear: there is too much friction hindering the possibilities.
+Several solutions have already been made available for this problem of acceleration – from harder work to outsourcing and... [**DevOps**](/en/o-que-e-devops/)However, none of these solutions truly offered the necessary levels of acceleration. And the reason is clear: there is too much friction hindering the possibilities.
 
 **Docker** e **MuleSoft** They eliminate friction in the innovation process, from conception to implementation.
 
@@ -50,7 +50,7 @@ Docker and MuleSoft together accelerate the modernization of legacy systems and 
 
 Next, you can instantly extend your business logic and data to new applications by leveraging MuleSoft's API Gateway and Anypoint Platform.
 
-[API Gateway or API Manager? Find out who's who.](/en/API-gateway-or-API-management/)
+[API Gateway or API Manager? Find out who's who.](/en/api-gateway-ou-api-management/)
 
 2) Accelerate the time to launch of new applications, improving developer productivity and collaboration, and enabling greater reuse of application services.
 
@@ -67,7 +67,7 @@ This allows the **Anypoint Platform** Provide an additional layer of security, o
 
 With this partnership, Docker and MuleSoft promise a complete solution, tools, methodology, and know-how to execute a multifaceted approach to promote profound transformation in your business.
 
-A [Vertigo](/en/) is the only official partner of [Docker](/en/docker/) in Latin America and the company with the most successful Mulesoft platform implementation cases in Brazil.
+A [Vertigo](/en/) is the only official partner of [Docker](/en/tag/docker/) in Latin America and the company with the most successful Mulesoft platform implementation cases in Brazil.
 
 We at the Vertigo blog will continue to follow the news about this partnership and share it with you.
 

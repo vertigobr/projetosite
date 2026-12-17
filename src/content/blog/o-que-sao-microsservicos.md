@@ -78,7 +78,7 @@ Os microsserviços, que se baseiam nos princípios da SOA, são agora uma realid
 
 **Containers**
 
-Os containers de software criaram um quadro padronizado para todos os serviços, abstraindo o código principal do sistema operacional do hardware subjacente. A padronização oferecida pelos containers elimina o que antes era um doloroso processo de integração em um mundo de infraestrutura heterogênea. Graças a fornecedores como o [Docker](/docker), os containers revolucionaram a forma como os desenvolvedores criam e implantam aplicações.
+Os containers de software criaram um quadro padronizado para todos os serviços, abstraindo o código principal do sistema operacional do hardware subjacente. A padronização oferecida pelos containers elimina o que antes era um doloroso processo de integração em um mundo de infraestrutura heterogênea. Graças a fornecedores como o [Docker](/tag/docker/), os containers revolucionaram a forma como os desenvolvedores criam e implantam aplicações.
 
 **APIs**
 
@@ -118,7 +118,7 @@ Os produtos desenvolvidos com uma arquitetura de microsserviços também precisa
 
 **O API-led connectivity** não só cria o componente de integração (crucial para o funcionamento adequado da sua pilha de tecnologia) como permite que desenvolvedores dentro e fora da equipe central de TI criem soluções de maneira gerenciável, reutilizável e governada, eliminando a preocupação com muitas aplicações que a empresa não pode controlar.
 
-A abordagem da plataforma da [MuleSoft](/mulesoft) fornece um modelo operacional exclusivo para permitir que a área de negócios e a TI criem, inovem e forneçam novas soluções sempre que necessário em toda a organização, mantendo a visibilidade e a governança que são fundamentais.
+A abordagem da plataforma da [MuleSoft](/tag/mulesoft/) fornece um modelo operacional exclusivo para permitir que a área de negócios e a TI criem, inovem e forneçam novas soluções sempre que necessário em toda a organização, mantendo a visibilidade e a governança que são fundamentais.
 
 ## Como começar a implantar uma Arquitetura de Microsserviços?
 

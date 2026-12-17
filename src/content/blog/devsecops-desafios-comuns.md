@@ -68,7 +68,7 @@ A segurança é um elemento fundamental para qualquer empresa que deseja desenvo
 
 A Vertigo é uma empresa especializada na implantação da cultura DevSecOps, contando com os melhores profissionais do mercado. Com um portfólio de serviços focado na segurança desde a etapa inicial, a Vertigo é a escolha ideal para empresas que buscam soluções de segurança integradas e contínuas.
 
-Uma das soluções oferecidas pela Vertigo é o Vault, da [Hashicorp,](/parcerias/hashicorp/) que possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais.
+Uma das soluções oferecidas pela Vertigo é o Vault, da [Hashicorp,](/parceiros/) que possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais.
 
 Investir em segurança interna contínua e integrada é fundamental para garantir ciclos de desenvolvimento e entrega curtos e frequentes, resultando em melhores resultados.
 

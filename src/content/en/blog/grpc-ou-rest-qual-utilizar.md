@@ -28,13 +28,13 @@ Good reading!
 
 ### Microservices-based applications
 
-[Microservices-](/en/What-are-microservices/) based applications can overcome the major limitations found in traditional monolithic applications.
+[Microservices-](/en/o-que-sao-microsservicos/) based applications can overcome the major limitations found in traditional monolithic applications.
 
 A monolithic application contains the programming of all its services and features in a single, indivisible codebase that manages them all. However, as developers add new services and features to the existing structure, it becomes more difficult to modify, update, and resize that application. In this case, a small change in one area can negatively affect other areas, requiring the entire system to be restarted from scratch.
 
 With microservices-based application architecture, this doesn't happen. It allows you to break down a monolith and run each component as a standalone application.
 
-In turn, these individual microservices use [APIs](/en/What-is-API-Understand-it-in-a-simple-way./) to interact and connect with each other. Together, all these microservices form the larger architecture of the application, resulting in more efficient, resilient, scalable, and flexible systems.
+In turn, these individual microservices use [APIs](/en/o-que-e-api-entenda-de-uma-maneira-simples/) to interact and connect with each other. Together, all these microservices form the larger architecture of the application, resulting in more efficient, resilient, scalable, and flexible systems.
 
 As mentioned above, the most widely used architectural style for APIs is the REST API. However, gRPC APIs also exist, and the big question is when to use one or the other.
 
@@ -129,10 +129,10 @@ Furthermore, the idea that you need to choose one approach and have only one API
 
 Therefore, understanding the differences between REST and gRPC can be incredibly useful when planning a new API and can help when working on features for existing APIs. After all, knowing how your clients will behave and what to expect from your APIs is fundamental in deciding which architecture to use.
 
-Did you enjoy our content? Want to learn more about systems integration and API management and how it can all help your business? [Talk to one of our experts](/en/us/) ! We'd be happy to assist you.
+Did you enjoy our content? Want to learn more about systems integration and API management and how it can all help your business? [Talk to one of our experts](/en/sobre/) ! We'd be happy to assist you.
 
 #### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 #### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

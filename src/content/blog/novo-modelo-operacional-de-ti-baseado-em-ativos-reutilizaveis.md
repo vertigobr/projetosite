@@ -123,7 +123,7 @@ Isso salvaria a equipe da MuleSoft e qualquer outra equipe que tivesse acesso a 
 No próximo artigo, falaremos sobre a **mudança de abordagem na integração de sistemas de negócios**. Explicando o que é preciso para que este processo aconteça rapidamente, diminuindo o risco do efeito para as operações comerciais já em andamento.
 
 A MuleSoft é a escolha das empresas mais inovadoras do mundo. Pois, com as integrações feitas pelo Anypoint Platform da MuleSoft, as empresas conseguem otimizar suas demandas e aumentar sua produtividade e escalabilidade. 
-A expertise da Vertigo na plataforma [MuleSoft](/mulesoft/) nos tornou a empresa com mais cases de sucesso da implementação da ferramenta no Brasil  
+A expertise da Vertigo na plataforma [MuleSoft](/tag/mulesoft/) nos tornou a empresa com mais cases de sucesso da implementação da ferramenta no Brasil  
 
 Inscreva-se em nosso blog para continuar acompanhando nossos conteúdos e saber mais sobre os benefícios da MuleSoft.
 **Preenchendo o formulário abaixo**, você tem a oportunidade de conversar com um de nossos gabaritados especialistas e ainda solicitar uma demonstração ao vivo da ferramenta.

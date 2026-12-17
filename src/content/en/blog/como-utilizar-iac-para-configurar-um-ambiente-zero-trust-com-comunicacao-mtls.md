@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Implementing a [Zero Trust environment](/en/zero-trust-security-in-a-devsecops-strategy/) can be the differentiating factor when we analyze a world in which the survival and competitiveness of a business depends on connection and integration with customers and all types of digital services; information security has become a critical aspect.
+Implementing a [Zero Trust environment](/en/seguranca-zero-trust-em-uma-estrategia-devsecops/) can be the differentiating factor when we analyze a world in which the survival and competitiveness of a business depends on connection and integration with customers and all types of digital services; information security has become a critical aspect.
 
 Protecting your company's data has become a vital necessity to ensure its continued presence and success in the market. The security and integrity of your company's data go beyond external threats and the leakage of confidential information.
 

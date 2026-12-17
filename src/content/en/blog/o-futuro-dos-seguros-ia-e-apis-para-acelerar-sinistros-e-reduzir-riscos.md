@@ -73,7 +73,7 @@ The result is a faster, more transparent claims cycle with a lower error rate.
 
 ### **AI in fraud prevention**
 
-[**Fraud is one of the main causes of losses**](/en/Risks-and-complexity-in-the-financial-and-insurance-sector/) for insurance companies worldwide.
+**Fraud is one of the main causes of losses** for insurance companies worldwide.
 
 AI models identify anomalous patterns, such as multiple similar incidents in a short period, or inconsistencies in reports and locations.
 

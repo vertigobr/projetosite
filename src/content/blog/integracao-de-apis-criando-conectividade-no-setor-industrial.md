@@ -67,7 +67,7 @@ Desta forma, é possível também gerar relatórios de cada execução para sere
 
 ## Integração de APIs para Indústria 4.0, fale com a Vertigo Tecnologia
 
-A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parcerias/kong/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
+A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parceiros/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
 
 O setor da indústria é um dos mais receptivos à novas tecnologias, com isso a integração de APIs é um caminho cada vez mais procurado por grandes corporações que buscam otimizar seus processos e entregar melhores resultados.
 

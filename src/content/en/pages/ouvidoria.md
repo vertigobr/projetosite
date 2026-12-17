@@ -28,7 +28,7 @@ Customer service inquiries can be made via email [**at ouvidoria@vertigo.com.br*
 
 ### Important
 
-The Customer Service Channel should not be used for technical support requests. For complaints, please use the appropriate page [**by clicking here**](/en/whistleblower-channel/).
+The Customer Service Channel should not be used for technical support requests. For complaints, please use the appropriate page **by clicking here**.
 
 Vertigo's Ombudsman's Office exists to guarantee transparency, respect, and continuous improvement in our processes and relationships.
 

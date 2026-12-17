@@ -34,7 +34,7 @@ Good reading!
 
 **Read more**
 
-- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./)
+- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/)
 
 ## Are you going to build a chatbot? Define your strategy.
 
@@ -44,7 +44,7 @@ Regardless of the industry your company operates in, it is committed to solving 
 
 What path is taken to deliver the solution to your customers? Are there any bottlenecks? Is it possible to optimize the processes?
 
-For example, if your company is in the [insurance business](/en/Digital-transformation-in-the-insurance-sector-and-the-use-of-chatbots./) and wants to automate customer service for answering questions, sending quotes, and collecting information to generate a policy, your chatbot will need to be fed with each business variable through a list of functionalities.
+For example, if your company is in the [insurance business](/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/) and wants to automate customer service for answering questions, sending quotes, and collecting information to generate a policy, your chatbot will need to be fed with each business variable through a list of functionalities.
 
 The strategy adopted must be advantageous for both sides, both for the company implementing the solution, which will gain efficiency, and for the customers, who will benefit from better service.
 
@@ -99,9 +99,9 @@ Gradually, you will be able to understand if your customer base has grown, if en
 
 Integrations with chatbots offer numerous possibilities for various segments, always focusing on optimizing the company's relationship with its customers. It is perfectly possible to create personalized digital journeys for users, reducing waiting time for responses or simplifying the path through the sales funnel.
 
-Vertigo [Tecnologia is now a Take Blip Partner](/en/Vertigo%27s-new-partnership-is-now-Take-Blip-Partner./) , expanding its range of solutions and qualifying as an implementer of chatbot services.
+Vertigo [Tecnologia is now a Take Blip Partner](/en/nova-parceria-vertigo-agora-e-take-blip-partner/) , expanding its range of solutions and qualifying as an implementer of chatbot services.
 
-With over 20 years in the market, our team of specialists has experience in promoting Digital Transformation in large companies in the [public](/en/digital-transformation-in-the-public-sector/) and private sectors.
+With over 20 years in the market, our team of specialists has experience in promoting Digital Transformation in large companies in the [public](/en/transformacao-digital-no-setor-publico/) and private sectors.
 
 Looking to implement bot integrations in your company and improve service quality? Contact our team of experts.
 
@@ -109,4 +109,4 @@ We are prepared to answer all your questions through personalized and efficient 
 
 **Read also**
 
-- [Digital Transformation in the Hygiene and Beauty Sector: Opportunities for Success](/en/Digital-transformation-in-the-hygiene-and-beauty-sector%3A-opportunities-for-success./)
+- [Digital Transformation in the Hygiene and Beauty Sector: Opportunities for Success](/en/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/)

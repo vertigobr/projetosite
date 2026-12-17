@@ -20,7 +20,7 @@ seo:
 
 Managing resources is an important step in ensuring applications function properly.
 
-When we define CPU and memory limits within an application that uses [Kubernetes](/en/Veecode-platform/) clusters , we achieve operational gains, greater stability, and reduced costs.
+When we define CPU and memory limits within an application that uses [Kubernetes](/en/veecode-platform/) clusters , we achieve operational gains, greater stability, and reduced costs.
 
 See below for the importance of intelligent resource management and the benefits of configuring the HPA with CPU and memory limits.
 
@@ -138,7 +138,7 @@ We recommend that you apply these principles and techniques to your Kubernetes d
 
 ## Do you want to use Kubernetes in your company?
 
-Vertigo, a strategic partner to [major companies](/en/partnerships/) for over two decades, understands the importance of observability in the process of building projects in successful business models. A container orchestration solution like [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) can offer numerous advantages to your company.
+Vertigo, a strategic partner to [major companies](/en/parceiros/) for over two decades, understands the importance of observability in the process of building projects in successful business models. A container orchestration solution like [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) can offer numerous advantages to your company.
 
 By using Kubernetes, it's possible to automate the deployment, scaling, and management of containerized applications, ensuring your applications are always available and performing at a high level. By leveraging Kubernetes solutions offered by partners like Docker and Weaveworks, Vertigo can help your company achieve a successful digital transformation.
 

@@ -58,19 +58,19 @@ A ferramenta **Docker Compose**, por exemplo, executa múltiplos contêineres de
 
 ### **Redução do uso de recursos**
 
-O uso de [Docker](/docker/) simplifica o uso de infraestrutura sob demanda. Ou seja, não apenas o provisionamento de servidores é trivial, como também qualquer provedor de nuvem pública também será capaz de rodar as aplicações.
+O uso de [Docker](/tag/docker/) simplifica o uso de infraestrutura sob demanda. Ou seja, não apenas o provisionamento de servidores é trivial, como também qualquer provedor de nuvem pública também será capaz de rodar as aplicações.
 
 O baixo custo do isolamento de uma aplicação em contêiner garante a otimização do uso de recursos de hardware disponíveis. Diferente de VMs que demandam muito mais recursos para operar (por conta dos seus sistemas operacionais), com o Docker utiliza-se apenas o necessário para a aplicação. Isso vale tanto para *bare metal*, quanto para nuvem.
 
 ### **Escalabilidade**
 
-Sistemas em nuvem são uma mão na roda para empresas e usuários comuns, barateando provisionamento e gestão. No caso das companhias, elas conseguem potencializar a escalabilidade dos seus sistemas, contando com a elasticidade disponível. Sites de e-commerce podem utilizar Docker para potencializar e controlar seus sistemas. Com os orquestradores – [Kubernetes](/docker-kubernetes-mesos/) ou Swarm Mode, por exemplo – é possível criar sistemas que atenderiam, de forma rápida e eficiente, demandas extras por um determinado serviço.
+Sistemas em nuvem são uma mão na roda para empresas e usuários comuns, barateando provisionamento e gestão. No caso das companhias, elas conseguem potencializar a escalabilidade dos seus sistemas, contando com a elasticidade disponível. Sites de e-commerce podem utilizar Docker para potencializar e controlar seus sistemas. Com os orquestradores – [Kubernetes](/docker-kubernetes-mesos-orquestracao-de-containers/) ou Swarm Mode, por exemplo – é possível criar sistemas que atenderiam, de forma rápida e eficiente, demandas extras por um determinado serviço.
 
 ## **Que tal experimentar um pouco Docker?**
 
 Como dissemos no início do nosso conteúdo, Docker é uma plataforma open source. Isso significa que ela é aberta para a comunidade, sem custos. A própria empresa disponibiliza tutoriais e ambientes gratuitos de contêineres no site [**Play with Docker**](https://labs.play-with-docker.com/).
 
-Nós da Vertigo Tecnologia também queremos contribuir com seu aprendizado. Sabemos que Java é uma das linguagens de programação mais utilizadas no mundo. Recentemente, o Pacote de Desenvolvimento teve alguns upgrades, que facilitam sua integração com [Docker](/docker/).
+Nós da Vertigo Tecnologia também queremos contribuir com seu aprendizado. Sabemos que Java é uma das linguagens de programação mais utilizadas no mundo. Recentemente, o Pacote de Desenvolvimento teve alguns upgrades, que facilitam sua integração com [Docker](/tag/docker/).
 
 Elaboramos um material detalhados explicando as melhorias a fundo. Você, com toda certeza, vai aumentar ainda mais sua curiosidade sobre a tecnologia. Para baixar basta clicar na imagem.
 

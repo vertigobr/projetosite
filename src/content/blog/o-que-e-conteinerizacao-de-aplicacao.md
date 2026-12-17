@@ -68,7 +68,7 @@ Um de seus maiores trunfos é a capacidade de trabalhar em quaisquer plataformas
 
 Essa tecnologia, empregada aos métodos de DevOps, funciona muito bem para quem necessita de segurança e conta com a necessidade de aplicar ferramentas tecnológicas numa empresa acostumada com antigos métodos. De fato, a adoção de contêineres é um excelente atalho para quem estiver adotando DevOps tardiamente.
 
-**Veja nossa página sobre [Docker](/parcerias/mirantis/) e [DevOps](/solucoes/). Aqui você encontra a expertise que precisa!**
+**Veja nossa página sobre [Docker](/parceiros/) e [DevOps](/solucoes/). Aqui você encontra a expertise que precisa!**
 
 ## **Conclusão**
 

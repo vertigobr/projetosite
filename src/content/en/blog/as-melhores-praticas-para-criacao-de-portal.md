@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-If you're already convinced that you'll adopt a **Portal** **Platform** to create or improve your customer's **Digital Experience , now is the time to learn about the most important points in your planning so you can execute the project in the best possible way. Here at** [Vertigo](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we heavily use [Liferay](https://blog.vertigo.com.br/liferay-como-ferramenta-de-portal/) as our **Digital Platform.**
+If you're already convinced that you'll adopt a **Portal** **Platform** to create or improve your customer's **Digital Experience , now is the time to learn about the most important points in your planning so you can execute the project in the best possible way. Here at** [Vertigo](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we heavily use [Liferay](https://blog.vertigo.com.br/liferay-como-ferramenta-de-portal/) as our **Digital Platform.**
 
 Next, we will indicate some points that should be carefully observed so that you can successfully build your digital platform:
 
@@ -74,6 +74,6 @@ E-commerce sites, for example, typically display products relevant to or related
 
 Integrating web initiatives with the company-wide portal strategy can yield benefits in maintenance, reduced infrastructure costs, ease of development, and a unified digital experience for all audiences interacting with your business.
 
-Are you looking to build a portal but want expert help to assess the best tool for you, what requirements you have, and what's a priority for your business? [Talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we can help you with this task. If you want, we can send you a document so you can mark how important each item is for building your portal!
+Are you looking to build a portal but want expert help to assess the best tool for you, what requirements you have, and what's a priority for your business? [Talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we can help you with this task. If you want, we can send you a document so you can mark how important each item is for building your portal!
 
 **Did you like these tips? Receive our articles in your email; subscribe to the newsletter!**

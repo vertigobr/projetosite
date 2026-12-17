@@ -30,7 +30,7 @@ You've probably heard a lot about Kubernetes on tech websites and forums, but wh
 
 In 2014, Google standardized its method of managing containers within its internal projects. It's no surprise that the giant search company has become a benchmark in the development of popular APIs and one of the most powerful brands in the world. Not bad, right? An orchestration system conceived by a leader in solid IT projects.
 
-Isolating code in containers is a necessary practice for optimized application development. [Containers](/en/Containers-vs.-Virtual-Machines/) isolate your code in a modular and consistent way throughout its deployment across development, testing, and production environments.
+Isolating code in containers is a necessary practice for optimized application development. [Containers](/en/containers-vs-maquinas-virtuais/) isolate your code in a modular and consistent way throughout its deployment across development, testing, and production environments.
 
 In 2015, the system was handed over to the Cloud Native Computing Foundation (CNCF) and is still maintained by the Kubernetes community. Being open-source software, it receives many contributions from the community and also from major players such as: Amazon, Linux Foundation, Microsoft (today the creator of Kubernetes works at MS Azure), Google, Red Hat (which IBM acquired in 2018), and IBM itself.
 
@@ -76,9 +76,9 @@ The Cloud Native Foundation has a Technical Oversight Committee that, along with
 
 ## Vertigo offers solutions in Kubernetes and other orchestrators.
 
-Using container orchestration is part of the [DevOps culture](/en/Benefits-of-adopting-a-DevOps-culture-in-times-of-crisis./) , and we know there are choices to be made before putting the concepts discussed in this article into practice.
+Using container orchestration is part of the [DevOps culture](/en/beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise/) , and we know there are choices to be made before putting the concepts discussed in this article into practice.
 
-Vertigo has experience not only in Kubernetes but also in [Docker](/en/Digital-Ocean-Part-1/) orchestration , and you can find a discussion about the role of each tool and which is the best one [in this article](/en/Docker--Kubernetes--Mesos--container-orchestration./).
+Vertigo has experience not only in Kubernetes but also in Docker orchestration , and you can find a discussion about the role of each tool and which is the best one [in this article](/en/docker-kubernetes-mesos-orquestracao-de-containers/).
 
 The journey to Digital Transformation has already begun, and your company will need to adapt to this new reality if it wants to maintain good results and stand out from the competition. 
 

@@ -20,7 +20,7 @@ seo:
 
 Investir em segurança digital tornou-se uma grande prioridade para o setor financeiro por tratar-se de um dos alvos preferidos de hackers e golpistas, em busca de brechas dentro das suas aplicações.
 
-É quase impossível pensarmos em grandes bancos e instituições financeiras sem que elas utilizem [soluções Cloud Native](/solucoes/cloud_native/) de alguma maneira, contudo isso não significa que todas as funcionalidades dessa poderosa tecnologia estejam sendo utilizadas da melhor maneira.
+É quase impossível pensarmos em grandes bancos e instituições financeiras sem que elas utilizem [soluções Cloud Native](/solucoes/) de alguma maneira, contudo isso não significa que todas as funcionalidades dessa poderosa tecnologia estejam sendo utilizadas da melhor maneira.
 
 Não somente ataques hackers são o problema para os bancos, é necessário ter uma estrutura em rede que suporte acessos simultâneos e horários de pico para que as transações sejam feitas de forma rápida e segura.
 
@@ -75,7 +75,7 @@ Sendo assim, as equipes [DevSecOps](/devsecops-5-passos-para-implementar/) preci
 
 Como boas práticas, aplicações devem ter seus dados criptografados. No entanto, realizar essa implantação de criptografia e infraestrutura de gerenciamento de chaves não é simples de ser feita manualmente. Esse processo é suscetível a erros e nem sempre tem compatibilidade com plataformas em nuvem, sendo necessária uma ferramenta para otimizar o mesmo.
 
-Através do [Hashicorp Vault](/parcerias/hashicorp/), ferramenta utilizada em projetos pela Vertigo, você pode realizar proteção avançada e criptografia de dados, além de gestão completa de segredos para a sua empresa. Assim, sua empresa automatiza processos e diminui a cadência de falhas.
+Através do [Hashicorp Vault](/parceiros/), ferramenta utilizada em projetos pela Vertigo, você pode realizar proteção avançada e criptografia de dados, além de gestão completa de segredos para a sua empresa. Assim, sua empresa automatiza processos e diminui a cadência de falhas.
 
 ## Implemente soluções de segurança digital em nuvem com a Vertigo Tecnologia
 

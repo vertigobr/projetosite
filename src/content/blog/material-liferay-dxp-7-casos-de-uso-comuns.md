@@ -145,7 +145,7 @@ As empresas precisam ser capazes de criar rapidamente as experiências personali
 
 A AGIA acredita que o seguro e os benefícios que oferecem a cada um de seus 30 milhões de clientes precisam ser personalizados para suas necessidades individuais. No entanto, essa filosofia não se estendeu às experiências digitais que a empresa proporcionava. Seus sistemas existentes eram incapazes de fornecer o mesmo nível de flexibilidade e personalização para as experiências digitais da empresa.
 
-Para superar esse desafio, a AGIA usou o [Liferay](/liferay-dxp-para-seguradoras/) para:
+Para superar esse desafio, a AGIA usou o Liferay para:
 
 - Reduzir os custos de manutenção e suporte com sites facilmente personalizáveis, mesmo para usuários corporativos.
 - Melhorar a usabilidade do site, tornando a experiência simples e otimizada.

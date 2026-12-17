@@ -37,7 +37,7 @@ When combined with artificial intelligence, DevOps expands its ability to elimin
 
 ## Why is DevSecOps important for the public sector?
 
-The adoption of DevOps in the public sector is essential to transform bureaucratic processes and legacy systems into more agile, efficient, and resilient workflows. In a sector where delays can compromise critical services, DevOps introduces practices such as [**Continuous Integration (CI), Continuous Delivery (CD)**](/en/What-is-a-CD-ROM-pipeline-Understand-it./) , and Infrastructure as Code (IaC), which allow governments to develop, test, and implement solutions more quickly and reliably.
+The adoption of DevOps in the public sector is essential to transform bureaucratic processes and legacy systems into more agile, efficient, and resilient workflows. In a sector where delays can compromise critical services, DevOps introduces practices such as [**Continuous Integration (CI), Continuous Delivery (CD)**](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) , and Infrastructure as Code (IaC), which allow governments to develop, test, and implement solutions more quickly and reliably.
 
 Automated monitoring and pipeline automation also help reduce manual errors, increase the reliability of deployments, and ensure operational continuity.
 
@@ -73,7 +73,7 @@ Furthermore, systems integration allows for more transparent and personalized [*
 
 ## AI with DevSecOps: How can artificial intelligence help public institutions?
 
-The integration of [**artificial intelligence**](/en/How-can-AI-optimize-DevOps/) (AI) with DevOps in the public sector is revolutionizing how governments operate and deliver services to the population. AI, combined with DevOps practices, enables smarter automation, optimizing processes that previously required significant human effort. For example, AI algorithms can perform predictive analytics to forecast system failures, identify process bottlenecks, and suggest improvements in real time, reducing costs and increasing operational efficiency.
+The integration of [**artificial intelligence**](/en/como-a-ia-pode-otimizar-o-devops/) (AI) with DevOps in the public sector is revolutionizing how governments operate and deliver services to the population. AI, combined with DevOps practices, enables smarter automation, optimizing processes that previously required significant human effort. For example, AI algorithms can perform predictive analytics to forecast system failures, identify process bottlenecks, and suggest improvements in real time, reducing costs and increasing operational efficiency.
 
 Another area where AI with DevSecOps makes a difference is in managing large volumes of data (big data). Public institutions deal with sensitive and complex information daily. AI can be used to analyze this data more quickly and accurately, helping in making informed decisions and formulating more effective public policies. When combined with DevOps pipelines, data analysis can be automated and integrated directly into workflows, allowing for faster responses to societal demands.
 
@@ -83,7 +83,7 @@ Finally, the combination of DevSecOps with artificial intelligence in government
 
 ## DevSecOps in the Public Sector: Which areas can benefit?
 
-DevOps in the [**public sector**](/en/4-steps-to-modernize-public-sector-portals-with-Liferay-DXP/) has emerged as a strategic tool for modernizing processes and improving efficiency across various government areas. By combining automation, agile practices, and continuous integration, it addresses the specific needs of public institutions, which frequently face challenges such as legacy systems, bureaucracy, and high demand for critical services.
+DevOps in the [**public sector**](/en/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/) has emerged as a strategic tool for modernizing processes and improving efficiency across various government areas. By combining automation, agile practices, and continuous integration, it addresses the specific needs of public institutions, which frequently face challenges such as legacy systems, bureaucracy, and high demand for critical services.
 
 Below, we highlight some of the key areas that can benefit from this innovative approach.
 
@@ -97,7 +97,7 @@ With DevOps-based processes in the public sector, tax services become more acces
 
 **Public Safety:** The adoption of DevOps in the public sector, particularly in public safety, strengthens monitoring systems, databases, and crisis management platforms. Through automated updates and continuous monitoring, law enforcement can act more proactively, responding quickly to incidents and emergencies.
 
-Furthermore, the application of DevOps in the [**public sector**](/en/Digital-transformation-in-the-public-sector%3A-digital-processes-will-be-mandatory./) improves integration between different agencies, promoting more coordinated and effective action.
+Furthermore, the application of DevOps in the [**public sector**](/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/) improves integration between different agencies, promoting more coordinated and effective action.
 
 **Public Education:** In education, DevOps in the public sector facilitates the creation and maintenance of digital platforms that serve millions of students and teachers. Modern and scalable systems allow enrollments, assessments, and digital content to be made available quickly and reliably.
 
@@ -111,7 +111,7 @@ With its ability to promote efficiency, agility, and innovation, DevOps in the p
 
 ## The Integration Between DevSecOps and Platform Engineering in the Public Sector
 
-A key aspect that enhances the success of DevSecOps in the public sector is its integration with [**Platform Engineering**](/en/Why-use-platform-engineering/) . While DevOps establishes practices to accelerate and optimize the development and operations cycle, Platform Engineering creates the technological foundations that enable this transformation.
+A key aspect that enhances the success of DevSecOps in the public sector is its integration with [**Platform Engineering**](/en/porque-utilizar-uma-platform-engineering/) . While DevOps establishes practices to accelerate and optimize the development and operations cycle, Platform Engineering creates the technological foundations that enable this transformation.
 
 By providing self-sufficient and standardized platforms for development teams, Platform Engineering enables the automation, scalability, and continuous integration needed to modernize processes in the public sector.
 
@@ -121,7 +121,7 @@ This integrated approach not only facilitates technological modernization but al
 
 ### VeeCode Platform: The Foundation for the Adoption of DevSecOps in the Public Sector
 
-VeeCode [**Platform**](/en/Veecode-platform/) is an innovative solution that presents itself as the ideal foundation for driving digital transformation in the public sector, enabling DevOps practices in a simplified and efficient way.
+VeeCode [**Platform**](/en/veecode-platform/) is an innovative solution that presents itself as the ideal foundation for driving digital transformation in the public sector, enabling DevOps practices in a simplified and efficient way.
 
 Just as Platform Engineering has been crucial for modern organizations, the VeeCode Platform stands out by providing tools that reduce technical barriers and empower IT teams with ready-to-use resources adaptable to the specific needs of the public sector.
 
@@ -137,4 +137,4 @@ Implementing DevSecOps in the public sector requires team integration, automatio
 
 Furthermore, technologies such as Neo4j's graph databases are revolutionizing data governance, promoting transparency and smarter decision-making. Innovative solutions, combined with expert expertise, help public institutions overcome historical challenges and modernize their infrastructure.
 
-Speak with [**our team**](/en/us/) and discover how we can support your institution in digital transformation and DevOps implementation, increasing efficiency and transparency in the public sector. We are ready to assist you!
+Speak with [**our team**](/en/sobre/) and discover how we can support your institution in digital transformation and DevOps implementation, increasing efficiency and transparency in the public sector. We are ready to assist you!

@@ -24,7 +24,7 @@ Therefore, graph databases are highly scalable and can handle large amounts of d
 
 However, graph databases can be more complex to manage than traditional relational databases. They require a deeper understanding of graph theory and may demand more hardware resources to execute complex queries. Furthermore, selecting a suitable graph database can be challenging, as there are several options available on the market.
 
-Vertigo Tecnologia is now [a partner of Neo4j](/en/Vertigo-Tecnologia-and-Neo4J-announce-strategic-partnership-in-data-analytics./) , a specialist in graph database solutions, providing a highly efficient structure for storing and analyzing valuable information for your company.
+Vertigo Tecnologia is now [a partner of Neo4j](/en/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/) , a specialist in graph database solutions, providing a highly efficient structure for storing and analyzing valuable information for your company.
 
 Learn more about the advantages of a graph-based database system over a relational database. Happy reading!
 
@@ -74,4 +74,4 @@ Vertigo Tecnologia has been operating in the technology market for over two deca
 
 Among our major partners is [Neo4j](https://neo4j.com/) , a renowned company known worldwide for its graph database solutions, generating significant analytical capabilities and improved management of stored data.
 
-Integrate your database securely and efficiently. Talk to our [sales team](/en/us/) ; we're ready to answer your questions.
+Integrate your database securely and efficiently. Talk to our [sales team](/en/sobre/) ; we're ready to answer your questions.

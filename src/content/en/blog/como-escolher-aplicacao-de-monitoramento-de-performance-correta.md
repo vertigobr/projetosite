@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Stable systems mean secure and promising businesses. [Monitoring the health of your systems is fundamental](/en/6-reasons-to-start-monitoring-your-application-performance/) to the success of your digital journey. **Application Performance Monitoring (APM)** tools are responsible for anticipating scenarios and proposing optimization opportunities. Therefore, finding the right APM software is a difficult task.
+Stable systems mean secure and promising businesses. [Monitoring the health of your systems is fundamental](/en/6-motivos-para-comecar-a-monitorar-a-performance-de-suas-aplicacoes/) to the success of your digital journey. **Application Performance Monitoring (APM)** tools are responsible for anticipating scenarios and proposing optimization opportunities. Therefore, finding the right APM software is a difficult task.
 
 Several points need to be considered to make the right choice. You can compare APM software by examining three main features: Monitoring, Reporting, and Analysis. Let's look at each of these points in detail below. 
 
@@ -40,7 +40,7 @@ Real User Monitoring (RUM) is a way to passively track and analyze all of a user
 
 RUM can check everything from network *request* speed to database query efficiency, depending on the capabilities of the APM software.
 
-As a general rule, APM vendors that offer web-based RUMs also tend to offer web-based performance monitoring. [**Dynatrace 's tool, for example, uses**](/en/dynatrace/) *browser-based* monitoring to identify JavaScript error messages and track browser latency for each request.
+As a general rule, APM vendors that offer web-based RUMs also tend to offer web-based performance monitoring. [**Dynatrace 's tool, for example, uses**](/en/tag/dynatrace/) *browser-based* monitoring to identify JavaScript error messages and track browser latency for each request.
 
 In this case, attention needs to be focused on high-traffic applications, which generate a significant amount of information and, due to the variability of browser versions, can overgeneralize web application performance metrics.
 
@@ -101,7 +101,7 @@ We sincerely hope you found this content helpful! If you'd like to learn more ab
 
 **Read more**
 
-- [Evolution of Digital Experience Management](/en/monitoring-the-digital-experience/)
-- [Why should I monitor my business's online performance?](/en/Why-should-I-monitor-my-business%27s-online-performance/)
+- Evolution of Digital Experience Management
+- [Why should I monitor my business's online performance?](/en/por-que-devo-monitorar-performance-online-do-meu-negocio/)
 
 Feel free to comment on our content. Don't miss our news and subscribe to our newsletter ! See you later!

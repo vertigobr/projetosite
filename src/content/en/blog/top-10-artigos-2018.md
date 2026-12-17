@@ -26,7 +26,7 @@ Therefore, we've compiled a TOP 10 list of the most visited articles on the Vert
 
 Do you know which Digital Platform business solutions can meet your company's needs? Through 10 examples of Digital Platform usage, you can clarify your doubts and choose the portal solution that best suits your business needs.
 
-[https://vertigo.com.br/10-exemplos-de-uso-da-plataforma-de-portal/](/en/10-examples-of-how-to-use-the-portal-platform./)
+[https://vertigo.com.br/10-exemplos-de-uso-da-plataforma-de-portal/](/en/10-exemplos-de-uso-da-plataforma-de-portal/)
 
 ## #09 Learn the 5 advantages of using Open Source software
 
@@ -34,25 +34,25 @@ Do you know the advantages of using open source software? As the business world 
 
 Open source is an alternative business philosophy, not just the provision of free software. It's important to note that while the program's code may be free, it's not necessarily free of charge. This type of application can be modified and distributed freely to any user. Let's better understand the advantages of using open source software.
 
-[https://vertigo.com.br/5-vantagens-de-usar-software-open-source/](/en/5-advantages-of-using-open-source-software/)
+[https://vertigo.com.br/5-vantagens-de-usar-software-open-source/](/en/5-vantagens-de-usar-software-open-source/)
 
 ## #08 Docker, Kubernetes, and Mesos – Find out who's who?
 
 We encounter many questions when the topic is DevOps, right? When it comes to putting the concepts into practice, the role of each tool and which one is the best comes into discussion. The truth is that there are many tools on the market, and a new release is launched all the time. Large companies invest in a particular technology, while others create their own tool combination. The good news is that there is no single best tool. It's important to understand the main aspects and the differences between Docker, Kubernetes, and Apache Mesos.
 
-[https://vertigo.com.br/docker-kubernetes-mesos/](/en/docker-kubernetes-mesos/)
+[https://vertigo.com.br/docker-kubernetes-mesos/](/en/docker-kubernetes-mesos-orquestracao-de-containers/)
 
 ##  #07 8 websites to find the ideal API for you
 
-Check out these 8 websites that can help you find an **API** suitable for a wide variety of functions. In addition to listing the pages, we'll also review each site. For those who already know [what an API is](/en/What-is-API-Understand-it-in-a-simple-way./) and its potential uses, such as [API Gateway and API Manager](/en/API-gateway-or-API-management/) , this content is a real treat.
+Check out these 8 websites that can help you find an **API** suitable for a wide variety of functions. In addition to listing the pages, we'll also review each site. For those who already know [what an API is](/en/o-que-e-api-entenda-de-uma-maneira-simples/) and its potential uses, such as [API Gateway and API Manager](/en/api-gateway-ou-api-management/) , this content is a real treat.
 
-[https://vertigo.com.br/8-sites-para-encontrar-apis-ideal-para-voce/](/en/8-websites-to-find-the-ideal-API-for-you/)
+[https://vertigo.com.br/8-sites-para-encontrar-apis-ideal-para-voce/](/en/8-sites-para-encontrar-apis-ideal-para-voce/)
 
 ## #06 The Government and its APIs
 
 Connectivity is truly impressive and is becoming increasingly widespread throughout the world. Through it, we can buy, publish, comment, and perform so many other functions that facilitate our personal and professional routines, virtually. We do this from anywhere, whether from our computer or mobile devices. Government APIs give us access to some interesting data, as we will see examples throughout this content.
 
-[https://vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/](/en/How-APIs-can-be-useful-to-the-government./)
+https://vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/
 
 ## #05 What is a Smart City?
 
@@ -60,13 +60,13 @@ Have you ever heard of the concept of a Smart City? The idea involves sustainabi
 
 Basically, the concept of a "smart city" is to enable the evolution of the use of available resources, interpreting data and transforming that data into useful information for those who live in that city. Many cities around the world are already following this concept. In Brazil, we also have initiatives of this nature. Rio de Janeiro, for example, stands out with the Carioca Digital project, implemented by the City Hall in partnership with us.
 
-[https://vertigo.com.br/o-que-e-smart-city/](/en/What-is-a-smart-city/)
+https://vertigo.com.br/o-que-e-smart-city/
 
 ## #04 API Gateway or API Manager? Find out who's who
 
 Did you know that Application Programming Interfaces can also have different types and functionalities? Understanding them makes all the difference. It can be the key to achieving your company's desired results. All this with security and efficiency, potentially boosting various types of businesses.
 
-[https://vertigo.com.br/api-gateway-ou-api-management/](/en/API-gateway-or-API-management/)
+[https://vertigo.com.br/api-gateway-ou-api-management/](/en/api-gateway-ou-api-management/)
 
 ## #03 What is DevOps?
 
@@ -74,7 +74,7 @@ Did you know that Application Programming Interfaces can also have different typ
 
 DevOps has the main goal of improving the integration between software developers and the infrastructure team. In a traditional IT environment, communication between the two is still very difficult: developers are expected to deliver value in the form of application functionalities, while operations (infrastructure) are expected to maintain the stability of the environment. Both are pressured by the company towards these objectives, but in a traditional IT environment they seem to be at odds.
 
-[https://vertigo.com.br/o-que-e-devops/](/en/What-is-DevOps/)
+[https://vertigo.com.br/o-que-e-devops/](/en/o-que-e-devops/)
 
 ## #02 What is a Digital Platform and what are its functionalities?
 
@@ -82,13 +82,13 @@ If you don't know what a digital platform is, rest assured that you use them for
 
 Nowadays, we can do many things using devices connected to the internet. It is through digital platforms that it is possible to perform everyday tasks, such as paying bills and buying products.
 
-[https://vertigo.com.br/plataforma-digital-portal-intranet-mobile/](/en/mobile-intranet-portal-digital-platform/)
+[https://vertigo.com.br/plataforma-digital-portal-intranet-mobile/](/en/plataforma-digital-portal-intranet-mobile/)
 
 ## #01 What is an API? Understand it in a simple way.
 
 The acronym API stands for "Application Programming Interface." In Portuguese, it's "Interface de Programação de Aplicações." APIs are a way to integrate systems, enabling benefits such as data security, ease of information exchange between different programming languages, and monetization of access. Let's delve deeper below to better understand what an API is. We'll discuss benefits, application examples, and a brief history of the development of this technology.
 
-[https://vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/](/en/What-is-API-Understand-it-in-a-simple-way./)
+[https://vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 * * *
 

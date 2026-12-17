@@ -33,7 +33,7 @@ We've prepared this article to help you understand the solutions and promote uni
 
 **Read more**
 
-- [Vertigo Tecnologia is the first to receive the DXP Cloud Specialized Partner seal in Latin America.](/en/Vertigo-Tecnologia-is-the-first-to-receive-the-DXP-Cloud-Specialized-Partner-seal-in-Latin-America./)
+- [Vertigo Tecnologia is the first to receive the DXP Cloud Specialized Partner seal in Latin America.](/en/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/)
 
 ## What is a CMS and Portal?
 
@@ -116,7 +116,7 @@ The Liferay DXP platform is known worldwide for its versatility in intelligent s
 
 Vertigo Tecnologia is the only company in Latin America to achieve Liferay's Platinum Partner seal, leading high-performance Digital Transformation projects and reaching the highest quality level in its projects.
 
-A good example of the applicability of digital experiences through the Liferay DXP platform is the [Carioca Digital](/en/Vertigo--a-liferay-from-Rio-de-Janeiro--digital./) case . Vertigo developed a large project for the City Hall of Rio de Janeiro, which provided an online service platform and strengthened the relationship between the public institution and its citizens.
+A good example of the applicability of digital experiences through the Liferay DXP platform is the [Carioca Digital](/en/vertigo-a-liferay-carioca-digital/) case . Vertigo developed a large project for the City Hall of Rio de Janeiro, which provided an online service platform and strengthened the relationship between the public institution and its citizens.
 
 Is your company ready to transform your customers' digital journey? Get ready and discover the power of digital transformation through Vertigo and Liferay DXP.
 

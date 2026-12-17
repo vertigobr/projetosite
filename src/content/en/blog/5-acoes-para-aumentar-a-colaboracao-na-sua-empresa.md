@@ -43,4 +43,4 @@ This is obviously not a daily activity. Whenever necessary, use this space to in
 
 Use your intranet to learn more about who works with you! Connect LinkedIn to other company platforms—yes, that's possible—or create a space where people can talk about their projects. By doing this, you'll know which employees have already worked with a particular technology or project. This can greatly help you in future decisions.
 The list above is not intended to be exhaustive; in fact, it's a very personal list. It's quite likely that some features haven't been highlighted. And you? Do you use social collaboration in your company? Which tool do you use? Comment below!
-Take this opportunity to subscribe to our newsletter and [contact](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5_a%C3%A7%C3%B5es_Colabora%C3%A7%C3%A3o_Empresa) Contact us to answer your questions!
+Take this opportunity to subscribe to our newsletter and [contact](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5_a%C3%A7%C3%B5es_Colabora%C3%A7%C3%A3o_Empresa) Contact us to answer your questions!

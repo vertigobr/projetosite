@@ -47,6 +47,6 @@ A internet agora atingiu um patamar em que empreendedores conseguem utilizar div
 
 Agora é o momento de investir e preparar o ambiente para as novas tecnologias que estão surgindo, criar APIs para as suas plataformas se manterem otimizadas, e deixar dispositivos prontos para que eles sejam pioneiros nessa etapa da revolução tecnológica.
 
-Está começando a criar uma estratégia de API e já está pensando em Internet das Coisas? [Fale conosco](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIeInternetDasCoisas), podemos conversar sobre o seu projeto.
+Está começando a criar uma estratégia de API e já está pensando em Internet das Coisas? [Fale conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIeInternetDasCoisas), podemos conversar sobre o seu projeto.
 
 Gostou do post? Siga a nossa [Company Page no LinkedIn](https://www.linkedin.com/company/vertigo-tecnologia) e se cadastre no [Blog](http://blog.vertigo.com.br/) para receber mais conteúdo desse tipo!

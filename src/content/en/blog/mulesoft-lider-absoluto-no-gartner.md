@@ -17,7 +17,7 @@ seo:
   robots: "index, follow"
 ---
 
-MuleSoft , [a](/en/mulesoft/) global leader in connectivity solutions between systems and APIs, has just achieved another major milestone. The company has been recognized as a **leader in Gartner's Magic Quadrant** for **Enterprise Integration Platform as a Service** ( [iPaaS](/en/What-is-IPAAS/) ). The company has also been named a leader in Gartner's Magic Quadrant for **Full Lifecycle API Management for the third consecutive time** , becoming the only vendor recognized as a leader in both reports.
+MuleSoft , [a](/en/tag/mulesoft/) global leader in connectivity solutions between systems and APIs, has just achieved another major milestone. The company has been recognized as a **leader in Gartner's Magic Quadrant** for **Enterprise Integration Platform as a Service** ( [iPaaS](/en/o-que-e-ipaas/) ). The company has also been named a leader in Gartner's Magic Quadrant for **Full Lifecycle API Management for the third consecutive time** , becoming the only vendor recognized as a leader in both reports.
 
 [Click here to view the full reports.](https://www.mulesoft.com/lp/reports/gartner-magic-quadrant-leader)
 
@@ -38,7 +38,7 @@ MuleSoft's Anypoint Platform™ is a leading application networking platform and
 
 ## Want to learn more about MuleSoft's Anypoint Platform?
 
-[To learn more about MuleSoft](/en/mulesoft/) 's Anypoint Platform , contact Vertigo. We are a company with expertise in the MuleSoft tool since 2012. Furthermore, we are the company with the most successful implementation cases of the platform in Brazil.
+[To learn more about MuleSoft](/en/tag/mulesoft/) 's Anypoint Platform , contact Vertigo. We are a company with expertise in the MuleSoft tool since 2012. Furthermore, we are the company with the most successful implementation cases of the platform in Brazil.
 
 Our team has the expertise to answer all your questions about using Anypoint and to help with the implementation project of this tool that will revolutionize your company's IT and exponentially increase your business profits.
 

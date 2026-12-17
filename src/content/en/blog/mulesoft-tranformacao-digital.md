@@ -29,7 +29,7 @@ This perception stems from the very objectives of digital transformation. Among 
 
 In this sense, one of the CIO's most important roles is to take the reins of this change and ensure that everything is done with agility and scalability, prioritizing security in order to avoid damage to the company's assets.
 
-[As we saw in this article about iPaaS](/en/What-is-IPAAS/) , one of the side effects of the popularization of SaaS solutions in companies was the urgent need to integrate all systems and have control over these integrations. However, in many companies these integrations are inefficient, flawed, and poorly manageable.
+[As we saw in this article about iPaaS](/en/o-que-e-ipaas/) , one of the side effects of the popularization of SaaS solutions in companies was the urgent need to integrate all systems and have control over these integrations. However, in many companies these integrations are inefficient, flawed, and poorly manageable.
 
 Therefore, we've written an article to present some of the benefits of the Anypoint Platform, which is the choice of the world's most innovative and digital companies for system integrations and API management.
 
@@ -72,7 +72,7 @@ The issue of speed has many facets that can be explored. In this sense, we will 
 - The customer will also benefit from the shorter response time in their service. Among other things, this reduces the risk of customer dissatisfaction.
 - Within the product context, it promotes a reduction in ***time to market.*** *O*In other words, it reduces the time it takes from product conception to when it is ready for commercialization.
 
-\[idea\] Spotify is using an [API-led connectivity](/en/systems-integration/) approach to deploy a reusable API and [microservices](/en/What-are-microservices/) architecture – allowing them to accelerate application development and integrate existing systems, including data warehouses and ERP. \[/idea\]
+\[idea\] Spotify is using an API-led connectivity approach to deploy a reusable API and [microservices](/en/o-que-sao-microsservicos/) architecture – allowing them to accelerate application development and integrate existing systems, including data warehouses and ERP. \[/idea\]
 
 ## **It guarantees cost reduction with investments.**
 
@@ -95,7 +95,7 @@ The transition to the cloud has proven to be a significant advancement in mainta
 
 ## **It encourages engagement with the partner ecosystem.**
 
-MuleSoft has built a refined ecosystem of customers, suppliers, and partner companies over the years. This gained even more strength last year when it was acquired by [**Salesforce.**](/en/Salesforce-purchase-of-MuleSoft/) The CRM giant, with a global presence, has a culture of promoting the integration of its ecosystem. This is reflected in:
+MuleSoft has built a refined ecosystem of customers, suppliers, and partner companies over the years. This gained even more strength last year when it was acquired by [**Salesforce.**](/en/salesforce-compra-mulesoft/) The CRM giant, with a global presence, has a culture of promoting the integration of its ecosystem. This is reflected in:
 
 - To have access to the latest market innovation and Digital Transformation news;
 - Networking and sharing useful information for the growth of your business;
@@ -107,7 +107,7 @@ It is important to emphasize that to take full advantage of MuleSoft's Anypoint 
 
 To avoid problems with the new environment, there's nothing better than having the support of someone who already knows the tool and is qualified to assist companies undergoing Digital Transformation.
 
-Due to our expertise in the [Mulesoft](/en/mulesoft/) platform , we are the company with the most successful implementation cases of the tool in Brazil . We have a team of specialists ready to answer questions and assist in the transition and implementation process of the software.
+Due to our expertise in the [Mulesoft](/en/tag/mulesoft/) platform , we are the company with the most successful implementation cases of the tool in Brazil . We have a team of specialists ready to answer questions and assist in the transition and implementation process of the software.
 
 ### **Want a live demo?**
 

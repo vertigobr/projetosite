@@ -39,7 +39,7 @@ Here are 5 reasons to implement AWS and drive digital transformation within your
 
 ### Increase security in application development.
 
-The [AWS solution](/en/partnerships/aws/) stands out with its best quality practices in its products, featuring constant security updates, which is a key factor for companies concerned with digital security in their operations.
+The [AWS solution](/en/parceiros/) stands out with its best quality practices in its products, featuring constant security updates, which is a key factor for companies concerned with digital security in their operations.
 
 Therefore, Amazon Web Services provides 24-hour support from experts and, in addition, also includes a firewall that limits access and increases flow control, offers multi-factor authentication, and encrypted data storage.
 
@@ -47,7 +47,7 @@ Therefore, Amazon Web Services provides 24-hour support from experts and, in add
 
 The hybrid cloud is a solution that provides greater flexibility for businesses, in addition to solving digital security and privacy issues.
 
-A [hybrid cloud](/en/Cloud-native%3A-do-you-know-the-difference-between-the-types-of-clouds/) is the combination of more than one public or private cloud, providing unified management, orchestration, integration, and portability of workloads.
+A [hybrid cloud](/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/) is the combination of more than one public or private cloud, providing unified management, orchestration, integration, and portability of workloads.
 
 By using AWS, companies have the flexibility to develop security policies, blending local and remote storage.
 
@@ -65,7 +65,7 @@ When scalability is achieved within cloud computing projects, there is consequen
 
 Therefore, by using Amazon Web Services, it will be possible to open up space for other areas of action in the field of digital transformation, because with balanced resource management, it is possible to invest in new technology projects.
 
-Leaders who invest in [digital solutions](/en/solutions/) that are benchmarks of quality and effectiveness are able to achieve better results across the board.
+Leaders who invest in [digital solutions](/en/solucoes/) that are benchmarks of quality and effectiveness are able to achieve better results across the board.
 
 ### Enjoy greater flexibility with AWS.
 
@@ -81,4 +81,4 @@ Vertigo Tecnologia is an AWS partner and has qualified teams to implement innova
 
 Gain security, scalability, and better management of financial resources within your IT projects through intelligent solutions focused on optimizing results.
 
-[Speak to our sales team](/en/us/) , as we are ready to help you implement cloud computing solutions.
+[Speak to our sales team](/en/sobre/) , as we are ready to help you implement cloud computing solutions.

@@ -31,7 +31,7 @@ Good reading.
 
 **Learn more**
 
-- [Boost your business: 5 tips for serving customers via chatbots](/en/Boost-your-business%3A-5-tips-for-serving-customers-via-chatbots/)
+- [Boost your business: 5 tips for serving customers via chatbots](/en/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/)
 
 ## See 4 types of cloud
 
@@ -95,8 +95,8 @@ Digital transformation and cloud-native structures are increasingly present in t
 
 We have been operating in the technology market for over 20 years, partnering with companies in the public and private sectors, implementing the best solutions and acting as a right-hand partner to leading companies in the IT segment.
 
-Looking to implement [cloud-native solutions](/en/solutions/cloud_native/) with greater security and reliability? Get in touch; our team of experts is ready to help your company achieve Digital Transformation.
+Looking to implement [cloud-native solutions](/en/solucoes/) with greater security and reliability? Get in touch; our team of experts is ready to help your company achieve Digital Transformation.
 
 **Read also**
 
-- [ChatOps: Optimizing DevOps via Chatbots](/en/Chatbots-optimizing-DevOps-via-chatbots/)
+- [ChatOps: Optimizing DevOps via Chatbots](/en/chatops-otimizando-o-devops-via-chatbots/)

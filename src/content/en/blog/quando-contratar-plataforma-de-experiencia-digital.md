@@ -32,7 +32,7 @@ In this content, we will present the connection between **customer experience** 
 
 The first thing to do, before deciding to migrate to a Digital Experience Platform (DXP), is to understand the concept behind this type of technology.
 
-The family tree of a DXP begins with CMS – Content Management System, passes through WEM – Web Experience Management and lands in [OMNICHANNEL](/en/initiating-its-omnichannel-strategy-a/) . We will deliberately not dwell on explaining the previous concepts, but it is worth noting that these tools accompany both the evolution of available technological resources and the demands that made them necessary.
+The family tree of a DXP begins with CMS – Content Management System, passes through WEM – Web Experience Management and lands in OMNICHANNEL . We will deliberately not dwell on explaining the previous concepts, but it is worth noting that these tools accompany both the evolution of available technological resources and the demands that made them necessary.
 
 That being said, it's time to better explain the concept of a Digital Experience Platform.
 
@@ -60,7 +60,7 @@ In this sense, it's easy to see that a digital experience platform is an investm
 
 ![](../../../assets/img/2019/02/welcome-liferay-768x370-1.png)
 
-- **Ensure flexibility to create and edit content.** - at the [Liferay](/en/Liferay)For example, you have a rich content editor where you can attach documents, videos, graphics, and more.
+- **Ensure flexibility to create and edit content.** - at the [Liferay](/en/tag/liferay/)For example, you have a rich content editor where you can attach documents, videos, graphics, and more.
 
 
 
@@ -92,7 +92,7 @@ When deciding to implement a DXP, the company needs to consider the business obj
 
 A DXP supports, in addition to the Portals layer, business processes such as providing services to the user, integrating intranet and extranet.
 
-With the increase in interactions and possibilities, it's important to have software that effectively manages information, collecting relevant data to add value and precision to strategies, as is the case with Liferay. [Liferay](/en/Liferay) is the most advanced solution in the digital experience platform market.
+With the increase in interactions and possibilities, it's important to have software that effectively manages information, collecting relevant data to add value and precision to strategies, as is the case with Liferay. [Liferay](/en/tag/liferay/) is the most advanced solution in the digital experience platform market.
 
 As we've seen throughout this post, migrating to a Digital Experience Platform seems inevitable, given that technological advancements tend to increasingly improve how companies and people, in general, connect digitally.
 

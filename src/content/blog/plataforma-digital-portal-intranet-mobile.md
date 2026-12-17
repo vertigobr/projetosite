@@ -42,7 +42,7 @@ De acordo com a **Liferay** – empresa da qual somos [Platinum Partner –](/v
 
 <iframe allowfullscreen="allowfullscreen" frameborder="0" height="315" src="https://www.youtube.com/embed/OjCmuzw_h5Y" width="560"></iframe>
 
-Mas o que você pode esperar ao utilizar uma ferramenta que possua o posicionamento de lhe ajudar na entrega de **experiências digitais**? O que você pode fazer utilizando um software como **[Liferay](/liferay/)** **DXP**? Vamos responder essa pergunta falando sobre três soluções que esse tipo de tecnologia entrega. Vamos aprender sobre Portais, Intranets e Mobile Apps!
+Mas o que você pode esperar ao utilizar uma ferramenta que possua o posicionamento de lhe ajudar na entrega de **experiências digitais**? O que você pode fazer utilizando um software como **[Liferay](/tag/liferay/)** **DXP**? Vamos responder essa pergunta falando sobre três soluções que esse tipo de tecnologia entrega. Vamos aprender sobre Portais, Intranets e Mobile Apps!
 
 ## **Portais**
 

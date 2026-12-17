@@ -52,7 +52,7 @@ Mas antes, inscreva-se no nosso blog para receber mais conteúdos como este.
 
 A tradução para o português da palavra “Gateway” é Portão. A nomenclatura não é por acaso, já que este produto de API opera de forma semelhante. Essa Interface de Programação de Aplicação serve para filtrar os tipos de solicitação que vão acontecer com a API.
 
-Essa tecnologia já é adotada por diversas companhias no mundo, e são disponibilizadas por diversas empresas, como é o caso da [Mulesoft API](/mulesoft/). Veja algumas funções de **API Gateway**:
+Essa tecnologia já é adotada por diversas companhias no mundo, e são disponibilizadas por diversas empresas, como é o caso da [Mulesoft API](/tag/mulesoft/). Veja algumas funções de **API Gateway**:
 
 - *Ponto único de acesso à todas as APIs*, se colocando entre suas APIs e seus respectivos usuários.
 - *Filtragem de dados na entrada*, podendo redirecionar o chamado à API para o local correto, baseado nos mais diferentes parâmetros de entrada, e, até mesmo, ignorar a requisição caso seja desejado, sem levar tráfego à sua API. É o sentinela do seu portão.

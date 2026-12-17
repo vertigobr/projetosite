@@ -29,7 +29,7 @@ Se você está pronto para transformar seu negócio com as mais recentes tecnolo
 
 ## Entendendo a Necessidade da Nuvem no Setor Financeiro
 
-A migração para a nuvem permite que as instituições financeiras melhorem a eficiência operacional, reduzam custos e aumentem a segurança. A adoção de [**soluções cloud**](/solucoes/cloud_native/) no setor financeiro é motivada por vários fatores, incluindo a necessidade de se adaptar rapidamente às mudanças do mercado, gerenciar grandes volumes de dados e atender às demandas dos clientes por serviços mais rápidos e confiáveis.
+A migração para a nuvem permite que as instituições financeiras melhorem a eficiência operacional, reduzam custos e aumentem a segurança. A adoção de [**soluções cloud**](/solucoes/) no setor financeiro é motivada por vários fatores, incluindo a necessidade de se adaptar rapidamente às mudanças do mercado, gerenciar grandes volumes de dados e atender às demandas dos clientes por serviços mais rápidos e confiáveis.
 
 ## Fase Inicial de Migração: Entendendo o Conceito
 

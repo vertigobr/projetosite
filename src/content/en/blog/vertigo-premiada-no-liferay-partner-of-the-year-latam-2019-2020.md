@@ -24,7 +24,7 @@ This first virtual edition featured important participation from Bryan Cheung, C
 
 ## Global Partner Summit
 
-Given the current pandemic situation, [Liferay](/en/Liferay/) decided to organize, for the first time, a 100% online event in a single day for its entire global partner ecosystem, thus facilitating accessibility and achieving greater reach. The ceremony brought together approximately 300 specialized companies from around the world.
+Given the current pandemic situation, [Liferay](/en/tag/liferay/) decided to organize, for the first time, a 100% online event in a single day for its entire global partner ecosystem, thus facilitating accessibility and achieving greater reach. The ceremony brought together approximately 300 specialized companies from around the world.
 
 Regarding the long-standing partnership with Vertigo, Flávio Moitinho, Sales Manager of [Liferay](https://www.liferay.com/pt/) in Brazil, commented: “They have followed Liferay's development and have always been by our side, offering the most modern digital experience solutions for various market segments such as industry, government, financial services, consumer goods, and more. The cloud is one of the main global trends in online experience management, and represents a priority area for Liferay. Vertigo is prepared to follow this trend with us.”
 
@@ -45,10 +45,10 @@ Count on our expertise to co-create digital products and platforms with a person
 ## Digital Experience Platform / DXP: 
 
 Provide an incredible and personalized digital experience for multichannel strategies, enabling a unified view of the customer, whether web or mobile, new revenue streams, and new ways to connect and partner.
-Let us help you create an amazing digital experience for your customers and partners! Get started now! [Transformation](/en/us/).
+Let us help you create an amazing digital experience for your customers and partners! Get started now! [Transformation](/en/sobre/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

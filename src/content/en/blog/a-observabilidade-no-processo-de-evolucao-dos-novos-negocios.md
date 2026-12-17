@@ -36,7 +36,7 @@ Therefore, delivering a software release in a traditional IT management environm
 
 However, over the past few years, the technology field has been changing at an astonishing speed, and various tools and approaches have emerged on the market with the purpose of assisting in the construction of more optimized and, above all, resilient architectures. 
 
-And the resilience of a modern system is guaranteed by the volatility of its parts: ubiquitous technology stacks (such as [Kubernetes and containers](/en/Docker--Kubernetes--Mesos--container-orchestration./) ) enable low-cost strategies that work to simplify the automation of many routine tasks.
+And the resilience of a modern system is guaranteed by the volatility of its parts: ubiquitous technology stacks (such as [Kubernetes and containers](/en/docker-kubernetes-mesos-orquestracao-de-containers/) ) enable low-cost strategies that work to simplify the automation of many routine tasks.
 
 In this context, the role of IT becomes that of providing platforms where product teams can have complete control, visibility, and shared responsibility for their deliverables. This allows them to work within secure boundaries, but on a completely "self-service" journey. That's where observability becomes important. 
 
@@ -79,10 +79,10 @@ With the transition to *cloud-native,* it is possible to significantly reduce th
 
 Implementing a culture that prioritizes shared responsibility for deliverables, greater visibility into system behavior, continuous improvement models, and the relentless pursuit of automation is at the heart of [DevSecOps](/en/devsecops/) practices , where testing and software release delivery are only part of the solution. Observability, therefore, becomes a critical component of modern IT.
 
-Did you enjoy our content? Want to learn more about observability and how it can help your business? [Talk to one of our experts](/en/us/) ! We'd be happy to assist you.
+Did you enjoy our content? Want to learn more about observability and how it can help your business? [Talk to one of our experts](/en/sobre/) ! We'd be happy to assist you.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

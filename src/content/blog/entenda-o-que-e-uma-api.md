@@ -42,7 +42,7 @@ A comercialização de novos negócios através do conceito de primeiro desenvol
 
 ## **Exemplos de APIs**
 
-Para quem está pensando em criar APIs, existem ferramentas de código aberto ([Mulesoft](/parcerias/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI), [WSO2](/parcerias/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI)) e proprietário (Oracle, IBM, SAP, Tibco, RedHat e outras) que auxiliam nessa tarefa. APIs podem ser públicas, pagas ou até de uso privado ou limitado. Isso vai depender do objetivo da empresa e que tipo de solução ela quer entregar. Listamos alguns exemplos famosos de APIs:
+Para quem está pensando em criar APIs, existem ferramentas de código aberto ([Mulesoft](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI), [WSO2](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI)) e proprietário (Oracle, IBM, SAP, Tibco, RedHat e outras) que auxiliam nessa tarefa. APIs podem ser públicas, pagas ou até de uso privado ou limitado. Isso vai depender do objetivo da empresa e que tipo de solução ela quer entregar. Listamos alguns exemplos famosos de APIs:
 
 ### **APIs famosas**
 

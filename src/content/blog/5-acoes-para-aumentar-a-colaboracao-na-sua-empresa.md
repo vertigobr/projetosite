@@ -43,4 +43,4 @@ Esta não é uma atividade diária, obviamente. Sempre que necessário utilize e
 
 Use sua Intranet para saber mais sobre quem trabalha com você! Conecte o Linkedin com outras plataformas da empresa, sim isso é possível ou então crie um local onde as pessoas possam falar sobre os seus projetos. Ao fazer isso, você saberá quais são o funcionários que já trabalharam com determinada tecnologia ou projeto. Isso poderá te ajudar bastante em decisões futuras.
 A lista acima não pretende ser exaustiva, na verdade é uma lista muito pessoal. É bem provável que algumas funcionalidades não tenham sido pontuadas.  E você? Você usa colaboração social na sua empresa? Qual ferramenta você utiliza, comente aqui!
-Aproveite para assinar a nossa newsletter e [entre em contato](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5_a%C3%A7%C3%B5es_Colabora%C3%A7%C3%A3o_Empresa) conosco para tirar suas dúvidas!
+Aproveite para assinar a nossa newsletter e [entre em contato](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5_a%C3%A7%C3%B5es_Colabora%C3%A7%C3%A3o_Empresa) conosco para tirar suas dúvidas!

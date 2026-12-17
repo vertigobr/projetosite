@@ -94,7 +94,7 @@ Agora o cidadão tem acesso a informações sobre orientações de saúde públi
 
 ## A Vertigo é especialista na solução em chatbots para diversos segmentos
 
-A Vertigo atua há mais de 20 anos implementando soluções inteligentes junto a empresas do setor público e privado. Nesse período, firmou grandes parcerias de sucesso, sendo uma delas a [Take Blip](/parcerias/take-blip/), especialistas em serviços de chatbots.
+A Vertigo atua há mais de 20 anos implementando soluções inteligentes junto a empresas do setor público e privado. Nesse período, firmou grandes parcerias de sucesso, sendo uma delas a [Take Blip](/parceiros/), especialistas em serviços de chatbots.
 
 A sua empresa deseja reduzir custos, otimizar processos e automatizar a comunicação com os clientes? A implementação de chatbots faz parte da estratégia de Transformação Digital para alavancar seus resultados.
 

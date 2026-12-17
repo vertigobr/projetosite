@@ -20,7 +20,7 @@ seo:
 
 **Customer Experience** is a term that is part of the daily lives of leaders in the world's leading companies. It's a key theme emphasized in many **digital transformation manuals** worldwide.
 
-> [Click here to learn what Digital Transformation means for Vertigo Tecnologia.](/en/Digital-transformation%3A-are-you-ready/)
+> [Click here to learn what Digital Transformation means for Vertigo Tecnologia.](/en/transformacao-digital-voce-esta-pronto/)
 
 Regardless of the sector, **customer experiences** that meet the needs of the target audience and help convert them into customers are a crucial part of commercial success. However, regardless of the nature of the business, valuing companies is often difficult. This complicates determining their value and making fine adjustments that improve ROI (Return on Investment).
 
@@ -68,8 +68,8 @@ Net Promoter Score (NPS) is a metric that aims to measure customer satisfaction 
 
 We hope that by the end of our content you will be able to answer the question above. As we have discussed throughout this content, the consumer is empowered, and it is essential to have a good customer relationship strategy. One of the strategies to improve Customer Experience is through Digital Platforms.
 
-They provide contact between your company and your customers. We also recommend that you read [about Liferay DXP](/en/Liferay) , for which we have produced [content discussing various features](/en/Liferay-DXP-features/) that can help your business strategy.
+They provide contact between your company and your customers. We also recommend that you read [about Liferay DXP](/en/tag/liferay/) , for which we have produced [content discussing various features](/en/funcionalidades-liferay-dxp/) that can help your business strategy.
 
-We hope you enjoyed our content. Stay up-to-date with technology and [subscribe to our newsletter](/en/us/)!
+We hope you enjoyed our content. Stay up-to-date with technology and [subscribe to our newsletter](/en/sobre/)!
 
 Until later!

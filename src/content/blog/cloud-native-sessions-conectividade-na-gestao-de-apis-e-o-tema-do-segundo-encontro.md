@@ -45,4 +45,4 @@ Sua empresa já realiza a gestão de APIs junto às práticas de DevOps? A Verti
 
 Atuamos há mais de 20 anos no mercado de tecnologia da informação implementando a transformação digital, sendo o braço direito de empresas do setor público e privado
 
-Fale com o [nosso time comercial](/parcerias/hashicorp/), estamos prontos para ajudar a sua empresa a se destacar no mercado com soluções de integração de APIs.
+Fale com o [nosso time comercial](/parceiros/), estamos prontos para ajudar a sua empresa a se destacar no mercado com soluções de integração de APIs.

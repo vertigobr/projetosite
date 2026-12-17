@@ -20,7 +20,7 @@ seo:
 
 MuleSoft's Enterprise Service Bus (ESB) is offered in three main forms: **Mule ESB Enterprise Edition (commercial, on-premise version)** , **Cloudhub (commercial PaaS version)** , and **Mule ESB Community Edition (open source, on-premise version)** . These are three very interesting options, each with its own differences and better suited to different types of environments and businesses.
 
-[This is an article about APIs, if you don't already have much knowledge about the subject.](/en/What-is-API-Understand-it-in-a-simple-way./)
+[This is an article about APIs, if you don't already have much knowledge about the subject.](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 The purpose of this post is to provide a comparative analysis of Cloudhub and Mule ESB EE On-Premise. Both products have pros and cons. As you read this article, try to consider how the functionalities of each version would fit into your business model. Each has distinct characteristics that should be considered during your organization's decision-making process.
 
@@ -78,7 +78,7 @@ Nothing in life is 100% guaranteed, not even Cloudhub. While it's a very reliabl
 
 Best practices and a release management policy should be implemented within your team, regardless of which implementation you choose. DevOps practices are highly recommended at this stage .
 
-> [Don't know what DevOps is? Check out our great content on the subject by clicking here.](/en/What-is-DevOps/)
+> [Don't know what DevOps is? Check out our great content on the subject by clicking here.](/en/o-que-e-devops/)
 
 Cloudhub simplifies some aspects of the deployment process; however, bad practices and poorly executed deployments can cause many headaches.
 
@@ -96,6 +96,6 @@ Did you find this text interesting? If you enjoyed this content about **Mulesoft
 
 We at Vertigo Tecnologia are Mulesoft specialists. Companies like Ipiranga Petróleo, ABInbev, and B2W have already experienced the power of Mulesoft integrations with us. Do you have problems with system integrations or would you like to boost your business by enabling communication between different environments? Schedule a contact with us by clicking the icon below. Our specialists will certainly have a solution for your needs.
 
-[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us/)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/sobre/)
 
 Until later!

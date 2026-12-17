@@ -17,7 +17,7 @@ seo:
   robots: "index, follow"
 ---
 
-Março é o mês que celebramos o aniversário da [Docker](/docker/)! Nesta edição, o evento foi conduzido por nosso CTIO, André Fernandes, que deu uma aula sobre o sistema para uma platéia sedenta por conhecimento sobre a tecnologia de contêiner, que ainda é novidade para muitas pessoas, conforme pudemos constatar no evento.
+Março é o mês que celebramos o aniversário da [Docker](/tag/docker/)! Nesta edição, o evento foi conduzido por nosso CTIO, André Fernandes, que deu uma aula sobre o sistema para uma platéia sedenta por conhecimento sobre a tecnologia de contêiner, que ainda é novidade para muitas pessoas, conforme pudemos constatar no evento.
 
 A celebração de aniversário da Docker começou com uma grande explicação sobre a história da Docker, que começou como uma empresa – chamada Dot Cloud –  uma solução PaaS em nuvem para outras companhias. O Docker era então um subproduto que ganhou vida própria, rebatizando a empresa que o criou e superando a própria solução dotCloud original (que foi vendida para uma outra empresa alemã).
 

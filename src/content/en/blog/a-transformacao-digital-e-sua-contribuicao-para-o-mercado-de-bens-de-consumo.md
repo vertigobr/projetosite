@@ -18,10 +18,10 @@ seo:
   robots: "index, follow"
 ---
 
-The digital economy revolves around the speed of business, continuous innovation, and an ever-improving [*Customer Experience*](/en/How-to-measure-and-analyze-customer-experience./) . If your company operates in the consumer goods market and isn't innovating quickly and relentlessly, it will soon be forgotten. Organizations that have the infrastructure, automation, and agile processes to accelerate their market entry are increasingly ahead of those that haven't yet invested in Digital Transformation.
+The digital economy revolves around the speed of business, continuous innovation, and an ever-improving [*Customer Experience*](/en/como-mensurar-analisar-customer-experience/) . If your company operates in the consumer goods market and isn't innovating quickly and relentlessly, it will soon be forgotten. Organizations that have the infrastructure, automation, and agile processes to accelerate their market entry are increasingly ahead of those that haven't yet invested in Digital Transformation.
 
 Delivering services and applications at the speed that the audience demands is absolutely necessary for success. Long, complicated, and restrictive software development and release cycles are no longer acceptable.
-To adopt [DevOps](/en/5-necessary-changes-to-adopt-DevOps-in-your-company/) It's mandatory, as business innovation is its main benefit, ahead of improved developer productivity. Now it's about getting the solution right and how to scale it across the company.
+To adopt [DevOps](/en/5-mudancas-necessarias-para-adotar-devops-na-sua-empresa/) It's mandatory, as business innovation is its main benefit, ahead of improved developer productivity. Now it's about getting the solution right and how to scale it across the company.
 It is necessary to find ways to facilitate this transition to technology. Consumers have been keeping pace with market changes, and privacy and trust are indispensable characteristics for managers concerned with the evolution of their business.
 
 In this sense, the implementation of automated platforms, such as ERPs, opens the doors to governance and offers new possibilities for the consumer goods sector.
@@ -33,25 +33,25 @@ Want to learn more about how technology can boost the consumer goods sector? Che
 
 The quality and price of a product are no longer the only criteria that transform users into passionate customers of a brand. Consumers expect a... **The buying journey should be seamless, prioritizing the simple and objective resolution of any problems, as well as being secure and reliable.**.
 Improve the *Customer Experience* It's about understanding and valuing all stages of a customer's loyalty journey, since a deep understanding of your audience allows you to deliver highly personalized results.
-Consumer goods companies need to view this scenario as a great opportunity to redefine processes based on... *insights* extracted by their [digital platform solutions](/en/mobile-intranet-portal-digital-platform/), which aim to build sustainable and increasingly close relationships with the public.
+Consumer goods companies need to view this scenario as a great opportunity to redefine processes based on... *insights* extracted by their [digital platform solutions](/en/plataforma-digital-portal-intranet-mobile/), which aim to build sustainable and increasingly close relationships with the public.
 
 ##
 **General Law on Data Protection (LGPD)**
 
 Stored data is a central part of the relationship between company and customer, especially in a post-Digital Transformation era. In other words, the channels selected by the consumer must be able to ensure the integrity and security of the information provided.
-It is no coincidence that the [General Law of Data Protection](/en/How-can-Devsecops-culture-help-in-the-process-of-adapting-to-the-LGPD-%28Brazilian-General-Data-Protection-Law%29/) It was created to support security and transparency in commercial relations. 
+It is no coincidence that the [General Law of Data Protection](/en/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/) It was created to support security and transparency in commercial relations. 
 
 ## **Connection and integration**
 
 For consumer goods companies, all efforts conducted with regard to digital solutions should be in favor of... **customer satisfaction**From the product's origin to how it is delivered, for example.
-THERE[systems integration and API management](/en/systems-integration-and-API-management/) They allow consumer goods companies to leverage their businesses by structuring secure and scalable mobile solutions, and enable the creation of partnerships between companies or sectors, as well as new customer service channels and the development of new revenue models. 
+THERE[systems integration and API management](/en/tech-tier-api-integration/) They allow consumer goods companies to leverage their businesses by structuring secure and scalable mobile solutions, and enable the creation of partnerships between companies or sectors, as well as new customer service channels and the development of new revenue models. 
 The gains are significant as the entire organizational ecosystem is leveraged, including employees, service providers, supply chain, and others. By valuing the customer experience spearheaded by Digital Transformation, your company stands out.
 
 ##
 **Renovation of existing infrastructure**
 
 Companies that lack confidence in their infrastructure and management resources to effectively serve customers need to start worrying. **agile and open infrastructure** It cannot be put off until later.
-As organizations prepare to support the ever-changing application landscape, infrastructure modernization and... [cloud-native evolution](/en/Discover-the-6-pillars-for-building-cloud-native-applications./) They will have a greater impact on IT investment decisions.
+As organizations prepare to support the ever-changing application landscape, infrastructure modernization and... [cloud-native evolution](/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/) They will have a greater impact on IT investment decisions.
 Issues such as reliability, stability, security, and unpredictable costs can hinder a faster transition to applications. *cloud-native* and DevOps, but users are finding a way around it. Concerns about *like servers and storage without the need to* are leading, for example, to a change to *multicloud* with the aim of protecting against costs or risks related to stability and *vendor lock in*.
 
 ##
@@ -85,12 +85,12 @@ In addition to adapting new methodologies for DevOps success, it's also necessar
 - Overcoming ongoing cultural resistance.
 
 The good news is that overcoming infrastructure challenges is easier than overcoming cultural barriers.
-As [DevOps solutions](/en/devops/) Vertigo's features enable gains of **scalability and agility** for your business through the provisioning of cloud infrastructure and services. By taking the IT management model *cloud-native* to your *data center* By going private, you accelerate the delivery of value.
+As [DevOps solutions](/en/tag/devops/) Vertigo's features enable gains of **scalability and agility** for your business through the provisioning of cloud infrastructure and services. By taking the IT management model *cloud-native* to your *data center* By going private, you accelerate the delivery of value.
 The development of Plataformas Digitais Optimized solutions unify business models and digital experiences, connect customers, employees, and partners in one place, and enable insights from information about users' digital behavior. You will be able to provide a **A personalized digital experience for your audience and a complete view of your customer's entire journey.**.
-Therefore, contact us to learn more about these solutions and how we can help your company. [Talk to our experts.](/en/us/)
+Therefore, contact us to learn more about these solutions and how we can help your company. [Talk to our experts.](/en/sobre/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

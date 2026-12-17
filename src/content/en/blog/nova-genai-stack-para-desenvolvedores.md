@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-The integration between generative artificial intelligence (GenAI) tools and database solutions is fundamentally transforming the approach to application development in a digital transformation scenario. With the recent introduction of the GenAI Stack, the result of an innovative collaboration between [Neo4j](/en/partnerships/neo4j/) , Docker, LangChain, and Ollama, entirely new horizons are emerging, simplifying and enhancing the ability to develop AI-driven applications.
+The integration between generative artificial intelligence (GenAI) tools and database solutions is fundamentally transforming the approach to application development in a digital transformation scenario. With the recent introduction of the GenAI Stack, the result of an innovative collaboration between [Neo4j](/en/parceiros/) , Docker, LangChain, and Ollama, entirely new horizons are emerging, simplifying and enhancing the ability to develop AI-driven applications.
 
 **Therefore, we translated and adapted the** [**article written by the CEO of Neo4j**](https://neo4j.com/blog/introducing-genai-stack-developers/) **, a strategic partner of Vertigo Tecnologia, explaining in more detail how the new GenAI Stack works for developers.**
 
@@ -32,13 +32,13 @@ When we talk about a graph database, we are referring to a systemic approach to 
 
 Graph databases contain nodes, edges, and properties, which are used to represent and store data. This unique capability makes them ideal for representing and storing data in ways that traditional relational databases cannot.
 
-We've prepared an article that explains in detail what a graph database is, its advantages, the existing types, and how it differs from a relational database. If you have any questions, you can [check it out here](/en/Graph-databases%3A-what-are-they-and-what-are-the-advantages-for-your-business/).
+We've prepared an article that explains in detail what a graph database is, its advantages, the existing types, and how it differs from a relational database. If you have any questions, you can check it out here.
 
 Now, let's understand a little more about the new GenAI Stack, based on the original article produced by Neo4j, a Vertigo Tecnologia partner.
 
 ## Nova GenAI Stack in conjunction with Docker LangChain and Ollamma
 
-Neo4j launched a new stack in October 2023 for building GenAI-powered applications in conjunction with [Docker](/en/Containerization%3A-The-Importance-of-Container-Management/) , LangChain, and Ollama.
+Neo4j launched a new stack in October 2023 for building GenAI-powered applications in conjunction with [Docker](/en/containerizacao-a-importancia-do-gerenciamento-de-containers/) , LangChain, and Ollama.
 
 The GenAI stack is a great way to quickly start building GenAI-powered applications. As such, the new technology includes Neo4j as the default database for vector search and knowledge graphs, and is available for free.
 
@@ -100,4 +100,4 @@ Therefore, our team is prepared to implement this technology, which continues to
 
 Integrate your database with artificial intelligence tools securely and efficiently.
 
-Speak to [our sales team](/en/us/) ; we're ready to answer your questions.
+Speak to [our sales team](/en/sobre/) ; we're ready to answer your questions.

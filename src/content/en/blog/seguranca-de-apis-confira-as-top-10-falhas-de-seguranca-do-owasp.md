@@ -20,7 +20,7 @@ seo:
 
 OWASP stands for Open Web Application Security Project and represents an international non-profit organization focused on developing best practices for web application security. The organization is known for its OWASP Top 10 list, which identifies the 10 biggest security concerns for web applications. It's worth noting that OWASP also maintains a separate, similar list focusing on APIs, which are the foundation of integration between most web applications.
 
-We've prepared this article showcasing the Top 10 security risks for [APIs](/en/The-evolution-of-APIs%3A-the-journey-from-RPC-to-SOAP-and-XML./) according to OWASP.
+We've prepared this article showcasing the Top 10 security risks for [APIs](/en/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/) according to OWASP.
 
 Good reading.
 
@@ -66,7 +66,7 @@ It was a broken authentication and is falling from position 2 to seventh place, 
 
 ### A08:2021-Software and Data Integrity Failures
 
-This is a new category for 2021, focusing on making assumptions related to software updates, critical data, and [CI/CD pipelines](/en/What-is-a-CD-ROM-pipeline-Understand-it./) without verifying integrity.
+This is a new category for 2021, focusing on making assumptions related to software updates, critical data, and [CI/CD pipelines](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) without verifying integrity.
 
 ### A09:2021-Security Logging and Monitoring Failures
 
@@ -78,7 +78,7 @@ This category represents the scenario where members of the security community ar
 
 ## Get the best API implementation practices with Vertigo Tecnologia.
 
-Vertigo specializes in API integration and partners with [Kong Inc.](/en/partnerships/kong/) , which has been named a leader in Gartner's Magic Quadrant for API management for two consecutive years.
+Vertigo specializes in API integration and partners with [Kong Inc.](/en/parceiros/) , which has been named a leader in Gartner's Magic Quadrant for API management for two consecutive years.
 
 Having the best security practices for your company is essential to surviving a constant stream of vulnerabilities that tend to harm your operations.
 

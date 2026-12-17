@@ -44,7 +44,7 @@ It's worth moving forward, since e-commerce businesses at the forefront of perso
 
 ## Suitable solutions
 
-As we said at the beginning of the post, you, who understand the business, know that one of the main activities of e-commerce is sales, right? And you agree that personalization and contextualization are central issues, in addition to performance and stability, of course \[ [Discover what it means to be fast enough in the digital world](/en/fast-enough-digital-world) \]. Despite this, as we mentioned at the beginning of the post, it is important to have tools that are simple to use, but robust in delivering information accurately, because you need to see in them a solution that will actually help you and you also need to argue how relevant they can be to your business, in order to show their importance to the board of directors.
+As we said at the beginning of the post, you, who understand the business, know that one of the main activities of e-commerce is sales, right? And you agree that personalization and contextualization are central issues, in addition to performance and stability, of course \[ Discover what it means to be fast enough in the digital world \]. Despite this, as we mentioned at the beginning of the post, it is important to have tools that are simple to use, but robust in delivering information accurately, because you need to see in them a solution that will actually help you and you also need to argue how relevant they can be to your business, in order to show their importance to the board of directors.
 
 To ensure that both your website and mobile applications reach their projected capacity and offer customers a unique shopping experience, there are digital platforms on the market that monitor consumer traffic in real time, allow for visit simulation and implementation of specific responses, and even compare your traffic performance with that of your competitors. This is just to mention a few of the functionalities; we've listed some tools below:
 
@@ -54,6 +54,6 @@ To ensure that both your website and mobile applications reach their projected c
 
 **WordPress Monitoring:** [Plugins](https://wordpress.org/plugins/wp-website-monitoring/)
 
-**Liferay Environmental Monitoring:** [10 Tips for Getting the Most Out of It](/en/dynatrace-liferay-digital-performance-management)
+**Liferay Environmental Monitoring:** [10 Tips for Getting the Most Out of It](/en/dynatrace-liferay-gestao-performance-digital/)
 
 Seek the digital transformation of your e-commerce business from IT providers you trust. They can be your right-hand partner for technology matters; focus first on the solution (what to do) and then on the tool (how to do it). In today's world, this collaboration is fundamental and is making all the difference for companies of all sizes!

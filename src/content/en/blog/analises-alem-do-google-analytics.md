@@ -63,4 +63,4 @@ These are just some of the pieces of information that can serve as business metr
 
 [](https://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
-#### So, what did you think of these tools? [Take the opportunity to get to know them better.](/en/dynatrace) Or write your questions or opinions about them in the comments section below!
+#### So, what did you think of these tools? [Take the opportunity to get to know them better.](/en/tag/dynatrace/) Or write your questions or opinions about them in the comments section below!

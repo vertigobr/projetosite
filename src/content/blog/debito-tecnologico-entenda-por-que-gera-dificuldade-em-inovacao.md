@@ -68,7 +68,7 @@ O débito tecnológico faz com que as empresas não consigam completar a sua tra
 
 ## Zero Trust Security: a segurança que todos deviam ter
 
-A [Zero Trust Security](/project/a-importancia-da-seguranca-zero-trust-ao-mudar-para-microsservicos/) é um modelo de segurança de rede. Ao contar com ele, nenhuma pessoa ou dispositivo dentro ou fora da rede de uma organização irá receber acesso para se conectar aos sistemas ou serviços de TI até que seja autenticado e verificado continuamente.
+A [Zero Trust Security](/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/) é um modelo de segurança de rede. Ao contar com ele, nenhuma pessoa ou dispositivo dentro ou fora da rede de uma organização irá receber acesso para se conectar aos sistemas ou serviços de TI até que seja autenticado e verificado continuamente.
 
 O modelo Zero Trust baseia-se em cinco princípios básicos:
 

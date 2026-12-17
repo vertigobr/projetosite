@@ -39,7 +39,7 @@ Confira 5 motivos para implementar AWS e impulsionar a transformação digital d
 
 ### Aumente a segurança no desenvolvimento de aplicações
 
-A [solução AWS](/parcerias/aws/) destaca-se com as melhores práticas de qualidade em seus produtos, tendo constantes atualizações de segurança, o que é um ponto primordial para empresas que se preocupam com a segurança digital em suas operações.
+A [solução AWS](/parceiros/) destaca-se com as melhores práticas de qualidade em seus produtos, tendo constantes atualizações de segurança, o que é um ponto primordial para empresas que se preocupam com a segurança digital em suas operações.
 
 Sendo assim, a Amazon Web Services proporciona um suporte 24 horas junto a especialistas e, além disso, também carrega consigo um firewall que limita o acesso e aumenta o controle de fluxo, disponibiliza autenticação com múltiplos fatores de segurança e armazenamento de dados criptografados.
 

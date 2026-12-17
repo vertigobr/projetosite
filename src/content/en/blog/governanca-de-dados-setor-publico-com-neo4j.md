@@ -42,7 +42,7 @@ Neo4j's graph technology is designed to overcome these barriers, transforming si
 
 ## **Graph Databases: A New Paradigm**
 
-Graph databases, such as those offered by [**Neo4j**](/en/Neo4j-digital-security-graph-database/) , use a unique approach to storing and querying data. Instead of storing information in traditional tables, like relational databases, graphs structure data into nodes and edges that represent entities and their relationships.
+Graph databases, such as those offered by [**Neo4j**](/en/seguranca-digital-neo4j-banco-de-dados-em-grafos/) , use a unique approach to storing and querying data. Instead of storing information in traditional tables, like relational databases, graphs structure data into nodes and edges that represent entities and their relationships.
 
 ### **Neo4j and the Benefits of Graph Databases**
 
@@ -60,7 +60,7 @@ Benefits include:
 
 ## **Transparency in the Public Sector with Neo4j**
 
-Transparency is a fundamental element for public trust. [**Neo4j's graph databases**](/en/Neo4j-digital-security-graph-database/) allow governments to make complex information accessible and understandable, promoting accountability in sensitive areas such as public contracts and government spending.
+Transparency is a fundamental element for public trust. [**Neo4j's graph databases**](/en/seguranca-digital-neo4j-banco-de-dados-em-grafos/) allow governments to make complex information accessible and understandable, promoting accountability in sensitive areas such as public contracts and government spending.
 
 ### **Practical Use Cases of Neo4j**
 
@@ -72,7 +72,7 @@ These applications highlight how Neo4j can transform the relationship between go
 
 ## **Administrative Efficiency and Data Integration**
 
-Beyond transparency, administrative efficiency is a pressing need for the public sector. Integrated systems that reduce redundancies and accelerate decision-making are essential, and [**Neo4j**](/en/Graph-databases%3A-5-advantages-over-relational-databases./) offers the ideal tools for this integration.
+Beyond transparency, administrative efficiency is a pressing need for the public sector. Integrated systems that reduce redundancies and accelerate decision-making are essential, and [**Neo4j**](/en/banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional/) offers the ideal tools for this integration.
 
 ### **Simplified Integration with Neo4j**
 
@@ -114,4 +114,4 @@ Its technology, widely recognized in the private sector, is now proving essentia
 
 Partnerships like the one with Vertigo Tecnologia highlight the potential of this technology, paving the way for a future where connected data becomes the foundation of efficient, transparent, and innovative public administration. 
 
-Contact our [**sales team**](/en/us/) and discover how Neo4j solutions can transform data governance in your public institution. We're ready to help!
+Contact our [**sales team**](/en/sobre/) and discover how Neo4j solutions can transform data governance in your public institution. We're ready to help!

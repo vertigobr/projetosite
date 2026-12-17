@@ -151,7 +151,7 @@ In general, applications need to be monitored and constantly updated to ensure t
 
 When discussing monitoring, it's important to keep in mind that, in addition to tracking failures, a quick response is needed to resolve the problem. Therefore, the ideal solution for those who use applications and value quality delivery is to invest in an application performance monitoring (APM or Application Performance Management) solution. This type of tool allows for real-time system monitoring, enabling the identification of problems in 94% less time.
 
-Furthermore, having a continuous delivery pipeline, with the adoption of [DevOps](/en/What-is-DevOps/) , ensures greater efficiency in performing updates and maintenance on your application. The world's most innovative companies, such as Google, Facebook, and Netflix, adopt DevOps to perform production deployments constantly and imperceptibly to the user.
+Furthermore, having a continuous delivery pipeline, with the adoption of [DevOps](/en/o-que-e-devops/) , ensures greater efficiency in performing updates and maintenance on your application. The world's most innovative companies, such as Google, Facebook, and Netflix, adopt DevOps to perform production deployments constantly and imperceptibly to the user.
 
 In addition to this, it's important to keep in mind that "first impressions don't get second chances." In other words, the company needs to make a good first impression so that its applications continue to be accessed and well-rated by its audience.
 

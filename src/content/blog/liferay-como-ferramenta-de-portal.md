@@ -61,7 +61,7 @@ O [Liferay Portal](http://blog.vertigo.com.br/liferay-lider-em-portais-horizonta
 
 - Integração com plataformas de CRM, tais como: Salesforce e SugarCRM
 - Conexão com outros ERPs como: IBM, Microsoft e Oracle
-- Facilmente integrável com ferramentas de barramento: [Mulesoft](/parcerias/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), [WSO2](/parcerias/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a) e outras.
+- Facilmente integrável com ferramentas de barramento: [Mulesoft](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), [WSO2](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a) e outras.
 - sistema de tagueamento de conteúdo nativo;
 - integração com Microsoft Office;
 - suporte a usuários com diferenciação de privilégios;

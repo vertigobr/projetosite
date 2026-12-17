@@ -32,7 +32,7 @@ Neste conteúdo, vamos apresentar a conexão entre **experiência do cliente** e
 
 A primeira coisa a ser feita, antes de tomar a decisão de migrar para uma plataforma de experiência digital (DXP), é entender qual o conceito por trás deste tipo de tecnologia.
 
-A árvore genealógica de uma DXP começa pelo CMS – Content Management System, perpassa por WEM – Web Experience Management e aterrissa no [OMNICHANNEL](/iniciando-sua-estrategia-omni-channel/). Propositadamente, não vamos nos demorar explicando os conceitos anteriores, porém cabe fazer um parêntese e explicar que estas ferramentas acompanham tanto a evolução dos recursos tecnológicos disponíveis, quanto às demandas que as tornaram necessárias.
+A árvore genealógica de uma DXP começa pelo CMS – Content Management System, perpassa por WEM – Web Experience Management e aterrissa no [OMNICHANNEL](/iniciando-sua-estrategia-omnichannel/). Propositadamente, não vamos nos demorar explicando os conceitos anteriores, porém cabe fazer um parêntese e explicar que estas ferramentas acompanham tanto a evolução dos recursos tecnológicos disponíveis, quanto às demandas que as tornaram necessárias.
 
 Dito isto, é chegada a hora de explicar melhor o conceito de uma Plataforma de Experiência Digital.
 
@@ -60,7 +60,7 @@ Neste sentido, é fácil perceber que uma plataforma de experiência digital é 
 
 ![](../../assets/img/2019/02/welcome-liferay-768x370-1.png)
 
-- **Garantir flexibilidade para criar e editar conteúdo** – no [Liferay](/liferay), por exemplo,  você tem um editor rico de conteúdo, onde você pode  anexar documentos, vídeos, gráficos, entre outros.
+- **Garantir flexibilidade para criar e editar conteúdo** – no [Liferay](/tag/liferay/), por exemplo,  você tem um editor rico de conteúdo, onde você pode  anexar documentos, vídeos, gráficos, entre outros.
 
 
 
@@ -92,7 +92,7 @@ No momento de decidir implantar uma DXP a empresa precisa considerar os objetivo
 
 Uma DXP suporta, além da camada da Portais, processos de negócios, como prestação de serviços ao usuário, integrando intranet e extranet.
 
-Com o aumento das interações e possibilidades, é importante contar com um software que faça um bom gerenciamento das informações, coletando dados relevantes para agregar valor e precisão às estratégias, como é o caso do Liferay. O [Liferay](/liferay) é a solução mais arrojada no mercado de plataformas de experiência digital.
+Com o aumento das interações e possibilidades, é importante contar com um software que faça um bom gerenciamento das informações, coletando dados relevantes para agregar valor e precisão às estratégias, como é o caso do Liferay. O [Liferay](/tag/liferay/) é a solução mais arrojada no mercado de plataformas de experiência digital.
 
 Conforme vimos ao longo deste post, migrar para uma Plataforma de Experiência Digital parece inevitável, posto que os avanços tecnológicos tendem a aperfeiçoar cada vez mais a maneira com as empresas e as pessoas, de modo geral, se conectam digitalmente.
 

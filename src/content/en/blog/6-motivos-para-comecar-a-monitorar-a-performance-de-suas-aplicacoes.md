@@ -52,6 +52,6 @@ Efficient systems offer quality and are excellent for keeping employees and cust
 ## Conclusion
 
 If you want to know what's happening in your systems/applications, it's important that you know the... **Application Performance**This solution can provide you with clear metrics about what is happening, in real time, and this can generate various technical and business insights as well.  
-There are several companies that offer solutions in this area, such as Microsoft and IBM. Here at Vertigo, we work with... [dynaTrace](/en/partnerships/dynatrace), which is a tool considered [leader according to Gartner](http://apmblog.dynatrace.com/2015/12/23/dynatrace-in-leaders-quadrant-of-2015-gartner-magic-quadrant-for-application-performance-monitoring-apm/).
+There are several companies that offer solutions in this area, such as Microsoft and IBM. Here at Vertigo, we work with... [dynaTrace](/en/parceiros/), which is a tool considered [leader according to Gartner](http://apmblog.dynatrace.com/2015/12/23/dynatrace-in-leaders-quadrant-of-2015-gartner-magic-quadrant-for-application-performance-monitoring-apm/).
 To build knowledge, improve internal processes, and increase your team's satisfaction, APM is a low-cost investment capable of delivering a guaranteed return for your business.
 Interested in this amazing technology? Subscribe to our newsletter and stay up-to-date on our APM content!

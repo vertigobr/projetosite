@@ -36,7 +36,7 @@ Sendo assim, a parceria entre as empresas visa oferecer ao mercado a eficiência
 
 *“A parceria com a Vertigo proporcionará a empresas de diversos segmentos o acesso a processamento em tempo real das transações com Inteligência Artificial e Machine Learning, além de  visualização de dados de forma intuitiva, habilitando-as a desenvolver soluções antifraude, supply chain, visão 360 do cliente e muito mais a partir da compreensão dos dados conectados e de seu contexto.”*, comenta **André Serpa, Vice-presidente América Latina Neo4j**.
 
-O trabalho em conjunto entre a [Vertigo e a Neo4j](/parcerias/neo4j/) representa um passo importante para empresas que buscam uma vantagem competitiva através da análise profunda de vínculo de seus dados e do desenvolvimento de aplicações de alto desempenho.
+O trabalho em conjunto entre a [Vertigo e a Neo4j](/parceiros/) representa um passo importante para empresas que buscam uma vantagem competitiva através da análise profunda de vínculo de seus dados e do desenvolvimento de aplicações de alto desempenho.
 
 ### Sobre a Vertigo Tecnologia
 

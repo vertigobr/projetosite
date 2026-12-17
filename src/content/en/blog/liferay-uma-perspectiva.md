@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-When choosing a digital experience platform, such as [Liferay](/en/Liferay/) , for your company, several important factors should be considered. In many cases, for security reasons, managers like to learn more about the company responsible for the technology they intend to adopt.
+When choosing a digital experience platform, such as [Liferay](/en/tag/liferay/) , for your company, several important factors should be considered. In many cases, for security reasons, managers like to learn more about the company responsible for the technology they intend to adopt.
 
 With that in mind, we wrote this article that tells a bit of the story and inspiring journey of Liferay, from its creation, as well as the evolution of its products to the current versions.
 

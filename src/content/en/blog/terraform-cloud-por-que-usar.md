@@ -31,7 +31,7 @@ Therefore, Terraform allows you to easily provision infrastructure in multi-clou
 
 HashiCorp recently implemented a list of updates to Terraform Cloud, with features that even include a free plan; see more details in this article.
 
-Companies considering implementing a solution that utilizes a hybrid or multi-cloud environment will be very interested in learning about and trying Terraform, which is part of Vertigo Tecnologia's [portfolio of solutions .](/en/partnerships/hashicorp/)
+Companies considering implementing a solution that utilizes a hybrid or multi-cloud environment will be very interested in learning about and trying Terraform, which is part of Vertigo Tecnologia's [portfolio of solutions .](/en/parceiros/)
 
 ## Advantages of automating your infrastructure with Terraform
 
@@ -57,7 +57,7 @@ Within Terraform's paid plans, we have **Terraform Cloud Standard** , which is h
 
 Terraform **Cloud Plus** offers everything at the Standard level, plus additional features for continuous infrastructure management.
 
-For more details, speak to one of [our specialists](/en/us/).
+For more details, speak to one of [our specialists](/en/sobre/).
 
 ### For customers already using Terraform Cloud.
 
@@ -73,4 +73,4 @@ Does your company need a cloud solution that helps reduce costs and offers a sec
 
 Vertigo Tecnologia specializes in cloud-native solutions like HashiCorp Cloud, bringing greater security and satisfaction to its partners.
 
-Speak to our [team of experts;](/en/us/) we're ready to answer your questions.
+Speak to our [team of experts;](/en/sobre/) we're ready to answer your questions.

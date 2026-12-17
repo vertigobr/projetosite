@@ -31,4 +31,4 @@ The outcome of the meeting was extremely positive, and all participants left the
 
 Vertigo thanks everyone for their participation and dedication to the event, because the company's success does not depend on numbers, but on the people who are our greatest asset.
 
-Want to learn more about [Vertigo Tecnologia's solutions](/en/solutions/) ? Talk to our sales team and schedule a meeting.
+Want to learn more about [Vertigo Tecnologia's solutions](/en/solucoes/) ? Talk to our sales team and schedule a meeting.

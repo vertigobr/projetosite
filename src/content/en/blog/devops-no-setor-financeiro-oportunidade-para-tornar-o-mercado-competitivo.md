@@ -24,13 +24,13 @@ As one of the areas with the greatest challenges in the adoption of digital secu
 
 With the growing demand for Digital Transformation in the sector, several fintechs aligned with agile methodologies, such as DevOps, have emerged in the field of financial operations. The term fintech refers to technology and innovation applied to the development of financial service solutions, which explains the direct competition between traditional banks and fintechs that has emerged in recent years.
 
-This competition has fueled the search for intelligent solutions within the financial sector, and the [DevOps culture](/en/DevOps-and-Kubernetes%3A-an-efficient-and-complementary-duo./) is more present than ever as a growth tool in this scenario.
+This competition has fueled the search for intelligent solutions within the financial sector, and the [DevOps culture](/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/) is more present than ever as a growth tool in this scenario.
 
 We prepared this article to show how DevOps is an opportunity to make companies in the financial sector increasingly prepared to compete for a prominent place in the global market and offer better services to their clients. Enjoy your reading!
 
 **Read more**
 
-- [The importance of digital security and data privacy.](/en/The-importance-of-digital-security-and-data-privacy./)
+- [The importance of digital security and data privacy.](/en/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/)
 
 ## Traditional financial market vs. Fintechs
 
@@ -63,7 +63,7 @@ With the arrival of DevOps, the financial sector began to incorporate Digital Tr
 
 Adopting a DevOps culture means bridging the gap between operations and development teams and eliminating bottlenecks, fostering collaboration and improved communication between both groups.
 
-From this perspective, developing [cloud-native](/en/Cloud-native%3A-do-you-know-the-difference-between-the-types-of-clouds/) projects to operate with greater scalability, adopting solutions like [Mirantis Kubernetes](/en/Kubernetes-solutions-with-Mirantis/) and many others that are [trending in the IT market for 2022](/en/digital-transformation-gartner-reveals-strategic-technology-trends-for-2022/) , are important steps within the Digital Transformation process.
+From this perspective, developing [cloud-native](/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/) projects to operate with greater scalability, adopting solutions like [Mirantis Kubernetes](/en/solucoes-kubernetes-com-a-mirantis/) and many others that are [trending in the IT market for 2022](/en/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/) , are important steps within the Digital Transformation process.
 
 Adopting DevOps brings several benefits. Here are some that are already present in various companies in the financial sector:
 
@@ -73,7 +73,7 @@ Adopting DevOps brings several benefits. Here are some that are already present 
 - Greater clarity and transparency in decision-making;
 - Increased cooperation between infrastructure and development teams;
 - Improved application performance;
-- [Implementation of observability](/en/Applying-observability-in-Kubernetes/) during the course of the project.
+- [Implementation of observability](/en/aplicando-a-observabilidade-no-kubernetes/) during the course of the project.
 
 ## Vertigo Tecnologia specializes in intelligent solutions aligned with DevOps culture.
 
@@ -87,4 +87,4 @@ Does your company want to adopt a DevOps culture? Talk to our experts; we're rea
 
 **Read also**
 
-- [DevOps: Is your company ready to implement it?](/en/Is-your-company-prepared-to-implement-DevOps/)
+- DevOps: Is your company ready to implement it?

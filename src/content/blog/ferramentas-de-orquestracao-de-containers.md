@@ -35,7 +35,7 @@ Seus principais objetivos são:
 - Cuidar do ciclo de vida dos containers de forma autônoma, subindo e distribuindo, conforme nossas especificações ou demandas;
 - Gerenciar volumes e rede, que podem ser locais ou no cloud provider de sua preferência.
 
-A popularidade deste tipo de solução cresceu nos últimos anos, acompanhando o crescimento da prática de conteinerização de aplicações, microsserviços e adoção de [DevOps](/devops).
+A popularidade deste tipo de solução cresceu nos últimos anos, acompanhando o crescimento da prática de conteinerização de aplicações, microsserviços e adoção de [DevOps](/tag/devops/).
 
 Ainda tem dúvidas sobre o [que é DevOps](/o-que-e-devops)? Confira o nosso artigo e saiba mais.
 
@@ -45,7 +45,7 @@ No fim de 2017, uma pesquisa da Cloud Native Computing Foundation, buscou saber 
 
 ## A importância de escolher uma boa ferramenta de orquestração de container
 
-A adoção de containers [Docker](/docker) em diversas companhias fez com que o nível de requisitos de segurança e robustez tecnológica aumentasse consideravelmente. O Docker provou-se perfeito para criar ambientes de sistemas que atendam a diferentes estágios de desenvolvimento (testes, homologação e produção). Apesar de toda essa infraestrutura, restava a dúvida: será que o Docker conseguiria administrar o ambiente de **produção**?
+A adoção de containers [Docker](/tag/docker/) em diversas companhias fez com que o nível de requisitos de segurança e robustez tecnológica aumentasse consideravelmente. O Docker provou-se perfeito para criar ambientes de sistemas que atendam a diferentes estágios de desenvolvimento (testes, homologação e produção). Apesar de toda essa infraestrutura, restava a dúvida: será que o Docker conseguiria administrar o ambiente de **produção**?
 
 Imagine a seguinte situação:
 

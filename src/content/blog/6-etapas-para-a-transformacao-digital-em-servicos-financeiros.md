@@ -52,7 +52,7 @@ Esteiras de construção, testes e entrega de releases de software são apenas p
 
 ### **3- Use APIs como diferencial competitivo**
 
-O uso de [API](/integracao-de-sistemas-e-gerenciamento-de-apis/) é muito mais do que marcar um check na lista de tarefas para seu processo de desenvolvimento digital. Uma estratégia de API moderna traz benefícios de tecnologias de dispositivos móveis, sociais e em nuvem. Ou seja, fomenta a criação de novos negócios.
+O uso de API é muito mais do que marcar um check na lista de tarefas para seu processo de desenvolvimento digital. Uma estratégia de API moderna traz benefícios de tecnologias de dispositivos móveis, sociais e em nuvem. Ou seja, fomenta a criação de novos negócios.
 O gerenciamento de APIs eficaz é peça fundamental no desenvolvimento do Open Banking, permitindo a integração de serviços financeiros às diferentes jornadas digitais dos clientes e reduzindo a diferença de informações entre os prestadores de serviços, favorecendo o surgimento de novos modelos de negócios e de novas formas de relacionamento entre instituições e seus clientes e parceiros.
 O Open Banking é um modelo de negócio que funciona de uma forma diferente: a empresa disponibiliza interfaces baseadas em APIs para que outras organizações possam criar aplicativos que agreguem valor aos serviços do negócio. Isto pode ser particularmente desafiador para instituições financeiras que têm uma longa história de fusões e aquisições ou são sobrecarregadas por sistemas legados.
 
@@ -98,6 +98,6 @@ Quando o assunto é serviço financeiro, diversas são as ferramentas que transf
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

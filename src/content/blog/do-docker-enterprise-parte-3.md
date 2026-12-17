@@ -348,7 +348,7 @@ curl -LH "Host: cafe.apps.devops.mycompany.com" <load-balancer-ip>
 
 Uma vez que fazemos o deploy com as configurações e anotações apropriadas, o controlador ingress e o resultado do load balancer devem durar pra sempre. Todos os outros recursos podem ir e vir (pod, Services e deployments).
 
-Esta série de artigos demonstra de forma fácil e transparente como o Docker Enterprise pode funcionar na cloud da DigitalOcean. Kubernetes não precisa ser um pesadelo, nem você deveria desistir do [Swarm mode](/docker-kubernetes-mesos/) apenas porque todos estão pulando da ponte.
+Esta série de artigos demonstra de forma fácil e transparente como o Docker Enterprise pode funcionar na cloud da DigitalOcean. Kubernetes não precisa ser um pesadelo, nem você deveria desistir do [Swarm mode](/docker-kubernetes-mesos-orquestracao-de-containers/) apenas porque todos estão pulando da ponte.
 
 Divirta-se com o Docker Enterprise na DigitalOcean!
 

@@ -93,12 +93,12 @@ Get the case study for free now and understand the Digital Transformation proces
 
 2
 
-](/en/materials/?jsf=jet-engine:cases&pagenum=2)[
+](/en/materiais/?jsf=jet-engine:cases&pagenum=2)[
 
 3
 
-](/en/materials/?jsf=jet-engine:cases&pagenum=3)[
+](/en/materiais/?jsf=jet-engine:cases&pagenum=3)[
 
 Next
 
-](/en/materials/?jsf=jet-engine:cases&pagenum=2)
+](/en/materiais/?jsf=jet-engine:cases&pagenum=2)

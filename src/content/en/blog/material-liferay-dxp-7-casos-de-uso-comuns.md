@@ -145,7 +145,7 @@ Companies need to be able to quickly create the personalized experiences their c
 
 AGIA believes that the insurance and benefits it offers to each of its 30 million customers need to be personalized to their individual needs. However, this philosophy did not extend to the digital experiences the company provided. Its existing systems were unable to provide the same level of flexibility and personalization for the company's digital experiences.
 
-To overcome this challenge, AGIA used [Liferay](/en/Liferay-DXP-for-insurance-companies/) to:
+To overcome this challenge, AGIA used Liferay to:
 
 - Reduce maintenance and support costs with easily customizable websites, even for corporate users.
 - To improve the website's usability, making the experience simple and optimized.
@@ -175,7 +175,7 @@ Using Liferay, the university developers were able to:
 
 ## **Would you like to know what we can do for your business?**
 
-While these are common use cases for [Liferay](/en/liferay-dxp-7-4-all-about-the-digital-experience-platform/) , we know that every company has its own unique and complex challenges. Here's how you can leverage Liferay's flexibility to meet your organization's goals.
+While these are common use cases for [Liferay](/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/) , we know that every company has its own unique and complex challenges. Here's how you can leverage Liferay's flexibility to meet your organization's goals.
 
 Liferay helps organizations solve their business challenges in creating digital experiences across the web, mobile devices, and other channels, offering intranet, commerce, portal, system integration solutions, and much more. Our platform is open source, enabling greater innovation, reliability, and security.
 
@@ -191,4 +191,4 @@ Vertigo Tecnologia is a pioneering company in Latin America and the second in th
 
 With over two decades of market experience, we have successfully helped companies in the public and private sectors to excel on the global stage.
 
-If you are looking for the best solution for your company, contact our [sales team](/en/us/) . We will be happy to help you!
+If you are looking for the best solution for your company, contact our [sales team](/en/sobre/) . We will be happy to help you!

@@ -88,7 +88,7 @@ A fidelidade do cliente que compra pela internet costuma estar atrelada a preço
 
 O sucesso de uma promoção online depende, dentre outros fatores, do alinhamento da equipe de marketing com a equipe de TI. A adoção de uma solução de monitoramento de performance de aplicação promove verdadeira revolução nas TIs corporativas. Além de mitigar os riscos das campanhas, gera valiosas métricas para se promover a melhoria contínua dos ambientes virtuais.
 
-A **Vertigo** é especializada em ajudar empresas a obter todos os benefícios da solução de APM que mais cresce no mercado. A [Dynatrace](/dynatrace/) é líder no quadrante mágico do Gartner e é utilizada pelas empresas mais digitais do mundo. Com a Vertigo e a Dynatrace, problemas são detectados em 94% menos tempo.
+A **Vertigo** é especializada em ajudar empresas a obter todos os benefícios da solução de APM que mais cresce no mercado. A [Dynatrace](/tag/dynatrace/) é líder no quadrante mágico do Gartner e é utilizada pelas empresas mais digitais do mundo. Com a Vertigo e a Dynatrace, problemas são detectados em 94% menos tempo.
 
 ## **Quer uma demonstração ao vivo do Dynatrace?**
 

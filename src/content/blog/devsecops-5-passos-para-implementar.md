@@ -96,7 +96,7 @@ Sua empresa precisa desenvolver soluções baseadas em sólidos pilares de segur
 
 A Vertigo tem os melhores profissionais para a implantação da cultura DevSecOps, veja o nosso portfólio de serviços com o foco na segurança da sua empresa desde a etapa inicial.
 
-A [solução Vault](/parcerias/hashicorp/), da Hashicorp, possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais. Invista em segurança interna contínua e integrada e tenha ciclos de desenvolvimento e entrega curtos e frequentes, para obter melhores resultados.
+A [solução Vault](/parceiros/), da Hashicorp, possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais. Invista em segurança interna contínua e integrada e tenha ciclos de desenvolvimento e entrega curtos e frequentes, para obter melhores resultados.
 
 Entre em contato com o nosso time, realize a automação de segurança e a proteção dos seus dados através das nossas soluções. Teremos prazer em te ajudar a ser uma empresa mais segura e caminharmos juntos no processo de Transformação Digital para líderes inovadores!
 

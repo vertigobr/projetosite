@@ -37,7 +37,7 @@ Sendo assim, a infraestrutura cloud da sua empresa que é gerenciada pelo Terraf
 
 Ter liberdade de escolha é importante, pois proporciona flexibilidade e se adequa a vários modelos de negócio. O objetivo da ferramenta é justamente facilitar e dar escalabilidade para as empresas.
 
-A [solução da HashiCorp](/parcerias/hashicorp/) é uma ferramenta que entrega uma infraestrutura em código, proporcionando mais facilidade e agilidade para a equipe de infra manter as configurações ideias.
+A [solução da HashiCorp](/parceiros/) é uma ferramenta que entrega uma infraestrutura em código, proporcionando mais facilidade e agilidade para a equipe de infra manter as configurações ideias.
 
 ## Minha infraestrutura em nuvem roda de qualquer lugar?
 

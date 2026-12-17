@@ -26,7 +26,7 @@ In the context of a graph database, relationships are more intuitive, with entit
 
 Furthermore, graphs are compatible with data model-based applications where integration is important. By modeling data through vertices and edges, these databases facilitate the representation of complex contexts and naturally define the relationships between entities in the database.
 
-Vertigo Tecnologia and [Neo4j](/en/partnerships/neo4j/) have begun a partnership aimed at offering the market graph-oriented data analysis solutions for the development of high-performance applications.
+Vertigo Tecnologia and [Neo4j](/en/parceiros/) have begun a partnership aimed at offering the market graph-oriented data analysis solutions for the development of high-performance applications.
 
 Check out our article and understand how graph databases can be useful. Happy reading!
 
@@ -84,8 +84,8 @@ The fundamental distinctions between a graph-based database and a relational dat
 
 Vertigo Tecnologia has been operating in the technology market for over 20 years, bringing digital transformation to companies in the public and private sectors.
 
-Through our [partnership with Neo4j](/en/Vertigo-Tecnologia-and-Neo4J-announce-strategic-partnership-in-data-analytics./) , we provide our team of specialists, focused on best development practices using agile methodologies and the implementation of digital experience platforms and cloud solutions through DevSecOps and [Platform Engineering](/en/partnerships/Veecode-platform/) culture.
+Through our [partnership with Neo4j](/en/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/) , we provide our team of specialists, focused on best development practices using agile methodologies and the implementation of digital experience platforms and cloud solutions through DevSecOps and [Platform Engineering](/en/parceiros/) culture.
 
 We partner with innovative leaders who seek to build an agile operation capable of implementing new strategies, experimenting with business models, and creating new solutions through the adoption of digital technologies.
 
-Speak to our [sales team](/en/us/) ; we are ready to answer your questions.
+Speak to our [sales team](/en/sobre/) ; we are ready to answer your questions.

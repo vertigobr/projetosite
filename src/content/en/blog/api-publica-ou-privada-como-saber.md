@@ -124,9 +124,9 @@ We are nearing the end of our content on **Public and Private APIs** . We hope y
 
 We have more content on this topic, and many others, on our page that are excellent for understanding the world of APIs. See the list below:
 
-- [The Government and its APIs](/en/How-APIs-can-be-useful-to-the-government.)
-- [API Gateway or API Manager?](/en/API-gateway-or-API-management)
-- [The Value of APIs for Retail](/en/the-value-of-APIs-for-retail)
+- The Government and its APIs
+- [API Gateway or API Manager?](/en/api-gateway-ou-api-management/)
+- [The Value of APIs for Retail](/en/o-valor-das-apis-para-o-varejo/)
 
 Feel free to comment on the content in the box below. **It's time to advance your knowledge of APIs.** We are providing a great resource that will give you a very strategic overview of this very important topic: " *How to use APIs to modernize your legacy systems* ". **Click on the image below to access the material.**
 

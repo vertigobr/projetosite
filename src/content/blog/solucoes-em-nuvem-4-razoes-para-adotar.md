@@ -45,4 +45,4 @@ Por exemplo, se a empresa sofre um incidente (um incêndio, por exemplo), sua in
 
 Com escalabilidade tecnológica, com mais segurança e mobilidade, com a equipe de TI voltada para a criação de soluções estratégicas, além da redução significativa de custos, a empresa se torna muito mais competitiva.
 Em outras palavras, a cloud computing melhora a produtividade, agiliza e otimiza os processos, dá mais possibilidades de comunicação e conhecimento do mercado. Empresas que investem na computação em nuvem estão muito mais preparadas para competir e avançar em direção ao crescimento.
-O que você achou desses benefícios? Vai desenvolver alguma solução em Cloud e quer ajuda de um especialista?  Deixe seu comentário e entre em [contato conosco da Vertigo](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=4VantagensCloudComputing)
+O que você achou desses benefícios? Vai desenvolver alguma solução em Cloud e quer ajuda de um especialista?  Deixe seu comentário e entre em [contato conosco da Vertigo](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=4VantagensCloudComputing)

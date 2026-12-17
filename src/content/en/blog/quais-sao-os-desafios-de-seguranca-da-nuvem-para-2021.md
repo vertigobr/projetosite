@@ -28,7 +28,7 @@ To ensure you're prepared for the rapidly approaching cloud-native future, we've
 Many organizations understand the inherent risk in using dozens of security products to manage cloud infrastructure. Even a small company might manage 15 to 20 separate tools. However, some of the largest organizations often find themselves overwhelmed by the effort of managing hundreds of products.
 Security teams are eager for solutions that provide clarity on the risks of their cloud presence. Most organizations use multiple cloud providers, in addition to their own private clouds or on-premise hardware. This hybrid operating model is a security problem that many providers are still unable to solve.
 Starting this year, we will begin to see the emergence of cloud-native security platforms that will allow teams to manage public, private, and hybrid clouds from a single administration console.
-Standalone security solutions will be connected to these comprehensive platforms. Features such as governance and compliance, threat detection and response, container security, data loss prevention, and... [serverless security](/en/Avoiding-antipatterns-in-serverless-environments-with-observability./) They will be on a single panel.
+Standalone security solutions will be connected to these comprehensive platforms. Features such as governance and compliance, threat detection and response, container security, data loss prevention, and... serverless security They will be on a single panel.
 
 - ### Machine Learning will need to evolve.
 
@@ -40,13 +40,13 @@ A great example of its use would be in the area of ​​identity and access man
 
 Most organizations already understand the tactical benefits of *Shift Left Test*However, its adoption has been slow. Nevertheless, as cloud security consolidation progresses and cloud-native security platforms become more commonplace, security and DevOps teams will have a more viable path.
 These platforms will provide the ability to connect security to the construction pipeline and ensure independent protection across all clouds.
-Many companies are adopting the [Infrastructure as Code (IaC)](/en/Infrastructure-as-code%3A-a-competitive-advantage-in-retail./) As teams try to automate their cloud build processes further, they can avoid manually creating and configuring infrastructure in favor of writing code – IaC templates are a great way to consistently apply security standards.
+Many companies are adopting the [Infrastructure as Code (IaC)](/en/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/) As teams try to automate their cloud build processes further, they can avoid manually creating and configuring infrastructure in favor of writing code – IaC templates are a great way to consistently apply security standards.
 Security platforms can scan IaC models for issues in the build pipeline and also offer automated remediation to quickly resolve any security problems in the cloud-native environment.
 
 - ### Provider consolidation will increase visibility.
 
 The widespread adoption of a multicloud strategy creates visibility issues. As they move forward, security teams and IT leaders will continue to look for ways to regain the level of visibility they previously enjoyed in the past. *on premise*Highly dynamic cloud resources make visibility difficult.
-However, security platforms that utilize cloud provider APIs will offer a richer context for cloud-native workloads, including [containers](/en/The-importance-of-container-security-and-microservices-for-insurance-companies./)serverless and PaaS. 
+However, security platforms that utilize cloud provider APIs will offer a richer context for cloud-native workloads, including [containers](/en/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/)serverless and PaaS. 
 
 ## Prepare today for the future of cloud-native security.
 
@@ -79,7 +79,7 @@ This allows you to protect confidential data with centralized key management and
 
 The expansion of the cloud-native approach is only set to increase! It accelerates the development of solutions and simplifies their maintenance. Organizations begin to build a new culture, practices, and tools that, combined with autonomous teams and software supply chain automation, promote frequent changes in an agile and secure way.
 We at Vertigo Tecnologia are here to guide you on this journey to the future of technology! As official Hashicorp partners, we utilize the most modern technologies to ensure the security of your cloud, transforming your IT into a catalyst for innovation.
-Count on our excellence to help you with your digital challenges in the digital transformation process. [talk to our experts.](/en/us/)
+Count on our excellence to help you with your digital challenges in the digital transformation process. [talk to our experts.](/en/sobre/)
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 

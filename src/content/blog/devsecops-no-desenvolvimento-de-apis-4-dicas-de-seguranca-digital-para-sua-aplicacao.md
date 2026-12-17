@@ -26,7 +26,7 @@ Veja a seguir algumas dicas que podem ajudar a sua empresa a implementar uma est
 
 ## DevSecOps: o que ele resolve?
 
-O DevSecOps torna a preocupação com segurança o pilar principal para o desenvolvimento de aplicações e [integração de APIs](/parcerias/veecode-platform/) dentro da empresa.
+O DevSecOps torna a preocupação com segurança o pilar principal para o desenvolvimento de aplicações e [integração de APIs](/parceiros/) dentro da empresa.
 
 Antes de mais nada, precisamos entender que o DevSecOps não é uma ferramenta ou um software, trata-se de uma cultura que surgiu com base no DevOps, sendo uma associada a outra e que engloba diversas áreas.
 
@@ -58,7 +58,7 @@ Assim, a empresa terá uma base para criação de estratégias DevSecOps que pod
 
 ### 3 – Utilize soluções DevSecOps
 
-Através de poderosas ferramentas, implementar o DevSecOps fica muito mais simples. O [HashiCorp Vault](/parcerias/hashicorp/), presente nas soluções da Vertigo Tecnologia, é uma excelente opção para quem deseja aumentar o nível de segurança.
+Através de poderosas ferramentas, implementar o DevSecOps fica muito mais simples. O [HashiCorp Vault](/parceiros/), presente nas soluções da Vertigo Tecnologia, é uma excelente opção para quem deseja aumentar o nível de segurança.
 
 Ter um controle de acesso a senhas com políticas de segurança rígidas, é um dos principais recursos das soluções da HashiCorp.
 

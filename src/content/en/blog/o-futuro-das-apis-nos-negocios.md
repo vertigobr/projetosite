@@ -20,13 +20,13 @@ seo:
 
 The way technology changes the logic of our lives is impressive. Currently, we are so immersed in the Digital Age that it's impossible (I dare say) to do anything without a smartphone and the internet. Technology has also changed the logic of doing business. To discuss this topic, this text will focus on a major player in the technology agenda: APIs.
 
-[If you don't know much about the subject, we recommend the super comprehensive article "What is an API".](/en/What-is-API-Understand-it-in-a-simple-way./)
+[If you don't know much about the subject, we recommend the super comprehensive article "What is an API".](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 The advancement of technology is so great that it is even altering the role of IT teams in companies. It's not yet possible to generalize this movement, as there are still companies that opt ​​for more traditional ways of managing their technology sectors. This occurs due to a lack of investment capacity or simply a lack of courage to change.
 
 In the financial sector, there is a movement that is beginning to (perhaps by force) make IT move.
 
-[Our content on Blockchain can help you better understand this text. See our article and learn more about the subject.](/en/What-is-blockchain-and-how-does-it-help-generate-business/)
+[Our content on Blockchain can help you better understand this text. See our article and learn more about the subject.](/en/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios/)
 
 In today's world, a modern and agile IT department needs to be more strategic than operational. To achieve this, we need to focus on ways to remove complexities from IT operations. APIs are very helpful in this regard, providing opportunities for new business, as we will see below. The following arguments can be fundamental for you as you develop a business strategy. Stay with us!
 
@@ -36,7 +36,7 @@ One sector that has significantly changed its operational logic thanks to APIs i
 
 We've seen in previous content about APIs that they are widely used in our purchasing processes, integrating a product's website with a payment processor such as credit cards and banks.
 
-[You'll love this article about using APIs in retail!](/en/the-value-of-APIs-for-retail/)
+[You'll love this article about using APIs in retail!](/en/o-valor-das-apis-para-o-varejo/)
 
 APIs are evolving and changing our payment experience. This brings with it the demands of customers, who require digital payment services that are secure, interconnected, and intelligent. All of this is being made possible thanks to an API- **First** ***approach***.
 

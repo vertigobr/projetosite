@@ -276,7 +276,7 @@ Recomendamos que você aplique esses princípios e técnicas em suas implantaç�
 
 ## Quer utilizar Kubernetes na sua empresa?
 
-A Vertigo, parceira estratégica de [grandes empresas](/parcerias/) há mais de duas décadas, entende a importância da observabilidade no processo de construção de projetos em modelos de negócio bem-sucedidos. Uma solução para orquestração de containers como o [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) pode oferecer inúmeras vantagens para sua empresa.
+A Vertigo, parceira estratégica de [grandes empresas](/parceiros/) há mais de duas décadas, entende a importância da observabilidade no processo de construção de projetos em modelos de negócio bem-sucedidos. Uma solução para orquestração de containers como o [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) pode oferecer inúmeras vantagens para sua empresa.
 
 Através da utilização de Kubernetes, é possível automatizar a implantação, o dimensionamento e a gestão de aplicações containerizadas, garantindo que seus aplicativos estejam sempre disponíveis e com alto desempenho. Ao utilizar soluções Kubernetes oferecidas por parceiros como Docker e Weaveworks, a Vertigo pode ajudar sua empresa a obter uma transformação digital de sucesso.
 

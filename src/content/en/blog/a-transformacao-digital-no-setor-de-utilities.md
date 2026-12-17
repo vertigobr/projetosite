@@ -18,13 +18,13 @@ seo:
   robots: "index, follow"
 ---
 
-As a result of the crisis triggered by the Covid-19 pandemic, several markets accelerated their [Digital Transformation](/en/Digital-transformation-and-its-contribution-to-the-consumer-goods-market./) processes on a global scale. In Brazil, the utilities sector, comprised of essential services for society such as gas, energy, and water, was no exception.
+As a result of the crisis triggered by the Covid-19 pandemic, several markets accelerated their [Digital Transformation](/en/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/) processes on a global scale. In Brazil, the utilities sector, comprised of essential services for society such as gas, energy, and water, was no exception.
 
 Social isolation has led to a need for companies to reinvent themselves, requiring them to invest in technology to streamline customer service and resolve issues without the need for face-to-face contact.
 
 In this article, we will explore the impacts of the pandemic on the sector and explore the alternatives available to companies to accelerate innovation, improving their processes through system modernization, and ultimately offering better services to society.
 
-It's worth noting that we've already discussed digital transformation in the public sector here on the blog, as part of our special coverage on the impacts of the pandemic on different sectors. If you'd like to learn more about this topic, you can check out the article [here](/en/digital-transformation-in-the-public-sector/).
+It's worth noting that we've already discussed digital transformation in the public sector here on the blog, as part of our special coverage on the impacts of the pandemic on different sectors. If you'd like to learn more about this topic, you can check out the article [here](/en/transformacao-digital-no-setor-publico/).
 
 ## The Covid-19 pandemic and its impacts on the Utilities sector.
 
@@ -68,7 +68,7 @@ Integrating your company's different communication channels is an almost mandato
 
 When you need to contact an electricity company to obtain a duplicate copy of your electricity bill, in addition to mobile applications, it's also likely that by calling the phone, the system will identify your data through an API that reads your phone number and connects it to the registration.
 
-Vertigo is a [Liferay Platinum Service Partner](/en/Vertigo-Liferay-Platinum/) and offers best-in-class omnichannel solutions to deliver amazing experiences throughout the customer service journey, through [Liferay DXP](/en/projects/5-ways-insurance-companies-can-succeed-through-Liferay-DXP/).
+Vertigo is a [Liferay Platinum Service Partner](/en/vertigo-liferay-platinum/) and offers best-in-class omnichannel solutions to deliver amazing experiences throughout the customer service journey, through [Liferay DXP](/en/materiais/).
 
 **Shared economy**
 

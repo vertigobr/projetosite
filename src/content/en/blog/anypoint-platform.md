@@ -31,11 +31,11 @@ Therefore, read this article to the end if you are interested in understanding w
 
 In 2013, MuleSoft created the Anypoint Platform, which is an enterprise platform for creating APIs, integrations, and application networks.
 
-MuleSoft's evolution began with the Enterprise Service Bus ( [ESB](/en/everything-about-esb/) ) solution , previously offered exclusively on-premise.
+MuleSoft's evolution began with the Enterprise Service Bus ( [ESB](/en/tudo-sobre-esb/) ) solution , previously offered exclusively on-premise.
 
 Next, it moves to the cloud model with the creation of CloudHub, whose distinguishing feature is allowing the ESB to be managed in the cloud.
 
-[Click here to learn all about ESB.](/en/everything-about-esb/)
+[Click here to learn all about ESB.](/en/tudo-sobre-esb/)
 
 Finally, it creates the **Anypoint Platform: a much more complex tool, whose functions are geared towards supporting APIs (from creation to lifecycle management) and their integrations.** This tool has the advantage of performing on-premise, cloud, or hybrid integrations.
 
@@ -142,6 +142,6 @@ At this point, the reader may be convinced of the benefits of acquiring the Anyp
 
 In this sense, having specialized consulting services guides the digital transformation process in a safe and assertive way, and also reduces the team's learning curve.
 
-With its expertise in the [Mulesoft](/en/mulesoft/) platform , [Vertigo](/en/) has become the company with the most successful implementation cases in Brazil.
+With its expertise in the [Mulesoft](/en/tag/mulesoft/) platform , [Vertigo](/en/) has become the company with the most successful implementation cases in Brazil.
 
 Would you like a live demonstration of the tool? Fill out the form below and a specialist will contact you shortly.

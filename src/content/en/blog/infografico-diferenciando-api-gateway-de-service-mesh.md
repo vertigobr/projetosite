@@ -28,7 +28,7 @@ Our material, **"Differentiating API Gateway from Service Mesh,"** will help you
 
 ## **What is an API Gateway?**
 
-An [API Gateway](/en/Kong-Gateway%3A-6-tips-to-improve-API-performance./) is a technology designed to facilitate the management and exposure of microservices as managed APIs. This solution acts as an entry point for services, handling important aspects such as security, traffic management, and data analysis. Furthermore, API Gateways are essential for implementing stability standards such as circuit breakers, timeouts, and load balancing/failover, ensuring that services are robust and reliable.
+An [API Gateway](/en/kong-gateway-6-dicas-para-melhorar-performance-da-api/) is a technology designed to facilitate the management and exposure of microservices as managed APIs. This solution acts as an entry point for services, handling important aspects such as security, traffic management, and data analysis. Furthermore, API Gateways are essential for implementing stability standards such as circuit breakers, timeouts, and load balancing/failover, ensuring that services are robust and reliable.
 
 ### **Detailed API Gateway Features**
 
@@ -38,17 +38,17 @@ API management is one of the core functionalities of API Gateways, allowing orga
 
 #### **Robust Security**
 
-At the forefront of API security concerns, [we highlight](/en/zero-trust-security-in-a-devsecops-strategy/) best security practices. API gateways implement multiple layers of security to protect interactions between consumers and services. Authentication and authorization are rigorously managed to ensure that only authorized consumers have access to API functions. Furthermore, encryption is applied both in transit and at rest to protect data against unauthorized interception. Protection against common attacks, such as SQL Injection and Cross-Site Scripting (XSS), is a priority, ensuring that APIs remain resilient to exploitation and abuse attempts.
+At the forefront of API security concerns, [we highlight](/en/seguranca-zero-trust-em-uma-estrategia-devsecops/) best security practices. API gateways implement multiple layers of security to protect interactions between consumers and services. Authentication and authorization are rigorously managed to ensure that only authorized consumers have access to API functions. Furthermore, encryption is applied both in transit and at rest to protect data against unauthorized interception. Protection against common attacks, such as SQL Injection and Cross-Site Scripting (XSS), is a priority, ensuring that APIs remain resilient to exploitation and abuse attempts.
 
 #### **Performance and Resilience**
 
-To ensure that services are as fast as they are reliable, [API Gateways](/en/DevSecCops-in-API-Development%3A-4-Digital-Security-Tips-for-Your-Application/) utilize various performance optimization techniques. Caching is often employed to reduce latency by storing copies of frequently accessed data closer to the end user, thus decreasing the load on backend servers.
+To ensure that services are as fast as they are reliable, [API Gateways](/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/) utilize various performance optimization techniques. Caching is often employed to reduce latency by storing copies of frequently accessed data closer to the end user, thus decreasing the load on backend servers.
 
 Load balancing distributes traffic across multiple servers or service instances to prevent overloading any single server, while failover mechanisms ensure that failures in one component do not cause interruptions to the overall service by automatically redirecting requests to redundant systems.
 
 #### **Monitoring and Analysis**
 
-A comprehensive understanding of how APIs function is crucial for ongoing maintenance and optimization. [API gateways](/en/API-governance%3A-how-to-ensure-high-availability-and-cost-reduction-of-your-services./) are equipped with advanced monitoring and analytics tools that capture a wide range of metrics and operational logs.
+A comprehensive understanding of how APIs function is crucial for ongoing maintenance and optimization. [API gateways](/en/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/) are equipped with advanced monitoring and analytics tools that capture a wide range of metrics and operational logs.
 
 This data allows administrators to observe traffic patterns, response times, and other indicators of system health in real time.
 
@@ -64,7 +64,7 @@ Service Mesh is an infrastructure configured to facilitate efficient and secure 
 
 A Service Mesh enhances the efficiency of communication between an application's services by automating critical aspects of network management. This includes advanced routing processes that can direct traffic based on predefined policies or performance metrics, ensuring that requests are always routed through the most efficient path.
 
-Furthermore, [Service Mesh](/en/Why-API-Gateway-and-Service-Mesh-are-complementary-patterns./) implements automatic failover, which redirects traffic to healthy service instances in case of failures, ensuring high availability. Load balancing is intelligently managed within the mesh, distributing requests equitably among services, which avoids overload points and improves overall system responsiveness.
+Furthermore, [Service Mesh](/en/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/) implements automatic failover, which redirects traffic to healthy service instances in case of failures, ensuring high availability. Load balancing is intelligently managed within the mesh, distributing requests equitably among services, which avoids overload points and improves overall system responsiveness.
 
 #### **Automation of Resilience Policies**
 
@@ -84,12 +84,12 @@ To better understand each point, be sure to check out our material, **["Differen
 
 Although both are used to manage aspects of microservices architecture, they serve distinct purposes. The API Gateway is more focused on exposing and managing APIs, while the Service Mesh handles internal communication between services in a way that minimizes the burden on microservices developers.
 
-- **Focus**: Gateway [API](/en/The-role-of-APIs-in-the-digital-transformation-process-of-society./) It focuses on showcasing services to the outside world; Service Mesh focuses on efficient internal communication.
+- **Focus**: Gateway [API](/en/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/) It focuses on showcasing services to the outside world; Service Mesh focuses on efficient internal communication.
 - **Implementation**API gateways are implemented as an entry point for API traffic, while Service Mesh is implemented as a transparent communication layer between services.
 
 ## **API Gateway or Service Mesh: Which is the best choice for your company?**
 
-Choosing between an [API Gateway](/en/best-practices-for-using-RESTful-APIs/) and a Service Mesh depends on the specific needs of each project. For projects requiring robust management of exposed APIs, especially in customer-facing environments, an API Gateway is the ideal choice. On the other hand, for architectures that require complex and secure internal communication between services, a Service Mesh offers a more suitable solution.
+Choosing between an [API Gateway](/en/melhores-praticas-para-uso-de-api-restful/) and a Service Mesh depends on the specific needs of each project. For projects requiring robust management of exposed APIs, especially in customer-facing environments, an API Gateway is the ideal choice. On the other hand, for architectures that require complex and secure internal communication between services, a Service Mesh offers a more suitable solution.
 
 Both technologies are fundamental for the development and efficient management of modern applications, allowing companies to adapt quickly to changes and maintain high availability and performance of services. If you wish to deepen your knowledge of these technologies, consider downloading our ebook "The Difference Between API Gateways and Service Mesh".
 
@@ -99,4 +99,4 @@ I hope this guide has helped clarify the main differences and uses of API Gatewa
 
 APIs are transforming business models with intelligent and secure solutions. Vertigo Tecnologia, in partnership with Kong, has implemented these solutions through full-stack platforms, integrating API management and Service Mesh.
 
-Our team is ready to guide companies in adopting multi-cloud hybrid microservices and driving digital transformation. The future of digital interactions depends on APIs, which are redefining our lives and work by breaking established paradigms. [Contact us](/en/us/) to explore how we can help your business evolve.
+Our team is ready to guide companies in adopting multi-cloud hybrid microservices and driving digital transformation. The future of digital interactions depends on APIs, which are redefining our lives and work by breaking established paradigms. [Contact us](/en/sobre/) to explore how we can help your business evolve.

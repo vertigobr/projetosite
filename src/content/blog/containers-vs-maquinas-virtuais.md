@@ -72,7 +72,7 @@ Ao escolher o Docker para conteinerizar suas aplicações, a organização tem a
 
 ## Como obter mais informações sobre o Docker?
 
-A Vertigo foi visionária ao se tornar a primeira Consulting Partner da [Docker](/docker/) na América Latina, em 2015.
+A Vertigo foi visionária ao se tornar a primeira Consulting Partner da [Docker](/tag/docker/) na América Latina, em 2015.
 Para a Vertigo, esta é uma parceria estratégica, pois acreditamos que a adoção de containers é a melhor maneira de acelerar a implantação de [Devops](/o-que-e-devops/).
 
 Fizemos um vídeo resumindo e explicando algumas funções do Docker e como esta aplicação pode impactar os resultados da sua empresa.

@@ -24,7 +24,7 @@ Many companies are searching for solutions for effective digital transformation 
 
 The concept of DevOps has many facets and can be explained in different ways in various sources. Some explain DevOps as collaborative processes between development and IT operations. Well, since this means absolutely nothing, let's try to look at its history. *To understand the gains of DevOps, it's important to understand the chaos that preceded it*.
 
-[If you'd like to explore the concept in more depth, check out our content on What is DevOps!](/en/What-is-DevOps/)
+[If you'd like to explore the concept in more depth, check out our content on What is DevOps!](/en/o-que-e-devops/)
 
 In virtually all companies with a traditional IT structure, *sysadmins* (infrastructure/operations professionals) and developers not only form separate operational silos, but also strongly advocate diametrically opposed views on how IT should operate.
 
@@ -50,7 +50,7 @@ With this new approach, adopting DevOps means constantly seeking to automate rep
 
 This new mix of tools, culture, and processes grants teams great freedom to experiment with new technologies and platforms, while also enabling unified management of the entire production process. Containers, for example, have quickly become the ideal delivery model for public, private, or hybrid clouds, but are equally useful in building CI/CD pipelines and provisioning tools on workstations.
 
-[There's a lot of misinformation surrounding application containerization. Check out our content on the subject!](/en/Truths--myths--modernization-of-containerized-applications/)
+There's a lot of misinformation surrounding application containerization. Check out our content on the subject!
 
 ### Practice makes perfect!
 
@@ -70,7 +70,7 @@ This way, you save a lot on automation and delivery resources, and you reduce se
 
 For these reasons, adopting DevOps with container support is an obvious (or even essential) decision. And Vertigo is the only Docker Consulting Partner in Latin America; we're ready to help you.
 
-[Check out our page about Docker CE and EE! Learn all the benefits of this technology!](/en/docker/)
+[Check out our page about Docker CE and EE! Learn all the benefits of this technology!](/en/tag/docker/)
 
 ## How DevOps can leverage your results.
 

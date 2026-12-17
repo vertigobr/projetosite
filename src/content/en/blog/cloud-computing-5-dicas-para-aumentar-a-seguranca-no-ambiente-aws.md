@@ -20,7 +20,7 @@ seo:
 
 Implementing cloud computing solutions is an important step in a digital transformation strategy. By using AWS, companies have access to a widely used service that is synonymous with efficiency.
 
-Therefore, when IT leaders take the first step toward adopting [cloud computing solutions , they need to plan the move with well-defined](/en/Cloud-native-solutions-for-the-financial-sector%3A-the-challenges-of-digital-security./) [DevSecOps](/en/devsecops-5-steps-to-implement/) strategies to avoid compromising applications in the future.
+Therefore, when IT leaders take the first step toward adopting [cloud computing solutions , they need to plan the move with well-defined](/en/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital/) [DevSecOps](/en/devsecops-5-passos-para-implementar/) strategies to avoid compromising applications in the future.
 
 Adopting AWS represents choosing a service that stands out in the market, but it's worth mentioning that some precautions are necessary to use the solution safely and extract the best results for your company.
 
@@ -32,7 +32,7 @@ Following the trend of adopting cloud solutions, the reality is that many compan
 
 This type of action is expected; after all, being attacked almost always requires being connected to a network.
 
-Despite the alarming scenario, it's worth mentioning that the [benefits of adopting a cloud infrastructure](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) far outweigh the risks, thus justifying the investment in cloud-native solutions.
+Despite the alarming scenario, it's worth mentioning that the [benefits of adopting a cloud infrastructure](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) far outweigh the risks, thus justifying the investment in cloud-native solutions.
 
 AWS provides various ways for your company to reap the benefits of a cloud solution while protecting itself from the risks inherent in taking the step toward digital transformation.
 
@@ -64,7 +64,7 @@ As indicated by [AWS](https://aws.amazon.com/pt/blogs/aws-brasil/top-10-dicas-de
 
 When implementing your AWS environment, it is crucial to have experienced and qualified teams to manage the solution.
 
-Therefore, Vertigo Tecnologia [presents experienced professionals](/en/us/) in the cloud solutions market to accompany you throughout the entire process of implementing and maintaining your AWS infrastructure.
+Therefore, Vertigo Tecnologia [presents experienced professionals](/en/sobre/) in the cloud solutions market to accompany you throughout the entire process of implementing and maintaining your AWS infrastructure.
 
 Investing in trusted partners is part of a business strategy that also involves digital security, as it will ensure that your company is constantly monitored for potential emergency actions.
 
@@ -80,6 +80,6 @@ A collaborative culture is essential for good safety practices to be disseminate
 
 With over two decades of experience implementing digital transformation solutions for companies in the public and private sectors, Vertigo Tecnologia understands the importance of data security in a cloud environment.
 
-Therefore, implement your AWS environment securely and achieve better results for your company with Vertigo's team of professionals. Get cloud computing solutions based on the policies of a [DevSecOps](/en/devsecops-ransomware-protection/) strategy.
+Therefore, implement your AWS environment securely and achieve better results for your company with Vertigo's team of professionals. Get cloud computing solutions based on the policies of a [DevSecOps](/en/devsecops-protecao-contra-ransomware/) strategy.
 
 Speak to our sales team; we'd be happy to help you implement a cloud environment.

@@ -20,7 +20,7 @@ seo:
 
 Recentemente o Forrester publicou o relatório **Forrester New Wave ™: Enterprise Container Platform Software Suites, Q4 2018**. O relatório apresenta os principais fornecedores das chamadas **Enterprise Containers Platform (ECP)**.
 
-Foram identificados oito fornecedores mais significativos na categoria – [Docker](/docker/), IBM, Mesosphere, Pivotal, Plataforma9, Rancher Labs, Red Hat e SUSE. O Docker foi classificado como *Leader*.
+Foram identificados oito fornecedores mais significativos na categoria – [Docker](/tag/docker/), IBM, Mesosphere, Pivotal, Plataforma9, Rancher Labs, Red Hat e SUSE. O Docker foi classificado como *Leader*.
 
 Este relatório detalha o desempenho de cada fornecedor em relação a 10 critérios e onde eles estão em relação uns aos outros. Os arquitetos corporativos podem usar essa revisão para selecionar o parceiro certo para suas necessidades de **plataforma de contêiner corporativa.**
 

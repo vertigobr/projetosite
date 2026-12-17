@@ -20,7 +20,7 @@ seo:
 
 ## The Federal Government will mediate IT projects with Cofiex.
 
-[The Digital Transformation](/en/Why-public-institutions-need-digital-transformation./) process in the public sector is gaining momentum through the **Brazil More Digital Program** , a government initiative to encourage technological innovation within public bodies. Proof of this is that on April 20, 2021, the IDB (Inter-American Development Bank) announced the release of up to [US$1 billion](https://www.gov.br/governodigital/pt-br/noticias/linha-de-credito-de-us-1-bilhao-do-bid-apoiara-estados-e-municipios-na-digitalizacao-de-servicos-publicos) for federal, state, and municipal government agencies that have projects to invest in technology.
+[The Digital Transformation](/en/por-que-instituicoes-publicas-precisam-de-transformacao-digital/) process in the public sector is gaining momentum through the **Brazil More Digital Program** , a government initiative to encourage technological innovation within public bodies. Proof of this is that on April 20, 2021, the IDB (Inter-American Development Bank) announced the release of up to [US$1 billion](https://www.gov.br/governodigital/pt-br/noticias/linha-de-credito-de-us-1-bilhao-do-bid-apoiara-estados-e-municipios-na-digitalizacao-de-servicos-publicos) for federal, state, and municipal government agencies that have projects to invest in technology.
 
 But how does the **"More Digital Brazil" program** work in practice? Stay with us until the end of this article, as we will explain this great initiative in detail and how your institution can benefit from this project.
 

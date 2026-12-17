@@ -41,7 +41,7 @@ No total, o Liferay Vision 2021 teve mais de 4 horas de conteúdo ao vivo, trans
 
 Temos orgulho em patrocinar um evento sobre experiências digitais tão importante como o Liferay Vision. A Vertigo é Platinum Partner da Liferay e o 1º DXP Cloud Specialized Partner Latam e entende a importância do movimento de transformação digital para grandes empresas.
 
-O nosso time de especialistas está sempre apostos para apresentar as melhores soluções em Liferay, [DevOps](/indice-de-maturidade-devops/) e [Cloud Native](/solucoes/cloud_native/) para levar inovação às empresas do setor público e privado.
+O nosso time de especialistas está sempre apostos para apresentar as melhores soluções em Liferay, DevOps e [Cloud Native](/solucoes/) para levar inovação às empresas do setor público e privado.
 
 Estamos ansiosos para a próxima edição do Liferay Vision, um evento que nos inspirou e gerou oportunidade de networking.
 

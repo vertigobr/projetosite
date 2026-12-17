@@ -23,7 +23,7 @@ seo:
 In our last article, we showed how franchising principles can be applied in the IT context. This practice can boost your strategy for adopting a new, more efficient operating model. 
 Now we will discuss an equally important aspect: how to establish a strategic discipline of systems integration led by APIs? 
 
-[**Missed this article? No problem! Click here to read the full version.**](/en/new-operating-model/)
+**Missed this article? No problem! Click here to read the full version.**
 
 Many companies realize that the point-to-point integrations needed to build applications tend to accumulate over time. This creates technical debt, a fragile architecture, and an inability to respond quickly to constantly changing business needs.
 
@@ -62,8 +62,8 @@ Therefore, a good way to carry out this process is through a strategy called **A
 ## **Integration between systems with API-led connectivity**
 
 ![](../../../assets/img/2019/07/API-LED-CONNECTIVITY.jpg)
-A **API-led connectivity** It is a term used by [MuleSoft](/en/mulesoft/), which expresses the method of integration between systems based on the adoption of **Public and private APIs** to connect all of a company's systems.
-\[idea\][We've already written an article here on the blog about API-led connectivity. Click here to check it out!](/en/systems-integration/)\[idea\]
+A **API-led connectivity** It is a term used by [MuleSoft](/en/tag/mulesoft/), which expresses the method of integration between systems based on the adoption of **Public and private APIs** to connect all of a company's systems.
+\[idea\]We've already written an article here on the blog about API-led connectivity. Click here to check it out!\[idea\]
 
 In this approach to connectivity, APIs are classified into three types:
 

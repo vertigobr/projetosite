@@ -37,7 +37,7 @@ When we talk about cloud infrastructure, we associate it with a business model t
 
 It's worth mentioning that the benefits of adopting a cloud infrastructure far outweigh the risks, thus justifying the investment in cloud-native solutions.
 
-Cloud solutions like [AWS](/en/AWS-in-Brazil%3A-Cloud-solution-optimizes-infrastructure-and-expands-mobility./) provide various ways for your company to enjoy the advantages of a cloud solution while simultaneously protecting itself from the risks inherent in taking the step towards digital transformation.
+Cloud solutions like [AWS](/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) provide various ways for your company to enjoy the advantages of a cloud solution while simultaneously protecting itself from the risks inherent in taking the step towards digital transformation.
 
 Check out 5 trends for implementing cloud solutions in your company.
 
@@ -71,7 +71,7 @@ The hybrid cloud is responsible for generating greater flexibility for companies
 
 By combining public or private clouds, it is possible to create unified management, orchestration, integration, and portability of workloads.
 
-[Solutions like AWS](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) provide greater flexibility for developing security policies by combining local and remote storage.
+[Solutions like AWS](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) provide greater flexibility for developing security policies by combining local and remote storage.
 
 ## 5 – Edge Computing
 
@@ -83,7 +83,7 @@ By using this cloud computing service, it is possible to reduce latency, thus ge
 
 ## Implement cloud solutions with Vertigo Tecnologia.
 
-Implementing cloud-native solutions for the public and private sectors remains a challenge for companies. Vertigo Tecnologia understands the importance of data security in a cloud environment and has experience in [large-scale projects](/en/materials/).
+Implementing cloud-native solutions for the public and private sectors remains a challenge for companies. Vertigo Tecnologia understands the importance of data security in a cloud environment and has experience in [large-scale projects](/en/materiais/).
 
 Migrate your infrastructure to the cloud using an AWS environment. Gain security and achieve better results for your business with Vertigo's team of professionals.
 

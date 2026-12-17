@@ -32,9 +32,9 @@ Below you can access a video where Larry Dreves, founder and CEO of Janrain, tal
 
                         
 
-There are several solutions on the market ( [Mulesoft](/en/partnerships/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [WSO2](/en/partnerships/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [Oracle](/en/partnerships/oracle?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , IBM, SAP, Tibco, Red Hat, and others) that help integrate data and legacy company systems. Remember that the difficulty lies in bringing together the pieces of information from the marketing, finance, trade, IT, R&D departments, and so on. This information integration can be done via API and in the cloud, and some of the tools mentioned above were created to meet this objective!
+There are several solutions on the market ( [Mulesoft](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [WSO2](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [Oracle](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , IBM, SAP, Tibco, Red Hat, and others) that help integrate data and legacy company systems. Remember that the difficulty lies in bringing together the pieces of information from the marketing, finance, trade, IT, R&D departments, and so on. This information integration can be done via API and in the cloud, and some of the tools mentioned above were created to meet this objective!
 
-In the case of Janrain, they use the [Mulesoft (](/en/partnerships/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente)[Anypoint Platform](/en/partnerships/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) As a central element in this goal of integrating diverse data to create a single view of the customer! We will address two perspectives here: Business and IT.
+In the case of Janrain, they use the [Mulesoft (](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente)[Anypoint Platform](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) As a central element in this goal of integrating diverse data to create a single view of the customer! We will address two perspectives here: Business and IT.
 *Business:* He managed to gather the client's key information, defined which information would be most important, and started with that, but there is a roadmap for evolution, where new information will be part of this data integration.
 *YOU:* By using this tool, they were able to drastically reduce the time it takes to create new connectors, expand the developer community, and encourage the reuse of existing services.
 
@@ -44,7 +44,7 @@ Watch the video, it's interesting and you'll learn about:
 - Examples of connection and systems
 - Integration phases, requirements, fundamentals, limitations, and implementation.
 
-Are you designing a unified customer vision project and need help from a specialist? Contact us at [Vertigo Technology](/en/contact?utm_source=Blog&utm_medium=Post&utm_campaign=LiferayOuWordpress)We can help you choose the best solution!
+Are you designing a unified customer vision project and need help from a specialist? Contact us at [Vertigo Technology](/en/contato/?utm_source=Blog&utm_medium=Post&utm_campaign=LiferayOuWordpress)We can help you choose the best solution!
 Did you enjoy our tips on how to start a holistic customer vision strategy? Subscribe to our newsletter and receive more content directly in your email!
 
 *Text translated and inspired by:* [*blog.Mulesoft*](http://blogs.mulesoft.com/biz/saas/create-better-business-strategies-with-real-time-customer-intelligence/)

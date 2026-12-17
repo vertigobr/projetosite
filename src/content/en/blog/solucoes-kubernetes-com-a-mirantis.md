@@ -23,14 +23,14 @@ Promoting Digital Transformation through Kubernetes solutions involves many fact
 
 The technology company, Mirantis, has acquired Docker, a company known here on our blog and in the global market, whose expertise in application containerization we have mentioned several times.
 
-Mirantis [acquired](/en/partnerships/Mirantis/) and took over the management of Docker's Enterprise project, the company's flagship product solution.
+Mirantis [acquired](/en/parceiros/) and took over the management of Docker's Enterprise project, the company's flagship product solution.
 
-We prepared this article to present solutions for [container orchestration](/en/Why-has-Kubernetes-become-so-popular/) using the Mirantis Kubernetes Engine and to showcase some of the work of Vertigo Tecnologia's new partner. Enjoy your reading!
+We prepared this article to present solutions for [container orchestration](/en/kubernetes-por-que-se-tornou-tao-popular/) using the Mirantis Kubernetes Engine and to showcase some of the work of Vertigo Tecnologia's new partner. Enjoy your reading!
 
 **Read more**
 
-- [Flux, the GitOps operator for Kubernetes](/en/flux-the-gitops-operator-for-kubernetes/)
-- [Applying observability in Kubernetes](/en/Applying-observability-in-Kubernetes/)
+- [Flux, the GitOps operator for Kubernetes](/en/flux-o-operador-gitops-para-kubernetes/)
+- [Applying observability in Kubernetes](/en/aplicando-a-observabilidade-no-kubernetes/)
 
 ## Many projects fail due to a lack of adequate structure.
 
@@ -52,7 +52,7 @@ Learn how to prepare your company to implement digital transformation through in
 
 The Mirantis Kubernetes Engine solution, formerly known as Docker Enterprise / UCP, offers businesses the ability to deploy cloud-native applications in any environment.
 
-Managing Kubernetes and Swarm clusters is resource-intensive, but this impact can be reduced by orchestrating containers with Mirantis Kubernetes Engine. See more details about this solution in [Vertigo's portfolio](/en/partnerships/).
+Managing Kubernetes and Swarm clusters is resource-intensive, but this impact can be reduced by orchestrating containers with Mirantis Kubernetes Engine. See more details about this solution in [Vertigo's portfolio](/en/parceiros/).
 
 The platform is capable of deploying containers at scale, generating time savings and enabling faster application development in any environment. Adopting a solution that promotes an efficient, simple, and complete cloud-native experience, aligned with DevOps best practices, allows for improved team performance.
 
@@ -78,5 +78,5 @@ Talk to our team of experts, get your questions answered, and have access to the
 
 **Read also**
 
-- [Kubernetes: 6 key components of its architecture](/en/Kubernetes%3A-6-main-components-of-its-architecture./)
-- [DevOps and Kubernetes: an efficient and complementary duo.](/en/DevOps-and-Kubernetes%3A-an-efficient-and-complementary-duo./)
+- [Kubernetes: 6 key components of its architecture](/en/kubernetes-6-principais-componentes-da-sua-arquitetura/)
+- [DevOps and Kubernetes: an efficient and complementary duo.](/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/)

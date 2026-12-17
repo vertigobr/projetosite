@@ -204,7 +204,7 @@ A maturidade deste processo pode ser elevada, quando é possível contar com o s
 
 Há mais de duas décadas, a Vertigo tem atuado no mercado, proporcionando soluções revolucionárias e contribuindo para o aprimoramento dos resultados das empresas em diferentes setores.
 
-No nosso conjunto de colaborações, a [Mirantis Kubernetes](/parcerias/mirantis/) oferece soluções baseadas em containers que podem diminuir despesas e aprimorar a eficiência das equipes.
+No nosso conjunto de colaborações, a [Mirantis Kubernetes](/parceiros/) oferece soluções baseadas em containers que podem diminuir despesas e aprimorar a eficiência das equipes.
 
 Entre em contato com nossa equipe de profissionais especializados, esclareça suas dúvidas e tenha acesso às soluções mais eficazes para impulsionar os projetos da sua empresa.
 

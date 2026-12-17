@@ -88,7 +88,7 @@ Ao planejar, é preciso estar atento a quais negócios e cenários de planejamen
 
 Nesse quesito as [**plataformas digitais**](/plataforma-digital-portal-intranet-mobile/) são as protagonistas. CIOs devem dar atenção redobrada à elas. Elas são uma das principais ferramentas para criar valor para os funcionários, clientes e parceiros.
 
-Elas precisam ter uma interface amigável e atrativa para os clientes. Criar um ambiente desse tipo não é simples, caso não se tenha [a ferramenta certa](/liferay/). Os CIOs devem criar uma equipe multidisciplinar, focada para fortalecer a estratégia de plataformas digitais e identificar táticas potenciais de monetização e impactos sobre o risco.
+Elas precisam ter uma interface amigável e atrativa para os clientes. Criar um ambiente desse tipo não é simples, caso não se tenha [a ferramenta certa](/tag/liferay/). Os CIOs devem criar uma equipe multidisciplinar, focada para fortalecer a estratégia de plataformas digitais e identificar táticas potenciais de monetização e impactos sobre o risco.
 
 ### **4 – Evolua a arquitetura de negócios**
 

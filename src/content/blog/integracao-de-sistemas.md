@@ -28,7 +28,7 @@ Como consequência a este cenário, comumente nos deparamos com muitas empresas 
 
 ### Neste ponto, qual seria o modelo de integração de sistemas eficiente e à prova de futuro?
 
-**API-led connectivity** é um termo que vem sendo evangelizado pela [MuleSoft](/mulesoft) para expressar o método de integração de sistemas que se baseia na adoção de APIs públicas e privadas para conectar todos os sistemas da empresa. Em tradução livre, o termo API-led connectivity pode ser entendido como conectividade liderada por APIs.
+**API-led connectivity** é um termo que vem sendo evangelizado pela [MuleSoft](/tag/mulesoft/) para expressar o método de integração de sistemas que se baseia na adoção de APIs públicas e privadas para conectar todos os sistemas da empresa. Em tradução livre, o termo API-led connectivity pode ser entendido como conectividade liderada por APIs.
 
 Nós, da [Vertigo](/), gostamos muito deste conceito, pois expressa o estado da arte no que tange a [integração de sistemas](/integracao-de-sistemas). Sua adoção permite aos times de TI entregar **projetos de 3 a 5 vezes mais rápido** e o **aumento da produtividade** costuma chegar a cerca de **300%**.
 

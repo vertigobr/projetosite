@@ -27,7 +27,7 @@ Also present and contributing to the prestige of the event were Bruno Badini and
 
 **Read also**
 
-- [Cloud Native Sessions day 1 – Cloud Native Journey](/en/The-first-edition-of-Cloud-Native-Sessions-is-a-success./)
+- [Cloud Native Sessions day 1 – Cloud Native Journey](/en/primeira-edicao-do-cloud-native-sessions-e-um-sucesso/)
 
 ## The benefits of APIOps were discussed at the event.
 
@@ -45,4 +45,4 @@ Does your company already manage APIs using DevOps practices? Vertigo Tecnologia
 
 We have been operating in the information technology market for over 20 years, implementing digital transformation and acting as a right-hand partner to companies in the public and private sectors.
 
-Speak to [our sales team](/en/partnerships/hashicorp/) ; we're ready to help your company stand out in the market with API integration solutions.
+Speak to [our sales team](/en/parceiros/) ; we're ready to help your company stand out in the market with API integration solutions.

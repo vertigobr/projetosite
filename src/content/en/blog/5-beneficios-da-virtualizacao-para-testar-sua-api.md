@@ -34,7 +34,7 @@ In this post you will understand what it does, and what the advantages are of us
 
 Virtualization is when an environment is created to simulate *software* running based on another program. This is very common with virtual operating systems, such as programs that allow Windows to run within OSX or Android within iOS, for example.
 
-In the case of [API](/en/What-is-API-Understand-it-in-a-simple-way./) virtualization , things are a little different: since many APIs work with cloud platforms, it's necessary to simulate these systems so that they can be tested without integrating with the original system. Applying this idea brings several possibilities and advantages for developers, and we'll show you 5 of them so you can better understand why API virtualization can be interesting.
+In the case of [API](/en/o-que-e-api-entenda-de-uma-maneira-simples/) virtualization , things are a little different: since many APIs work with cloud platforms, it's necessary to simulate these systems so that they can be tested without integrating with the original system. Applying this idea brings several possibilities and advantages for developers, and we'll show you 5 of them so you can better understand why API virtualization can be interesting.
 
 <iframe src="https://www.youtube.com/embed/Lffp_Q15Pm0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
@@ -69,4 +69,4 @@ API virtualization brings several benefits, such as:
 - Testing real-world scenarios without the risk;
 - Eliminate the need for individual developers to write and rewrite their own simulations.
 
-Try this solution and test your API with virtualization, achieving greater efficiency and cost savings, along with increased security for your systems. Are you considering adopting an API solution? Are you developing a project and need expert help? [Talk to us;](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital) we have extensive experience in projects of this nature.
+Try this solution and test your API with virtualization, achieving greater efficiency and cost savings, along with increased security for your systems. Are you considering adopting an API solution? Are you developing a project and need expert help? [Talk to us;](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital) we have extensive experience in projects of this nature.

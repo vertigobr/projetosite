@@ -19,7 +19,7 @@ seo:
   robots: "index, follow"
 ---
 
-It's no surprise that [DevOps is becoming increasingly integrated](/en/Why-the-world%27s-most-innovative-companies-adopt-DevOps./) into the daily operations of companies.
+It's no surprise that [DevOps is becoming increasingly integrated](/en/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/) into the daily operations of companies.
 
 Adoption of the methodology has definitively entered the agenda of IT leaders worldwide, arising from the need for improvements in the sector's deliverables through the evolution of the Agile methodology. DevOps aims for collaboration and integration between employees working in development and those responsible for infrastructure and IT.
 
@@ -35,8 +35,8 @@ Good reading!
 
 **Read more**
 
-- [DevOps and Kubernetes: an efficient and complementary duo.](/en/DevOps-and-Kubernetes%3A-an-efficient-and-complementary-duo./)
-- [DevSecOps: the key to protection against ransomware attacks](/en/devsecops-ransomware-protection/)
+- [DevOps and Kubernetes: an efficient and complementary duo.](/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/)
+- [DevSecOps: the key to protection against ransomware attacks](/en/devsecops-protecao-contra-ransomware/)
 
 ## Is the concept clear to your team?
 
@@ -50,7 +50,7 @@ When implemented correctly, the delivery of software and services occurs quickly
 
 We know that each person has their own way of understanding and absorbing information, so the understanding and level of learning of this new methodology will not be the same for all members within its structure.
 
-Investing in cultural change and having the [right partner](/en/us/) during this transition process is the best way to ensure everyone is "on the same page."
+Investing in cultural change and having the [right partner](/en/sobre/) during this transition process is the best way to ensure everyone is "on the same page."
 
 DevOps creates the ideal environment for skills development, constructive feedback, and encouraging collaboration, thereby integrating teams, solving problems, and delivering quality results.
 
@@ -76,7 +76,7 @@ For all of this to happen correctly, bringing real benefits and satisfactory res
 
 Do you have that answer? Don't worry, here at Vertigo, we have the necessary qualifications to guide you through this process. Check it out below.
 
-## [Measure your company's DevOps maturity index.](/en/DevOps-maturity-index/)
+## Measure your company's DevOps maturity index.
 
 It's important to understand what stage of maturity your company is at in order to implement true Digital Transformation through DevOps.
 
@@ -90,7 +90,7 @@ Dealing with experts in the field is essential for implementing DevOps in your c
 
 Our team of professionals includes experts in agile methodologies, aligned with the main market trends and with an open mind for constant learning.
 
-Discover our [solutions in DevOps](/en/solutions/cloud_native/) Lighthouse, DevOps Adoption, and DevOps Sustain, among other areas that will be your right-hand partner in the application development process.
+Discover our [solutions in DevOps](/en/solucoes/) Lighthouse, DevOps Adoption, and DevOps Sustain, among other areas that will be your right-hand partner in the application development process.
 
 This culture, which is part of Vertigo's daily life, is also passed on to our partners, resulting in comprehensive training. We don't just change the technological aspects, which are indeed important, but we also pass on the necessary knowledge so that the DevOps culture becomes natural within your team.
 
@@ -98,5 +98,5 @@ Speak with our team of experts and take the first step towards taking your resul
 
 **Read also**
 
-- [How to develop a post-pandemic Digital Transformation strategy?](/en/digital-transformation-strategy-post-pandemic/)
-- [Discover the difference between DevOps, DevSecOps, and NetOps.](/en/Discover-the-difference-between-DevOps--DevSecOps--and-NetOps./)
+- [How to develop a post-pandemic Digital Transformation strategy?](/en/estrategia-transformacao-digital-pos-pandemia/)
+- [Discover the difference between DevOps, DevSecOps, and NetOps.](/en/descubra-a-diferenca-entre-devops-devsecops-netops/)

@@ -31,7 +31,7 @@ A typical Helm Chart consists of the following components:
 
 **1 – Chart.yaml:** metadata file containing information about the Chart, such as name, version, and description.
 
-**2 – Templates:** directory containing [Kubernetes](/en/Veecode-platform/) resource templates and configuration files.
+**2 – Templates:** directory containing [Kubernetes](/en/veecode-platform/) resource templates and configuration files.
 
 **3 – values.yaml:** file containing the default values ​​for the Chart templates.
 
@@ -174,7 +174,7 @@ In the third part of this series, we will explore how to automate the management
 
 ## Implement Kubernetes in your company.
 
-Kubernetes presents itself as an indispensable solution for container orchestration, enabling more efficient application management in cloud environments. Furthermore, the use of [containerized solutions](/en/partnerships/Mirantis/) allows companies to manage their applications in a simplified and scalable way, ensuring greater availability and resilience for applications in production.
+Kubernetes presents itself as an indispensable solution for container orchestration, enabling more efficient application management in cloud environments. Furthermore, the use of [containerized solutions](/en/parceiros/) allows companies to manage their applications in a simplified and scalable way, ensuring greater availability and resilience for applications in production.
 
 Vertigo Tecnologia is a strategic partner for companies that want to adopt Kubernetes in their operations, offering expertise and technical support for the secure and efficient implementation of the technology.
 

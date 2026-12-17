@@ -40,6 +40,6 @@ Our team of experts is always ready to present the best Cloud Native solutions a
 
 Vertigo's service portfolio includes Kong solutions, which provide rapid security and governance for APIs and microservices, and a framework for secure and scalable mobile solutions. Our team is prepared to implement solutions that will optimize current application modernization needs through intelligent automation and governance.
 
-Want to learn more about [Kong's solutions](/en/partnerships/kong/) ? We are specialists and official partners for implementing technologies, optimizing your applications.
+Want to learn more about [Kong's solutions](/en/parceiros/) ? We are specialists and official partners for implementing technologies, optimizing your applications.
 
 Speak to our team, we'll be happy to assist you.

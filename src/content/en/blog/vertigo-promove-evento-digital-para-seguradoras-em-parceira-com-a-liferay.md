@@ -24,11 +24,11 @@ The meeting, promoted by Vertigo Tecnologia in partnership with Liferay, discuss
 
 The event was attended by representatives from some of the largest companies in the industry, such as Prudential, Zurich, Mongeral, Sulamerica, Porto Seguro, Europ Assistance, Suhai, among others.
 
-Check out below how this important event in the journey of [Digital Transformation](/en/The-role-of-APIs-in-the-digital-transformation-process-of-society./) for companies went. Happy reading.
+Check out below how this important event in the journey of [Digital Transformation](/en/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/) for companies went. Happy reading.
 
 **Read more**
 
-- [7 Common Use Cases in Liferay](/en/projects/7-common-use-cases-in-Liferay/)
+- [7 Common Use Cases in Liferay](/en/material-liferay-dxp-7-casos-de-uso-comuns/)
 
 ## Speakers provide an in-depth analysis of the market and present solutions for the segment.
 
@@ -40,11 +40,11 @@ The event featured speakers **Gustavo Figueiredo, CTO of 88i Seguradora Digital*
 
 The speaker also drew a parallel between startups that "were born digital," comparing them to traditional companies in the market that have been operating for decades and need a different strategy to change their traditional business practices and adapt them to the digital world.
 
-According to Gustavo, everything depends on a stage of [digital maturity](/en/projects/DevOps-maturity-index/) within each company, but the main point is to have the user at the center of their strategy.
+According to Gustavo, everything depends on a stage of [digital maturity](/en/materiais/) within each company, but the main point is to have the user at the center of their strategy.
 
 Next, **Bárbara Silva** gave a presentation on DXP, Liferay's digital experience platform, showing how the tool can support insurance companies in creating better digital experiences for users.
 
-The speaker emphasized that, when using [Liferay DXP](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/) , the customer is at the center of the experience, as the platform integrates with legacy systems, providing personalized experiences through information gathering.
+The speaker emphasized that, when using [Liferay DXP](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/) , the customer is at the center of the experience, as the platform integrates with legacy systems, providing personalized experiences through information gathering.
 
 "The platform is intuitive and eliminates the need for the operator to know programming codes. Through it, it is possible to create filters to enhance experiences, merging information to generate personalized dashboards," revealed the speaker.
 

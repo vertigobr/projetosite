@@ -58,4 +58,4 @@ Whether it's a mobile app or a website project, using React or React Native (spe
 
 As mentioned earlier, React is an important library for front-end development. With it, it's possible to enhance and improve the user experience, meeting emerging demands. As a result, the developer can provide excellent UX, adhering to international design standards.
 
-Vertigo [**Tecnologia**](/en/) has a team of [**Digital Transformation**](/en/real-digital-transformation/) specialists who are always up-to-date on the most innovative market trends. Fill out the form below, send us your questions, and discover the ideal project to modernize your company's IT!
+Vertigo [**Tecnologia**](/en/) has a team of [**Digital Transformation**](/en/transformacao-digital-real/) specialists who are always up-to-date on the most innovative market trends. Fill out the form below, send us your questions, and discover the ideal project to modernize your company's IT!

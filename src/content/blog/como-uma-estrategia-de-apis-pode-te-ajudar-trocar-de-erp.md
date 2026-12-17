@@ -58,7 +58,7 @@ Mas não precisa ser tão caótico assim. Uma migração de ERP amparada por uma
 
 Planejamento e prevenção são as chaves do sucesso. Vimos acima o quanto **trocar de ERP** tende a ser bastante traumático para uma empresa. Nesse caso, ter uma boa estratégia que reduza o impacto da troca de um ERP é fundamental para a saúde dos negócios. APIs são uma excelente opção.
 
-A **integração por meio de APIS** desempenha um papel fundamental, principalmente quando se está lidando com sistemas legados, oriundo de fusões e aquisições, com novas iniciativas digitais da empresa, ou mesmo com o desenvolvimento de um ecossistema para fornecedores e parceiros. No caso de um ERP, soluções de **Barramento de Serviços** e de **Gerenciamento de APIs**, como oferece a plataforma da [**Mulesoft**](/mulesoft/?utm_source=post&utm_medium=api_erp&utm_campaign=api_erp&utm_term=api_erp&utm_content=post),  fortemente indicada.
+A **integração por meio de APIS** desempenha um papel fundamental, principalmente quando se está lidando com sistemas legados, oriundo de fusões e aquisições, com novas iniciativas digitais da empresa, ou mesmo com o desenvolvimento de um ecossistema para fornecedores e parceiros. No caso de um ERP, soluções de **Barramento de Serviços** e de **Gerenciamento de APIs**, como oferece a plataforma da [**Mulesoft**](/tag/mulesoft/),  fortemente indicada.
 
 ### **O que é um Barramento de Serviços?**
 

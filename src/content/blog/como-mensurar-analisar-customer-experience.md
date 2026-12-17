@@ -68,7 +68,7 @@ Net Promoter Score (NPS) é uma métrica que tem como objetivo medir a satisfaç
 
 Esperamos que ao final do nosso conteúdo você consiga responder à pergunta acima. Conforme falamos ao longo do nosso conteúdo, o consumidor está empoderado, e é imprescindível ter uma boa estratégia de relacionamento com o público. Uma das estratégias para melhorar Customer Experience são as Plataformas Digitais.
 
-Elas proporcionam o contato entre sua empresa e seus clientes. Recomendamos que você leia também [sobre o Liferay DXP](/liferay), no qual produzimos um [conteúdo falando de diversas funcionalidades](/funcionalidades-liferay-dxp/) que podem ajudar na sua estratégia empresarial.
+Elas proporcionam o contato entre sua empresa e seus clientes. Recomendamos que você leia também [sobre o Liferay DXP](/tag/liferay/), no qual produzimos um [conteúdo falando de diversas funcionalidades](/funcionalidades-liferay-dxp/) que podem ajudar na sua estratégia empresarial.
 
 Esperamos que tenha gostado do nosso conteúdo. Fique por dentro da tecnologia e [assine nossa newsletter](/contato/)!
 

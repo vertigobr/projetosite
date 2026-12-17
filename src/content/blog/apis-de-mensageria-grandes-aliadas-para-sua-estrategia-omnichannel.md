@@ -82,7 +82,7 @@ O objetivo é fazer com que o seu cliente não tenha barreiras entre ele e a sua
 
 ## A Vertigo ajuda a implantar o omnichannel na sua empresa
 
-Conforme já noticiamos, a [Vertigo Tecnologia agora é Take Blip Partner](/parcerias/take-blip/) e incorpora em seu portfólio a integração de APIs de mensageria para centralizar atendimentos e proporcionar escalabilidade.
+Conforme já noticiamos, a [Vertigo Tecnologia agora é Take Blip Partner](/parceiros/) e incorpora em seu portfólio a integração de APIs de mensageria para centralizar atendimentos e proporcionar escalabilidade.
 
 Serviços de mensageria carregam consigo a versatilidade para diversos segmentos, que vão desde empresas do ramo de seguros até gigantes do e-commerce, promovendo uma incrível jornada ao público através de chatbots otimizados para conduzir o atendimento.
 

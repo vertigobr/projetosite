@@ -90,6 +90,6 @@ Seja também um case de sucesso! Se você não tomar uma ação agora, sua empre
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![Cloud Native Assessment](../../assets/img/2020/12/cloud-native-quadrado.png)](/cloud-native-assessment/)
+![Cloud Native Assessment](../../assets/img/2020/12/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

@@ -17,7 +17,7 @@ seo:
   robots: "index, follow"
 ---
 
-[March is the month we celebrate Docker](/en/docker/) 's anniversary ! In this edition, the event was led by our CTIO, André Fernandes, who gave a lesson on the system to an audience eager for knowledge about container technology, which is still new to many people, as we could see at the event.
+[March is the month we celebrate Docker](/en/tag/docker/) 's anniversary ! In this edition, the event was led by our CTIO, André Fernandes, who gave a lesson on the system to an audience eager for knowledge about container technology, which is still new to many people, as we could see at the event.
 
 Docker's anniversary celebration began with a lengthy explanation of Docker's history, which started as a company – called DotCloud – a cloud-based PaaS solution for other companies. Docker was then a spin-off that took on a life of its own, rebranding the company that created it and surpassing the original dotCloud solution itself (which was sold to another German company).
 
@@ -43,4 +43,4 @@ There was also testing with the Docker Enterprise version, through a link exclus
 
 At the end of the workshop there was a question and answer session regarding Docker systems, where giveaways were distributed to the audience.  
 
-Here at Vertigo Tecnologia, we're passionate about technology and have several experts in the field. Would you like to learn more about Docker applications? [Contact us](/en/us/) and speak with one of our specialists!
+Here at Vertigo Tecnologia, we're passionate about technology and have several experts in the field. Would you like to learn more about Docker applications? [Contact us](/en/sobre/) and speak with one of our specialists!

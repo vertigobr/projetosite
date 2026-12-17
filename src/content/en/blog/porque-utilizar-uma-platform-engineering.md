@@ -30,13 +30,13 @@ But why use Platform Engineering? How can it add real value to your company? The
 
 Platform Engineering is a systematic approach to building and managing software platforms, which are sets of shared technologies and services that support application delivery. This approach is based on software engineering principles and aims to increase the efficiency and quality of software development, as well as reduce associated costs and risks.
 
-Software platforms are increasingly important in companies that develop and deliver software, as they enable component reuse, process standardization, and resource optimization. [Platform Engineering](/en/partnerships/Veecode-platform/) helps to create and maintain these platforms effectively, allowing development teams to focus on the specific functionalities of the applications.
+Software platforms are increasingly important in companies that develop and deliver software, as they enable component reuse, process standardization, and resource optimization. [Platform Engineering](/en/parceiros/) helps to create and maintain these platforms effectively, allowing development teams to focus on the specific functionalities of the applications.
 
 Platform Engineering involves several activities, such as defining the platform architecture, selecting technologies and services, implementing components, integrating systems, and automating processes.
 
 Furthermore, there is ongoing platform management, including monitoring, quality control, troubleshooting, and evolution. This ensures that the platform continues to meet the needs of applications and end users, as well as adapt to changes in the business and technological environment.
 
-In short, this is an essential and [complementary approach to DevOps](/en/Platform-engineering-and-its-relationship-with-DevOps%3A-learn-how-to-implement-it./) for companies that want to create and manage applications efficiently. With a [team specializing in Platform Engineering](/en/us/) and a systematic approach, companies can increase the efficiency and quality of software development, as well as reduce associated costs and risks.
+In short, this is an essential and [complementary approach to DevOps](/en/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/) for companies that want to create and manage applications efficiently. With a [team specializing in Platform Engineering](/en/sobre/) and a systematic approach, companies can increase the efficiency and quality of software development, as well as reduce associated costs and risks.
 
 ## Benefits of Platform Engineering for your company
 
@@ -88,6 +88,6 @@ Below, we list some examples of companies that can benefit from Platform Enginee
 
 Vertigo specializes in establishing a modern approach to the DevOps Culture implementation process, together with its partner VeeCode Platform, to simplify the operations of large companies.
 
-Through the [VeeCode Platform](/en/Veecode-platform/) , we offer a solution that combines the advantages of Kong's Open Source tools, AWS, HashiCorp, and Kubernetes cluster configuration, in addition to a complete DevPortal, among other essential features for the daily operations of large enterprises.
+Through the [VeeCode Platform](/en/veecode-platform/) , we offer a solution that combines the advantages of Kong's Open Source tools, AWS, HashiCorp, and Kubernetes cluster configuration, in addition to a complete DevPortal, among other essential features for the daily operations of large enterprises.
 
-Contact our technical team to learn more about the VeeCode Platform and how [to](/en/us/) integrate a Platform Engineering approach into your company, with ongoing support from our experts who are always available to help.
+Contact our technical team to learn more about the VeeCode Platform and how [to](/en/sobre/) integrate a Platform Engineering approach into your company, with ongoing support from our experts who are always available to help.

@@ -40,7 +40,7 @@ O Monitoramento Real do Usuário (Real User Monitoring, ou somente RUM) é uma f
 
 O RUM pode verificar desde a velocidade dos *requests* de rede até a eficiência das consultas de banco de dados, dependendo das habilidades do software de APM.
 
-Como regra geral, os fabricantes de APM que oferecem RUMs baseados na Web também tendem a oferecer monitoramento de desempenho baseado na web. A ferramenta da [**Dynatrace**](/dynatrace/), por exemplo, usa o monitoramento *browser-based* para identificar mensagens de erro JavaScript, e rastrear a latência do navegador para cada solicitação.
+Como regra geral, os fabricantes de APM que oferecem RUMs baseados na Web também tendem a oferecer monitoramento de desempenho baseado na web. A ferramenta da [**Dynatrace**](/tag/dynatrace/), por exemplo, usa o monitoramento *browser-based* para identificar mensagens de erro JavaScript, e rastrear a latência do navegador para cada solicitação.
 
 Neste caso, a atenção precisa estar nas aplicações de alto tráfego, que geram uma quantidade significativa de informações e, devido à variabilidade das versões dos browsers, podem generalizar demais as métricas de desempenho das aplicações Web.
 

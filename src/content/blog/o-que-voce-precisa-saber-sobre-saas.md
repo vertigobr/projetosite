@@ -88,6 +88,6 @@ Neste sentido, nada melhor do que planejar cuidadosamente o processo de transfor
 
 ## Quer saber mais sobre SaaS?
 
-A Vertigo possui um time especializado e disposto a lhe ajudar a entender melhor como funciona o modelo de Software as a service e como sua utilização em conjunto com ferramentas de integração de sistemas, como o Anypoint Platform da [MuleSoft](/mulesoft/), pode alavancar seu negócio.
+A Vertigo possui um time especializado e disposto a lhe ajudar a entender melhor como funciona o modelo de Software as a service e como sua utilização em conjunto com ferramentas de integração de sistemas, como o Anypoint Platform da [MuleSoft](/tag/mulesoft/), pode alavancar seu negócio.
 
 Preencha nosso formulário e envie suas dúvidas!

@@ -58,7 +58,7 @@ At the end of the event, attendees also participated in a raffle for 3 copies of
 
 ### Does your company want to develop Cloud Native maturity? Discover Vertigo Tecnologia's solutions.
 
-Working on the implementation of [cloud computing solutions](/en/solutions/cloud_native/) for companies in the public and private sectors is a mission that is part of Vertigo's daily routine.
+Working on the implementation of [cloud computing solutions](/en/solucoes/) for companies in the public and private sectors is a mission that is part of Vertigo's daily routine.
 
 Through strong partnerships and a highly skilled technical team, innovative leaders have a right-hand tool at their disposal for generating new business and optimizing results through digital transformation.
 

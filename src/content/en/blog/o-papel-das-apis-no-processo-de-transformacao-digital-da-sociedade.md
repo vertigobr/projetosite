@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Developing an API strategy has become a major differentiator for companies today, and entire business models can revolve around them. In the era of [Digital Transformation](/en/Digital-transformation%3A-are-you-ready/) , APIs are true drivers for the relationship between companies, customers, and society as a whole through intelligent solutions.
+Developing an API strategy has become a major differentiator for companies today, and entire business models can revolve around them. In the era of [Digital Transformation](/en/transformacao-digital-voce-esta-pronto/) , APIs are true drivers for the relationship between companies, customers, and society as a whole through intelligent solutions.
 
 The use of APIs is present in our daily lives, not just in the world of large corporations, and we often don't realize it, given how easily they simplify our lives and solve needs in a practical and intuitive way.
 
@@ -26,7 +26,7 @@ The integration of systems through APIs began in the United States in the mid-20
 
 Integrating interfaces has been a way to boost digital transformation within companies and has created opportunities for new partnerships.
 
-Vertigo Tecnologia understands that digital business and [systems integration](/en/systems-integration/) through APIs are the future for large companies in the public and private sectors. For over two decades, we have worked in line with the latest in intelligent solutions and the paradigm shift from monolithic systems to [scalable solutions](/en/solutions/).
+Vertigo Tecnologia understands that digital business and systems integration through APIs are the future for large companies in the public and private sectors. For over two decades, we have worked in line with the latest in intelligent solutions and the paradigm shift from monolithic systems to [scalable solutions](/en/solucoes/).
 
 In this article, you will understand the fundamental role of APIs in the current landscape. See how they are dominating the global market, being incorporated into various areas, and that we cannot go against this trend, which is part of the Digital Transformation.
 
@@ -36,7 +36,7 @@ You, the reader of this article, probably lived through the technological transi
 
 To book a family trip, the standard method used to be by phone or in person at a travel agency, something that is now done easily, quickly, and securely through apps on your smartphone.
 
-Companies have had to adapt and adopt the increasingly frequent use of technology in their operations. If you are still unsure about how an API works, read our article and [understand in a simple way how they function](/en/What-is-API-Understand-it-in-a-simple-way./) , as well as their application in essential services such as Google Maps and Uber.
+Companies have had to adapt and adopt the increasingly frequent use of technology in their operations. If you are still unsure about how an API works, read our article and [understand in a simple way how they function](/en/o-que-e-api-entenda-de-uma-maneira-simples/) , as well as their application in essential services such as Google Maps and Uber.
 
 Imagine a pandemic similar to COVID-19 two decades ago, impacting the global economy and healthcare systems at the beginning of the century or even in the 90s. Technology has always been a great ally not only for e-commerce or the entertainment market, but also for healthcare.
 
@@ -70,7 +70,7 @@ When offering a product or service, whether it's a portal, app, or customer serv
 
 Intelligent solutions through APIs are increasingly necessary for building robust, secure business models aligned with best market practices.
 
-Vertigo Tecnologia partners with [Kong](/en/partnerships/kong/) through full-stack application platforms, offering APIOps through integrated API and Service Mesh management.
+Vertigo Tecnologia partners with [Kong](/en/parceiros/) through full-stack application platforms, offering APIOps through integrated API and Service Mesh management.
 
 Companies seeking multi-cloud hybrid microservices can count on our team of experts to answer their questions and present the best proposal to help them on their digital transformation journey.
 

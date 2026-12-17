@@ -49,7 +49,7 @@ Today, the SaaS, PaaS, and IaaS triad is part of the reality of corporate IT and
 ## Examples of SaaS
 
 SaaS applications are part of most of our lives and are also embedded in business operations.
-The ease of adopting these tools has broken many monopolies and changed many competitive arenas. But it has also brought a major challenge for companies regarding the integration of these multiple applications. [In this article, we address this issue in more detail and help you understand how to solve this challenge.](/en/What-is-IPAAS/)
+The ease of adopting these tools has broken many monopolies and changed many competitive arenas. But it has also brought a major challenge for companies regarding the integration of these multiple applications. [In this article, we address this issue in more detail and help you understand how to solve this challenge.](/en/o-que-e-ipaas/)
 
 Examples of SaaS applications include:
 
@@ -82,12 +82,12 @@ It's nothing new in the corporate world that "doing more with less" is at the he
 Investing in tools that are aligned with cloud computing can be a solution for companies that want to leave the competition behind and stand out in the market, offering agile and efficient deliveries to their clients.
 Obviously, simply subscribing to a software-as-a-service solution isn't enough without considering the current situation of your company.
 
-As we saw in the article about [iPaaS](/en/What-is-IPAAS/) , not everything is rosy when it comes to SaaS. Care must be taken to ensure that the various applications, both in the cloud and in legacy systems, can integrate, thus avoiding the dreaded "information silos".
+As we saw in the article about [iPaaS](/en/o-que-e-ipaas/) , not everything is rosy when it comes to SaaS. Care must be taken to ensure that the various applications, both in the cloud and in legacy systems, can integrate, thus avoiding the dreaded "information silos".
 
 In this sense, there is nothing better than carefully planning the transformation process that the company will need to undergo, mapping the current situation and training its team to best embrace the changes that digital transformation demands.
 
 ## Want to learn more about SaaS?
 
-Vertigo has a specialized team ready to help you better understand how the Software as a Service model works and how its use in conjunction with system integration tools, such as [MuleSoft](/en/mulesoft/) 's Anypoint Platform , can boost your business.
+Vertigo has a specialized team ready to help you better understand how the Software as a Service model works and how its use in conjunction with system integration tools, such as [MuleSoft](/en/tag/mulesoft/) 's Anypoint Platform , can boost your business.
 
 Fill out our form and send us your questions!

@@ -23,7 +23,7 @@ A **integração entre sistemas** é um dos caminhos mais promissores que conduz
 Em nosso último artigo, mostramos de que forma os princípios de franchising podem ser aplicados no contexto de TI. Esta prática pode impulsionar sua estratégia para adoção de um novo modelo operacional mais eficiente. 
 Agora falaremos sobre um aspecto igualmente importante: de que forma estabelecer uma disciplina estratégica de integração de sistemas liderada por APIs? 
 
-[**Perdeu este artigo? Não tem problema! Clique aqui e confira na íntegra.**](/novo-modelo-operacional/)
+[**Perdeu este artigo? Não tem problema! Clique aqui e confira na íntegra.**](/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/)
 
 Muitas empresas percebem que as integrações ponto a ponto, necessárias para criar aplicações, tendem a se acumular ao longo do tempo. Isso cria uma dívida técnica, uma arquitetura frágil e gera uma incapacidade de responder rapidamente às necessidades de negócios em constante mudança.
 
@@ -62,7 +62,7 @@ Por isso, uma boa forma de realizar esse processo é por meio de uma estratégia
 ## **A integração entre sistemas com API-led connectivity**
 
 ![](../../assets/img/2019/07/API-LED-CONNECTIVITY.jpg)
-A **conectividade liderada por APIs** é um termo utilizado pela [MuleSoft](/mulesoft/), que expressa o método de integração entre sistemas baseado na adoção de **APIs públicas e privadas** para conectar todos os sistemas de uma empresa.
+A **conectividade liderada por APIs** é um termo utilizado pela [MuleSoft](/tag/mulesoft/), que expressa o método de integração entre sistemas baseado na adoção de **APIs públicas e privadas** para conectar todos os sistemas de uma empresa.
 [idea][Já fizemos um artigo aqui no blog sobre API-led connectivity. Clique aqui para conferir!](/integracao-de-sistemas/)[/idea]
 
 Nesta abordagem para conectividade as APIs são classificadas em três tipos:

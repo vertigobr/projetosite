@@ -33,7 +33,7 @@ In this article, we will explore in depth the characteristics, advantages, and c
 
 Public APIs are open programming interfaces designed to be accessed by external developers and partners. They allow third parties to integrate their applications with financial services, encouraging innovation, the creation of new products, and the expansion of service channels.
 
-In the financial sector, [**public APIs**](/en/public-or-private-API---how-to-know/) can facilitate, for example, the integration of payment systems, access to banking data, and credit operations.
+In the financial sector, **public APIs** can facilitate, for example, the integration of payment systems, access to banking data, and credit operations.
 
 ### **What are Private APIs?**
 
@@ -67,7 +67,7 @@ However, the exclusive adoption of private APIs can limit external collaboration
 
 ## **The Importance of API Gateways in the Financial Sector**
 
-An [**API gateway**](/en/5-questions-to-ask-your-API-gateway/) acts as the first line of defense and management for any operation that uses APIs, ensuring that only legitimate requests reach internal systems.
+An [**API gateway**](/en/5-perguntas-para-fazer-ao-seu-gateway-de-api/) acts as the first line of defense and management for any operation that uses APIs, ensuring that only legitimate requests reach internal systems.
 
 This centralized layer enables the implementation of security policies, real-time monitoring, and traffic management, which are fundamental aspects for data protection and maintaining compliance with financial sector regulations.
 
@@ -77,7 +77,7 @@ In addition to offering robust security, the API Gateway contributes to the scal
 
 ### **Features and Benefits of the Kong API Gateway**
 
-Kong [**API Gateway**](/en/Kong-Gateway%3A-6-tips-to-improve-API-performance./) stands out as a modern and highly scalable solution for API management. It offers advanced features such as authentication, rate limiting, monitoring, and integration with various plugins that optimize the security and performance of integrations. This flexibility makes Kong a popular choice among financial institutions seeking to modernize their digital infrastructure.
+Kong [**API Gateway**](/en/kong-gateway-6-dicas-para-melhorar-performance-da-api/) stands out as a modern and highly scalable solution for API management. It offers advanced features such as authentication, rate limiting, monitoring, and integration with various plugins that optimize the security and performance of integrations. This flexibility makes Kong a popular choice among financial institutions seeking to modernize their digital infrastructure.
 
 ### **Use Cases in the Financial Sector**
 
@@ -91,4 +91,4 @@ While public APIs encourage collaboration and the creation of new solutions, pri
 
 Ultimately, integrating a robust API Gateway, such as the Kong API Gateway, can be the key to balancing innovation and security.
 
-Contact our sales team; they are ready to meet your needs and answer your questions[.](/en/us/)
+Contact our sales team; they are ready to meet your needs and answer your questions[.](/en/sobre/)

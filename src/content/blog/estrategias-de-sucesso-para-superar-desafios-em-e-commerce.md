@@ -25,7 +25,7 @@ Leia nosso artigo e descubra quais são as estratégias adequadas para superar o
 ## Site com performance otimizada
 
 Faça com que as páginas do seu site carreguem rapidamente, pois isso impacta a usabilidade e a indexação de procura. Um atraso de 100 milissegundos no tempo de carregamento de página de um site pode reduzir a taxa de conversão em 7%. Se a espera for de dois segundos, a taxa de rejeição pode aumentar em mais de 100%.
-O Google e outros buscadores consideram o tempo de carregamento de página como um fator de classificação para SERP. Portanto, escolha uma plataforma e-commerce de alta performance para enfrentar esse problema como o [**Liferay Commerce**](/liferay/), que é rápido e capaz de lidar com milhões de usuários simultâneos  durante períodos de tráfego elevados.
+O Google e outros buscadores consideram o tempo de carregamento de página como um fator de classificação para SERP. Portanto, escolha uma plataforma e-commerce de alta performance para enfrentar esse problema como o [**Liferay Commerce**](/tag/liferay/), que é rápido e capaz de lidar com milhões de usuários simultâneos  durante períodos de tráfego elevados.
 
 ## Plataforma integrada
 
@@ -74,6 +74,6 @@ Vamos ajudá-lo a superar os desafios do seu e-commerce, [entre em contato](/con
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

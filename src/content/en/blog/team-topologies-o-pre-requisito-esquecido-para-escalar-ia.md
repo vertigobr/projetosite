@@ -47,7 +47,7 @@ The adoption of AI usually begins at the most visible point: writing code. Howev
 
 ## **Why organizational structure has become a prerequisite for scaling AI.**
 
-Given these three symptoms, it becomes clearer why any AI, modernization, or platform initiative enters a cycle of rework when the team topology is not defined. It is from this diagnosis that Vertigo structured its Team Topologies **[approach](/en/agents-insurers-team-topologies/)** , a practical model for redesigning squads, platforms, and enabling teams. At the heart of the model are clear boundaries between teams, well-defined interaction modes, and the management of each squad's cognitive load, so that the organizational structure follows the flow of value, and not the other way around.
+Given these three symptoms, it becomes clearer why any AI, modernization, or platform initiative enters a cycle of rework when the team topology is not defined. It is from this diagnosis that Vertigo structured its Team Topologies **approach** , a practical model for redesigning squads, platforms, and enabling teams. At the heart of the model are clear boundaries between teams, well-defined interaction modes, and the management of each squad's cognitive load, so that the organizational structure follows the flow of value, and not the other way around.
 
 One of the effects of this redesign is a common vocabulary between engineering, product, and business, which makes decisions about architecture, prioritization, and investment in AI meaningful for all areas. Without this structure, each team interprets priority differently, and coordination ends up consuming time that should be dedicated to delivery.
 
@@ -77,7 +77,7 @@ The Masterclass prepares technology, product, and business leadership to execute
 
 ### **Why start with a free Vertigo diagnosis?**
 
-For leaders who aren't yet sure exactly where their organization is on this journey, the **[Vertigo AI Maturity Model (VAIM)](https://diagnosticoai.vertigo.com.br/)** is a free diagnostic tool that maps the level of AI maturity and identifies structural gaps before any team redesign. It's the natural starting point for those who want to arrive at the Masterclass with clarity about priorities. Talk to **[our sales team](/en/us)** ; we're ready to answer your questions.
+For leaders who aren't yet sure exactly where their organization is on this journey, the **[Vertigo AI Maturity Model (VAIM)](https://diagnosticoai.vertigo.com.br/)** is a free diagnostic tool that maps the level of AI maturity and identifies structural gaps before any team redesign. It's the natural starting point for those who want to arrive at the Masterclass with clarity about priorities. Talk to **[our sales team](/en/sobre/)** ; we're ready to answer your questions.
 
 ## **FAQ**
 

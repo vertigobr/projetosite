@@ -48,7 +48,7 @@ Já é esperado por parte do usuário que uma empresa possa apresentar soluçõe
 
 As DXPs (Digital Experience Platforms) têm na sua natureza a função de integrar todas as partes interessadas do negócio, proporcionando ao usuário uma experiência agradável e segura.
 
-A [Liferay](/liferay), empresa líder no quadrante mágico Gartner de DXP Platform, tem o lema *“Make the real digital transformation happen”*. Isto porque a utilização de uma plataforma DXP pode causar uma verdadeira transformação das operações de negócios da empresa. Uma plataforma DXP ajuda a colocar o cliente no centro da estratégia e ter uma visão muito mais completa do perfil do cliente, das suas expectativas e comportamentos.
+A [Liferay](/tag/liferay/), empresa líder no quadrante mágico Gartner de DXP Platform, tem o lema *“Make the real digital transformation happen”*. Isto porque a utilização de uma plataforma DXP pode causar uma verdadeira transformação das operações de negócios da empresa. Uma plataforma DXP ajuda a colocar o cliente no centro da estratégia e ter uma visão muito mais completa do perfil do cliente, das suas expectativas e comportamentos.
 
 Em uma apresentação chamada “More Than Meets the Eye: Partnering Strategies for Real Digital Transformation”, Forrester, a analista Liz Herbet diz que:
 

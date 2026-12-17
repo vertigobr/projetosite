@@ -46,7 +46,7 @@ Being someone who understands the importance of and champions this tool makes al
 
 ## **Ensuring application performance**
 
-Controlling, analyzing, and understanding how your users interact with the solutions offered will be increasingly important in the IT and Marketing environment. [Application monitoring](/en/partnerships/dynatrace) is the easiest way to know exactly what is happening with your applications, what your users are doing – in real time – and thus discover flaws in your software in advance, that is, before major problems occur.
+Controlling, analyzing, and understanding how your users interact with the solutions offered will be increasingly important in the IT and Marketing environment. [Application monitoring](/en/parceiros/) is the easiest way to know exactly what is happening with your applications, what your users are doing – in real time – and thus discover flaws in your software in advance, that is, before major problems occur.
 
 Choosing a tool capable of monitoring application health is essential for a smooth workflow, as it can highlight key problems and analyze metrics related to the use of your systems and corporate infrastructure. This allows for performance adjustments that will help you offer satisfactory solutions and reduce the number of user complaints, which can lead to decreased revenue.
 

@@ -60,12 +60,12 @@ With KE 2020, Kong Immunity was also enhanced, providing a dedicated user interf
 ## Enhanced collaboration and integration with Kong teams.
 
 Kong Teams provides enhanced collaboration and security capabilities, as well as integration, to allow KE users to easily scale their deployments across the organization. With Kong Teams, KE users can easily segment users into workgroups, implement policies across entire environments, and quickly onboard new users while ensuring compliance. 
-Role-based access control and workspaces allow users to assign administrative privileges and easily grant or limit access privileges to individual consumers, entire teams, partner companies, and environments on the Kong platform. [Learn more about Kong.](/en/kong/)
+Role-based access control and workspaces allow users to assign administrative privileges and easily grant or limit access privileges to individual consumers, entire teams, partner companies, and environments on the Kong platform. [Learn more about Kong.](/en/tag/kong/)
 
 ## Major updates to Kong Manager and Kong Developer Portal
 
 KE 2020 introduces significant improvements to Kong Manager and the Developer Portal to deliver a significantly updated user experience. Both products provide simplified permissions and simpler management workflows, as well as greater flexibility to facilitate maximum utilization. The latest version of the Developer Portal makes customization even easier and reduces integration friction to provide an optimal developer experience, both internally and externally. 
 
-To learn more about how this tool can help with your company's digital transformation, [speak to one of our experts](/en/us/).
+To learn more about how this tool can help with your company's digital transformation, [speak to one of our experts](/en/sobre/).
 
 ## Fill out the form below to speak with our experts!

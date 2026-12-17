@@ -70,7 +70,7 @@ Ao oferecer um produto ou serviço, não importa qual seja, um portal, app ou si
 
 Soluções inteligentes através de APIs são cada vez mais necessárias para a construção de modelos de negócio robustos, seguros e alinhados com as melhores práticas de mercado.
 
-A Vertigo Tecnologia é parceira da [Kong](/parcerias/kong/) através de aplicações em plataformas full-stack, que oferece APIOps através de gerenciamento de API e Service Mesh de maneira integrada.
+A Vertigo Tecnologia é parceira da [Kong](/parceiros/) através de aplicações em plataformas full-stack, que oferece APIOps através de gerenciamento de API e Service Mesh de maneira integrada.
 
 Empresas que buscam microsserviços híbridos multi-cloud, têm à sua disposição o nosso time de especialistas para esclarecer as suas dúvidas e apresentar a melhor proposta para ajudar na jornada da transformação digital.
 

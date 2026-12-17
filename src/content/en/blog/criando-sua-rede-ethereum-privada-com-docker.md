@@ -24,9 +24,9 @@ seo:
 
 *Please note that this is advanced content. If you don't know much about the subject yet, we recommend that you read the articles below!*
 
-[Learn what Docker is here!](/en/What-is-Docker/)
+[Learn what Docker is here!](/en/o-que-e-docker/)
 
-[Discover what Blockchain is – The future is now!](/en/What-is-blockchain-and-how-does-it-help-generate-business/)
+[Discover what Blockchain is – The future is now!](/en/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios/)
 
 ## **Introduction**
 
@@ -38,7 +38,7 @@ Blockchain, on the other hand, has not yet become popular as a solution in sever
 
 Warning: these articles assume some familiarity with basic blockchain technology concepts, but do not explain them in detail at any point.
 
-[Are Docker containers insecure? Of course not! Learn more here!](/en/Truths--myths--modernization-of-containerized-applications/)
+Are Docker containers insecure? Of course not! Learn more here!
 
 ## **About Ethereum**
 

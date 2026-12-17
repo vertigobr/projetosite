@@ -85,6 +85,6 @@ O VeeCode API Manager, aliado à VeeCode Platform, permite que APIs deixem de se
 
 As APIs são a espinha dorsal da transformação digital no setor de seguros e financeiro. No entanto, sem governança, monitoramento e padronização, elas deixam de ser alavancas de crescimento para se tornarem fontes de risco e ineficiência.
 
-A Vertigo Tecnologia se posiciona como parceira estratégica para ajudar instituições a superar essas dores. Com o [**VeeCode API Manager baseado em Kong**](/project/veecode-platfform-kong-gateway-otimize-sua-jornada-a-nuvem/), integrado à VeeCode Platform, a empresa oferece uma abordagem que combina segurança, automação e escalabilidade, permitindo que bancos, seguradoras e fintechs criem ecossistemas digitais mais confiáveis e competitivos.
+A Vertigo Tecnologia se posiciona como parceira estratégica para ajudar instituições a superar essas dores. Com o [**VeeCode API Manager baseado em Kong**](/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/), integrado à VeeCode Platform, a empresa oferece uma abordagem que combina segurança, automação e escalabilidade, permitindo que bancos, seguradoras e fintechs criem ecossistemas digitais mais confiáveis e competitivos.
 
 Entre em [**contato com a Vertigo Tecnologia**](/contato/) e descubra como transformar a gestão de APIs em diferencial competitivo para sua instituição do setor de seguros e financeiro.

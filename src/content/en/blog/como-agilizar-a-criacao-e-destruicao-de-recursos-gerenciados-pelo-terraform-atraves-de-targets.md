@@ -20,15 +20,15 @@ seo:
 
 Nowadays, infrastructure environments are dynamic, as there is a constant need for changes within them, whether due to changes in scope, the addition or removal of resources, experimentation, or even maintenance, whether in public or private clouds.
 
-These small, constant needs for changes or corrections in already established, consolidated environments managed by [**Terraform**](/en/partnerships/hashicorp/) , when not handled in the best way, can often cause headaches for the administrators of such environments.
+These small, constant needs for changes or corrections in already established, consolidated environments managed by [**Terraform**](/en/parceiros/) , when not handled in the best way, can often cause headaches for the administrators of such environments.
 
 ## **Terraform with AWS**
 
-Let's consider the following scenario: We have a large environment managed by **Terraform on** [**AWS**](/en/partnerships/aws/) , with over **200 resources** managed by Terraform, EBS, EC2, Lambda, Load Balancer, etc.
+Let's consider the following scenario: We have a large environment managed by **Terraform on** [**AWS**](/en/parceiros/) , with over **200 resources** managed by Terraform, EBS, EC2, Lambda, Load Balancer, etc.
 
 Therefore, we have a **5TB EBS file** where we requested the deletion of this resource, which will no longer be used, as well as to avoid unnecessary costs. For this reason, we will mention some resource removal practices that can cause problems and are commonly used:
 
-**1 – Deleting the requested EBS directly in the console:** We know that [Terraform](/en/Terraform%3A-Automate-your-cloud-infrastructure-in-code./) works with desire state, meaning that every time we run a Terraform apply, it will maintain the infrastructure state according to the written code. Deleting resources managed by Terraform directly in the cloud provider's console causes inconsistency between the real world and the Terraform state.
+**1 – Deleting the requested EBS directly in the console:** We know that [Terraform](/en/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/) works with desire state, meaning that every time we run a Terraform apply, it will maintain the infrastructure state according to the written code. Deleting resources managed by Terraform directly in the cloud provider's console causes inconsistency between the real world and the Terraform state.
 
 **What does this mean?** When we run a Terraform apply again, the EBS will be recreated (if its Terraform code still exists).
 
@@ -84,7 +84,7 @@ For more information, please visit the [HashiCorp tutorial](https://developer.ha
 
 Vertigo Tecnologia has successful partnerships with the best providers of innovative solutions on the market, thus being the right-hand partner of large companies in the public and private sectors.
 
-[HashiCorp's Terraform](/en/partnerships/hashicorp/) is part of our portfolio of intelligent solutions, making it ideal for companies that need to automate their processes and infrastructure.
+[HashiCorp's Terraform](/en/parceiros/) is part of our portfolio of intelligent solutions, making it ideal for companies that need to automate their processes and infrastructure.
 
 Looking to reduce costs and have cutting-edge technology to protect your company? Vertigo has the best solutions and has been operating in the market for over 20 years, with the expertise needed to deliver the best results.
 

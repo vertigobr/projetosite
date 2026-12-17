@@ -24,7 +24,7 @@ This is how, with development and infrastructure professionals working towards c
 
 In this article, you'll learn how to use **DevOps** to increase your IT team's productivity. Check it out and enjoy reading!
 
-[Learn here what DevOps is in detail.](/en/What-is-DevOps/)
+[Learn here what DevOps is in detail.](/en/o-que-e-devops/)
 
 ## **DevOps enables more frequent production deployments and reduces errors.**
 

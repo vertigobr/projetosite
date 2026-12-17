@@ -90,7 +90,7 @@ Antes de implementar um container, é necessário avaliar se a imagem dele é de
 
 A Vertigo é parceira de empresas do setor público e privado, sendo o braço direito de líderes inovadores que buscam implementar a Transformação Digital e se destacar no competitivo mercado de tecnologias.
 
-Através dos nossos parceiros estratégicos [Docker](/parcerias/docker/) e [Weaveworks](/parcerias/weaveworks/), o processo de containerização de aplicações pode ser implementada com máxima eficiência por profissionais capacitados e experientes na [filosofia DevOps](/indice-de-maturidade-devops/).
+Através dos nossos parceiros estratégicos [Docker](/parceiros/) e [Weaveworks](/parceiros/), o processo de containerização de aplicações pode ser implementada com máxima eficiência por profissionais capacitados e experientes na filosofia DevOps.
 
 Entre em contato com nosso time comercial. Teremos o prazer em tornar as suas aplicações mais seguras e fazer a sua empresa se destacar em meio a concorrência.
 

@@ -23,7 +23,7 @@ Promover a Transformação Digital através de soluções Kubernetes é uma ques
 
 A empresa de tecnologia, Mirantis, realizou a compra da Docker, conhecida aqui em nosso blog e no mercado global,a qual já mencionamos por diversas vezes a sua expertise em containerização de aplicações.
 
-A [Mirantis](/parcerias/mirantis/) adquiriu e assumiu a frente do projeto Enterprise da Docker, a principal solução da empresa em sua linha de produtos.
+A [Mirantis](/parceiros/) adquiriu e assumiu a frente do projeto Enterprise da Docker, a principal solução da empresa em sua linha de produtos.
 
 Preparamos esse artigo para apresentar soluções para [orquestração de containers](/kubernetes-por-que-se-tornou-tao-popular/) através da Mirantis Kubernetes Engine e mostrar parte do trabalho da nova parceira da Vertigo Tecnologia. Boa leitura!
 
@@ -52,7 +52,7 @@ Veja como preparar a sua empresa para implementar a transformação digital, atr
 
 A solução Mirantis Kubernetes Engine, que anteriormente chamava-se Docker Enterprise / UCP, oferece a possibilidade de implantação de aplicações cloud native em qualquer ambiente, para as empresas.
 
-Realizar o gerenciamento de clusters Kubernetes e Swarm exige muitos recursos, mas é possível diminuir esse impacto na orquestração de containeres com Mirantis Kubernetes Engine. Veja mais detalhes desta solução no [portfólio da Vertigo](/parcerias/).
+Realizar o gerenciamento de clusters Kubernetes e Swarm exige muitos recursos, mas é possível diminuir esse impacto na orquestração de containeres com Mirantis Kubernetes Engine. Veja mais detalhes desta solução no [portfólio da Vertigo](/parceiros/).
 
 A plataforma é capaz de implantar containers em escala, gerando economia de tempo, com o desenvolvimento mais rápido para aplicações em qualquer ambiente. Adotar uma solução que promova uma experiência cloud native eficiente, simples e completa, alinhada com as boas práticas da cultura DevOps, possibilita um ganho de desempenho para as equipes.
 

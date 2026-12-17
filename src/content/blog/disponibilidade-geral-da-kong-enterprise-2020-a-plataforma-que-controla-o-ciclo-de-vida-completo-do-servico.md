@@ -60,7 +60,7 @@ Com a KE 2020, foi aprimorada também o Kong Immunity, fornecendo uma interface 
 ## Colaboração e integração aprimoradas com as equipes do Kong
 
 O Kong Teams fornece recursos aprimorados de colaboração e segurança, bem como integração para permitir que os usuários da KE escalem facilmente as suas implantações em toda a organização. Com o Kong Teams, os usuários da KE podem segmentar usuários facilmente em grupos de trabalho, implementar políticas em ambientes inteiros e integrar rapidamente novos usuários, garantindo a conformidade. 
-O controle de acesso com base em funções e os espaços de trabalho permitem que os usuários atribuam privilégios administrativos e concedam ou limitem facilmente privilégios de acesso a consumidores individuais, equipes inteiras, empresas parceiras e ambientes na plataforma Kong. [Saiba mais sobre Kong.](/kong/)
+O controle de acesso com base em funções e os espaços de trabalho permitem que os usuários atribuam privilégios administrativos e concedam ou limitem facilmente privilégios de acesso a consumidores individuais, equipes inteiras, empresas parceiras e ambientes na plataforma Kong. [Saiba mais sobre Kong.](/tag/kong/)
 
 ## Principais atualizações no Kong Manager e no Kong Developer Portal
 

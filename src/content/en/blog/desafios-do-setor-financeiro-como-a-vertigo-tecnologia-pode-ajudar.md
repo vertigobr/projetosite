@@ -47,7 +47,7 @@ Payment dates, Black Friday, promotional campaigns, new product launches: the fi
 
 ### **Efficient APIs to guarantee performance.**
 
-APIs are the backbone of digital performance. Front-end applications, mobile channels, partner integrations, and internal transactions all depend on fast and well-structured APIs. Using an [**API Management platform like Kong API Gateway**](/en/Kong-Gateway-support-applying-API-management-in-the-financial-market./) allows you to organize, secure, and optimize these flows, ensuring adequate response times even under heavy load.
+APIs are the backbone of digital performance. Front-end applications, mobile channels, partner integrations, and internal transactions all depend on fast and well-structured APIs. Using an [**API Management platform like Kong API Gateway**](/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/) allows you to organize, secure, and optimize these flows, ensuring adequate response times even under heavy load.
 
 ## **The challenge of integration and interoperability in the financial sector.**
 
@@ -59,7 +59,7 @@ Each new integration adds a point of vulnerability and increases operational com
 
 ### **The role of API Management platforms**
 
-Platforms like Kong API Gateway help centralize control over all of an organization's APIs. With them, it's possible to securely expose [**internal APIs**](/en/The-role-of-open-APIs-in-open-finance%3A-see-the-risks-and-opportunities./) , control access, apply security policies, generate metrics, and ensure the traceability of each request, all with scalability and high performance. This is where the importance of having a Kong API consultancy specialized in the financial sector comes in.
+Platforms like Kong API Gateway help centralize control over all of an organization's APIs. With them, it's possible to securely expose [**internal APIs**](/en/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/) , control access, apply security policies, generate metrics, and ensure the traceability of each request, all with scalability and high performance. This is where the importance of having a Kong API consultancy specialized in the financial sector comes in.
 
 ## **Safety, compliance, and reliability in regulated environments.**
 
@@ -133,6 +133,6 @@ Vertigo's specialized consulting services cover everything from diagnosing legac
 
 The technological challenges faced by the financial sector are not trivial, but they are not insurmountable either. With a modern approach, based on well-managed APIs, scalable integration, and a focus on security and performance, it is possible to transform bottlenecks into a competitive advantage.
 
-Having [**Kong API consulting services from Vertigo Tecnologia**](/en/partnerships/kong/) means accelerating this process with security, planning, and a high level of technical expertise. It's time to leave the pain points behind and move forward with an architecture prepared for the future.
+Having [**Kong API consulting services from Vertigo Tecnologia**](/en/parceiros/) means accelerating this process with security, planning, and a high level of technical expertise. It's time to leave the pain points behind and move forward with an architecture prepared for the future.
 
-[**Speak with the Vertigo team**](/en/us/) and discover how to modernize your operation with security, intelligence, and performance. The innovation journey begins with the right partner by your side.
+[**Speak with the Vertigo team**](/en/sobre/) and discover how to modernize your operation with security, intelligence, and performance. The innovation journey begins with the right partner by your side.

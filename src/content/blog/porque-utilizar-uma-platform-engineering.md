@@ -30,7 +30,7 @@ Mas por que utilizar uma Platform Engineering? Como ela pode agregar um valor re
 
 A Platform Engineering é uma abordagem sistemática para construir e gerenciar plataformas de software, que são conjuntos de tecnologias e serviços compartilhados que suportam a entrega de aplicações. Essa abordagem é baseada em princípios de engenharia de software e visa aumentar a eficiência e a qualidade do desenvolvimento de software, bem como reduzir os custos e os riscos associados.
 
-As plataformas de software são cada vez mais importantes em empresas que desenvolvem e entregam software, pois permitem a reutilização de componentes, a padronização de processos e a otimização dos recursos. A [Platform Engineering](/parcerias/veecode-platform/) ajuda a criar e manter essas plataformas de forma eficaz, permitindo que as equipes de desenvolvimento se concentrem nas funcionalidades específicas das aplicações.
+As plataformas de software são cada vez mais importantes em empresas que desenvolvem e entregam software, pois permitem a reutilização de componentes, a padronização de processos e a otimização dos recursos. A [Platform Engineering](/parceiros/) ajuda a criar e manter essas plataformas de forma eficaz, permitindo que as equipes de desenvolvimento se concentrem nas funcionalidades específicas das aplicações.
 
 A Platform Engineering envolve várias atividades, como a definição da arquitetura da plataforma, a seleção de tecnologias e serviços, a implementação de componentes, a integração de sistemas e a automação de processos.
 

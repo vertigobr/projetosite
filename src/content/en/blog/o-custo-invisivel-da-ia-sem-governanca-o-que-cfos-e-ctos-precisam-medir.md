@@ -23,7 +23,7 @@ Financial institutions and insurance companies have accelerated the adoption of 
 
 ## **Why measuring AI adoption is not the same as measuring return on investment.**
 
-Executive committees often track the volume of licenses, the number of [**agents in production**](/en/AI-agents-in-claims-settlement%3A-how-to-reduce-analysis-time-and-operational-costs./) , and the number of areas involved. These indicators show the speed of deployment, but they don't indicate whether AI is generating better decisions, faster processes, or avoided costs. Therefore, organizations that scale without this distinction tend to confuse movement with progress.
+Executive committees often track the volume of licenses, the number of [**agents in production**](/en/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/) , and the number of areas involved. These indicators show the speed of deployment, but they don't indicate whether AI is generating better decisions, faster processes, or avoided costs. Therefore, organizations that scale without this distinction tend to confuse movement with progress.
 
 ## **Which vanity metrics still dominate AI committees?**
 
@@ -39,7 +39,7 @@ While attention is focused on volume, essential questions remain unanswered, suc
 
 ## **How can FinOps be applied to AI governance?**
 
-FinOps has established itself as a discipline for providing control and predictability to cloud spending. Applying this same logic to **[AI helps financial institutions](/en/From-API-gateway-to-AI-gateway%3A-the-evolution-that-the-financial-sector-cannot-ignore./)** systematically connect cost and value, rather than treating the issue solely as a cost-cutting measure.
+FinOps has established itself as a discipline for providing control and predictability to cloud spending. Applying this same logic to **[AI helps financial institutions](/en/do-api-gateway-ao-ai-gateway-a-evolucao-que-o-setor-financeiro-nao-pode-ignorar/)** systematically connect cost and value, rather than treating the issue solely as a cost-cutting measure.
 
 ### **From cloud cost discipline to AI cost discipline.**
 

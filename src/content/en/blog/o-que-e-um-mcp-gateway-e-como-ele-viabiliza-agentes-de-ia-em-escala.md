@@ -77,10 +77,10 @@ Banks, fintechs, and insurance companies arguably represent the most demanding e
 
 In this context, the MCP Gateway becomes the key component that enables the transition from AI pilot projects to large-scale operations. Without it, each agent would require customized integrations with each system, each permission would be managed ad hoc, and each action would lack structured traceability. With the MCP Gateway, the organization centralizes governance, standardizes integrations, and ensures that its agents operate within clear and auditable boundaries.
 
-Furthermore, for institutions that have already invested in **[API Management](/en/Why-API-Gateway-and-Service-Mesh-are-complementary-patterns./)** and API governance, the MCP Gateway represents a natural extension of their existing architecture. The same principles of authentication, rate limiting, and observability that govern REST traffic are applied to agent traffic, maintaining consistency in the integration strategy.
+Furthermore, for institutions that have already invested in **[API Management](/en/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/)** and API governance, the MCP Gateway represents a natural extension of their existing architecture. The same principles of authentication, rate limiting, and observability that govern REST traffic are applied to agent traffic, maintaining consistency in the integration strategy.
 
 ## **How Vertigo prepares your organization for this reality.**
 
 Vertigo combines over 25 years of experience in the financial and insurance sectors with technical expertise in API Management, MCP Servers, and AI strategy. This combination allows institutions to incorporate the MCP Gateway layer into their architecture in a planned, secure manner, aligned with the regulatory requirements of the Brazilian market.
 
-If your organization is exploring AI agents or planning to put them into production, now is the time to build the right infrastructure. Talk to the **[Vertigo sales team](/en/us/)** and discover how to enable autonomous agents with governance, scalability, and full traceability.
+If your organization is exploring AI agents or planning to put them into production, now is the time to build the right infrastructure. Talk to the **[Vertigo sales team](/en/sobre/)** and discover how to enable autonomous agents with governance, scalability, and full traceability.

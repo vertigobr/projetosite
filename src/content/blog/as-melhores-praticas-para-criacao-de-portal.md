@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Se você já está convencido de que irá adotar uma **Plataforma de** **Portal** para criar ou melhorar a **Experiência Digital** do seu cliente, agora é hora de se inteirar sobre quais são os pontos mais importantes em seu planejamento, para que possa executar o projeto da melhor forma possível. Aqui na [Vertigo](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal), usamos fortemente o [Liferay](http://blog.vertigo.com.br/liferay-como-ferramenta-de-portal/), como **Plataforma Digital.**
+Se você já está convencido de que irá adotar uma **Plataforma de** **Portal** para criar ou melhorar a **Experiência Digital** do seu cliente, agora é hora de se inteirar sobre quais são os pontos mais importantes em seu planejamento, para que possa executar o projeto da melhor forma possível. Aqui na [Vertigo](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal), usamos fortemente o [Liferay](http://blog.vertigo.com.br/liferay-como-ferramenta-de-portal/), como **Plataforma Digital.**
 
 A seguir, vamos indicar alguns pontos que devem ser observados, com atenção, para que você obtenha sucesso na construção da sua plataforma digital:
 
@@ -74,6 +74,6 @@ Sites de e commerce, por exemplo, geralmente exibem produtos relevantes ou relac
 
 Integrar as iniciativas da web com a estratégia de portal de toda a empresa pode colher benefícios em manutenção, redução de custos de infraestrutura, facilidade de desenvolvimento e uma experiência digital unificada para todos os públicos que interagem com o seu negócio.
 
-E você, está querendo construir um Portal, mas quer ajuda de um especialista para avaliar qual a melhor ferramenta para você, quais requisitos e o que é prioritário para o seu Negócio? [Converse conosco](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal), nós podemos te ajudar nessa tarefa, se quiser podemos te mandar um documento para você marcar o quão importante cada item é para a construção do seu portal!
+E você, está querendo construir um Portal, mas quer ajuda de um especialista para avaliar qual a melhor ferramenta para você, quais requisitos e o que é prioritário para o seu Negócio? [Converse conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal), nós podemos te ajudar nessa tarefa, se quiser podemos te mandar um documento para você marcar o quão importante cada item é para a construção do seu portal!
 
 **Gostou destas dicas? Receba nossos artigos no seu e-mail; assine a newsletter!**

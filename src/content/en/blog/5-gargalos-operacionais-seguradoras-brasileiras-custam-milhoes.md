@@ -53,7 +53,7 @@ Furthermore, the lack of technical scalability limits insurers' ability to serve
 
 ## **4 – Difficulty in customizing and controlling branding in partnerships**
 
-Expansion through partnerships requires a delicate balance between partner autonomy and **[insurer governance](/en/APIS-insurance-and-finance-sector-innovation-with-Vertigo-technology/)** . Many companies struggle to offer customized digital environments that maintain the visual identity and brand experience of each partner without relinquishing control over processes, security, and regulatory compliance.
+Expansion through partnerships requires a delicate balance between partner autonomy and **insurer governance** . Many companies struggle to offer customized digital environments that maintain the visual identity and brand experience of each partner without relinquishing control over processes, security, and regulatory compliance.
 
 This limitation directly affects the attractiveness of partnerships. Strategic partners seek solutions that allow them to strengthen their own brand in their relationship with the end customer, but without compromising operational agility. When this is not technically feasible, negotiations cool down or the experience delivered to the consumer becomes fragmented.
 
@@ -87,4 +87,4 @@ The operational bottlenecks hindering the growth of Brazilian insurance companie
 
 Overcoming these obstacles requires more than just investment in technology. It demands strategic vision, partnerships with those who deeply understand the insurance sector, and the implementation of solutions that balance innovation, governance, and operational efficiency. The case of CNP Seguradora demonstrates that it is possible to transform complex structures into modern, flexible platforms prepared to accelerate growth with sustainability.
 
-If your insurance company is facing challenges in scaling operations, activating partners quickly, or reducing operational costs, **[talk to the Vertigo technical team](/en/us/)** . With proven expertise in digital transformation for the insurance sector, we help companies build solid technological foundations that unlock growth and generate concrete results.
+If your insurance company is facing challenges in scaling operations, activating partners quickly, or reducing operational costs, **[talk to the Vertigo technical team](/en/sobre/)** . With proven expertise in digital transformation for the insurance sector, we help companies build solid technological foundations that unlock growth and generate concrete results.

@@ -68,7 +68,7 @@ Integrar os diferentes canais de comunicação da sua empresa é um diferencial 
 
 Quando é necessário entrar em uma empresa de energia elétrica para emitir a segunda via da conta de luz, além de aplicativos mobile, também é provável que ao telefonar o sistema já identifique seus dados através de uma API que lê o seu número de telefone e faz a ponte com o cadastro.
 
-A Vertigo é [Platinum Service Partner Liferay](/vertigo-liferay-platinum/) e oferece as melhores soluções Omnichannel para entregar experiências incríveis em toda a jornada de atendimento ao cliente, através do [Liferay DXP](/project/5-maneiras-de-seguradoras-obterem-sucesso-atraves-do-liferay-dxp/).
+A Vertigo é [Platinum Service Partner Liferay](/vertigo-liferay-platinum/) e oferece as melhores soluções Omnichannel para entregar experiências incríveis em toda a jornada de atendimento ao cliente, através do [Liferay DXP](/materiais/).
 
 **Economia Compartilhada**
 

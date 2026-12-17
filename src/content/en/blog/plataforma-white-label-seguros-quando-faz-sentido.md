@@ -27,7 +27,7 @@ This article analyzes both sides of this equation: when a white-label platform i
 
 ## **What is a white-label platform and why has the insurance industry started adopting it?**
 
-A [**white-label platform**](/en/5-problems-the-insurance-sector-can-solve-as-a-white-label-platform/) is a technological solution developed by a specialized supplier and licensed for other companies to operate under their own brand identity.
+A [**white-label platform**](/en/5-problemas-setor-de-seguros-como-plataforma-white-label-pode-resolver/) is a technological solution developed by a specialized supplier and licensed for other companies to operate under their own brand identity.
 
 In the context of the insurance sector, this means that an insurance company can provide a complete digital portal, with customer journey management, product tracking, and integrated communication, so that its business partners, whether brokers, retailers, banks, or fintechs, can operate it as if it were their own platform.
 
@@ -91,4 +91,4 @@ With over 25 years of experience in highly complex projects for the financial an
 
 The methodology, structured in 30-day sprints, allows insurance companies and consortium administrators to enable partners in an agile manner, with centralized control, native regulatory compliance, and secure integration via APIs.
 
-More than just a technological solution, Vertigo delivers applied business knowledge: the team understands the operational particularities of the sector, regulatory requirements, and the dynamics of the indirect channel. This means that implementation doesn't start from scratch, and risks are mapped and mitigated from the outset. If your insurance company is evaluating the adoption of a white-label platform or needs to review an existing implementation, Vertigo can support this decision with a consultative and technical approach. [**Get in touch**](/en/us) and discover how to structure a solution that scales safely.
+More than just a technological solution, Vertigo delivers applied business knowledge: the team understands the operational particularities of the sector, regulatory requirements, and the dynamics of the indirect channel. This means that implementation doesn't start from scratch, and risks are mapped and mitigated from the outset. If your insurance company is evaluating the adoption of a white-label platform or needs to review an existing implementation, Vertigo can support this decision with a consultative and technical approach. [**Get in touch**](/en/sobre/) and discover how to structure a solution that scales safely.

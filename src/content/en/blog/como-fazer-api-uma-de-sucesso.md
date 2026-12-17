@@ -23,7 +23,7 @@ Building a **successful** [**API**](https://blog.vertigo.com.br/o-que-e-api-ente
 As a result, many companies have focused on finding new ways to facilitate and improve data exchange between internal applications. Another measure adopted is opening up their data reserves to enter the platform economy.
 
 Many organizations have already realized that platform-based business models tend to enhance their growth strategy.
-We can say that APIs are at the heart of the new era unfolding before our eyes – the era of [**Transformation**](/en/real-digital-transformation/).
+We can say that APIs are at the heart of the new era unfolding before our eyes – the era of [**Transformation**](/en/transformacao-digital-real/).
 
 As **Successful APIs** These are solutions consumed by developers from various sectors, with different needs, and who are under constant pressure to grow and evolve their services as the company and the market mature.
 Given the interplay between consumer needs and market dynamics, it's clear that APIs can no longer be treated merely as technical artifacts. Instead, they must be treated with the same attention and planning as a \[missing word - likely "product" or "product code"\]. **first-class product**.
@@ -75,7 +75,7 @@ In this sense, in addition to having a direct communication channel with API use
 
 The API lifecycle has several phases, ranging from design, creation, testing, and operation to monitoring and bug fixes. It's crucial to note that all these phases must be supported by a robust infrastructure of tools that align with your company's culture, methodologies, and practices.
 
-There are several tools on the market, such as [Anypoint Platform](/en/mulesoft/) , that help development teams design and build APIs in a collaborative and secure environment.
+There are several tools on the market, such as [Anypoint Platform](/en/tag/mulesoft/) , that help development teams design and build APIs in a collaborative and secure environment.
 
 ## **Step 5: Define the KPIs**
 
@@ -107,6 +107,6 @@ As we have seen, building a successful API requires placing the end consumer at 
 However, it is essential to have a tool like MuleSoft's Anypoint Platform, which, in addition to facilitating construction, allows you to manage the entire API lifecycle.
 
 In this sense, having a team of experts in Mulesoft implementation within companies is extremely necessary to take full advantage of all the benefits offered by the tool.
-Expertise on the platform [mulesoft](/en/mulesoft/) This has made us the company with the most successful case studies of implementing this tool in Brazil.
+Expertise on the platform [mulesoft](/en/tag/mulesoft/) This has made us the company with the most successful case studies of implementing this tool in Brazil.
 
 Want to know how we can help you too? Fill out the form below and request a live demo from one of our experts.

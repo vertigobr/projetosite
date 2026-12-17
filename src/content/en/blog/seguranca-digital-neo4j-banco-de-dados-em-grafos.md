@@ -39,7 +39,7 @@ Neo4j supports several authentication methods, including password-based authenti
 
 In addition to authentication, Neo4j also offers role-based authorization. This allows database administrators to control which users have access to which data.
 
-Therefore, [**DevSecOps best practices**](/en/devsecops-5-steps-to-implement/) can help ensure the security of your graph database. This includes integrating security into every stage of the software development lifecycle, from design to deployment. It is also important to conduct regular security tests to identify and fix vulnerabilities as early as possible.
+Therefore, [**DevSecOps best practices**](/en/devsecops-5-passos-para-implementar/) can help ensure the security of your graph database. This includes integrating security into every stage of the software development lifecycle, from design to deployment. It is also important to conduct regular security tests to identify and fix vulnerabilities as early as possible.
 
 ## Security settings for graph databases
 
@@ -53,9 +53,9 @@ Furthermore, it's important to pay attention to DevSecOps culture when configuri
 
 ### SSL Certificate Management
 
-SSL certificate management is another important digital security practice that helps protect your data in graphs. With [**Neo4j**](/en/Graph-databases%3A-what-are-they-and-what-are-the-advantages-for-your-business/) , you can manage your SSL certificates using the neo4j-admin cert command. This allows you to easily and efficiently create, import, and manage your SSL certificates.
+SSL certificate management is another important digital security practice that helps protect your data in graphs. With **Neo4j** , you can manage your SSL certificates using the neo4j-admin cert command. This allows you to easily and efficiently create, import, and manage your SSL certificates.
 
-By managing your SSL certificates, your company will be following a digital security practice, but keep in mind that a [**DevSecOps culture**](/en/DevSecOps%3A-How-can-public-agencies-protect-their-cloud-infrastructure/) should be ongoing. This includes keeping your certificates up-to-date and setting up security alerts to detect potential security breaches.
+By managing your SSL certificates, your company will be following a digital security practice, but keep in mind that a [**DevSecOps culture**](/en/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/) should be ongoing. This includes keeping your certificates up-to-date and setting up security alerts to detect potential security breaches.
 
 By implementing these security settings in your Neo4j graph database, you can ensure the protection of your data and maintain the integrity of your system. Remember to follow DevSecOps best practices to ensure the ongoing security of your system.
 
@@ -89,7 +89,7 @@ In addition, it's important to keep your database updated with the latest securi
 
 ### Data Security in Distributed Repositories
 
-Another [**digital security challenge**](/en/DevSecCops-in-API-Development%3A-4-Digital-Security-Tips-for-Your-Application/) for graph databases is protecting data in distributed repositories. When working with a distributed repository, it's important to ensure your data is protected against unauthorized access.
+Another [**digital security challenge**](/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/) for graph databases is protecting data in distributed repositories. When working with a distributed repository, it's important to ensure your data is protected against unauthorized access.
 
 To protect your data in distributed repositories, it's important to use authentication and authorization to control who can access your data. Additionally, it's important to encrypt your data at rest and in transit to ensure it cannot be intercepted by third parties.
 
@@ -103,4 +103,4 @@ When we talk about optimizing a database structure and implementing it securely,
 
 In this way, Vertigo and [Neo4j](https://neo4j.com/) work together, combining forces to deliver intelligent solutions that help improve performance and reduce costs in your company.
 
-Speak with our [**sales team**](/en/us/) and get your questions about graph databases answered; we're ready to help you.
+Speak with our [**sales team**](/en/sobre/) and get your questions about graph databases answered; we're ready to help you.

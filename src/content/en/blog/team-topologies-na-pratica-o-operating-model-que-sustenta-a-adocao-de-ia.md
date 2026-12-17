@@ -23,7 +23,7 @@ Redesigning squads and platforms solves the first bottleneck any company at scal
 
 ## **From redesigning squads to AI operating models**
 
-Once the boundaries between squads, platforms, and enabling teams are defined, the next challenge shifts from structural to operational. The question changes from "who does what" to "how do AI decisions flow between these teams without recreating the same coordination bottleneck that **[Team Topologies](/en/Team-topologies%3A-the-forgotten-prerequisite-for-scaling-IA./)** just solved?"
+Once the boundaries between squads, platforms, and enabling teams are defined, the next challenge shifts from structural to operational. The question changes from "who does what" to "how do AI decisions flow between these teams without recreating the same coordination bottleneck that **[Team Topologies](/en/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)** just solved?"
 
 ### **Clearly defined team boundaries are not enough without a clear decision-making process regarding AI.**
 
@@ -59,7 +59,7 @@ The journey begins with the **[Vertigo AI Maturity Model (VAIM)](https://diagnos
 
 ### **How to take the next step with Vertigo**
 
-For leaders who have already completed team redesigns or are considering the Masterclass as an entry point, the next step is to understand how the operating model applies to the specific reality of their operation. Talk to our **[sales team](/en/us)** ; we're ready to answer your questions.
+For leaders who have already completed team redesigns or are considering the Masterclass as an entry point, the next step is to understand how the operating model applies to the specific reality of their operation. Talk to our **[sales team](/en/sobre/)** ; we're ready to answer your questions.
 
 ## **FAQ**
 

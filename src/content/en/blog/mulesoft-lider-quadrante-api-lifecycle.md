@@ -66,7 +66,7 @@ Their growth strategy has won them clients worldwide across various sectors, fro
 
 Many companies are undergoing a significant process of **Digital Transformation** . According to IFS World – a consulting firm specializing in software – 90% of companies have allocated budgets and a strong desire to invest in Digital Transformation. If your company is one of those that wants to remain competitive, it's quite possible that your company is experiencing system integration problems.
 
-> [Understand once and for all what Digital Transformation is here.](/en/Digital-transformation%3A-are-you-ready/)
+> [Understand once and for all what Digital Transformation is here.](/en/transformacao-digital-voce-esta-pronto/)
 
 We've seen many benefits from Mulesoft's Anypoint Platform. But let's delve deeper and offer you a fantastic gift!
 
@@ -76,6 +76,6 @@ You'll be amazed by our material containing **five different types of integratio
 
 Are you experiencing integration issues in your company? Are your legacy systems not communicating with your ERPs or CRMs, causing operational problems? Click the button below to schedule a consultation with our specialists ! We're sure to have a solution for you.
 
-[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/sobre/)
 
 See you later!

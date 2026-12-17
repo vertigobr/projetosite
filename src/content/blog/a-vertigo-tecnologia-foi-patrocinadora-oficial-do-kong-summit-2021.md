@@ -40,6 +40,6 @@ O nosso time de especialistas está sempre preparado para apresentar as melhores
 
 A Vertigo tem em seu portfólio de serviços as soluções da Kong, que fornecem segurança e governança rápida para APIs e microsserviços e uma estruturação de soluções móveis seguras e escaláveis. Nossa equipe está preparada para implementar soluções  que irão otimizar as necessidades atuais de modernização das aplicações através de automação e governança inteligentes.
 
-Quer saber mais sobre as [soluções da Kong](/parcerias/kong/)? Somos especialistas e parceiros oficiais para realizar a implementação das tecnologias, otimizando suas aplicações.
+Quer saber mais sobre as [soluções da Kong](/parceiros/)? Somos especialistas e parceiros oficiais para realizar a implementação das tecnologias, otimizando suas aplicações.
 
 Fale com o nosso time, teremos prazer em te atender.

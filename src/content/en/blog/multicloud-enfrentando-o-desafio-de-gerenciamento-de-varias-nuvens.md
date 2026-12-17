@@ -66,15 +66,15 @@ While a multicloud strategy offers significant advantages, it also has some weak
 Each management system has its own set of APIs, and as a result, management becomes a challenge from several perspectives: tasks, business processes, and security. They waste human resources, are unable to move workloads to the best platform, and sometimes pay more for their services than they should. 
 So how can an organization reap the benefits that multicloud offers without being burdened by its limitations? The answer: by adopting a platform with support based on... [microservices](https://konghq.com/ebooks/microservices-multi-cloud) and containers. This is the way to facilitate the deployment of a multicloud environment and take advantage of all its benefits.
 
-Microservices-based software development creates single-function modules with well-defined interfaces and operations. In a [microservices](/en/the-advantages-of-microservices-architecture/) and [container](/en/Truths--myths--modernization-of-containerized-applications/) architecture , each component is continuously developed and maintained separately. In simplified terms, the application becomes the sum of its components.
+Microservices-based software development creates single-function modules with well-defined interfaces and operations. In a [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/) and container architecture , each component is continuously developed and maintained separately. In simplified terms, the application becomes the sum of its components.
 
 Due to containers' ability to package and isolate applications with their entire runtime environment, users can migrate containerized applications between clouds while maintaining all functionality intact. This gives companies the freedom to choose cloud providers based on universal standards such as uptime, storage space, and cost, without worrying about whether or not their workload will be supported due to proprietary restrictions, thus avoiding the dreaded "cloud lock-in".
 
 In other words, by implementing a management solution built with microservices, companies will find it easier to obtain the benefits that multicloud offers, without being hampered by its limitations. 
-Did you like this content? Want to understand more about multicloud, microservices, containers, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/us/).
+Did you like this content? Want to understand more about multicloud, microservices, containers, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/sobre/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -54,7 +54,7 @@ Programs like Puppet Lab, SaltStack, and Ansible allow for monitoring the operat
 
 Orchestration also focuses on having an agile infrastructure that allows for changes and is scalable. Docker containers and their orchestrators help build, deliver, and run any application in any environment, regardless of where it is deployed. This results in agility, control and versioning, better team interaction, and a much more resilient environment.
 
-[Click here to learn more about Docker. We have great content on the subject.](/en/What-is-Docker/)
+[Click here to learn more about Docker. We have great content on the subject.](/en/o-que-e-docker/)
 
 Examples of tools include Docker and Kubernetes. These tools allow for cluster administration and scaling, facilitate infrastructure deployment, and make it easier to create "disposable" environments (which can be destroyed or created without side effects).
 
@@ -102,9 +102,9 @@ We are reaching the end of our content, hoping that it has been as beneficial fo
 
 On our blog we have other articles that touch on this subject. Below we'll suggest some interesting reading:
 
-[Modernizing applications: Why DevOps and Containers are for everyone.](/en/Modernizing-applications-because-DevOps-and-containers-are-for-everyone./?utm_source=post&utm_medium=post&utm_campaign=Oque_DevOps&utm_term=DevOps&utm_content=post)
+[Modernizing applications: Why DevOps and Containers are for everyone.](/en/modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos/?utm_source=post&utm_medium=post&utm_campaign=Oque_DevOps&utm_term=DevOps&utm_content=post)
 
-[Why you need to adopt Docker now.](/en/Why-you-need-to-adopt-Docker-right-now./?utm_source=post&utm_medium=post&utm_campaign=Oque_DevOps&utm_term=DevOps&utm_content=post)
+Why you need to adopt Docker now.
 
 * * *
 

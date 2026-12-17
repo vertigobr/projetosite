@@ -18,9 +18,9 @@ seo:
   robots: "index, follow"
 ---
 
-Cloud native is an application development model optimized for cloud computing. It functions as a set of independent [microservices](/en/What-are-microservices/) that are encapsulated, facilitating migration to different environments.
+Cloud native is an application development model optimized for cloud computing. It functions as a set of independent [microservices](/en/o-que-sao-microsservicos/) that are encapsulated, facilitating migration to different environments.
 
-The advantages of migrating [infrastructure to the cloud](/en/Transform-your-corporate-IT-into-an-innovation-enabler-with-cloud-native-technology./) are numerous, as it makes the process of building and operating applications more dynamic. Cloud-native architecture generally focuses on task and provisioning automation, containers, and their orchestration.
+The advantages of migrating [infrastructure to the cloud](/en/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/) are numerous, as it makes the process of building and operating applications more dynamic. Cloud-native architecture generally focuses on task and provisioning automation, containers, and their orchestration.
 
 According to a Gartner survey [,](https://www.gartner.com/en) more than 70% of companies have already migrated at least part of their infrastructure to the public cloud. This trend will continue to increase as organizations plan to increase cloud adoption after the COVID-19 pandemic.
 
@@ -42,7 +42,7 @@ If you choose to implement the migration internally, it's always important to se
 
 Without the necessary guidance and knowledge, many leaders are driven by the impulse to quickly move their applications and workloads to the cloud. Consequently, they end up prioritizing the " *lift and shift* " approach, performing the cloud migration process without modifying the existing applications. For many on-premises applications, however, the best change for the business may be no change at all.
 
-A great alternative is to deliver the application natively in the cloud or even replace it entirely with a [SaaS](/en/What-you-need-to-know-about-SaaS/) -based alternative.
+A great alternative is to deliver the application natively in the cloud or even replace it entirely with a [SaaS](/en/o-que-voce-precisa-saber-sobre-saas/) -based alternative.
 
 ## 3 – Evaluation of applications made prematurely
 
@@ -77,4 +77,4 @@ Certainly, evaluating costs is something every leader should do, but more import
 
 Now that you know the necessary precautions to take when migrating to a cloud-native environment in your company, take the next step towards the Digital Transformation of your business.
 
-All cloud implementation is part of the [DevOps culture](/en/Benefits-of-adopting-a-DevOps-culture-in-times-of-crisis./) , present in the work method that Vertigo has implemented for its clients for many years. Get in touch with those who truly understand cloud migration and have a specialized team to plan, implement, and execute your project.
+All cloud implementation is part of the [DevOps culture](/en/beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise/) , present in the work method that Vertigo has implemented for its clients for many years. Get in touch with those who truly understand cloud migration and have a specialized team to plan, implement, and execute your project.

@@ -23,7 +23,7 @@ Quando falamos sobre um iPaaS, nos referimos a uma plataforma de gerenciamento d
 
 Com o iPaaS, as empresas podem controlar quem tem acesso a quais recursos, quando e como, o que é essencial em um cenário onde a migração para nuvem é cada vez mais comum. A plataforma iPaaS é baseada em nuvem e oferece uma ampla gama de recursos de segurança, incluindo autenticação multifator, gerenciamento de senhas, gerenciamento de identidade, provisionamento de usuários e muito mais.
 
-Dessa forma, soluções como [**iPaaS da Digibee**](/parcerias/digibee/), são altamente escaláveis e podem ser facilmente integradas com outras soluções de segurança e gerenciamento de identidade, além de permitirem uma implementação mais rápida devido à abordagem low code. Preparemos esse artigo para demonstrar 5 benefícios do IpaaS da Digibee e demonstrar como ele pode ser útil para a sua empresa. Boa Leitura!
+Dessa forma, soluções como [**iPaaS da Digibee**](/parceiros/), são altamente escaláveis e podem ser facilmente integradas com outras soluções de segurança e gerenciamento de identidade, além de permitirem uma implementação mais rápida devido à abordagem low code. Preparemos esse artigo para demonstrar 5 benefícios do IpaaS da Digibee e demonstrar como ele pode ser útil para a sua empresa. Boa Leitura!
 
 ## O que é iPaaS Digibee?
 

@@ -20,7 +20,7 @@ seo:
 
 **Systems integration** remains a major problem for many corporate IT departments. Every day, we encounter large companies weakened by the chaotic landscape of integrations. These companies commonly suffer from extended *time-* *to-market* for projects that depend on IT, given the difficulty in performing the necessary integrations for each project.
 
-As we saw in the [article about iPaaS](/en/What-is-IPAAS) , many IT teams have seen their demands for connectivity between applications grow uncontrollably, impacted by the popularization of SaaS solutions in companies, the migration to the cloud, and the accelerated pace of technological change in recent times.
+As we saw in the [article about iPaaS](/en/o-que-e-ipaas/) , many IT teams have seen their demands for connectivity between applications grow uncontrollably, impacted by the popularization of SaaS solutions in companies, the migration to the cloud, and the accelerated pace of technological change in recent times.
 
 As a consequence of this scenario, we commonly encounter many companies whose integration architecture more closely resembles a spider web.
 
@@ -28,9 +28,9 @@ As a consequence of this scenario, we commonly encounter many companies whose in
 
 ### At this point, what would be an efficient and future-proof systems integration model?
 
-**API-led connectivity** is a term that [MuleSoft](/en/mulesoft) has been promoting to describe a system integration method based on the adoption of public and private APIs to connect all of a company's systems. In a free translation, the term API-led connectivity can be understood as API-led connectivity.
+**API-led connectivity** is a term that [MuleSoft](/en/tag/mulesoft/) has been promoting to describe a system integration method based on the adoption of public and private APIs to connect all of a company's systems. In a free translation, the term API-led connectivity can be understood as API-led connectivity.
 
-We at [Vertigo](/en/) really like this concept, as it represents the state of the art in [systems integration](/en/systems-integration) . Its adoption allows IT teams to deliver **projects 3 to 5 times faster** , and **productivity increases** typically reach around **300%**.
+We at [Vertigo](/en/) really like this concept, as it represents the state of the art in systems integration . Its adoption allows IT teams to deliver **projects 3 to 5 times faster** , and **productivity increases** typically reach around **300%**.
 
 Were you impressed by these numbers?
 
@@ -44,9 +44,9 @@ Having an API strategy is becoming increasingly important, as the technologies t
 
 The convergence of enterprise technologies such as IoT, SaaS, big data, social networks, apps, and APIs is providing powerful new tools to enable companies to do more, generate new revenue streams, better understand their customers, and innovate faster than ever before.
 
-Furthermore, the increasing adoption of [microservices](/en/difference-between-microservices-and-apis) requires companies to mature in their use of public and private APIs to connect microservices and applications within the company's systems.
+Furthermore, the increasing adoption of [microservices](/en/diferenca-entre-microsservicos-e-apis/) requires companies to mature in their use of public and private APIs to connect microservices and applications within the company's systems.
 
-[Click here and also check out the article "What is the difference between microservices and APIs?"](/en/difference-between-microservices-and-apis)
+[Click here and also check out the article "What is the difference between microservices and APIs?"](/en/diferenca-entre-microsservicos-e-apis/)
 
 **Therefore, it is necessary to integrate these new technologies.**
 
