@@ -1,0 +1,45 @@
+---
+// Carrossel (o DS não tem um): trilho com scroll-snap, setas e, opcionalmente, rolagem contínua para logos.
+// Sem JS o trilho continua rolável. `marquee` respeita prefers-reduced-motion.
+import Icon from "./Icon.astro";
+import { langOf, ui } from "../../lib/i18n";
+interface Props { label: string; perView?: number; perViewTablet?: number; perViewMobile?: number; marquee?: boolean; speed?: number }
+const { label, perView = 3, perViewTablet = 2, perViewMobile = 1, marquee = false, speed = 5000 } = Astro.props;
+const t = ui(langOf(Astro.url));
+---
+<div class="carousel" role="region" aria-roledescription={t.carousel} aria-label={label} data-carousel data-marquee={marquee || undefined} data-speed={speed} style={`--pv:${perView};--pvt:${perViewTablet};--pvm:${perViewMobile}`}>
+  <div class="track" tabindex="0"><slot /></div>
+  {!marquee && (
+    <div class="nav">
+      <button type="button" class="vtg-icon-button" data-prev aria-label={t.carouselPrev}><Icon name="chevron_left" size={24} /></button>
+      <button type="button" class="vtg-icon-button" data-next aria-label={t.carouselNext}><Icon name="chevron_right" size={24} /></button>
+    </div>
+  )}
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>("[data-carousel]").forEach((root) => {
+    const track = root.querySelector<HTMLElement>(".track")!;
+    const step = () => (track.firstElementChild as HTMLElement | null)?.getBoundingClientRect().width ?? track.clientWidth;
+    root.querySelector("[data-prev]")?.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+    root.querySelector("[data-next]")?.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+    if (root.hasAttribute("data-marquee") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const kids = [...track.children];
+      kids.forEach((k) => { const c = k.cloneNode(true) as HTMLElement; c.setAttribute("aria-hidden", "true"); track.appendChild(c); });
+      root.classList.add("is-marquee");
+      track.style.setProperty("--dur", `${kids.length * Number(root.dataset.speed)}ms`);
+    }
+  });
+</script>
+<style>
+  .carousel { position: relative; --gap: var(--space-6); }
+  .track { display: flex; gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-block: var(--space-1); }
+  .track::-webkit-scrollbar { display: none; }
+  .track > :global(*) { flex: 0 0 calc((100% - (var(--pvm) - 1) * var(--gap)) / var(--pvm)); scroll-snap-align: start; }
+  @media (min-width: 640px) { .track > :global(*) { flex-basis: calc((100% - (var(--pvt) - 1) * var(--gap)) / var(--pvt)); } }
+  @media (min-width: 1024px) { .track > :global(*) { flex-basis: calc((100% - (var(--pv) - 1) * var(--gap)) / var(--pv)); } }
+  .nav { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-4); }
+  .is-marquee .track { overflow: hidden; scroll-snap-type: none; width: max-content; max-width: none; animation: marquee var(--dur, 30s) linear infinite; }
+  .is-marquee { overflow: hidden; }
+  .is-marquee:hover .track { animation-play-state: paused; }
+  @keyframes marquee { to { transform: translateX(calc(-50% - var(--gap) / 2)); } }
+</style>

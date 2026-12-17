@@ -1,0 +1,30 @@
+---
+// Campo de texto do DS com rótulo, ajuda e erro.
+interface Props { label?: string; name: string; type?: string; placeholder?: string; value?: string; required?: boolean; disabled?: boolean; error?: string; helperText?: string; id?: string; autocomplete?: string }
+const { label, name, type = "text", placeholder = "", value, required = false, disabled = false, error = "", helperText = "", id = `in-${name}`, autocomplete } = Astro.props;
+---
+<div class="field">
+  {label && <label for={id}>{label}</label>}
+  <div class:list={["control", { "has-error": !!error }]}>
+    <slot name="prefix" />
+    <input id={id} name={name} type={type} placeholder={placeholder} value={value} required={required} disabled={disabled} autocomplete={autocomplete} aria-invalid={error ? "true" : undefined} aria-describedby={error || helperText ? `${id}-msg` : undefined} />
+    <slot name="suffix" />
+  </div>
+  {error ? <span id={`${id}-msg`} class="msg err">{error}</span> : helperText ? <span id={`${id}-msg`} class="msg">{helperText}</span> : null}
+</div>
+<style>
+  .field { display: flex; flex-direction: column; gap: 6px; font-family: var(--font-sans); }
+  label { font-size: var(--fs-body-sm); font-weight: var(--fw-medium); color: var(--text-strong); }
+  .control {
+    display: flex; align-items: center; gap: var(--space-2); background: var(--surface-page); padding: 0 var(--space-3);
+    border: 1px solid var(--border-default); border-radius: var(--radius-md);
+    transition: border-color var(--dur-standard) var(--ease-standard), box-shadow var(--dur-standard) var(--ease-standard);
+  }
+  .control:focus-within { border-color: var(--vtg-blue); box-shadow: 0 0 0 3px var(--blue-100); }
+  .control.has-error { border-color: var(--error); }
+  input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: var(--text-type-body); color: var(--text-body); padding: var(--space-3) 0; }
+  input::placeholder { color: var(--text-placeholder); }
+  input:disabled { cursor: not-allowed; }
+  .msg { font-size: var(--fs-caption); color: var(--text-muted); }
+  .msg.err { color: var(--error); }
+</style>

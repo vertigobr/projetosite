@@ -1,0 +1,215 @@
+/* Vertigo Design System — generated from tokens.json */
+:root, [data-theme="default"] {
+  --vtg-dark: #101820; /* Brandbook Dark (Pantone 532 C). Primary ink and the deepest brand surface; start of the brand gradient. */
+  --vtg-navy: #0c1557; /* Brandbook Dark Blue (Pantone 273 C). Brand-dark surfaces and headers; strong text (headings, card titles) on light grounds. */
+  --vtg-blue: #076cfe; /* Brandbook Blue (Pantone 2727 C). The hero accent on light and dark: CTAs, links, the wing, data-viz hero series. */
+  --vtg-grey: #90a4ae; /* Brandbook Grey (Pantone 7543 C). Secondary text on dark grounds, strong borders, chart neutral. */
+  --vtg-light: #e0e0e0; /* Brandbook Light. Text on dark, navy and blue grounds; subtle borders. The brandbook pairs this HEX with RGB 244/244/244, which does not match; the HEX is authoritative. */
+  --blue-50: #ebf3ff; /* Ghost-button hover tint; soft badge and info backgrounds. Draft tint. */
+  --blue-100: #d6e6ff; /* Soft blue fills behind blue text. Draft tint. */
+  --blue-300: #7aa9ff; /* Focus ring and categorical data-viz color. Draft tint. */
+  --blue-500: #076cfe; /* Same as vtg-blue: primary button fill. */
+  --blue-600: #0556cb; /* Primary button hover; hovered links. */
+  --blue-700: #0442a0; /* Primary button press. */
+  --neutral-0: #ffffff; /* White: page and card surface. */
+  --neutral-50: #f5f6f7; /* Subtle surface; secondary button hover. */
+  --neutral-100: #e0e0e0; /* Same as vtg-light: subtle borders, gauge tracks. */
+  --neutral-300: #c2cacf; /* Default borders (inputs, tables). */
+  --neutral-400: #90a4ae; /* Same as vtg-grey: placeholder text, strong borders. */
+  --neutral-600: #5b6b74; /* Muted text on white and neutral-50. */
+  --neutral-800: #0c1557; /* Same as vtg-navy. */
+  --neutral-900: #101820; /* Same as vtg-dark. */
+  --dark-raised: #16202e; /* Dark theme: raised surfaces (cards, panels, subtle sections) on vtg-dark. A lightened Dark, carried over from the brand skill’s dark web theme. */
+  --dark-line: #1e3a5f; /* Dark theme: subtle borders and dividers; ghost-button hover. A Dark Blue tone, from the brand skill’s dark web theme. */
+  --success: #16a34a; /* Success state, with a word or icon beside it. Draft. */
+  --warning: #d97706; /* Warning state, with a word or icon beside it. Draft. */
+  --error: #dc2626; /* Error state: input borders and helper text, destructive actions. Draft. */
+  --info: #076cfe; /* Info state; same as vtg-blue. */
+  --surface-page: #ffffff; /* Page background for content. */
+  --surface-subtle: #f5f6f7; /* Alternating sections, table header, quiet panels. */
+  --surface-card: #ffffff; /* Card background, with border-subtle and shadow-sm. */
+  --surface-inverse: #101820; /* Dark sections and footers; text in text-on-dark. */
+  --surface-brand: #0c1557; /* Navy brand surfaces: heroes, dark navbar. */
+  --text-strong: #0c1557; /* Headings and card titles on surface-page, surface-subtle and surface-card. */
+  --text-body: #101820; /* Body copy on surface-page, surface-subtle and surface-card. */
+  --text-muted: #5b6b74; /* Secondary text and captions on surface-page and surface-subtle. Dark theme: vtg-grey on surface-page and surface-card. */
+  --text-placeholder: #90a4ae; /* Input placeholder on surface-card. Light theme: about 2.6:1 on white, below the 4.5:1 floor for text, kept as the source has it. Dark theme: vtg-grey, about 6.3:1. */
+  --text-on-dark: #e0e0e0; /* Text on surface-inverse, surface-brand and the brand gradient. */
+  --text-accent: #076cfe; /* Links and eyebrows on surface-page and surface-card. Dark theme: blue-300, since vtg-blue reads about 3.9:1 on vtg-dark. */
+  --surface-accent: var(--blue-50); /* Soft accent fill behind text-accent: ghost-button hover, selected rows. */
+  --border-subtle: #e0e0e0; /* Card borders and dividers on light surfaces. */
+  --border-default: #c2cacf; /* Input and table borders. Dark theme: vtg-grey, to keep 3:1 for control borders. */
+  --border-strong: #90a4ae; /* Emphasised borders; grey per the brandbook palette. */
+  --focus-ring: #7aa9ff; /* Focus outline on interactive elements. Light theme: about 2.5:1 on white: below the 3:1 floor for focus rings, kept as the source has it. */
+  --chart-1: var(--vtg-blue); /* Series 1 — the hero series: the one the chart is about. */
+  --chart-2: var(--vtg-navy); /* Series 2. */
+  --chart-3: var(--blue-300); /* Series 3. Light theme: about 2.4:1 on white — separate marks with gaps or labels. */
+  --chart-4: var(--blue-700); /* Series 4. Dark theme: neutral-600, 3.2:1 on vtg-dark and clearly apart from chart-1 (blue-600 was too close). */
+  --chart-5: var(--neutral-300); /* Series 5, or “others”. Light theme: about 1.7:1 on white — use for context series and keep labels on it. */
+  --shadow-sm: 0 1px 2px rgba(16,24,32,0.06); /* Resting cards. */
+  --shadow-md: 0 4px 12px rgba(16,24,32,0.08); /* Hovered interactive cards (lift 2px). */
+  --shadow-lg: 0 12px 32px rgba(16,24,32,0.12); /* Menus and overlays. */
+  --shadow-focus: 0 0 0 3px rgba(122,169,255,0.45); /* Soft blue ring around a focused input. */
+}
+[data-theme="dark"] {
+  --surface-page: var(--vtg-dark);
+  --surface-subtle: var(--dark-raised);
+  --surface-card: var(--dark-raised);
+  --text-strong: var(--neutral-0);
+  --text-body: var(--vtg-light);
+  --text-muted: var(--vtg-grey);
+  --text-placeholder: var(--vtg-grey);
+  --text-accent: var(--blue-300);
+  --surface-accent: var(--dark-line);
+  --border-subtle: var(--dark-line);
+  --border-default: var(--vtg-grey);
+  --border-strong: var(--vtg-light);
+  --focus-ring: var(--blue-300);
+  --chart-1: var(--vtg-blue);
+  --chart-2: var(--vtg-light);
+  --chart-3: var(--blue-300);
+  --chart-4: var(--neutral-600);
+  --chart-5: var(--vtg-grey);
+}
+:root {
+  --space-1: 4px; /* 4px base step: icon gaps. */
+  --space-2: 8px; /* Tight gaps inside controls. */
+  --space-3: 12px; /* Gaps between related elements. */
+  --space-4: 16px; /* Standard gap; mobile side padding. */
+  --space-6: 24px; /* Card padding; grid gutter; side padding. */
+  --space-8: 32px; /* Gaps between groups. */
+  --space-12: 48px; /* Mobile section rhythm. */
+  --space-16: 64px; /* Large gaps inside sections. */
+  --space-24: 96px; /* Desktop section rhythm. */
+  --container-max: 1200px; /* Max content width. */
+  --container-pad: 24px; /* Container side padding, desktop. */
+  --container-pad-mobile: 16px; /* Container side padding, mobile. */
+  --grid-gutter: 24px; /* 12-column grid gutter. */
+  --section-rhythm: 96px; /* Vertical space between major sections, desktop. */
+  --section-rhythm-mobile: 48px; /* Vertical space between major sections, mobile. */
+  --bp-sm: 640px; /* Breakpoint. */
+  --bp-md: 768px; /* Breakpoint. */
+  --bp-lg: 1024px; /* Breakpoint. */
+  --bp-xl: 1280px; /* Breakpoint. */
+  --border-width: 1px; /* All borders. */
+  --radius-0: 0; /* Square edges: full-bleed bands. */
+  --radius-sm: 4px; /* Small controls, table cells. */
+  --radius-md: 8px; /* Default component radius: buttons, inputs. */
+  --radius-lg: 12px; /* Cards. */
+  --radius-xl: 16px; /* Large panels. */
+  --radius-full: 999px; /* Pills: tags and badges only. */
+  --dur-micro: 120ms; /* Hover and press feedback. */
+  --dur-standard: 200ms; /* Default transition. */
+  --dur-large: 320ms; /* Panels and larger moves. */
+  --ease-entrance: cubic-bezier(0.2,0,0,1); /* Elements entering. */
+  --ease-standard: cubic-bezier(0.2,0,0,1); /* Default easing. */
+  --gradient-brand: linear-gradient(135deg,#101820 0%,#0C1557 45%,#076CFE 100%); /* The signature DARK → BLUE gradient, 135°: heroes and brand moments. */
+  --gradient-brand-deep: linear-gradient(135deg,#101820 0%,#0C1557 100%); /* Dark → navy variant for quieter brand surfaces. */
+  --gradient-brand-vivid: linear-gradient(135deg,#0C1557 0%,#076CFE 100%); /* Navy → blue variant for vivid accents. */
+  --gradient-brand-radial: radial-gradient(circle at 30% 20%,#076CFE 0%,#0C1557 45%,#101820 100%); /* Radial variant for hero backgrounds. */
+  --gradient-brand-journey: linear-gradient(135deg,#101820 0%,#0C1557 28%,#076CFE 62%,#90A4AE 88%,#E0E0E0 100%); /* The brandbook’s full journey gradient, Dark → Dark Blue → Blue → Grey → Light, 135°. Position and mix may vary per piece; only palette colors. */
+  --grid-columns: 12; /* Layout grid columns. */
+  --fw-light: 300; /* Body copy, light. */
+  --fw-regular: 400; /* Body copy. */
+  --fw-medium: 500; /* Titles, eyebrows, card titles, buttons. */
+  --fw-bold: 700; /* Display and headings h1–h2. */
+  --fw-black: 900; /* Rare display emphasis. */
+  --font-sans: "Google Sans Flex","Google Sans Flex Embedded","Google Sans",Roboto,system-ui,-apple-system,Arial,sans-serif;
+  --font-brand: "Google Sans Flex","Google Sans Flex Embedded","Google Sans",Roboto,system-ui,sans-serif;
+  --text-type-display: 700 56px/60px var(--font-sans); /* Hero headlines. */
+  --text-type-h1: 700 40px/46px var(--font-sans);
+  --text-type-h2: 700 32px/40px var(--font-sans);
+  --text-type-h3: 500 24px/32px var(--font-sans);
+  --text-type-h4: 500 20px/28px var(--font-sans); /* Card titles, in text-strong. */
+  --text-type-body-lg: 400 18px/28px var(--font-sans);
+  --text-type-body: 400 16px/24px var(--font-sans);
+  --text-type-body-sm: 400 14px/20px var(--font-sans);
+  --text-type-caption: 400 12px/16px var(--font-sans);
+  --text-type-overline: 500 12px/16px var(--font-sans); /* Uppercase eyebrows and table labels, in text-accent or text-muted. */
+}
+.type-display {
+  font-family: var(--font-sans);
+  font-size: 56px;
+  line-height: 60px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.type-h1 {
+  font-family: var(--font-sans);
+  font-size: 40px;
+  line-height: 46px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.type-h2 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.type-h3 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.type-h4 {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.type-body-lg {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-body-sm {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.type-overline {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+/* Self-host: o DS carrega a família do Google Fonts (bundle.css) e cai para a cópia embutida.
+   Aqui as duas famílias apontam para o mesmo arquivo local (latim, wght 300–900), sem requisição externa. */
+@font-face {
+  font-family: "Google Sans Flex";
+  src: url("fonts/GoogleSansFlex-Variable-latin.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Google Sans Flex Embedded";
+  src: url("fonts/GoogleSansFlex-Variable-latin.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}

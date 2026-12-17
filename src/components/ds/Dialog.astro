@@ -1,0 +1,31 @@
+---
+// Diálogo do DS sobre <dialog> nativo: prende o foco, fecha com Esc e devolve o foco a quem abriu.
+// Abra com qualquer elemento [data-dialog-open="<id>"].
+import Icon from "./Icon.astro";
+interface Props { id: string; title?: string; width?: number; closeLabel?: string }
+const { id, title, width = 640, closeLabel = "Fechar" } = Astro.props;
+---
+<dialog id={id} class="vtg-dialog" aria-label={title} style={`width:min(${width}px, calc(100vw - 32px))`}>
+  <div class="head">
+    {title ? <h2 class="t-h4">{title}</h2> : <span />}
+    <button type="button" class="vtg-icon-button" aria-label={closeLabel} title={closeLabel} data-dialog-close><Icon name="close" size={20} /></button>
+  </div>
+  <div class="body"><slot /></div>
+</dialog>
+<script>
+  let opener: Element | null = null;
+  document.addEventListener("click", (e) => {
+    const t = e.target as HTMLElement;
+    const open = t.closest<HTMLElement>("[data-dialog-open]");
+    if (open) {
+      opener = open;
+      document.getElementById(open.dataset.dialogOpen!)?.showModal();
+    } else if (t.closest("[data-dialog-close]")) t.closest("dialog")?.close();
+    else if (t instanceof HTMLDialogElement) t.close();
+  });
+  document.addEventListener("close", (e) => { if (e.target instanceof HTMLDialogElement) (opener as HTMLElement | null)?.focus?.(); }, true);
+</script>
+<style>
+  .head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-4); }
+  .body { font: var(--text-type-body); color: var(--text-body); }
+</style>

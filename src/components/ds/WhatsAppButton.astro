@@ -1,0 +1,27 @@
+---
+// Botão flutuante de WhatsApp: abre o formulário do HubSpot num Dialog do DS.
+import Dialog from "./Dialog.astro";
+import Icon from "./Icon.astro";
+import HubSpotForm from "./HubSpotForm.astro";
+import { hubspot } from "../../data/site";
+import { langOf, ui } from "../../lib/i18n";
+const lang = langOf(Astro.url);
+const t = ui(lang);
+const formId = lang === "en" ? hubspot.forms.whatsappEn : hubspot.forms.whatsapp;
+---
+<button class="wa" type="button" data-dialog-open="wa-dialog" aria-label={t.whatsappOpen} data-wa><Icon name="chat" size={28} fill /></button>
+<Dialog id="wa-dialog" title="WhatsApp" closeLabel={t.close} width={480}>
+  <p class="t-small hello">{t.whatsappHello}</p>
+  <HubSpotForm formId={formId} load="manual" />
+</Dialog>
+<script>
+  document.querySelector("[data-wa]")?.addEventListener("click", () => {
+    const el = document.querySelector<HTMLElement>("#wa-dialog [data-hs-form]");
+    if (el) (window as any).vtRenderHsForm?.(el);
+  });
+</script>
+<style>
+  .wa { position: fixed; right: var(--space-6); bottom: var(--space-6); z-index: 60; width: 56px; height: 56px; display: grid; place-items: center; border: 0; border-radius: 50%; cursor: pointer; background: var(--vtg-blue); color: var(--neutral-0); box-shadow: var(--shadow-lg); transition: background var(--dur-standard) var(--ease-standard); }
+  .wa:hover { background: var(--blue-600); }
+  .hello { color: var(--text-muted); margin-bottom: var(--space-4); }
+</style>

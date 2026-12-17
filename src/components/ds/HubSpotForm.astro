@@ -1,0 +1,60 @@
+---
+// Formulário HubSpot (portal único) carregado quando entra na tela. Estilo do embed pelos tokens do DS.
+import { hubspot } from "../../data/site";
+import { langOf, ui } from "../../lib/i18n";
+// load: "visible" (ao entrar na tela), "eager" (imediato) ou "manual" (via window.vtRenderHsForm)
+interface Props { formId: string; dark?: boolean; load?: "visible" | "eager" | "manual" }
+const { formId, dark = false, load = "visible" } = Astro.props;
+const t = ui(langOf(Astro.url));
+const id = `hs-${formId.slice(0, 8)}-${Math.random().toString(36).slice(2, 7)}`;
+---
+<div class:list={["hs-embed", { "hs-dark": dark }]} id={id} data-hs-form={formId} data-hs-portal={hubspot.portalId} data-hs-region={hubspot.region} data-hs-load={load}>
+  <noscript>{t.enableJs}</noscript>
+</div>
+<script>
+  let loader: Promise<void> | undefined;
+  const loadHs = () =>
+    (loader ??= new Promise<void>((resolve) => {
+      if ((window as any).hbspt?.forms) return resolve();
+      const s = document.createElement("script");
+      s.src = "https://js.hsforms.net/forms/embed/v2.js";
+      s.async = true;
+      s.onload = () => resolve();
+      document.head.appendChild(s);
+    }));
+  const render = async (el: HTMLElement) => {
+    if (el.dataset.rendered) return;
+    el.dataset.rendered = "1";
+    await loadHs();
+    (window as any).hbspt.forms.create({ portalId: el.dataset.hsPortal, region: el.dataset.hsRegion, formId: el.dataset.hsForm, target: `#${el.id}`, css: "" });
+  };
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && (io.unobserve(e.target), render(e.target as HTMLElement))), { rootMargin: "400px" });
+  document.querySelectorAll<HTMLElement>("[data-hs-form]").forEach((el) => {
+    if (el.dataset.hsLoad === "visible") io.observe(el);
+    else if (el.dataset.hsLoad === "eager") render(el);
+  });
+  (window as any).vtRenderHsForm = render;
+</script>
+<style is:global>
+  .hs-embed .hs-form-field { margin-bottom: var(--space-4); }
+  .hs-embed .hs-form label { display: block; font: var(--text-type-body-sm); font-weight: var(--fw-medium); color: var(--text-strong); margin-bottom: 6px; }
+  .hs-embed .hs-form-required { color: var(--error); }
+  .hs-embed .hs-form input:not([type=checkbox]):not([type=radio]):not([type=submit]), .hs-embed .hs-form select, .hs-embed .hs-form textarea {
+    width: 100% !important; min-height: 44px; padding: var(--space-3) !important; font: var(--text-type-body) !important; color: var(--text-body);
+    background: var(--surface-page); border: 1px solid var(--border-default) !important; border-radius: var(--radius-md) !important;
+  }
+  .hs-embed .hs-form input:focus, .hs-embed .hs-form select:focus, .hs-embed .hs-form textarea:focus { outline: 0; border-color: var(--vtg-blue) !important; box-shadow: 0 0 0 3px var(--blue-100); }
+  .hs-embed .hs-form .input { margin-right: 0 !important; }
+  .hs-embed .hs-form fieldset { max-width: none !important; }
+  .hs-embed .hs-form .hs-fieldtype-intl-phone { display: flex; gap: var(--space-2); }
+  .hs-embed .hs-form .hs-fieldtype-intl-phone select { width: 32% !important; flex: none; }
+  .hs-embed .hs-form ul.inputs-list { list-style: none; padding: 0; margin: 0; }
+  .hs-embed .hs-form .hs-error-msgs { list-style: none; padding: 0; margin: var(--space-1) 0 0; color: var(--error); font: var(--text-type-caption); }
+  .hs-embed .hs-form .legal-consent-container, .hs-embed .hs-richtext { font: var(--text-type-caption); color: var(--text-muted); }
+  .hs-embed .hs-form .hs-button {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: var(--space-3) 20px; cursor: pointer;
+    font: var(--text-type-body); font-weight: var(--fw-medium); color: var(--neutral-0); background: var(--vtg-blue); border: 1px solid var(--vtg-blue); border-radius: var(--radius-md);
+  }
+  .hs-embed .hs-form .hs-button:hover { background: var(--blue-600); border-color: var(--blue-600); }
+  .hs-dark .hs-form label, .hs-dark .hs-form .legal-consent-container, .hs-dark .hs-richtext, .hs-dark .hs-form-booleancheckbox-display { color: var(--text-on-dark); }
+</style>

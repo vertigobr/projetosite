@@ -1,0 +1,20 @@
+---
+// Mensagem tonal do DS: info, success, warning, error.
+import Icon from "./Icon.astro";
+interface Props { tone?: "info" | "success" | "warning" | "error"; title?: string }
+const { tone = "info", title } = Astro.props;
+const icon = { info: "info", success: "check_circle", warning: "warning", error: "error" }[tone];
+---
+<div class:list={["alert", `alert--${tone}`]} role={tone === "error" || tone === "warning" ? "alert" : "status"}>
+  <Icon name={icon} size={20} fill />
+  <div>{title && <div class="alert-title">{title}</div>}<div class="alert-body"><slot /></div></div>
+</div>
+<style>
+  .alert { display: grid; grid-template-columns: 20px 1fr; gap: var(--space-3); align-items: start; padding: var(--space-3) var(--space-4); border: var(--border-width) solid var(--alert-line); border-radius: var(--radius-md); background: var(--alert-bg); color: var(--alert-fg); font-family: var(--font-sans); }
+  .alert--info { --alert-bg: var(--blue-50); --alert-line: var(--blue-100); --alert-fg: var(--blue-700); }
+  .alert--success { --alert-bg: color-mix(in srgb, var(--success) 14%, var(--neutral-0)); --alert-line: color-mix(in srgb, var(--success) 30%, var(--neutral-0)); --alert-fg: var(--success-text); }
+  .alert--warning { --alert-bg: color-mix(in srgb, var(--warning) 16%, var(--neutral-0)); --alert-line: color-mix(in srgb, var(--warning) 35%, var(--neutral-0)); --alert-fg: var(--warning-text); }
+  .alert--error { --alert-bg: color-mix(in srgb, var(--error) 12%, var(--neutral-0)); --alert-line: color-mix(in srgb, var(--error) 30%, var(--neutral-0)); --alert-fg: var(--error-text); }
+  .alert-title { font-size: var(--fs-body-sm); line-height: var(--lh-body-sm); font-weight: var(--fw-medium); }
+  .alert-body { font-size: var(--fs-body-sm); line-height: var(--lh-body-sm); color: var(--text-body); }
+</style>

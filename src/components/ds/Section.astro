@@ -1,0 +1,22 @@
+---
+// Seção de página: ritmo vertical do DS, cabeçalho opcional (eyebrow, título, texto de apoio) e fundo por tom.
+interface Props { tone?: "page" | "subtle" | "inverse" | "brand"; eyebrow?: string; title?: string; lead?: string; id?: string; align?: "left" | "center"; headingLevel?: 1 | 2 }
+const { tone = "page", eyebrow, title, lead, id, align = "left", headingLevel = 2 } = Astro.props;
+const H = `h${headingLevel}` as "h1" | "h2";
+---
+<section id={id} class:list={["section", { "section--subtle": tone === "subtle", "section--inverse": tone === "inverse", "section--brand": tone === "brand" }]}>
+  <div class="container">
+    {(eyebrow || title || lead) && (
+      <header class:list={["head", align]}>
+        {eyebrow && <span class="t-eyebrow">{eyebrow}</span>}
+        {title && <H class="t-h2">{title}</H>}
+        {lead && <p class="t-lead">{lead}</p>}
+      </header>
+    )}
+    <slot />
+  </div>
+</section>
+<style>
+  .head { display: flex; flex-direction: column; gap: var(--space-3); max-width: 720px; margin-bottom: var(--space-12); }
+  .head.center { margin-inline: auto; text-align: center; align-items: center; }
+</style>

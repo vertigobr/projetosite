@@ -1,0 +1,48 @@
+---
+// Botão do DS: primary, secondary, ghost e destructive; tamanhos sm, md e lg. Com `href` vira link.
+interface Props {
+  variant?: "primary" | "secondary" | "ghost" | "destructive";
+  size?: "sm" | "md" | "lg";
+  href?: string;
+  type?: "button" | "submit" | "reset";
+  disabled?: boolean;
+  fullWidth?: boolean;
+  class?: string;
+  [attr: string]: unknown;
+}
+const { variant = "primary", size = "md", href, type = "button", disabled = false, fullWidth = false, class: cls, ...rest } = Astro.props;
+const classes = ["btn", `btn--${variant}`, `btn--${size}`, { "btn--full": fullWidth }, cls];
+---
+{href && !disabled ? (
+  <a class:list={classes} href={href} {...rest}><slot name="left" /><span><slot /></span><slot name="right" /></a>
+) : (
+  <button class:list={classes} type={type} disabled={disabled} {...rest}><slot name="left" /><span><slot /></span><slot name="right" /></button>
+)}
+<style>
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+    font-family: var(--font-sans); font-weight: var(--fw-medium); line-height: 1; white-space: nowrap; text-decoration: none; cursor: pointer;
+    border: 1px solid transparent; border-radius: var(--radius-md);
+    transition: background var(--dur-standard) var(--ease-standard), border-color var(--dur-standard) var(--ease-standard), transform var(--dur-micro) var(--ease-standard);
+  }
+  .btn--sm { font-size: var(--fs-body-sm); padding: var(--space-2) 14px; min-height: 36px; }
+  .btn--md { font-size: var(--fs-body); padding: var(--space-3) 20px; min-height: 44px; }
+  .btn--lg { font-size: var(--fs-body-lg); padding: 14px 26px; min-height: 52px; gap: 10px; }
+  .btn--full { display: flex; width: 100%; }
+  .btn:active:not(:disabled) { transform: scale(0.98); }
+
+  .btn--primary { background: var(--vtg-blue); color: var(--neutral-0); border-color: var(--vtg-blue); }
+  .btn--primary:hover { background: var(--blue-600); border-color: var(--blue-600); color: var(--neutral-0); }
+  .btn--primary:active { background: var(--blue-700); border-color: var(--blue-700); }
+  .btn--secondary { background: transparent; color: var(--text-body); border-color: var(--border-default); }
+  .btn--secondary:hover { background: var(--surface-subtle); border-color: var(--border-strong); color: var(--text-body); }
+  .btn--ghost { background: transparent; color: var(--text-accent); }
+  .btn--ghost:hover { background: var(--surface-accent); color: var(--text-accent); }
+  .btn--destructive { background: var(--error); color: var(--neutral-0); border-color: var(--error); }
+  .btn--destructive:hover { background: color-mix(in srgb, var(--error) 88%, var(--vtg-dark)); border-color: color-mix(in srgb, var(--error) 88%, var(--vtg-dark)); color: var(--neutral-0); }
+
+  .btn:disabled { cursor: not-allowed; background: var(--neutral-100); color: var(--vtg-grey); border-color: transparent; opacity: .9; }
+  .btn--secondary:disabled, .btn--ghost:disabled { background: transparent; }
+  .btn--secondary:disabled { border-color: var(--border-subtle); }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active:not(:disabled) { transform: none; } }
+</style>

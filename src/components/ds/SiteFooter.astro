@@ -1,0 +1,68 @@
+---
+// Rodapé (o DS não tem um): superfície inverse, logo para fundo escuro, colunas de links, endereço, newsletter e redes.
+import Logo from "./Logo.astro";
+import Icon from "./Icon.astro";
+import HubSpotForm from "./HubSpotForm.astro";
+import { footerNav, hubspot, site } from "../../data/site";
+import { href, langOf, ui } from "../../lib/i18n";
+import instagram from "../../assets/ds/social/icon-instagram.svg";
+import linkedin from "../../assets/ds/social/icon-linkedin.svg";
+import facebook from "../../assets/ds/social/icon-facebook.svg";
+import youtube from "../../assets/ds/social/icon-youtube.svg";
+
+const lang = langOf(Astro.url);
+const t = ui(lang);
+const icons = { instagram, linkedin, facebook, youtube } as const;
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container cols">
+    <div class="brand">
+      <a href={href(lang, "/")} aria-label={site.name}><Logo variant="color-dark" height={34} alt={site.name} /></a>
+      <p class="t-small tagline">{site.tagline}</p>
+      <ul class="social">
+        {site.social.map((s) => (
+          <li><a href={s.href} target="_blank" rel="noopener" aria-label={s.name}><img src={icons[s.icon as keyof typeof icons].src} alt="" width="32" height="32" loading="lazy" /></a></li>
+        ))}
+      </ul>
+    </div>
+    <nav aria-labelledby="f-quick">
+      <h2 id="f-quick" class="f-title">{t.quickAccess}</h2>
+      <ul class="links">{footerNav(lang).map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+    </nav>
+    <div>
+      <h2 class="f-title">{t.whereWeAre}</h2>
+      <p class="address"><Icon name="location_on" size={20} /><span>{site.address}</span></p>
+    </div>
+    <div>
+      <h2 class="f-title">{t.newsletter}</h2>
+      <HubSpotForm formId={hubspot.forms.newsletter} dark />
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="container row">
+      <p>{t.copyright(year)}</p>
+      <a href={site.credits.href} target="_blank" rel="noopener">{t.credits} Mov4</a>
+    </div>
+  </div>
+</footer>
+<style>
+  .site-footer { background: var(--surface-inverse); color: var(--text-on-dark); font: var(--text-type-body-sm); }
+  .cols { display: grid; gap: var(--space-8); padding-block: var(--space-16) var(--space-12); }
+  @media (min-width: 768px) { .cols { grid-template-columns: 1.1fr 1fr 1.2fr 1.2fr; gap: var(--space-12); } }
+  .brand { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; }
+  .tagline { color: var(--vtg-grey); }
+  .social { display: flex; gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
+  .social img { display: block; width: 32px; height: 32px; }
+  .social a { display: block; border-radius: 50%; transition: transform var(--dur-standard) var(--ease-standard); }
+  .social a:hover { transform: translateY(-2px); }
+  .f-title { font-size: var(--fs-caption); line-height: var(--lh-caption); letter-spacing: var(--tr-overline); text-transform: uppercase; font-weight: var(--fw-medium); color: var(--vtg-grey); margin-bottom: var(--space-4); }
+  .links { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+  .site-footer a { color: var(--text-on-dark); text-decoration: none; }
+  .site-footer a:hover { color: var(--blue-300); text-decoration: underline; }
+  .address { display: flex; gap: var(--space-2); align-items: flex-start; }
+  .address :global(.icon) { color: var(--blue-300); }
+  .bottom { border-top: 1px solid rgb(255 255 255 / 0.1); }
+  .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-3); padding-block: var(--space-6); font-size: var(--fs-caption); color: var(--vtg-grey); }
+  .row a { color: var(--vtg-grey); }
+</style>

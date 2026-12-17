@@ -1,0 +1,11 @@
+---
+// Logo oficial do DS (SVG sem alteração). A versão vem da cor do fundo.
+import color from "../../assets/ds/logo/vertigo-logo-color.svg";
+import colorDark from "../../assets/ds/logo/vertigo-logo-color-dark.svg";
+import dark from "../../assets/ds/logo/vertigo-logo-dark.svg";
+import light from "../../assets/ds/logo/vertigo-logo-light.svg";
+interface Props { variant?: "color" | "color-dark" | "dark" | "light"; height?: number; alt?: string }
+const { variant = "color", height = 30, alt = "Vertigo" } = Astro.props;
+const img = { color, "color-dark": colorDark, dark, light }[variant];
+---
+<img src={img.src} alt={alt} height={height} width={Math.round((height * img.width) / img.height)} style={`height:${height}px;width:auto;display:block`} />

@@ -1,0 +1,22 @@
+---
+// Tabela do DS: cabeçalho sutil, rótulos em caixa alta, números à direita.
+interface Column { key: string; header: string; align?: "left" | "right"; strong?: boolean }
+interface Props { columns: Column[]; data: Record<string, string | number>[] }
+const { columns, data } = Astro.props;
+---
+<div class="table-wrap">
+  <table>
+    <thead><tr>{columns.map((c) => <th style={`text-align:${c.align ?? "left"}`}>{c.header}</th>)}</tr></thead>
+    <tbody>{data.map((row) => <tr>{columns.map((c) => <td class:list={{ strong: c.strong, num: c.align === "right" }} style={`text-align:${c.align ?? "left"}`}>{row[c.key]}</td>)}</tr>)}</tbody>
+  </table>
+</div>
+<style>
+  .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); }
+  table { width: 100%; border-collapse: collapse; font-family: var(--font-sans); font-size: var(--fs-body-sm); color: var(--text-body); }
+  thead tr { background: var(--surface-subtle); }
+  th { padding: var(--space-3) var(--space-4); font-size: var(--fs-caption); letter-spacing: var(--tr-overline); text-transform: uppercase; font-weight: var(--fw-medium); color: var(--text-muted); border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+  td { padding: var(--space-4); border-bottom: 1px solid var(--border-subtle); }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.num { font-variant-numeric: tabular-nums; }
+  td.strong { color: var(--text-strong); font-weight: var(--fw-medium); }
+</style>
