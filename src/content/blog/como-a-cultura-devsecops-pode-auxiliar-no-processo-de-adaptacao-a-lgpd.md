@@ -67,6 +67,6 @@ Gostou do nosso conteúdo? Quer saber mais sobre a cultura [DevSecOps](/devsecop
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2020/08/Indice-de-Maturidade-DevOps.png)](/indice-de-maturidade-devops/)
+[![Indice de Maturidade DevOps](/wp-content/uploads/2020/08/Indice-de-Maturidade-DevOps.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

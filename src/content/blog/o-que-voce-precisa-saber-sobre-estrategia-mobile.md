@@ -44,7 +44,7 @@ Já os apps nativos oferecem uma boa experiência de uso. Com o acesso a recurso
 
 Independente da escolha de sua empresa, ela deve se preparar para ter uma estratégia mobile. Hoje, mais de um terço do tráfego da web é feito em dispositivos móveis. Nos próximos anos, esse número deve dobrar com a popularização dos smartphones.
 
-[![](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Com uma estratégia em longo prazo, empresas podem criar bons sites mobile. Eles devem fazer uso das melhores práticas de desenvolvimento, tais como layouts responsivos e conexões sempre seguras.
 

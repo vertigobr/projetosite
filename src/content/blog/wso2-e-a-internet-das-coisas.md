@@ -72,4 +72,4 @@ A versão 3.5 permite o uso de APIs RESTful para consultar dados de fontes varie
 Esperamos que você tenha gostado dessa grande ficha técnica sobre a WSO2. Como citamos no início deste conteúdo, existem diversas ferramentas que fazem integrações e APIs. A Sensedia e tem grande expertise em [Mulesoft](/mulesoft/), duas excelentes plataformas de APIs.
 **Temos um super material para te oferecer.** Já que você parece interessado em APIs, veja este super conteúdo sobre o API Any Point da Mulesoft. Tenha acesso clicando na imagem abaixo!
 
-[![](/wp-content/uploads/2015/11/Anypoint-Platform-Guia-de-Inicio-Rapido-CTA.png)](https://materiais.vertigo.com.br/mulesoft-anypoint-platform-guia-rapido?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Anypoint Platform Guia de Inicio Rapido CTA](/wp-content/uploads/2015/11/Anypoint-Platform-Guia-de-Inicio-Rapido-CTA.png)](https://materiais.vertigo.com.br/mulesoft-anypoint-platform-guia-rapido?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

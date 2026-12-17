@@ -98,6 +98,6 @@ If you'd like to learn more about how our digital platform, DevSecOps, APIs, and
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

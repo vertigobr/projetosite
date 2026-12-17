@@ -84,6 +84,6 @@ Planejar as etapas da adoção destas práticas é importante, assim como entend
 
 Você já ouviu falar em Docker? É uma das ferramentas mais inovadoras da atualidade. Você duvida?! Então dê uma olhada no Ebook abaixo e veja dados excelentes sobre tecnologia e um super case da seguradora Metlife.
 
-[![](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Esperamos que tenha gostado deste conteúdo. Até mais!

@@ -77,4 +77,4 @@ How about continuing to study this topic now? Discover below [how to increase yo
 
 Did you find this text interesting? Then click the blue button below and receive our content directly in your email, no spam, of course!
 
-[![](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)
+[![NEWSLETTER HIPERLINK](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)

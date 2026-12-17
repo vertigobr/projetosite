@@ -74,7 +74,7 @@ E aí, gostou destas dicas?
 
 Se sim, não deixe de conferir o ebook abaixo com as principais dúvidas que os líderes de TI tem sobre Docker!
 
-[![](/wp-content/uploads/2018/10/O-que-os-lideres-de-TI-querem-saber-sobre-Docker-CTA-1.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![O que os lideres de TI querem saber sobre Docker CTA 1](/wp-content/uploads/2018/10/O-que-os-lideres-de-TI-querem-saber-sobre-Docker-CTA-1.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---
 

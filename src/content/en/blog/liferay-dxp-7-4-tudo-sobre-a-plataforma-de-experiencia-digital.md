@@ -88,7 +88,7 @@ The Vertigo Tecnologia team has experience implementing Liferay DXP, so much so 
 
 Check out one of our most famous case studies with a public institution in Rio de Janeiro below.
 
-[![](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
+[![Case TJRJ BANNER INTERNO](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## How do I implement Liferay DXP in my company?
 

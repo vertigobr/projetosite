@@ -72,7 +72,7 @@ Empresas com experiência comprovada tendem a ter mais maturidade técnica e cap
 
 Uma boa consultoria não entrega apenas o que é solicitado, mas propõe soluções com visão de futuro. Avalie se o parceiro entende seu modelo de negócio, mapeia riscos e entrega um projeto que vai além da migração técnica.
 
-[![](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
+[![BANNER CASE PRIVACY](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## **Case Vertigo e Privacy Dynamics: excelência na automação da infraestrutura cloud**
 

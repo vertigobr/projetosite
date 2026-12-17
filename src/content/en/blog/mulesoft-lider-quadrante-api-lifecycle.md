@@ -72,10 +72,10 @@ We've seen many benefits from Mulesoft's Anypoint Platform. But let's delve deep
 
 You'll be amazed by our material containing **five different types of integration between Salesforce and Mulesoft.** It almost seems like we're predicting the future, doesn't it? To access it, simply click on the image below.
 
-[![](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](https://goo.gl/nV3wQC)
+[![IMAGEM BLOG 1](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](https://goo.gl/nV3wQC)
 
 Are you experiencing integration issues in your company? Are your legacy systems not communicating with your ERPs or CRMs, causing operational problems? Click the button below to schedule a consultation with our specialists ! We're sure to have a solution for you.
 
-[![](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us)
+[![CONTATO HIPERLINK](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us)
 
 See you later!

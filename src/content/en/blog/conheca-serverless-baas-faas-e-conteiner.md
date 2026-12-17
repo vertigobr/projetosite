@@ -123,6 +123,6 @@ A more intangible value that is often ignored by traditional IT is "time-to-mark
 
 We've reached the end of our content. We hope you've learned the concepts presented. However, learning doesn't have to stop here, so we've made available a great resource to increase your knowledge about Docker, one of the most important tools today. Check out the numbers and a great case study that shows what this technology can do for you and your company. Just click on the image below.
 
-[![](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 We hope to see you soon. Bye!

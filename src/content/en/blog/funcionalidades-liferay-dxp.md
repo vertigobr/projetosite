@@ -104,8 +104,8 @@ Does your company already have an app, portal, or intranet on Liferay, but you'r
 
 By clicking on the image below, you can access our material with 36 questions that will help you choose a digital platform!
 
-[![](/wp-content/uploads/2018/05/plataforma-digital-768x644-1.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![plataforma digital](/wp-content/uploads/2018/05/plataforma-digital-768x644-1.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Would you like a more technical perspective on your digital platform needs? Perhaps speaking with one of our specialists would be beneficial. Click the button below to schedule a consultation with one of our experts.
 
-[![](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us/)
+[![CONTATO HIPERLINK](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us/)

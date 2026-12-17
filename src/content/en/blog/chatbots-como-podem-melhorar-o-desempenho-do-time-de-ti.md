@@ -46,7 +46,7 @@ Chatbots can be used to improve employee productivity in IT in several ways, fun
 
 7.  **Making data management easier:** Chatbots are useful in data management, offering information about databases and assisting in locating specific information.
 
-## [![](/wp-content/uploads/2023/10/Case-Araguaia_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/case-araguaia-chatbot)
+## [![Case Araguaia BANNER INTERNO](/wp-content/uploads/2023/10/Case-Araguaia_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/case-araguaia-chatbot)
 
 ## What are the challenges for implementing chatbots?
 

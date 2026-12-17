@@ -71,7 +71,7 @@ With a permission hierarchy system, managers, for example, will be able to use t
 The presence of all these items in **Intranet** This will ensure good employee participation and provide greater integration and use of the Portal. Having an Intranet is an investment that is becoming increasingly necessary for those who want to have up-to-date, centralized information in one place.
 Your learning doesn't have to end here. For this reason, we offer you fantastic material to expand your knowledge about digital experiences. **In our eBook you will learn 4 key strategies.** that promote Transformation in the Customer Experience.  **To download, simply click on the image below.**
 
-[![](/wp-content/uploads/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Quatro Estretegias para Transformar](/wp-content/uploads/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!
 

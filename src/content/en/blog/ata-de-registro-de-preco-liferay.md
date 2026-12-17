@@ -32,7 +32,7 @@ Cost-effectiveness should always be the primary motivation and argument for thos
 "Article 22. Provided that the advantage is duly justified, the price registration record, during its validity, may be used by any body or entity of the federal public administration that did not participate in the bidding process, with the consent of the managing body."
 Although the paragraph above specifically mentions the federal public administration, state and municipal governments can also apply the same interpretation.
 
-[![](/wp-content/uploads/2015/09/the-best.png)](https://materiais.vertigo.com.br/ata-de-registro-de-preco_liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaRegistroPreco&_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![the best](/wp-content/uploads/2015/09/the-best.png)](https://materiais.vertigo.com.br/ata-de-registro-de-preco_liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaRegistroPreco&_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Here are three reasons why you should use this Price Registration Agreement:
 

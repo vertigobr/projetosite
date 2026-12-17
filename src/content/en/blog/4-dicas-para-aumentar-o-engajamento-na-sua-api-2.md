@@ -79,4 +79,4 @@ Are you planning to develop APIs within your company? [Contact us](/en/us) , we 
 
 Did you find this text interesting? Then click the blue button below and receive our content directly in your email, no spam, of course!
 
-[![](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)
+[![NEWSLETTER HIPERLINK](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)

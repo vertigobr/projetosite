@@ -51,6 +51,6 @@ Gostou e quer saber mais sobre o assunto? Conte com a Vertigo! Possuímos  uma�
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)
+[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

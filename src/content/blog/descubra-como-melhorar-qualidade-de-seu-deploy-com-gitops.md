@@ -118,6 +118,6 @@ Nós podemos te ajudar a realizar deploys com mais segurança e menos sobrecarga
 
 ## Saiba como realizar deploys frequentes com mais segurança e com menos sobrecarga com GitOps
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
+[![Kubernetes com GitOps](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

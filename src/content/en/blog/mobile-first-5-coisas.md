@@ -163,4 +163,4 @@ To achieve this, a digital experience platform makes it possible to create a per
 
 To learn more about what a digital experience platform is, continue reading with the enriching ebook we've made available:
 
-[![](/wp-content/uploads/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)
+[![As Tres Principais Estrategias Para Experiencias Consistentes Do Cliente CTA](/wp-content/uploads/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)

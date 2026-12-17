@@ -1,0 +1,13 @@
+---
+// Grade responsiva de posts (1, 2 e 3 colunas) com o card do DS.
+import PostCard from "../ds/PostCard.astro";
+import type { PostEntry } from "../../lib/routes";
+interface Props { posts: PostEntry[] }
+const { posts } = Astro.props;
+---
+<div class="posts-grid">{posts.map((post) => <PostCard post={post} />)}</div>
+<style>
+  .posts-grid { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .posts-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .posts-grid { grid-template-columns: repeat(3, 1fr); } }
+</style>

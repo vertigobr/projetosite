@@ -80,7 +80,7 @@ Compartilhe:
 
 #### Últimos artigos
 
-[![](/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)](/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
+[![IA Conversacional em Seguradoras Chatbot vs Agente](/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)](/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
 [IA conversacional em seguradoras: como sair do chatbot reativo para o agente com contexto](/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 

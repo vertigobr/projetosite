@@ -53,6 +53,6 @@ O principal valor do MTA é colocar todos os profissionais de nossos clientes na
 
 Esperamos que tenha gostado do artigo. Seu aprendizado não precisa terminar por aqui! Baixe o material abaixo e amplifique seus conhecimentos sobre Docker e contêineres. No nosso Ebook você descobre como foi a experiência de grandes empresas com a implementação de Docker. **Confira clicando na imagem abaixo! Boa leitura.**
 
-[![](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Cases Extraordinarios da Dockercon 2018 CTA](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---

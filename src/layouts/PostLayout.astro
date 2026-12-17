@@ -5,9 +5,11 @@ import Section from "../components/ds/Section.astro";
 import Button from "../components/ds/Button.astro";
 import PostCard from "../components/ds/PostCard.astro";
 import HubSpotForm from "../components/ds/HubSpotForm.astro";
-import { categoryNames, entryLang, formatDate, postsOf, sortPosts, type PostEntry } from "../lib/routes";
+import BlogBreadcrumb from "../components/blog/BlogBreadcrumb.astro";
+import { categoryName, categoryNames, entryLang, formatDate, postsOf, sortPosts, type PostEntry } from "../lib/routes";
 import { hubspot } from "../data/site";
-import { ui } from "../lib/i18n";
+import { href as langHref, ui } from "../lib/i18n";
+import categoryTerms from "../../data/categories.json";
 
 interface Props { post: PostEntry }
 const { post } = Astro.props;
@@ -16,6 +18,8 @@ const lang = entryLang(post);
 const t = ui(lang);
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const eyebrow = categoryNames(post.data.categories, { keepBlog: true, lang }).join(", ");
+const mainCat = post.data.categories.find((c) => c !== "blog" && categoryTerms.some((t) => t.slug === c));
+const trail = mainCat ? [{ label: categoryName(mainCat, lang), href: langHref(lang, `/category/${mainCat}/`) }] : [];
 const related = sortPosts(await postsOf(lang)).filter((p) => p.id !== post.id).slice(0, 3);
 const share = [
   ["LinkedIn", `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`],
@@ -24,7 +28,9 @@ const share = [
 ] as const;
 ---
 <Layout title={title} seo={seo} type="article" publishedTime={date} modifiedTime={modified}>
-  <PageHero title={title} eyebrow={eyebrow || "Blog"} meta={formatDate(date, lang)} />
+  <PageHero title={title} eyebrow={eyebrow || "Blog"} meta={formatDate(date, lang)}>
+    <BlogBreadcrumb slot="before" lang={lang} trail={trail} current={title} />
+  </PageHero>
   <Section>
     <article class="post">
       {featuredImage && <img class="cover" src={featuredImage} alt={featuredImageAlt ?? ""} width="960" height="540" />}
@@ -45,7 +51,10 @@ const share = [
 <style>
   .post { max-width: 760px; margin-inline: auto; }
   .cover { width: 100%; height: auto; border-radius: var(--radius-lg); margin-bottom: var(--space-8); }
-  .post .prose { max-width: none; }
+  .post .prose { max-width: none; overflow-wrap: break-word; }
+  .post .prose :global(img) { max-width: 100%; height: auto; }
+  .post .prose :global(iframe) { max-width: 100%; }
+  .post .prose :global(table) { margin-block: var(--space-6); }
   .share { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-12); padding-top: var(--space-6); border-top: 1px solid var(--border-subtle); }
   .share span { margin-right: var(--space-2); color: var(--text-muted); }
   .related { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }

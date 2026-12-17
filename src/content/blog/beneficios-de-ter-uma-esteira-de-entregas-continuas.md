@@ -86,7 +86,7 @@ Como dissemos, diversas empresas estão adotando tecnologias que propiciem uma e
 
 O aprendizado não precisa terminar por aqui! Docker é uma ferramenta importantíssima para a implantação da prática DevOps! Em nosso material você confere o resultado da utilização de Docker em diversas empresas ao redor do mundo! **Basta clicar na imagem para baixar o seu material.**
 
-[![](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Cases Extraordinarios da Dockercon 2018 CTA](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até mais!
 

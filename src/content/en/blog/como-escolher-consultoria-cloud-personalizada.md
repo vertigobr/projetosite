@@ -72,7 +72,7 @@ Companies with proven experience tend to have greater technical maturity and the
 
 A good consulting firm doesn't just deliver what's requested, but proposes solutions with a future-oriented vision. Evaluate whether the partner understands your business model, maps risks, and delivers a project that goes beyond technical migration.
 
-[![](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
+[![BANNER CASE PRIVACY](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## **Vertigo and Privacy Dynamics Case Study: Excellence in Cloud Infrastructure Automation**
 

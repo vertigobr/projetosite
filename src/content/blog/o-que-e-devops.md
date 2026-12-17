@@ -110,6 +110,6 @@ Em nosso blog temos outros artigos que permeiam o assunto. Vamos indicar abaixo 
 
 Fique por dentro dos artigos do nosso blog e assine nossa newsletter. Para isso, basta você rolar essa página até embaixo. Fique a vontade também para comentar abaixo e em nossas redes sociais. Temos um material para você! **Clicando na imagem abaixo você confere as potencialidades do Docker EE e ainda vê um super case da seguradora MetLife.** Bom proveito!
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até mais!

@@ -25,7 +25,7 @@ Este blog apresenta uma visão abrangente sobre como implementar soluções clou
 
 Se você está pronto para transformar seu negócio com as mais recentes tecnologias de nuvem, baixe nosso eBook “6 Passos para Migrar para a Nuvem no Setor Financeiro” e obtenha um guia detalhado para uma transição eficiente e segura.
 
-[![](/wp-content/uploads/2024/05/banner_ebook_migracao_nuvem_setor_financeiro.png)](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
+[![banner ebook migracao nuvem setor financeiro](/wp-content/uploads/2024/05/banner_ebook_migracao_nuvem_setor_financeiro.png)](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
 
 ## Entendendo a Necessidade da Nuvem no Setor Financeiro
 

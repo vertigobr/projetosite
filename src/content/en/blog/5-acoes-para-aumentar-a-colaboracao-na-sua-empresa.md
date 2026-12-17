@@ -33,7 +33,7 @@ Whenever someone from any team submits a report, answers one of the posted quest
 
 Use this channel to communicate good things happening within the company (good financial results, new clients, projects delivered on time, positive client feedback, and so on). Use your intranet for this; post a message on your intranet and share the positive results. Take the opportunity to do this in person as well.
 
-[![](/wp-content/uploads/2015/12/Add-heading-1.png)](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Add heading 1](/wp-content/uploads/2015/12/Add-heading-1.png)](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 4\. Launch projects and initiatives.
 

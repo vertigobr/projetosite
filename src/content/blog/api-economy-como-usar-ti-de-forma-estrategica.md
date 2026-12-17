@@ -82,6 +82,6 @@ Como resultado, você deve buscar os seguintes benefícios:
 
 É hora de avançar nos seus conhecimentos sobre APIs. Vamos disponibilizar um super material que tem tudo a ver com o conteúdo que você acabou de ler. **Clicando na imagem abaixo você terá acesso ao Ebook: A Revolução da TI no Varejo.**Tenha uma excelente leitura!
 
-[![](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
+[![A Revolucao da TI no Varejo CTA](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
 
 Até mais!

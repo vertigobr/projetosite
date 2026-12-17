@@ -34,7 +34,7 @@ Therefore, teams that previously worked separately now operate in an integrated 
 
 In this way, it is possible for everyone involved in the project to be aligned and consider safety to be the company's top priority.
 
-[![](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[![Como reduzir custos na nuvem e manter sua empresa segura com DevSecOps BANNER INTERNO](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## DevSecOps for APIs
 

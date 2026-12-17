@@ -81,4 +81,4 @@ Está com alguma iniciativa para desenvolver APIs dentro da sua empresa? [Entre 
 
 Este texto foi interessante para você? Então clique no botão azul abaixo e receba o nosso conteúdo direto no seu e-mail, sem spam, é claro!
 
-[![](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)
+[![NEWSLETTER HIPERLINK](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)

@@ -96,4 +96,4 @@ We've covered some important points, and we hope that this part of the text has 
 
 We're always bringing you new content about digital platforms. If you found this content helpful, you need to see what we've shared with you below. A fantastic resource that will introduce you **to four strategies to transform your customer experience.** Click the image below and enjoy!
 
-[![](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente)
+[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente)

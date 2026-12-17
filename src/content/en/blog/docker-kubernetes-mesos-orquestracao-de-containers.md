@@ -119,4 +119,4 @@ We believe it will always start from Docker and extend to the others, as shown i
 
 We've reached the end of our content. We truly hope you enjoyed it. Your learning about the functionalities of containers doesn't have to stop here. For that reason, we're offering you some great material.
 
-[![](/wp-content/uploads/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CTAs O que os lideres de TI querem saber sobre Docker](/wp-content/uploads/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

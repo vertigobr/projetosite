@@ -61,6 +61,6 @@ Todas essas três ferramentas disponibilizadas pela plataforma Dynatrace permite
 
 Essas são apenas algumas das informações que podem servir como métricas de negócios. Daí a importância dos gestores utilizarem, além do Google Analytics, as ferramentas encontradas na plataforma Dynatrace, por exemplo. Essa combinação dá à eles uma visão completa da experiência e do comportamento dos usuários e pode ajudá-los a elaborar melhor suas estratégias para atingir o sucesso no universo digital.
 
-[![](/wp-content/uploads/2016/09/materiais-omni_channel_varejo.jpg)](http://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![materiais omni channel varejo](/wp-content/uploads/2016/09/materiais-omni_channel_varejo.jpg)](http://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 #### E então, o que achou dessas ferramentas? [Aproveite para conhecê-las melhor](/dynatrace) ou escrever as suas dúvidas ou opiniões sobre elas no campo de comentários abaixo!

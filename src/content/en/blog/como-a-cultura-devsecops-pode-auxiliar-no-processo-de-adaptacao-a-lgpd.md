@@ -67,6 +67,6 @@ Did you enjoy our content? Want to learn more about [DevSecOps](/en/Devsecops-an
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![](/wp-content/uploads/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
+[![Indice de Maturidade DevOps](/wp-content/uploads/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -83,7 +83,7 @@ Data integration between police, courts, and prisons is critical. APIs enable th
 
 APIs allow for cross-referencing income data, CPF (Brazilian taxpayer ID), work permit, and other records. This contributes to the automatic identification of fraud, faster granting of benefits, and the use of AI for predictive analysis of social demand.
 
-[![](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Case TJRJ BANNER INTERNO](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## **How to build modern architecture with Kong in the public sector**
 

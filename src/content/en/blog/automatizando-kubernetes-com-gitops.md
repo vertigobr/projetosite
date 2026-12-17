@@ -241,6 +241,6 @@ Do you have questions about what you need to create a cloud-native platform? [Co
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_ga=2.241349446.537196717.1624752474-164335762.1618327266)
+[![Kubernetes com GitOps](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_ga=2.241349446.537196717.1624752474-164335762.1618327266)
 
 ### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

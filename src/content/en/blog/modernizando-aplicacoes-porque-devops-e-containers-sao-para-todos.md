@@ -53,6 +53,6 @@ The main value of MTA is to get all our clients' professionals on the "same page
 
 We hope you enjoyed the article. Your learning doesn't have to end here! Download the material below and expand your knowledge of Docker and containers. In our Ebook, you'll discover the experiences of large companies with Docker implementation. **Check it out by clicking on the image below! Happy reading.**
 
-[![](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Cases Extraordinarios da Dockercon 2018 CTA](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *

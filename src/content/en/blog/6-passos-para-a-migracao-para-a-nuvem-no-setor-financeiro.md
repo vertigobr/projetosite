@@ -25,7 +25,7 @@ This blog provides a comprehensive overview of how to implement cloud solutions 
 
 If you're ready to transform your business with the latest cloud technologies, download our eBook "6 Steps to Migrating to the Cloud in the Financial Sector" and get a detailed guide for an efficient and secure transition.
 
-[![](/wp-content/uploads/2024/05/banner_ebook_migracao_nuvem_setor_financeiro.png)](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
+[![banner ebook migracao nuvem setor financeiro](/wp-content/uploads/2024/05/banner_ebook_migracao_nuvem_setor_financeiro.png)](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
 
 ## Understanding the Need for Cloud in the Financial Sector
 
