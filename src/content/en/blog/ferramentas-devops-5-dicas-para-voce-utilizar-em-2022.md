@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Do you use DevOps tools? Adopting DevOps practices in IT project development represents a cultural shift that involves the entire organization and is closely linked to digital transformation for companies in the technology sector. With the goal of ensuring greater quality and security for infrastructure and development teams, the implementation of DevOps brings teams closer […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
+featuredImage: "2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
 seo:
   title: "DevOps Tools: 5 tips for you to use in 2022 - Vertigo"
   description: "DevOps Tools: Check out 5 tips for using them in your company. Read more content about technology on our blog."
   canonical: "https://vertigo.com.br/en/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/"
-  ogImage: "/wp-content/uploads/2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
+  ogImage: "2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
   robots: "index, follow"
 ---
 

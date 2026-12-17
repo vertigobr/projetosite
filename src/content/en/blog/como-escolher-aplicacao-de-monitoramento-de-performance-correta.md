@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Stable systems mean secure and promising businesses. Monitoring the health of your systems is fundamental to the success of your digital journey. Application Performance Monitoring (APM) tools are responsible for anticipating scenarios and proposing optimization opportunities. Therefore, finding the right APM software is a difficult task. Several points need to be considered to make the […]"
 categories: ["blog", "gestao-de-performance-digital"]
 tags: ["amp", "aplicacao-de-monitoramento-de-performance", "apm", "monitoramento-de-sistema"]
-featuredImage: "/wp-content/uploads/2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
+featuredImage: "2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
 seo:
   title: "The right Application Performance Monitoring tool!"
   description: "Stable systems mean secure and promising businesses. Application Performance Monitoring (APM) systems are responsible for anticipating scenarios and optimization opportunities. Therefore, finding the right application performance monitoring software is a difficult task."
   canonical: "https://vertigo.com.br/en/como-escolher-aplicacao-de-monitoramento-de-performance-correta/"
-  ogImage: "/wp-content/uploads/2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
+  ogImage: "2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
   robots: "index, follow"
 ---
 
@@ -47,7 +47,7 @@ In this case, attention needs to be focused on high-traffic applications, which 
 **Synthetic monitoring**
 While RUM and web performance monitoring tracks actual application usage, synthetic monitoring tracks common application usage. This means that instead of tracking the behavior of an active user, it uses a pre-programmed procedure to identify changes in monitoring data. This can be useful for identifying potential problems before actual users encounter them.
 
-![](/wp-content/uploads/2018/05/estatistica-apm-1024x596-1.jpg)
+![](../../../assets/img/2018/05/estatistica-apm-1024x596-1.jpg)
 
 ## **Reports**
 

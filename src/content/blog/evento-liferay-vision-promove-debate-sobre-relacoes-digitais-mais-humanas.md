@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "A Vertigo patrocinou o evento digital Liferay Vision, promovido pela Liferay, entre os dias 15 e 16 de junho de 2021. O encontro, aberto ao público, reuniu influenciadores e profissionais do mercado que debateram sobre o tema de Experiências Digitais, mais conectadas e humanas. Foi a oportunidade perfeita para a troca de experiências e networking […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
+featuredImage: "2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
 seo:
   title: "Evento Liferay Vision promove debate sobre relações digitais mais humanas. - Vertigo"
   description: "A Vertigo patrocinou o Liferay Vision 2021, evento sobre transformação digital para grandes empresas. Confira já!"
   canonical: "https://vertigo.com.br/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas/"
-  ogImage: "/wp-content/uploads/2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
+  ogImage: "2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Kubernetes is revolutionizing how organizations run applications. This container orchestration system brings speed, flexibility, and reliability to development and operations teams. With that in mind, how do you select the right technologies for your company, and which features are truly important to your business? Throughout our years in the market, we have worked with diverse […]"
 categories: ["transformacao-cloud-native"]
 tags: ["gitops", "kubernetes", "openshift", "transformacao-cloud-native", "transformacao-digital", "weave-kubernetes", "weaveworks", "wpk"]
-featuredImage: "/wp-content/uploads/2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
+featuredImage: "2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
 seo:
   title: "Key considerations when evaluating a Kubernetes platform for your business - Vertigo"
   description: "Throughout our years in the market, we have worked with diverse clients across various sectors to implement their Kubernetes platforms."
   canonical: "https://vertigo.com.br/en/principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa/"
-  ogImage: "/wp-content/uploads/2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
+  ogImage: "2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
   robots: "index, follow"
 ---
 
@@ -137,6 +137,6 @@ Do you have questions about what you need to manage your Kubernetes in an optimi
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 
-[![Kubernetes com GitOps](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
+[![Kubernetes com GitOps](../../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

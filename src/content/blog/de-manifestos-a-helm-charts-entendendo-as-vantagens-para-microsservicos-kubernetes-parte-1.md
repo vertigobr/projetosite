@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Neste artigo, exploraremos o conceito de Helm Charts, demonstrando como eles podem simplificar, melhorar a implantação e gerenciamento de microsserviços Kubernetes em comparação com os manifestos tradicionais. Abordaremos a importância do Helm e dos Helm Charts, assim como os problemas comuns que os Helm Charts resolvem no contexto de microsserviços Kubernetes. Esse texto é o […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
+featuredImage: "2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
 seo:
   title: "De Manifestos a Helm Charts: Entendendo as Vantagens para Microsserviços Kubernetes (parte 1) - Vertigo"
   description: "Veja o conceito de Helm Charts e como eles podem simplificar, melhorar a implantação e gerenciamento de microsserviços Kubernetes."
   canonical: "https://vertigo.com.br/de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1/"
-  ogImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
+  ogImage: "2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
   robots: "index, follow"
 ---
 
@@ -26,19 +26,19 @@ Esse texto é o primeiro de uma série que divide o tema em 3 partes.
 
 ## Introdução ao Kubernetes e microsserviços
 
-![](/wp-content/uploads/2023/05/Kubernetes_1.jpg)
+
 
 Microsserviços são uma abordagem arquitetônica que divide uma aplicação em componentes menores e independentes, cada um com responsabilidades específicas e bem definidas. Esses componentes podem ser desenvolvidos, implantados e escalados de forma independente, melhorando a agilidade e a resiliência da aplicação. O Kubernetes é uma plataforma de orquestração de contêineres de código aberto que simplifica o gerenciamento, a implantação e a escalabilidade de aplicações baseadas em microsserviços.
 
 ## Visão geral do Helm e Helm Charts
 
-![](/wp-content/uploads/2023/05/Helm.jpg)
+
 
 O Helm é um gerenciador de pacotes para Kubernetes que facilita a implantação e o gerenciamento de aplicações em um cluster Kubernetes. Ele introduz o conceito de Helm Charts, que são pacotes de recursos do Kubernetes pré-configurados e empacotados.
 
 Um Helm Chart define uma aplicação completa, incluindo todos os seus componentes e configurações.
 
-![](/wp-content/uploads/2023/05/Helm2.jpg)
+
 
 Os Helm Charts são importantes porque simplificam a implantação e a atualização de aplicações, permitindo que os desenvolvedores e operadores gerenciem aplicações complexas com maior eficiência e confiabilidade.
 
@@ -84,4 +84,4 @@ Fale com nossa equipe de especialistas, esclareça suas dúvidas e tenha à sua 
 
 *Quem assina esse artigo é o nosso Analista DevOps, Caio Barbieri*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-1.png)
+

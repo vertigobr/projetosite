@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "In accordance with the provisions of Law 14.611 , of July 3, 2023, Vertigo publishes the Transparency and Salary Equity Report between Women and Men for the second half of 2026. This topic is very significant and extremely important for society as a whole, and we are happy to practice equal pay and uphold the […]"
 categories: ["a-vertigo"]
 tags: ["vertigo"]
-featuredImage: "/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg"
+featuredImage: "2026/09/equidade-salarial-vertigo-2026.jpeg"
 featuredImageAlt: "Transparência salarial"
 seo:
   title: "Transparency and Pay Equality Report 2026"
   description: "Vertigo publishes the Transparency and Pay Equality Report between Men and Women for the second half of 2026. Check it out!"
   canonical: "https://vertigo.com.br/en/relatorio-transparencia-igualdade-salarial-2-semestre-2026/"
-  ogImage: "/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg"
+  ogImage: "2026/09/equidade-salarial-vertigo-2026.jpeg"
   robots: "index, follow"
 ---
 
@@ -34,6 +34,6 @@ Across major occupational groups, women's pay relative to men's pay is distribut
 - Executives and Managers: average monthly compensation of 69,0% and median contractual salary of 76,2%.
 - Professionals in Higher-Level Occupations: average monthly remuneration of 83,6% and median contractual salary of 88,9%.
 
-Check out the **[transparency](/wp-content/uploads/2026/09/Relatorio-Igualdade-SalarialLote_2026_2.pdf)** and equal pay report for men and women. The data refers to the first half of 2026.
+Check out the **[transparency](/files/2026/09/Relatorio-Igualdade-SalarialLote_2026_2.pdf)** and equal pay report for men and women. The data refers to the first half of 2026.
 
 **Source:** MTE – eSocial, Monthly RAIS (June/2026) and Emprega Brasil Portal (August/2026)

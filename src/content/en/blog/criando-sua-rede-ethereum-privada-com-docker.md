@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "This is the first article in the series “Creating Your Private Ethereum Network with Docker”. We will cover topics such as using the official Docker images (“ethereum/go ethereum”), using the local Wallet, provisioning Ethereum nodes in public clouds, and deploying a simple application. This is the introductory part of the topic. You can get the […]"
 categories: ["blog", "devops"]
 tags: ["docker", "docker-blockchain", "docker-blockchain-ethereum", "docker-ethereum"]
-featuredImage: "/wp-content/uploads/2018/08/homestead-ethereum2.png"
+featuredImage: "2018/08/homestead-ethereum2.png"
 seo:
   title: "Create your own private Ethereum network with Docker now!"
   description: "The Ethereum network features extreme levels of fault tolerance, guarantees availability (zero downtime), and ensures the inviolability, immutability, and non-censorship of stored data. Learn how to create one here!"
   canonical: "https://vertigo.com.br/en/criando-sua-rede-ethereum-privada-com-docker/"
-  ogImage: "/wp-content/uploads/2018/08/homestead-ethereum2.png"
+  ogImage: "2018/08/homestead-ethereum2.png"
   robots: "index, follow"
 ---
 
@@ -76,6 +76,6 @@ Yes, I'm a fanboy. How could I not be?
 
 You already know the advantages, and now it's time to get your hands dirty. **Download our complete material by clicking on the image below** and boost your knowledge!
 
-[![CRIANDO SUA REDE ETHEREUM PRIVADA COM DOCKER](/wp-content/uploads/2018/08/CRIANDO-SUA-REDE-ETHEREUM-PRIVADA-COM-DOCKER.png)](https://materiais.vertigo.com.br/rede-privada-ethereum-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CRIANDO SUA REDE ETHEREUM PRIVADA COM DOCKER](../../../assets/img/2018/08/CRIANDO-SUA-REDE-ETHEREUM-PRIVADA-COM-DOCKER.png)](https://materiais.vertigo.com.br/rede-privada-ethereum-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!

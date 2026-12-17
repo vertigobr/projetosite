@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Agility and productivity are increasingly intertwined. This is thanks to the constant emergence of technologies designed to facilitate business processes worldwide. Application containerization is one of them. Application containerization is one of the paths to implementing DevOps. Check out our complete content on What is DevOps? DevOps is commonly associated with the three pillars of […]"
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "conteinerizacao-de-aplicacao", "docker", "modernizacao-de-aplicacao", "modernizacao-de-aplicacoes"]
-featuredImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL6.png"
+featuredImage: "2018/09/DEVOPS-CONCEITUAL6.png"
 seo:
   title: "What is application containerization? Your IT department needs it!"
   description: "Agility and productivity are increasingly intertwined. This is thanks to the constant emergence of technologies designed to streamline business processes worldwide; application containerization is one such example. Check out our content that defines this concept and discusses its advantages!"
   canonical: "https://vertigo.com.br/en/o-que-e-conteinerizacao-de-aplicacao/"
-  ogImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL6.png"
+  ogImage: "2018/09/DEVOPS-CONCEITUAL6.png"
   robots: "index, follow"
 ---
 
@@ -76,4 +76,4 @@ It's well known that containerization resources are incredibly effective when im
 
 MetLife insurance is an example of a company that used Docker and reaped many benefits. You need to see this great material that has impressive data about the tool and the results obtained by the insurance company. **Click on the image below and download our material!**
 
-[![Reduza custos de TI CTA 2](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)
+[![Reduza custos de TI CTA 2](../../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)

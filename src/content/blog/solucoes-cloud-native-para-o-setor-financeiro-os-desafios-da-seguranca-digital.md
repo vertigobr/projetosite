@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Investir em segurança digital tornou-se uma grande prioridade para o setor financeiro por tratar-se de um dos alvos preferidos de hackers e golpistas, em busca de brechas dentro das suas aplicações. É quase impossível pensarmos em grandes bancos e instituições financeiras sem que elas utilizem soluções Cloud Native de alguma maneira, contudo isso não significa […]"
 categories: ["cloud-native"]
 tags: ["cloud-native"]
-featuredImage: "/wp-content/uploads/2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
+featuredImage: "2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
 seo:
   title: "Soluções Cloud Native para o setor financeiro: os desafios da Segurança Digital - Vertigo"
   description: "Veja como as soluções cloud native podem ajudar o setor financeiro através da segurança digital para suas aplicações . Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital/"
-  ogImage: "/wp-content/uploads/2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
+  ogImage: "2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
   robots: "index, follow"
 ---
 

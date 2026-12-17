@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A experiência do cliente é um dos temas mais discutidos atualmente e essa discussão está cada vez mais deixando de ser exclusividade da área de Marketing, e profissionais de outras áreas, como TI e Comercial estão entrando para agregar nessas discussões de como monitorar a Experiência Digital. E não é à toa, já que essas […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "gestao-de-performance", "gestao-de-performance-digital"]
-featuredImage: "/wp-content/uploads/2026/02/monitoria-da-experiencia-digital.png"
+featuredImage: "2026/02/monitoria-da-experiencia-digital.png"
 seo:
   title: "A evolução da Gestão da Experiência Digital"
   description: "A experiência do cliente é um tema importante, assim como a experiência digital. Saiba como as áreas de TI e Marketing estão integradas."
   canonical: "https://vertigo.com.br/monitoria-da-experiencia-digital/"
-  ogImage: "/wp-content/uploads/2026/02/monitoria-da-experiencia-digital.png"
+  ogImage: "2026/02/monitoria-da-experiencia-digital.png"
   robots: "index, follow"
 ---
 
@@ -46,7 +46,7 @@ A experiência digital é tão importante que pode ser considerada uma peça fun
 
 No fim, a empresa pode aumentar a sua base de clientes retendo-os por mais tempo, alavancar as vendas e gerar uma boa imagem no mercado. Ou seja, a experiência digital é fundamental também para o desenvolvimento de um diferencial competitivo forte diante da concorrência.
 
-![](/wp-content/uploads/2016/11/Dyantrace_Hisoria_1.png)
+
 
 ## **O monitoramento além da jornada de compra**
 

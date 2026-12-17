@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The claims settlement process is one of the biggest drivers of operational costs in the insurance sector. Manual validations, scattered documents, and approval queues make each claim slower and more expensive than it should be. AI agents change this scenario by working in an integrated way with the claims workflow, automating critical steps with full […]"
 categories: ["ia", "setor-de-seguros"]
 tags: ["ia", "seguradoras"]
-featuredImage: "/wp-content/uploads/2026/07/Agentes-de-IA-em-sinistros.png"
+featuredImage: "2026/07/Agentes-de-IA-em-sinistros.png"
 featuredImageAlt: "Agente de IA em sinistros"
 seo:
   title: "AI Agents in Claims Settlement: How to Reduce Analysis Time and Operational Costs per Process - Vertigo"
   description: "The claims settlement process is one of the biggest drivers of operational costs in the insurance sector. Manual validations, scattered documents, and approval queues make each claim slower and more expensive than it should be. AI agents change this scenario by working in an integrated way with the claims workflow, automating […]"
   canonical: "https://vertigo.com.br/en/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/"
-  ogImage: "/wp-content/uploads/2026/07/Agentes-de-IA-em-sinistros.png"
+  ogImage: "2026/07/Agentes-de-IA-em-sinistros.png"
   robots: "index, follow"
 ---
 

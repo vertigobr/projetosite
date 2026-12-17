@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "If you don't know what a digital platform is , rest assured that you use them for almost everything in your life. Conceptually, digital platforms are a business model that allows producers and consumers to connect, enabling them to access this environment and interact with each other, seeking to create some exchange value. Nowadays, we […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["amp", "ibm", "integracao-com-portal", "intranet", "liferay", "mobile", "oracle", "plataforma-digital", "portal"]
-featuredImage: "/wp-content/uploads/2018/04/O-que-e-Plataforma-Digital.png"
+featuredImage: "2018/04/O-que-e-Plataforma-Digital.png"
 seo:
   title: "What is a Digital Platform and what are its functionalities?"
   description: "There are many digital platforms, tools, and concepts being coined on the subject, right? In this post, we'll explain our view on what a Digital Platform is."
   canonical: "https://vertigo.com.br/en/plataforma-digital-portal-intranet-mobile/"
-  ogImage: "/wp-content/uploads/2018/04/O-que-e-Plataforma-Digital.png"
+  ogImage: "2018/04/O-que-e-Plataforma-Digital.png"
   robots: "index, follow"
 ---
 
@@ -82,7 +82,7 @@ A corporate intranet offers several benefits:
 
 ## **Mobile Apps**
 
-![](/wp-content/uploads/2018/04/mobile-apps-768x577-1.jpg)
+
 
 The use of mobile devices to access online content is constantly increasing. Therefore, it is essential to pay special attention to how **digital experience platforms** behave on these *devices* . There is no single best way to create or launch your mobile strategy. What matters is finding the method that best suits your needs, considering your company's scope, timeframe, and available investment and maintenance budget.
 
@@ -96,4 +96,4 @@ We've covered some important points, and we hope that this part of the text has 
 
 We're always bringing you new content about digital platforms. If you found this content helpful, you need to see what we've shared with you below. A fantastic resource that will introduce you **to four strategies to transform your customer experience.** Click the image below and enjoy!
 
-[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente)
+[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](../../../assets/img/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente)

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Many companies containerize their applications by transferring project data to cloud infrastructures . This process relies on containers that package the code so that applications can run during migration from one environment to another. Containerized frameworks, such as Docker solutions, make the process of distributing access permissions and recommended security policies for a given application […]"
 categories: ["containers", "devops", "dockeree", "kubernetes"]
 tags: ["devops", "docker", "kubernetes", "orquestracao-de-containers"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
 featuredImageAlt: "6 erros na containerização"
 seo:
   title: "Containerization: 6 common security mistakes - Vertigo"
   description: "Containerization: See the 6 most common security mistakes when adopting this strategy. Read our blog and stay up-to-date with the best content."
   canonical: "https://vertigo.com.br/en/containerizacao-6-erros-comuns-de-seguranca/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
   robots: "index, follow"
 ---
 

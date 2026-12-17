@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "To expedite the delivery of tasks that arise among Information Technology professionals. This is one of the main objectives of DevOps . The practice aims to optimize the work of software developers and operations and infrastructure professionals. This is how, with development and infrastructure professionals working towards common goals, results are achieved for each project […]"
 categories: ["blog", "devops"]
 tags: ["como-devops-pode-me-ajudar", "devops", "pratica-devops"]
-featuredImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
+featuredImage: "2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
 seo:
   title: "How can you use DevOps to increase the productivity of your IT team?"
   description: "To expedite the delivery of tasks that arise between Information Technology professionals. This is one of the main objectives of DevOps. The practice aims to optimize the work of software developers and operations and infrastructure professionals. Learn more about it!"
   canonical: "https://vertigo.com.br/en/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
-  ogImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
+  ogImage: "2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
   robots: "index, follow"
 ---
 
@@ -84,6 +84,6 @@ Furthermore, with **DevOps** , companies need to invest in knowledge and updates
 
 Stay up-to-date with our blog articles and subscribe to our newsletter. Just scroll to the bottom of this page. Feel free to comment below and on our social media. We have some material for you! **By clicking on the image below, you can check out the potential of Docker EE and see a great case study from the insurance company MetLife.** Enjoy!
 
-[![Reduza custos de TI CTA](/wp-content/uploads/2019/01/Reduza-custos-de-TI-CTA.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee)
+[](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee)
 
 Until later!

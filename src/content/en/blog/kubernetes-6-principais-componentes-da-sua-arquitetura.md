@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Kubernetes is an open source container orchestration system that is increasingly used in the technology market. Despite simplifying deployments, it has significant complexity due to the many parts of its architecture. Therefore, it is becoming almost mandatory practice for DevOps teams to have a good understanding of the different components of Kubernetes and how they […]"
 categories: ["kubernetes"]
 tags: ["docker", "kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
+featuredImage: "2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
 seo:
   title: "Kubernetes: 6 key components of its architecture -"
   description: "Discover the 6 main components of the Kubernetes architecture. Visit the blog and stay up-to-date on the latest news in the world of technology."
   canonical: "https://vertigo.com.br/en/kubernetes-6-principais-componentes-da-sua-arquitetura/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
+  ogImage: "2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
   robots: "index, follow"
 ---
 
@@ -61,7 +61,7 @@ The management environment monitors the processing nodes and pods contained with
 
 The control plane is where the cluster is managed. There are many components that make up the control plane; let's look at some of them.
 
-![Kubernetes Components](/wp-content/uploads/2021/09/components-of-kubernetes-scaled.jpg)
+
 
 **APIserver**
 

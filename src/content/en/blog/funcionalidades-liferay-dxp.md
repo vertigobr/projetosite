@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Liferay's Digital Experience Platform for building portals, intranets, and mobile apps continues to revolutionize operations for numerous companies in Brazil and worldwide, enabling business growth in countless segments. We at Vertigo Tecnologia have already closely followed these potentialities with the Carioca Digital utilities portal. Liferay DXP has many functional features that redefine the meaning of […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-portal", "plataforma-de-experiencia-digital"]
-featuredImage: "/wp-content/uploads/2026/02/funcionalidades-liferay-dxp.png"
+featuredImage: "2026/02/funcionalidades-liferay-dxp.png"
 seo:
   title: "The features of the Liferay DXP Digital Experience Platform!"
   description: "Liferay's Digital Experience Platform for building portals, intranets, and mobile apps continues to revolutionize operations for numerous companies in Brazil and around the world, enabling business growth in countless segments."
   canonical: "https://vertigo.com.br/en/funcionalidades-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2026/02/funcionalidades-liferay-dxp.png"
+  ogImage: "2026/02/funcionalidades-liferay-dxp.png"
   robots: "index, follow"
 ---
 
@@ -52,7 +52,7 @@ Liferay **DXP** offers the ability to automatically convert any portlet into a S
 
 Data traffic in a request decreased from 1.300 KB to 67.9 KB. The number of *requests* dropped from 42 to 11. The SPA will be applied to all portlets *out of the box* . Just for your information, **Liferay DXP** uses AngularJS, which provides features for building SPAs.
 
-![](/wp-content/uploads/2018/05/liferay-dxp-construcao-1-1024x764-1.jpg)
+![](../../../assets/img/2018/05/liferay-dxp-construcao-1-1024x764-1.jpg)
 
 ### **New Forms**
 
@@ -104,8 +104,8 @@ Does your company already have an app, portal, or intranet on Liferay, but you'r
 
 By clicking on the image below, you can access our material with 36 questions that will help you choose a digital platform!
 
-[![plataforma digital](/wp-content/uploads/2018/05/plataforma-digital-768x644-1.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Would you like a more technical perspective on your digital platform needs? Perhaps speaking with one of our specialists would be beneficial. Click the button below to schedule a consultation with one of our experts.
 
-[![CONTATO HIPERLINK](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us/)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us/)

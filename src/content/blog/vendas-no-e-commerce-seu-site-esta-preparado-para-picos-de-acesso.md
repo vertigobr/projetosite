@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Para muitos e-commerces, as vendas em datas especiais e promoções são determinantes para a receita anual. Por isso, nessas ocasiões são realizados grandes investimentos em mídia digital. São desenvolvidos os melhores descontos e condições para atrair mais clientes usando a estratégia de link patrocinado, justamente para aumentar o acesso ao site, além de outras estratégias, […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "liferay", "mulesoft", "performance-digital", "uem", "wso2"]
-featuredImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
+featuredImage: "2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
 seo:
   title: "Vendas no e-commerce: seu site está preparado para picos de acesso? - Vertigo"
   description: "Para muitos e-commerces, as vendas em datas especiais e promoções são determinantes para a receita anual, seu site está preparado para isso?"
   canonical: "https://vertigo.com.br/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
-  ogImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
+  ogImage: "2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
   robots: "index, follow"
 ---
 

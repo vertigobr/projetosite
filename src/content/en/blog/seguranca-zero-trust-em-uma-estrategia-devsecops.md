@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "When we talk about a DevSecOps culture and APIs, Zero Trust security fits perfectly within the context, as it is an approach that promotes security throughout the entire application development process. Zero Trust security is an approach based on the premise that all devices and users must be verified and authenticated before accessing resources; none […]"
 categories: ["devsecops", "hashicorp", "seguranca-digital"]
 tags: ["api", "devsecops", "seguranca-digital"]
-featuredImage: "/wp-content/uploads/2026/02/seguranca-zero-trust-em-uma-estrategia-devsecops.png"
+featuredImage: "2026/02/seguranca-zero-trust-em-uma-estrategia-devsecops.png"
 seo:
   title: "Implementing Zero Trust Security in a DevSecOps Strategy - Vertigo"
   description: "Learn how to implement Zero Trust security within your DevSecOps strategy and ensure data privacy. Read more!"
   canonical: "https://vertigo.com.br/en/seguranca-zero-trust-em-uma-estrategia-devsecops/"
-  ogImage: "/wp-content/uploads/2026/02/seguranca-zero-trust-em-uma-estrategia-devsecops.png"
+  ogImage: "2026/02/seguranca-zero-trust-em-uma-estrategia-devsecops.png"
   robots: "index, follow"
 ---
 
@@ -48,7 +48,7 @@ DevSecOps serves as a central point for defining the strategies to be used in [A
 
 An [API](/en/API-security%3A-check-out-the-top-10-security-flaws-in-OWASP./) needs to be integrated with another application to then perform its designated function, which makes the whole process a very careful step-by-step procedure, requiring strict control over permissions.
 
-[![Importance of Security Zero Trust](/wp-content/uploads/2023/01/A-importancia-da-seguranca-Zero-Trust_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/a-importancia-da-seguranca-zero-trust-ebook)
+[![Importance of Security Zero Trust](../../../assets/img/2023/01/A-importancia-da-seguranca-Zero-Trust_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/a-importancia-da-seguranca-zero-trust-ebook)
 
 ## Which Zero Trust solution should I adopt?
 

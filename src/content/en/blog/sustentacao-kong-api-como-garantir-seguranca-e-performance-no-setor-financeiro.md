@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In the dynamic and highly regulated landscape of the financial sector, agility, security, and scalability in API management have become critical factors for innovation and operational efficiency. It is in this context that Kong API support emerges as a strategic differentiator for financial institutions seeking not only to maintain competitiveness but also to lead digital […]"
 categories: ["apis"]
 tags: ["api", "kong"]
-featuredImage: "/wp-content/uploads/2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
+featuredImage: "2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
 seo:
   title: "Kong API Support - Its importance in the financial sector"
   description: "Discover why Kong API support is essential for banks, fintechs, and insurance companies. Keep your operations stable, secure, and ready."
   canonical: "https://vertigo.com.br/en/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
+  ogImage: "2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Kubernetes Ingress is a powerful traffic management and routing tool for a Kubernetes cluster. When applications are deployed in a Kubernetes environment, developers often encounter multiple service instances that need to be accessed reliably and securely over the network. But how do you perform this process securely? That's where Kubernetes Ingress comes in, acting as […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
+featuredImage: "2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
 seo:
   title: "Kubernetes Ingress: Check out the best usage practices - Vertigo"
   description: "Discover best practices for Kubernetes Ingress, a powerful traffic management and routing tool for a Kubernetes cluster."
   canonical: "https://vertigo.com.br/en/kubernetes-ingress-confira-as-melhores-praticas-de-uso/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
+  ogImage: "2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
   robots: "index, follow"
 ---
 
@@ -112,7 +112,7 @@ It is easy to use and integrate with any Kubernetes environment, and is also sup
 
 In general, each [Ingress controller](https://www.reddit.com/r/kubernetes/comments/x57uvn/what_are_the_most_popular_ingress_controllers/) has its own advantages and disadvantages, and the choice of Ingress controller depends on the specific needs of the Kubernetes environment and the resources required for deployment.
 
-[![BANNER CASE PRIVACY](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
+[](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## How can you use Ingress in your company?
 

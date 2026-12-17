@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "When we think about a digital experience platform , we generally associate this term with two fundamental concepts: customer experience and digital transformation . This happens for a simple reason: there has been a market shift underway for some years now. Currently, the focus has moved away from simply offering a product and has become […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["dxp", "liferay-7-1", "omnichannel", "plataforma-de-experiencia-digital", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
+featuredImage: "2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
 seo:
   title: "What is the best digital experience platform?"
   description: "Many companies have doubts about when it's time to migrate to a digital experience platform, or they aren't ready to face the digital transformation that this type of tool imposes. Read this article to the end and learn how to resolve these doubts."
   canonical: "https://vertigo.com.br/en/quando-contratar-plataforma-de-experiencia-digital/"
-  ogImage: "/wp-content/uploads/2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
+  ogImage: "2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
   robots: "index, follow"
 ---
 
@@ -26,7 +26,7 @@ With the dynamic pace of technological advancements, organizations have envision
 
 In this content, we will present the connection between **customer experience** and the **digital experience platform** . With this, we aim to dispel the clouds of doubt that often arise when organizational decision-makers consider the best time to migrate to a digital experience platform.
 
-![](/wp-content/uploads/2019/02/Plataforma-de-experiencia-digital-1-768x432-1.png)
+
 
 ## What is a DXP?
 
@@ -44,7 +44,7 @@ With all these features, a DXP creates the perfect scenario for organizations to
 
 ## Why use a DXP?
 
-![](/wp-content/uploads/2019/02/Experiencia-do-cliente-768x432-1.png)
+![](../../../assets/img/2019/02/Experiencia-do-cliente-768x432-1.png)
 
 With the implementation of a DXP, organizations have the possibility to interact more effectively with their customers. In addition to better understanding user preferences and habits, the ability to analyze interactions with the digital experience platform is a major asset for gaining a competitive edge in the market.
 
@@ -54,27 +54,27 @@ In this sense, it's easy to see that a digital experience platform is an investm
 
 - **Prioritize the sharing of information between points of interaction.** - pTo efficiently provide detailed information shared between the public or areas of the company, shaping how to offer information for each need.         
 
-                     ![](/wp-content/uploads/2019/02/campo-personalizado-liferay-1024x461-1.png)
+                     
 
 - **Maintaining focus on meeting the audience's needs.** This means that, by having feedback on which channels are most used, we can study access patterns and produce content that takes users' preferences into account.
 
-![](/wp-content/uploads/2019/02/welcome-liferay-768x370-1.png)
+![](../../../assets/img/2019/02/welcome-liferay-768x370-1.png)
 
 - **Ensure flexibility to create and edit content.** - at the [Liferay](/en/Liferay)For example, you have a rich content editor where you can attach documents, videos, graphics, and more.
 
-![](/wp-content/uploads/2019/02/conteudo-web-2-1024x499-1.png)
+
 
 - **Update and edit menus with greater skill.** This is also a portal feature; you can easily add image carousels, create menu items, and sub-portals.
 
-![](/wp-content/uploads/2019/02/liferay-4-1024x500-1.png)
+![](../../../assets/img/2019/02/liferay-4-1024x500-1.png)
 
 - **Reduce the cost of maintaining the information portal through company autonomy.** – By training your team to use Liferay, you reduce the cost of complicated maintenance performed by third-party companies on your website.
 
-![](/wp-content/uploads/2019/02/liferay1.png)
+![](../../../assets/img/2019/02/liferay1.png)
 
 - **Print technical maintenance speed by the developer.** Liferay support helps you step-by-step in solving server-related problems.
 
-![](/wp-content/uploads/2019/02/liferay2..png)
+
 
 ## When should your company use a digital experience platform?
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Gartner , a company specializing in technology consulting, has mapped out the main technology trends for 2023. Organizations that want to get ahead of the competition and stay aligned with the best solutions on the market need to keep up to date on the main innovations in the sector. We can highlight that cloud computing […]"
 categories: ["aws", "cloud-native", "devops", "inteligencia-artificial", "novidades-na-ti", "nuvem", "transformacao-cloud-native"]
 tags: ["cloud", "cloud-computing", "cloud-native", "devops", "gartner", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Gartner reveals 5 key technology trends for 2023. Check it out! - Vertigo"
   description: "Discover the top technology trends for 2023, according to Gartner. Prepare your company to stand out in the market."
   canonical: "https://vertigo.com.br/en/gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira/"
-  ogImage: "/wp-content/uploads/2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "It seems like everyone is talking about and adopting microservices architecture these days. As a result, monolithic architectures are slowly becoming obsolete. After all, IT professionals are increasingly realizing the need to modernize their legacy systems, as well as their work processes. Monolithic architectures do not support cloud native applications, offer slow and inconsistent experiences […]"
 categories: ["microsservicos"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "conteineres-docker", "microsservicos", "observabilidade"]
-featuredImage: "/wp-content/uploads/2020/10/blog-8.png"
+featuredImage: "2020/10/blog-8.png"
 seo:
   title: "How to ensure your microservices are functioning correctly? - Vertigo"
   description: "But how do you know if your microservices architecture is running successfully? We've outlined 5 steps to determine if your microservices are working."
   canonical: "https://vertigo.com.br/en/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
-  ogImage: "/wp-content/uploads/2020/10/blog-8.png"
+  ogImage: "2020/10/blog-8.png"
   robots: "index, follow"
 ---
 
@@ -74,6 +74,6 @@ Organizational and cultural changes can, in part, be considered challenges becau
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

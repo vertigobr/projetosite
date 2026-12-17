@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The multicloud environment has made human management even more complex. Transformation The adoption of cloud native technologies accelerated sharply in the last year due to the COVID 19 pandemic. This movement shows that special attention needs to be paid to the security of the technology. Ultimately, the level of complexity of DevOps has some disadvantages. […]"
 categories: ["devops"]
 tags: ["devops", "devsecops", "multicloud", "seguranca-da-tecnologia", "transformacao-digital", "vault"]
-featuredImage: "/wp-content/uploads/2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
+featuredImage: "2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
 seo:
   title: "Why is it necessary to improve technology security? - Vertigo"
   description: "A great solution for improving technology security in your IT is Vault, a Hashicorp tool used in projects by Vertigo."
   canonical: "https://vertigo.com.br/en/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
-  ogImage: "/wp-content/uploads/2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
+  ogImage: "2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -111,6 +111,6 @@ Did you like our content? **Want to learn more about how Vault can help improve 
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

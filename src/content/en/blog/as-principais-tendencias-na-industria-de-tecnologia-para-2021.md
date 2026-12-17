@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In 2020, accelerating Digital Transformation emerged as a priority for many organizations. They were struggling with the impact of an unexpected pandemic and racing to adapt to a new reality. In order to boost business efficiency, IT must rethink its operating model to provide self service capabilities and enable innovation across the organization. As companies […]"
 categories: ["a-vertigo"]
 tags: ["arquitetura-de-microsservicos", "automacao", "digital-ready", "gitops", "kong", "microsservicos", "seguranca-de-api"]
-featuredImage: "/wp-content/uploads/2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
+featuredImage: "2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
 seo:
   title: "Key trends in the technology industry for 2021 - Vertigo"
   description: "As companies begin to emerge from the shadows of this forced transition, what will the reality of technology be like in 2021? Check out the predictions for this year."
   canonical: "https://vertigo.com.br/en/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
-  ogImage: "/wp-content/uploads/2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
+  ogImage: "2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
   robots: "index, follow"
 ---
 
@@ -118,6 +118,6 @@ Count on us to help you accelerate your business, overcome challenges, and trans
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

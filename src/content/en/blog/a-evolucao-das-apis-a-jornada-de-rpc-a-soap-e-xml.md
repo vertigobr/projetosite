@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Does your company use APIs? Today's technological reality makes us dependent on interconnected applications, which can be massive and highly complex, but are also often built from reusable building blocks. We call each of these building blocks an Application Programming Interface, also known by the term \"API\". We interact with APIs every day, and sometimes […]"
 categories: ["apis"]
 tags: ["apis"]
-featuredImage: "/wp-content/uploads/2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "A história das APIs."
 seo:
   title: "The evolution of APIs: the journey from RPC to SOAP and XML - Vertigo"
   description: "Learn the history of APIs and how they are vital for improving the application integration process. Read more on our blog."
   canonical: "https://vertigo.com.br/en/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
-  ogImage: "/wp-content/uploads/2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

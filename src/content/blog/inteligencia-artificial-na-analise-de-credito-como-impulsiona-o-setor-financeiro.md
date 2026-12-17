@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "O uso da Inteligência Artificial na análise de crédito está revolucionando o setor financeiro, permitindo decisões mais rápidas, precisas e personalizadas. Com a crescente complexidade do mercado e a necessidade de decisões ágeis, as instituições financeiras estão adotando soluções tecnológicas para oferecer experiências aprimoradas aos seus clientes e mitigar os riscos de crédito. Nesse contexto, […]"
 categories: ["ia", "kong", "setor-financeiro"]
 tags: ["inteligencia-artificial", "kong", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/01/Inteligencia-Artificial-na-Analise-de-Credito-Como-Impulsiona-o-Setor-Financeiro.jpg"
+featuredImage: "2025/01/Inteligencia-Artificial-na-Analise-de-Credito-Como-Impulsiona-o-Setor-Financeiro.jpg"
 featuredImageAlt: "Inteligência Artificial na Análise de Crédito: Como Impulsiona o Setor Financeiro"
 seo:
   title: "Inteligência Artificial na Análise de Crédito. Como funciona?"
   description: "O uso da inteligência artificial na análise de crédito é a nova realidade do setor financeiro. Saiba os impactos da prática no setor."
   canonical: "https://vertigo.com.br/inteligencia-artificial-na-analise-de-credito-como-impulsiona-o-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2025/01/Inteligencia-Artificial-na-Analise-de-Credito-Como-Impulsiona-o-Setor-Financeiro.jpg"
+  ogImage: "2025/01/Inteligencia-Artificial-na-Analise-de-Credito-Como-Impulsiona-o-Setor-Financeiro.jpg"
   robots: "index, follow"
 ---
 

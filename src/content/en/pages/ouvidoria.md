@@ -7,14 +7,14 @@ modified: "2026-09-23T19:50:18"
 status: "publish"
 author: "admin"
 excerpt: "This channel is exclusively for registering and forwarding feedback such as complaints, suggestions, compliments, requests, and constructive criticism, ensuring transparency and efficiency in handling requests. The Ombudsman acts as a second instance. Before registering your complaint, we recommend that you use the primary service channels of the responsible area. If the issue has not been […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "Ombudsman Office"
 formTitle: "Send your statement."
 seo:
   title: "Vertigo - Ombudsman"
   description: "Exclusive channel for registering and forwarding feedback such as complaints, suggestions, compliments, and requests."
   canonical: "https://vertigo.com.br/en/ouvidoria/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

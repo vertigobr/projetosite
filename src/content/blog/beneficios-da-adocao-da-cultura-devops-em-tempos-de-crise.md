@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Por: Carlos Aiello Em meio a um cenário de tantas incertezas devido à atual pandemia protagonizada pelo coronavírus (COVID-19), é natural que surjam dúvidas pela falta de previsibilidade econômica, problemas na saúde pública e falta de conhecimento de como o mundo se comportará a curto e médio prazo. É um cenário inédito na sociedade contemporânea, […]"
 categories: ["devops"]
 tags: ["devops", "microservices", "transformacao-digital", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/07/blog-3-1.png"
+featuredImage: "2020/07/blog-3-1.png"
 seo:
   title: "Benefícios da adoção da cultura Devops em tempos de crise - Vertigo"
   description: "Por: Carlos Aiello Em meio a um cenário de tantas incertezas devido à atual pandemia protagonizada pelo coronavírus (COVID-19), é natural que surjam dúvidas pela falta de previsibilidade econômica, problemas na saúde pública e falta de conhecimento de como o mundo se comportará a curto e médio prazo. É um cenário inédito na sociedade contemporânea, [&hellip;]"
   canonical: "https://vertigo.com.br/beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise/"
-  ogImage: "/wp-content/uploads/2020/07/blog-3-1.png"
+  ogImage: "2020/07/blog-3-1.png"
   robots: "index, follow"
 ---
 
@@ -44,6 +44,6 @@ O mundo já estava caminhando a passos largos nessa direção, optando pela como
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

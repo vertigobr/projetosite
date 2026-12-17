@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Nos dias atuais, tornou-se comum ver casos de times que encolheram depois que agentes de IA assumiram parte do trabalho operacional antes feito manualmente. Além disso, esses casos costumam aparecer como métrica de sucesso em apresentações de board, sempre com o mesmo enquadramento, menos pessoas, mesma entrega. Contudo, essa métrica isolada deixa de fora a […]"
 categories: ["agentes-de-ia", "ia", "setor-de-seguros", "setor-financeiro"]
 tags: ["agentes-de-ia", "ia", "setor-de-seguros", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
+featuredImage: "2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
 featuredImageAlt: "Como fazer a Governança de Agentes de IA"
 seo:
   title: "Governança de Agentes de IA: Risco na Redução de Times"
   description: "Nos dias atuais, tornou-se comum ver casos de times que encolheram depois que agentes de IA assumiram parte do trabalho operacional antes feito manualmente. Além disso, esses casos costumam aparecer como métrica de sucesso em apresentações de board, sempre com o mesmo enquadramento, menos pessoas, mesma entrega. Contudo, essa métrica isolada deixa de fora a [&hellip;]"
   canonical: "https://vertigo.com.br/governanca-de-agentes-de-ia-e-reducao-de-equipes/"
-  ogImage: "/wp-content/uploads/2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
+  ogImage: "2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
   robots: "index, follow"
 ---
 

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "A integração de APIs para o setor industrial é um movimento que está em crescimento, ganha cada vez mais força e cria raízes sólidas, sendo uma grande tendência para os próximos anos. Desde a Revolução Industrial que teve início na Inglaterra em pleno século XVIII, o setor se apresenta como forte catalisador de tendências que […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+featuredImage: "2022/05/criando-conectividade-no-setor-industrial.png"
 featuredImageAlt: "criando conectividade no setor industrial"
 seo:
   title: "Integração de APIs: criando conectividade no setor industrial - Vertigo"
   description: "Veja como a conectividade entre APIs está cada vez mais presente no cotidiano do setor industrial. Leia mais em nosso blog!"
   canonical: "https://vertigo.com.br/integracao-de-apis-criando-conectividade-no-setor-industrial/"
-  ogImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+  ogImage: "2022/05/criando-conectividade-no-setor-industrial.png"
   robots: "index, follow"
 ---
 

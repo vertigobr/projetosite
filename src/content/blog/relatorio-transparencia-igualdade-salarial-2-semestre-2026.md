@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Em conformidade com as disposições da Lei 14.611, de 3 de julho de 2023, a Vertigo divulga o Relatório de Transparência e Equidade Salarial entre Mulheres e Homens referente ao 2º semestre de 2026. Esse tema é muito significativo e de extrema importância para a sociedade como um todo, e ficamos felizes em praticar a […]"
 categories: ["a-vertigo"]
 tags: ["vertigo"]
-featuredImage: "/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg"
+featuredImage: "2026/09/equidade-salarial-vertigo-2026.jpeg"
 featuredImageAlt: "Transparência salarial"
 seo:
   title: "Relatório de Transparência e Igualdade Salarial 2026"
   description: "Vertigo divulga o Relatório de Transparência e Igualdade Salarial entre Homens e Mulheres do 2º semestre de 2026. Confira!"
   canonical: "https://vertigo.com.br/relatorio-transparencia-igualdade-salarial-2-semestre-2026/"
-  ogImage: "/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg"
+  ogImage: "2026/09/equidade-salarial-vertigo-2026.jpeg"
   robots: "index, follow"
 ---
 
@@ -34,6 +34,6 @@ Por grandes grupos ocupacionais, a remuneração das mulheres em relação à do
 - Dirigentes e Gerentes: remuneração mensal média de 69,0% e salário contratual mediano de 76,2%
 - Profissionais em Ocupações de Nível Superior: remuneração mensal média de 83,6% e salário contratual mediano de 88,9%
 
-Confira o **[relatório de transparência](/wp-content/uploads/2026/09/Relatorio-Igualdade-SalarialLote_2026_2.pdf)** e igualdade salarial entre homens e mulheres. Os dados são referentes ao período do 2º semestre de 2026.
+Confira o **[relatório de transparência](/files/2026/09/Relatorio-Igualdade-SalarialLote_2026_2.pdf)** e igualdade salarial entre homens e mulheres. Os dados são referentes ao período do 2º semestre de 2026.
 
 **Fonte:** MTE – eSocial, RAIS Mensal (Junho/2026) e Portal Emprega Brasil (Agosto/2026)

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Have you ever wondered about the importance of chatbots in generating excellent customer service and making your customer journey special? This trend is hotter than ever, and is the focus of many corporations around the world. According to a study by Gartner, 85% of companies will increase or maintain hyper automation strategies as early as […]"
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["chatbot", "take-blip"]
-featuredImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
+featuredImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
 seo:
   title: "Chatbots: Boost your business with humanized customer service - Vertigo"
   description: "Does your company use chatbots to provide humanized customer service? Learn about the advantages of applying this methodology to your business."
   canonical: "https://vertigo.com.br/en/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-  ogImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
+  ogImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
   robots: "index, follow"
 ---
 

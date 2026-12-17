@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In the constantly evolving corporate market, Vertigo Tecnologia celebrates 24 years of existence with a history full of learning and achievements. In this way, our C Level executives, André Fernandes (CPO) , Bruno Badini (CEO) , and Vinicius Siani (CTO) , shared some of their vision involving the past, present, and future of Vertigo Tecnologia. […]"
 categories: ["a-vertigo"]
 tags: ["vertigo", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2023/07/aniversario_vertigo_24.png"
+featuredImage: "2023/07/aniversario_vertigo_24.png"
 seo:
   title: "24 Years of Vertigo Technology: A Journey of Innovation, Adaptation, and Achievements - Vertigo"
   description: "Vertigo Tecnologia celebrates 24 years! Thank you to everyone who has been a part of our history! Read more."
   canonical: "https://vertigo.com.br/en/24-anos-de-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2023/07/aniversario_vertigo_24.png"
+  ogImage: "2023/07/aniversario_vertigo_24.png"
   robots: "index, follow"
 ---
 
@@ -54,7 +54,7 @@ Our CTO, **Vinicius Siani** , shared Vertigo's exciting plans and goals for the 
 
 *To be great, in this way, to the point of becoming a world reference in what we do, is undoubtedly a dream! To infinity and beyond!”*
 
-![](/wp-content/uploads/2023/07/entrevista-c-levels.png)
+
 
 ## Do you want to be a part of our story?
 

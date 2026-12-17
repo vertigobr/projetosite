@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O objetivo desse post é mostrar a importância que a colaboração tem dentro das empresas. Importante lembrar que essa colaboração pode acontecer via eventos, portais, aplicativos móveis, mural e por ai vai. É bom ressaltar que uma plataforma de Portal (saiba mais sobre Portal) com certeza pode ajudar bastante nesse processo de colaboração. Vamos falar […]"
 categories: ["plataformas-digitais"]
 tags: ["colaboracao-liferay", "ferramenta-colaborativa", "fluig"]
-featuredImage: "/wp-content/uploads/2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
+featuredImage: "2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
 seo:
   title: "5 ações para aumentar a colaboração empresarial"
   description: "colaboração na sua empresa: Veja 5 dias para aumentar essa colaboração! Leia o nosso blog e fique por dentro."
   canonical: "https://vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
+  ogImage: "2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
   robots: "index, follow"
 ---
 
@@ -33,7 +33,7 @@ Sempre que alguém de qualquer equipe, envia um relatório, responde a uma das p
 
 Use esse canal para comunicar coisas boas que estão acontecendo dentro da empresa (bons resultados financeiros, novos clientes, projetos entregues na data, feedback positivo do clientes e por ai vai), use a sua Intranet para isso, post uma mensagem na sua Intranet, compartilhe os bons resultados. Aproveite para fazer isso pessoalmente também.
 
-[![Add heading 1](/wp-content/uploads/2015/12/Add-heading-1.png)](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 4. Lance projetos e iniciativas
 

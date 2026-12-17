@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "According to a survey by Forrester Research , more than eight out of ten companies already run cloud solutions. However, even the leading cloud providers can experience failures and impact thousands of customers. And, to reduce the risks of downtime, nothing is better than being able to rely on multicloud, that is, an approach involving […]"
 categories: ["transformacao-cloud-native"]
 tags: ["arquitetura-de-microsservicos", "cloud", "cloud-native", "conteiner", "microsservicos", "multi-cloud"]
-featuredImage: "/wp-content/uploads/2020/10/blog-4-1.png"
+featuredImage: "2020/10/blog-4-1.png"
 seo:
   title: "Multicloud: Facing the challenge of managing multiple clouds - Vertigo"
   description: "As the name suggests, multicloud is an approach comprised of more than one service and cloud provider, whether public or private."
   canonical: "https://vertigo.com.br/en/multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens/"
-  ogImage: "/wp-content/uploads/2020/10/blog-4-1.png"
+  ogImage: "2020/10/blog-4-1.png"
   robots: "index, follow"
 ---
 
@@ -75,6 +75,6 @@ Did you like this content? Want to understand more about multicloud, microservic
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

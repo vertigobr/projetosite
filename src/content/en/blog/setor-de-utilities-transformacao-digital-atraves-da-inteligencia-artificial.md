@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Using artificial intelligence integrated with chatbots to promote more efficient communication is one of the new market trends, especially in the utilities sector , considering how the pandemic has transformed the business model for many companies in the segment. According to a survey conducted by Gartner , 85% of companies will increase or maintain hyper […]"
 categories: ["chatbot", "inteligencia-artificial"]
 tags: ["chatbot", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
+featuredImage: "2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
 seo:
   title: "Utilities Sector: Digital Transformation through Artificial Intelligence - Vertigo"
   description: "See how Artificial Intelligence is helping the utilities sector improve services for its customers. Read more on our blog."
   canonical: "https://vertigo.com.br/en/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/"
-  ogImage: "/wp-content/uploads/2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
+  ogImage: "2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
   robots: "index, follow"
 ---
 

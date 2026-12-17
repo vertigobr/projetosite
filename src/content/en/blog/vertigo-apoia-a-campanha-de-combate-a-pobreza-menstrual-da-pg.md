@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "Have you ever heard of period poverty? Today, Vertigo Tecnologia is dedicating a special space within our technology related topics to address this super important issue. It's about the \"Girl Helping Girl\" campaign , focused on initiatives that help women and girls in vulnerable situations across various regions of Brazil to access sanitary pads and […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
+featuredImage: "2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
 seo:
   title: "Vertigo supports P&G's campaign to combat period poverty."
   description: "Vertigo Tecnologia supported P&G and Always!'s campaign to combat period poverty. Check out more details about the campaign on the blog."
   canonical: "https://vertigo.com.br/en/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
+  ogImage: "2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
   robots: "index, follow"
 ---
 
@@ -72,7 +72,7 @@ In addition, 200 sanitary pads were also donated to the Instituto Educadoras do 
 
 Several institutions, such as the Red Cross and Casa José Coltro, among others, have benefited from social actions to combat menstrual poverty. This information is presented in an infographic on the Menina Ajuda Menina (Girl Helping Girl) page, as shown below:
 
-![Timeline alwayss](/wp-content/uploads/2022/04/linha-do-tempo-aways.jpg)
+![Timeline alwayss](../../../assets/img/2022/04/linha-do-tempo-aways.jpg)
 
 ## Would you like to help fight menstrual poverty through social projects? Find out how!
 

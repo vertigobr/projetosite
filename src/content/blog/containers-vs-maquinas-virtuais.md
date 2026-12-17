@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "É inegável que as aplicações em Cloud são o destino para a maioria dos negócios. Em 2019, quem não está se programando para enfrentar a jornada que a Transformação Digital impele, certamente está fadado ao fracasso em breve! Mas é claro, que você, leitor do nosso blog, está em outro nível de maturidade. E certamente […]"
 categories: ["devops"]
 tags: ["container", "conteinerizacao-de-aplicacoes", "devops", "docker", "maquinas-virtuais"]
-featuredImage: "/wp-content/uploads/2019/04/Container-vs-Maquinas-virtuais.jpg"
+featuredImage: "2019/04/Container-vs-Maquinas-virtuais.jpg"
 seo:
   title: "Por que os containers são a evolução das máquinas virtuais?"
   description: "Neste artigo, vamos analisar duas metodologias - os containers e as máquinas virtuais. Faremos uma análise sobre alguns as aspectos que as diferenciam e com isso, pretendemos ajudar ao leitor a responder a seguinte pergunta: Por que os containers estão substituindo as máquinas virtuais?"
   canonical: "https://vertigo.com.br/containers-vs-maquinas-virtuais/"
-  ogImage: "/wp-content/uploads/2019/04/Container-vs-Maquinas-virtuais.jpg"
+  ogImage: "2019/04/Container-vs-Maquinas-virtuais.jpg"
   robots: "index, follow"
 ---
 
@@ -22,7 +22,7 @@ seo:
 Mas é claro, que você, leitor do nosso [blog](/blog/), está em outro nível de maturidade. E certamente já está aprofundando seus conhecimentos e buscando entender melhor as ferramentas que podem alavancar a implantação de [DevOps](/beneficios-de-ter-uma-esteira-de-entregas-continuas/) na sua empresa.
 
 Neste artigo, vamos analisar duas metodologias – os containers e as máquinas virtuais. Faremos uma análise sobre alguns aspectos que as diferenciam e com isso, pretendemos ajudar ao leitor a responder a seguinte pergunta: **Por que os containers estão substituindo as máquinas virtuais?**
-![](/wp-content/uploads/2019/04/imagens-internas2_1.jpg)
+![](../../assets/img/2019/04/imagens-internas2_1.jpg)
 
 ## Conteinerizar é a melhor opção?
 
@@ -42,12 +42,12 @@ No que diz respeito ao processo de correção, eles superam o processo tradicion
 
 Uma vez conteinerizados, os aplicativos podem ser implantados em qualquer infraestrutura. Sejam elas máquinas virtuais, bare-metal ou várias nuvens públicas que executam diferentes hipervisores. Muitas organizações começam com a execução de containers em sua infraestrutura virtualizada e acham mais fácil migrar para a nuvem sem precisar alterar o código.
 
-![](/wp-content/uploads/2019/04/multicloud-768x444-1.jpg)
+![](../../assets/img/2019/04/multicloud-768x444-1.jpg)
 
 ## 3. Os containers se integram aos sistemas legados
 
 A maioria das organizações empresariais tem um ambiente de virtualização maduro, que inclui ferramentas em torno de backups, monitoramento e automação, além de pessoas e processos que foram construídos em torno dele. Ao executar o Docker Enterprise em infraestrutura virtualizada, as organizações podem integrar facilmente containers aos sistemas legados e obter os benefícios dos benefícios um e dois acima descritos.
-![](/wp-content/uploads/2019/04/maquinas-virtuais-768x463-1.jpg)
+![](../../assets/img/2019/04/maquinas-virtuais-768x463-1.jpg)
 
 ## 4. Os containers economizam no licenciamento de VM
 

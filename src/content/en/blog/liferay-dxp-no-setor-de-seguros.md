@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Digital transformation has gone from being a trend to an imperative in the insurance sector. With pressure for innovation, stricter regulatory requirements, and the rise of insurtechs, traditional insurers face a challenging landscape. In this context, Liferay DXP emerges as a robust and flexible platform capable of resolving critical operational pain points while delivering modern, […]"
 categories: ["liferay"]
 tags: ["liferay", "seguradoras", "setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
+featuredImage: "2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
 featuredImageAlt: "Liferay DXP problemas seguradoras"
 seo:
   title: "Liferay DXP in the insurance sector: how to solve key challenges."
   description: "Liferay DXP in the insurance sector: see how the platform generates efficiency, innovation, and cost savings with the support of Vertigo Tecnologia."
   canonical: "https://vertigo.com.br/en/liferay-dxp-no-setor-de-seguros/"
-  ogImage: "/wp-content/uploads/2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
+  ogImage: "2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
   robots: "index, follow"
 ---
 
@@ -107,7 +107,7 @@ Vertigo led the migration of over 40 systems and restructured portals such as Tr
 
 By digitizing previously printed processes, the institution saved R$ 2,7 million in two years. This case demonstrates the scalability and concrete return on investment of the platform.
 
-[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](../../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## **Vertigo Tecnologia, the right choice to transform your insurance company with Liferay DXP.**
 

@@ -7,20 +7,20 @@ modified: "2026-01-19T23:13:03"
 status: "publish"
 author: "admin"
 excerpt: "Discover the Story Behind Printa’s Creative Manufacturing Journey Innovating the Art of 3D Printing Feugiat pellentesque habitasse elementum viverra orci natoque eros class fames senectus tincidunt nostra Who we are Pioneering the Future of Precision 3D Printing Innovation Risus maximus montes integer consectetur leo dignissim morbi facilisis posuere ornare sociosqu. Nec non platea massa hac […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 heading: "Sobre"
-heroImage: "/theme/bg/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
+heroImage: "site/bg/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Sobre - Vertigo"
   description: "Discover the Story Behind Printa’s Creative Manufacturing Journey Innovating the Art of 3D Printing Feugiat pellentesque habitasse elementum viverra orci natoque eros class fames senectus tincidunt nostra Who we are Pioneering the Future of Precision 3D Printing Innovation Risus maximus montes integer consectetur leo dignissim morbi facilisis posuere ornare sociosqu. Nec non platea massa hac [&hellip;]"
   canonical: "https://vertigo.com.br/sobre/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
 #### Discover the Story Behind Printa’s Creative Manufacturing Journey
 
-![IA no setor público](/wp-content/uploads/2024/12/Automacao-de-Processos-no-Setor-Publico.jpg)
+![IA no setor público](../../assets/img/2024/12/Automacao-de-Processos-no-Setor-Publico.jpg)
 
 Innovating the Art of 3D Printing
 
@@ -52,7 +52,7 @@ Our Mission
 
 Our Motto
 
-![5 beneficios do IpasS Digibee](/wp-content/uploads/2024/03/5-Beneficios-do-iPasS-Digibee.png)
+![5 beneficios do IpasS Digibee](../../assets/img/2024/03/5-Beneficios-do-iPasS-Digibee.png)
 
 ###### Our Vision
 
@@ -64,7 +64,7 @@ Guided by Vision, Fueled by Purpose
 
 At conubia fames purus neque aliquam torquent elementum amet natoque nam accumsan
 
-![](/wp-content/uploads/2023/10/blog_imagem_chatbots.jpg)
+![](../../assets/img/2023/10/blog_imagem_chatbots.jpg)
 
 ###### Our Mission
 
@@ -72,7 +72,7 @@ At conubia fames purus neque aliquam torquent elementum amet natoque nam accumsa
 
 Inspiring Change Through 3D Innovation
 
-![Terraform Cloud pipelines](/wp-content/uploads/2023/07/BLOG_IMAGEM_DESTAQUE-1.png)
+![Terraform Cloud pipelines](../../assets/img/2023/07/BLOG_IMAGEM_DESTAQUE-1.png)
 
 ###### Our Motto
 
@@ -124,7 +124,7 @@ Est facilisi porttitor finibus accumsan mattis a. Dictum dapibus tortor magna ma
 
 [Learn more](#)
 
-![](/wp-content/uploads/2023/04/Como-utilizar-IAC-para-configurar-um-ambiente-Zero-Trust-com-comunicacao-MTLS.png)
+![](../../assets/img/2023/04/Como-utilizar-IAC-para-configurar-um-ambiente-Zero-Trust-com-comunicacao-MTLS.png)
 
 Ethan Cole
 
@@ -138,7 +138,7 @@ X-twitter
 
 Linkedin-in
 
-![](/wp-content/uploads/2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png)
+![](../../assets/img/2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png)
 
 Liam Brooks
 
@@ -152,7 +152,7 @@ X-twitter
 
 Linkedin-in
 
-![Terraform Cloud](/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png)
+![Terraform Cloud](../../assets/img/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png)
 
 Noah Carter
 
@@ -166,7 +166,7 @@ X-twitter
 
 Linkedin-in
 
-![](/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-2.png)
+![](../../assets/img/2023/05/BLOG_IMAGEM_DESTAQUE-2.png)
 
 Ava Mitchell
 

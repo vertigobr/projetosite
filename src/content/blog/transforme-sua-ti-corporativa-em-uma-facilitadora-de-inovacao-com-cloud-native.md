@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O tempo corre cada vez mais rápido e com ele novas tecnologias surgem e outras se tornam obsoletas. Sendo assim, a necessidade de qualquer empresa se tornar digital só cresce! Essa aceleração digital é bem recente, já que há menos de uma década as organizações estavam direcionadas em aperfeiçoar o data mining e colaboração virtual […]"
 categories: ["transformacao-cloud-native"]
 tags: ["devops", "devsecops", "multicloud", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/10/blog-5-1.png"
+featuredImage: "2020/10/blog-5-1.png"
 seo:
   title: "Transforme sua TI corporativa em uma facilitadora de inovação com Cloud Native - Vertigo"
   description: "A abordagem cloud native requer investimento e uma nova maneira de pensar, com novos paradigmas de desenvolvimento. Saiba mais sobre Cloud Native!"
   canonical: "https://vertigo.com.br/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/"
-  ogImage: "/wp-content/uploads/2020/10/blog-5-1.png"
+  ogImage: "2020/10/blog-5-1.png"
   robots: "index, follow"
 ---
 
@@ -117,6 +117,6 @@ Gostou do nosso conteúdo? [Fale com um dos nossos especialistas](/contato/) par
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

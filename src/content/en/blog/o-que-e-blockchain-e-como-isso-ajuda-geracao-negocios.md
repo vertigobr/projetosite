@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Blockchain is a technology that functions like a large ledger, allowing for the recording, verification, and validation of transactions. It is one of the key drivers of digital transformation and disruption in various sectors of the economy. The translation of the term means \"Blockchain\". The name was given because the records of the operations are […]"
 categories: ["blog", "devops"]
 tags: ["blockchain", "seguranca-monetaria", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios.jpg"
+featuredImage: "2026/02/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios.jpg"
 seo:
   title: "What is Blockchain and how does it help generate business?"
   description: "The translation of the term means \"Blockchain\". These blocks are replicated across various \"nodes,\" which are computers connected to the web, with the mission of validating and propagating transactions."
   canonical: "https://vertigo.com.br/en/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios.jpg"
+  ogImage: "2026/02/o-que-e-blockchain-e-como-isso-ajuda-geracao-negocios.jpg"
   robots: "index, follow"
 ---
 

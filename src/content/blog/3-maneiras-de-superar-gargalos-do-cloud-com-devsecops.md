@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Você já sabe que DevSecOps significa pensar em infraestrutura e segurança de aplicações desde o início do build e, também, automatizar a criação e checagem de algumas portas de segurança, evitando que o fluxo de trabalho DevOps entre em declínio. Porém, em paralelo ao desenvolvimento dos processos de DevSecOps, a questão da segurança na nuvem […]"
 categories: ["devsecops"]
 tags: ["automatizacao", "devops", "devsecops", "infraestrutura-como-codigo", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/11/blog-11.png"
+featuredImage: "2020/11/blog-11.png"
 seo:
   title: "3 maneiras de superar gargalos do Cloud com DevSecOps - Vertigo"
   description: "Quando você automatiza, entrega e integra o DevSecOps ao fluxo de trabalho do desenvolvedor, você torna a segurança da nuvem acessível."
   canonical: "https://vertigo.com.br/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
-  ogImage: "/wp-content/uploads/2020/11/blog-11.png"
+  ogImage: "2020/11/blog-11.png"
   robots: "index, follow"
 ---
 
@@ -51,6 +51,6 @@ Gostou e quer saber mais sobre o assunto? Conte com a Vertigo! Possuímos  uma�
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

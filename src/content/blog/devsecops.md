@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Você já ouviu falar no termo DevSecOps? Nos dias atuais, a segurança se torna um elemento crucial e determinante para o êxito de toda a operação. Podemos resumir que o DevOps visa alinhar as equipes de desenvolvimento e operações, enquanto o DevSecOps acrescenta o elemento de segurança a essa equação. Portanto, ao planejar a sua […]"
 categories: ["blog", "devops"]
 tags: ["devops", "devsecops", "docker"]
-featuredImage: "/wp-content/uploads/2018/09/BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2018/09/BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "DevSecOps: tudo sobre"
 seo:
   title: "Você já ouviu falar no conceito DevSecOps, a evolução do DevOps?"
   description: "Para muitos especialistas DevSecOps é uma evolução do DevOps, a medida em que traz para o método o fator-chave Segurança. Leia mais."
   canonical: "https://vertigo.com.br/devsecops/"
-  ogImage: "/wp-content/uploads/2018/09/BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2018/09/BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -69,7 +69,7 @@ Porém, a segurança eficiente do DevOps requer mais do que novas ferramentas. E
 
 Essa nova abordagem requer um novo mindset, mudança cultural a ser encarada e integrada por todos os setores da empresa.
 
-[![Como reduzir custos na nuvem e manter sua empresa segura com DevSecOps BANNER INTERNO](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## **Integração e Automação são as chaves para o êxito do DevSecOps**
 
@@ -100,7 +100,7 @@ Segue abaixo um passo a passo para te ajudar:
 
 Se você pensar em uma simples operação matemática, tendo como fatores da adição, DevOps + Automação, obterá como resposta o que o DevSecOps entrega de forma eficiente: **segurança.**
 
-![](/wp-content/uploads/2018/09/1-1.png)
+
 
 As organizações devem recuar e considerar todo o ambiente de desenvolvimento e operações.
 

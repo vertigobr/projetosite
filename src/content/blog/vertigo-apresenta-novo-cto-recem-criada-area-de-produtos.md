@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Após 4 anos dedicados à liderança do setor de Tecnologia & Inovação da Vertigo, André Fernandes deixa o cargo de CTIO para assumir a recém-criada área de Produtos da empresa. A mudança, motivada pelo crescimento exponencial da Vertigo nos últimos anos, faz parte da estratégia de negócios da empresa que objetiva investir em ativos […]"
 categories: ["a-vertigo"]
 tags: ["cto", "transformacao-digital", "vertigo", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2021/05/linkedin-1200x627-1.png"
+featuredImage: "2021/05/linkedin-1200x627-1.png"
 seo:
   title: "Vertigo apresenta novo CTO e recém-criada área de Produtos - Vertigo"
   description: "Neste contexto, temos o grande prazer em comunicar a chegada de Vinícius Siani, que desembarca na Vertigo para ocupar o cargo de novo CTO da empresa"
   canonical: "https://vertigo.com.br/vertigo-apresenta-novo-cto-recem-criada-area-de-produtos/"
-  ogImage: "/wp-content/uploads/2021/05/linkedin-1200x627-1.png"
+  ogImage: "2021/05/linkedin-1200x627-1.png"
   robots: "index, follow"
 ---
 

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "1 – Introdução Kong API Gateway O Kong API Gateway é uma plataforma de gerenciamento de APIs open source que funciona como um intermediário para solicitações de API entre clientes (como aplicativos móveis ou da web) e APIs. Ele é projetado para otimizar e gerenciar o tráfego de APIs, oferecendo uma série de funcionalidades para […]"
 categories: ["apis", "kong", "kubernetes"]
 tags: ["api", "kong", "kubernetes"]
-featuredImage: "/wp-content/uploads/2024/10/Blog-migrando-kong-open-source.webp"
+featuredImage: "2024/10/Blog-migrando-kong-open-source.webp"
 featuredImageAlt: "Migrando Kong Open Source"
 seo:
   title: "eBook - Migrando Kong Open Source (OSS) para Kong Enterprise API Gateway - Vertigo"
   description: "Veja como migrar do Kong Open Source para o Kong Enterprise e explore vantagens, novos plugins e recursos para um API Gateway robusto."
   canonical: "https://vertigo.com.br/ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway/"
-  ogImage: "/wp-content/uploads/2024/10/Blog-migrando-kong-open-source.webp"
+  ogImage: "2024/10/Blog-migrando-kong-open-source.webp"
   robots: "index, follow"
 ---
 
@@ -31,7 +31,7 @@ Dessa forma, exploramos aspectos cruciais como configuração, migração, e tes
 
 Agradecemos à Kong Inc. pela criação do conteúdo original que possibilitou esta tradução. Exploraremos como migrar um sistema instalado do OSS para o Enterprise.
 
-[![Banner APIops](/wp-content/uploads/2024/10/banner_-APIOps-automatizando-o-ciclo-de-vida-de-APIs.webp)](https://materiais.vertigo.com.br/ebook-apiops)
+[](https://materiais.vertigo.com.br/ebook-apiops)
 
 ## **2 – Por que o Kong Gateway Enterprise?**
 
@@ -73,7 +73,7 @@ O processo geral de migração da Kong basicamente se resume a atualizar a vers�
 
 Ao usar um banco de dados, a migração das alterações para ele é automatizada via conjunto de comandos “kong migrations”, abordado na seção final deste artigo.
 
-[![Como implantar um Gateway de API em um cluster Kubernetes?](/wp-content/uploads/2024/10/Banner_Como-implantar-um-Gateway-de-API-em-um-cluster-Kubernetes.png)](https://materiais.vertigo.com.br/ebook-como-implantar-um-gateway-de-api-em-um-cluster-kubernetes)
+[](https://materiais.vertigo.com.br/ebook-como-implantar-um-gateway-de-api-em-um-cluster-kubernetes)
 
 ## **4 – Instalando e Migrando Kong OSS para Kong Enterprise**
 
@@ -211,7 +211,7 @@ curl -I -X GET http://localhost:8000/mock
 
 Neste ponto, você deve ter uma instância completa em execução do Kong OSS Gateway, com um exemplo de rota e serviço. Isso cria um ambiente de base para garantir que, após a conclusão da migração para o Enterprise, ainda tenhamos uma rota funcional.
 
-[![A diferença entre Gateways de API e Service Mesh_BANNER_INTERNO](/wp-content/uploads/2024/10/A-diferenca-entre-Gateways-de-API-e-Service-Mesh_BANNER_INTERNO.webp)](https://materiais.vertigo.com.br/ebook-a-diferenca-entre-gateways-de-api-e-service-mesh)
+[![A diferença entre Gateways de API e Service Mesh_BANNER_INTERNO](../../assets/img/2024/10/A-diferenca-entre-Gateways-de-API-e-Service-Mesh_BANNER_INTERNO.webp)](https://materiais.vertigo.com.br/ebook-a-diferenca-entre-gateways-de-api-e-service-mesh)
 
 ## **6 – Migração para o Enterprise**
 
@@ -275,7 +275,7 @@ curl -X GET http://localhost:8001/services/example\_service/routes | jq
 
 curl -I -X GET <http://localhost:8000/mock>
 
-[![Migrando Kong Open Source (OSS) para Kong Enterprise API Gateway](/wp-content/uploads/2024/10/Banner_Migrando-Kong-Open-Source-OSS-para-Kong-Enterprise-API-Gateway.webp)](https://materiais.vertigo.com.br/ebook-migrando-para-kong-enterprise-api-gateway)
+[](https://materiais.vertigo.com.br/ebook-migrando-para-kong-enterprise-api-gateway)
 
 ## **7 – Conclusão**
 

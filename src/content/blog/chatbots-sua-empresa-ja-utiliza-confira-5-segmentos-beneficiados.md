@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Empresas com atendimento de qualidade costumam se destacar em meio a grande concorrência do mercado e os chatbots aparecem como um excelente recurso para automatizar tarefas repetitivas e melhorar o relacionamento com o seu público. Implementar a automação por meio de APIs de chatbots é um dos principais mecanismos de atendimento para realizar a automação […]"
 categories: ["chatbot"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
+featuredImage: "2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
 seo:
   title: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados - Vertigo"
   description: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados pela solução que utiliza IA em sua rotina. Leia mais."
   canonical: "https://vertigo.com.br/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
-  ogImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
+  ogImage: "2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
   robots: "index, follow"
 ---
 

@@ -17,7 +17,7 @@ import { homeOf } from "../../lib/home";
 import { pageAt } from "../../lib/routes";
 import { href, langOf } from "../../lib/i18n";
 
-// Home construída como componentes (o Markdown do Elementor perde tabs/carrosséis);
+// Home construída como componentes (Markdown puro não expressa tabs nem carrosséis);
 // src/content/pages/index.md fornece apenas o SEO. Dados: src/data/home.json.
 const lang = langOf(Astro.url);
 const en = lang === "en";

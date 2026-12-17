@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In recent years, the use of APIs has become increasingly common in companies. They are an effective way to integrate different systems and enable communication between them. However, API governance is a significant challenge for many organizations, as it involves the practice of managing, monitoring, and controlling the use of APIs within a company. It […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
+featuredImage: "2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
 seo:
   title: "API Governance: How to ensure management, high availability, and cost reduction for your services? - Vertigo"
   description: "API Governance: How to ensure management, high availability, and cost reduction for your services. Read more on our blog."
   canonical: "https://vertigo.com.br/en/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/"
-  ogImage: "/wp-content/uploads/2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
+  ogImage: "2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
   robots: "index, follow"
 ---
 

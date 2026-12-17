@@ -7,15 +7,15 @@ modified: "2026-07-08T19:49:13"
 status: "publish"
 author: "admin"
 excerpt: "Filter the options below. Categories Cases Ebooks Digital Transformation in a Multinational Natural Gas Company Vertigo modernized the portals of a multinational natural gas company with Liferay, creating innovative Digital Experience Platforms. Download the free case study. Read more Chatbot Automates 5 Monthly Customer Service Interactions: Vertigo and Blip Partnership Blip's chatbot automates 5 monthly […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "MATERIALS"
 heading: "Our Case Studies and Ebooks"
-heroImage: "/theme/bg/materiais-cases-e-ebooks-1.jpg"
+heroImage: "site/bg/materiais-cases-e-ebooks-1.jpg"
 seo:
   title: "Vertigo - Our Case Studies and Ebooks"
   description: "Download free materials on key IT topics. Learn how Vertigo solutions have been accelerating businesses for over 25 years."
   canonical: "https://vertigo.com.br/en/materiais/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

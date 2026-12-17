@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "System integration is one of the most promising paths that leads IT teams to promote true Digital Transformation . However, even companies that are aware of this often present a rudimentary point to point integration scenario. In our last article, we showed how franchising principles can be applied in the IT context. This practice can […]"
 categories: ["plataformas-de-integracao"]
 tags: ["api-led-connectivity", "apis", "codigo-espaguete", "integracao-entre-sistemas", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2019/07/integracao-entre-sistemas-.jpg"
+featuredImage: "2019/07/integracao-entre-sistemas-.jpg"
 seo:
   title: "Discover how system integration transforms business."
   description: "Discover how system integration can help your team improve productivity by up to 300%, through agile and secure deliveries."
   canonical: "https://vertigo.com.br/en/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
-  ogImage: "/wp-content/uploads/2019/07/integracao-entre-sistemas-.jpg"
+  ogImage: "2019/07/integracao-entre-sistemas-.jpg"
   robots: "index, follow"
 ---
 
@@ -34,7 +34,7 @@ Now imagine that the company possesses its customers' data in... **SAP** and **S
 
 In this case, the company could determine that its IT team participate and aggregate customer data, connecting the data from both systems – through code. Then, the aggregated customer data would be combined with the data collected in the e-commerce system to produce the order status and order history data – through yet another code. In this way, these two data sources would be connected to a web API application, and could be used through it.  
 
-![](/wp-content/uploads/2019/07/WEB-APP-API-768x632-1.jpg)
+![](../../../assets/img/2019/07/WEB-APP-API-768x632-1.jpg)
 
 ## **The birth of the complicated "spaghetti code"**
 
@@ -46,7 +46,7 @@ Therefore, the IT team is now tasked with creating a mobile application. But to 
 This rework is often justified by the pressure developers face to meet the numerous demands of various departments, which tend to have a large workflow.
 
 When consultants are involved, the problem worsens because they tend to focus on the short term. Often, they disregard the fact that the project needs good planning, as changes during the project execution period can be very expensive or even impossible. In this scenario of constant changes, maintaining agility becomes almost impossible. It is then that the pattern known as "spaghetti code" takes shape, as illustrated in the following figure.
-![](/wp-content/uploads/2019/07/CODIGO-ESPAGUETE.jpg)
+![](../../../assets/img/2019/07/CODIGO-ESPAGUETE.jpg)
 
 ## **The impacts of "spaghetti code"**
 
@@ -61,7 +61,7 @@ Therefore, a good way to carry out this process is through a strategy called **A
 
 ## **Integration between systems with API-led connectivity**
 
-![](/wp-content/uploads/2019/07/API-LED-CONNECTIVITY.jpg)
+![](../../../assets/img/2019/07/API-LED-CONNECTIVITY.jpg)
 A **API-led connectivity** It is a term used by [MuleSoft](/en/mulesoft/), which expresses the method of integration between systems based on the adoption of **Public and private APIs** to connect all of a company's systems.
 \[idea\][We've already written an article here on the blog about API-led connectivity. Click here to check it out!](/en/systems-integration/)\[idea\]
 

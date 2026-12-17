@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Atualmente, as empresas enfrentam um desafio cada vez maior em relação à segurança de seus sistemas de informação. A gestão de ambientes que combinam sistemas legados e novas aplicações pode trazer inúmeros riscos, tanto para a segurança quanto para a eficiência dos processos. É importante compreender que a segurança da informação é um dos principais […]"
 categories: ["blog"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
+featuredImage: "2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
 seo:
   title: "Como manter o ambiente seguro entre sistemas legados e novas aplicações - Vertigo"
   description: "Atualmente, as empresas enfrentam um desafio cada vez maior em relação à segurança de seus sistemas de informação. A gestão de ambientes que combinam sistemas legados e novas aplicações pode trazer inúmeros riscos, tanto para a segurança quanto para a eficiência dos processos. É importante compreender que a segurança da informação é um dos principais [&hellip;]"
   canonical: "https://vertigo.com.br/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes/"
-  ogImage: "/wp-content/uploads/2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
+  ogImage: "2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
   robots: "index, follow"
 ---
 

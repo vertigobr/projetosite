@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A economia digital gira em torno da velocidade dos negócios, inovação contínua e Customer Experience cada vez mais aperfeiçoada. Se atua no mercado de bens de consumo e sua empresa não estiver inovando de maneira rápida e implacável, logo será simplesmente esquecida. As organizações que possuem infraestrutura, automação e processos ágeis para acelerar sua entrada no […]"
 categories: ["transformacao-digital"]
 tags: ["api", "devops", "lgpd", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/10/blog-1.jpg"
+featuredImage: "2020/10/blog-1.jpg"
 seo:
   title: "A Transformação Digital e sua contribuição para o mercado de bens de consumo - Vertigo"
   description: "Organizações com infraestrutura e processos ágeis para acelerar sua entrada no mercado estão à frente daquelas que não investiram em Transformação Digital."
   canonical: "https://vertigo.com.br/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/"
-  ogImage: "/wp-content/uploads/2020/10/blog-1.jpg"
+  ogImage: "2020/10/blog-1.jpg"
   robots: "index, follow"
 ---
 
@@ -85,6 +85,6 @@ Sendo assim, entre em contato conosco para saber mais sobre estas soluções e c
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

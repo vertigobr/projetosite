@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O novo modelo operacional de TI emprega uma abordagem através da qual a TI Central impulsiona a produção de ativos reutilizáveis. E o que é mais importante: permite o consumo desses ativos por equipes dentro dos segmentos de negócios para fornecer iniciativas digitais.  Esse modelo aborda os princípios de produção e consumo, mas o que […]"
 categories: ["plataformas-de-integracao"]
 tags: ["ativos-reutilizaveis", "escala-de-inovacao", "franchising", "novo-modelo-operacional-de-ti"]
-featuredImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
+featuredImage: "2019/06/Novo-modelo-operacional-de-TI.jpg"
 seo:
   title: "Conheça o modelo operacional de TI pautado nos príncipios de franchising"
   description: "Com o novo modelo operacional de TI cria ativos reutilizáveis para que os outros setores tenham autonomia. Isto ajuda a reduzir o gap de entrega da TI."
   canonical: "https://vertigo.com.br/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
-  ogImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
+  ogImage: "2019/06/Novo-modelo-operacional-de-TI.jpg"
   robots: "index, follow"
 ---
 
@@ -34,7 +34,7 @@ Abaixo discutiremos de forma mais detalhada uma proposta de reformulação estru
 
 ## **AS BASES DO MODELO DE FRANQUIA**
 
-![](/wp-content/uploads/2019/06/1-768x512-1.jpg)
+![](../../assets/img/2019/06/1-768x512-1.jpg)
 Faremos um paralelo com uma empresa mundialmente conhecida – O Mc Donald’s. Este negócio, em muitos aspectos, foi pioneiro no modelo de negócios de franquia.
 
 A sua empresa central, tem ativos essenciais, tais como: receitas, layouts de varejo e ofertas de marketing. Os ativos são empacotados para reutilização por seus franqueados, que por sua vez, executam os planos com autonomia.
@@ -68,7 +68,7 @@ Continue com a gente para entender como isso tudo funciona na prática.
 
 ### **Como o novo modelo operacional de TI deve funcionar dentro da organização?**
 
-![](/wp-content/uploads/2019/06/3a.jpg)
+![](../../assets/img/2019/06/3a.jpg)
 A ideia é que, seguindo os moldes de um negócio de franquia, a TI central deveria aliar a inovação em toda a organização. 
 Para isso, ela deve criar **ativos reutilizáveis** e habilitar a autonomia dos processos, em vez de trabalhar e entregar projetos inteiros por conta própria.
 
@@ -107,7 +107,7 @@ Além disso, os desenvolvedores precisam estar habilitados para disponibilizá-l
 
 Um dos melhores aspectos desse novo modelo operacional é o seguinte: os ativos mais úteis para o restante da empresa subirão ao topo graças ao feedback ativo do modelo de consumo. 
 Isso vai acontecer juntamente com as métricas de uso para informar o modelo de produção. Os ativos reutilizáveis que são mais úteis se tornam a base de vários produtos do projeto, que podem ser concluídos mais rapidamente.
-![](/wp-content/uploads/2019/06/2-1-768x514-1.jpg)
+![](../../assets/img/2019/06/2-1-768x514-1.jpg)
 **Mike Hamilton**, **diretor de TI da MuleSoft**, explica como isso funciona na prática:
 
 Primeiro, ele nos mostrou qual foi o ponto de partida da sua empresa: *“Pegamos toda a lista de projetos de processos de negócios que precisavam de automação e decidimos dividi-los em partes e depois agrupar as peças em serviços comuns.”*

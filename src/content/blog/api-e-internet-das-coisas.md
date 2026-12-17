@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A Internet das Coisas trabalha com um conceito simples e genial: tudo está sempre conectado e pode ser controlado, ou gerenciado e analisado, através de computadores ou dispositivos móveis como smartphones e tablets. Lâmpadas inteligentes, casas completamente automatizadas e até mesmo fábricas conectadas podem ser gerenciadas à distância. O futuro parece promissor e as tecnologias […]"
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "api-management", "api-mobile", "cloud", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
+featuredImage: "2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
 seo:
   title: "API e Internet das Coisas, entenda essa relação."
   description: "Entenda a relação entre API e nternet das coisas. São assuntos que se complementam e que estão cada vez mais em pauta. Ante era só idéia, agora se tornou um novo mercado."
   canonical: "https://vertigo.com.br/api-e-internet-das-coisas/"
-  ogImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
+  ogImage: "2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
   robots: "index, follow"
 ---
 

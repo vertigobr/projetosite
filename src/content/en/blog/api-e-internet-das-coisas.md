@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The Internet of Things works with a simple yet ingenious concept: everything is always connected and can be controlled, managed, and analyzed through computers or mobile devices such as smartphones and tablets . Smart light bulbs, fully automated homes, and even connected factories can be managed remotely. The future looks promising, and the technologies already […]"
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "api-management", "api-mobile", "cloud", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
+featuredImage: "2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
 seo:
   title: "APIs and the Internet of Things: understand this relationship."
   description: "Understand the relationship between APIs and the Internet of Things. These are complementary topics that are increasingly relevant. What used to be just an idea has now become a new market."
   canonical: "https://vertigo.com.br/en/api-e-internet-das-coisas/"
-  ogImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
+  ogImage: "2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
   robots: "index, follow"
 ---
 

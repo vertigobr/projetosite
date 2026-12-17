@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A plataforma Liferay DXP possui uma ferramenta robusta que possibilita a criação de sites para internet e/ou intranet de forma prática, flexível, multi idiomas, além de muitos outros recursos, e dentre estes recursos existe a otimização para o SEO (Search Engine Optimization). Dentro de uma empresa existem diversas estratégias que podem ser tomadas para atrair […]"
 categories: ["liferay"]
 tags: ["liferay"]
-featuredImage: "/wp-content/uploads/2023/04/Liferay-DXP_SEO_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/04/Liferay-DXP_SEO_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Liferay DXP: Tenha um portal moderno, seguro e ideal para sua estratégia SEO - Vertigo"
   description: "Veja como Liferay DXP pode otimizar sua estratégia de SEO, proporcionando uma experiência de navegação completa e reduzindo custos."
   canonical: "https://vertigo.com.br/liferay-dxp-seo/"
-  ogImage: "/wp-content/uploads/2023/04/Liferay-DXP_SEO_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/04/Liferay-DXP_SEO_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -34,15 +34,15 @@ Uma vez com a página criada e seu conteúdo pronto para dar início a sua estra
 
 No exemplo abaixo temos uma parte dos campos que podem ser preenchidos a fim de personalizar como a página deverá ser apresentada:
 
-![](/wp-content/uploads/2023/04/SEO_1.png)
+
 
 Todos os atributos comuns ao SEO estão disponíveis para preenchimento, há também uma pré-visualização de como a página será apresentada na ferramenta de busca:
 
-![](/wp-content/uploads/2023/04/SEO_2.png)
+
 
 Para portais com internacionalização é possível definir o conteúdo específico (traduzido) para cada idioma, bastando clicar na bandeira ao lado de cada campo e preencher:
 
-![](/wp-content/uploads/2023/04/SEO_3.png)
+
 
 ## Liferay DXP Open Graph
 
@@ -52,23 +52,23 @@ Na configuração da página é possível definir atributos específicos em um f
 
 No exemplo abaixo temos o formulário com os campos que podem ser definidos, inclusive para cada idioma através da bandeira:
 
-![](/wp-content/uploads/2023/04/SEO_4.png)
+![](../../assets/img/2023/04/SEO_4.png)
 
 Após preenchidos os campos necessários, será exibida uma pré-visualização de como a página poderá ser exibida em uma timeline do Facebook por exemplo:
 
-![](/wp-content/uploads/2023/04/SEO_5.png)
+
 
 ## Marcadores (meta) personalizados
 
 Além das configurações de SEO e Open Graph, é possível adicionar de forma prática meta tags adicionais à página caso seja necessário, sem precisar editar código HTML diretamente, bastando acessar a funcionalidade “Marcadores personalizados” e preencher conforme a necessidade, podendo ter várias tags e além de ser internacionalizado:
 
-![](/wp-content/uploads/2023/04/SEO_6.png)
+
 
 ## HTML gerado automaticamente
 
 Caindo mais para o lado técnico, estes atributos serão incluídos automaticamente na página após os campos do Open Graph e/ou SEO forem preenchidos para a página:
 
-![](/wp-content/uploads/2023/04/SEO_7.png)
+
 
 ## Análise de SEO integrada com Google PageSpeed Insights
 
@@ -76,11 +76,11 @@ Caindo mais para o lado técnico, estes atributos serão incluídos automaticame
 
 No exemplo abaixo temos um resumo dos principais pontos identificados pelo Google PageSpeed Insights, podendo ser visualizados diretamente pelo portal:
 
-![](/wp-content/uploads/2023/04/SEO_8.png)
+
 
 Por exemplo, vamos analisar o item **“Textos de link”**:
 
-![](/wp-content/uploads/2023/04/SEO_9.png)
+
 
 Assim, os seus links terão a descrição para facilitar a indexação nos motores de busca, aumentando assim a relevância do conteúdo desenvolvido.
 

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Have you considered the importance of a digital security and data privacy strategy for your project? The world is increasingly connected and globalized, internet access is becoming more widespread, and many people feel that privacy has become impossible, difficult to achieve. Brazil has suffered constant cyberattack attempts in recent months, and the numbers are quite […]"
 categories: ["devsecops", "hashicorp", "transformacao-digital"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+featuredImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
 featuredImageAlt: "A importância da segurança e privacidade de dados."
 seo:
   title: "The importance of digital security and data privacy."
   description: "Do you know the importance of digital security and data protection for your company? See how to protect yourself. Read more on our blog!"
   canonical: "https://vertigo.com.br/en/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
-  ogImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+  ogImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
   robots: "index, follow"
 ---
 

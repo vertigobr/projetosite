@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Até algum tempo atrás, a fidelidade dos clientes dependia basicamente da experiência que eles tinham ao entrar em lojas físicas e esse contato continua sendo muito importante, mas os anos se passaram, e boa parte dos consumidores migrou para outro universo: a internet e isso mudou muito a relação de fidelidade com algumas marcas. Hoje, […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "falhas-na-aplicacao", "gestao-de-performance", "gestao-de-performance-digital"]
-featuredImage: "/wp-content/uploads/2016/09/0917.sdt-ruxit.gif"
+featuredImage: "2016/09/0917.sdt-ruxit.gif"
 seo:
   title: "A relação entre performance de aplicações e fidelidade de clientes"
   description: "Quando um canal digital falha, o negócio todo falha. Mantenha a fidelidade dos clientes. Leia já nosso blog. Assine a Newsletter!"
   canonical: "https://vertigo.com.br/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
-  ogImage: "/wp-content/uploads/2016/09/0917.sdt-ruxit.gif"
+  ogImage: "2016/09/0917.sdt-ruxit.gif"
   robots: "index, follow"
 ---
 
@@ -53,29 +53,29 @@ Para melhorar a performance de um site ou aplicação e entregar uma ótima expe
 
 Identificar usuários através de tags de usuários, localização, uso de aplicativos ou outros indicadores precisa ser simples e fácil de ser feito por quem tem essa responsabilidade, e isso pode ser compartilhado entre as áreas de TI e Negócio. Ter o resultado disponível rapidamente, especialmente se o usuário que está reclamando ainda está interagindo com sua aplicação, pode ser crucial para determinar se você será capaz de reconquistar o cliente ou perdê-lo, podendo ser por um tempo ou para sempre, dependendo do problema! Não é legal ficar cheio de reclamações no Twitter, Facebook ou Reclame Aqui!
 
-![](/wp-content/uploads/2016/09/Identify-the-user-in-need-600x192-1.png)
+
 
 **Passo 2: Conheça os passos  da jornada do cliente dentro da sua aplicação!**
 
 Não é apenas crítico identificar quem é o usuário que está tendo o problema, mas também é importante sabe cada sessão que ele abriu, seja em diferentes aplicações, diferentes dispositivos, e também de diferentes localidades. Determinar o duração da sessão e o número de interações ocorridas durante esse período, são fundamentais para desenvolver uma compreensão clara da frustração do usuário, a fim de, identificar em qual sessão ocorreu o erro que ele está reclamando. Ações assim, também ajudam a manter a fidelidade dos clientes.
 
-![](/wp-content/uploads/2016/09/Learn-about-the-user-journeys-600x272-1.png)
+
 
 **Passo 3: Mapeie o caminho para saber porque não aconteceu a conversão!**
 
 Como visto no exemplo abaixo, não ser capaz de usar o [datepicker](http://www.devmedia.com.br/calendario-em-jquery-criando-calendarios-com-datepicker/37458) ao tentar reservar uma viagem é um grande problema. Tente fazer de forma manual, sem o seletor de data (que faz a formatação de data para o usuário) isso pode ser um grande desafio ao considerar todos os formatos de data usados ao redor do mundo. O exemplo mostra como um simples erro de JavaScript pode impedir o cliente de avançar no caminho de conversão, não gerando a conversão/venda e ainda levando esse cliente a fazer uma reclamação em alguma rede social.
 
-![](/wp-content/uploads/2016/09/User-session-with-JavaScript-error-600x337-1.png)
+![](../../assets/img/2016/09/User-session-with-JavaScript-error-600x337-1.png)
 
 **Etapa 4: Colabore com o time de Infra e sistemas essas informações para corrigir o problema!**
 
 Frequentemente escrevemos sobre questões técnicas que derrubam aplicações/canais/sites. O exemplo abaixo mostra como um trecho de um JavaScript de terceiros causou um grande impacto na aplicação, não apenas gerando problemas para um único usuário, mas também afetando todo o site, causando mais de 100 erros por minuto! Isso pode acontecer com a chamada de uma terminada API de terceiros.
 
-![](/wp-content/uploads/2016/09/JavaScript-erros-impacting-application-1000x1002-1.png)
 
-![](/wp-content/uploads/2016/09/JavaScript-error-with-stack-trace-1000x509-1.png)
 
-![](/wp-content/uploads/2016/09/JavaScript-error-overview-backed-up-with-stack-traces-1000x574-1.png)
+
+
+
 
 ## Conclusão
 

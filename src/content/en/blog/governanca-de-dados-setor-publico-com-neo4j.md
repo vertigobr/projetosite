@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Data governance in the public sector is one of the pillars of digital transformation, especially in a world where demands for transparency, efficiency, and administrative accountability are growing exponentially. In this context, Neo4j, a global leader in graph oriented databases, emerges as a disruptive element. By allowing information to be stored and analyzed in a […]"
 categories: ["banco-de-dados", "neo4j", "setor-publico"]
 tags: ["banco-de-dados-em-grafos", "neo4j", "setor-publico"]
-featuredImage: "/wp-content/uploads/2026/02/governanca-de-dados-setor-publico-com-neo4j.jpg"
+featuredImage: "2026/02/governanca-de-dados-setor-publico-com-neo4j.jpg"
 seo:
   title: "Data Governance in the Public Sector with Neo4j"
   description: "More efficient governance of public data with Neo4j. Discover how graphs drive innovation and promote administrative transparency."
   canonical: "https://vertigo.com.br/en/governanca-de-dados-setor-publico-com-neo4j/"
-  ogImage: "/wp-content/uploads/2026/02/governanca-de-dados-setor-publico-com-neo4j.jpg"
+  ogImage: "2026/02/governanca-de-dados-setor-publico-com-neo4j.jpg"
   robots: "index, follow"
 ---
 

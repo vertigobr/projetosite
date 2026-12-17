@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Last Friday, July 23, 2021, Vertigo Tecnologia celebrated its 22nd anniversary during a lively online happy hour. On that same date in 1999, founder André Fernandes, now CPO (Chief Product Officer), realized his dream of entrepreneurship at a time when technology was not yet a strategic priority for organizations. Thus was born a consulting and […]"
 categories: ["a-vertigo"]
 tags: ["vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
+featuredImage: "2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
 seo:
   title: "Vertigo Technology celebrates its 22nd anniversary with an eye on the future - Vertigo"
   description: "Vertigo Tecnologia celebrates 22 years of history and success in the digital transformation market for large companies and innovative leaders."
   canonical: "https://vertigo.com.br/en/vertigo-tecnologia-aniversario-de-22-anos/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
+  ogImage: "2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
   robots: "index, follow"
 ---
 
@@ -28,7 +28,7 @@ Throughout its history, the company has accumulated stories of success and inspi
 
 One of the company's most striking characteristics is its constant investment in employee development. For Amanda Carvalho, an HR intern, Vertigo represents one of the largest and most powerful learning, development, and growth environments she has ever been a part of. For Daniela Barros, Agile Project Manager, the difference lies in the trust placed in people. "Vertigo represents the best vote of confidence I could have received," she revealed.
 
-![](/wp-content/uploads/2021/07/vertigo_aniversario.jpeg)
+
 
 ## Focus on the global market
 

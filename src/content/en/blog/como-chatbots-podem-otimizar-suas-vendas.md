@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Do you know the importance of chatbots for your sales strategy? Let's start with a basic principle in the business world: almost all sales begin with a conversation before proceeding to the final stages. This is when chatbots become powerful tools to help build your sales arguments. Integrating with messaging APIs is a practice that […]"
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["api", "chatbot", "mensageria", "take-blip"]
-featuredImage: "/wp-content/uploads/2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
+featuredImage: "2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
 featuredImageAlt: "Como chatbots podem alavancar vendas"
 seo:
   title: "How can chatbots optimize your sales? - Vertigo"
   description: "See how chatbots can optimize your company's sales. Visit our blog to read more content about technology."
   canonical: "https://vertigo.com.br/en/como-chatbots-podem-otimizar-suas-vendas/"
-  ogImage: "/wp-content/uploads/2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
+  ogImage: "2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
   robots: "index, follow"
 ---
 

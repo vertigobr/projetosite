@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "Novo Site Vertigo É com muita empolgação que anuncio a todos vocês o nosso novo site. Ainda mais moderno, intuitivo e planejado para levar até vocês o que há de melhor no mundo da TI. A mudança abre caminho para uma nova abordagem estratégica da empresa com apelo ao mercado global, no qual estamos investindo […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/novo-site-vertigo.png"
+featuredImage: "2026/02/novo-site-vertigo.png"
 seo:
   title: "A Vertigo de Cara Nova - Vertigo"
   description: "É com muita empolgação que anuncio a todos vocês o nosso novo site. Moderno e intuitivo. Acesse já e confira!"
   canonical: "https://vertigo.com.br/novo-site-vertigo/"
-  ogImage: "/wp-content/uploads/2026/02/novo-site-vertigo.png"
+  ogImage: "2026/02/novo-site-vertigo.png"
   robots: "index, follow"
 ---
 

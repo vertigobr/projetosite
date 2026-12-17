@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Customer Experience é um termo que está no dia a dia dos líderes das principais empresas do mundo. É nessa tecla que batem muitos manuais de Transformação Digital no mundo. Clique aqui e saiba o que é Transformação Digital para a Vertigo Tecnologia Independentemente do setor, Customer Experiencies que atendem às necessidades do público-alvo e […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["customer-experience", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
+featuredImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
 seo:
   title: "Entenda como mensurar e analisar Customer Experience"
   description: "Customer Experience é um termo que está no dia a dia dos líderes das principais empresas do mundo. É nessa tecla que batem muitos manuais de Transformação Digital no mundo. Clique aqui e saiba mais sobre o assunto!"
   canonical: "https://vertigo.com.br/como-mensurar-analisar-customer-experience/"
-  ogImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
+  ogImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -30,7 +30,7 @@ Considerando essas fatos, confira abaixo alguns pontos ideais para você que que
 
 ## **Como seu customer enxerga a sua marca?**
 
-![](/wp-content/uploads/2018/05/441-768x480-1.jpg)
+![](../../assets/img/2018/05/441-768x480-1.jpg)
 
 O que está ruim? O que está funcionando bem? O que de novo pode ser criado? Essas são perguntas das quais empresas preocupadas com Customer Experience estão constantemente correndo atrás das respostas.
 

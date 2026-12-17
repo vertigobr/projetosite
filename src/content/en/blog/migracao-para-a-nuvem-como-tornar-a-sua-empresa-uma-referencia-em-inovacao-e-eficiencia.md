@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In the Portuguese technology market, cloud migration has become a crucial topic for companies seeking efficiency, scalability, and reduced operating costs. The possibility of leveraging the benefits of the cloud, such as elasticity, agility, and ease of management, has attracted the attention of IT managers and leaders. However, even with the growing recognition of these […]"
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
+featuredImage: "2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
 seo:
   title: "Cloud migration: how to make your company a benchmark in innovation and efficiency - Vertigo"
   description: "Cloud migration: see how to make your company a benchmark in innovation and efficiency. Read more on our blog."
   canonical: "https://vertigo.com.br/en/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
-  ogImage: "/wp-content/uploads/2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
+  ogImage: "2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
   robots: "index, follow"
 ---
 

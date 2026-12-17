@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "A origem da palavra  DevOps vem da junção das palavras “development” e “operations”,  tendo a premissa de implementar a cultura de trabalho colaborativo entre diferentes áreas de programação e operações das empresas. Como parte fundamental dentro da implementação da cultura DevOps, as linguagens de programação funcionam como importantes ferramentas dentro da estratégia. Dessa forma, selecionar […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "top 5 linguagens de programação DevOps."
 seo:
   title: "Confira as 5 principais linguagens de programação para DevOps - Vertigo"
   description: "Veja as 5 principais linguagens de programação para DevOps e saiba as vantagens de cada uma delas. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/5-linguagens-de-programacao-para-devops/"
-  ogImage: "/wp-content/uploads/2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

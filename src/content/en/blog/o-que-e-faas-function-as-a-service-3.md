@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "27 May 2018 Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run. In detail, it derives from philosophy. Serverless, which delegates to the cloud computing provider the responsibility of provisioning a platform that allows the client to develop, run, […]"
 categories: ["blog"]
 tags: ["faas"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
+featuredImage: "2026/02/o-que-e-faas-function-as-a-service-3.png"
 seo:
   title: "What is FaaS (function-as-a-service)? - Vertigo"
   description: "Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run."
   canonical: "https://vertigo.com.br/en/o-que-e-faas-function-as-a-service-3/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
+  ogImage: "2026/02/o-que-e-faas-function-as-a-service-3.png"
   robots: "index, follow"
 ---
 
@@ -54,7 +54,7 @@ Share:
 
 [
 
-![How to use AI agents for credit analysis](/wp-content/uploads/2026/11/Agente-de-IA-analise-de-credito-300x167.jpg)
+
 
 ](/en/AI-agents-in-credit-analysis/)
 
@@ -62,7 +62,7 @@ Share:
 
 November 25th, 2026
 
-![the role of MCP Servers and AI Gateway](/wp-content/uploads/2026/11/Papel-dos-MCP-Servers-e-do-AI-Gateway-300x167.jpg)
+
 
 ](/en/AI-agents--legacy-systems--MCP-servers/)
 
@@ -72,7 +72,7 @@ November 12th, 2026
 
 [
 
-![AI and People Management](/wp-content/uploads/2026/10/IA-e-Gestao-de-Pessoas-300x167.jpg)
+
 
 ](/en/AI-and-people-management--upskilling--reskilling/)
 
@@ -80,7 +80,7 @@ November 12th, 2026
 
 October 22th, 2026
 
-![AI agents in financial compliance](/wp-content/uploads/2026/10/Agentes-de-IA-em-compliance-financeiro_-300x167.jpg)
+
 
 ](/en/AI-financial-compliance-agents/)
 
@@ -90,7 +90,7 @@ October 14th, 2026
 
 [
 
-![](/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)
+![](../../../assets/img/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)
 
 ](/en/Conversational-AI-in-insurance-companies%3A-chatbot-vs.-autonomous-agent/)
 
@@ -98,7 +98,7 @@ October 14th, 2026
 
 September 28th, 2026
 
-![Salary transparency](/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg)
+![Salary transparency](../../../assets/img/2026/09/equidade-salarial-vertigo-2026.jpeg)
 
 ](/en/Transparency-report-on-equal-pay--2nd-semester-2026/)
 

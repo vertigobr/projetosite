@@ -13,7 +13,7 @@ seo:
   title: "5 Vantagens de utilizar intranet na sua empresa"
   description: "Toda Intranet tem como princípio atender dois objetivos: Resolver problemas de comunicação e facilitar o acesso à informação. Leia sobre outras vantagens."
   canonical: "http://blog.vertigo.com.br/5-vantagens-de-utilizar-intranet-na-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

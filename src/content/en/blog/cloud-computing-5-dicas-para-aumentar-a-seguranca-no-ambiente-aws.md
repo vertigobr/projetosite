@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Implementing cloud computing solutions is an important step in a digital transformation strategy. By using AWS, companies have access to a widely used service that is synonymous with efficiency. Therefore, when IT leaders take the first step toward adopting cloud computing solutions , they need to plan the move with well defined DevSecOps strategies to […]"
 categories: ["cloud-native"]
 tags: ["aws", "cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
+featuredImage: "2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
 seo:
   title: "Cloud Computing: 5 tips to increase security in the AWS environment - Vertigo"
   description: "Learn how to increase the security of your AWS environment and take advantage of the benefits of your cloud environment. Read more!"
   canonical: "https://vertigo.com.br/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/"
-  ogImage: "/wp-content/uploads/2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
+  ogImage: "2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
   robots: "index, follow"
 ---
 

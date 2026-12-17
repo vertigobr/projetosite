@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Artificial Intelligence is transforming how institutions operate, make decisions, and innovate. However, when we talk about AI in regulated environments, the challenge goes far beyond technology. Legal requirements, data governance, and the need to protect sensitive information without slowing down innovation come into play. Sectors such as finance, healthcare, insurance, and government face a dilemma: […]"
 categories: ["apis", "ia"]
 tags: ["api", "ia", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2025/10/IA-em-ambientes-regulados.jpg"
+featuredImage: "2025/10/IA-em-ambientes-regulados.jpg"
 featuredImageAlt: "IA em ambientes regulamentados"
 seo:
   title: "AI in regulated environments: how APIs ensure innovation without compromising compliance - Vertigo"
   description: "AI in regulated environments requires a balance of innovation. See how APIs ensure security, traceability, and operational efficiency."
   canonical: "https://vertigo.com.br/en/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/"
-  ogImage: "/wp-content/uploads/2025/10/IA-em-ambientes-regulados.jpg"
+  ogImage: "2025/10/IA-em-ambientes-regulados.jpg"
   robots: "index, follow"
 ---
 

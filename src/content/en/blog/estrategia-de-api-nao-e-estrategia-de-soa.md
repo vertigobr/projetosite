@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Lately, forums and social networks have been the stage for numerous discussions about the convergence between SOA and API. All of this is apparently linked to the launch of... Magic Quadrant for Application Services GovernanceAccording to a Gartner report, the term \"Application Services Governance\" is \"the union of SOA governance technology with API management.\" Here […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "estrategia-api", "estrategia-soa", "mulesoft", "soa", "wso2"]
-featuredImage: "/wp-content/uploads/2016/03/enterprise-api-400.jpg"
+featuredImage: "2016/03/enterprise-api-400.jpg"
 seo:
   title: "API strategy is not SOA strategy."
   description: "SOA and API are different concepts with different objectives. In this post, we'll explore the main differences between these concepts."
   canonical: "https://vertigo.com.br/en/estrategia-de-api-nao-e-estrategia-de-soa/"
-  ogImage: "/wp-content/uploads/2016/03/enterprise-api-400.jpg"
+  ogImage: "2016/03/enterprise-api-400.jpg"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Recently, Gartner Inc. analyzed and defined the key technologies for 2024 within the corporate landscape. When we talk about a scenario where the speed of technological evolution defines competitiveness, artificial intelligence (AI) emerges as a driving force for organizational growth and security. In this era of constant innovation, companies have the opportunity not only to […]"
 categories: ["cloud-native", "ia"]
 tags: ["cloud", "ia"]
-featuredImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
+featuredImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
 seo:
   title: "Gartner reveals key technology trends for 2024 - Vertigo"
   description: "Gartner reveals the top technology trends for 2024. Check out which ones are highlighted and make your company stand out!"
   canonical: "https://vertigo.com.br/en/gartner-principais-tendencias-tecnologia-2024/"
-  ogImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
+  ogImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
   robots: "index, follow"
 ---
 

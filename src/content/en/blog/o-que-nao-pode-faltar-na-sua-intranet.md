@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "An intranet should offer certain functionalities to maximize its potential and justify the investment. These applications will benefit the company's productivity and are therefore important. In this post, you'll discover what your intranet shouldn't be without! Content management systems (CMS) are platforms that allow content publication. This is one of the functionalities of Liferay and […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "liferay", "plataforma-digital", "plataforma-digital-mobile-friendly"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
+featuredImage: "2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
 seo:
   title: "Here's what your company's intranet should include:"
   description: "An intranet offers several features to maximize efficiency. These applications will benefit company productivity, and that's why they're important. In this post, you'll discover what your intranet shouldn't be without!"
   canonical: "https://vertigo.com.br/en/o-que-nao-pode-faltar-na-sua-intranet/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
+  ogImage: "2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
   robots: "index, follow"
 ---
 
@@ -30,7 +30,7 @@ Content management systems (CMS) are platforms that allow content publication. T
 
 An intranet can have its own content management system and, in addition, allow integration with external CMSs. Project announcements, newsletters, and market news are some of the possible uses of the intranet's CMS.
 
-![](/wp-content/uploads/2015/11/highlight-apps.png)
+
 
 ## Search Tool
 
@@ -71,7 +71,7 @@ With a permission hierarchy system, managers, for example, will be able to use t
 The presence of all these items in **Intranet** This will ensure good employee participation and provide greater integration and use of the Portal. Having an Intranet is an investment that is becoming increasingly necessary for those who want to have up-to-date, centralized information in one place.
 Your learning doesn't have to end here. For this reason, we offer you fantastic material to expand your knowledge about digital experiences. **In our eBook you will learn 4 key strategies.** that promote Transformation in the Customer Experience.  **To download, simply click on the image below.**
 
-[![MATERIAIS Quatro Estretegias para Transformar](/wp-content/uploads/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Quatro Estretegias para Transformar](../../../assets/img/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!
 

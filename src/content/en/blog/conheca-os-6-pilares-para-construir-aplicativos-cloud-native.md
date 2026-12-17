@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Cloud Native Transformation is a set of digital approaches aimed at helping organizations achieve greater speed and competitiveness in the modern world . Essentially, \"cloud native\" refers to how to design, build, and operate applications on a dynamic infrastructure that leverages all the advantages of cloud computing. Cloud native architectures generally focus on task and […]"
 categories: ["transformacao-cloud-native"]
 tags: ["aplicativos", "cloud", "cloud-native", "nuvem", "transformacao-cloud-native"]
-featuredImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
+featuredImage: "2020/09/03-6-Pilares_blog.png"
 seo:
   title: "Discover the 6 pillars for building cloud-native applications - Vertigo"
   description: "Cloud Native transformation requires investment in a new way of thinking about technology with new development paradigms."
   canonical: "https://vertigo.com.br/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
-  ogImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
+  ogImage: "2020/09/03-6-Pilares_blog.png"
   robots: "index, follow"
 ---
 
@@ -105,6 +105,6 @@ One important lesson is that **microservices should be prioritized** , even if t
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

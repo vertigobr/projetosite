@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "DevOps culture is increasingly embedded within the context of companies seeking to implement or strengthen their Digital Transformation strategies. Various sectors utilize this methodology, and of course, the financial sector is no exception. As one of the areas with the greatest challenges in the adoption of digital security, the financial sector has been undergoing constant […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
+featuredImage: "2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
 seo:
   title: "DevOps in the financial sector: an opportunity to make the market more competitive - Vertigo"
   description: "See how DevOps can help the financial sector become more competitive and improve its service infrastructure. Read more!"
   canonical: "https://vertigo.com.br/en/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo/"
-  ogImage: "/wp-content/uploads/2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
+  ogImage: "2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O uso de Platform Engineering é uma prática que vem se popularizando e pode trazer muitos benefícios para empresas de diferentes segmentos. Talvez você ainda não tenha se perguntado, mas afinal, o que é Platform Engineering e por que utilizá-la? Em resumo, trata-se de uma abordagem que busca otimizar o desenvolvimento e a manutenção de […]"
 categories: ["platform-engineering"]
 tags: ["devops", "platform-engineering"]
-featuredImage: "/wp-content/uploads/2026/02/porque-utilizar-uma-platform-engineering.png"
+featuredImage: "2026/02/porque-utilizar-uma-platform-engineering.png"
 seo:
   title: "Porque utilizar uma Platform Engineering e sua importância para negócios de sucesso - Vertigo"
   description: "Saiba porque utilizar uma Platform Engineering e como ela pode ajudar a sua empresa a obter melhores resultados."
   canonical: "https://vertigo.com.br/porque-utilizar-uma-platform-engineering/"
-  ogImage: "/wp-content/uploads/2026/02/porque-utilizar-uma-platform-engineering.png"
+  ogImage: "2026/02/porque-utilizar-uma-platform-engineering.png"
   robots: "index, follow"
 ---
 

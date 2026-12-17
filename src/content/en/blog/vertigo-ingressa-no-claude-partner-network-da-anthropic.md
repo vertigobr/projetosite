@@ -8,13 +8,13 @@ status: "publish"
 author: "Marketing Vertigo"
 excerpt: "Vertigo is in the process of joining Anthropic's Claude Partner Network, the official partner program of the American company responsible for the Claude artificial intelligence model. Joining the program's Services Track marks another step in the consultancy's expansion into generative AI projects in complex corporate environments, focusing on the financial and insurance sectors. The Claude […]"
 categories: ["ia"]
-featuredImage: "/wp-content/uploads/2026/06/header-claude-partner-network-sem-texto-scaled.png"
+featuredImage: "2026/06/header-claude-partner-network-sem-texto-scaled.png"
 featuredImageAlt: "parceria vertigo e claude"
 seo:
   title: "Vertigo joins Anthropic's Claude Partner Network - Vertigo"
   description: "Vertigo is in the process of joining Anthropic's Claude Partner Network, the official partner program of the American company responsible for the Claude artificial intelligence model. Joining the program's Services Track marks another step in the consultancy's expansion into generative AI projects in complex corporate environments, focusing on the sectors […]"
   canonical: "https://vertigo.com.br/en/vertigo-ingressa-no-claude-partner-network-da-anthropic/"
-  ogImage: "/wp-content/uploads/2026/06/header-claude-partner-network-sem-texto-scaled.png"
+  ogImage: "2026/06/header-claude-partner-network-sem-texto-scaled.png"
   robots: "index, follow"
 ---
 

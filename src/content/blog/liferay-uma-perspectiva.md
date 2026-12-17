@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Na hora de escolher uma Plataforma de Experiência digital, como a Liferay, para a sua empresa, alguns fatores importantes devem ser observados. Em muitos casos, por uma questão de segurança, os gestores gostam de conhecer melhor a empresa responsável pela tecnologia que pretendem adotar. Pensando nisso, escrevemos este artigo que conta um pouco da história […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-dxp-7-1", "plataforma-de-experiencia-digital"]
-featuredImage: "/wp-content/uploads/2026/02/liferay-uma-perspectiva.png"
+featuredImage: "2026/02/liferay-uma-perspectiva.png"
 seo:
   title: "Liferay: Uma perspectiva da empresa e seus produtos - Vertigo"
   description: "Na hora de escolher uma Plataforma de Experiência digital, como a Liferay, para a sua empresa, alguns fatores importantes devem ser observados. Em muitos casos, por uma questão de segurança, os gestores gostam de conhecer melhor a empresa responsável pela tecnologia que pretendem adotar. Continue lendo."
   canonical: "https://vertigo.com.br/liferay-uma-perspectiva/"
-  ogImage: "/wp-content/uploads/2026/02/liferay-uma-perspectiva.png"
+  ogImage: "2026/02/liferay-uma-perspectiva.png"
   robots: "index, follow"
 ---
 
@@ -30,7 +30,7 @@ A Liferay se estabeleceu mundialmente ao longo de quase duas décadas de existê
 
 Há sete anos se mantém no Quadrante Mágico para Digital Experience Platform do Gartner ocupando o nível mais alto da metodologia de classificação, o de Leader.
 
-![](/wp-content/uploads/2021/10/liferay-qmg.jpg)
+
 
 **Figura:** O quadrante mágico, criado pelo Gartner, é uma representação gráfica do mercado de TI durante um certo período. Em relação a cada critério, divide as empresas de acordo com seu segmento e pela força de atuação.
 
@@ -40,17 +40,17 @@ Cada vez mais, a utilização da tecnologia se impõe no mercado, a consequênci
 
 O painel de utilização da Liferay DXP possui um design pré-definido e permite ao usuário reutilizar os seus elementos sem a necessidade de mexer no código fonte, conforme se verifica na imagem abaixo.
 
-![](/wp-content/uploads/2018/12/liferay-3-1024x576-1.png)
+
 
 ## Linha do tempo da Liferay e sua evolução
 
 Tudo começou em uma igreja no bairro de Diamond Bar, na Califórnia, onde um dos parceiros que ajudou Bryan Cheung a criar a empresa, era voluntário. Como a igreja tinha um espaço amplo, não utilizado durante a semana, eles viram a oportunidade de utilizar o espaço livre para consultoria dos seus clientes.
 
-![](/wp-content/uploads/2018/12/logo-liferay.png)
+
 
 Em 2004, a empresa se transformou na Liferay Inc, focada apenas em **portais corporativos** e criada para suprir as principais demandas que surgiam em relações ao Liferay Portal. A primeira filial foi inaugurada na Alemanha, em 2006. A expansão seguiu para o continente asiático, em 2007, com a inauguração de uma filial na China. Em 2009 se expandiu novamente para a Índia e atualmente marca presença em todos os continentes.
 
-![](/wp-content/uploads/2018/12/liferay2.png)
+![](../../assets/img/2018/12/liferay2.png)
 
 No ano de 2007, o **Liferay Portal** foi considerado a tecnologia do ano pela revista InfoWorld e a Liferay firmou então uma parceria com a ICEsoft Technologies, liberando o Ajax no Liferay Portal.
 

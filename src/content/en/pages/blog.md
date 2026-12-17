@@ -7,15 +7,15 @@ modified: "2026-02-20T01:19:39"
 status: "publish"
 author: "admin"
 excerpt: "Stay up to date with content about technology and trends in digital transformation for businesses. Financial institutions that use AI agents to make credit decisions gain speed in lending and continuous insight into portfolio quality. Instead of relying on a static, calculated score… LEARN MORE AI agents operate on legacy systems through an integration layer […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "BLOG"
 heading: "Exclusive content"
-heroImage: "/theme/bg/portais-dxp-para-setor-financeiro.png"
+heroImage: "site/bg/portais-dxp-para-setor-financeiro.png"
 seo:
   title: "Vertigo - Blog"
   description: "On the Vertigo blog, you can stay up-to-date on content about technology and trends in digital transformation for businesses."
   canonical: "https://vertigo.com.br/en/blog/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

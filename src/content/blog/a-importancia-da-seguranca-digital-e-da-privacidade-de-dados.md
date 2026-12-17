@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Você já pensou na importância da estratégia de segurança digital e privacidade de dados para o seu projeto? O mundo está cada vez mais conectado e globalizado, o acesso a internet está cada vez mais difundido e as muitas pessoas têm a impressão de que a privacidade se tornou algo impossível, difícil de ser alcançado. […]"
 categories: ["devsecops", "hashicorp", "transformacao-digital"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+featuredImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
 featuredImageAlt: "A importância da segurança e privacidade de dados."
 seo:
   title: "A importância da segurança digital e da privacidade de dados -"
   description: "Você sabe a importância da segurança digital e proteção de dados para a sua empresa? Veja como se proteger. Leia mais em nosso blog!"
   canonical: "https://vertigo.com.br/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
-  ogImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+  ogImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
   robots: "index, follow"
 ---
 

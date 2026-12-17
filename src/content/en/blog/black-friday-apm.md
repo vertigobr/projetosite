@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Some holidays are so important to retail that they put the company's entire IT operation to the test. Among them, Black Friday represents one of the most important dates of the year, leaving many IT teams in \"war mode\" to ensure the availability and operation of all systems. This scenario is even more challenging and […]"
 categories: ["blog", "gestao-de-performance-digital"]
 tags: ["apm", "black-friday", "dynatrace", "e-commerce", "monitoramento-de-performance", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/black-friday-apm.png"
+featuredImage: "2026/02/black-friday-apm.png"
 seo:
   title: "Black Friday: The Importance of Monitoring - Vertigo"
   description: "Some holidays are so important to retail that they put the entire company's IT operation to the test. Among them, Black Friday represents one of the most important dates of the year, leaving many IT teams in 'war mode' to ensure the availability of all systems."
   canonical: "https://vertigo.com.br/en/black-friday-apm/"
-  ogImage: "/wp-content/uploads/2026/02/black-friday-apm.png"
+  ogImage: "2026/02/black-friday-apm.png"
   robots: "index, follow"
 ---
 

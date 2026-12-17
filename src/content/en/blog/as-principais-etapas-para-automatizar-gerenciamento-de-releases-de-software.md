@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Software developers face the difficult task of making decisions based on data that is often incomplete. Depending on the organization, there may be several different roles (such as software engineers, infrastructure operators, and sometimes legal authorities within the company) involved in the decision to release or not release software, complicating the process. These roles are […]"
 categories: ["desenvolvimento-de-software"]
 tags: ["cloud-native", "desenvolvimento-de-software", "produtos-digitais", "slo", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/12/gerenciamento-releases-software.png"
+featuredImage: "2020/12/gerenciamento-releases-software.png"
 seo:
   title: "The main steps to automate software release management - Vertigo"
   description: "Several questions arise when the risk of a new software release is assessed, and efforts are made to make this process more transparent and measurable."
   canonical: "https://vertigo.com.br/en/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
-  ogImage: "/wp-content/uploads/2020/12/gerenciamento-releases-software.png"
+  ogImage: "2020/12/gerenciamento-releases-software.png"
   robots: "index, follow"
 ---
 
@@ -90,6 +90,6 @@ We have an agile development team for customized, containerized, and secure digi
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Does your company implement DevSecOps practices in API development? When it comes to digital security, developers need to adopt various behaviors to ensure applications are reliable and less vulnerable to exploits . Using security practices based on DevSecOps culture optimizes project progress from the beginning of development, through the various stages, and throughout the API […]"
 categories: ["apis", "devops", "devsecops", "hashicorp", "seguranca-digital"]
 tags: ["apis", "devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
+featuredImage: "2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
 seo:
   title: "DevSecOps in API Development: 4 Digital Security Tips for Your Application - Vertigo"
   description: "See how DevSecOps is important for the security of your APIs. Implement greater digital security today. Read more!"
   canonical: "https://vertigo.com.br/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
+  ogImage: "2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +34,7 @@ Therefore, teams that previously worked separately now operate in an integrated 
 
 In this way, it is possible for everyone involved in the project to be aligned and consider safety to be the company's top priority.
 
-[![Como reduzir custos na nuvem e manter sua empresa segura com DevSecOps BANNER INTERNO](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## DevSecOps for APIs
 

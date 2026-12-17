@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Vivemos em um mundo corrido, onde cada vez mais informações são solicitadas e somos obrigados a conhecer ainda mais o nosso cliente. É por esse motivo que temos que ter dados sobre tudo, mas nem sempre dados geram informação. Como transformar dados em informação? Nesse post, vamos falar sobre a criação da visão única do […]"
 categories: ["mundo-das-apis"]
 tags: ["cloud", "integracao", "mulesoft", "vertigo-tecnologia", "visao-unica-do-cliente", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
+featuredImage: "2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
 seo:
   title: "Como criar a visão holística do cliente?"
   description: "Criar a visão holística da jornada do seu consumidor pode ser um baita desafio, mas isso pode ser resolvido se a arquitetura de TI, certa, for utilizada."
   canonical: "http://blog.vertigo.com.br/como-criar-a-visao-holistica-do-cliente"
-  ogImage: "/wp-content/uploads/2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
+  ogImage: "2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
   robots: "index, follow"
 ---
 

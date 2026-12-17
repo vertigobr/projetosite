@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The acceleration of the Digital Transformation process in the public sector is already a reality for the Federal Government. Proof of this is the intermediation carried out in IT projects by Cofiex, on which we dedicated a recent article, which you can read here. With the pandemic, the search for technological solutions has increased considerably […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
+featuredImage: "2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
 seo:
   title: "Digital Transformation in the Public Sector: Federal Government Announces New Guidelines for Public Procurement Management - Vertigo"
   description: "New guidelines for public procurement management could boost Digital Transformation in the public sector. Check it out!"
   canonical: "https://vertigo.com.br/en/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas/"
-  ogImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
+  ogImage: "2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
   robots: "index, follow"
 ---
 

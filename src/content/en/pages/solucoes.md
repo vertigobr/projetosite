@@ -7,15 +7,15 @@ modified: "2026-09-23T19:36:39"
 status: "publish"
 author: "admin"
 excerpt: "Solutions that guide strategic decisions in technology, AI, and cloud computing. We help companies define direction, reduce risks, and align investments with what truly drives the business. • Architecture & Infrastructure: Strategic Diagnosis • Modernization Plan (Tech Radar + Cloud Fit) • Technological Evolution Roadmap • Technology Business Case Read more • AI Strategy and […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "Our Solutions"
 heading: "Accelerate your business."
-heroImage: "/theme/bg/Solucoes.jpg"
+heroImage: "site/bg/Solucoes.jpg"
 seo:
   title: "Vertigo - Solutions"
   description: "Discover the solutions Vertigo offers to accelerate your business, using technology, AI, and cloud computing to modernize and automate operations."
   canonical: "https://vertigo.com.br/en/solucoes/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

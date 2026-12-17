@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Graph databases are an alternative to traditional relational databases, as they are designed to store and manage data with complex relationships, such as social networks, recommendation systems, navigation routes, and more. Their main difference lies in the use of nodes and edges to represent data and their relationships, rather than tables and rows. Therefore, graph […]"
 categories: ["banco-de-dados", "neo4j"]
 tags: ["banco-de-dados", "banco-de-dados-em-grafos"]
-featuredImage: "/wp-content/uploads/2024/01/BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2024/01/BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Graph databases: 5 advantages over relational databases - Vertigo"
   description: "Graph databases: discover 5 advantages over relational databases. Learn how they can help your company!"
   canonical: "https://vertigo.com.br/en/banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional/"
-  ogImage: "/wp-content/uploads/2024/01/BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2024/01/BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

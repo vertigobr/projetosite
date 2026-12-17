@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Does your company already serve customers via chatbots on social media? Providing excellent customer service is a key factor in your business's chances of success, whether in physical or online interactions. The current pandemic context has only consolidated a trend that was already growing in the country: online sales. More than 10 million Brazilians made […]"
 categories: ["chatbot"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
+featuredImage: "2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
 featuredImageAlt: "Veja 5 dicas para atender seus clientes via chatbots."
 seo:
   title: "Boost your business: 5 tips for serving customers via chatbots -"
   description: "Check out these 5 tips for serving customers via chatbots on social media and boost your business! Read more about this topic on our blog!"
   canonical: "https://vertigo.com.br/en/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/"
-  ogImage: "/wp-content/uploads/2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
+  ogImage: "2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
   robots: "index, follow"
 ---
 

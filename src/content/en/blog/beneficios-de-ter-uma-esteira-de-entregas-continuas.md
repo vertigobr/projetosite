@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The need to deliver high impact results in the shortest possible time is practically a requirement in various market sectors, and IT is no different. According to the 2018 State of DevOps survey , the biggest motivation for adopting DevOps is the need to improve the quality and performance of applications. To meet these challenges […]"
 categories: ["blog", "devops"]
 tags: ["beneficios-pipeline-devops", "esteira-de-entregas-continuas", "esteira-devops"]
-featuredImage: "/wp-content/uploads/2018/07/DevOps-Os-Beneficios.png"
+featuredImage: "2018/07/DevOps-Os-Beneficios.png"
 seo:
   title: "DevOps - The Benefits of a Continuous Delivery Pipeline"
   description: "\"As fast as possible, efficiently and securely!\" Does that ring a bell? IT professionals are used to hearing this phrase. The pressure in the sector is immense. But did you know it doesn't have to be this way? The benefits of DevOps address many of the pain points in this sector. Check out what they are in our article!"
   canonical: "https://vertigo.com.br/en/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
-  ogImage: "/wp-content/uploads/2018/07/DevOps-Os-Beneficios.png"
+  ogImage: "2018/07/DevOps-Os-Beneficios.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +34,7 @@ Discover benefits that can positively impact your business and innovation capabi
 
 Right Scale – an IT consulting firm – points to the use of technologies that optimize application development. The study indicates that Docker adoption grew by 40% in 2017 compared to the previous year. Of those surveyed, 96% use some type of cloud. The data points to a shift in the technology sector towards modern operations. It seems that old IT is finally being abandoned. The graph below shows the motivations of companies for adopting DevOps.
 
-![](/wp-content/uploads/2018/07/Beneficios-de-devops.png)
+
 
 Traditional, bureaucratic, and costly IT is beginning to give way to faster, less expensive, and more enjoyable ways of working. As the graph above demonstrates, several pain points are alleviated with the adoption of DevOps. This approach comprises a set of practices that, when working together, are surprisingly beneficial for the entire company, not just technology professionals. See these benefits below and be amazed.
 
@@ -86,7 +86,7 @@ As we mentioned, many companies are adopting technologies that enable a continuo
 
 Learning doesn't have to end here! Docker is a crucial tool for implementing DevOps practices! In our material, you can see the results of using Docker in various companies around the world! **Just click on the image to download your material.**
 
-[![Cases Extraordinarios da Dockercon 2018 CTA](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Cases Extraordinarios da Dockercon 2018 CTA](../../../assets/img/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!
 

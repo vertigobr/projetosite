@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Have you ever heard of the term ChatOps? We know that DevOps culture is integrated into the daily lives of companies that have adopted Digital Transformation as a goal to boost their businesses; however, sometimes actions are needed to improve team results and productivity. Agile methodology is perfectly compatible with more specific automations, allowing, for […]"
 categories: ["chatbot", "devops"]
 tags: ["chatbot", "devops"]
-featuredImage: "/wp-content/uploads/2021/12/chatops-otimizando-o-devops-via-chatbots.png"
+featuredImage: "2021/12/chatops-otimizando-o-devops-via-chatbots.png"
 featuredImageAlt: "ChatOps e a integração de ferramentas"
 seo:
   title: "ChatOps: Optimizing DevOps via Chatbots - Vertigo"
   description: "Have you heard of ChatOps? Learn how to optimize DevOps processes using chatbots. Read more on our blog."
   canonical: "https://vertigo.com.br/en/chatops-otimizando-o-devops-via-chatbots/"
-  ogImage: "/wp-content/uploads/2021/12/chatops-otimizando-o-devops-via-chatbots.png"
+  ogImage: "2021/12/chatops-otimizando-o-devops-via-chatbots.png"
   robots: "index, follow"
 ---
 

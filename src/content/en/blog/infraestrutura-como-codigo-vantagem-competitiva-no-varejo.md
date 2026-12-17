@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A fundamental process in the implementation of new projects and during operations, provisioning ensures that servers are prepared to fulfill their function within the scope of the infrastructure. The steps involved in server provisioning typically include: Select one or more servers from those available; Installing software such as operating systems, applications, etc. Define and configure […]"
 categories: ["plataformas-digitais"]
 tags: ["api", "cloud-native", "devops", "infraestrutura-como-codigo", "plataformas", "plataformas-de-integracao-de-sistemas", "plataformas-digitais", "varejo"]
-featuredImage: "/wp-content/uploads/2020/11/infraestrutura-varejo-V3-1000x600-1.png"
+featuredImage: "2020/11/infraestrutura-varejo-V3-1000x600-1.png"
 seo:
   title: "Infrastructure as code: a competitive advantage in retail - Vertigo"
   description: "One solution in this regard is Infrastructure as Code, a holistic approach to IT infrastructure automation."
   canonical: "https://vertigo.com.br/en/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
-  ogImage: "/wp-content/uploads/2020/11/infraestrutura-varejo-V3-1000x600-1.png"
+  ogImage: "2020/11/infraestrutura-varejo-V3-1000x600-1.png"
   robots: "index, follow"
 ---
 
@@ -112,7 +112,7 @@ Vertigo has a team of consultants specialized in delivering the perfect solution
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)
+![](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**
 

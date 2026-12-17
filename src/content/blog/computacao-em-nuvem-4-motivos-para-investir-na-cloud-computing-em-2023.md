@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Recentemente a computação em nuvem apareceu entre as principais tendências de tecnologia para 2023, segundo estudo realizado pela Gartner. Mas por que é tão importante investir em soluções de cloud computing em 2023? Existem alguns bons motivos que podemos destacar para as empresas que desejam otimizar resultados e ter mais segurança em suas infraestruturas. Quando […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/10/Computacao_em_nuvem.png"
+featuredImage: "2022/10/Computacao_em_nuvem.png"
 featuredImageAlt: "Computação em nuvem 2023"
 seo:
   title: "Computação em nuvem: 4 motivos para investir na cloud computing em 2023 - Vertigo"
   description: "Computação em nuvem: veja os 4 principais motivos para implementar o cloud computing na sua empresa em 2023."
   canonical: "https://vertigo.com.br/computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023/"
-  ogImage: "/wp-content/uploads/2022/10/Computacao_em_nuvem.png"
+  ogImage: "2022/10/Computacao_em_nuvem.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The hacker attacks carried out in late 2020 on computer systems of various Brazilian public bodies, such as the Superior Court of Justice, the Ministry of Health, and the Government of the Federal District, reveal the state of IT in the public sector and indicate that information security needs to be at the heart of […]"
 categories: ["devsecops"]
 tags: ["adotar-devops", "devops", "devsecops", "seguranca-da-informacao", "vault"]
-featuredImage: "/wp-content/uploads/2021/03/setor_publico_V2.png"
+featuredImage: "2021/03/setor_publico_V2.png"
 seo:
   title: "Information security: challenges in the public sector - Vertigo"
   description: "In this article, we will explore the reality of information security in the public sector and its main current challenges. Enjoy your reading!"
   canonical: "https://vertigo.com.br/en/seguranca-da-informacao-desafios-no-setor-publico/"
-  ogImage: "/wp-content/uploads/2021/03/setor_publico_V2.png"
+  ogImage: "2021/03/setor_publico_V2.png"
   robots: "index, follow"
 ---
 
@@ -82,6 +82,6 @@ Did you enjoy our content? Would you like to learn more about how DevSecOps cult
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In the context of the financial sector's digital transformation, few concepts have gained as much relevance in recent years as Open Finance. This approach, which allows the sharing of data and services between financial institutions through APIs, is reshaping the relationship between banks, fintechs, and consumers. At the heart of this revolution are open APIs, […]"
 categories: ["apis", "setor-financeiro"]
 tags: ["apis", "open-finance"]
-featuredImage: "/wp-content/uploads/2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
+featuredImage: "2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
 seo:
   title: "The Role of Open APIs in Open Finance: See the Risks and Opportunities - Vertigo"
   description: "See how Open APIs impact Open Finance. Learn about risks and opportunities in the financial sector."
   canonical: "https://vertigo.com.br/en/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/"
-  ogImage: "/wp-content/uploads/2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
+  ogImage: "2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
   robots: "index, follow"
 ---
 

@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The financial sector occupies a paradoxical position in the Brazilian corporate landscape. On the one hand, it is among those that invest the most in technology, with significant budgets allocated to innovation, security, and digitalization. On the other hand, it still grapples with operational bottlenecks that have persisted for years, often decades, rooted in manual […]"
 categories: ["apis", "cloud-native", "ia", "inteligencia-artificial", "setor-financeiro"]
 tags: ["api", "cloud-native", "ia", "platform-engineering", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
+featuredImage: "2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
 featuredImageAlt: "Como resolver as 10 maiores dores do setor financeiro com tecnologia"
 seo:
   title: "The 10 biggest pain points in the financial sector: how technology solves them all - Vertigo"
   description: "Discover the 10 biggest pain points in the financial sector and see how technology solves each operational bottleneck in regulated environments."
   canonical: "https://vertigo.com.br/en/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
-  ogImage: "/wp-content/uploads/2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
+  ogImage: "2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
   robots: "index, follow"
 ---
 

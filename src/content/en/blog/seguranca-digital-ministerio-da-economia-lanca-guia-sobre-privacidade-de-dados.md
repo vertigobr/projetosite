@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Data privacy is a recurring topic for any company concerned with the digital security of its organizational and customer data, and the public sector is no exception. Preserving data privacy is a constant challenge for organizations; after all, with the growing demand for new technologies, such as cloud migration, a number of precautions are necessary. […]"
 categories: ["devsecops", "seguranca-digital"]
 tags: ["devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
+featuredImage: "2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
 seo:
   title: "Digital Security: Ministry of Economy launches guide on data privacy - Vertigo"
   description: "Digital Security: Ministry of Economy launches guide on data privacy. Read the article and learn more details!"
   canonical: "https://vertigo.com.br/en/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
-  ogImage: "/wp-content/uploads/2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
+  ogImage: "2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
   robots: "index, follow"
 ---
 

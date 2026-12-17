@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A aceleração no processo de Transformação Digital do setor público já é uma realidade para o Governo Federal. Uma prova disso é a intermediação feita em projetos de TI pelo Cofiex, no qual dedicamos um artigo recente sobre o tema, que você pode ler aqui. Com a pandemia, a busca por soluções tecnológicas teve um […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
+featuredImage: "2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
 seo:
   title: "Transformação Digital no setor público: Governo Federal anuncia novas diretrizes para gestão de compras públicas - Vertigo"
   description: "Novas diretrizes para gestão de compras públicas pode aumentar a Transformação Digital no setor público. Confira!"
   canonical: "https://vertigo.com.br/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas/"
-  ogImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
+  ogImage: "2026/02/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas.png"
   robots: "index, follow"
 ---
 

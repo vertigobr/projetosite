@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "By: Anne Durey and Vertigo What are the practical challenges of digitally transforming an existing company that, unlike a startup, has an IT department following traditional models? André Fernandes, CTIO of \\[Company Name\\] Vertigo Technology, spoke about the subject during LDXC Online Week, promoted by Liferay and held in May 2020. Fernandes pointed out that […]"
 categories: ["transformacao-digital"]
 tags: ["devops", "liferay", "ti-tradicional", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/08/06-blog.png"
+featuredImage: "2020/08/06-blog.png"
 seo:
   title: "Traditional IT can be an enemy of digital transformation - Vertigo"
   description: "One of the main tools for modernizing traditional IT are self-service platforms that allow provisioning and building."
   canonical: "https://vertigo.com.br/en/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
-  ogImage: "/wp-content/uploads/2020/08/06-blog.png"
+  ogImage: "2020/08/06-blog.png"
   robots: "index, follow"
 ---
 
@@ -67,6 +67,6 @@ Want to know how to integrate all the benefits and processes of modern IT into y
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

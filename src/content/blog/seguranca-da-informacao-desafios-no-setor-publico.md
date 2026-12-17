@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Os ataques hackers realizados no final de 2020 a sistemas informatizados de diferentes órgãos públicos brasileiros, como o Superior Tribunal de Justiça, Ministério da Saúde e Governo do Distrito Federal, revelam a situação da TI no setor público e apontam que a segurança da informação precisa estar no centro de cada sistema de software lançado […]"
 categories: ["devsecops"]
 tags: ["adotar-devops", "devops", "devsecops", "seguranca-da-informacao", "vault"]
-featuredImage: "/wp-content/uploads/2021/03/setor_publico_V2.png"
+featuredImage: "2021/03/setor_publico_V2.png"
 seo:
   title: "Segurança da informação: desafios no setor público - Vertigo"
   description: "Neste artigo vamos explorar como é a realidade da segurança da informação no setor público e seus principais desafios atuais. Boa leitura!"
   canonical: "https://vertigo.com.br/seguranca-da-informacao-desafios-no-setor-publico/"
-  ogImage: "/wp-content/uploads/2021/03/setor_publico_V2.png"
+  ogImage: "2021/03/setor_publico_V2.png"
   robots: "index, follow"
 ---
 
@@ -84,6 +84,6 @@ Gostou do nosso conteúdo? Quer saber mais sobre como a cultura DevSecOps e o Va
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

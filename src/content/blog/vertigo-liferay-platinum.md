@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A Vertigo Tecnologia está mais uma vez provando que brasileiro também sabe liderar projetos de Transformação Digital com alta performance. Fomos a única empresa brasileira reconhecida com Platinum Partner. Esse é o mais alto título na hierarquia de parceiros da Liferay, ao lado das maiores consultorias de TI do mundo. “Somos o parceiro Liferay mais […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "plataformas-digitais"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-liferay-platinum.jpg"
+featuredImage: "2026/02/vertigo-liferay-platinum.jpg"
 seo:
   title: "Vertigo Tecnologia agora é Platinum Partner da Liferay"
   description: "A Vertigo Tecnologia provou que brasileiro também sabe liderar projetos de Transformação Digital. Vertigo Tecnologia agora é Platinum Partner da Liferay."
   canonical: "https://vertigo.com.br/vertigo-liferay-platinum/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-liferay-platinum.jpg"
+  ogImage: "2026/02/vertigo-liferay-platinum.jpg"
   robots: "index, follow"
 ---
 

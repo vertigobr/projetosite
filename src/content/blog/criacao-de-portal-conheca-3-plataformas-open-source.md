@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Você certamente já ouviu falar de várias soluções para publicação e gestão de conteúdo na web, inclusive plataformas gratuitas para produção de sites e portais online, certo? Mas, geralmente, quem procura este tipo de solução não conhece os detalhes técnicos necessários para fazer a escolha mais embasada. É o que vamos tentar resumir neste artigo, […]"
 categories: ["plataformas-digitais"]
 tags: ["drupal", "joomla", "liferay", "portal"]
-featuredImage: "/wp-content/uploads/2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
+featuredImage: "2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
 seo:
   title: "Criação de Portal: Conheça 3 plataformas Open Source"
   description: "Vai criar um portal corporativo? Comparamos 3 ferramentas, Open Source, utilizadas para criação de Portal e Site. Clique e saiba a diferença entre elas."
   canonical: "http://blog.vertigo.com.br/criacao-de-portal-conheca-3-plataformas-open-source"
-  ogImage: "/wp-content/uploads/2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
+  ogImage: "2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
   robots: "index, follow"
 ---
 
@@ -50,6 +50,6 @@ A melhor plataforma para o seu caso é aquela que tem mais a ver com os seus obj
 Fique à vontade para comentar sobre os conteúdos apresentados na caixa abaixo. Caso queira ficar por dentro de nosso blog, assine nossa newsletter e personalize seu conteúdo conosco! Clicando na imagem abaixo, você passa a receber em seu e-mail as novidades do nosso blog. Tudo de acordo com sua preferência por assunto.
 
  
-[![CTAs CONTEUDO PERSONALIZADO](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo)
+[](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo)
 
 ---

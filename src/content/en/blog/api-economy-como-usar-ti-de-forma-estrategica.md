@@ -13,7 +13,7 @@ seo:
   title: "API Economy: how to use IT strategically"
   description: "The world's largest companies leverage Information Technology to stay on top. How do you leverage your IT to help you reach the top?"
   canonical: "https://vertigo.com.br/en/api-economy-como-usar-ti-de-forma-estrategica/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -82,6 +82,6 @@ As a result, you should look for the following benefits:
 
 It's time to advance your knowledge of APIs. We're going to provide you with a fantastic resource that's directly related to the content you just read. **By clicking on the image below, you'll have access to the eBook: The IT Revolution in Retail.** Enjoy your reading!
 
-[![A Revolucao da TI no Varejo CTA](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
+[![A Revolucao da TI no Varejo CTA](../../../assets/img/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
 
 Until later!

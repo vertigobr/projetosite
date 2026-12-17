@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The Global Partner Summit 2019/2020, which this year had the theme \"Success Through Synergy,\" held virtually by Liferay, awarded and recognized Vertigo Tecnologia as Liferay Partner of the Year Latam for its performance in the sale and technical delivery of solutions on digital platforms, focusing on customer needs and improving their business results. This first […]"
 categories: ["a-vertigo"]
 tags: ["dxp", "liferay", "liferay-partner-of-the-year", "plataformas-digitais", "transformacao-cloud-native", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/11/vertigoliferay.png"
+featuredImage: "2020/11/vertigoliferay.png"
 seo:
   title: "Vertigo awarded Liferay Partner of the Year Latam 2019/2020 - Vertigo"
   description: "Vertigo's achievement as Partner of the Year Latam was announced by Anne Durey, Public Relations Specialist at Liferay."
   canonical: "https://vertigo.com.br/en/vertigo-premiada-no-liferay-partner-of-the-year-latam-2019-2020/"
-  ogImage: "/wp-content/uploads/2020/11/vertigoliferay.png"
+  ogImage: "2020/11/vertigoliferay.png"
   robots: "index, follow"
 ---
 
@@ -36,7 +36,7 @@ The achievement of winning Vertigo as Partner of the Year Latam was announced by
 
 This recognition positions Vertigo as a global benchmark for large companies in the market seeking to achieve their digital transformation.
 
-*![](/wp-content/uploads/2020/11/2021-01-06-11.39.23-scaled.jpg)Liferay Partner of the Year Latam Trophy 2019/2020*
+*Liferay Partner of the Year Latam Trophy 2019/2020*
 
 ## Solutions
 
@@ -49,6 +49,6 @@ Let us help you create an amazing digital experience for your customers and part
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

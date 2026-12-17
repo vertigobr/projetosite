@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "Regardless of the sector you work in, you've already learned this or will soon: the era of monolithic service architectures is over. In other words, the time of a complex system where all business functions were implemented in a single process is gone. Therefore, as the need for greater agility takes priority, organizations of all […]"
 categories: ["microsservicos"]
-featuredImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
+featuredImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
 seo:
   title: "The advantages of Microservices architecture - Vertigo"
   description: "Regardless of the sector you work in, you've already learned this or will soon: the era of monolithic service architectures is over. In other words, the time of a complex system where all business functions were implemented in a single process is gone. Therefore, as the need for greater agility takes priority, organizations […]"
   canonical: "https://vertigo.com.br/en/as-vantagens-da-arquitetura-de-microsservicos/"
-  ogImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
+  ogImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
   robots: "index, follow"
 ---
 
@@ -33,7 +33,7 @@ In the race to remain competitive, companies are increasingly adopting new IT me
 
 Thus, monolithic structures are more difficult to scale, update, and maintain, especially as a company grows and evolves. Furthermore, today's end users expect dynamic and consistent experiences across multiple devices. And to make this happen, organizations of all sizes are adopting a microservices architecture.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
 
 ### **More opportunities for exclusive experiences.**
 
@@ -70,7 +70,7 @@ SOA stands for Service-Oriented Architecture – and microservices are also clea
 
 Microservices have been called "low-granularity SOA," which is therefore indicative of the similarities between the two architectures, as well as the lightweight and simplified nature of individual microservices.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
 
 ### **What are the advantages of microservices?**
 
@@ -99,7 +99,7 @@ An API gateway can serve as a single point of entry for the client into the syst
 
 All of this is conducted in a way that makes it seem like a universal point of contact with the application.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
 
 ### **Are web services microservices?**
 
@@ -107,7 +107,7 @@ Microservices and web services are broadly similar, but their definitions differ
 
 On the other hand, microservice architecture is more about how the application is built and deployed – its form, not its function. Web services can be microservices and microservices can be web services, although this is not necessarily the case 100% of the time.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
 
 ### **What problems can arise when using microservices?**
 

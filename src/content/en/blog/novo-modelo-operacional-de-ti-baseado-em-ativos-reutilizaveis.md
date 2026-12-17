@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The new IT operating model employs an approach whereby Central IT drives the production of reusable assets. And more importantly, it enables the consumption of these assets by teams within business segments to deliver digital initiatives. This model addresses the principles of production and consumption, but what is truly new is what is being produced […]"
 categories: ["plataformas-de-integracao"]
 tags: ["ativos-reutilizaveis", "escala-de-inovacao", "franchising", "novo-modelo-operacional-de-ti"]
-featuredImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
+featuredImage: "2019/06/Novo-modelo-operacional-de-TI.jpg"
 seo:
   title: "Discover the IT operating model based on franchising principles."
   description: "With the new IT operating model, reusable assets are created so that other departments have autonomy. This helps to reduce the IT delivery gap."
   canonical: "https://vertigo.com.br/en/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
-  ogImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
+  ogImage: "2019/06/Novo-modelo-operacional-de-TI.jpg"
   robots: "index, follow"
 ---
 
@@ -34,7 +34,7 @@ Below we will discuss in more detail a proposed structural redesign of IT. To do
 
 ## **THE FOUNDATIONS OF THE FRANCHISE MODEL**
 
-![](/wp-content/uploads/2019/06/1-768x512-1.jpg)
+![](../../../assets/img/2019/06/1-768x512-1.jpg)
 We'll draw a parallel with a world-renowned company – McDonald's. This business, in many respects, pioneered the franchise business model.
 
 Your parent company has essential assets such as recipes, retail layouts, and marketing offerings. These assets are packaged for reuse by your franchisees, who in turn execute the plans autonomously.
@@ -68,7 +68,7 @@ Stay with us to understand how all this works in practice.
 
 ### **How should the new IT operating model function within the organization?**
 
-![](/wp-content/uploads/2019/06/3a.jpg)
+![](../../../assets/img/2019/06/3a.jpg)
 The idea is that, following the model of a franchise business, central IT should foster innovation throughout the organization. 
 To do this, she must create **reusable assets** and to enable process autonomy, instead of working on and delivering entire projects independently.
 
@@ -107,7 +107,7 @@ Furthermore, developers need to be able to make them available in projects. This
 
 One of the best aspects of this new operating model is this: the assets most useful to the rest of the company will rise to the top thanks to the active feedback from the consumption model. 
 This will happen in conjunction with usage metrics to inform the production model. The most useful reusable assets become the basis for various project products, which can then be completed more quickly.
-![](/wp-content/uploads/2019/06/2-1-768x514-1.jpg)
+![](../../../assets/img/2019/06/2-1-768x514-1.jpg)
 **mike hamilton**, **MuleSoft IT Director**, explains how this works in practice:
 
 First, he showed us where his company started: *“We took the entire list of business process projects that needed automation and decided to break them down into parts, then group the pieces into common services.”*

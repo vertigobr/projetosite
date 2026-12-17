@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O Kubernetes é um sistema open source para orquestração de containers que está cada vez mais em uso no mercado de tecnologia. Apesar de facilitar e simplificar a criação dos seus deploys, ele tem uma grande complexidade em sua construção devido às muitas partes da sua arquitetura. Por isso, está se tornando uma prática quase […]"
 categories: ["kubernetes"]
 tags: ["docker", "kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
+featuredImage: "2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
 seo:
   title: "Kubernetes: 6 principais componentes da sua arquitetura -"
   description: "Veja os 6 principais componentes da arquitetura Kubernetes. Acesse o blog e fique por dentro das novidades do mundo da tecnologia."
   canonical: "https://vertigo.com.br/kubernetes-6-principais-componentes-da-sua-arquitetura/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
+  ogImage: "2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
   robots: "index, follow"
 ---
 
@@ -61,7 +61,7 @@ O ambiente de gerenciamento monitora os nodes de processamento e os pods contido
 
 O plano de controle é o local onde o cluster é gerenciado. Existem muitos componentes que fazem parte do plano de controle, vamos ver alguns deles.
 
-![Componentes do Kubernetes](/wp-content/uploads/2021/09/components-of-kubernetes-scaled.jpg)
+
 
 **APIserver**
 

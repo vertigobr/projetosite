@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In cloud native environments, you have the possibility to navigate a vast range of applications. Therefore, there are specific uses and business requirements that need to be considered, such as machine learning and natural language processing (NLP). Setting up and managing these custom platforms and ensuring that applications and their add ons work together so […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "git", "gitops", "kubernetes", "transformacao-cloud-native", "transformacao-digital", "weave-kubernetes", "weaveworks"]
-featuredImage: "/wp-content/uploads/2020/12/blog-12.png"
+featuredImage: "2020/12/blog-12.png"
 seo:
   title: "Improving cloud-native application delivery with Weave Kubernetes Platform - Vertigo"
   description: "The key is to have a flexible and replicable cloud-native platform that can be adopted quickly and deployed with the right technologies."
   canonical: "https://vertigo.com.br/en/melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform/"
-  ogImage: "/wp-content/uploads/2020/12/blog-12.png"
+  ogImage: "2020/12/blog-12.png"
   robots: "index, follow"
 ---
 
@@ -119,14 +119,14 @@ The “Cluster” tab provides a panoramic view of all clusters or even fleets c
 It's also possible to create a cluster from this view and attach the template you want to add to create a specialized platform. There's the option to combine templates to create different backends for multi-cloud configuration. Then, choose where you want to launch the cluster (public cloud or on-premise) and select the desired Kubernetes version.
 With a cluster configured, it's simple to scale directly from the WKP management console and then control the version of the change in Git, providing a complete audit trail.
 
-![](/wp-content/uploads/2020/12/Capturar.png)
+
 
 ### 3\. Manage and monitor the cluster.
 
 Once the cluster is created and started, clicking on its definition takes you to its dashboard. There, the added components are displayed with an instant analysis of their health. An easy way to drill down into individual configurations is also provided to view the history of what has been changed in the cluster via Git.
 With control and management supported by Git, clusters are fully compatible with auditable logs. Developers don't need to learn a new workflow for each new cluster creation in different environments. A single standard flow for application development and cluster operations can be applied, simplifying Kubernetes management.
 
-![](/wp-content/uploads/2020/12/Weaveworks-cluster-gitops-1.png)
+
 
 ## Conclusion
 
@@ -135,6 +135,6 @@ Take advantage of flexible and repeatable Kubernetes cluster management across y
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

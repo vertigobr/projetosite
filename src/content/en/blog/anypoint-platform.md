@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "If you're looking for information about MuleSoft Anypoint Platform , you've come to the right place. In this article, we'll highlight the most interesting information for those evaluating this tool, a leader in Gartner's Full Lifecycle API Management quadrant. You may or may not know this, but Vertigo has been working with MuleSoft Inc. since […]"
 categories: ["plataformas-de-integracao"]
 tags: ["integracao-de-api", "integracao-de-sistema", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2026/02/anypoint-platform.jpg"
+featuredImage: "2026/02/anypoint-platform.jpg"
 seo:
   title: "Anypoint Platform: Discover the leading API Management solution according to Gartner."
   description: "In this article, we will highlight the most important features for those considering implementing the Anypoint Platform, which is considered a leader by Gartner."
   canonical: "https://vertigo.com.br/en/anypoint-platform/"
-  ogImage: "/wp-content/uploads/2026/02/anypoint-platform.jpg"
+  ogImage: "2026/02/anypoint-platform.jpg"
   robots: "index, follow"
 ---
 
@@ -59,7 +59,7 @@ Check out the top 10 features of the MuleSoft Anypoint Platform now:
 
 Anypoint Design Center offers a comprehensive suite of development tools that make it easy to create, test, and deploy an API.
 With Design Center, it's possible to: design, automatically document, simulate, test, and validate API specifications based on RAML and OAS – OpenAPI Specification, and create simple integration flows in a user-friendly, cloud-based environment.
-![](/wp-content/uploads/2019/02/IMAGEM1.jpg)
+
 Furthermore, it's possible to connect systems, integrate applications, and implement APIs graphically or with code within Anypoint Studio in a robust way, in a local development environment that is integrated and unified with the Anypoint Platform.
 
 ### 2\. API-LED Connectivity
@@ -67,7 +67,7 @@ Furthermore, it's possible to connect systems, integrate applications, and imple
 By definition, API-driven connectivity is a methodical way of connecting data to applications through reusable and specific APIs. These APIs are developed to perform a specific function – unlocking data from systems, composing data into processes, or providing an experience.
 
 Anypoint Platform is the perfect tool for adopting API-LED Connectivity in an organization, as its components are geared towards this type of layered development.
-![](/wp-content/uploads/2019/02/2.-API-Led-Connectivity-1-1.jpg)
+
 
 ### 3\. Anypoint Exchange
 
@@ -79,14 +79,14 @@ Other features relevant to Anypoint Exchange allow users to:
 - Test API specifications without implementation using a simulated service.
 - They create interactive tutorials using the "API Notebook," an environment where developers draft API code.
 
-![](/wp-content/uploads/2019/02/Anypoint-Exchange.jpg.png)
+
 
 ### 4\. API Manager
 
 With the API Manager, those responsible for API maintenance can manage it in a unified way, proxy it, control versions, and build API security. Another function of the API Manager is to create access rules or use pre-existing access rules in order to create a security layer for APIs within the Anypoint Platform.
 
-![](/wp-content/uploads/2019/02/4.0-API-Manager.jpg)
-![](/wp-content/uploads/2019/02/4.1-API-Manager.jpg)
+
+![](../../../assets/img/2019/02/4.1-API-Manager.jpg)
 
 ### 5\. Anypoint Studio
 
@@ -101,17 +101,17 @@ Other features of Anypoint Studio include:
 - Integrate testing into your existing CI/CD process using MUnit.
 - Easily deploy APIs and integrations built in Studio to the cloud or on-premises.
 
-![](/wp-content/uploads/2019/02/5.Anypoint-Studio-1.jpg)
+![](../../../assets/img/2019/02/5.Anypoint-Studio-1.jpg)
 
 ### 6\. Connectors and Transform Message
 
-![](/wp-content/uploads/2019/02/Anypoint-Conectores.jpg)
+![](../../../assets/img/2019/02/Anypoint-Conectores.jpg)
 
 Anypoint connectors facilitate integration with proprietary or third-party APIs, as well as working with all standard integration protocols, providing a means to access web services and resources. Another function is to use ready-made connectors in Mule flows to send and receive data via a protocol or using an API.
 
 Among the connectors that make up the Anypoint Platform, Transform Message stands out as the only one that transforms the input data it receives with greater sophistication. This allows you to either explicitly write in DataWeave language or use the user interface to visually construct it by dragging and dropping elements. In this way, the tool allows you to work with two representations of the same transformation, and any changes made to one are reflected in real time by the other. Amazing, isn't it?
 
-![](/wp-content/uploads/2019/02/Transform-Message.jpg.png)
+
 
 ### 7\. Municipal
 

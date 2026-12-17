@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "O setor de seguros é cada vez mais exigido e pressionado por clientes, legislações rigorosas e margens cada vez menores, o mercado busca eficiência sem abrir mão da segurança. Nesse contexto, a Inteligência Artificial e as APIs surgem como as tecnologias capazes de redefinir o futuro das seguradoras, possibilitando a automatização de sinistros, aprimorando a […]"
 categories: ["apis", "ia"]
 tags: ["api", "ia"]
-featuredImage: "/wp-content/uploads/2025/10/Futuro-API-e-IA.jpg"
+featuredImage: "2025/10/Futuro-API-e-IA.jpg"
 featuredImageAlt: "Veja como a IA e as APIs podem reduzir custos no setor de seguros."
 seo:
   title: "O futuro dos seguros: IA e APIs para acelerar sinistros e reduzir riscos -"
   description: "Veja como o setor de seguros pode usar a IA e APIs para reduzir riscos e acelerar oportunidades de negócios."
   canonical: "https://vertigo.com.br/o-futuro-dos-seguros-ia-e-apis-para-acelerar-sinistros-e-reduzir-riscos/"
-  ogImage: "/wp-content/uploads/2025/10/Futuro-API-e-IA.jpg"
+  ogImage: "2025/10/Futuro-API-e-IA.jpg"
   robots: "index, follow"
 ---
 

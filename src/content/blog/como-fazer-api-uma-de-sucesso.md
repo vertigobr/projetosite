@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Construir uma API de sucesso vem sendo o norte dos desenvolvedores mais alinhados com o nosso momento atual. Vivemos numa era em que os dados são um dos ativos mais valiosos que uma empresa pode possuir. Com isto, o foco de muitas empresas tem sido buscar novas formas de facilitar e aperfeiçoar a intercomunicação de dados entre […]"
 categories: ["plataformas-de-integracao"]
 tags: ["anypoint", "api", "api-de-sucesso", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
+featuredImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
 seo:
   title: "API de sucesso: aprenda sete dicas para criar a sua"
   description: "Grandes empresas já perceberam que uma estratégia de API é fundamental para mantê-las competitivas. Confira 7 dicas para criar uma API de sucesso."
   canonical: "https://vertigo.com.br/como-fazer-api-uma-de-sucesso/"
-  ogImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
+  ogImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
   robots: "index, follow"
 ---
 
@@ -35,7 +35,7 @@ Confira abaixo as 7 etapas principais para ajudar na jornada de criação de uma
 
 ## **Etapa 1: compreenda o objetivo da sua API**
 
-![](/wp-content/uploads/2019/05/objetivo-da-API-de-sucesso-1-768x432-1.jpg)
+![](../../assets/img/2019/05/objetivo-da-API-de-sucesso-1-768x432-1.jpg)
 Qual problema sua oferta de API promete resolver? Ter uma abordagem orientada a resultados para o desenvolvimento de APIs pode ajudá-lo a definir métricas melhores de sucesso, criar uma estratégia de desenvolvimento sustentável e escalonável, além de facilitar a aceitação mais rápida das partes interessadas. Alguns casos de uso famosos para APIs incluem:
 
 - Facilitar o desenvolvimento mais rápido e criar uma arquitetura adaptável, expondo todos os serviços internos via APIs – Amazon
@@ -59,7 +59,7 @@ Por exemplo, empresas de transporte particular, como a Uber, poderiam se integra
 
 ## **Etapa 3: alinhar sua equipe**
 
-![](/wp-content/uploads/2019/05/equipe-da-API-de-sucesso-1-768x432-1.jpg)
+![](../../assets/img/2019/05/equipe-da-API-de-sucesso-1-768x432-1.jpg)
 Um programa de API escalável e bem-sucedido precisa primeiro de uma equipe sólida por trás disso e que esteja totalmente ciente dos objetivos e da finalidade da API. Uma ótima equipe começa com o alinhamento.
 A crença de que as APIs são produtos, que resolvem problemas e têm clientes que se preocupam com a sua qualidade, é uma mentalidade que precisa ser instilada por todas as equipes. Uma cultura de transformação digital envolve total adesão ao poder das APIs para ser a base de uma plataforma bem-sucedida.
 
@@ -102,7 +102,7 @@ Obviamente não existe um jeito único para se fazer uma estratégia de marketin
 
 ## **Criando uma API de sucesso no Mulesoft Anypoint Platform**
 
-![](/wp-content/uploads/2019/05/Criar-API-de-sucesso-com-MuleSoft-1-768x432-1.jpg)
+![](../../assets/img/2019/05/Criar-API-de-sucesso-com-MuleSoft-1-768x432-1.jpg)
 Como vimos, para a construção de uma API de sucesso é preciso ter o consumidor final no centro da estratégia da API.
 Porém, é essencial ter uma ferramenta como o Anypoint Platform da MuleSoft, onde, além facilitar a construção, é possível gerenciar todo o ciclo de vida da API.
 

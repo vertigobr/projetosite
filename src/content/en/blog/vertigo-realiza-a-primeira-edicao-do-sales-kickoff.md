@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "On February 7th and 8th, Vertigo Tecnologia held the first edition of Sales Kickoff, an internal meeting that brought together the company's leaders to discuss the 2023 Strategic Plan. The event, held in Rio de Janeiro and led by C Level executives Bruno Badini (CEO), André Fernandes (CPO), and Vinicius Siani (CTO), was a valuable […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
+featuredImage: "2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
 seo:
   title: "Vertigo hosts the first edition of Sales Kickoff - Vertigo"
   description: "Vertigo Tecnologia held the first edition of its Sales Kickoff. The event was an opportunity to develop new strategies."
   canonical: "https://vertigo.com.br/en/vertigo-realiza-a-primeira-edicao-do-sales-kickoff/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
+  ogImage: "2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
   robots: "index, follow"
 ---
 

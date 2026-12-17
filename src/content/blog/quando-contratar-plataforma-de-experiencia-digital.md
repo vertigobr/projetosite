@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Quando pensamos em uma plataforma de experiência digital, geralmente associamos a este termo dois conceitos fundamentais: experiência do cliente e transformação digital. Isto acontece por um motivo simples: existe uma mudança mercadológica em curso, já há alguns anos. Atualmente, o foco deixou de ser a pura oferta de um produto para se transformar em algo […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["dxp", "liferay-7-1", "omnichannel", "plataforma-de-experiencia-digital", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
+featuredImage: "2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
 seo:
   title: "Qual é a melhor plataforma de experiência digital?"
   description: "Muitas empresas têm dúvidas sobre quando é a hora de migrar para uma plataforma de experiência digital,ou ainda, não estão prontas para enfrentar a transformação digital que este tipo de ferramenta impõe. Leia este artigo até o final e saiba como sanar essas dúvidas."
   canonical: "https://vertigo.com.br/quando-contratar-plataforma-de-experiencia-digital/"
-  ogImage: "/wp-content/uploads/2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
+  ogImage: "2026/02/quando-contratar-plataforma-de-experiencia-digital.jpg"
   robots: "index, follow"
 ---
 
@@ -26,7 +26,7 @@ Com a dinâmica dos avanços tecnológicos, as organizações vislumbraram a pos
 
 Neste conteúdo, vamos apresentar a conexão entre **experiência do cliente** e a **plataforma de experiência digital**. Com isto, pretendemos dissipar as nuvens de dúvidas que costumam surgir quando os tomadores de decisão das organizações refletem sobre qual é o melhor momento para migrar para uma plataforma de experiência digital.
 
-![](/wp-content/uploads/2019/02/Plataforma-de-experiencia-digital-1-768x432-1.png)
+
 
 ## O que é uma DXP?
 
@@ -44,7 +44,7 @@ Com todas essas funcionalidades, uma DXP cria o cenário perfeito para que as or
 
 ## Por que usar uma DXP?
 
-![](/wp-content/uploads/2019/02/Experiencia-do-cliente-768x432-1.png)
+![](../../assets/img/2019/02/Experiencia-do-cliente-768x432-1.png)
 
 Com a implementação de uma DXP, as organizações têm a possibilidade de interagir de forma mais assertiva com seus clientes. Além de conhecer melhor os gostos e hábitos do usuário. A possibilidade de poder analisar as interações com a plataforma de experiência digital é um grande trunfo para se obter vantagem competitiva no mercado.
 
@@ -54,27 +54,27 @@ Neste sentido, é fácil perceber que uma plataforma de experiência digital é 
 
 - **Prezar pelo compartilhamento de informações entre os pontos de interação** – proporcionar de forma eficiente e com níveis de detalhes as informações compartilhadas  entre o público ou áreas da empresa, moldando como oferecer informação para cada necessidade.
 
-                     ![](/wp-content/uploads/2019/02/campo-personalizado-liferay-1024x461-1.png)
+                     
 
 - **Manter o foco em atender as necessidades da audiência** – quer dizer que, tendo um feedback de quais canais mais usados, podemos estudar os acessos e produzir conteúdos que levem em conta o gosto dos usuários.
 
-![](/wp-content/uploads/2019/02/welcome-liferay-768x370-1.png)
+![](../../assets/img/2019/02/welcome-liferay-768x370-1.png)
 
 - **Garantir flexibilidade para criar e editar conteúdo** – no [Liferay](/liferay), por exemplo,  você tem um editor rico de conteúdo, onde você pode  anexar documentos, vídeos, gráficos, entre outros.
 
-![](/wp-content/uploads/2019/02/conteudo-web-2-1024x499-1.png)
+
 
 - **Atualizar e editar menus com maior destreza** – isso também é funcionalidade de portal você facilmente coloca carrossel de imagens, cria itens em menus e sub portais.
 
-![](/wp-content/uploads/2019/02/liferay-4-1024x500-1.png)
+![](../../assets/img/2019/02/liferay-4-1024x500-1.png)
 
 - **Diminuir o custo de manutenção do portal de informação pela autonomia da empresa** – treinando a equipe no uso do Liferay você reduz custo de manutenções complicadas feitas por empresas terceiras ao seu site.
 
-![](/wp-content/uploads/2019/02/liferay1.png)
+![](../../assets/img/2019/02/liferay1.png)
 
 - **Imprimir velocidade de manutenção técnica pelo desenvolvedor** – o suporte Liferay te ajuda passo a passo na solução de problemas ligados ao servidor.
 
-![](/wp-content/uploads/2019/02/liferay2..png)
+
 
 ## Quando utilizar uma plataforma de experiência digital na sua empresa?
 

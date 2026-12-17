@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Technology, for the most part, is created and developed with the goal of improving our lives. This was the case when the telephone was invented, for example. The Portal Carioca Digital was created with a similar objective: to optimize time and effort. It's a consensus that bureaucracy is one of our country's problems. Public services […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "liferay", "liferay-dxp", "plataformas-digitais", "portais-inteligentes"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-a-liferay-carioca-digital.png"
+featuredImage: "2026/02/vertigo-a-liferay-carioca-digital.png"
 seo:
   title: "Vertigo, Liferay, and Carioca Digital - A success story."
   description: "Technologies, for the most part, are created and evolved with the goal of improving our lives. This was the case when the wheel was invented. The Carioca Digital Portal was created with a similar objective: to optimize time and effort."
   canonical: "https://vertigo.com.br/en/vertigo-a-liferay-carioca-digital/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-a-liferay-carioca-digital.png"
+  ogImage: "2026/02/vertigo-a-liferay-carioca-digital.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Nos artigos parte 1 e parte 2, mergulhamos profundamente no mundo dos Helm Charts, explorando seu papel crucial na simplificação e melhoria da implantação e gerenciamento de microsserviços Kubernetes. Discutimos a importância do Helm e dos Helm Charts, bem como os desafios comuns que os Helm Charts ajudam a superar no contexto dos microsserviços Kubernetes. […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2023/05/Parte-03_Automatizando-o-Gerenciamento-de-Ambientes-Kubernetes_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/05/Parte-03_Automatizando-o-Gerenciamento-de-Ambientes-Kubernetes_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Automatizando o Gerenciamento de Ambientes Kubernetes: Usuários, Ferramentas e Namespaces no EKS da AWS com Terraform - Parte 3 - Vertigo"
   description: "Nesse artigo discutimos a importância do Helm e dos Helm Charts, bem como os desafios comuns que os Helm Charts ajudam a superar no contexto dos microsserviços Kubernetes."
   canonical: "https://vertigo.com.br/automatizando-o-gerenciamento-de-ambientes-kubernetes-usuarios-ferramentas-e-namespaces-no-eks-da-aws-com-terraform-parte-3/"
-  ogImage: "/wp-content/uploads/2023/05/Parte-03_Automatizando-o-Gerenciamento-de-Ambientes-Kubernetes_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/05/Parte-03_Automatizando-o-Gerenciamento-de-Ambientes-Kubernetes_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -287,4 +287,4 @@ Fale com o nosso time de especialistas, estamos prontos para te ajudar.
 
 *Quem assina este artigo é o nosso Analista DevOps, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-2.png)
+![](../../assets/img/2023/05/Assinaturas-site_Caio-2.png)

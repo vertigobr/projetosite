@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Na última quarta-feira, dia 27 de abril, aconteceu a primeira edição do Cloud Native Sessions, um evento digital e gratuito que visa debater a jornada Cloud Native e seus benefícios para os negócios. O encontro digital teve a participação de Richard McElroy, Partner Sales Manager LATAM, na HashiCorp, que falou sobre os desafios do Cloud […]"
 categories: ["a-vertigo", "cloud-native", "hashicorp"]
 tags: ["cloud-native", "hashicorp", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2022/04/cloud-native_sessions_dia1.png"
+featuredImage: "2022/04/cloud-native_sessions_dia1.png"
 featuredImageAlt: "Cloud Native Sessions Dia 1"
 seo:
   title: "Primeira edição do Cloud Native Sessions é um sucesso - Vertigo"
   description: "Cloud Native Sessions: veja como foi o primeiro dia do evento promovido pela Vertigo Tecnologia. Saiba mais sobre soluções Cloud Native."
   canonical: "https://vertigo.com.br/primeira-edicao-do-cloud-native-sessions-e-um-sucesso/"
-  ogImage: "/wp-content/uploads/2022/04/cloud-native_sessions_dia1.png"
+  ogImage: "2022/04/cloud-native_sessions_dia1.png"
   robots: "index, follow"
 ---
 
@@ -67,7 +67,7 @@ Ao final do evento, a Vertigo preparou um sorteio de uma Fast Consulting para as
 
 O segundo encontro do Cloud Native Sessions será no dia 04 de maio, às 15h e terá a nossa [parceira Kong](/parcerias/kong/).  Se quiser saber as últimas tendências sobre gestão e integração de APIs, essa edição é para você!
 
-[![Cloud Native Sessions dia 2](/wp-content/uploads/2022/04/cloud_native_sessions_dia2-1024x535.png)](https://bit.ly/3LZKoYL)
+[](https://bit.ly/3LZKoYL)
 
 Min Kyung Chung, Senior Customer Experience Manager na Kong, será nossa palestrante convidada e vai ministrar uma apresentação sobre as “Melhores Práticas de Conectividade na Gestão de APIs”, tema bastante relevante para o mercado.
 

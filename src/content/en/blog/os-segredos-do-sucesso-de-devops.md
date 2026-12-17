@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The adoption of DevOps is accelerating significant transformations in the IT field. These changes are bringing success to technology professionals and companies. With DevOps, we achieve higher frequency and quality in software deliveries, simpler and more agile processes ( people over process ), and modernization of the company without necessarily requiring large initial investments. Furthermore, […]"
 categories: ["blog", "devops"]
 tags: ["devops", "pratica-devops", "segredos-do-sucesso-devops"]
-featuredImage: "/wp-content/uploads/2018/08/o-que-e-devops-2.png"
+featuredImage: "2018/08/o-que-e-devops-2.png"
 seo:
   title: "Discover the secrets to DevOps success here."
   description: "The adoption of DevOps is accelerating significant transformations in the IT field. These changes are bringing success to technology professionals and companies. In our text, we discuss essential points about this practice. Click here to find out what they are!"
   canonical: "https://vertigo.com.br/en/os-segredos-do-sucesso-de-devops/"
-  ogImage: "/wp-content/uploads/2018/08/o-que-e-devops-2.png"
+  ogImage: "2018/08/o-que-e-devops-2.png"
   robots: "index, follow"
 ---
 
@@ -84,6 +84,6 @@ Planning the steps for adopting these practices is important, as is understandin
 
 Have you heard of Docker? It's one of the most innovative tools available today. Don't believe it? Then take a look at the ebook below and see excellent facts about the technology and a great case study from the insurance company MetLife.
 
-[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](../../../assets/img/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 We hope you enjoyed this content. See you later!

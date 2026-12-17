@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Last year, our blog content production at Vertigo was quite intense. Our team worked hard to produce quality content that makes a difference in our readers' daily lives. Topics such as APIs, Kubernetes, and DevOps are among the most interesting to our audience. Therefore, we've compiled a TOP 10 list of the most visited articles […]"
 categories: ["blog"]
 tags: ["blog-da-vertigo-apis", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
+featuredImage: "2019/01/blog-da-Vertigo-2.png"
 seo:
   title: "Vertigo's Top 10 in 2018 - Vertigo"
   description: "Last year, our Vertigo blog content production was quite intense, with our team dedicated to bringing readers all the latest news from the world of digital transformation. Topics such as APIs, Kubernetes, and DevOps were among the most interesting to our audience."
   canonical: "https://vertigo.com.br/en/top-10-artigos-2018/"
-  ogImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
+  ogImage: "2019/01/blog-da-Vertigo-2.png"
   robots: "index, follow"
 ---
 

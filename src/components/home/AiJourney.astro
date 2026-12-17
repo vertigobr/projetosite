@@ -3,6 +3,7 @@ import Section from "../ds/Section.astro";
 import Button from "../ds/Button.astro";
 import Badge from "../ds/Badge.astro";
 import Wing from "../ds/Wing.astro";
+import Img from "../ds/Img.astro";
 import { homeOf } from "../../lib/home";
 import { langOf } from "../../lib/i18n";
 const lang = langOf(Astro.url);
@@ -18,7 +19,7 @@ const ai = homeOf(lang).aiJourney;
       {ai.paragraphs.map((p) => <p>{p}</p>)}
       <div><Button href={ai.href}>{lang === "en" ? "Learn more" : "Saiba mais"}</Button></div>
     </div>
-    {ai.image && <img class="shot" src={ai.image} alt={lang === "en" ? "AI maturity diagnosis" : "Diagnóstico de maturidade em IA"} loading="lazy" width="627" height="518" />}
+    {ai.image && <Img class="shot" src={ai.image} alt={lang === "en" ? "AI maturity diagnosis" : "Diagnóstico de maturidade em IA"} widths={[480, 627, 1254]} sizes="(min-width: 1024px) 627px, 100vw" />}
   </div>
 </Section>
 <style>
@@ -29,5 +30,5 @@ const ai = homeOf(lang).aiJourney;
   .copy h2 { color: var(--neutral-0); margin: 0; }
   .copy p { margin: 0; }
   .sub { color: var(--text-on-dark); }
-  .shot { position: relative; width: 100%; height: auto; border-radius: var(--radius-lg); }
+  :global(.shot) { position: relative; width: 100%; height: auto; border-radius: var(--radius-lg); }
 </style>

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Cloud computing has recently emerged as one of the top technology trends for 2023, according to a study by Gartner. But why is investing in cloud computing solutions so important in 2023? There are some good reasons we can highlight for companies that want to optimize results and have more security in their infrastructures. When […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/10/Computacao_em_nuvem.png"
+featuredImage: "2022/10/Computacao_em_nuvem.png"
 featuredImageAlt: "Computação em nuvem 2023"
 seo:
   title: "Cloud computing: 4 reasons to invest in cloud computing in 2023 - Vertigo"
   description: "Cloud computing: see the 4 main reasons to implement cloud computing in your company in 2023."
   canonical: "https://vertigo.com.br/en/computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023/"
-  ogImage: "/wp-content/uploads/2022/10/Computacao_em_nuvem.png"
+  ogImage: "2022/10/Computacao_em_nuvem.png"
   robots: "index, follow"
 ---
 

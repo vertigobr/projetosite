@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Managing resources is an important step in ensuring applications function properly. When we define CPU and memory limits within an application that uses Kubernetes clusters , we achieve operational gains, greater stability, and reduced costs. See below for the importance of intelligent resource management and the benefits of configuring the HPA with CPU and memory […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes_hpa_memoria.png"
+featuredImage: "2026/02/kubernetes_hpa_memoria.png"
 seo:
   title: "Kubernetes: Configuring the HPA with CPU and memory limits - Vertigo"
   description: "Kubernetes: Learn how to configure HPA with memory limits and get the best performance for your applications."
   canonical: "https://vertigo.com.br/en/kubernetes_hpa_memoria/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes_hpa_memoria.png"
+  ogImage: "2026/02/kubernetes_hpa_memoria.png"
   robots: "index, follow"
 ---
 
@@ -148,4 +148,4 @@ It's also highly portable, meaning you can run your applications on different cl
 
 *This article was written by our DevOps Analyst, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-1.png)
+

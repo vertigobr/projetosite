@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No atual cenário tecnológico, profissionais de TI buscam soluções avançadas como o iPaaS Digibee para superar desafios de integração de sistemas. A necessidade de conectar uma variedade de sistemas, cada um com sua própria linguagem de programação, formato de dados e protocolos de comunicação, tornou a integração uma tarefa complexa. Esta complexidade é intensificada pela […]"
 categories: ["ipaas"]
 tags: ["digibee", "integracao-de-sistemas", "ipaas"]
-featuredImage: "/wp-content/uploads/2026/02/ipaas-digibee-5-desafios-na-integracao-de-sistemas.png"
+featuredImage: "2026/02/ipaas-digibee-5-desafios-na-integracao-de-sistemas.png"
 seo:
   title: "iPaaS Digibee: 5 Desafios na Integração de Sistemas e Como Superá-los - Vertigo"
   description: "iPaaS Digibee: veja os principais desafios que a sua empresa pode enfrentar e como superá-los de forma prática. Leia mais!"
   canonical: "https://vertigo.com.br/ipaas-digibee-5-desafios-na-integracao-de-sistemas/"
-  ogImage: "/wp-content/uploads/2026/02/ipaas-digibee-5-desafios-na-integracao-de-sistemas.png"
+  ogImage: "2026/02/ipaas-digibee-5-desafios-na-integracao-de-sistemas.png"
   robots: "index, follow"
 ---
 

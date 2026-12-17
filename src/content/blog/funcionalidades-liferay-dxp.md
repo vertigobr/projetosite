@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A Plataforma de Experiências Digitais de construção de portais, intranet e mobile apps da Liferay continua revolucionando operações de diversas empresas no Brasil e no mundo, possibilitando crescimento de negócios em inúmeros segmentos. Nós da Vertigo Tecnologia já acompanhamos de perto essas potencialidades, com o portal de utilidades Carioca Digital. O Liferay DXP tem muitos […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-portal", "plataforma-de-experiencia-digital"]
-featuredImage: "/wp-content/uploads/2026/02/funcionalidades-liferay-dxp.png"
+featuredImage: "2026/02/funcionalidades-liferay-dxp.png"
 seo:
   title: "As funcionalidades da Plataforma de Experiências Digitais Liferay DXP!"
   description: "A Plataforma de Experiências Digitais de construção de portais, intranet e mobile apps da Liferay continua revolucionando operações de diversas empresas no Brasil e no mundo, possibilitando crescimento de negócios em inúmeros segmentos."
   canonical: "https://vertigo.com.br/funcionalidades-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2026/02/funcionalidades-liferay-dxp.png"
+  ogImage: "2026/02/funcionalidades-liferay-dxp.png"
   robots: "index, follow"
 ---
 
@@ -52,7 +52,7 @@ O **Liferay DXP** oferece a facilidade de converter automaticamente qualquer por
 
 O tráfego de dados em um request passou de 1.300 KB para 67.9 KB. O número de *requests* caiu de 42 para 11. O SPA será aplicado a todos os portlets *out of the Box*. Apenas como informação, o **Liferay DXP** faz uso do AngularJS, que fornece recursos para construir SPAs.
 
-![](/wp-content/uploads/2018/05/liferay-dxp-construcao-1-1024x764-1.jpg)
+![](../../assets/img/2018/05/liferay-dxp-construcao-1-1024x764-1.jpg)
 
 ### **Novo Forms**
 
@@ -104,8 +104,8 @@ A sua empresa já tem algum app, portal ou intranet em Liferay, mas ainda não e
 
 Clicando na imagem abaixo você tem acesso ao nosso material com 36 perguntas que irão te ajudar a contratar uma plataforma digital!
 
-[![plataforma digital](/wp-content/uploads/2018/05/plataforma-digital-768x644-1.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Você deseja ter uma visão um pouco mais técnica com relação a sua demanda por plataformas digitais? Talvez seja interessante falar com um de nossos especialistas. Clique no botão abaixo e agende um contato com nossos especialistas.
 
-[![CONTATO HIPERLINK](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/contato/)
+[![CONTATO HIPERLINK](../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/contato/)

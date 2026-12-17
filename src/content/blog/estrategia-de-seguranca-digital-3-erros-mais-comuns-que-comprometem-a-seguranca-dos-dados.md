@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "É preciso encarar o desafio de implementação da política de segurança digital com seriedade dentro de uma empresa. A estratégia DevSecOps está cada vez mais presente dentro do planejamento e estratégia para proteção de dados sigilosos. Dessa forma, ele é responsável por mitigar recursos ociosos e identificar limitações dentro da sua infraestrutura. A estratégia aumenta […]"
 categories: ["devsecops"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
+featuredImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
 seo:
   title: "Estratégia de Segurança Digital: 3 erros mais comuns que comprometem a segurança dos dados  - Vertigo"
   description: "Segurança Digital: veja os 3 erros mais comuns que estão presentes em grandes empresas. Leia o blog e saiba mais."
   canonical: "https://vertigo.com.br/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
+  ogImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
   robots: "index, follow"
 ---
 
@@ -58,7 +58,7 @@ Veja como os processos de segurança de uma empresa devem ser tratados com serie
 
 Proteja os dados da sua empresa de hackers, [ataques ransomware](/devsecops-protecao-contra-ransomware/), fortaleça as barreiras de segurança para eliminar recursos ociosos e identificar limitações na sua infraestrutura.
 
-[![Ebook Segurança Digital DevSecOps](/wp-content/uploads/2022/03/Linkedin_Ad_Ebook-HashiCorp_30-03-22.png)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## Não custa lembrar: privacidade de dados agora é lei
 

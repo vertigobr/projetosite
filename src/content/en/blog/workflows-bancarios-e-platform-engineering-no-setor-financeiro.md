@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "As banks face pressure for greater efficiency, service personalization, and regulatory compliance, banking workflows are emerging as central elements for successful operations. These structured flows not only connect systems, people, and processes, but also ensure that each step is executed consistently, securely, and in compliance with regulations. In this context, Platform Engineering stands out as […]"
 categories: ["platform-engineering"]
 tags: ["platform-engineering", "setor-financeiro", "veecode"]
-featuredImage: "/wp-content/uploads/2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
+featuredImage: "2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
 seo:
   title: "Banking Workflows and Platform Engineering in the Financial Sector"
   description: "Understand how platform engineering can optimize banking workflows within the financial sector. Read our article and learn more!"
   canonical: "https://vertigo.com.br/en/workflows-bancarios-e-platform-engineering-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
+  ogImage: "2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
   robots: "index, follow"
 ---
 

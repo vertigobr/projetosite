@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Segurança e conformidade na nuvem são as principais preocupações das organizações de TI. Em uma era de tecnologia de ponta, repleta de ameaças cibernéticas, é importante que as empresas possam implementar aplicações em uma plataforma que seja aderente a rigorosas linhas base de segurança. O crescimento em expansão das tecnologias e soluções cloud native não […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "hashicorp", "multicloud", "nuvem", "seguranca", "transformacao-cloud-native", "vault"]
-featuredImage: "/wp-content/uploads/2021/01/blog-13.png"
+featuredImage: "2021/01/blog-13.png"
 seo:
   title: "Quais são os desafios de segurança da nuvem para 2021? - Vertigo"
   description: "As equipes de segurança estão ávidas por soluções que forneçam clareza sobre os riscos de sua presença na nuvem. Leia o artigo!"
   canonical: "https://vertigo.com.br/quais-sao-os-desafios-de-seguranca-da-nuvem-para-2021/"
-  ogImage: "/wp-content/uploads/2021/01/blog-13.png"
+  ogImage: "2021/01/blog-13.png"
   robots: "index, follow"
 ---
 
@@ -83,6 +83,6 @@ Conte com a nossa excelência para ajudá-lo em seus desafios digitais no proces
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

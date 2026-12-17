@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A computação em nuvem deixou de ser uma tendência e passou a ser um dos pilares da inovação e escalabilidade nos negócios modernos. Para líderes como CEOs e gestores de TI, tomar decisões estratégicas sobre a jornada cloud tornou-se uma missão crítica. Mas diante de tantas opções e abordagens disponíveis, como escolher uma consultoria de […]"
 categories: ["cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
-featuredImage: "/wp-content/uploads/2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
+featuredImage: "2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
 seo:
   title: "Como escolher uma consultoria cloud personalizada"
   description: "Descubra como escolher a consultoria cloud ideal para seu negócio e conheça o case da Vertigo com a Privacy Dynamics em ambiente cloud native."
   canonical: "https://vertigo.com.br/como-escolher-consultoria-cloud-personalizada/"
-  ogImage: "/wp-content/uploads/2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
+  ogImage: "2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
   robots: "index, follow"
 ---
 
@@ -72,7 +72,7 @@ Empresas com experiência comprovada tendem a ter mais maturidade técnica e cap
 
 Uma boa consultoria não entrega apenas o que é solicitado, mas propõe soluções com visão de futuro. Avalie se o parceiro entende seu modelo de negócio, mapeia riscos e entrega um projeto que vai além da migração técnica.
 
-[![BANNER CASE PRIVACY](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
+[](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## **Case Vertigo e Privacy Dynamics: excelência na automação da infraestrutura cloud**
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A gestão de um negócio de e-commerce apresenta desafios bem diferentes daquelas de um negócio em que existe um contato presencial com o consumidor ou visitante. O convencimento para uma conversão de vendas precisa de novas ações e com isso novos indicadores, uma vez que, a arena digital é nova e tudo está sendo criado […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "experiencia-digital", "gestao-de-performance", "gestao-de-performance-digital", "liferay", "liferay-portal", "monitar-aplicacao", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2017/01/Digi_Mktg_Map_Final_April_2015.gif"
+featuredImage: "2017/01/Digi_Mktg_Map_Final_April_2015.gif"
 seo:
   title: "O impacto da personalização e da monitoria nos ecommerces"
   description: "E você, concorda que a personalização e contextualização são questões centrais, além da performance e estabilidade de um e-commerce?"
   canonical: "https://vertigo.com.br/personalizacao-monitoria-ecommerce/"
-  ogImage: "/wp-content/uploads/2017/01/Digi_Mktg_Map_Final_April_2015.gif"
+  ogImage: "2017/01/Digi_Mktg_Map_Final_April_2015.gif"
   robots: "index, follow"
 ---
 

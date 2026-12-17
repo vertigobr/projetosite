@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O Dia Internacional da Mulher é celebrado no dia 8 de março e a data comemorativa simboliza a luta das mulheres para obterem igualdade em meio a uma sociedade estruturalmente machista. Além disso, representa um marco na luta feminina por respeito, condições de trabalho iguais às dos homens e o combate à violência contra a […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
+featuredImage: "2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
 seo:
   title: "Dia Internacional da Mulher: conheça a trajetória e a superação de colaboradoras da Vertigo - Vertigo"
   description: "O Dia Internacional da Mulher é celebrado no dia 8 de março e a data comemorativa simboliza a luta das mulheres para obterem igualdade em meio a uma sociedade estruturalmente machista. Além disso, representa um marco na luta feminina por respeito, condições de trabalho iguais às dos homens e o combate à violência contra a [&hellip;]"
   canonical: "https://vertigo.com.br/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo/"
-  ogImage: "/wp-content/uploads/2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
+  ogImage: "2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
   robots: "index, follow"
 ---
 
@@ -28,7 +28,7 @@ Confira abaixo um pouco das histórias que representam as mulheres da Vertigo e 
 
 ## Depoimentos colaboradoras da Vertigo
 
-**![](/wp-content/uploads/2022/03/claudia-meire-235x300.jpg)Nome: Claudia Mere**
+**Nome: Claudia Mere**
 
 **Função: Coordenadora de Projetos**
 
@@ -54,7 +54,7 @@ Nos diferentes grupos e organizações os atritos e desconfortos ainda existem, 
 
 ---
 
-**![](/wp-content/uploads/2022/03/fernanda-araujo-300x297.jpg)Nome: Fernanda Araujo**
+**Nome: Fernanda Araujo**
 
 **Função: Coordenadora de Projetos**
 
@@ -70,7 +70,7 @@ Se você que está lendo essa mensagem é mulher e tem interesse em entrar nesse
 
 ---
 
-**![](/wp-content/uploads/2022/03/cristiane-portugal-191x300.jpg)Nome: Cristiane Portugal**
+**Nome: Cristiane Portugal**
 
 **Função: Gerente de Projetos**
 
@@ -84,7 +84,7 @@ Venham para a área de TI sem medo, porque o seu lugar já é seu!”
 
 ---
 
-**![](/wp-content/uploads/2022/03/jessica-silva-225x300.jpg)Nome: Jessica Silva**
+**Nome: Jessica Silva**
 
 **Função: Coordenadora de Projetos**
 
@@ -100,7 +100,7 @@ Meu maior desejo é que nós mulheres possamos alcançar grandes cargos no merca
 
 ---
 
-**![](/wp-content/uploads/2022/03/Lizandra-253x300.jpg)Nome: Lizandra Duarte**
+**Nome: Lizandra Duarte**
 
 **Função: Coordenadora de Projetos**
 
@@ -120,7 +120,7 @@ Quando agimos fora da nossa zona de conforto, com certeza o crescimento, a satis
 
 ---
 
-**![](/wp-content/uploads/2022/03/Priscila-Madeira-300x220.jpg)Nome: Priscila Madeira**
+**Nome: Priscila Madeira**
 
 **Função: Diretora de Operações**
 
@@ -144,7 +144,7 @@ Aproveitem ao máximo as oportunidades de aprendizado, muitas empresas estão in
 
 ---
 
-**![](/wp-content/uploads/2022/03/Daniella-Barros-271x300.jpg)Nome: Daniela Barros**
+**Nome: Daniela Barros**
 
 **Função: Gerente de Projetos**
 
@@ -162,7 +162,7 @@ Ao longo desses anos, descobri que eu poderia aproveitar o melhor dos recursos q
 
 ---
 
-**![](/wp-content/uploads/2022/03/Priscila-Bacelar-300x297.jpg)Nome: Priscila Bacelar**
+**Nome: Priscila Bacelar**
 
 **Função: Especialista em Recursos Humanos**
 

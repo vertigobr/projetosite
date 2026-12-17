@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Movimento interno gera grandes expectativas para os próximos 3 anos Após 2 anos como Gerente Financeiro e Administrativo da Vertigo Tecnologia, Fábio Flister assume o importante papel de Diretor Financeiro da empresa. Graduado em Administração e Finanças pela UERJ, Fábio Flister conta com uma vasta experiência profissional, com passagens por empresas como IRB – Brasil […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
+featuredImage: "2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
 seo:
   title: "Fábio Flister assume cargo de Diretor Financeiro na Vertigo Tecnologia - Vertigo"
   description: "A Vertigo Tecnologia apresenta seu novo Diretor Financeiro e projeta novos desafios. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
+  ogImage: "2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
   robots: "index, follow"
 ---
 

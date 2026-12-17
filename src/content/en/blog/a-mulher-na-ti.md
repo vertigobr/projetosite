@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Women are a minority in the world of technology, and that's nothing new. However, more and more women are conquering their space in the market, which leads us to reflect on the challenges and opportunities faced by women IT professionals and how to overcome them. Organizations around the world have been creating measures to overcome […]"
 categories: ["a-vertigo", "blog"]
 tags: ["a-mulher-no-mundo-ti", "mulheres-na-ti", "mulheres-na-vertigo", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2019/03/Mulher-na-TI.jpg"
+featuredImage: "2019/03/Mulher-na-TI.jpg"
 seo:
   title: "Discover the challenges and opportunities for women in the IT world."
   description: "In this article we discuss some of the challenges and opportunities for women in the IT world, using the perspective of the women on our team."
   canonical: "https://vertigo.com.br/en/a-mulher-na-ti/"
-  ogImage: "/wp-content/uploads/2019/03/Mulher-na-TI.jpg"
+  ogImage: "2019/03/Mulher-na-TI.jpg"
   robots: "index, follow"
 ---
 
@@ -34,7 +34,7 @@ The fight for women's rights in the workplace is an old one, and much progress h
 
 An interesting film that addresses this theme is "Hidden Figures," which tells the story of three strong women who were essential to the success of the mission that took man to the moon. If you haven't seen this film yet, it's worth checking out.
 
-![](/wp-content/uploads/2019/03/estrelas-alm-do-tempo.png)
+![](../../../assets/img/2019/03/estrelas-alm-do-tempo.png)
 
 Despite the progress, there is still a long way to go. Recently, a study released by the UN (United Nations) revealed that in Brazil, the percentage of women occupying places in technology courses does not reach 20% of the total places offered.
 
@@ -52,7 +52,7 @@ In parallel, campaigns against harassment and discrimination have helped to crea
 
 A very interesting series that helps us understand how much women had to fight to gain respect and space in the market is "Las chicas del cable" (in English, "The Cable Girls"), produced by Netflix. In this drama, set in the 20s, four women struggle and go through personal and professional dramas to conquer their place in a telephone company.
 
-![](/wp-content/uploads/2019/03/srie-sobre-as-mulheres-no-mercado-de-trabalho.png)
+![](../../../assets/img/2019/03/srie-sobre-as-mulheres-no-mercado-de-trabalho.png)
 
 ## Movements in support of women in IT.
 

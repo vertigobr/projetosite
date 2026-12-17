@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Digital transformation continues to accelerate within companies, and the use of cloud technologies and solutions like AWS is gaining increasing traction, becoming synonymous with agility and enhanced application security. In the pursuit of optimized results, with agility, cost reduction, and an efficient security policy, technology leaders and managers are transforming the core business of companies […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["aws", "cloud-computing", "cloud-native", "nuvem"]
-featuredImage: "/wp-content/uploads/2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
+featuredImage: "2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
 seo:
   title: "AWS in Brazil - Cloud solution optimizes infrastructure and expands mobility - Vertigo"
   description: "Adopting a cloud solution can help your company achieve better results. See how AWS offers new business opportunities."
   canonical: "https://vertigo.com.br/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/"
-  ogImage: "/wp-content/uploads/2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
+  ogImage: "2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
   robots: "index, follow"
 ---
 

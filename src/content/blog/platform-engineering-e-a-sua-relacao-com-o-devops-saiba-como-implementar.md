@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Quando falamos de Platform Engineering, destacamos a prática que envolve a redução do tempo gasto com operações manuais por parte do time de desenvolvimento de aplicações, se tratando de uma evolução natural do DevOps. Nesse contexto, por exemplo, o uso de uma Platform Engineering e do Kubernetes andam lado a lado, pois a orquestração de […]"
 categories: ["apis", "devops"]
 tags: ["api", "devops"]
-featuredImage: "/wp-content/uploads/2023/04/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar.png"
+featuredImage: "2023/04/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar.png"
 seo:
   title: "Platform Engineering e a sua relação com o DevOps. Saiba como implementar - Vertigo"
   description: "Você sabe como uma Platform Engineering por tornar sua prática DevOps mais segura, estável e eficiente? Leia mais em nosso blog!"
   canonical: "https://vertigo.com.br/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/"
-  ogImage: "/wp-content/uploads/2023/04/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar.png"
+  ogImage: "2023/04/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar.png"
   robots: "index, follow"
 ---
 

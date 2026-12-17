@@ -7,15 +7,15 @@ modified: "2026-07-08T19:49:13"
 status: "publish"
 author: "admin"
 excerpt: "MATERIAIS Nossos Cases e Ebooks Filtre abaixo as opções. Filtrar categorias Categoria Categoria Cases Ebooks Saiba mais Saiba mais Saiba mais Saiba mais Saiba mais Saiba mais"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "MATERIAIS"
 heading: "Nossos Cases e Ebooks"
-heroImage: "/theme/bg/materiais-cases-e-ebooks-1.jpg"
+heroImage: "site/bg/materiais-cases-e-ebooks-1.jpg"
 seo:
   title: "Vertigo - Nossos Cases e Ebooks"
   description: "Baixe materiais gratuitos sobre os principais temas de TI. Saiba como as soluções da Vertigo estão acelerando negócios há mais de 25 anos."
   canonical: "https://vertigo.com.br/materiais/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

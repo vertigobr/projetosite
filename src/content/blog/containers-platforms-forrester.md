@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Recentemente o Forrester publicou o relatório Forrester New Wave ™: Enterprise Container Platform Software Suites, Q4 2018. O relatório apresenta os principais fornecedores das chamadas Enterprise Containers Platform (ECP). Foram identificados oito fornecedores mais significativos na categoria – Docker, IBM, Mesosphere, Pivotal, Plataforma9, Rancher Labs, Red Hat e SUSE. O Docker foi classificado como Leader. […]"
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["container", "container-plataform", "plataforma-de-containers"]
-featuredImage: "/wp-content/uploads/2026/02/containers-platforms-forrester.png"
+featuredImage: "2026/02/containers-platforms-forrester.png"
 seo:
   title: "Forrester destaca o Docker como Leader no relatório New Wave: Enterprise Container Platform - Vertigo"
   description: "Como a adoção de tecnologias de containers continua avançando e amadurecendo, as empresas agora reconhecem a importância de uma enterprise container platform.A tecnologia de containers vai além de oferecer um runtime para aplicativos."
   canonical: "https://vertigo.com.br/containers-platforms-forrester/"
-  ogImage: "/wp-content/uploads/2026/02/containers-platforms-forrester.png"
+  ogImage: "2026/02/containers-platforms-forrester.png"
   robots: "index, follow"
 ---
 

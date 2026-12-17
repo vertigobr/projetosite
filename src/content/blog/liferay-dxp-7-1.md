@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A plataforma Liferay DXP é mundialmente conhecida pela sua gama de potencialidades. Diversas empresas como a Airbus, Sky, Avianca, Embrapa, Gol, entre outras gigantes do mercado mundial, utilizam esta tecnologia para criar experiências incríveis para seus clientes. Se você não sabe muito sobre DXP, é melhor ver este conteúdo antes de avançar na leitura A […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay-dxp-7-1", "plataforma-de-experiencia-digital", "plataforma-dxp"]
-featuredImage: "/wp-content/uploads/2026/02/liferay-dxp-7-1.png"
+featuredImage: "2026/02/liferay-dxp-7-1.png"
 seo:
   title: "Liferay DXP 7.1 - O que era bom, ficou ainda melhor!"
   description: "A plataforma Liferay DXP é mundialmente conhecida pela sua gama de potencialidades. Diversas empresas como a Airbus, Sky, Avianca, Embrapa, Gol, entre outras gigantes do mercado mundial, utilizam esta tecnologia para criar experiências incríveis para seus clientes. Veja mais em nosso super conteúdo!"
   canonical: "https://vertigo.com.br/liferay-dxp-7-1/"
-  ogImage: "/wp-content/uploads/2026/02/liferay-dxp-7-1.png"
+  ogImage: "2026/02/liferay-dxp-7-1.png"
   robots: "index, follow"
 ---
 
@@ -104,4 +104,4 @@ Você já viu as vantagens e os recursos, mas é bem possível que tenha ficado 
 
 Aqui na Vertigo Tecnologia temos excelentes experiências com a implementação do Liferay. Você pode ver algumas em nosso blog, como foi o caso do Carioca Digital. Só um software com a robustez do Liferay daria conta daquele desafio e de outros, conforme consta no material que oferecemos para você abaixo. **Clicando na imagem você terá acesso a um material que vai turbinar o marketing da sua empresa.**
 
-[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](../../assets/img/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Does your company have an automated cloud infrastructure? It's quite common in some corporations to have IT teams focused on maintaining applications that could easily be automated in a cloud based structure. In this way, reducing the workload on professionals would allow them to focus their efforts on other, more important areas. It is necessary […]"
 categories: ["hashicorp", "infraestrutura"]
 tags: ["hashicorp", "infraestrutura-como-codigo", "terraform"]
-featuredImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
+featuredImage: "2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
 seo:
   title: "Cloud IT infrastructure: why should I automate? - Vertigo"
   description: "Do you know why you should automate your IT infrastructure as code? See the advantages for your company. Read more."
   canonical: "https://vertigo.com.br/en/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
-  ogImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
+  ogImage: "2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
   robots: "index, follow"
 ---
 

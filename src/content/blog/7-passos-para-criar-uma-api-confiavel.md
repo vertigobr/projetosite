@@ -9,18 +9,18 @@ author: "admin"
 excerpt: "A criação da API (Application Programming Interface) está se tornando cada vez mais importante para geração e escalabilidade de novos negócios. Ela é importante tanto para o pessoal de TI quanto para o pessoal de Business. Isto porque seja na sua vida profissional ou pessoal, você muito provavelmente consome algumas APIs por dia. E nesse cenário, […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade", "estavel", "mulesoft", "mundo-das-apis", "vertigo", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
+featuredImage: "2026/02/7-passos-para-criar-uma-api-confiavel.png"
 seo:
   title: "7 Passos para criar uma API confiável | Vertigo Tecnologia"
   description: "Nesse post estamos 7 Passos para criar uma API confiável. Novos negócios que precisam de escalabilidade podem precisar de uma API também!"
   canonical: "https://vertigo.com.br/7-passos-para-criar-uma-api-confiavel/"
-  ogImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
+  ogImage: "2026/02/7-passos-para-criar-uma-api-confiavel.png"
   robots: "index, follow"
 ---
 
 A criação da **API (Application Programming Interface)** está se tornando cada vez mais importante para geração e escalabilidade de novos negócios. Ela é importante tanto para o pessoal de TI quanto para o pessoal de Business. Isto porque seja na sua vida profissional ou pessoal, você muito provavelmente consome algumas APIs por dia. E nesse cenário, ter interfaces problemáticas, confusas ou pouco intuitivas (tanto da perspectiva de programação quanto gráfica) podem acabar prejudicando a experiência dessas pessoas e, consequentemente, prejudicando a usabilidade e escalabilidade desse tipo de serviço, sem falar na questão da reputação. No post de hoje vamos trazer 7 dicas de como montar uma API confiável e fazer um bom trabalho para seu cliente, aproveite para ler: [API pública ou privada, como escolher?](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
 
-![](/wp-content/uploads/2016/06/Open-APIs-v5.png)
+![](../../assets/img/2016/06/Open-APIs-v5.png)
 
 ## **1. Pesquise sobre seu target**
 

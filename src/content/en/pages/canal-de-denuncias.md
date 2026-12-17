@@ -7,14 +7,14 @@ modified: "2026-09-23T19:51:05"
 status: "publish"
 author: "admin"
 excerpt: "Vertigo believes that ethics, respect, and transparency are fundamental pillars for building a healthy and trustworthy work environment. The Whistleblowing Channel was created to ensure that employees, partners, customers, and suppliers have a safe and confidential means to report conduct that may violate ethical principles, internal policies, or applicable laws. Support can be provided via […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "Allegations"
 formTitle: "Send your statement."
 seo:
   title: "Vertigo - Whistleblowing Channel"
   description: "A safe and confidential channel for reporting conduct that may violate ethical principles, internal policies, or applicable laws."
   canonical: "https://vertigo.com.br/en/canal-de-denuncias/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

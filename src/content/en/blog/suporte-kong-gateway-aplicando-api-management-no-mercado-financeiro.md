@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Digital transformation in the financial sector demands robust solutions to ensure security, scalability, and high availability in API management. Banks, fintechs, and other institutions face challenges such as increased regulation, the need to offer seamless digital experiences, and the growing demand for integrations with new technologies, including Artificial Intelligence and Open Banking. Kong Gateway, part […]"
 categories: ["apis", "kong"]
 tags: ["api", "api-management", "kong", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
+featuredImage: "2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
 seo:
   title: "Kong Gateway Support: API Management in the Financial Market"
   description: "Vertito Tecnologia specializes in Kong Gateway support for the financial market. See how your company can benefit."
   canonical: "https://vertigo.com.br/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
+  ogImage: "2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
   robots: "index, follow"
 ---
 

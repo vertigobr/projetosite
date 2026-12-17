@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The multicloud model has been widely discussed recently. However, a surprising number of companies with regulatory constraints, which historically haven't had much in house application development, are only now beginning to consider it. Some of the reasons why people are thinking about using multicloud Currently, this relates to the past of global IT: when Amazon […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "devops", "multicloud", "ti-moderna", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/12/multicloud.png"
+featuredImage: "2020/12/multicloud.png"
 seo:
   title: "What does your multicloud approach reveal about your company? - Vertigo"
   description: "There is a wealth of experience and interesting toolsets that can help simplify multicloud management for your organization."
   canonical: "https://vertigo.com.br/en/o-que-sua-atitude-multicloud-revela-sobre-sua-empresa/"
-  ogImage: "/wp-content/uploads/2020/12/multicloud.png"
+  ogImage: "2020/12/multicloud.png"
   robots: "index, follow"
 ---
 
@@ -81,6 +81,6 @@ That's why our role in this process makes all the difference, because we underst
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Last Wednesday, May 04th, 2022, the second Cloud Native Sessions meeting took place, a free digital event organized by Vertigo Tecnologia. The digital meeting brought to the debate the importance of connectivity in API management and highlighted the benefits of this practice in large companies. The presentation featured Min Kyung Chung, Senior Customer Experience Manager […]"
 categories: ["apis", "devops"]
 tags: ["api", "devops", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2022/05/BLOG_ImgDestaque_06-05-22.png"
+featuredImage: "2022/05/BLOG_ImgDestaque_06-05-22.png"
 featuredImageAlt: "Cloud Native Sessions"
 seo:
   title: "Cloud Native Sessions: Connectivity in API Management is the theme of the second meeting."
   description: "Learn how API management combined with DevOps culture can help your company stand out in the market."
   canonical: "https://vertigo.com.br/en/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/"
-  ogImage: "/wp-content/uploads/2022/05/BLOG_ImgDestaque_06-05-22.png"
+  ogImage: "2022/05/BLOG_ImgDestaque_06-05-22.png"
   robots: "index, follow"
 ---
 

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "O processo de Transformação Digital para o setor de higiene e beleza ganhou ainda mais tração nos últimos meses, com alta de 20,04% no faturamento em agosto de 2021 registrados no e-commerce brasileiro. Se considerarmos o acumulado do ano, o aumento é ainda mais expressivo, totalizando 26,97%. Os produtos de saúde e higiene ganharam força […]"
 categories: ["case", "transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
+featuredImage: "2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
 featuredImageAlt: "TD Digital saúde e beleza"
 seo:
   title: "Transformação Digital no setor de higiene e beleza: oportunidades de sucesso - Vertigo"
   description: "Veja como a Transformação Digital no setor de higiene e beleza teve seu mercado aquecido mediante a pandemia. Leia mais!"
   canonical: "https://vertigo.com.br/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/"
-  ogImage: "/wp-content/uploads/2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
+  ogImage: "2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
   robots: "index, follow"
 ---
 

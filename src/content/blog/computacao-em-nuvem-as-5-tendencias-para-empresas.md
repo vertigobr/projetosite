@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Adotar uma estratégia de computação em nuvem requer uma análise das melhores soluções disponíveis no mercado, além disso, uma mudança no modelo de negócios. Migrar a infraestrutura para nuvem trouxe diversas possibilidades para as empresas. Além da otimização de resultados, gerou também uma nova forma de se trabalhar através de regimes híbridos. Com o aumento […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["aws", "cloud-computing", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/09/5_Tendencias_computacao_nuvem.png"
+featuredImage: "2022/09/5_Tendencias_computacao_nuvem.png"
 featuredImageAlt: "5 tendências computação em nuvem"
 seo:
   title: "Computação em nuvem: as 5 tendências para empresas - Vertigo"
   description: "Computação em Nuvem: veja 5 tendências para empresas que desejam otimizar resultados e implementar a transformação digital."
   canonical: "https://vertigo.com.br/computacao-em-nuvem-as-5-tendencias-para-empresas/"
-  ogImage: "/wp-content/uploads/2022/09/5_Tendencias_computacao_nuvem.png"
+  ogImage: "2022/09/5_Tendencias_computacao_nuvem.png"
   robots: "index, follow"
 ---
 

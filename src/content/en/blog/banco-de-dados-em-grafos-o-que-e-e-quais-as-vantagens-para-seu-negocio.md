@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A graph database represents a systemic approach to data, highlighting the relationships between various data entities. Using the mathematical theory of graphs, this type of database is especially advantageous for IT professionals. Graph databases contain nodes, edges, and properties, which are used to represent and store data. This unique capability makes them ideal for representing […]"
 categories: ["nao-categorizado"]
 tags: ["banco-de-dados-em-grafos", "bando-de-dados", "neo4j"]
-featuredImage: "/wp-content/uploads/2023/11/BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/11/BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Graph databases: what are they and what are the advantages for your business? - Vertigo"
   description: "Do you know what a graph database is and what advantages it has over a relational database? Read more on our blog."
   canonical: "https://vertigo.com.br/en/banco-de-dados-em-grafos-o-que-e-e-quais-as-vantagens-para-seu-negocio/"
-  ogImage: "/wp-content/uploads/2023/11/BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/11/BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

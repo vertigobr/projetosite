@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "MOBILIDADE COMO ESTRATÉGIA Como a sua empresa está pensando em adotar a estratégia digital, e o mobile faz parte dessa iniciativa? Alguns dados, mais da metade do tráfego da web nos EUA e mais de um terço do trafego no mundo são realizados por um dispositivo móvel. O seu website está preparado para aproveitar esses […]"
 categories: ["mundo-das-apis", "plataformas-digitais"]
 tags: ["digital-plataform", "liferay", "mobile", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
+featuredImage: "2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
 seo:
   title: "O que você precisa saber sobre Estratégia Mobile"
   description: "MOBILIDADE COMO ESTRATÉGIA Como a sua empresa está pensando em adotar a estratégia digital, e o mobile faz parte dessa iniciativa? Alguns dados, mais da metade do tráfego da web nos EUA e mais de um terço do trafego no mundo são realizados por um dispositivo móvel. O seu website está preparado para aproveitar esses [&hellip;]"
   canonical: "https://vertigo.com.br/o-que-voce-precisa-saber-sobre-estrategia-mobile/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
+  ogImage: "2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
   robots: "index, follow"
 ---
 
@@ -44,7 +44,7 @@ Já os apps nativos oferecem uma boa experiência de uso. Com o acesso a recurso
 
 Independente da escolha de sua empresa, ela deve se preparar para ter uma estratégia mobile. Hoje, mais de um terço do tráfego da web é feito em dispositivos móveis. Nos próximos anos, esse número deve dobrar com a popularização dos smartphones.
 
-[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Com uma estratégia em longo prazo, empresas podem criar bons sites mobile. Eles devem fazer uso das melhores práticas de desenvolvimento, tais como layouts responsivos e conexões sempre seguras.
 

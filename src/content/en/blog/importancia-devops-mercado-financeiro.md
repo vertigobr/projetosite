@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "Today the financial market experienced serious turbulence, and several online brokerage platforms are having difficulty operating. Infrastructure failures in some systems have generated significant losses and are causing various disruptions for investors. While the IT departments of online retailers have already learned to handle recurring and well known peaks (Christmas, Black Friday, and Mother's Day, […]"
 categories: ["devops"]
-featuredImage: "/wp-content/uploads/2020/03/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-Erro_Blog.png"
+featuredImage: "2020/03/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-Erro_Blog.png"
 seo:
   title: "The Importance of DevOps for the Financial Market - Vertigo"
   description: "See how adopting DevOps practices can help your company achieve greater security and avoid attacks and losses in the financial market."
   canonical: "https://vertigo.com.br/en/importancia-devops-mercado-financeiro/"
-  ogImage: "/wp-content/uploads/2020/03/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-Erro_Blog.png"
+  ogImage: "2020/03/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-Erro_Blog.png"
   robots: "index, follow"
 ---
 

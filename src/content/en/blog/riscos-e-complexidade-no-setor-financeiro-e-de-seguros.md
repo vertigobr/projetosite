@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The financial and insurance sector is undergoing a decisive transformation. The arrival of regulations that encourage open data, such as Open Finance and Open Insurance, redefines how institutions interact with clients and partners. This movement increases competition, fosters new business models, and strengthens customer centricity, but also exposes organizations to complex and challenging risks. Security […]"
 categories: ["devsecops", "platform-engineering", "seguranca-digital"]
 tags: ["api", "banco-de-dados-em-grafos", "setor-de-seguros", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
+featuredImage: "2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
 featuredImageAlt: "Setor financeiro e setor de seguros, oportunidades"
 seo:
   title: "Risks and complexity in the financial and insurance sector"
   description: "Security in the financial and insurance sector: learn how Vertigo Tecnologia uses graphs and governance to transform challenges into growth."
   canonical: "https://vertigo.com.br/en/riscos-e-complexidade-no-setor-financeiro-e-de-seguros/"
-  ogImage: "/wp-content/uploads/2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
+  ogImage: "2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
   robots: "index, follow"
 ---
 

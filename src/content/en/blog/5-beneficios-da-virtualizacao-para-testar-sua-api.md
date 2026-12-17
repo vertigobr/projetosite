@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Developing a new API – whether public or private – requires careful attention to ensure it can perform its function efficiently. Depending on the company's objective, an API might handle financial transactions or simply display information from a social media profile, but errors can have catastrophic consequences. Some simple problems that can compromise a company's […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "mulesoft", "virtualizacao", "wso2"]
-featuredImage: "/wp-content/uploads/2016/01/BLOGPOST_Virtualizacao_API.png"
+featuredImage: "2016/01/BLOGPOST_Virtualizacao_API.png"
 seo:
   title: "5 Benefits of Virtualization for Testing Your API"
   description: "In this post you will understand what it does, and what the advantages are of using virtualization to test an API. Follow along:"
   canonical: "https://vertigo.com.br/en/5-beneficios-da-virtualizacao-para-testar-sua-api/"
-  ogImage: "/wp-content/uploads/2016/01/BLOGPOST_Virtualizacao_API.png"
+  ogImage: "2016/01/BLOGPOST_Virtualizacao_API.png"
   robots: "index, follow"
 ---
 

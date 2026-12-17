@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Cloud Native solutions are becoming increasingly widespread in the technology market. Many applications benefit from cloud based infrastructure, making it nearly impossible to think about Digital Transformation without a dynamically allocated environment. We highlight, in a simple and objective way, 4 types of clouds, clearly demonstrating how each one differs, with their main characteristics and […]"
 categories: ["cloud-native"]
 tags: ["cloud-native"]
-featuredImage: "/wp-content/uploads/2022/01/cloud_native_4_tipos_de_nuvem.png"
+featuredImage: "2022/01/cloud_native_4_tipos_de_nuvem.png"
 featuredImageAlt: "4 tipos de nuvem"
 seo:
   title: "Cloud Native: Do you know the difference between the types of clouds?"
   description: "Cloud Native: Are you familiar with the 4 types of cloud solutions and which one to apply? Access the blog and read the full article."
   canonical: "https://vertigo.com.br/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
-  ogImage: "/wp-content/uploads/2022/01/cloud_native_4_tipos_de_nuvem.png"
+  ogImage: "2022/01/cloud_native_4_tipos_de_nuvem.png"
   robots: "index, follow"
 ---
 

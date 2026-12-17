@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The adoption of new technologies like Kong Gateway in the public sector is no longer an option: it's a necessity. The growing public demand for more accessible, faster, and more efficient services is pressuring government agencies to evolve their systems. In this scenario, technologies such as Artificial Intelligence and API integration play a central role, […]"
 categories: ["apis", "kong"]
 tags: ["ia", "kong"]
-featuredImage: "/wp-content/uploads/2025/06/kong-gateway-api-ia.png"
+featuredImage: "2025/06/kong-gateway-api-ia.png"
 featuredImageAlt: "Setor Público com Kong Gateway e IA"
 seo:
   title: "A more efficient public sector with AI, APIs, and Kong Gateway."
   description: "See how Kong Gateway and AI can help the public sector in various areas. Read on and discover how to reduce costs."
   canonical: "https://vertigo.com.br/en/setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway/"
-  ogImage: "/wp-content/uploads/2025/06/kong-gateway-api-ia.png"
+  ogImage: "2025/06/kong-gateway-api-ia.png"
   robots: "index, follow"
 ---
 
@@ -83,7 +83,7 @@ Data integration between police, courts, and prisons is critical. APIs enable th
 
 APIs allow for cross-referencing income data, CPF (Brazilian taxpayer ID), work permit, and other records. This contributes to the automatic identification of fraud, faster granting of benefits, and the use of AI for predictive analysis of social demand.
 
-[![Case TJRJ BANNER INTERNO](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Case TJRJ BANNER INTERNO](../../../assets/img/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## **How to build modern architecture with Kong in the public sector**
 

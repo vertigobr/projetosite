@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "DevOps is a methodology that aims to integrate a company's development and operations teams, with the goal of delivering software quickly and efficiently. However, this integration can be challenging, as it involves coordinating various tools and processes. Given this scenario, Artificial Intelligence (AI) is emerging to optimize processes. With technological advancements, some artificial intelligence systems, […]"
 categories: ["devops", "ia"]
 tags: ["devops", "ia", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
+featuredImage: "2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
 featuredImageAlt: "como a ia pode otimizar devops nas empresas"
 seo:
   title: "How AI can optimize DevOps in enterprises - Vertigo"
   description: "See how AI can optimize DevOps through intelligent use within repetitive actions, increasing productivity and security."
   canonical: "https://vertigo.com.br/en/como-a-ia-pode-otimizar-o-devops/"
-  ogImage: "/wp-content/uploads/2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
+  ogImage: "2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
   robots: "index, follow"
 ---
 

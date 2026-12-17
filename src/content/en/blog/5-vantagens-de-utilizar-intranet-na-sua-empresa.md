@@ -13,7 +13,7 @@ seo:
   title: "5 Advantages of using an intranet in your company"
   description: "Every intranet is designed to meet two fundamental objectives: to solve communication problems and to facilitate access to information. Read about other advantages."
   canonical: "https://vertigo.com.br/en/5-vantagens-de-utilizar-intranet-na-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

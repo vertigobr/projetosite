@@ -9,18 +9,18 @@ author: "admin"
 excerpt: "Have you ever heard of the concept of a Smart City ? The idea involves sustainability, energy, waste management, traffic improvements, integration between public systems, provision of civil services, and so on. Basically, the concept of a \"smart city\" is to allow the evolution of the use of available resources, interpreting data and transforming that […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "cidadao", "cidade", "cidade-inteligente", "gestor-publico", "infovia-digital", "liferay", "smart-citizen", "smart-city"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-smart-city.png"
+featuredImage: "2026/02/o-que-e-smart-city.png"
 seo:
   title: "What is a Smart City? Your life can become easier."
   description: "The idea of ​​a Smart City is to offer greater well-being and quality of life to citizens through technology and the advantages it provides. We discussed this concept extensively in our content. Check it all out here!"
   canonical: "https://vertigo.com.br/en/o-que-e-smart-city/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-smart-city.png"
+  ogImage: "2026/02/o-que-e-smart-city.png"
   robots: "index, follow"
 ---
 
 Have you ever heard of the concept of **a Smart *City*** ? The idea involves sustainability, energy, waste management, traffic improvements, integration between public systems, provision of civil services, and so on. Basically, the concept of a "smart city" is to allow the evolution of the use of available resources, interpreting data and transforming that data into useful information for those who live in that city. Many cities around the world are already following this concept. In Brazil, we also have initiatives of this nature. Rio de Janeiro, for example, stands out with the [Carioca Digital](http://carioca.rio.rj.gov.br/) project , implemented by the City Hall in partnership with us.
 
-![](/wp-content/uploads/2016/02/shutterstock_196087262-Converted.jpg)
+![](../../../assets/img/2016/02/shutterstock_196087262-Converted.jpg)
 
 ## Smart City: Understand more about the concept.
 

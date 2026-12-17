@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "How can you tell if an API is truly contributing to a developer's work? To answer this question, we've identified 7 points that should be carefully considered in order to verify the API's usability and, consequently, its success. First, let's look at user experience (UX) in general. UX considers the overall experience a person has […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade-da-api", "mulesoft", "nordic-api", "usabilidade", "wso2"]
-featuredImage: "/wp-content/uploads/2016/10/experiencia-desenvolvedor-1.png"
+featuredImage: "2016/10/experiencia-desenvolvedor-1.png"
 seo:
   title: "API: Developer experience matters!"
   description: "Are you creating an API? Have you thought about the kind of experience you want developers to have when using your API?"
   canonical: "https://vertigo.com.br/en/api-a-experiencia-do-desenvolvedor-e-importante/"
-  ogImage: "/wp-content/uploads/2016/10/experiencia-desenvolvedor-1.png"
+  ogImage: "2016/10/experiencia-desenvolvedor-1.png"
   robots: "index, follow"
 ---
 

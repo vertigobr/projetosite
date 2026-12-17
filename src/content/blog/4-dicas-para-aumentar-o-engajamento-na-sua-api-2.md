@@ -13,7 +13,7 @@ seo:
   title: "4 Dicas para turbinar o engajamento na sua API e acelerar seu negócio"
   description: "Atualmente uma infinidade de sistemas que antes pareciam improváveis de se conectar, conversam sem problema. Um dos catalisadores desse movimento são as APIs e as estratégias executadas com elas. Em nosso conteúdo você vê dicas de como turbinar suas APIs."
   canonical: "https://vertigo.com.br/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -81,4 +81,4 @@ Está com alguma iniciativa para desenvolver APIs dentro da sua empresa? [Entre 
 
 Este texto foi interessante para você? Então clique no botão azul abaixo e receba o nosso conteúdo direto no seu e-mail, sem spam, é claro!
 
-[![NEWSLETTER HIPERLINK](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)
+[![NEWSLETTER HIPERLINK](../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "We are pleased and satisfied to announce that Vinicius Siani, current CTO of Vertigo Tecnologia , is joining the company as a partner. After 8 months on Vertigo's executive board, Vinicius was responsible for restructuring the customer service business unit, resulting in the creation of the Solutions Engineering and Project Delivery areas. She also served […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia.png"
+featuredImage: "2026/02/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia.png"
 seo:
   title: "Vinicius Siani is the new partner at Vertigo Tecnologia - Vertigo."
   description: "Vinicius Siani is the new owner and partner of Vertigo Tecnologia. Read more and learn a little about his journey with the company."
   canonical: "https://vertigo.com.br/en/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2026/02/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia.png"
+  ogImage: "2026/02/vinicius-siani-e-o-novo-socio-da-vertigo-tecnologia.png"
   robots: "index, follow"
 ---
 

@@ -1,13 +1,14 @@
 ---
 import Section from "../ds/Section.astro";
 import Button from "../ds/Button.astro";
+import Img from "../ds/Img.astro";
 import { homeOf } from "../../lib/home";
 import { langOf } from "../../lib/i18n";
 const v = homeOf(langOf(Astro.url)).veecode;
 ---
 <Section>
   <div class="split">
-    {v.image && <img src={v.image} alt="VeeCode Platform" loading="lazy" width="607" height="434" />}
+    {v.image && <Img src={v.image} alt="VeeCode Platform" widths={[480, 607, 1214]} sizes="(min-width: 1024px) 607px, 100vw" />}
     <div class="copy">
       <span class="t-eyebrow">{v.eyebrow}</span>
       <h2 class="t-h2">{v.title}</h2>
@@ -19,7 +20,7 @@ const v = homeOf(langOf(Astro.url)).veecode;
 <style>
   .split { display: grid; gap: var(--space-8); align-items: center; }
   @media (min-width: 900px) { .split { grid-template-columns: 1fr 1fr; gap: var(--space-16); } }
-  img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+  :global(img) { width: 100%; height: auto; border-radius: var(--radius-lg); }
   .copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
   .copy h2 { color: var(--text-strong); margin: 0; }
   .copy p { margin: 0; }

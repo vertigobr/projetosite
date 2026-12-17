@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "Which of these approaches should we use in the era of digital transformation? It's not a question of which one is the best. In this article, we will compare and contrast the approaches and benefits of each of these methodologies. With the recent introduction of ITIL 4 and the growing popularity of Site Reliability Engineering […]"
 categories: ["devops"]
-featuredImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
+featuredImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
 seo:
   title: "DevOps vs. ITIL 4 vs. SRE: Clear up your doubts! - Vertigo"
   description: "DevOps vs ITIL 4 vs SER. Get your questions answered and read the full article here on our blog. Subscribe to our newsletter!"
   canonical: "https://vertigo.com.br/en/devops-vs-itil4-vs-sre-acabe-com-suas-duvidas/"
-  ogImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
+  ogImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
   robots: "index, follow"
 ---
 
@@ -37,7 +37,7 @@ ITIL 4 is the evolution of Axelos' service management framework. It introduces a
 
 All members of the IT organization are involved, working together to facilitate value creation through IT-enabled services. The main components of the ITIL 4 framework are involved in the service value chain, which aims to add value on demand or opportunity through these guiding principles, which involve issues such as governance and continuous improvement practices. In this case, stakeholders (customers) are receiving an IT-enabled service or product on demand or opportunity.
 
-![ITIL 4 - SVS](/wp-content/uploads/2020/04/ITIL4_SVS.png)
+![ITIL 4 - SVS](../../../assets/img/2020/04/ITIL4_SVS.png)
 An example would be: “salespeople spending more time interacting with customers” (stakeholders and opportunity); facilitated by “a remote access service that allows reliable access to corporate sales systems from salespeople’s laptops” (IT-enabled service). In other words, the focus is on service functionalities and non-functional requirements such as availability, performance, security, and maintainability.
 
 ITIL 4 emphasizes service quality and consistency and aims to improve stakeholder satisfaction by ensuring value from the stakeholder perspective. Its guiding principles support organizations in adding value to the demands of their stakeholders, whether internal or external clients. There are 34 practices that are part of the service lifecycle.
@@ -60,7 +60,7 @@ DevOps integrates various teams and processes in software development and delive
 
 One important similarity is that all three address the core topic of change management. But while ITIL 4 is geared towards change management governance, SRE uses the concept of "error budget," which allows changes to be made by the SRE team until the budget is "spent." DevOps teams, on the other hand, are continuously managing changes that are generally gradual in nature.
 
-![Change Management](/wp-content/uploads/2020/04/gerenciamento-de-mudancas.png)
+![Change Management](../../../assets/img/2020/04/gerenciamento-de-mudancas.png)
 
 As you can see, all three methodologies encourage collaboration between different IT stakeholders and with business and/or product owners. Furthermore, they are all supported by a vast array of automation tools. Some claim to focus on DevOps, while others automate key processes. The automation tool landscape is complex and constantly changing due to new entrants, technologies (AI, etc.), mergers, and acquisitions. Integrations are possible but can also be challenging. Each methodology also focuses on experimentation and continuous learning.
 

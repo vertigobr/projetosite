@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Com a modernização dos recursos e a popularização de Cloud Computing, as empresas de TI perceberam a importância e as vantagens da adaptação a estes novos modelos de provisionamento, gestão e consumo. Serverless é um dos modelos que estão agradando muito os profissionais de TI. Essas mudanças permitiram que as empresas contassem com recursos computacionais […]"
 categories: ["blog", "devops"]
 tags: ["docker", "serverless-container", "serverless-conteiner", "serverless-faas"]
-featuredImage: "/wp-content/uploads/2026/02/conheca-serverless-baas-faas-e-conteiner.png"
+featuredImage: "2026/02/conheca-serverless-baas-faas-e-conteiner.png"
 seo:
   title: "Conheça aqui os modelos de Serverless BaaS, FaaS e Contêiner!"
   description: "Com a modernização dos recursos e a popularização de Cloud Computing, as empresas de TI perceberam a importância e as vantagens da adaptação a estes novos modelos de provisionamento, gestão e consumo. Serverless é um dos modelos que estão agradando muito os profissionais de TI. Saiba mais sobre o assunto aqui!"
   canonical: "https://vertigo.com.br/conheca-serverless-baas-faas-e-conteiner/"
-  ogImage: "/wp-content/uploads/2026/02/conheca-serverless-baas-faas-e-conteiner.png"
+  ogImage: "2026/02/conheca-serverless-baas-faas-e-conteiner.png"
   robots: "index, follow"
 ---
 
@@ -123,6 +123,6 @@ Um valor mais intangível que costuma ser ignorado pela TI tradicional é o “t
 
 Chegamos ao final do nosso conteúdo. Esperamos que você tenha aprendido os conceitos apresentados. No entanto, o aprendizado não precisar parar por aqui, por isso, disponibilizamos um super material para aumentar seu conhecimento sobre Docker, uma das ferramentas mais importantes da atualidade. Confira números e um super case que mostra o que essa tecnologia pode fazer por você e sua empresa. Basta clicar na imagem abaixo.
 
-[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](../../assets/img/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Esperamos te ver em breve. Até logo!

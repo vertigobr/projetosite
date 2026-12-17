@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Building a successful API has become the guiding principle for developers most aligned with our current times. We live in an era where data is one of the most valuable assets a company can possess. As a result, many companies have focused on finding new ways to facilitate and improve data exchange between internal applications. […]"
 categories: ["plataformas-de-integracao"]
 tags: ["anypoint", "api", "api-de-sucesso", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
+featuredImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
 seo:
   title: "Successful API: Learn seven tips to create yours."
   description: "Large companies have already realized that an API strategy is essential to keeping them competitive. Check out 7 tips for creating a successful API."
   canonical: "https://vertigo.com.br/en/como-fazer-api-uma-de-sucesso/"
-  ogImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
+  ogImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
   robots: "index, follow"
 ---
 
@@ -35,7 +35,7 @@ Below are 7 key steps to help you on your journey to creating a successful API:
 
 ## **Step 1: Understand the purpose of your API.**
 
-![](/wp-content/uploads/2019/05/objetivo-da-API-de-sucesso-1-768x432-1.jpg)
+![](../../../assets/img/2019/05/objetivo-da-API-de-sucesso-1-768x432-1.jpg)
 What problem does your API offering promise to solve? Having a results-oriented approach to API development can help you define better success metrics, create a sustainable and scalable development strategy, and facilitate faster stakeholder adoption. Some well-known use cases for APIs include:
 
 - Facilitate faster development and create an adaptable architecture by exposing all internal services via APIs – Amazon
@@ -59,7 +59,7 @@ For example, ride-hailing companies like Uber could integrate with the Yelp API 
 
 ## **Step 3: Align your team**
 
-![](/wp-content/uploads/2019/05/equipe-da-API-de-sucesso-1-768x432-1.jpg)
+![](../../../assets/img/2019/05/equipe-da-API-de-sucesso-1-768x432-1.jpg)
 A scalable and successful API program first needs a solid team behind it that is fully aware of the API's objectives and purpose. A great team starts with alignment.
 The belief that APIs are products, that they solve problems, and that there are customers who care about their quality, is a mindset that needs to be instilled by all teams. A culture of digital transformation involves full commitment to the power of APIs as the foundation of a successful platform.
 
@@ -102,7 +102,7 @@ Obviously, there's no single way to create a marketing strategy; what you should
 
 ## **Creating a successful API in the Mulesoft Anypoint Platform**
 
-![](/wp-content/uploads/2019/05/Criar-API-de-sucesso-com-MuleSoft-1-768x432-1.jpg)
+![](../../../assets/img/2019/05/Criar-API-de-sucesso-com-MuleSoft-1-768x432-1.jpg)
 As we have seen, building a successful API requires placing the end consumer at the center of the API strategy.
 However, it is essential to have a tool like MuleSoft's Anypoint Platform, which, in addition to facilitating construction, allows you to manage the entire API lifecycle.
 

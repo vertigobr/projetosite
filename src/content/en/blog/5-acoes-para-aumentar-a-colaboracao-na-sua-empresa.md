@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The goal of this post is to show the importance of collaboration within companies. It's important to remember that this collaboration can happen through events, portals, mobile applications, bulletin boards, and so on. It's good to emphasize that a portal platform (Learn more about PortalThis can certainly be very helpful in this collaboration process. Let's […]"
 categories: ["plataformas-digitais"]
 tags: ["colaboracao-liferay", "ferramenta-colaborativa", "fluig"]
-featuredImage: "/wp-content/uploads/2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
+featuredImage: "2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
 seo:
   title: "5 actions to increase business collaboration"
   description: "Collaboration in your company: Check out 5 tips to boost that collaboration! Read our blog and stay informed."
   canonical: "https://vertigo.com.br/en/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
+  ogImage: "2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
   robots: "index, follow"
 ---
 
@@ -33,7 +33,7 @@ Whenever someone from any team submits a report, answers one of the posted quest
 
 Use this channel to communicate good things happening within the company (good financial results, new clients, projects delivered on time, positive client feedback, and so on). Use your intranet for this; post a message on your intranet and share the positive results. Take the opportunity to do this in person as well.
 
-[![Add heading 1](/wp-content/uploads/2015/12/Add-heading-1.png)](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 4\. Launch projects and initiatives.
 

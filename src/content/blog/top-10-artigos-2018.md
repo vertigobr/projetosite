@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No ano passado a nossa produção de conteúdo do blog da Vertigo foi bastante intensa. Nossa equipe se empenhou para produzir conteúdos de qualidade que façam a diferença no dia-a-dia dos nossos leitores. Temas como APIs, Kubernets e DevOps estão entre os conteúdos de maior interesse do nosso público. Por isto, fizemos um TOP 10 […]"
 categories: ["blog"]
 tags: ["blog-da-vertigo-apis", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
+featuredImage: "2019/01/blog-da-Vertigo-2.png"
 seo:
   title: "O TOP 10 do blog da Vertigo em 2018 - Vertigo"
   description: "No ano passado, nossa produção de conteúdo do blog da Vertigo foi bastante intensa, nossa equipe se empenhou em levar ao leitor todas as novidades do mundo da transformação digital. Temas como APIs, Kubernets e DevOps estão entre os conteúdos de maior interesse do nosso público."
   canonical: "https://vertigo.com.br/top-10-artigos-2018/"
-  ogImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
+  ogImage: "2019/01/blog-da-Vertigo-2.png"
   robots: "index, follow"
 ---
 

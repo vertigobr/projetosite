@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Being connected means being available for new business opportunities, with greater contact with clients, business partners, and internal collaborators. Knowing how to build a good Portal (Learn more about PortalA good intranet is fundamental to the competitiveness of any business. Furthermore, a good intranet increases integration between departments, boosts employee productivity, and facilitates the dissemination […]"
 categories: ["plataformas-digitais"]
 tags: ["ibm", "integracao", "intranet", "liferay", "mobile", "plataforma-digital", "portal"]
-featuredImage: "/wp-content/uploads/2015/11/Liferay-Portal-01a.jpg"
+featuredImage: "2015/11/Liferay-Portal-01a.jpg"
 seo:
   title: "Liferay as a Portal Platform"
   description: "Liferay is a Java-based portal platform. There are many features and applications you can develop using this platform. Click here to learn more!"
   canonical: "https://vertigo.com.br/en/liferay-como-ferramenta-de-portal/"
-  ogImage: "/wp-content/uploads/2015/11/Liferay-Portal-01a.jpg"
+  ogImage: "2015/11/Liferay-Portal-01a.jpg"
   robots: "index, follow"
 ---
 
@@ -74,6 +74,6 @@ Liferay [Portal](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontai
 
 Liferay can be defined as a very complete portal tool, after all, it has appeared for the sixth consecutive year as a leader in Gartner's Magic Quadrant ( [click on this link to see the full publication ). Click on this link to learn about](https://www.liferay.com/pt/about-us/awards/gartnermq-portals) [Liferay](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) 's main features.
 
-[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Are you looking to build a portal but need expert help to determine the best tool for you? Talk to us, we can help you with this task!

@@ -9,18 +9,18 @@ author: "admin"
 excerpt: "The creation of APIs (Application Programming Interfaces) is becoming increasingly important for generating and scaling new businesses. It's important for both IT and business professionals. This is because, whether in your professional or personal life, you most likely consume several APIs daily. In this scenario, having problematic, confusing, or unintuitive interfaces (both from a programming […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade", "estavel", "mulesoft", "mundo-das-apis", "vertigo", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
+featuredImage: "2026/02/7-passos-para-criar-uma-api-confiavel.png"
 seo:
   title: "7 Steps to Creating a Trusted API | Vertigo Technology"
   description: "This post outlines 7 steps to creating a reliable API. New businesses that need scalability may also need an API!"
   canonical: "https://vertigo.com.br/en/7-passos-para-criar-uma-api-confiavel/"
-  ogImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
+  ogImage: "2026/02/7-passos-para-criar-uma-api-confiavel.png"
   robots: "index, follow"
 ---
 
 The creation of **APIs (Application Programming Interfaces)** is becoming increasingly important for generating and scaling new businesses. It's important for both IT and business professionals. This is because, whether in your professional or personal life, you most likely consume several APIs daily. In this scenario, having problematic, confusing, or unintuitive interfaces (both from a programming and graphical perspective) can ultimately harm the user experience and, consequently, the usability and scalability of this type of service, not to mention reputation. In today's post, we'll share 7 tips on how to build a reliable API and do a good job for your client. Also read: [Public or private API, how to choose?](https://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
 
-![](/wp-content/uploads/2016/06/Open-APIs-v5.png)
+![](../../../assets/img/2016/06/Open-APIs-v5.png)
 
 ## **1\. Research your target audience.**
 

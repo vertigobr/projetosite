@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "DevSecOps culture has become a major ally in protecting against cyberattacks and data kidnapping, better known as ransomware. This criminal practice has affected large companies and has been drawing the attention of managers and information security professionals around the world. The recent cases involving Lojas Renner and JBS, which had their online services and websites […]"
 categories: ["devsecops"]
 tags: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
+featuredImage: "2026/02/devsecops-protecao-contra-ransomware.png"
 seo:
   title: "DevSecOps: the key to protection against ransomware attacks - Vertigo"
   description: "See how the DevSecOps philosophy, present in Vertigo solutions, can save your data from ransomware attacks. Read more."
   canonical: "https://vertigo.com.br/en/devsecops-protecao-contra-ransomware/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
+  ogImage: "2026/02/devsecops-protecao-contra-ransomware.png"
   robots: "index, follow"
 ---
 

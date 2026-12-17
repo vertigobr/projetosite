@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Each area of ​​IT has its own terms and acronyms. Often, their meanings tend to vary depending on the professional you're talking to, due to their corporate background. Despite this, DevOps, DevSecOps, and NetOps have their particularities that allow for differentiation. Sometimes, acronyms can even overlap, causing even more confusion. Therefore, when it comes to […]"
 categories: ["devops"]
 tags: ["adotar-devops", "beneficios-de-devops", "devops", "devsecops", "netops"]
-featuredImage: "/wp-content/uploads/2021/04/DevOps-1200x675-1.jpg"
+featuredImage: "2021/04/DevOps-1200x675-1.jpg"
 seo:
   title: "Discover the difference between DevOps, DevSecOps, and NetOps - Vertigo"
   description: "DevOps is a combination of practices and tools that help increase your ability to continuously and efficiently evolve and improve products."
   canonical: "https://vertigo.com.br/en/descubra-a-diferenca-entre-devops-devsecops-netops/"
-  ogImage: "/wp-content/uploads/2021/04/DevOps-1200x675-1.jpg"
+  ogImage: "2021/04/DevOps-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -87,6 +87,6 @@ Besides official partners and representatives of Hashicorp in Brazil, We have a 
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

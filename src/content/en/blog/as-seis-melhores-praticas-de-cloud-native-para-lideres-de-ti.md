@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "As companies adopt new cloud technologies, they begin to face several challenges. This is mainly because there are disagreements between leaders and developers about what the priorities are – or should be – for cloud native migrations. There are several practices that developers want IT leaders to understand and apply to address the challenges faced […]"
 categories: ["transformacao-cloud-native"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "devops", "microsservicos", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/03/cloud-native-1200x675-1.jpg"
+featuredImage: "2021/03/cloud-native-1200x675-1.jpg"
 seo:
   title: "The six best cloud-native practices for IT leaders - Vertigo"
   description: "Primarily because there are disagreements between leaders and developers about what the priorities are—or should be—for cloud-native migrations."
   canonical: "https://vertigo.com.br/en/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
-  ogImage: "/wp-content/uploads/2021/03/cloud-native-1200x675-1.jpg"
+  ogImage: "2021/03/cloud-native-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -66,6 +66,6 @@ Did you like our content? [Talk to one of our experts](/en/us/) to discover how 
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

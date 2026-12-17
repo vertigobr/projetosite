@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Cloud native é um modelo de desenvolvimento de aplicações otimizado para a computação em nuvem. Funciona como um conjunto de microsserviços independentes, que ficam encapsulados e facilitam a migração para ambientes distintos. As vantagens da migração de infraestrutura para nuvem são várias, pois torna dinâmico o processo de construir e operar aplicações. A arquitetura cloud […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "transformacao-cloud-native"]
-featuredImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_Utilities_10-08-21-1.png"
+featuredImage: "2021/08/BLOG_ImgDestaque_Utilities_10-08-21-1.png"
 seo:
   title: "cloud-native-6-erros-mais-comuns"
   description: "Cloud Native - Veja como evitar os 6 erros mais comuns na hora de implementação da solução em nuvem. Leia o artigo e saiba mais."
   canonical: "https://vertigo.com.br/cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem/"
-  ogImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_Utilities_10-08-21-1.png"
+  ogImage: "2021/08/BLOG_ImgDestaque_Utilities_10-08-21-1.png"
   robots: "index, follow"
 ---
 

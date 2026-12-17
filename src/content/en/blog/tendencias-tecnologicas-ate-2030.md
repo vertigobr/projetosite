@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Digital transformation is advancing rapidly, driven by technologies such as Artificial Intelligence (AI), platform engineering, and API integration. Companies that invest in these innovations gain significant competitive advantages, optimizing operations, personalizing customer experiences, and ensuring the scalability of their services. With increasing digitalization, modern IT architectures are being developed to accelerate automation and system efficiency. […]"
 categories: ["apis", "ia", "platform-engineering"]
 tags: ["api", "ia", "platform-engineering"]
-featuredImage: "/wp-content/uploads/2025/02/Tendancias-Tecnologicas-ate-2030-O-Impacto-da-IA-Platform-Engineering-e-APIs-na-Inovacao-Empresarial.jpg"
+featuredImage: "2025/02/Tendancias-Tecnologicas-ate-2030-O-Impacto-da-IA-Platform-Engineering-e-APIs-na-Inovacao-Empresarial.jpg"
 featuredImageAlt: "Tendencias Tecnologicas até 2030. Gateways de APIs, IA e muito mais"
 seo:
   title: "Technology Trends until 2030 - API Gateways and much more"
   description: "The impact of AI, platform engineering, and APIs on business innovation are some of the trends in the technology market. Read more!"
   canonical: "https://vertigo.com.br/en/tendencias-tecnologicas-ate-2030/"
-  ogImage: "/wp-content/uploads/2025/02/Tendancias-Tecnologicas-ate-2030-O-Impacto-da-IA-Platform-Engineering-e-APIs-na-Inovacao-Empresarial.jpg"
+  ogImage: "2025/02/Tendancias-Tecnologicas-ate-2030-O-Impacto-da-IA-Platform-Engineering-e-APIs-na-Inovacao-Empresarial.jpg"
   robots: "index, follow"
 ---
 

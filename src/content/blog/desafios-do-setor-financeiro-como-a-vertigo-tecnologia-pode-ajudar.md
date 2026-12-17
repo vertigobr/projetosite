@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "O setor financeiro vive um paradoxo constante: ao mesmo tempo que lidera investimentos em inovação tecnológica, ainda enfrenta sérios gargalos internos, herdados de décadas de sistemas legados, burocracias operacionais e exigências regulatórias. Enquanto clientes exigem experiências digitais fluidas, rápidas e seguras, a infraestrutura por trás dos serviços financeiros muitas vezes trava a evolução. Ter um […]"
 categories: ["setor-financeiro"]
 tags: ["api", "devsecops"]
-featuredImage: "/wp-content/uploads/2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
+featuredImage: "2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
 featuredImageAlt: "Setor financeiro como a vertigo tecnologia pode ajudar"
 seo:
   title: "Desafios do setor financeiro, como a Vertigo Tecnologia pode ajudar - Vertigo"
   description: "Saiba como a Vertigo Tecnologia pode ajudar a sua empresa do setor financeiro a superar os principais desafios tecnológicos."
   canonical: "https://vertigo.com.br/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/"
-  ogImage: "/wp-content/uploads/2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
+  ogImage: "2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
   robots: "index, follow"
 ---
 
@@ -101,7 +101,7 @@ APIs não são apenas condutores de dados: elas organizam, formatam e expõem os
 
 Diante de tantos desafios, contar com o parceiro certo faz toda a diferença. Uma consultoria Kong API com experiência no setor financeiro, como a Vertigo Tecnologia, consegue acelerar o processo de modernização, reduzir riscos e evitar armadilhas técnicas comuns nesse tipo de ambiente.
 
-[![Case setor financeiro](/wp-content/uploads/2025/07/Case_bancario_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
+[](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 ### **Por que escolher uma consultoria com experiência em API Management**
 

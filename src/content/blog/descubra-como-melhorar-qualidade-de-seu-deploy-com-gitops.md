@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Um bom deploy é mandatório para o sucesso de uma equipe de desenvolvimento. Como profissional de TI, você deve estar acostumado a construir recursos para facilitar a vida de seus clientes. Porém, essas melhorias não agregam valor ao negócio até que estejam disponíveis para o usuário. Com a introdução do DevOps, os desenvolvedores assumiram ainda […]"
 categories: ["transformacao-cloud-native"]
 tags: ["adotar-devops", "cloud-native", "deploy", "gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/04/deploy-com-gitops-1200x675-1.jpg"
+featuredImage: "2021/04/deploy-com-gitops-1200x675-1.jpg"
 seo:
   title: "Descubra como melhorar a qualidade de seu deploy com GitOps - Vertigo"
   description: "Para que a sua TI tenha sucesso, equipes de desenvolvimento precisa realizar um bom deploy. Sabendo dessa importância, aprenda como melhorar a sua qualidade"
   canonical: "https://vertigo.com.br/descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops/"
-  ogImage: "/wp-content/uploads/2021/04/deploy-com-gitops-1200x675-1.jpg"
+  ogImage: "2021/04/deploy-com-gitops-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -118,6 +118,6 @@ Nós podemos te ajudar a realizar deploys com mais segurança e menos sobrecarga
 
 ## Saiba como realizar deploys frequentes com mais segurança e com menos sobrecarga com GitOps
 
-[![Kubernetes com GitOps](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
+[![Kubernetes com GitOps](../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

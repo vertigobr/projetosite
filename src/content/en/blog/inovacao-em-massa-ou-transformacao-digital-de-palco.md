@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "This article is an adapted translation of the original written by Saul Kaplan (“ So Many Corporate Innovation Labs, So Little Innovation ” ). The comments at the end are by André Fernandes , CTO of Vertigo Tecnologia. Everyone has already memorized the mantra: \"innovate to survive.\" In a rapidly transforming world, it is imperative […]"
 categories: ["novidades-na-ti"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
+featuredImage: "2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
 seo:
   title: "Mass Innovation or Stage-Based Digital Transformation? - Vertigo"
   description: "This article is an adapted translation of the original written by Saul Kaplan (“So Many Corporate Innovation Labs, So Little Innovation”). The comments at the end are by André Fernandes, CTO of Vertigo Tecnologia. Everyone has already memorized the mantra: “innovate to survive”. In a rapidly transforming world, it is imperative to be able to reinvent oneself […]"
   canonical: "https://vertigo.com.br/en/inovacao-em-massa-ou-transformacao-digital-de-palco/"
-  ogImage: "/wp-content/uploads/2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
+  ogImage: "2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
   robots: "index, follow"
 ---
 

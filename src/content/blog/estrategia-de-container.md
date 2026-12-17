@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Conteinerização de aplicações é uma tendência que vem crescendo a passos largos conforme se consolidam os métodos ágeis de construção de software, DevOps e microsserviços em containers. Porém, muitos times de TI têm dúvidas sobre como implantar uma estratégia de container bem-sucedida. Por isto, preparamos este artigo que tem a finalidade de compartilhar as melhores […]"
 categories: ["blog", "devops"]
 tags: ["conteiner", "conteineres-docker", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
+featuredImage: "2026/02/estrategia-de-container.png"
 seo:
   title: "Como montar uma estratégia de container bem-sucedida - Vertigo"
   description: "Conteinerização de aplicações vem crescendo a passos largos conforme se consolidam os métodos ágeis de construção de software, DevOps e microserviços em containers. Porém, muitos times de TI tem dúvidas sobre como implantar uma estratégia de contêiner bem-sucedida. Conheça as melhores práticas aqui."
   canonical: "https://vertigo.com.br/estrategia-de-container/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
+  ogImage: "2026/02/estrategia-de-container.png"
   robots: "index, follow"
 ---
 
@@ -74,7 +74,7 @@ E aí, gostou destas dicas?
 
 Se sim, não deixe de conferir o ebook abaixo com as principais dúvidas que os líderes de TI tem sobre Docker!
 
-[![O que os lideres de TI querem saber sobre Docker CTA 1](/wp-content/uploads/2018/10/O-que-os-lideres-de-TI-querem-saber-sobre-Docker-CTA-1.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---
 

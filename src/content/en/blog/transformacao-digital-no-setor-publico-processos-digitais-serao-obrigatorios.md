@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Investment in innovation and digital transformation within the public sector continues to be a growing trend and has now also reached the legal field and its courts. Starting March 1, 2022, Brazilian courts will no longer be able to distribute cases in physical form. The new rule mandates that all cases be 100% digital. This […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
+featuredImage: "2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
 seo:
   title: "Digital Transformation in the Public Sector: 100% Digital Processes Will Be Mandatory"
   description: "Digital transformation in the public sector: digital processes will be mandatory, according to the CNJ! Read our article and find out!"
   canonical: "https://vertigo.com.br/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
-  ogImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
+  ogImage: "2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
   robots: "index, follow"
 ---
 

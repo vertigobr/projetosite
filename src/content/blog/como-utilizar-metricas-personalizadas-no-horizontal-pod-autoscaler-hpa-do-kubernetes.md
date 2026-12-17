@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Introdução às métricas personalizadas no HPA As métricas personalizadas são indicadores de desempenho definidos pelo usuário que estendem as métricas de recursos padrão (por exemplo, CPU e memória) suportadas pelo Horizontal Pod Autoscaler (HPA) no Kubernetes. Por padrão, o HPA baseia suas decisões de dimensionamento nas solicitações de recursos do pod, que representam os recursos […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
+featuredImage: "2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
 seo:
   title: "Como utilizar métricas personalizadas no Horizontal Pod Autoscaler (HPA) do Kubernetes - Vertigo"
   description: "Veja como utilizar as como utilizar métricas personalizadas no Horizontal Pod Autoscaler (HPA) do Kubernetes. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
+  ogImage: "2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -70,4 +70,4 @@ Converse com o nosso time de especialistas, tire suas dúvidas e tenha ao seu al
 
 *Conteúdo técnico assinado pelo nosso Analista DevOps, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-300x100.png)
+

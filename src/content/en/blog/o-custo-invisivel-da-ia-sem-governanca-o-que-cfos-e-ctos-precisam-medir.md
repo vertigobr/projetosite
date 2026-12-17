@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Financial institutions and insurance companies have accelerated the adoption of artificial intelligence in recent technology investment cycles. Even so, few can answer with the same clarity how much value this investment has actually generated. Understanding this gap is the first step in transforming adoption into measurable results. Executive committees often track the volume of licenses, […]"
 categories: ["ia", "setor-de-seguros", "setor-financeiro"]
 tags: ["ia", "setor-de-seguros", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/07/O-custo-invisivel-da-IA-sem-governanca.png"
+featuredImage: "2026/07/O-custo-invisivel-da-IA-sem-governanca.png"
 featuredImageAlt: "Como resolver alto custo de escalar em IA"
 seo:
   title: "The invisible cost of AI without governance: what CFOs and CTOs need to measure before scaling - Vertigo"
   description: "Without AI governance, companies don't know if adoption has generated real value. See what CFOs and CTOs should measure before scaling."
   canonical: "https://vertigo.com.br/en/o-custo-invisivel-da-ia-sem-governanca-o-que-cfos-e-ctos-precisam-medir/"
-  ogImage: "/wp-content/uploads/2026/07/O-custo-invisivel-da-IA-sem-governanca.png"
+  ogImage: "2026/07/O-custo-invisivel-da-IA-sem-governanca.png"
   robots: "index, follow"
 ---
 

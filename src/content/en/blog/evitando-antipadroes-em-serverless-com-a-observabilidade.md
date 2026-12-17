@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Serverless applications offer opportunities that are transforming the way we think about cloud native development. The days of worrying about a complex and fragile cloud infrastructure are coming to an end. All these responsibilities are increasingly being delegated to a vendor, allowing you to focus on your business logic. However, as we place more responsibilities […]"
 categories: ["observabilidade"]
 tags: ["cloud-native", "observabilidade", "serverless", "serverless-container", "ti-moderna", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/evitando-antipadroes-em-serverless-com-a-observabilidade.png"
+featuredImage: "2026/02/evitando-antipadroes-em-serverless-com-a-observabilidade.png"
 seo:
   title: "Avoiding anti-patterns in serverless architecture with observability - Vertigo"
   description: "We analyze some of the key anti-patterns unique to serverless and describe how the right observability strategy can mitigate this impact."
   canonical: "https://vertigo.com.br/en/evitando-antipadroes-em-serverless-com-a-observabilidade/"
-  ogImage: "/wp-content/uploads/2026/02/evitando-antipadroes-em-serverless-com-a-observabilidade.png"
+  ogImage: "2026/02/evitando-antipadroes-em-serverless-com-a-observabilidade.png"
   robots: "index, follow"
 ---
 
@@ -74,6 +74,6 @@ Did you enjoy our content? Would you like to know how to introduce the concept o
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A forma como a Administração Pública lida com os dados que tem, e como esses dados são expostos ao público tem um grande impacto não só na transparência mas na qualidade dos serviços disponibilizadas aos cidadãos e até mesmo para as empresas e negócios locais. Esse assunto aponta para o que entendemos como Cidades Inteligentes. […]"
 categories: ["mundo-das-apis", "plataformas-digitais"]
 tags: ["carioca-digital", "cidades-inteligentes", "rio-de-janeiro", "smart-city"]
-featuredImage: "/wp-content/uploads/2016/02/smart-city-2.png"
+featuredImage: "2016/02/smart-city-2.png"
 seo:
   title: "O Governo, os dados e as Cidades Inteligentes."
   description: "Muitas cidades estão descobrindo como usar os dados - através de APIs - a seu favor, estimulando a inovação à prestação de serviços públicos"
   canonical: "https://vertigo.com.br/o-governo-os-cidadaos-e-os-dados/"
-  ogImage: "/wp-content/uploads/2016/02/smart-city-2.png"
+  ogImage: "2016/02/smart-city-2.png"
   robots: "index, follow"
 ---
 

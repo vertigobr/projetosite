@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No cenário atual, as empresas buscam constantemente formas de otimizar seus processos e reduzir custos, sem abrir mão da qualidade dos serviços e produtos oferecidos. Para isso, muitas vezes é necessário contar com soluções tecnológicas que permitam automatizar tarefas e escalar o negócio. Nesse sentido, os gateways de API têm se tornado cada vez mais […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
+featuredImage: "2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
 seo:
   title: "Como reduzir a alta demanda computacional com gateways de API - Vertigo"
   description: "Neste artigo, abordaremos os impactos da alta demanda computacional na operação de TI das empresas, bem como as vantagens que os gateways de API podem oferecer quando utilizados de forma correta."
   canonical: "https://vertigo.com.br/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api/"
-  ogImage: "/wp-content/uploads/2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
+  ogImage: "2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
   robots: "index, follow"
 ---
 

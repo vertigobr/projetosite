@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Você utiliza ferramentas DevOps? Adotar a prática DevOps no desenvolvimento de projetos de TI representa uma mudança cultural que envolve toda organização e está intimamente ligada à transformação digital para empresas do setor de tecnologia. Tendo como objetivo garantir mais qualidade e segurança para as equipes de infraestrutura e desenvolvimento, a implementação do DevOps realiza […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
+featuredImage: "2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
 seo:
   title: "Ferramentas DevOps: 5 dicas para você utilizar em 2022 - Vertigo"
   description: "Ferramentas DevOps: veja 5 dicas para você utilizar na sua empresa. Leia mais conteúdos sobre tecnologias em nosso blog."
   canonical: "https://vertigo.com.br/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/"
-  ogImage: "/wp-content/uploads/2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
+  ogImage: "2026/02/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Os chatbots ganharam grande destaque com a popularização da inteligência artificial, sendo amplamente incorporados no mundo da TI, setor em que as demandas são tão dinâmicas quanto os avanços tecnológicos. Dessa forma, o chatbot tornou-se um poderoso aliado para a melhoria de desempenho dos times de TI. Muito além de um mero assistente virtual, os […]"
 categories: ["chatbot", "take-blip"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2023/10/blog_imagem_chatbots.jpg"
+featuredImage: "2023/10/blog_imagem_chatbots.jpg"
 seo:
   title: "Chatbots: Como podem melhorar o desempenho do time de TI? - Vertigo"
   description: "Confira como os chatbots podem otimizar os resultados dos times de TI através de integrações de APIs bem executadas. Leia mais!"
   canonical: "https://vertigo.com.br/chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti/"
-  ogImage: "/wp-content/uploads/2023/10/blog_imagem_chatbots.jpg"
+  ogImage: "2023/10/blog_imagem_chatbots.jpg"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Technological debt is still very much felt today in companies of all sizes, such as banks, start ups, and even so called \"born cloud\" companies, that is, those that were born in an environment conducive to digital innovation. This technological debt brings several disadvantages to companies, leaving them with a significant deficit when it comes […]"
 categories: ["cloud-native"]
 tags: ["nuvem"]
-featuredImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
+featuredImage: "2022/09/Debito_Tecnologico.png"
 seo:
   title: "Technology Debt: Understand why it hinders innovation - Vertigo"
   description: "Technology Debt - Learn why companies struggle with innovation and the creation of new products. Read more on our blog."
   canonical: "https://vertigo.com.br/en/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-  ogImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
+  ogImage: "2022/09/Debito_Tecnologico.png"
   robots: "index, follow"
 ---
 

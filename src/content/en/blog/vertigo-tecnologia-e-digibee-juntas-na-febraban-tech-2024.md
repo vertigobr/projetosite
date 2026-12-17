@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Febraban Tech 2024 is approaching and promises to be an unmissable event for everyone who wants to transform their business and stay up to date on the latest technological innovations in the financial sector. And this year, Vertigo Tecnologia and Digibee will be present as official sponsors. Febraban Tech, one of the largest technology and […]"
 categories: ["a-vertigo"]
 tags: ["digibee", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2024/06/FebrabanTech2024.png"
+featuredImage: "2024/06/FebrabanTech2024.png"
 featuredImageAlt: "Vertigo Tecnologia e Digibee no Febraban Tech 2024"
 seo:
   title: "Vertigo Tecnologia and Digibee Together at Febraban Tech 2024 - Vertigo"
   description: "Febraban Tech 2024: Vertigo Tecnologia and Digibee will be present at the largest technology and innovation event in the market! Check it out!"
   canonical: "https://vertigo.com.br/en/vertigo-tecnologia-e-digibee-juntas-na-febraban-tech-2024/"
-  ogImage: "/wp-content/uploads/2024/06/FebrabanTech2024.png"
+  ogImage: "2024/06/FebrabanTech2024.png"
   robots: "index, follow"
 ---
 

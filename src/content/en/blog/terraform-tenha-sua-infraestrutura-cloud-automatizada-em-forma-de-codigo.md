@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Have you heard of Terraform and its features? It's no secret that many companies have struggled to manage their cloud infrastructure at some level. HashiCorp's Terraform is an open source tool that enables the creation and modification of multiple versions of Infrastructure as Code (IaC) through secure and efficient processes. Widely used in DevOps culture, […]"
 categories: ["cloud-native", "hashicorp"]
 tags: ["hashicorp", "terraform"]
-featuredImage: "/wp-content/uploads/2022/04/BLOG_ImgDestaque_06-04-22.png"
+featuredImage: "2022/04/BLOG_ImgDestaque_06-04-22.png"
 featuredImageAlt: "Terraform, sua infraestrutura como código."
 seo:
   title: "Terraform: Get your cloud infrastructure automated in code - Vertigo"
   description: "Terraform: Get your infrastructure as code. Learn about the advantages of the tool developed by HashiCorp and how to implement it."
   canonical: "https://vertigo.com.br/en/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/"
-  ogImage: "/wp-content/uploads/2022/04/BLOG_ImgDestaque_06-04-22.png"
+  ogImage: "2022/04/BLOG_ImgDestaque_06-04-22.png"
   robots: "index, follow"
 ---
 

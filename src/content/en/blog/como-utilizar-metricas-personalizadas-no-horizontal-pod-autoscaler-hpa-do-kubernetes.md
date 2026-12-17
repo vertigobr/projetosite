@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Custom metrics are user defined performance indicators that extend the standard resource metrics (e.g., CPU and memory) supported by the Horizontal Pod Autoscaler (HPA) in Kubernetes. By default, HPA bases its scaling decisions on pod resource requests, which represent the minimum resources required for the pod to run. However, this approach may not be ideal […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
+featuredImage: "2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
 seo:
   title: "How to use custom metrics in Kubernetes Horizontal Pod Autoscaler (HPA) - Vertigo"
   description: "Learn how to use custom metrics in Kubernetes' Horizontal Pod Autoscaler (HPA). Read more on our blog."
   canonical: "https://vertigo.com.br/en/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
+  ogImage: "2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -68,4 +68,4 @@ Talk to our team of experts, get your questions answered, and have access to the
 
 *Technical content authored by our DevOps Analyst, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-300x100.png)
+

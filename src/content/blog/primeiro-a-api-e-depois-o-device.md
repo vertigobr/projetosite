@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O desenvolvimento de aplicativos vem sendo moldado com tanta intensidade pelas tendências de dispositivos móveis nos últimos anos, que tornou-se comum muitas empresas focarem primeiramente em tablets e smartphones, naquilo que passamos a chamar de “mobile first”. Embora essa seja uma abordagem acertada para os  dias atuais, uma certa falta de planejamento tem feito com […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-first", "internet-das-coisas", "iot", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2016/03/Xbox-Music-API-Integration.png"
+featuredImage: "2016/03/Xbox-Music-API-Integration.png"
 seo:
   title: "Primeiro a API e depois o Device!"
   description: "Desenvolvedores apoiam fortemente a abordagem API-First, porque elimina configurações redundantes e retrabalho de projeto. Pense na API e depois no Device!"
   canonical: "https://vertigo.com.br/primeiro-a-api-e-depois-o-device/"
-  ogImage: "/wp-content/uploads/2016/03/Xbox-Music-API-Integration.png"
+  ogImage: "2016/03/Xbox-Music-API-Integration.png"
   robots: "index, follow"
 ---
 

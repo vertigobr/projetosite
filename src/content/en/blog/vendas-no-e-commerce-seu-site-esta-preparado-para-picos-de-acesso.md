@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "For many e commerce businesses, sales during special dates and promotions are crucial for annual revenue. Therefore, significant investments are made in digital media during these times. The best discounts and conditions are developed to attract more customers using sponsored link strategies, precisely to increase website traffic, in addition to other strategies. But will this […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "liferay", "mulesoft", "performance-digital", "uem", "wso2"]
-featuredImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
+featuredImage: "2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
 seo:
   title: "E-commerce sales: Is your website prepared for traffic spikes? - Vertigo"
   description: "For many e-commerce businesses, sales on special dates and promotions are crucial for annual revenue. Is your website prepared for this?"
   canonical: "https://vertigo.com.br/en/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
-  ogImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
+  ogImage: "2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
   robots: "index, follow"
 ---
 

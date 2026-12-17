@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Connectivity is truly impressive and is becoming increasingly widespread throughout the world. Through it, we can buy, publish, comment, and perform so many other functions that facilitate our personal and professional routines, virtually. We do this from anywhere, whether from our computer or mobile devices. Government APIs give us access to some interesting data, as […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-e-governo", "api-federal", "api-governo-federal", "carioca-digital", "educacao", "transparencia"]
-featuredImage: "/wp-content/uploads/2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
+featuredImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
 seo:
   title: "The Government and its APIs - They are also useful for the public sector!"
   description: "With advancements in information technology within the private sector, we can highlight some government APIs that utilize interesting data that can aid in the strategic planning of society and businesses. Learn all about it here!"
   canonical: "https://vertigo.com.br/en/como-apis-podem-ser-uteis-para-o-governo/"
-  ogImage: "/wp-content/uploads/2026/02/como-apis-podem-ser-uteis-para-o-governo.png"
+  ogImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo.png"
   robots: "index, follow"
 ---
 
@@ -78,6 +78,6 @@ How about learning more about this? Below we'll list some essential resources fo
 
 Feel free to comment on the content presented in the box below. How about learning even more? **Download our paper and see how an API Strategy can help create a 360-degree view of the customer and radically impact company results.**
 
-[![Criando uma Visao Unica CTA](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Criando uma Visao Unica CTA](../../../assets/img/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *

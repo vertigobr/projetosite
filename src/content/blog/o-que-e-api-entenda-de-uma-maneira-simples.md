@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A sigla API corresponde às palavras em inglês “Application Programming Interface“. No português “Interface de Programação de Aplicações”. Elas são uma forma de integrar sistemas, possibilitando benefícios como a segurança dos dados, facilidade no intercâmbio entre informações com diferentes linguagens de programação e a monetização de acessos. Vamos nos aprofundar mais abaixo para entendermos melhor […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-google", "integracao-de-sistemas", "mulesoft", "o-que-apis", "o-que-e-api", "o-que-sao-apis", "vertigo", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
+featuredImage: "2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
 seo:
   title: "O que é API? Entenda de uma maneira simples"
   description: "Uma API permite que aconteça troca de informações entre dois ou mais sistemas. Nosso artigo mergulha no assunto, falando detalhadamente sobre a tecnologia e citando exemplos famosos. Além disso, temos um super material que te ensinará a modernizar seus sistemas legados com APIs. Venha com a gente!"
   canonical: "http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples"
-  ogImage: "/wp-content/uploads/2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
+  ogImage: "2018/03/O-que-e-API_-Entenda-de-uma-maneira-simples.png"
   robots: "index, follow"
 ---
 
@@ -38,7 +38,7 @@ As possibilidades disponibilizadas pelo uso das APIs proporcionam para os desenv
 
 ## **Vantagens da Integração por APIs**
 
-![](/wp-content/uploads/2018/03/Vantagens-da-Integracao-por-APIs-e1519935308310-768x727-1.jpg)
+![](../../assets/img/2018/03/Vantagens-da-Integracao-por-APIs-e1519935308310-768x727-1.jpg)
 
 A essa altura você já deve estar convencido de que as **Interfaces de Programação de Aplicações** são muito benéficas e úteis, podendo ser utilizadas para um leque de soluções. Mas quais são as razões que tornam as integrações através de APIs mais interessantes que outros tipos? Veja algumas razões abaixo:
 
@@ -116,19 +116,19 @@ Companhias como Ebay, Salesforce, Amazon e, um pouco mais tarde, o Twitter, enxe
 
 ### **Salesforce**
 
-![](/wp-content/uploads/2018/03/imagem-API-Salesforce-768x538-1.png)
+
 
 A primeira API foi da Salesforce, que disponibilizava um serviço de automação de força de vendas. Ela oferecia a equipes de vendas externas uma ferramenta para que pudessem tomar decisões relativas aos respectivos objetivos. A Salesforce identificava as necessidades dos clientes para compartilhar dados através de seus diferentes tipos de negócios.
 
 ### **Ebay**
 
-![](/wp-content/uploads/2018/03/API-Ebay-768x307-1.png)
+![](../../assets/img/2018/03/API-Ebay-768x307-1.png)
 
 A empresa Ebay é até hoje um dos maiores sites de compra e venda de produtos. A API desse colosso do e-commerce mundial também foi criada em 2000, tendo como objetivo a busca pela facilitação de negócios como propósito central. A aplicação foi responsável pela padronização da forma como as aplicações se integravam com a Ebay, tornando mais fácil para parceiros e desenvolvedores a produção de negócios dentro do ambiente do Ebay.
 
 ### **Twitter**
 
-![](/wp-content/uploads/2018/03/API-Twitter-300x242-1.png)
+
 
 Enquanto os exemplos anteriores foram ligadas a melhora em processos de compra e venda, o Twitter focou sua API explorando sua capacidade de promover a comunicação e sharing de conteúdo. Diversos sites, em 2006, quando a aplicação foi criada, utilizaram o Twitter (e utilizam até hoje) como forma de compartilhamento de páginas dentro do microblog mais popular da internet.
 
@@ -142,7 +142,7 @@ O aprendizado não para por aqui!
 
 Fique à vontade para comentar sobre os conteúdos na caixa abaixo. **É hora de avançar nos seus conhecimentos sobre API.** Estamos disponibilizando um super material que vai te dar uma visão bastante estratégica sobre esse assunto importantíssimo chamado: “*Como usar APIs para modernizar seus sistemas legados*“. **Clique na imagem abaixo para ter acesso ao material.**
 
-[![Como usar APIs para modernizar seus sistemas legados CTA 1](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Como usar APIs para modernizar seus sistemas legados CTA 1](../../assets/img/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até logo!
 

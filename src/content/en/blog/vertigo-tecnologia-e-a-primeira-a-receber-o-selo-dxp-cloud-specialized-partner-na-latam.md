@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Vertigo Tecnologia is the first company in the Liferay partner ecosystem in Latin America and the second in the world to achieve the DXP Cloud Specialized Partner Seal. This recognition positions the company as a global benchmark for large companies in the market seeking to create digital experiences for their digital transformation with the support […]"
 categories: ["a-vertigo"]
 tags: ["cloud", "dxp", "liferay", "liferay-dxp", "plataforma-dxp", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/11/dxp-cloud.jpg"
+featuredImage: "2020/11/dxp-cloud.jpg"
 seo:
   title: "Vertigo Tecnologia is the first to receive the DXP Cloud Specialized Partner seal in Latin America - Vertigo"
   description: "Earning the DXP Cloud Specialized Partner badge was quite a challenge, but it was certainly a great source of pride for the entire team."
   canonical: "https://vertigo.com.br/en/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/"
-  ogImage: "/wp-content/uploads/2020/11/dxp-cloud.jpg"
+  ogImage: "2020/11/dxp-cloud.jpg"
   robots: "index, follow"
 ---
 
@@ -39,6 +39,6 @@ Specifically built for our leading digital experience platform, Liferay DXP Clou
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/Vertigo-Tecnologia-is-the-first-to-receive-the-DXP-Cloud-Specialized-Partner-seal-in-Latin-America./)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/Vertigo-Tecnologia-is-the-first-to-receive-the-DXP-Cloud-Specialized-Partner-seal-in-Latin-America./)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

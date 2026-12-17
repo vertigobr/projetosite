@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "We've compiled a list of 8 websites to help you find APIs that run various types of solutions in building your IT project. In addition, we've also reviewed each site to guide you. If you already know what an API is , check out this content to learn how an API Gateway and an API […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-for-that", "api-hound", "api-ideal", "apis-io", "azure-marketplace", "exicon", "google-apis-discovery-service", "programmableweb", "publicapis-com"]
-featuredImage: "/wp-content/uploads/2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
+featuredImage: "2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
 seo:
   title: "8 amazing websites to find the ideal API for your business."
   description: "Let's highlight 8 websites that help you find APIs from various companies, serving a wide range of functionalities. For those who already know what an API is, this content is a real treat. Check it out here!"
   canonical: "https://vertigo.com.br/en/8-sites-para-encontrar-apis-ideal-para-voce/"
-  ogImage: "/wp-content/uploads/2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
+  ogImage: "2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
   robots: "index, follow"
 ---
 
@@ -32,7 +32,7 @@ Upon accessing the website, the user has access to announcements related to Appl
 
 By accessing the page, you have the opportunity to take advantage **of the world's largest API directory** ! In addition, the site also catalogs mashups and development tools for SDKs, frameworks, libraries, and code samples.
 
-[![PW](/wp-content/uploads/2018/03/PW.png)](http://www.programmableweb.com)
+[![PW](../../../assets/img/2018/03/PW.png)](http://www.programmableweb.com)
 
 They also produce their own content about APIs, publishing articles on updates, code tutorials, comments, etc. Through internal data and market research, they also provide relevant content on [the API Economics](https://blog.vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/?_fs=c9fcaf60-1bbe-4917-9b91-b09869a8dc77) . It's worth adding this site to your favorites!
 
@@ -42,7 +42,7 @@ Visitors can search and compare the functionalities between the various existing
 
 It's possible to include brief descriptions and links to the documentation from the developers. If you want to create your own API and don't have any to use as a reference, you're likely to find a solution to get your project started.
 
-[![publicapis.com API discovery nordic apis](/wp-content/uploads/2018/03/publicapis.com-API-discovery-nordic-apis-1024x634-1.png)](https://www.publicapis.com/)
+[![publicapis.com API discovery nordic apis](../../../assets/img/2018/03/publicapis.com-API-discovery-nordic-apis-1024x634-1.png)](https://www.publicapis.com/)
 
 Visitors can also suggest new application programming interfaces to expand the directory.
 
@@ -52,13 +52,13 @@ This site is maintained by 3Scale, API Evangelist, and API Tools. They use metad
 
 The website is a leading reference in the technology world and is listed as one of the top reliable search sources for experts. 
 
-[![apis.io API discovery nordic apis](/wp-content/uploads/2018/03/apis.io-API-discovery-nordic-apis.png)](http://apis.io/)
+[![apis.io API discovery nordic apis](../../../assets/img/2018/03/apis.io-API-discovery-nordic-apis.png)](http://apis.io/)
 
 ## **4:** [**Algorithm**](https://algorithmia.com/algorithms)
 
 The site's highlight is the possibility for mathematicians to make their algorithms available for the development of intelligent tools. Solutions for integrating applications using machine learning in the areas of audio, video, and mathematics are leveraged in other projects. This makes the site an excellent repository of APIs.
 
-[![algorithmia](/wp-content/uploads/2018/03/algorithmia.png)](https://algorithmia.com/algorithms)
+[](https://algorithmia.com/algorithms)
 
 ## **5:** [**Product Hunt**](https://www.producthunt.com/#!/s/posts/api)
 
@@ -66,7 +66,7 @@ Through a collaborative community similar to Reddit, various APIs are shared and
 
 For those seeking an informative environment with up-to-date information, the site is an excellent option in the search for smart solutions.
 
-[![producthunt](/wp-content/uploads/2018/03/producthunt.png)](https://www.producthunt.com/)
+[![producthunt](../../../assets/img/2018/03/producthunt.png)](https://www.producthunt.com/)
 
 ## 6: [Google APIs Discovery Service](https://developers.google.com/discovery/)
 
@@ -74,7 +74,7 @@ This website brings together various Google APIs and returns data about them thr
 
 The user experience is enhanced through an explanatory video during access. It's worth checking out!
 
-[![google apis discovery](/wp-content/uploads/2018/03/google-apis-discovery.png)](https://developers.google.com/discovery/)
+[![google apis discovery](../../../assets/img/2018/03/google-apis-discovery.png)](https://developers.google.com/discovery/)
 
 ## **7:** [**API Harmony**](https://apiharmony-open.mybluemix.net/public)
 
@@ -82,7 +82,7 @@ Browse IBM's API directories and discover solutions that meet your needs in a va
 
 The site is organized into lists and highlights the most popular APIs; in addition, it has a space for discussion between developers and GitHub projects.
 
-[![apiharmony](/wp-content/uploads/2018/03/apiharmony.png)](https://apiharmony-open.mybluemix.net/public)
+[](https://apiharmony-open.mybluemix.net/public)
 
 **8:** [**Azure Marketplace**](https://docs.microsoft.com/pt-br/azure/?product=featured) **by Microsoft**
 
@@ -90,7 +90,7 @@ These are APIs that revolve around Microsoft Azure, a platform dedicated to runn
 
 The API can be accessed for various solutions, including Azure Kubernetes. If you are a developer, you will find quality material while browsing the website.
 
-[![azure microsoft nordic apis](/wp-content/uploads/2018/03/azure-microsoft-nordic-apis.png)](https://docs.microsoft.com/pt-br/azure/?product=featured)
+[![azure microsoft nordic apis](../../../assets/img/2018/03/azure-microsoft-nordic-apis.png)](https://docs.microsoft.com/pt-br/azure/?product=featured)
 
 ## **I want to know more about APIs!**
 
@@ -100,6 +100,6 @@ It's interesting that the thinking regarding the use of an **API** is the same a
 
 Feel free to comment on the content in the box below. If you want to stay up-to-date with our blog, subscribe to our newsletter and personalize your content with us! **By clicking on the image below, you will start receiving our blog's news in your email.** All according to your subject preferences.
 
-[![CTAs CONTEUDO PERSONALIZADO](/wp-content/uploads/2018/03/CTAs-CONTEUDO-PERSONALIZADO.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CTAs CONTEUDO PERSONALIZADO](../../../assets/img/2018/03/CTAs-CONTEUDO-PERSONALIZADO.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 *Text inspired by: Nordic APIs*

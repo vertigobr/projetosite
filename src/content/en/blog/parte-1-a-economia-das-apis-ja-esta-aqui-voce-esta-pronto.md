@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Let's talk about the magic that happens in the world of APIs, in two parts. By the end, you'll see that thinking about an API is more common than you might imagine. And thinking about the digital world without thinking about APIs might not be a good solution. Companies that originally developed in the digital […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-mobile", "economia-das-apis", "saas"]
-featuredImage: "/wp-content/uploads/2015/10/api_inter_pro.png"
+featuredImage: "2015/10/api_inter_pro.png"
 seo:
   title: "[Part 1] The API Economy is already here! Are you ready?"
   description: "Let's talk about the magic that happens in the world of APIs, in two parts. By the end, you'll see that thinking about an API is more common than you might imagine."
   canonical: "https://vertigo.com.br/en/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/"
-  ogImage: "/wp-content/uploads/2015/10/api_inter_pro.png"
+  ogImage: "2015/10/api_inter_pro.png"
   robots: "index, follow"
 ---
 

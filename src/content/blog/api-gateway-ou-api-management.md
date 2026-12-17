@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "As APIs revolucionam o mundo da integração de sistemas e são grandes protagonistas da nossa era de Transformação Digital. Elas são as intérpretes responsáveis por proporcionar o diálogo entre diferentes tipos de plataformas tecnológicas. Se você acompanha nosso blog com frequência, já sabe o potencial dessa tecnologia. O que é API: Entenda de uma maneira […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-gateway", "api-management", "api-manager", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/api-gateway-ou-api-management.png"
+featuredImage: "2026/02/api-gateway-ou-api-management.png"
 seo:
   title: "API Gateway ou API Manager - Saiba aqui a diferença"
   description: "Você sabia que as APIs podem ter diferentes tipos e funcionalidades? Saiba que elas possuem e o entendimento quanto a isso faz total diferença. Tudo isso com segurança e eficiência, podendo potencializar diversos tipos de negócios. Descubra aqui o que é API Manager e API Gateway!"
   canonical: "https://vertigo.com.br/api-gateway-ou-api-management/"
-  ogImage: "/wp-content/uploads/2026/02/api-gateway-ou-api-management.png"
+  ogImage: "2026/02/api-gateway-ou-api-management.png"
   robots: "index, follow"
 ---
 
@@ -92,6 +92,6 @@ Temos muitos conteúdos em nossa página que são excelentes para compreender o 
 
 Fique à vontade para comentar sobre os conteúdos na caixa abaixo. Já que você chegou até aqui, **temos um super presente para você!** Avance nos seus conhecimentos sobre API com nosso paper: Como as APIs podem modernizar seus legados. **Clique na imagem abaixo para baixar!**
 
-[![Como usar APIs para modernizar seus sistemas legados CTA 1](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Como usar APIs para modernizar seus sistemas legados CTA 1](../../assets/img/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---

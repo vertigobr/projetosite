@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "GitOps is based on DevOps, with Git as a single source for declarative infrastructure and system wide applications. Kubernetes is an example of a modern, declarative tool that allows the entire set of configuration files to be version controlled within Git, meaning an entire infrastructure can be replicated on it. During the execution of our […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "git", "gitops", "kubernetes", "observabilidade", "transformacao-cloud-native", "weave-kubernetes", "weaveworks", "wkp"]
-featuredImage: "/wp-content/uploads/2021/02/Gitops-kubernetes.png"
+featuredImage: "2021/02/Gitops-kubernetes.png"
 seo:
   title: "How GitOps delivers high speed for Kubernetes - Vertigo"
   description: "Managing clusters consistently across a heterogeneous infrastructure can be difficult—and error-prone—without the simplicity and automation that GitOps provides."
   canonical: "https://vertigo.com.br/en/como-gitops-oferece-alta-velocidade-para-kubernetes/"
-  ogImage: "/wp-content/uploads/2021/02/Gitops-kubernetes.png"
+  ogImage: "2021/02/Gitops-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -105,6 +105,6 @@ Do you have questions about what you need to create a cloud-native platform? [Co
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 
-[![Kubernetes com GitOps](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Kubernetes com GitOps](../../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

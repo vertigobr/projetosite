@@ -5,6 +5,7 @@ import PageHero from "../components/ds/PageHero.astro";
 import Section from "../components/ds/Section.astro";
 import Badge from "../components/ds/Badge.astro";
 import Button from "../components/ds/Button.astro";
+import Img from "../components/ds/Img.astro";
 import Icon from "../components/ds/Icon.astro";
 import MaterialCard from "../components/ds/MaterialCard.astro";
 import { categoryOptions, materiais } from "../lib/materiais";
@@ -28,7 +29,7 @@ const copy = en
   </PageHero>
   <Section>
     <article class="case">
-      {image && <img class="cover" src={image} alt="" width="847" height="1024" />}
+      {image && <Img class="cover" src={image} alt="" widths={[360, 720]} sizes="360px" loading="eager" />}
       <div class="text">
         {description && <p class="t-lead">{description}</p>}
         <div class="prose"><slot /></div>
@@ -47,7 +48,7 @@ const copy = en
 <style>
   .badges { display: flex; flex-wrap: wrap; gap: var(--space-2); }
   .case { display: grid; gap: var(--space-8); align-items: start; }
-  .cover { width: 100%; max-width: 360px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: var(--radius-lg); background: var(--surface-subtle); }
+  :global(.cover) { width: 100%; max-width: 360px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: var(--radius-lg); background: var(--surface-subtle); }
   .text { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; }
   .text .t-lead { margin: 0; }
   .prose { max-width: 68ch; }

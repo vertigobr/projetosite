@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Estamos de volta à Vertigo Tecnologia após uma semana em Copenhagen (Dinamarca), onde aconteceu a edição européia da DockerCon. Duas mochilas lotadas de brindes e adesivos fizeram a alegria de nossas equipes. Pessoalmente eu tinha algum receio que a DockerCon EU não trouxesse muitas novidades, mas como a Vertigo não compareceu à DockerCon americana (em Austin) fomos […]"
 categories: ["devops"]
 tags: ["docker"]
-featuredImage: "/wp-content/uploads/2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
+featuredImage: "2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
 seo:
   title: "Resumo da DockerCon 2017 - Visão de um Consulting Partner brasileiro - Vertigo"
   description: "Estamos de volta à Vertigo Tecnologia após uma semana em Copenhagen (Dinamarca), onde aconteceu a edição européia da DockerCon. Duas mochilas lotadas de brindes e adesivos fizeram a alegria de nossas equipes. Pessoalmente eu tinha algum receio que a DockerCon EU não trouxesse muitas novidades, mas como a Vertigo não compareceu à DockerCon americana (em Austin) fomos [&hellip;]"
   canonical: "https://vertigo.com.br/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro/"
-  ogImage: "/wp-content/uploads/2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
+  ogImage: "2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
   robots: "index, follow"
 ---
 
@@ -27,7 +27,7 @@ Compartilho aqui nossos achados.
 A DockerCon ocorreu em dois dias de palestras simultâneas cobrindo diversas áreas de conhecimento. O conteúdo era tão rico que minha companhia, a Vertigo Tecnologia, enviou duas pessoas – e mesmo assim a escolha era sempre difícil.
 Tão interessantes quanto as palestras nos dois dias principais do evento foram os *summits* (eventos exclusivos que ocorreram antes e depois da DockerCon) – *Organizer Summit* (para os organizadores de *meetups* no mundo), *Enterprise Summit*(para os interessados em implantar Docker EE com a estratégia MTA, da qual falaremos ainda) e *Moby Summit*(para os interessados no ecossistema de projetos open-source que compõem ou giram em torno do Docker).
 Além das palestras e dos summits tivemos também *Hallway Tracks* – reuniões agendadas 1-a-1 ou em grupos para debater temos sugeridos pelos próprios participantes. Foi em um Hallway Track que consegui conversar pessoalmente com o diretor da MetLife, Jeff Murr, sobre sua ambiciosa iniciativa de modernização de aplicações Java/JEE tradicionais, sobre a qual falarei mais adiante.
-![](/wp-content/uploads/2017/11/docker_2-768x577-1.jpg)
+![](../../assets/img/2017/11/docker_2-768x577-1.jpg)
 
 ## Uma DockerCon “Enterprise”…
 
@@ -53,7 +53,7 @@ Várias “estrelas” do universo Docker estiveram presentes apresentando seus 
 Eu sempre espero do Hall de Exposições a oportunidade de conhecer mais dos produtos que compõem o imenso ecossistema de soluções para containers, tanto como possível cliente quanto como potencial parceiro/revenda/representante no Brasil. Contudo o Hall funciona mais como uma central de distribuição de brindes e sorteio de brinquedos e drones. A Red Hat era a fábrica de chapéus vermelhos, a jFrog era a cafeteria, a Sysdig distribuiu Legos e Drones, o resto eram camisarias. As discussões que conseguimos ter com vendors sobre seus produtos foram muito rasas e apressadas – sem mencionar que não havia ali nenhuma novidade.
 Em toda DockerCon é assim: quem sabe o que está fazendo não está no Hall de Exposições – está lá fora palestrando.
 
-![](/wp-content/uploads/2017/11/docker_3-768x577-1.jpg)
+
 
 ## As Novidades
 
@@ -83,7 +83,7 @@ Com uma prova de conceito de MTA é possível migrar uma aplicação tradicional
 Os Docker Captains são um grupo de especialistas em Docker com notória dedicação à comunidade de desenvolvedores e que receberam este título da própria Docker. Com larga experiência em campo e opinião independente de vendors, qualquer oportunidade de conversa com um Docker Captain é sempre rica em informações e experiências.
 Alguns Captains estiveram disponíveis para conversas diretas no Hallway Track. Tive o prazer de conversar diretamente com @chanwit, @jeffmur, @spiddy e @bretfisher – em todos os casos esta interação foi mais proveitosa que as palestras que perdi no mesmo horário.
 
-![](/wp-content/uploads/2017/11/docker_4-768x577-1.jpg)
+
 
 ## Casos de Sucesso
 
@@ -96,6 +96,6 @@ Uma nova certificação para profissionais Docker foi lançada na DockerCon EU, 
 É claro que eu não perderia esta chance!
 Não foi moleza (a prova exige conhecimento de mecanismos internos do Docker, do Swarm Mode e dos componentes do Docker EE, mas a Docker disponibilizou um guia de estudo que foi suficiente.
 
-![](/wp-content/uploads/2017/11/docker_6-768x593-1.jpg)
+
 
 Novas certificações mais exigentes serão lançadas no futuro, mas esta certamente é um bom começo para quem quer se destacar no mercado.

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Para onde o DevOps está indo este ano? Vamos examinar as principais tendências em torno de tópicos como: treinamento, métricas e ferramentas. Em 2019, vimos inúmeras iniciativas bem-sucedidas de DevOps em empresas de todos os tamanhos. Se você esteve envolvido em alguma delas, parabéns! Mas o que podemos esperar para o futuro do DevOps em […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
+featuredImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
 seo:
   title: "10 tendências do DevOps para se prestar atenção em 2020 - Vertigo"
   description: "Para onde o DevOps está indo este ano? Vamos examinar as principais tendências em torno de tópicos como: treinamento, métricas e ferramentas."
   canonical: "https://vertigo.com.br/10-tendencias-do-devops-para-se-prestar-atencao-em-2020/"
-  ogImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
+  ogImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
   robots: "index, follow"
 ---
 
@@ -57,7 +57,7 @@ O Mapeamento do fluxo de valor pode ajudar a mudar a maneira como suas equipes p
 
 Com ele, será permitido automatizar os resultados do Mapeamento do fluxo de valor para o monitoramento contínuo do progresso. Isso irá permitir que uma equipe conecte todas as partes do complexo [DevOps](/devops/), unindo um conjunto de ferramentas com dados derivados do sistema, baseados no tempo do ciclo. As equipes que adotarem o Gerenciamento do fluxo de valor em 2020 poderão basear seus próximos experimentos de melhoria em decisões e prioridades baseadas em dados.
 
-![](/wp-content/uploads/2020/06/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias_IMG2-768x368-1.png)
+![](../../assets/img/2020/06/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias_IMG2-768x368-1.png)
 
 ## **5. A “guerra” das ferramentas vai piorar antes de melhorar**
 

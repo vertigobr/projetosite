@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Uma história sempre ligada à formação de talentos e à Transformação Digital da sociedade Na última sexta-feira, dia 23/07/21, a Vertigo Tecnologia celebrou, durante um animado happy hour online, o aniversário de 22 anos de existência. Nesta mesma data, em 1999, o fundador André Fernandes, hoje na função de CPO (Chief Product Officer), realizou o […]"
 categories: ["a-vertigo"]
 tags: ["vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
+featuredImage: "2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
 seo:
   title: "Vertigo Tecnologia celebra aniversário de 22 anos de olho no futuro  - Vertigo"
   description: "A Vertigo Tecnologia celebra 22 anos de história e sucesso no mercado de transformação digital para grandes empresas e líderes inovadores."
   canonical: "https://vertigo.com.br/vertigo-tecnologia-aniversario-de-22-anos/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
+  ogImage: "2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
   robots: "index, follow"
 ---
 
@@ -28,7 +28,7 @@ Ao longo de sua trajetória, a empresa soma histórias de sucesso e inspiração
 
 Uma das características mais marcantes da empresa está no constante investimento no desenvolvimento dos colaboradores. Para Amanda Carvalho, estagiária de RH, a Vertigo representa um dos maiores e mais potentes espaços de aprendizado, desenvolvimento e crescimento que já integrou. Já para Daniela Barros, Gerente de Projetos Ágeis, a diferença está na confiança depositada nas pessoas. “A Vertigo representa o melhor voto de confiança que eu poderia ter recebido”, revelou.
 
-![](/wp-content/uploads/2021/07/vertigo_aniversario.jpeg)
+
 
 ## Atenção voltada para o mercado global
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Você sabe como o banco de dados  em grafos no setor financeiro é utilizado? Dentro de grandes instituições que desempenham um papel crucial na economia global, gerenciando transações, investimentos e recursos monetários, ter uma solução que dê estrutura e segurança para as operações é fundamental. Dessa forma, a solução serve para otimizar suas operações e […]"
 categories: ["banco-de-dados"]
 tags: ["banco-de-dados-em-grafos", "grafos", "neo4j", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/02/banco-de-dados-grafos-setor-financeiro.png"
+featuredImage: "2026/02/banco-de-dados-grafos-setor-financeiro.png"
 seo:
   title: "Banco de dados de grafos no setor financeiro, como são utilizados? - Vertigo"
   description: "Confira como os banco de dados de grafos são utilizados dentro do setor financeiro e como ajudam na parte de segurança."
   canonical: "https://vertigo.com.br/banco-de-dados-grafos-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/banco-de-dados-grafos-setor-financeiro.png"
+  ogImage: "2026/02/banco-de-dados-grafos-setor-financeiro.png"
   robots: "index, follow"
 ---
 

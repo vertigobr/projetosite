@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Com o aumento da digitalização dos serviços prestados pelos órgãos públicos, cresce também a preocupação com a segurança digital das infraestruturas. Recentemente, a prefeitura do Rio de Janeiro teve seus serviços parados por ataques hackers em seus servidores, o caso ocorreu na última segunda-feira (15). Por conta disso, parte dos seus serviços como a Nota […]"
 categories: ["aws", "devsecops", "nuvem", "seguranca-digital", "setor-publico"]
 tags: ["aws", "devsecops", "nuvem", "setor-publico"]
-featuredImage: "/wp-content/uploads/2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
+featuredImage: "2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
 featuredImageAlt: "Segurança Digital para o setor público"
 seo:
   title: "Segurança Digital: 4 dicas para aumentar a proteção em órgãos públicos - Vertigo"
   description: "Veja 4 dicas para aumentar a segurança digital em órgãos públicos, aumentando a segurança e otimização dos serviços."
   canonical: "https://vertigo.com.br/seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos/"
-  ogImage: "/wp-content/uploads/2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
+  ogImage: "2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
   robots: "index, follow"
 ---
 

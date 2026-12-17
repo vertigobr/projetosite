@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "Data is the most valuable asset of the 21st century, and therefore its security deserves utmost attention, especially when it comes to the development of technological solutions. Thus, it is no coincidence that the subject has never been discussed so much, and so much has been invested in systems and applications that keep organizational data […]"
 categories: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2020/08/05-blog.png"
+featuredImage: "2020/08/05-blog.png"
 seo:
   title: "How DevSecOps culture can help in the LGPD compliance process - Vertigo"
   description: "Data are the most valuable assets of the 21st century and deserve full attention when it comes to developing technological solutions."
   canonical: "https://vertigo.com.br/en/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/"
-  ogImage: "/wp-content/uploads/2020/08/05-blog.png"
+  ogImage: "2020/08/05-blog.png"
   robots: "index, follow"
 ---
 
@@ -67,6 +67,6 @@ Did you enjoy our content? Want to learn more about [DevSecOps](/en/Devsecops-an
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Indice de Maturidade DevOps](/wp-content/uploads/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
+[![Indice de Maturidade DevOps](../../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "As APIs financeiras têm sido peças centrais na transformação do setor financeiro, impulsionando desde novas formas de pagamento até experiências digitais totalmente inovadoras. Hoje, essas APIs financeiras são fundamentais para que bancos, fintechs e outras instituições bancárias ofereçam serviços e produtos eficientes, conectando sistemas e permitindo o acesso a dados em tempo real.  Porém, ao […]"
 categories: ["apis", "devsecops"]
 tags: ["api", "apis", "devsecops", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2024/10/O-que-sao-APIs-financeiras.png"
+featuredImage: "2024/10/O-que-sao-APIs-financeiras.png"
 featuredImageAlt: "O que são APIs financeiras para bancos e fintechs."
 seo:
   title: "O que são APIs Financeiras? 5 Dicas de Segurança Digital - Vertigo"
   description: "Entenda o que são APIs financeiras e veja 5 dicas de segurança digital para bancos e fintechs. Saiba mais em nosso blog!"
   canonical: "https://vertigo.com.br/o-que-sao-apis-financeiras-5-dicas-de-seguranca-digital/"
-  ogImage: "/wp-content/uploads/2024/10/O-que-sao-APIs-financeiras.png"
+  ogImage: "2024/10/O-que-sao-APIs-financeiras.png"
   robots: "index, follow"
 ---
 

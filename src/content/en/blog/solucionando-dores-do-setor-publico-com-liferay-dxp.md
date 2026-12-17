@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Digital transformation has become a priority for the public sector, and platforms like Liferay DXP are gaining increasing prominence in this scenario. With the growing demand for more accessible, efficient, and secure digital services, governments and institutions face the challenge of modernizing their technological infrastructures without compromising security and user experience. In this way, digital […]"
 categories: ["liferay"]
 tags: ["liferay", "setor-publico"]
-featuredImage: "/wp-content/uploads/2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
+featuredImage: "2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
 featuredImageAlt: "Solucionando dores do Setor Público com Liferay DXP"
 seo:
   title: "Solving Public Sector Pain Points with Liferay DXP - Vertigo"
   description: "See how to solve public sector pain points with Liferay DXP. Read more on our website and see how to reduce costs."
   canonical: "https://vertigo.com.br/en/solucionando-dores-do-setor-publico-com-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
+  ogImage: "2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
   robots: "index, follow"
 ---
 

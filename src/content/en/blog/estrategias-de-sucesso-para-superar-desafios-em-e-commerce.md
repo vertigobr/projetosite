@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In an increasingly digital and fast paced world, it's to be expected that companies will face technological challenges or obstacles – especially in e commerce. Therefore, it's necessary to test strategies to ensure you're not making common mistakes in your business. If you want your e commerce business to be successful and your operations to […]"
 categories: ["plataformas-digitais"]
 tags: ["api", "devops", "e-commerce", "liferay", "mobile", "plataformas-digitais", "seo"]
-featuredImage: "/wp-content/uploads/2021/03/estrategia-ecommerce_v2.png"
+featuredImage: "2021/03/estrategia-ecommerce_v2.png"
 seo:
   title: "Successful strategies for overcoming challenges in e-commerce - Vertigo"
   description: "Scalability is a major problem in e-commerce because it is often overlooked by website owners when choosing a specific platform."
   canonical: "https://vertigo.com.br/en/estrategias-de-sucesso-para-superar-desafios-em-e-commerce/"
-  ogImage: "/wp-content/uploads/2021/03/estrategia-ecommerce_v2.png"
+  ogImage: "2021/03/estrategia-ecommerce_v2.png"
   robots: "index, follow"
 ---
 
@@ -74,6 +74,6 @@ We'll help you overcome the challenges of your e-commerce business. [contact](/e
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

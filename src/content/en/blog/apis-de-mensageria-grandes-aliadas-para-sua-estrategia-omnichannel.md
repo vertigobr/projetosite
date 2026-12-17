@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Have you heard about messaging APIs and their power to promote an efficient omnichannel journey? We know that one of the pillars of success for any business lies in the communication between client and company. After all, a lot of noise can occur when the user has to go through several communication channels, providing the […]"
 categories: ["mensageria", "take-blip"]
 tags: ["mensageria", "omnichannel", "take-blip"]
-featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
+featuredImage: "2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
 featuredImageAlt: "APIs de Mensageria"
 seo:
   title: "Messaging APIs: powerful allies for your omnichannel strategy - Vertigo"
   description: "Using messaging APIs is a great step towards implementing omnichannel strategies in your company. Read our blog to understand why."
   canonical: "https://vertigo.com.br/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
-  ogImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
+  ogImage: "2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
   robots: "index, follow"
 ---
 

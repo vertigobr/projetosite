@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The adoption of generative artificial intelligence in the financial sector has moved beyond isolated experiments and become an integral part of the operations of banks, fintechs, and insurance companies. Language models already assist in customer service, document analysis, claims triage, and the generation of regulatory reports. However, as these calls to LLMs (Learning Management Systems) […]"
 categories: ["setor-financeiro"]
 tags: ["api", "ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Do-API-Gateway-ao-AI-Gateway-a-evolucao.jpg"
+featuredImage: "2026/04/Do-API-Gateway-ao-AI-Gateway-a-evolucao.jpg"
 featuredImageAlt: "AI Gateway setor financeiro"
 seo:
   title: "From API Gateway to AI Gateway: the evolution the financial sector cannot ignore - Vertigo"
   description: "AI Gateway: Learn how to govern calls to LLMs with cost control, security, and observability in the financial and insurance sectors."
   canonical: "https://vertigo.com.br/en/do-api-gateway-ao-ai-gateway-a-evolucao-que-o-setor-financeiro-nao-pode-ignorar/"
-  ogImage: "/wp-content/uploads/2026/04/Do-API-Gateway-ao-AI-Gateway-a-evolucao.jpg"
+  ogImage: "2026/04/Do-API-Gateway-ao-AI-Gateway-a-evolucao.jpg"
   robots: "index, follow"
 ---
 

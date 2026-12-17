@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Empresas que querem se tornar mais rápidas, que precisam realizar deploys frequentes com mais segurança e com menos sobrecarga, o GitOps é um método rápido e seguro para o time de desenvolvedores manter e atualizar aplicações complexas em execução no Kubernetes.   Como o Kubernetes e muitas outras tecnologias cloud native são quase inteiramente declarativas, as […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "devops", "gitops", "kubernetes", "observabilidade", "weave-kubernetes"]
-featuredImage: "/wp-content/uploads/2021/01/blog2.png"
+featuredImage: "2021/01/blog2.png"
 seo:
   title: "Automatizando Kubernetes com GitOps - Vertigo"
   description: "O GitOps separa o CI do CD e esse é um dos motivos pelos quais é um método mais seguro de implantação de aplicações no Kubernetes"
   canonical: "https://vertigo.com.br/automatizando-kubernetes-com-gitops/"
-  ogImage: "/wp-content/uploads/2021/01/blog2.png"
+  ogImage: "2021/01/blog2.png"
   robots: "index, follow"
 ---
 
@@ -83,7 +83,7 @@ Uma vez que se tenha o estado declarado mantido no git, a próxima etapa é cons
 
 Com o estado de todo o seu sistema mantido sob controle de versão, agora você pode empregar agentes de software para informá-lo sempre que a realidade não corresponder às suas expectativas.
 O uso de ferramentas diff e sync também garante que todo o seu sistema seja realmente self-healing, não só quando os nós ou pods falham – eles são gerenciados pelo Kubernetes – mas em um sentido mais amplo, como no caso de erros humanos. Nesse caso, os agentes de software atuam como loop de feedback e de controle para suas operações.
-**![](/wp-content/uploads/2021/01/Prancheta-1@3x-768x543-1.png)**
+**![](../../assets/img/2021/01/Prancheta-1@3x-768x543-1.png)**
 
 ## Como Kubernetes lida com atualizações de configuração
 
@@ -114,7 +114,7 @@ Ter tudo em um só lugar significa que sua equipe de operações pode usar o mes
 A maioria das organizações que iniciam  sua jornada para a entrega contínua, começam automatizando um pipeline de CI/CD. Com esse pipeline recém-criado, a equipe de desenvolvimento ficará entusiasmada e começará a escrever e enviar códigos freneticamente para o git.  
 No exemplo a seguir, digamos que haja um único repositório de microsserviço que monta o seu código com seus arquivos de deployment YAML. Apenas relembrando, os arquivos YAML são os que definem ou declaram como o microsserviço é executado no cluster. Quando o desenvolvedor empurra o código para o git, uma ferramenta de integração contínua inicia testes unitários que eventualmente criam uma imagem de contêiner Docker que é enviada para *container registry*.  
 
-![](/wp-content/uploads/2021/01/Prancheta-2@3x-768x543-1.png)
+![](../../assets/img/2021/01/Prancheta-2@3x-768x543-1.png)
 
 Com esse típico pipeline CI/CD baseado em push, as imagens Docker contêiner são implantadas no cluster real usando algum script bash personalizado ou através de outro método que se comunica diretamente com a API do Kubernetes.  
 
@@ -136,7 +136,7 @@ O GitOps implementa um Kubernetes controller que lê e sincroniza implantações
 - **Ele automatiza tarefas complexas sujeitas a erros, como ter que atualizar manualmente os manifestos YAML.**
 
 Com o *operator pattern*, um agente atua em nome do cluster. Ele observa eventos relacionados a alterações de recursos personalizados e, em seguida, aplica essas alterações com base em uma política de implantação. O agente é responsável por sincronizar o que está no git com o que está sendo executado no cluster, fornecendo uma maneira simples para sua equipe obter uma implantação contínua.
-**![](/wp-content/uploads/2021/01/Prancheta-4@3x-768x543-1.png)**
+**![](../../assets/img/2021/01/Prancheta-4@3x-768x543-1.png)**
 
 ## GitOps é uma maneira mais segura de implantar mudanças
 
@@ -170,7 +170,7 @@ Com um loop de controle de feedback, você pode responder facilmente às seguint
 Enquanto git é a fonte da verdade para o estado desejado do sistema, a Observabilidade fornece um *benchmark* para o estado real de produção do sistema em execução. GitOps aproveita ambos para gerenciar aplicações. 
 Com GitOps, divergência e convergência são alcançadas com um conjunto de ferramentas “diff” e “sync” (kubediff, terradiff e ansiblediff) que comparam o estado pretendido com o estado real. As ferramentas *Diff* também são usadas para alertar os desenvolvedores quando o deployment não está sincronizado. 
 Um ciclo de feedback com diffs e observabilidade integrada é parecido como a seguir, no qual a observabilidade fornece insights para desenvolvedores e operadores tomarem decisões importantes sobre implantações e o sistema:
-**![](/wp-content/uploads/2021/01/Prancheta-5@3x-768x543-1.png)**
+**![](../../assets/img/2021/01/Prancheta-5@3x-768x543-1.png)**
 Como serviços ou atualizações prestes a serem lançados podem ser observados em tempo real dentro do cluster em execução, é possível implantar com maior confiança e entregar recursos de melhor qualidade. 
 Observabilidade é o principal motivador do ciclo de entrega contínua para Kubernetes, pois descreve o estado de execução real do sistema em qualquer momento. O sistema em funcionamento é observado para compreendê-lo e controlá-lo.  
 Depois que novos recursos e correções são mesclados ao git, o pipeline de implantação é acionado e, quando a imagem está pronta para ser lançada, ela pode ser observada em tempo real no cluster em execução. Neste ponto, o desenvolvedor pode retornar para o início do pipeline com base neste feedback ou implantar e liberar a imagem para o cluster de produção. 
@@ -187,13 +187,13 @@ Aqui está um workflow típico de desenvolvedor para criar ou atualizar um novo 
 4. O ‘*Deployment Automator*‘ monitora o *image registry*, percebe uma nova imagem, recupera essa nova imagem e atualiza seu YAML no repositório de configuração;
 5. O *‘Deployment Synchronizer*‘ detecta que o cluster está desatualizado, extrai os manifestos alterados do repositório de configuração e implanta o novo recurso em produção.
 
-![](/wp-content/uploads/2021/01/Prancheta-6@3x-768x543-1.png)
+![](../../assets/img/2021/01/Prancheta-6@3x-768x543-1.png)
 
 ## Construa uma plataforma cloud native com GitOps e Weave Kubernetes Plataform
 
 A Weave Kubernetes Plataform reduz a complexidade através de gerenciamento de configuração, automação e ferramental de operações. Com o gerenciamento de configuração GitOps, as equipes podem definir uma instalação padrão do Kubernetes e automatizar a implantação de novos nós seguindo um modelo predefinido. Ele também simplifica a instalação de cluster adicionais, uma vez que o Kubernetes já está pré-configurado e todas as aplicações executadas em cima dele também são predefinidas.
 
-![](/wp-content/uploads/2021/01/Prancheta-7@3x-1024x724-1.png)
+![](../../assets/img/2021/01/Prancheta-7@3x-1024x724-1.png)
 
 ## Automação de gerenciamento de configuração GitOps
 
@@ -228,6 +228,6 @@ Tem dúvidas sobre o que você precisa para criar uma plataforma cloud native? [
 
 ## Saiba como realizar deploys frequentes com mais segurança e com menos sobrecarga com GitOps
 
-[![Kubernetes com GitOps](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_ga=2.241349446.537196717.1624752474-164335762.1618327266)
+[![Kubernetes com GitOps](../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_ga=2.241349446.537196717.1624752474-164335762.1618327266)
 
 ### Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

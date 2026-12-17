@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The rapid growth of applications with microservices architectures and cloud distribution has required observability to gain prominence in recent years, despite not being a new concept. More than just worrying about availability, observability is about data exposure and easy access to information. This is extremely important when there is a need to visualize how interactions […]"
 categories: ["observabilidade"]
 tags: ["monitorar-performance", "observabilidade", "ti-moderna", "ti-tradicional"]
-featuredImage: "/wp-content/uploads/2020/08/01-Observabilidade_blog.png"
+featuredImage: "2020/08/01-Observabilidade_blog.png"
 seo:
   title: "Observability in the process of new business evolution - Vertigo"
   description: "Observability is an important concept for those working in IT infrastructure, but especially for teams that deliver software releases."
   canonical: "https://vertigo.com.br/en/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/"
-  ogImage: "/wp-content/uploads/2020/08/01-Observabilidade_blog.png"
+  ogImage: "2020/08/01-Observabilidade_blog.png"
   robots: "index, follow"
 ---
 
@@ -54,7 +54,7 @@ Traditional IT monitoring typically relies on three pillars: 
 2.  **Metrics:** These are values ​​measured periodically that show the total or percentage of functional failures in your application or servers. By building time series of this type, you learn about the behavior and health of the systems.
 3.  **Tracing:** Traces are a way to track the entire execution flow of a distributed system. Each trace has an identifier and a timestamp. When well implemented, a distributed tracing strategy provides insight into the dependencies and behavior of a system at runtime, as well as revealing how outdated the CI (Content Component) registration in the CMDB (Computer-to-Database) is.
 
-![](/wp-content/uploads/2020/08/Sem-titulo-768x468-1.png)
+![](../../../assets/img/2020/08/Sem-titulo-768x468-1.png)
 
 However, this data is collected and analyzed in a completely disconnected way and with separate tools. Traditional IT disregards all context of the event and relegates to "the reader" the practically impossible task of reconstructing the circumstances from this data.
 
@@ -69,7 +69,7 @@ Furthermore, we encountered some problems with these elements, such as: 
 
 However, when we talk about observability, it is desirable that all this collected data be analyzed within the context of events, because logs, metrics, and traces, despite being essential components, lose almost all their value when dissociated. Thus, it is crucial to pursue models and solutions that preserve this value and not just the capacity to store a raw amount of data.
 
-![](/wp-content/uploads/2020/08/qq-768x369-1.png)
+![](../../../assets/img/2020/08/qq-768x369-1.png)
 
 ## The path to business evolution 
 
@@ -83,6 +83,6 @@ Did you enjoy our content? Want to learn more about observability and how it can
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

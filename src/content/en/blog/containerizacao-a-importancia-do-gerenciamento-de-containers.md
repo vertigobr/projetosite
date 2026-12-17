@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Containerizing your applications means adopting a set of practices that isolate sections of code into containers. Container management tools automate the entire process of creating, deploying, destroying, and scaling application containers. The main difference between Virtual Machines (VMs) and containers is that VMs require their own operating system and link their application libraries and dependencies […]"
 categories: ["devops", "dockeree", "kubernetes"]
 tags: ["conteineres-docker", "devops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
+featuredImage: "2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
 seo:
   title: "Containerization: the importance of container management - Vertigo"
   description: "See how containerization can accelerate and optimize the results of your applications. Read our blog and stay up-to-date."
   canonical: "https://vertigo.com.br/en/containerizacao-a-importancia-do-gerenciamento-de-containers/"
-  ogImage: "/wp-content/uploads/2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
+  ogImage: "2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
   robots: "index, follow"
 ---
 

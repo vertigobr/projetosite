@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Nos últimos anos, o uso de APIs tem se tornado cada vez mais comum nas empresas. Elas são uma forma eficaz de integrar diferentes sistemas e permitir a comunicação entre eles. No entanto, a governança de APIs é um desafio significativo para muitas organizações, pois trata-se da prática de gerenciar, monitorar e controlar o uso […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
+featuredImage: "2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
 seo:
   title: "Governança de APIs: como garantir gerenciamento, alta disponibilidade e redução de custos dos seus serviços? - Vertigo"
   description: "Governança de APIs: como garantir gerenciamento, alta disponibilidade e redução de custos dos seus serviços. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/"
-  ogImage: "/wp-content/uploads/2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
+  ogImage: "2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
   robots: "index, follow"
 ---
 

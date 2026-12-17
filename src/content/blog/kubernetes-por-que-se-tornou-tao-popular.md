@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Intimamente ligada à prática de DevOps, o Kubernetes – ou K8S, como também é conhecido – funciona como um sistema open source de orquestração de containers para automatização de deploy, escalonamento e gerenciamento de aplicações. Nos últimos anos, a plataforma tem alcançado um alto nível de popularidade desde o crescimento de empresas que migraram suas […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes-por-que-se-tornou-tao-popular.png"
+featuredImage: "2026/02/kubernetes-por-que-se-tornou-tao-popular.png"
 seo:
   title: "Kubernetes - Por que se tornou tão popular? - Vertigo"
   description: "Veja porque o Kubernetes se tornou tão popular para organização do código em containers. Leia o nosso blog e fique por dentro."
   canonical: "https://vertigo.com.br/kubernetes-por-que-se-tornou-tao-popular/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes-por-que-se-tornou-tao-popular.png"
+  ogImage: "2026/02/kubernetes-por-que-se-tornou-tao-popular.png"
   robots: "index, follow"
 ---
 

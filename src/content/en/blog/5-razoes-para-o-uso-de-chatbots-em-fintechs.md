@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The adoption of chatbots in the financial sector, especially in fintech companies, is a trend among businesses seeking to improve the quality of service and the user experience. But the advantages don't stop there. The use of artificial intelligence (AI) along with chatbots is a competitive advantage for fintechs, since the algorithm can constantly identify […]"
 categories: ["apis", "chatbot", "take-blip"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "5 reasons to use chatbots in Fintechs - Vertigo"
   description: "See how chatbots can help fintechs achieve better results. Access now and learn more details."
   canonical: "https://vertigo.com.br/en/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
-  ogImage: "/wp-content/uploads/2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

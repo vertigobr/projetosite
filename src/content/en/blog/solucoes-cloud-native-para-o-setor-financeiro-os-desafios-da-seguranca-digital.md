@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Investing in digital security has become a major priority for the financial sector, as it is a favorite target for hackers and fraudsters looking for vulnerabilities within its applications. It's almost impossible to think of large banks and financial institutions without them using Cloud Native solutions in some way; however, this doesn't mean that all […]"
 categories: ["cloud-native"]
 tags: ["cloud-native"]
-featuredImage: "/wp-content/uploads/2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
+featuredImage: "2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
 seo:
   title: "Cloud Native Solutions for the Financial Sector: The Challenges of Digital Security - Vertigo"
   description: "See how cloud-native solutions can help the financial sector by providing digital security for its applications. Read more on our blog."
   canonical: "https://vertigo.com.br/en/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital/"
-  ogImage: "/wp-content/uploads/2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
+  ogImage: "2026/02/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital.png"
   robots: "index, follow"
 ---
 

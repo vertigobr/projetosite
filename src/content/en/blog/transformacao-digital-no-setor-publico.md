@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The Digital Transformation process in the public sector is gaining momentum through the Brazil More Digital Program , a government initiative to encourage technological innovation within public bodies. Proof of this is that on April 20, 2021, the IDB (Inter American Development Bank) announced the release of up to US$1 billion for federal, state, and […]"
 categories: ["blog", "transformacao-digital"]
 tags: ["devops", "transformacao-digital", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2021/06/Artboard_1.png"
+featuredImage: "2021/06/Artboard_1.png"
 seo:
   title: "Digital Transformation in the Public Sector - Vertigo"
   description: "See how Vertigo Tecnologia works on the digital transformation of large companies in the public sector and the \"Brasil Mais Digital\" (More Digital Brazil) project."
   canonical: "https://vertigo.com.br/en/transformacao-digital-no-setor-publico/"
-  ogImage: "/wp-content/uploads/2021/06/Artboard_1.png"
+  ogImage: "2021/06/Artboard_1.png"
   robots: "index, follow"
 ---
 

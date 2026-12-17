@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The financial sector is known for being a major driver of intelligent and innovative solutions in the market, prioritizing the digital experience and security of customer information through various APIs. Among the latest developments, services such as Pix and Open Finance stand out, expanding the range of financial transaction possibilities for customers. With the advancement […]"
 categories: ["apis", "kong", "transformacao-digital"]
 tags: ["api", "kong", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2022/06/api_no_setor_financeiro.png"
+featuredImage: "2022/06/api_no_setor_financeiro.png"
 featuredImageAlt: "APIs no setor Financeiro"
 seo:
   title: "APIs in the financial sector: 5 reasons to use them - Vertigo"
   description: "Discover the reasons for using APIs in the financial sector and learn how they can help create valuable businesses. Read more!"
   canonical: "https://vertigo.com.br/en/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/"
-  ogImage: "/wp-content/uploads/2022/06/api_no_setor_financeiro.png"
+  ogImage: "2022/06/api_no_setor_financeiro.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "After 2 years as Financial and Administrative Manager at Vertigo Tecnologia , Fábio Flister assumes the important role of Financial Director of the company. With a degree in Business Administration and Finance from UERJ, Fábio Flister has extensive professional experience, having worked at companies such as IRB – Brasil Resseguros, HP, and Itautec, before joining […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
+featuredImage: "2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
 seo:
   title: "Fábio Flister assumes the position of Chief Financial Officer at Vertigo Tecnologia - Vertigo"
   description: "Vertigo Tecnologia introduces its new Chief Financial Officer and outlines new challenges. Read more on our blog."
   canonical: "https://vertigo.com.br/en/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
+  ogImage: "2026/02/fabio-flister-assume-cargo-de-diretor-financeiro-na-vertigo-tecnologia.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "API (clique aqui para entender o que é uma API) é utilizada para facilitar e agilizar a comunicação entre sistemas e dispositivos. Nos últimos anos, ela se tornou fundamental para quem pretende criar sistemas mais ricos, escaláveis e dinâmicos. Com a ajuda da computação em nuvem, dos aplicativos móveis, e outras revoluções dentro da TI, […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "apps", "b2b", "b2c", "cloud", "integracao", "mulesoft", "oracle", "wso2"]
-featuredImage: "/wp-content/uploads/2015/09/stateOFtheWorld_9_B-Copia.png"
+featuredImage: "2015/09/stateOFtheWorld_9_B-Copia.png"
 seo:
   title: "Aumente suas vendas usando API!"
   description: "Apesar de normalmente serem associadas com o mercado B2C, as APIs também podem e integram empresas e diversos sistemas corporativos, clique aqui."
   canonical: "http://blog.vertigo.com.br/aumente-suas-vendas-usando-api/"
-  ogImage: "/wp-content/uploads/2015/09/stateOFtheWorld_9_B-Copia.png"
+  ogImage: "2015/09/stateOFtheWorld_9_B-Copia.png"
   robots: "index, follow"
 ---
 

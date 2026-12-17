@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Digital transformation is a growing necessity in the financial sector, driven by demands for greater agility, efficiency, and security. Migrating to the cloud is an essential step for financial institutions that want to modernize their operations and remain competitive. This blog provides a comprehensive overview of how to implement cloud solutions in the financial sector, […]"
 categories: ["cloud-native", "nuvem"]
 tags: ["cloud-native", "nuvem", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
+featuredImage: "2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
 featuredImageAlt: "Confira os 6 passos para migração para nuvem no setor financeiro"
 seo:
   title: "6 Steps to Cloud Migration in the Financial Sector - Vertigo"
   description: "Here are 6 steps to migrate to the cloud in the financial sector, transforming your operations with security, efficiency, and cloud-native technologies."
   canonical: "https://vertigo.com.br/en/6-passos-para-a-migracao-para-a-nuvem-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
+  ogImage: "2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
   robots: "index, follow"
 ---
 
@@ -25,7 +25,7 @@ This blog provides a comprehensive overview of how to implement cloud solutions 
 
 If you're ready to transform your business with the latest cloud technologies, download our eBook "6 Steps to Migrating to the Cloud in the Financial Sector" and get a detailed guide for an efficient and secure transition.
 
-[![banner ebook migracao nuvem setor financeiro](/wp-content/uploads/2024/05/banner_ebook_migracao_nuvem_setor_financeiro.png)](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
+[](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
 
 ## Understanding the Need for Cloud in the Financial Sector
 

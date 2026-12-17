@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "As novas tecnologias estão por todas as partes e quem souber transformar os seus dados em informação sairá na frente! Além da voz dada aos compradores, essas tecnologias, estão proporcionando cada vez mais interações e assim, aumentam as expectativas dos usuários dessas plataformas digitais. Segundo uma pesquisa da Adobe Systems o oferecimento de uma melhor experiência digital […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["black-friday", "dynatrace", "gestao-de-performance", "gestao-de-performance-digital", "google-analytics", "verigo"]
-featuredImage: "/wp-content/uploads/2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
+featuredImage: "2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
 seo:
   title: "Análises além do Google Analytics"
   description: "Conheça outras ferramentas que podem lhe ajudar a ter indicadores em tempo real da performance da sua área ou de todo o negócio."
   canonical: "https://vertigo.com.br/analises-alem-do-google-analytics/"
-  ogImage: "/wp-content/uploads/2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
+  ogImage: "2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
   robots: "index, follow"
 ---
 
@@ -61,6 +61,6 @@ Todas essas três ferramentas disponibilizadas pela plataforma Dynatrace permite
 
 Essas são apenas algumas das informações que podem servir como métricas de negócios. Daí a importância dos gestores utilizarem, além do Google Analytics, as ferramentas encontradas na plataforma Dynatrace, por exemplo. Essa combinação dá à eles uma visão completa da experiência e do comportamento dos usuários e pode ajudá-los a elaborar melhor suas estratégias para atingir o sucesso no universo digital.
 
-[![materiais omni channel varejo](/wp-content/uploads/2016/09/materiais-omni_channel_varejo.jpg)](http://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](http://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 #### E então, o que achou dessas ferramentas? [Aproveite para conhecê-las melhor](/dynatrace) ou escrever as suas dúvidas ou opiniões sobre elas no campo de comentários abaixo!

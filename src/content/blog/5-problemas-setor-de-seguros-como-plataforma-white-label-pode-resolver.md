@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Governança, escalabilidade e identidade digital, o que muda quando seguradoras adotam uma plataforma white label"
 categories: ["setor-de-seguros", "setor-financeiro"]
 tags: ["setor-de-seguros", "setor-financeiro", "white-label"]
-featuredImage: "/wp-content/uploads/2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
+featuredImage: "2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
 featuredImageAlt: "5 problemas no setor de seguros e como uma plataforma white label pode resolve-los"
 seo:
   title: "5 problemas no setor de seguros e como uma plataforma white label pode resolvê-los - Vertigo"
   description: "Descubra os 5 principais problemas do setor de seguros e como uma plataforma white label resolve cada um com escala, governança e agilidade."
   canonical: "https://vertigo.com.br/5-problemas-setor-de-seguros-como-plataforma-white-label-pode-resolver/"
-  ogImage: "/wp-content/uploads/2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
+  ogImage: "2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
   robots: "index, follow"
 ---
 

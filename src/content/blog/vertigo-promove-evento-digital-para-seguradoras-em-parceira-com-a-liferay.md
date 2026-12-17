@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No dia 20/10/21, aconteceu a primeira edição do Liferay Insurance Day, um evento digital voltado para o segmento de seguros. O encontro, promovido pela Vertigo Tecnologia em parceria com a Liferay, debateu o poder dos portais de autoatendimento para as seguradoras, ajudando a melhorar a experiência do cliente e a enfrentar os desafios da transformação […]"
 categories: ["a-vertigo", "plataformas-digitais"]
 tags: ["plataformas-digitais", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
+featuredImage: "2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
 seo:
   title: "Vertigo promove evento digital para Seguradoras em parceria com a Liferay - Vertigo"
   description: "A Vertigo e a Liferay organizaram um evento digital para seguradoras. Leia mais sobre o Liferay Insurance Day em nosso blog."
   canonical: "https://vertigo.com.br/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
+  ogImage: "2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
   robots: "index, follow"
 ---
 

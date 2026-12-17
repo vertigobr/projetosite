@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Many companies are searching for solutions for effective digital transformation that increase productivity without sacrificing time and resources. DevOps is a revolutionary alternative, designed for those who want to achieve concrete results in production, intelligently. For its best application, consulting is highly recommended, and for that, you can count on Vertigo Tecnologia. The concept of […]"
 categories: ["blog", "devops"]
 tags: ["devops", "mta-docker", "o-impacto-de-devops"]
-featuredImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
+featuredImage: "2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
 seo:
   title: "The impact of DevOps on your company's bottom line - It's time to evolve!"
   description: "It is the practice of DevOps that will transform an ordinary company into a software company. And yes, every company is a software company (or should become one to survive). Our content, developed by our CTIO - André Fernandes - addresses this issue in an interesting way. Check it out here!"
   canonical: "https://vertigo.com.br/en/impacto-de-devops-para-os-resultados-da-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
+  ogImage: "2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
   robots: "index, follow"
 ---
 
@@ -100,4 +100,4 @@ With Vertigo DevOps consulting, you not only gain assistance in the technologica
 
 #### Download our material about Docker and MetLife by clicking on the image below!
 
-[![MATERIAIS Como reduzir custos de Ti e acelerar a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Como-reduzir-custos-de-Ti-e-acelerar-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

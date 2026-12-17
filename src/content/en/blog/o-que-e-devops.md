@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "\" What is DevOps ?\" is a more difficult question to answer than it seems at first glance. But it is possible to point out several objectives of DevOps practice: speed and quality in delivering value, extensive use of automation for building and testing, reduction of application downtime , elimination of friction between developers and […]"
 categories: ["blog", "devops"]
 tags: ["definicao-de-devops", "devops", "docker", "o-que-e-devops", "significado-de-devops", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/04/O-que-e-DevOps_-.png"
+featuredImage: "2018/04/O-que-e-DevOps_-.png"
 seo:
   title: "What is DevOps? It's time to understand this innovative concept!"
   description: "In our content, you'll learn the meaning of DevOps in a simple way. Furthermore, we'll give you an overview of how complicated the old way of producing technology was. Learn with us about the goals of the practice and the implementation steps. Dive into the DevOps universe with us!"
   canonical: "https://vertigo.com.br/en/o-que-e-devops/"
-  ogImage: "/wp-content/uploads/2018/04/O-que-e-DevOps_-.png"
+  ogImage: "2018/04/O-que-e-DevOps_-.png"
   robots: "index, follow"
 ---
 
@@ -42,7 +42,7 @@ Do you remember when we talked about the problematic waterfall development model
 
 **DevOps practices** have several guidelines: Some utilize tools that facilitate collaboration and continuous integration between Development and Infrastructure. We have created a diagram below that briefly illustrates the adoption of DevOps, but throughout our content we will explain interesting points to consider when adopting the practice. Check it out below.
 
-### **![](/wp-content/uploads/2018/04/MATURIDADE-DEVOPS-2-e1549546222599-1024x504-1.png)**
+### **![](../../../assets/img/2018/04/MATURIDADE-DEVOPS-2-e1549546222599-1024x504-1.png)**
 
 ### **Configuration Management/Provisioning**
 
@@ -110,6 +110,6 @@ On our blog we have other articles that touch on this subject. Below we'll sugge
 
 Stay up-to-date with our blog articles and subscribe to our newsletter. Just scroll to the bottom of this page. Feel free to comment below and on our social media. We have some material for you! **By clicking on the image below, you can check out the potential of Docker EE and see a great case study from the insurance company MetLife.** Enjoy!
 
-[![Reduza custos de TI CTA 2](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](../../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!

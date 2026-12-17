@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Vertigo Tecnologia announces that, starting in January 2025, Gustavo Paiva will be the company's new Chief Financial Officer and Head of Governance. With over 20 years of experience in various areas, he previously served as Vertigo's Head of Finance and now assumes the mission of strengthening corporate governance and driving the company's sustainable growth. His […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
+featuredImage: "2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
 seo:
   title: "Gustavo Paiva takes over as Chief Financial and Governance Officer of Vertigo Tecnologia."
   description: "Vertigo Tecnologia announces its new Chief Financial and Governance Officer. Check it out!"
   canonical: "https://vertigo.com.br/en/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
+  ogImage: "2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
   robots: "index, follow"
 ---
 

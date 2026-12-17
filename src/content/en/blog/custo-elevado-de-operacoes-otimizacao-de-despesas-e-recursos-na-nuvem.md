@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Cloud computing plays a fundamental role in digital transformation, offering scalability, accessibility, security, and productivity for business processes. However, the costs associated with the cloud can be a challenge for companies. So how can these costs be managed in order to maintain the benefits and advantages of the cloud? As companies seek to optimize their […]"
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
+featuredImage: "2023/08/BLOG_IMAGEM_custo.png"
 seo:
   title: "High Operating Costs: Optimizing Expenses and Resources in the Cloud - Vertigo"
   description: "High operating costs: Optimize expenses and resources in the cloud. See how to optimize. Read more on our blog."
   canonical: "https://vertigo.com.br/en/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
-  ogImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
+  ogImage: "2023/08/BLOG_IMAGEM_custo.png"
   robots: "index, follow"
 ---
 

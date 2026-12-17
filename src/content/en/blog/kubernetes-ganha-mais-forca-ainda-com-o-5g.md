@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "As companies increasingly seek strategic data infrastructure and work with applications in distributed environments, Kubernetes is gaining traction and prominence among IT leaders. This container orchestrator handles application scaling and management, as the demand for orchestrated solutions grows in the global market. With the spread of 5G technology, Kubernetes becomes the natural solution for handling […]"
 categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
 featuredImageAlt: "Kubernetes e o 5G"
 seo:
   title: "Kubernetes gains even more strength with the arrival of 5G."
   description: "See how Kubernetes and 5G complement each other. Major telecommunications companies have already adopted them. Check out the blog!"
   canonical: "https://vertigo.com.br/en/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
   robots: "index, follow"
 ---
 

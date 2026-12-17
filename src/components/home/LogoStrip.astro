@@ -3,17 +3,18 @@
 import Section from "../ds/Section.astro";
 import Carousel from "../ds/Carousel.astro";
 import Button from "../ds/Button.astro";
+import Img from "../ds/Img.astro";
 interface Props { title: string; lead?: string; logos: { src: string; alt: string }[]; tone?: "inverse" | "page"; cta?: { label: string; href: string }; logoHeight?: number }
 const { title, lead, logos, tone = "inverse", cta, logoHeight = 56 } = Astro.props;
 ---
 <Section tone={tone} title={title} lead={lead}>
   <Carousel label={title} perView={5} perViewTablet={4} perViewMobile={3} marquee speed={5000}>
-    {logos.map((l) => <div class="logo" style={`--h:${logoHeight}px`}><img src={l.src} alt={l.alt.replace(/^vertigo-cliente-/, "").replace(/-/g, " ")} loading="lazy" /></div>)}
+    {logos.map((l) => <div class="logo" style={`--h:${logoHeight}px`}><Img src={l.src} alt={l.alt.replace(/^vertigo-cliente-/, "").replace(/-/g, " ")} width={200} /></div>)}
   </Carousel>
   {cta && <p class="cta"><Button href={cta.href} variant="primary">{cta.label}</Button></p>}
 </Section>
 <style>
   .logo { display: flex; align-items: center; justify-content: center; height: var(--h); min-width: 120px; }
-  .logo img { max-height: 100%; max-width: 100%; width: auto; object-fit: contain; }
+  .logo :global(img) { max-height: 100%; max-width: 100%; width: auto; object-fit: contain; }
   .cta { margin: var(--space-12) 0 0; }
 </style>

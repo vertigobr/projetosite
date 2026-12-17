@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Digital transformation is not just about information technology. It is, in fact, a change in institutional culture focused on agility, consistent deliveries, and customer experience. Just as in other sectors of the economy, it is essential that innovation and technology are combined to improve public policies. In public institutions, the Transformation It makes services faster […]"
 categories: ["transformacao-digital"]
 tags: ["cloud-native", "customer-experience", "devops", "dxp", "liferay", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/03/instituicao-publico-transf-digital-V2.png"
+featuredImage: "2021/03/instituicao-publico-transf-digital-V2.png"
 seo:
   title: "Why do public institutions need Digital Transformation? - Vertigo"
   description: "Digital transformation is a strategic theme for the development of nations and has occupied a prominent place on the agendas of governments and international organizations."
   canonical: "https://vertigo.com.br/en/por-que-instituicoes-publicas-precisam-de-transformacao-digital/"
-  ogImage: "/wp-content/uploads/2021/03/instituicao-publico-transf-digital-V2.png"
+  ogImage: "2021/03/instituicao-publico-transf-digital-V2.png"
   robots: "index, follow"
 ---
 
@@ -98,6 +98,6 @@ If you'd like to learn more about how our digital platform, DevSecOps, APIs, and
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

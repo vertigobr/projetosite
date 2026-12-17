@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Para as equipes de DevOps que atuam com arquitetura de microsserviços, os desafios sempre se reinventam, e elas precisam estar preparadas. Para garantir que a arquitetura de microsserviços funcione bem para o negócio em relação às versões de ameaças já comuns, e até mesmo as em evolução de nova geração, perspectivas precisam ser renovadas e, […]"
 categories: ["devops", "devsecops", "microsservicos"]
 tags: ["devops", "devsecops", "microservices"]
-featuredImage: "/wp-content/uploads/2020/07/blog-4.png"
+featuredImage: "2020/07/blog-4.png"
 seo:
   title: "Microsserviços: 10 novos desafios em relação à segurança - Vertigo"
   description: "Para as equipes de DevOps que atuam com arquitetura de microsserviços, os desafios sempre se reinventam, e elas precisam estar preparadas. Para garantir que a arquitetura de microsserviços funcione bem para o negócio em relação às versões de ameaças já comuns, e até mesmo as em evolução de nova geração, perspectivas precisam ser renovadas e, [&hellip;]"
   canonical: "https://vertigo.com.br/microsservicos-10-novos-desafios-em-relacao-a-seguranca/"
-  ogImage: "/wp-content/uploads/2020/07/blog-4.png"
+  ogImage: "2020/07/blog-4.png"
   robots: "index, follow"
 ---
 
@@ -84,6 +84,6 @@ Para entender melhor como a arquitetura de microsserviços pode ajudar no desenv
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Indice de Maturidade DevOps](/wp-content/uploads/2020/08/Indice-de-Maturidade-DevOps.png)](/indice-de-maturidade-devops/)
+[![Indice de Maturidade DevOps](../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)](/indice-de-maturidade-devops/)
 
 ### Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso.

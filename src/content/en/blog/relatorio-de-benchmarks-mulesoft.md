@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The connectivity benchmarks report – released by MuleSoft – included the participation of leading technology countries. The benchmark report aims to answer questions such as: \"What are the main challenges facing IT organizations?\", \"What is the current status of digital transformation initiatives?\", and \"What is the role of IT in terms of evolution in this […]"
 categories: ["novidades-na-ti"]
 tags: ["api-lifecycle", "api-led-connectivity", "apis", "gartner", "mulesoft", "relatorio-benchmark"]
-featuredImage: "/wp-content/uploads/2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
+featuredImage: "2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
 seo:
   title: "Check out the MuleSoft 2019 Connectivity Benchmarks Report."
   description: "Discover the connectivity benchmark report by MuleSoft. The global research was based on leading technology countries."
   canonical: "https://vertigo.com.br/en/relatorio-de-benchmarks-mulesoft/"
-  ogImage: "/wp-content/uploads/2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
+  ogImage: "2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
   robots: "index, follow"
 ---
 

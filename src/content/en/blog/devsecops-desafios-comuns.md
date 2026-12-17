@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In recent years, DevSecOps has gained prominence as the corporate IT infrastructure model has evolved exponentially. The shift to cloud native platforms, data sharing and storage, and dynamic applications brings significant benefits to businesses. However, despite applications being developed within a DevOps culture and having scalability, they sometimes present problems related to security and compliance. […]"
 categories: ["devops", "devsecops"]
 tags: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-desafios-comuns.png"
+featuredImage: "2026/02/devsecops-desafios-comuns.png"
 seo:
   title: "DevSecOps: Common Implementation Challenges, How to Overcome Them? - Vertigo"
   description: "Discover the main challenges to implementing DevSecOps and learn how to overcome them to increase your company's security level."
   canonical: "https://vertigo.com.br/en/devsecops-desafios-comuns/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-desafios-comuns.png"
+  ogImage: "2026/02/devsecops-desafios-comuns.png"
   robots: "index, follow"
 ---
 

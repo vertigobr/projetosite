@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "O processo de digitalização da jornada do cliente é uma realidade para implementar a Transformação Digital no setor de seguros. De acordo com o relatório global da KPMG, a pandemia foi a mola propulsora do movimento de transformação digital do segmento, que representa 6,5% de todo o PIB. As empresas entenderam a importância de investir […]"
 categories: ["chatbot", "transformacao-digital"]
 tags: ["chatbot", "take-blip", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/12/chatbot_setor_de_seguros.png"
+featuredImage: "2021/12/chatbot_setor_de_seguros.png"
 featuredImageAlt: "Chatbot setor se seguros"
 seo:
   title: "Transformação Digital no setor de seguros e o uso de chatbots -"
   description: "Veja como implementar a Transformação Digital no setor de seguros realizando integrações com chatbots. Leia mais!"
   canonical: "https://vertigo.com.br/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/"
-  ogImage: "/wp-content/uploads/2021/12/chatbot_setor_de_seguros.png"
+  ogImage: "2021/12/chatbot_setor_de_seguros.png"
   robots: "index, follow"
 ---
 

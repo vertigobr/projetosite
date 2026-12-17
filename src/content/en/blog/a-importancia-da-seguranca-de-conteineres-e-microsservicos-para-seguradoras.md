@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The responsibility for system security is increasingly falling on product teams and their DevSecOps engineers, as they possess a broad view of system architecture and the pipelines used to deploy containers and microservices. This trend should be taken into account, as a good DevSecOps strategy makes the delivery, operation, and monitoring of applications orders of […]"
 categories: ["microsservicos"]
 tags: ["api", "cloud", "devops", "devsecops", "hashicorp", "microsservicos", "seguradoras", "seguros", "vault"]
-featuredImage: "/wp-content/uploads/2020/11/seguranca-conteiner-microsservicos.png"
+featuredImage: "2020/11/seguranca-conteiner-microsservicos.png"
 seo:
   title: "The importance of container security and microservices for insurance companies - Vertigo"
   description: "A great solution for promoting security in your containers and microservices is Vault, a Hashicorp tool used in projects by Vertigo."
   canonical: "https://vertigo.com.br/en/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
-  ogImage: "/wp-content/uploads/2020/11/seguranca-conteiner-microsservicos.png"
+  ogImage: "2020/11/seguranca-conteiner-microsservicos.png"
   robots: "index, follow"
 ---
 
@@ -130,7 +130,7 @@ There is strict control over access to encryption secrets and keys through authe
 **Managing secrets:** It stores, accesses, and distributes dynamic secrets, such as tokens, passwords, certificates, and encryption keys, in a centralized manner.
 **Data protection:** They keep application data secure with centralized key management and [APIs.](/en/How-to-make-a-successful-API/)
 
-[![1534364757 vault black back](/wp-content/uploads/2020/11/1534364757-vault-black-back.png)](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
+[](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
 
 ## Hashicorp Vault Principles
 
@@ -149,6 +149,6 @@ Rely on Vertigo's expertise to help you adopt a safe containerization conveyor s
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

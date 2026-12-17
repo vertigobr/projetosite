@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Trocar de ERP – ou atualizar sua versão – costuma ser caótico para a maioria das empresas. O período de transição afeta a operação como um todo, gerando muita pressão no time de TI responsável pela tecnologia. Para minimizar os riscos e impactos da mudança, muitas empresas na vanguarda da Transformação Digital estão optando por encarar […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["modernizar-legados", "modernizar-sistemas-legados", "oracle", "sap", "sap-erp", "substituir-erp", "trocar-erp"]
-featuredImage: "/wp-content/uploads/2026/02/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp.png"
+featuredImage: "2026/02/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp.png"
 seo:
   title: "Como uma estratégia de APIs pode te ajudar a trocar de ERP"
   description: "Para minimizar os riscos e impactos da mudança, muitas empresas na vanguarda da Transformação Digital estão optando por encarar esse desafio adotando uma estratégia de APIs. Confira em nosso super conteúdo de que maneira isso é feito!"
   canonical: "https://vertigo.com.br/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp/"
-  ogImage: "/wp-content/uploads/2026/02/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp.png"
+  ogImage: "2026/02/como-uma-estrategia-de-apis-pode-te-ajudar-trocar-de-erp.png"
   robots: "index, follow"
 ---
 
@@ -74,19 +74,19 @@ Você já está instruído sobre todos os ângulos do assunto. Vamos exemplifica
 
 Na ilustração, temos o exemplo de uma empresa que utiliza o ERP ORACLE, e está mudando para ERP SAP. O ORACLE é integrado com aplicações externas (APIs de terceiros), que correspondem as letras F (fornecedor), B(Banco) e RH.
 
-![](/wp-content/uploads/2018/04/TELAS-BLOG-01-768x461-1.png)
+
 
 #### Figura 2
 
 Quando mudamos o ERP, essas integrações, que eram específicas para se integrar com ORACLE, perdem seu ponto de conexão. Afinal, elas não foram preparadas para se integrar com o novo ERP, no caso do nosso exemplo, o SAP.
 
-![](/wp-content/uploads/2018/04/TELAS-BLOG-02-768x461-1.png)
+
 
 #### Figura 3
 
 Quando se modela uma estratégia de APIs para os sistemas corporativos, temos um API Manager gerenciando a integração dos sistemas periféricos ao ERP (no caso do nosso exemplo o SAP), e ele padroniza as conexões. Quando ocorre a troca do ERP, basta apenas alguém reprogramar as APIs que respondem pelas funcionalidades necessárias dos sistemas e *Voilà!*
 
-![](/wp-content/uploads/2018/04/TELAS-BLOG-03-1-768x461-1.png)
+![](../../assets/img/2018/04/TELAS-BLOG-03-1-768x461-1.png)
 
 Com a solução de **Gerenciamento de APIs** e de **Barramento de Serviços** perde-se a necessidade de fazer a conexão “ponta a ponta”, produzindo algo tão embolado quanto a pequena área na hora do escanteio, em uma partida de futebol.
 
@@ -98,7 +98,7 @@ Esperamos que ao final do nosso conteúdo você esteja convencido de que o uso d
 
 Em [nosso blog](/blog/) temos diversos conteúdos muito legais sobre o universo das APIs e suas funcionalidades. Abaixo trazemos um material essencial para completar a leitura que você acabou de ter. Você vai ver o Ebook: “**Como as APIs podem modernizar seus Sistemas Legados”.**Para ter acesso é só clicar na imagem. Boa leitura! 
 
-[![Como usar APIs para modernizar seus sistemas legados CTA 1](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Como usar APIs para modernizar seus sistemas legados CTA 1](../../assets/img/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Fique à vontade para deixar seu feedback abaixo. Até logo!
 

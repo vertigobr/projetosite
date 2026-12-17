@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Anyone who has problems integrating systems – whether with legacy systems, ERPs, or CRMs – and has used Mulesoft API Anypoint Platform , will not be surprised by the news that the tool is a leader in Gartner's API Lifecycle quadrant. Numerous companies around the world use the technology. We can mention Ralph Lauren, Spotify, […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-lifecycle", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2018/06/IMAGEM-BLOG-1-1.png"
+featuredImage: "2018/06/IMAGEM-BLOG-1-1.png"
 seo:
   title: "Mulesoft is a leader for the third time in Gartner's API Lifecycle quadrant."
   description: "Anyone who has problems integrating systems – whether with legacy systems, ERPs, or CRMs – and has used Mulesoft API Anypoint Platform, will not be surprised by the news that the tool is a leader in Gartner's API Lifecycle quadrant. Numerous companies around the world use the technology."
   canonical: "https://vertigo.com.br/en/mulesoft-lider-quadrante-api-lifecycle/"
-  ogImage: "/wp-content/uploads/2018/06/IMAGEM-BLOG-1-1.png"
+  ogImage: "2018/06/IMAGEM-BLOG-1-1.png"
   robots: "index, follow"
 ---
 
@@ -36,7 +36,7 @@ Now that you know, you must be wondering what *highlights* gave Mulesoft Anypoin
 
 ## **What does Mulesoft excel at?**
 
-![](/wp-content/uploads/2018/06/quadrante-full-lifecycle-768x768-1.png)
+
 
 **Gartner's Full API Lifecycle** Quadrant is a report that assesses the planning, design, implementation, testing, publication, operation, consumption, maintenance, version control, and decommissioning of APIs.
 
@@ -72,10 +72,10 @@ We've seen many benefits from Mulesoft's Anypoint Platform. But let's delve deep
 
 You'll be amazed by our material containing **five different types of integration between Salesforce and Mulesoft.** It almost seems like we're predicting the future, doesn't it? To access it, simply click on the image below.
 
-[![IMAGEM BLOG 1](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](https://goo.gl/nV3wQC)
+[](https://goo.gl/nV3wQC)
 
 Are you experiencing integration issues in your company? Are your legacy systems not communicating with your ERPs or CRMs, causing operational problems? Click the button below to schedule a consultation with our specialists ! We're sure to have a solution for you.
 
-[![CONTATO HIPERLINK](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us)
 
 See you later!

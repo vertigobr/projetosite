@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Observability has been gaining attention due to its effectiveness in allowing developers to raise the level of Customer Experience in their software, often affected by the increasing complexity of digital ventures and the emergence of new technologies such as cloud native , DevOps, microservices, containers, and virtualization, for example. Monitoring allows development teams to intervene […]"
 categories: ["observabilidade"]
 tags: ["cloud-native", "devops", "monitoramento-de-sistema", "observabilidade", "ti-moderna", "ti-tradicional"]
-featuredImage: "/wp-content/uploads/2020/10/blog-2-1.png"
+featuredImage: "2020/10/blog-2-1.png"
 seo:
   title: "Why is observability the future of systems monitoring? - Vertigo"
   description: "Want to know why observability is the future of systems monitoring and how it can help you kickstart your company's Digital Transformation?"
   canonical: "https://vertigo.com.br/en/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/"
-  ogImage: "/wp-content/uploads/2020/10/blog-2-1.png"
+  ogImage: "2020/10/blog-2-1.png"
   robots: "index, follow"
 ---
 
@@ -108,6 +108,6 @@ Did you enjoy our content? Would you like to know how to introduce the concept o
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

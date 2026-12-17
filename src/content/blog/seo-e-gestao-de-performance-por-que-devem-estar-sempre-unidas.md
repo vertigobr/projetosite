@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A presença online é uma realidade de grande parte das empresas e as que ainda estão fora deste cenário já buscam opções para sua inserção, normalmente optando por estratégias de marketing digital como mídias sociais, links patrocinados e SEO. Muitos, entretanto, se esquecem da importância de soluções que otimizam os resultados dessas estratégias, como a […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance-digital", "monitoramento-das-aplicacoes"]
-featuredImage: "/wp-content/uploads/2016/05/SEO-gestao-de-performance.png"
+featuredImage: "2016/05/SEO-gestao-de-performance.png"
 seo:
   title: "SEO e Gestão de Performance: por que devem estar sempre unidas?"
   description: "Você consegue identificar, com certeza, o que faz o seu site ficar lento a ponto do usuário desistir da compra/navegação?"
   canonical: "https://vertigo.com.br/seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas/"
-  ogImage: "/wp-content/uploads/2016/05/SEO-gestao-de-performance.png"
+  ogImage: "2016/05/SEO-gestao-de-performance.png"
   robots: "index, follow"
 ---
 
@@ -62,7 +62,7 @@ Nesse cenário, outro fator não pode ser ignorado: a experiência mobile do sit
 
 As ferramentas de buscas, em especial o Google, estão mais preocupadas em oferecer aos usuários experiências realmente positivas. Um teste realizado recentemente pelo Google inseria uma etiqueta vermelha escrito “Slow” (lento) antes de endereços que apareciam nos resultados de buscas, mas que, provavelmente, não estavam alinhados com uma estratégia de gestão de performance eficiente. Esse tipo de “alerta” deve se tornar cada vez mais frequente evitando que usuários percam tempo em experiências ruins na internet e isso faz com que todo o negócios seja prejudicado.
 
-![ads](/wp-content/uploads/2016/05/google-mobile-slow-label-1424870455-240x300.png)
+
 
 ## Conclusão
 

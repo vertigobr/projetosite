@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A adoção de DevOps vem acelerando transformações significativas na área de TI. Essas mudanças trazem êxito a profissionais e empresas de tecnologia. Com DevOps temos maior frequência e qualidade nas entregas de software, processos mais simples e ágeis (people over process), além de modernizar a empresa sem necessariamente grandes investimentos iniciais. Mais ainda, diminui o […]"
 categories: ["blog", "devops"]
 tags: ["devops", "pratica-devops", "segredos-do-sucesso-devops"]
-featuredImage: "/wp-content/uploads/2018/08/o-que-e-devops-2.png"
+featuredImage: "2018/08/o-que-e-devops-2.png"
 seo:
   title: "Descubra aqui os segredos do sucesso de DevOps"
   description: "A adoção de DevOps vem acelerando transformações significativas na área de TI. Essas mudanças vêm trazendo êxito a profissionais e empresas de tecnologia. Em nosso texto discutimos pontos essenciais a cerca da prática. Clique aqui e descubra quais!"
   canonical: "https://vertigo.com.br/os-segredos-do-sucesso-de-devops/"
-  ogImage: "/wp-content/uploads/2018/08/o-que-e-devops-2.png"
+  ogImage: "2018/08/o-que-e-devops-2.png"
   robots: "index, follow"
 ---
 
@@ -84,6 +84,6 @@ Planejar as etapas da adoção destas práticas é importante, assim como entend
 
 Você já ouviu falar em Docker? É uma das ferramentas mais inovadoras da atualidade. Você duvida?! Então dê uma olhada no Ebook abaixo e veja dados excelentes sobre tecnologia e um super case da seguradora Metlife.
 
-[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](../../assets/img/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Esperamos que tenha gostado deste conteúdo. Até mais!

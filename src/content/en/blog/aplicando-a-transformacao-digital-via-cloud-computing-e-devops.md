@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The combination of Cloud Computing and DevOps is already present in a large portion of IT projects. This trend continues to grow, as the advantages of adopting these solutions become increasingly clear and defined. Companies that implement Digital Transformation benefit their IT teams by increasing the speed of application development and meeting deadlines, thus addressing […]"
 categories: ["cloud-native", "devops"]
 tags: ["cloud", "cloud-native", "devops"]
-featuredImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+featuredImage: "2021/11/DevOps_Cloud.png"
 featuredImageAlt: "DevOps e Cloud Computing."
 seo:
   title: "Applying Digital Transformation via Cloud Computing and DevOps -"
   description: "See how Cloud Computing and DevOps work side-by-side to maximize the results of your business's Digital Transformation. Read on."
   canonical: "https://vertigo.com.br/en/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
-  ogImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+  ogImage: "2021/11/DevOps_Cloud.png"
   robots: "index, follow"
 ---
 

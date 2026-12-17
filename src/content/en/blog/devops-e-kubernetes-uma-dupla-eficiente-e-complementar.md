@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "In the pursuit of efficiency and productivity, more and more companies are adopting DevOps in their operations. Part of this result is achieved through the use of containers, and for this, Kubernetes is the fundamental tool in orchestrating these environments. Therefore, in this article we will explore the relationships between DevOps in the corporate world, […]"
 categories: ["cloud-native", "devops", "kubernetes"]
 tags: ["cloud-native", "devops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque-10-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque-10-09-21.png"
 featuredImageAlt: "DevOps e Kubernetes"
 seo:
   title: "DevOps and Kubernetes: an efficient and complementary duo."
   description: "See how Kubernetes and DevOps can work together to deliver better results for your business. Read more on our blog."
   canonical: "https://vertigo.com.br/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque-10-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque-10-09-21.png"
   robots: "index, follow"
 ---
 

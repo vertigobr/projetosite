@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Desde os primórdios da computação, os sistemas já “conversavam” uns com os outros, a fim de compartilharem informações e resolverem questões dos mais variados tipos, [A Economia das APIs já está aqui! Você está pronto?] clique conheça a origem de uma API. Essa conexão entre empresas vem crescendo muito ao longo dos últimos anos, principalmente devido à utilização […]"
 categories: ["mundo-das-apis"]
 tags: ["api-management", "api-manager", "economia-das-apis", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/o-crescimento-do-uso-das-apis.jpg"
+featuredImage: "2026/02/o-crescimento-do-uso-das-apis.jpg"
 seo:
   title: "O crescimento do uso das APIS por vários setores!"
   description: "O crescimento do uso das APIS. Elas estão revolucionando diversos negócios e criando novos negócios digitais!"
   canonical: "https://vertigo.com.br/o-crescimento-do-uso-das-apis/"
-  ogImage: "/wp-content/uploads/2026/02/o-crescimento-do-uso-das-apis.jpg"
+  ogImage: "2026/02/o-crescimento-do-uso-das-apis.jpg"
   robots: "index, follow"
 ---
 

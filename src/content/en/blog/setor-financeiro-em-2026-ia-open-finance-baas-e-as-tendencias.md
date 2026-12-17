@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The Brazilian financial sector is undergoing a transformation that is neither linear nor gradual. It is simultaneous, structural, and, to a large extent, irreversible. The forces shaping this scenario—the consolidation of Open Finance, the accelerated adoption of artificial intelligence, the advancement of Banking as a Service (BaaS), and the intensification of regulatory pressure—do not operate […]"
 categories: ["ia", "setor-financeiro"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
+featuredImage: "2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
 featuredImageAlt: "Setor Financeiro"
 seo:
   title: "The financial sector in 2026: AI, Open Finance, BaaS, and the trends that are already changing the rules - Vertigo"
   description: "AI, Open Finance, and BaaS are already changing the rules of the financial sector. Understand the trends and how to position your institution ahead."
   canonical: "https://vertigo.com.br/en/setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias/"
-  ogImage: "/wp-content/uploads/2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
+  ogImage: "2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
   robots: "index, follow"
 ---
 

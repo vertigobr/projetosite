@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The financial sector faces a constant paradox: while leading investments in technological innovation, it still confronts serious internal bottlenecks inherited from decades of legacy systems, operational bureaucracies, and regulatory requirements. While customers demand fluid, fast, and secure digital experiences, the infrastructure behind financial services often hinders evolution. Having a partner specializing in fraud detection is […]"
 categories: ["setor-financeiro"]
 tags: ["api", "devsecops"]
-featuredImage: "/wp-content/uploads/2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
+featuredImage: "2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
 featuredImageAlt: "Setor financeiro como a vertigo tecnologia pode ajudar"
 seo:
   title: "Challenges in the financial sector: how Vertigo Tecnologia can help - Vertigo"
   description: "Learn how Vertigo Tecnologia can help your financial sector company overcome key technological challenges."
   canonical: "https://vertigo.com.br/en/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/"
-  ogImage: "/wp-content/uploads/2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
+  ogImage: "2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
   robots: "index, follow"
 ---
 
@@ -101,7 +101,7 @@ APIs are not just data conduits: they organize, format, and expose the right dat
 
 Given so many challenges, having the right partner makes all the difference. A Kong API consultancy with experience in the financial sector, such as Vertigo Tecnologia, can accelerate the modernization process, reduce risks, and avoid common technical pitfalls in this type of environment.
 
-[![Financial sector case study](/wp-content/uploads/2025/07/Case_bancario_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
+[](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 ### **Why choose a consulting firm with experience in API Management?**
 

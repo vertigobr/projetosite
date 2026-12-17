@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Graças a contribuições da comunidade de código aberto, o uso do Kubernetes floresceu. Tamanha é sua popularidade que alguns profissionais afirmam que toda empresa deveria utilizá-lo. Mas, qual é o apelo do Kubernetes e por que ele se tornou tão popular? O Kubernetes tem amplos recursos, o que agrega poder e complexidade. Isso pode ser […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "kubernetes", "multicloud", "nuvem", "seguranca", "ti-moderna", "transformacao-cloud-native", "vault"]
-featuredImage: "/wp-content/uploads/2021/01/kubernetes.png"
+featuredImage: "2021/01/kubernetes.png"
 seo:
   title: "Como Kubernetes pode reduzir a complexidade da nuvem - Vertigo"
   description: "O Kubernetes tem amplos recursos, o que agrega poder e complexidade. Isso pode ser opressor e um verdadeiro entrave para quem está começando a utilizá-lo."
   canonical: "https://vertigo.com.br/como-kubernetes-pode-reduzir-complexidade-da-nuvem/"
-  ogImage: "/wp-content/uploads/2021/01/kubernetes.png"
+  ogImage: "2021/01/kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -81,6 +81,6 @@ Conte com a nossa expertise, em parceria com a Docker, para ajudá-lo a adotar u
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

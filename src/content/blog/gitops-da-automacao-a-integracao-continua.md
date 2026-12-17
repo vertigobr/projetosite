@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Definida como uma abordagem para gerenciamento de infraestrutura e aplicações que reúne as melhores práticas de desenvolvimento de software e as aplica aos sistemas e TI, o GitOps cresce, diariamente, sua popularidade entre os desenvolvedores. Através dessa prática é possível gerenciar as configurações da sua aplicação através do Git, sistema open source para controle de […]"
 categories: ["devops", "kubernetes"]
 tags: ["devops", "gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
+featuredImage: "2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
 seo:
   title: "GitOps: da automação à integração contínua - Vertigo"
   description: "GitOps: veja como surgiu essa abordagem para gerenciamento de infraestrutura e aplicações que também é um modelo operacional para Kubernetes."
   canonical: "https://vertigo.com.br/gitops-da-automacao-a-integracao-continua/"
-  ogImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
+  ogImage: "2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
   robots: "index, follow"
 ---
 

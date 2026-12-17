@@ -1,5 +1,5 @@
 // Lista de materiais (cases e ebooks) na ordem do site atual.
-// Os 10 cases publicados depois do dump vêm de src/data/materiais-novos.json (imagens em public/wp-content/uploads/2026/11/,
+// Os 10 cases publicados depois do dump vêm de src/data/materiais-novos.json (imagens em src/assets/img/2026/11/,
 // baixadas de vertigo.com.br); os demais vêm da coleção "cases" do dump.
 import { getCollection } from "astro:content";
 import categorias from "../../data/case-categorias.json";

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Nowadays, infrastructure environments are dynamic, as there is a constant need for changes within them, whether due to changes in scope, the addition or removal of resources, experimentation, or even maintenance, whether in public or private clouds. These small, constant needs for changes or corrections in already established, consolidated environments managed by Terraform , when […]"
 categories: ["hashicorp"]
 tags: ["hashicorp"]
-featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-3.png"
+featuredImage: "2023/05/BLOG_IMAGEM_DESTAQUE-3.png"
 seo:
   title: "How to streamline the creation and destruction of resources managed by Terraform using targets - Vertigo"
   description: "Nowadays, infrastructure environments are dynamic, as there is a constant need for changes within them, whether due to scope changes, the addition or removal of resources, experimentation, or even maintenance, whether in public or private clouds. These small needs for changes or corrections […]"
   canonical: "https://vertigo.com.br/en/como-agilizar-a-criacao-e-destruicao-de-recursos-gerenciados-pelo-terraform-atraves-de-targets/"
-  ogImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-3.png"
+  ogImage: "2023/05/BLOG_IMAGEM_DESTAQUE-3.png"
   robots: "index, follow"
 ---
 
@@ -52,25 +52,25 @@ Working with targets is simple; just add the \`-target\` flag followed by the re
 
 Let's now look at a practical example, using Terraform automation, where we have 3 EBS files and we want to create EBS example2 and destroy EBS example3, without making any changes or reading from EBS example:
 
-![](/wp-content/uploads/2023/05/1_targets.png)
+
 
 In this case, we can perform up to three steps: a plan targeting EBS example2, an apply to create EBS example2, and finally, a destroy to delete EBS example3.
 
 **1 – First step, let's execute a plan targeting example2:**
 
-![](/wp-content/uploads/2023/05/2_targets.png)
+
 
 **As we can see, unlike a typical flow where you execute the plan all at once, we execute the plan only on the specified target; this will also work the same way in the apply and destroy commands.**
 
 **2 – The second step is to execute the apply command with the target for example2:**
 
-![](/wp-content/uploads/2023/05/3_targets.png)
+![](../../../assets/img/2023/05/3_targets.png)
 
 **As we can see, only the target resource was created.**
 
 **3 – The third step is to execute the destroy command with the target set to example3:**
 
-![](/wp-content/uploads/2023/05/4_targets.png)
+![](../../../assets/img/2023/05/4_targets.png)
 
 **As we can see, only the example3 resource, which was the specified target, was destroyed.**
 
@@ -92,4 +92,4 @@ Interested in Terraform? Contact our sales team, we'd be happy to help.
 
 *This article was written by our Senior DevOps Analyst, Roger Pablo.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Roger.png)
+![](../../../assets/img/2023/05/Assinaturas-site_Roger.png)

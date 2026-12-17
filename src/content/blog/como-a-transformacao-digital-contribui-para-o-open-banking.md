@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Foi-se o tempo em que as instituições financeiras viam com desconfiança o conceito de open banking. Agora, ao invés de uma ameaça para os negócios, ele é visto como um processo fundamental, e sem volta, para oferecer maneiras mais rápidas, flexíveis e econômicas de atender às crescentes demandas de clientes cada vez mais exigentes. Os […]"
 categories: ["devops", "devsecops"]
 tags: ["devops", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/08/blog-5.png"
+featuredImage: "2020/08/blog-5.png"
 seo:
   title: "Como a transformação digital contribui para o open banking - Vertigo"
   description: "O open banking é uma mudança radical no mindset dos bancos tradicionais que veio impulsionada pela transformação digital e cultura DevOps."
   canonical: "https://vertigo.com.br/como-a-transformacao-digital-contribui-para-o-open-banking/"
-  ogImage: "/wp-content/uploads/2020/08/blog-5.png"
+  ogImage: "2020/08/blog-5.png"
   robots: "index, follow"
 ---
 
@@ -69,6 +69,6 @@ Quando o assunto é segurança, diversas ferramentas são requisitadas no mercad
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Where is DevOps going this year? Let's examine the key trends around topics such as training, metrics, and tools. In 2019, we saw numerous successful DevOps initiatives in companies of all sizes. If you were involved in any of them, congratulations! But what can we expect for the future of DevOps in 2020? Expressing the […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
+featuredImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
 seo:
   title: "10 DevOps trends to watch in 2020 - Vertigo"
   description: "Where is DevOps going this year? Let's examine the key trends around topics such as training, metrics, and tools."
   canonical: "https://vertigo.com.br/en/10-tendencias-do-devops-para-se-prestar-atencao-em-2020/"
-  ogImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
+  ogImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias-v2_Blog-e-lk.png"
   robots: "index, follow"
 ---
 
@@ -57,7 +57,7 @@ Value stream mapping can help change the way your teams think about defining com
 
 With it, it will be possible to automate the results of Value Stream Mapping for continuous progress monitoring. This will allow a team to connect all parts of the [DevOps](/en/devops/) complex , uniting a set of tools with system-derived data based on cycle time. Teams that adopt Value Stream Management in 2020 will be able to base their next improvement experiments on data-driven decisions and priorities.
 
-![](/wp-content/uploads/2020/06/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias_IMG2-768x368-1.png)
+![](../../../assets/img/2020/06/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-10-tendencias_IMG2-768x368-1.png)
 
 ## **5\. The "war" of tools will get worse before it gets better.**
 

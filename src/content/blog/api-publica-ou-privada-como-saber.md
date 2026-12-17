@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O uso de APIs está revolucionando o mercado mundial. A adoção da tecnologia é cada vez maior e empresas estão ganhando novas maneiras para diversificar e aumentar o lucro de seus negócios. A possibilidade de ampliar o marketshare e o ganho de escala de sistemas são apenas algumas das razões para companhias terem suas próprias […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-privada", "api-publica", "apis-internet-banking", "apis-privadas", "apis-publicas", "documentacao-api", "trello", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/api-publica-ou-privada-como-saber.png"
+featuredImage: "2026/02/api-publica-ou-privada-como-saber.png"
 seo:
   title: "API Pública ou Privada - Saiba aqui qual é a melhor para você"
   description: "A escolha entre um modelo de API pública, privada ou mista muitas vezes confunde gestores e pode acabar prejudicando a empresa. Em nosso conteúdo você descobre a diferença entre ambos. Saiba mais sobre o assunto aqui conosco!"
   canonical: "http://blog.vertigo.com.br/api-publica-ou-privada-como-saber"
-  ogImage: "/wp-content/uploads/2026/02/api-publica-ou-privada-como-saber.png"
+  ogImage: "2026/02/api-publica-ou-privada-como-saber.png"
   robots: "index, follow"
 ---
 
@@ -28,7 +28,7 @@ Definir a estratégia no uso de **Interfaces de Programação de Aplicação** (
 
 [alert style=”warning”]Inscreva-se no nosso blog para ser notificado quando publicarmos conteúdos como este![/alert]
 
-![](/wp-content/uploads/2018/03/Open-APIs-v5.png)
+![](../../assets/img/2018/03/Open-APIs-v5.png)
 
 Uma **API pública** é uma interface que foi projetada para ser de fácil acesso pela população mais ampla da Web e os desenvolvedores móveis. Isto significa que ela pode ser utilizada tanto por desenvolvedores dentro da organização que publicou essa API, quanto por qualquer desenvolvedor externo que deseja ter acesso à interface.
 
@@ -67,7 +67,7 @@ O Maps disponibiliza uma cota máxima de chamadas gratuitas. Passados os número
 
 ## **O que é uma API Privada?**
 
-![](/wp-content/uploads/2018/03/Private-APIs-v5.png)
+![](../../assets/img/2018/03/Private-APIs-v5.png)
 
 Uma **API Privada** é uma interface que abre partes de dados, aplicações e funcionalidade do *back-end* de uma organização, para que desenvolvedores usem as informações e dados. Neste modelo, as novas aplicações, criadas pelo pessoal de desenvolvimento, podem ser distribuídas publicamente. Porém, neste tipo, a **interface** administrativa não está disponível para quem não trabalha diretamente para o editor dessa API.
 
@@ -130,4 +130,4 @@ Temos mais conteúdos sobre o assunto e diversos outros, em nossa página, excel
 
 Fique à vontade para comentar sobre os conteúdos na caixa abaixo. **É hora de avançar nos seus conhecimentos sobre API.** Estamos disponibilizando um super material que vai te dar uma visão bastante estratégica sobre esse assunto importantíssimo chamado: “*Como usar APIs para modernizar seus sistemas legados*“. **Clique na imagem abaixo para ter acesso ao material.**
 
-[![Como usar APIs para modernizar seus sistemas legados CTA 1](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Como usar APIs para modernizar seus sistemas legados CTA 1](../../assets/img/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

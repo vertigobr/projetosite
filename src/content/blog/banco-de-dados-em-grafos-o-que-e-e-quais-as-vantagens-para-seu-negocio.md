@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Um banco de dados em grafos representa uma abordagem sistêmica para dados, destacando as relações entre diversas entidades de dados. Utilizando a teoria matemática dos grafos, este tipo de banco de dados é especialmente vantajoso para profissionais de TI. Os banco de dados em grafos contêm nós, arestas e propriedades, que são utilizados para representar […]"
 categories: ["nao-categorizado"]
 tags: ["banco-de-dados-em-grafos", "bando-de-dados", "neo4j"]
-featuredImage: "/wp-content/uploads/2023/11/BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/11/BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Banco de dados em grafos, o que é e quais as vantagens para seu negócio? - Vertigo"
   description: "Você sabe o que é um banco de dados em grafos e qual a vantagem sobre o banco de dados relacional? Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/banco-de-dados-em-grafos-o-que-e-e-quais-as-vantagens-para-seu-negocio/"
-  ogImage: "/wp-content/uploads/2023/11/BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/11/BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

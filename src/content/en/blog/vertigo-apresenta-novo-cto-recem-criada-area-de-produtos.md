@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "After four years dedicated to leading Vertigo's Technology & Innovation sector, André Fernandes is leaving his position as CTIO to assume the newly created Product area of ​​the company. This change, motivated by Vertigo's exponential growth in recent years, is part of the company's business strategy aimed at investing in intellectual property assets. Still a […]"
 categories: ["a-vertigo"]
 tags: ["cto", "transformacao-digital", "vertigo", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2021/05/linkedin-1200x627-1.png"
+featuredImage: "2021/05/linkedin-1200x627-1.png"
 seo:
   title: "Vertigo introduces new CTO and newly created Products area - Vertigo"
   description: "In this context, we are very pleased to announce the arrival of Vinícius Siani, who joins Vertigo as the company's new CTO."
   canonical: "https://vertigo.com.br/en/vertigo-apresenta-novo-cto-recem-criada-area-de-produtos/"
-  ogImage: "/wp-content/uploads/2021/05/linkedin-1200x627-1.png"
+  ogImage: "2021/05/linkedin-1200x627-1.png"
   robots: "index, follow"
 ---
 

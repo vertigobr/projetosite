@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The digitization of the customer journey is a reality for implementing Digital Transformation in the insurance sector. According to a global report by KPMG, the pandemic was the driving force behind the digital transformation movement in this segment, which represents 6,5% of the entire GDP. Companies understood the importance of investing in the digital customer […]"
 categories: ["chatbot", "transformacao-digital"]
 tags: ["chatbot", "take-blip", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/12/chatbot_setor_de_seguros.png"
+featuredImage: "2021/12/chatbot_setor_de_seguros.png"
 featuredImageAlt: "Chatbot setor se seguros"
 seo:
   title: "Digital transformation in the insurance sector and the use of chatbots."
   description: "Learn how to implement Digital Transformation in the insurance sector by integrating with chatbots. Read more!"
   canonical: "https://vertigo.com.br/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/"
-  ogImage: "/wp-content/uploads/2021/12/chatbot_setor_de_seguros.png"
+  ogImage: "2021/12/chatbot_setor_de_seguros.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "For some time now, REST has been dominating the modern API landscape, especially when it comes to web applications and microservices based infrastructures. However, REST is not the only API architecture available, and in some cases, the use of the gRPC model can play a crucial role. Want to learn more about gRPC and whether […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "api-rest", "arquitetura-de-microsservicos", "grpc", "microsservicos", "rest"]
-featuredImage: "/wp-content/uploads/2020/10/gRPC-ou-REST.png"
+featuredImage: "2020/10/gRPC-ou-REST.png"
 seo:
   title: "gRPC or REST: which one to use? - Vertigo"
   description: "The most widely used architectural style for APIs is the REST API. However, gRPC APIs also exist. Check them out now."
   canonical: "https://vertigo.com.br/en/grpc-ou-rest-qual-utilizar/"
-  ogImage: "/wp-content/uploads/2020/10/gRPC-ou-REST.png"
+  ogImage: "2020/10/gRPC-ou-REST.png"
   robots: "index, follow"
 ---
 
@@ -133,6 +133,6 @@ Did you enjoy our content? Want to learn more about systems integration and API 
 
 #### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 #### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

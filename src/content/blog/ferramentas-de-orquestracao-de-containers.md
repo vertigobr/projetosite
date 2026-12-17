@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Você está procurando tretas sobre ferramentas de orquestração de containers? Neste artigo, faremos um comparativo entre as características das três ferramentas de orquestração de containers mais populares: Docker, Kubernetes e Openshift. Para isto, iremos abordar tanto o “lado luminoso” quanto o “lado sombrio” dessas tecnologias que estão competindo centímetro a centímetro para se destacar no […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["docker", "docker-ee", "docker-swarm", "ferramentas-de-orquestracao-de-containers", "kubernetes"]
-featuredImage: "/wp-content/uploads/2019/01/orquestracao_de_containers.png"
+featuredImage: "2019/01/orquestracao_de_containers.png"
 seo:
   title: "Você sabe o que são ferramentas de orquestração de containers?"
   description: "Quer saber como escolher uma ferramenta de orquestração de containers? Neste artigo, faremos um comparativo entre as características das três ferramentas de orquestração de containers mais populares: Docker, Kubernetes e Openshift."
   canonical: "https://vertigo.com.br/ferramentas-de-orquestracao-de-containers/"
-  ogImage: "/wp-content/uploads/2019/01/orquestracao_de_containers.png"
+  ogImage: "2019/01/orquestracao_de_containers.png"
   robots: "index, follow"
 ---
 
@@ -41,7 +41,7 @@ Ainda tem dúvidas sobre o [que é DevOps](/o-que-e-devops)? Confira o nosso art
 
 No fim de 2017, uma pesquisa da Cloud Native Computing Foundation, buscou saber quais ferramentas de orquestração de containers eram mais utilizadas pelas empresas. Embora o [Kubernetes](/docker-kubernetes-mesos-orquestracao-de-containers) lidere o ranking de utilização, a pesquisa revelou que as empresas costumam fazer uso de mais de uma solução, conforme evidenciado pelo gráfico abaixo:
 
-![](/wp-content/uploads/2019/01/grafico-ferramentas-de-orquestracao-768x512-1.png)
+![](../../assets/img/2019/01/grafico-ferramentas-de-orquestracao-768x512-1.png)
 
 ## A importância de escolher uma boa ferramenta de orquestração de container
 
@@ -71,7 +71,7 @@ Esta ferramenta de orquestração de containers é a mais utilizada pelas empres
 
 Foi desenvolvida pela Google para ser utilizada em seus projetos internos. Em 2015, foi entregue ao Cloud Native Computing Foundation e até hoje é mantida pela comunidade do Kubernetes.
 
-![](/wp-content/uploads/2019/01/kubernetes-tela-container.jpg)
+![](../../assets/img/2019/01/kubernetes-tela-container.jpg)
 
 ## O lado “luminoso” do Kubernetes
 
@@ -95,7 +95,7 @@ Esta documentação é gerenciada por pela própria comunidade de usuários, de 
 
 Outro quesito importante que deve ser levado em consideração é que com o Kubernetes é necessário gerar muitos artefatos para obter o mesmo resultado que o Docker Swarm, por exemplo.
 
-![](/wp-content/uploads/2019/01/ferramentas-de-orquestracao-de-containers-configuracoes-simples-x-complexas.png)
+![](../../assets/img/2019/01/ferramentas-de-orquestracao-de-containers-configuracoes-simples-x-complexas.png)
 
 ## Ferramenta de orquestração Openshift
 
@@ -123,7 +123,7 @@ O Openshift, embora seja um serviço pago que fornece suporte, por herdar a tecn
 
 Logo, assim como o Kubernetes, também necessita gerar muitos artefatos para obter o mesmo resultado que o Docker Swarm apresenta.
 
-![](/wp-content/uploads/2019/01/tela-openshift-container.png)
+
 
 ## Ferramenta de orquestração Docker (EE e Swarm)
 
@@ -142,7 +142,7 @@ Já o [Docker Enterprise Edition](/tutorial-docker-ee) é uma camada muito mais 
 
 O Docker EE é uma plataforma de Containers-as-a-Service (CaaS) que habilita uma cadeia de fornecimento de software segura, com alta disponibilidade, através de diferentes infraestruturas: sejam elas locais ou em nuvem.
 
-![](/wp-content/uploads/2019/01/estrutura-Docker-EE.png)
+
 
 ## O lado luminoso da Docker EE
 
@@ -150,7 +150,7 @@ O Docker EE é uma plataforma de Containers-as-a-Service (CaaS) que habilita uma
 
 **Com o serviço de registros**, pode-se entregar imagens que estão devidamente testadas, certificadas e autorizadas. O serviço de registros tem conectores de integrações chamados web-hook, que facilitam a montagem do CI-CD (Integração Contínua e Publicação Contínua).
 
-![](/wp-content/uploads/2019/01/docker-registro-de-imagem.png)
+![](../../assets/img/2019/01/docker-registro-de-imagem.png)
 
 **Com o serviço de políticas e governanças** é possível controlar os acessos dos usuários, predefinindo quais os containers eles terão acesso.
 
@@ -166,7 +166,7 @@ O Docker UCP tem mecanismos próprios de autenticação que integram com serviç
 
 Em 2018, o Docker EE, tornou possível a integração entre Docker Swarm e Kubernetes. Isto evita o lock-in e garante ao Docker EE uma vantagem competitiva em relação aos concorrentes.
 
-![](/wp-content/uploads/2019/01/tela-docker-ee-container.png)
+
 
 ## O lado sombrio da Docker EE
 

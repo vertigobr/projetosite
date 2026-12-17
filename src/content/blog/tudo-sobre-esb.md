@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Uma das tecnologias mais populares para resolver problemas de integração entre sistemas é o ESB (Enterprise Service Bus). Esta tecnologia atua na camada de orquestração de serviços, em arquiteturas orientadas a SOA (Service Oriented Architecture). Embora a tendência seja que esta tecnologia aos poucos seja substituída pelo modelo de microsserviços, o ESB está longe de […]"
 categories: ["blog", "plataformas-de-integracao"]
 tags: ["esb", "esb-mulesoft", "integracao-de-sistemas", "mulesoft-anypoint-platform", "soa"]
-featuredImage: "/wp-content/uploads/2019/02/ESB-2.png"
+featuredImage: "2019/02/ESB-2.png"
 seo:
   title: "Tudo que você precisa saber sobre a melhor ferramenta de ESB"
   description: "Conheça uma das tecnologias mais populares para resolver problemas de integração entre sistemas, o ESB (Enterprise Service Bus), neste artigo completo. Entenda como escolher a melhor ferramenta de ESB. Assista a uma demonstração do Mule ESB."
   canonical: "https://vertigo.com.br/tudo-sobre-esb/"
-  ogImage: "/wp-content/uploads/2019/02/ESB-2.png"
+  ogImage: "2019/02/ESB-2.png"
   robots: "index, follow"
 ---
 
@@ -38,7 +38,7 @@ O conceito de ESB nasceu da necessidade de obter um modelo de integração que n
 
 A integração sem as ferramentas adequadas é complicada. Muitas empresas implementam integração personalizada para resolver o desafio de criar uma conectividade perfeita. Esse método exige que um desenvolvedor crie integrações **ponto a ponto** entre aplicações e serviços. À medida que um negócio cresce e o número de integrações aumenta, a arquitetura ponto a ponto ou “código espaguete” torna-se complexa, frágil e cara de manter.
 
-![](/wp-content/uploads/2019/02/arquitetura-espaguete-768x432-1.png)
+![](../../assets/img/2019/02/arquitetura-espaguete-768x432-1.png)
 
 ## O que faz uma ferramenta de ESB?
 
@@ -81,7 +81,7 @@ O ESB evita o retrabalho de desenvolvedores, diminui a incidência de indisponib
 
 Com todos estes benefícios, muitos líderes de TI conseguem justificar o ESB não como custo, mas como investimento, uma vez que é possível calcular o **ROI positivo da ferramenta**.
 
-![](/wp-content/uploads/2019/02/ESB.png)
+![](../../assets/img/2019/02/ESB.png)
 
 ## Conhecendo melhor o Mule ESB
 
@@ -109,19 +109,19 @@ A maioria das organizações deseja aumentar a agilidade, reduzindo o tempo de l
 
 Na tela abaixo, mostramos o Anypoint Studio, onde desenvolve-se as integrações que rodam no ESB.
 
-![](/wp-content/uploads/2019/02/esb-anypoint.png)
+![](../../assets/img/2019/02/esb-anypoint.png)
 
 Com o ESB da MuleSoft é possível gerar um fluxo, para criação de uma conta de usuário, por exemplo.
 
-![](/wp-content/uploads/2019/02/ESB-accounts-for-user.png)
+![](../../assets/img/2019/02/ESB-accounts-for-user.png)
 
 Aqui temos um trecho de uma integração que descobre o preço dos produtos através do item ID.
 
-![](/wp-content/uploads/2019/02/ESB-find-price.png)
+![](../../assets/img/2019/02/ESB-find-price.png)
 
 Nesta outra tela, apresentamos um trecho de integração que retorna pacotes de envio de um pedido.
 
-![](/wp-content/uploads/2019/02/ESB-load-Package-for-orders.png)
+![](../../assets/img/2019/02/ESB-load-Package-for-orders.png)
 
 Para ilustrar melhor, fizemos um vídeo com um exemplo de fluxo de integração feita no Anypoint Studio.
 

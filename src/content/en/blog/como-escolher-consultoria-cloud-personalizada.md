@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Cloud computing has moved beyond being a trend and has become a cornerstone of innovation and scalability in modern businesses. For leaders like CEOs and IT managers, making strategic decisions about the cloud journey has become a critical mission. But with so many options and approaches available, how do you choose a cloud consulting firm […]"
 categories: ["cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
-featuredImage: "/wp-content/uploads/2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
+featuredImage: "2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
 seo:
   title: "How to choose a customized cloud consulting service"
   description: "Discover how to choose the ideal cloud consulting firm for your business and learn about Vertigo's case study with Privacy Dynamics in a cloud-native environment."
   canonical: "https://vertigo.com.br/en/como-escolher-consultoria-cloud-personalizada/"
-  ogImage: "/wp-content/uploads/2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
+  ogImage: "2025/07/Como-escolher-uma-consultoria-cloud-personalizada-para-sua-empresa.png"
   robots: "index, follow"
 ---
 
@@ -72,7 +72,7 @@ Companies with proven experience tend to have greater technical maturity and the
 
 A good consulting firm doesn't just deliver what's requested, but proposes solutions with a future-oriented vision. Evaluate whether the partner understands your business model, maps risks, and delivers a project that goes beyond technical migration.
 
-[![BANNER CASE PRIVACY](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
+[](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## **Vertigo and Privacy Dynamics Case Study: Excellence in Cloud Infrastructure Automation**
 

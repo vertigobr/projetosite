@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The Brazilian insurance sector is undergoing a profound transformation. Despite billions of dollars invested in technology and a consistent growth trajectory, insurers still face persistent operational pain points that drain resources, limit agility, and compromise competitiveness in a market increasingly contested by insurtechs and digital players. These pain points are not merely isolated technological challenges. […]"
 categories: ["apis", "ia", "inteligencia-artificial"]
 tags: ["setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
+featuredImage: "2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
 featuredImageAlt: "5 dores setor de seguros. Consultoria especializada"
 seo:
   title: "5 pain points in the insurance industry: how specialized consulting generates efficiency and reduces costs - Vertigo"
   description: "Discover the 5 main pain points in the insurance industry and how specialized consulting generates operational efficiency and reduces costs."
   canonical: "https://vertigo.com.br/en/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
-  ogImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
+  ogImage: "2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Cada área de TI possui seus próprios termos e siglas. Muitas vezes seus significados costumam variar dependendo do profissional com quem você fala, devido ao seu background corporativo. Apesar disso, DevOps, DevSecOps e NetOps possuem suas particularidades que permitem diferenciação. Às vezes, as siglas podem até se sobrepor, causando ainda mais confusão. Portanto, quando se […]"
 categories: ["devops"]
 tags: ["adotar-devops", "beneficios-de-devops", "devops", "devsecops", "netops"]
-featuredImage: "/wp-content/uploads/2021/04/DevOps-1200x675-1.jpg"
+featuredImage: "2021/04/DevOps-1200x675-1.jpg"
 seo:
   title: "Descubra a diferença entre DevOps, DevSecOps e NetOps - Vertigo"
   description: "DevOps é uma combinação de práticas e ferramentas que ajudam a aumentar sua capacidade de evoluir e melhorar produtos de forma contínua e eficiente."
   canonical: "https://vertigo.com.br/descubra-a-diferenca-entre-devops-devsecops-netops/"
-  ogImage: "/wp-content/uploads/2021/04/DevOps-1200x675-1.jpg"
+  ogImage: "2021/04/DevOps-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -89,6 +89,6 @@ Além de parceiros oficiais e representantes da Hashicorp no Brasil, temos uma e
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

@@ -13,7 +13,7 @@ seo:
   title: "4 Tips to Boost Engagement on Your API and Accelerate Your Business"
   description: "Currently, a multitude of systems that previously seemed unlikely to connect are communicating seamlessly. One of the catalysts for this movement is APIs and the strategies implemented with them. In our content, you'll find tips on how to supercharge your APIs."
   canonical: "https://vertigo.com.br/en/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -79,4 +79,4 @@ Are you planning to develop APIs within your company? [Contact us](/en/us) , we 
 
 Did you find this text interesting? Then click the blue button below and receive our content directly in your email, no spam, of course!
 
-[![NEWSLETTER HIPERLINK](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)
+[![NEWSLETTER HIPERLINK](../../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)

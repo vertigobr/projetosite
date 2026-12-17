@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "API e SOA são a mesma coisa? Nos últimos tempos, fóruns e redes sociais têm sido palco de inúmeras discussões acerca da convergência entre a SOA e API. Tudo isso está ligado, aparentemente, ao lançamento do Magic Quadrant for Application Services Governance, um relatório do Gartner, que definiu o termo “Governança de Serviços de Aplicação” […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "estrategia-api", "estrategia-soa", "mulesoft", "soa", "wso2"]
-featuredImage: "/wp-content/uploads/2016/03/enterprise-api-400.jpg"
+featuredImage: "2016/03/enterprise-api-400.jpg"
 seo:
   title: "Estratégia de API não é estratégia de SOA"
   description: "SOA e API são conceitos diferentes, com objetivos diferentes. Nesse post, vamos explorar as principais diferenças entre esses conceitos."
   canonical: "https://vertigo.com.br/estrategia-de-api-nao-e-estrategia-de-soa/"
-  ogImage: "/wp-content/uploads/2016/03/enterprise-api-400.jpg"
+  ogImage: "2016/03/enterprise-api-400.jpg"
   robots: "index, follow"
 ---
 

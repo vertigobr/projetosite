@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The insurance and financial sector is under intense pressure to innovate rapidly, serve customers with agile digital services, and meet increasingly stringent regulatory requirements. This combination creates an environment of high operational complexity, in which efficiency becomes as important a requirement as security. At the same time, sophisticated fraud is increasing in volume and sophistication, […]"
 categories: ["platform-engineering", "setor-financeiro"]
 tags: ["banco-de-dados-em-grafos", "neo4j", "platform-engineering", "setor-de-seguros", "setor-financeiro", "veecode"]
-featuredImage: "/wp-content/uploads/2025/09/Platform-Engineering-e-grafos.jpg"
+featuredImage: "2025/09/Platform-Engineering-e-grafos.jpg"
 featuredImageAlt: "Platform Engineering e grafos no setor de seguros e financeiro"
 seo:
   title: "Platform Engineering and Graphs: How to Overcome Fraud and Complexity in the Insurance and Financial Sectors - Vertigo"
   description: "Discover how Vertigo Tecnologia uses Platform Engineering and graphs to reduce complexity and prevent fraud in the insurance and financial sectors."
   canonical: "https://vertigo.com.br/en/platform-engineering-e-grafos-no-setor-de-seguros-e-financeiro/"
-  ogImage: "/wp-content/uploads/2025/09/Platform-Engineering-e-grafos.jpg"
+  ogImage: "2025/09/Platform-Engineering-e-grafos.jpg"
   robots: "index, follow"
 ---
 

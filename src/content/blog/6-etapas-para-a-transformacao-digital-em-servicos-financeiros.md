@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Para as organizações do setor financeiro, principalmente as que ainda possuem aquele mindset mais tradicional, os desafios são muitos e exigem uma mudança cultural. Agora os consumidores têm tantas opções que, por mais que as instituições sejam sólidas, elas precisarão se superar a cada dia para permanecerem relevantes. E, nesse cenário, sai na frente quem […]"
 categories: ["transformacao-digital"]
 tags: ["api", "cloud-native", "devops", "devsecops", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/09/blog-7.png"
+featuredImage: "2020/09/blog-7.png"
 seo:
   title: "6 etapas para a Transformação Digital em serviços financeiros - Vertigo"
   description: "Transformação Digital tem objetivo a coleta e análise de informações que auxiliarão na tomada de decisão e elaboração de estratégias."
   canonical: "https://vertigo.com.br/6-etapas-para-a-transformacao-digital-em-servicos-financeiros/"
-  ogImage: "/wp-content/uploads/2020/09/blog-7.png"
+  ogImage: "2020/09/blog-7.png"
   robots: "index, follow"
 ---
 
@@ -98,6 +98,6 @@ Quando o assunto é serviço financeiro, diversas são as ferramentas que transf
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

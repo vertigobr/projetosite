@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Anypoint Platform is considered one of the most complete tools in terms of integration and APIs. This technology has so many features that it's impossible to cover them all in a single post. Previously, we discussed the tool's technical qualities, focusing on increasing the productivity of IT teams. Click here to read the full article. […]"
 categories: ["plataformas-de-integracao"]
 tags: ["apis", "gartner", "integracoes", "mulesoft", "mulesoft-anypoint-platform", "plataformas-de-integracao-de-sistemas"]
-featuredImage: "/wp-content/uploads/2026/02/mulesoft-tranformacao-digital.jpg"
+featuredImage: "2026/02/mulesoft-tranformacao-digital.jpg"
 seo:
   title: "How does MuleSoft Anypoint accelerate digital transformation?"
   description: "The Anypoint Platform is considered by Gartner to be one of the most complete tools in terms of integration and APIs."
   canonical: "https://vertigo.com.br/en/mulesoft-tranformacao-digital/"
-  ogImage: "/wp-content/uploads/2026/02/mulesoft-tranformacao-digital.jpg"
+  ogImage: "2026/02/mulesoft-tranformacao-digital.jpg"
   robots: "index, follow"
 ---
 
@@ -44,7 +44,7 @@ Tools like the **Anypoint Platform** were born out of the need to meet the deman
 The way IT teams work has changed considerably with the emergence of APIs and the advent of the cloud. Nowadays, companies that have IT teams that invest in knowledge and are up-to-date with technological releases will likely be one step ahead in the market.
 
 Business models are gradually migrating to the model. **omnichannel** Therefore, they need tools that understand these fragmented and diverse applications in a standardized way within a single platform.
-![](/wp-content/uploads/2019/03/anypoint-e-transformacao-digital.jpg)
+![](../../../assets/img/2019/03/anypoint-e-transformacao-digital.jpg)
 
 ## **The benefits of Anypoint for your business.**
 
@@ -62,7 +62,7 @@ With this in mind, we will highlight below the four pillars that support the ben
 
 - Engagement
 
-![](/wp-content/uploads/2019/03/2.jpg)
+
 
 ##  **Anypoint makes your business more agile.**
 

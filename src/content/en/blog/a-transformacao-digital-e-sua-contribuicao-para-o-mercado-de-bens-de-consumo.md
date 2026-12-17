@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The digital economy revolves around the speed of business, continuous innovation, and an ever improving Customer Experience . If your company operates in the consumer goods market and isn't innovating quickly and relentlessly, it will soon be forgotten. Organizations that have the infrastructure, automation, and agile processes to accelerate their market entry are increasingly ahead […]"
 categories: ["transformacao-digital"]
 tags: ["api", "devops", "lgpd", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/10/blog-1.jpg"
+featuredImage: "2020/10/blog-1.jpg"
 seo:
   title: "Digital Transformation and its contribution to the consumer goods market - Vertigo"
   description: "Organizations with agile infrastructure and processes to accelerate their market entry are ahead of those that have not invested in Digital Transformation."
   canonical: "https://vertigo.com.br/en/a-transformacao-digital-e-sua-contribuicao-para-o-mercado-de-bens-de-consumo/"
-  ogImage: "/wp-content/uploads/2020/10/blog-1.jpg"
+  ogImage: "2020/10/blog-1.jpg"
   robots: "index, follow"
 ---
 
@@ -91,6 +91,6 @@ Therefore, contact us to learn more about these solutions and how we can help yo
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

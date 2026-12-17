@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "New technologies are everywhere, and those who know how to transform their data into information will come out ahead! Beyond giving buyers a voice, these technologies are providing increasingly more interactions, thus raising the expectations of users of these digital platforms. According to research by Adobe Systems, offering a better digital experience is no longer […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["black-friday", "dynatrace", "gestao-de-performance", "gestao-de-performance-digital", "google-analytics", "verigo"]
-featuredImage: "/wp-content/uploads/2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
+featuredImage: "2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
 seo:
   title: "Analytics beyond Google Analytics"
   description: "Discover other tools that can help you get real-time performance indicators for your area or your entire business."
   canonical: "https://vertigo.com.br/en/analises-alem-do-google-analytics/"
-  ogImage: "/wp-content/uploads/2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
+  ogImage: "2016/09/logo_lockup_analytics_icon_horizontal_black_2x.png"
   robots: "index, follow"
 ---
 
@@ -61,6 +61,6 @@ All three of these tools provided by the Dynatrace platform allow companies to h
 
 These are just some of the pieces of information that can serve as business metrics. Hence the importance of managers using, in addition to Google Analytics, the tools found on the Dynatrace platform, for example. This combination gives them a complete view of user experience and behavior and can help them better develop their strategies to achieve success in the digital world.
 
-[![materiais omni channel varejo](/wp-content/uploads/2016/09/materiais-omni_channel_varejo.jpg)](https://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/omni-channel-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 #### So, what did you think of these tools? [Take the opportunity to get to know them better.](/en/dynatrace) Or write your questions or opinions about them in the comments section below!

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Com o aumento constante da digitalização, a segurança cibernética tornou-se uma das principais preocupações das empresas. A cada dia, surgem novas ameaças e vulnerabilidades que podem resultar em grandes prejuízos para as organizações, incluindo a perda de dados sensíveis, tempo de inatividade, danos à reputação da marca e aumento de custos. Os ataques cibernéticos podem […]"
 categories: ["blog"]
 tags: ["seguranca-digital"]
-featuredImage: "/wp-content/uploads/2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Ataques cibernéticos: como reduzir os danos antes de afetar toda a operação? - Vertigo"
   description: "Com o aumento constante da digitalização, a segurança cibernética tornou-se uma das principais preocupações das empresas. A cada dia, surgem novas ameaças e vulnerabilidades que podem resultar em grandes prejuízos para as organizações, incluindo a perda de dados sensíveis, tempo de inatividade, danos à reputação da marca e aumento de custos. Os ataques cibernéticos podem [&hellip;]"
   canonical: "https://vertigo.com.br/ataques-ciberneticos-como-reduzir-os-danos-antes-de-afetar-toda-a-operacao/"
-  ogImage: "/wp-content/uploads/2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

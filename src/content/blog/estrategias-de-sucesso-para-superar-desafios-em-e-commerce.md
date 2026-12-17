@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Em um mundo cada vez mais digital e acelerado é de se esperar que empresas enfrentem desafios ou obstáculos tecnológicos – principalmente em e-commerce. Por isso, é preciso testar estratégias para se certificar de que você não está cometendo erros comuns no seu negócio. Se você quer que o seu e-commerce seja bem-sucedido e suas […]"
 categories: ["plataformas-digitais"]
 tags: ["api", "devops", "e-commerce", "liferay", "mobile", "plataformas-digitais", "seo"]
-featuredImage: "/wp-content/uploads/2021/03/estrategia-ecommerce_v2.png"
+featuredImage: "2021/03/estrategia-ecommerce_v2.png"
 seo:
   title: "Estratégias de sucesso para superar desafios em e-commerce - Vertigo"
   description: "A escalabilidade é um grande problema no e-commerce por ser muito ignorada pelos proprietários do site no momento da escolha por uma plataforma específica."
   canonical: "https://vertigo.com.br/estrategias-de-sucesso-para-superar-desafios-em-e-commerce/"
-  ogImage: "/wp-content/uploads/2021/03/estrategia-ecommerce_v2.png"
+  ogImage: "2021/03/estrategia-ecommerce_v2.png"
   robots: "index, follow"
 ---
 
@@ -74,6 +74,6 @@ Vamos ajudá-lo a superar os desafios do seu e-commerce, [entre em contato](/con
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

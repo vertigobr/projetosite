@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Nowadays, it has become common to see cases of teams that have shrunk after AI agents took over some of the operational work previously done manually. Furthermore, these cases often appear as success metrics in board presentations, always with the same framework: fewer people, same deliverables. However, this isolated metric leaves out the most relevant […]"
 categories: ["agentes-de-ia", "ia", "setor-de-seguros", "setor-financeiro"]
 tags: ["agentes-de-ia", "ia", "setor-de-seguros", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
+featuredImage: "2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
 featuredImageAlt: "Como fazer a Governança de Agentes de IA"
 seo:
   title: "AI Agent Governance: Risk in Team Reduction"
   description: "Nowadays, it has become common to see cases of teams shrinking after AI agents took over some of the operational work previously done manually. Furthermore, these cases often appear as success metrics in board presentations, always with the same framework: fewer people, same deliverables. However, this isolated metric leaves out the […]"
   canonical: "https://vertigo.com.br/en/governanca-de-agentes-de-ia-e-reducao-de-equipes/"
-  ogImage: "/wp-content/uploads/2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
+  ogImage: "2026/07/Governanca-de-Agentes-de-IA-e-Reducao-de-Equipes.png"
   robots: "index, follow"
 ---
 

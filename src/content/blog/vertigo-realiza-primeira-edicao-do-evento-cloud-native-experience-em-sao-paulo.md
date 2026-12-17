@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No último dia 21 de junho de 2022, a cidade de São Paulo recebeu a primeira edição do Cloud Native Experience (CNE), evento presencial promovido pela Vertigo Tecnologia e realizado na churrascaria Fogo de Chão do bairro Jardins. Tema recorrente das ações promovidas pela Vertigo este ano, o cenário cloud se mostra como um mercado […]"
 categories: ["a-vertigo", "cloud-native", "microsservicos"]
 tags: ["cloud-native", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo.png"
+featuredImage: "2026/02/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo.png"
 seo:
   title: "Vertigo realiza primeira edição do evento Cloud Native Experience em São Paulo - Vertigo"
   description: "Veja como foi o Cloud Native Experience, evento promovido pela Vertigo Tecnologia na churrascaria Fogo de Chão em São Paulo."
   canonical: "https://vertigo.com.br/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo.png"
+  ogImage: "2026/02/vertigo-realiza-primeira-edicao-do-evento-cloud-native-experience-em-sao-paulo.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +26,7 @@ Neste contexto, o encontro teve por objetivo promover um debate enriquecedor sob
 
 O evento contou com a presença de líderes inovadores de 12 grandes empresas nacionais e internacionais, promovendo uma rica troca de conhecimentos sobre gestão de operações de TI, além do networking entre os participantes de diferentes segmentos.
 
-![](/wp-content/uploads/2022/06/EquipeVertigo-1024x614.jpg)
+
 
 Equipe Vertigo Tecnologia – Bruno Badini (CEO), João Trevelin (Account Executive), Vinicius Siani (CTO), Thiago Morais (Gerente de Marketing), Luiz Fraga (Account Executive)
 
@@ -40,7 +40,7 @@ De acordo com Vinicius Siani, arquiteturas tipicamente Cloud Native podem ser en
 
 Já João Trevelin destacou a preocupação recorrente das empresas em conseguir conciliar segurança, conectividade e agilidade nos processos e entregas, apresentando a jornada Cloud Native com o modelo facilitador desse equilíbrio.
 
-![](/wp-content/uploads/2022/06/Vinicius_Siani-1024x634.jpg)
+
 
 Vinicius Siani (CTO da Vertigo Tecnologia) / João Trevelin (Account Executive da Vertigo Tecnologia)
 
@@ -50,7 +50,7 @@ A segunda palestra do dia foi ministrada por José Augusto de Oliveira Jr., Dire
 
 De acordo com José Augusto, o caminho para construção do produto digital passa pela correta montagem do time técnico, definições claras de OKRs, preocupação constante com a responsabilidade financeira dos projetos e pelo desenvolvimento de uma cultura forte de pertencimento entre as equipes de trabalho.
 
-![](/wp-content/uploads/2022/06/Jose_Augusto-1024x634.jpg)
+
 
 José Augusto de Oliveira Jr. (Diretor de Engenharia da Nubank)
 

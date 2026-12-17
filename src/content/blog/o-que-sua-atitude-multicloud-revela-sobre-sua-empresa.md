@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O modelo multicloud tem sido muito discutido atualmente. No entanto, um número surpreendente de empresas com restrições regulatórias, que historicamente não tiveram muito desenvolvimento interno de aplicações, ainda está começando a pensar no assunto. Alguns dos motivos pelos quais as pessoas estão pensando em usar multicloud atualmente tem a ver com o passado da TI […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "devops", "multicloud", "ti-moderna", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/12/multicloud.png"
+featuredImage: "2020/12/multicloud.png"
 seo:
   title: "O que sua atitude multicloud revela sobre sua empresa? - Vertigo"
   description: "Há muita experiência e conjuntos interessantes de ferramentas que podem ajudar a simplificar o gerenciamento da multicloud para sua organização."
   canonical: "https://vertigo.com.br/o-que-sua-atitude-multicloud-revela-sobre-sua-empresa/"
-  ogImage: "/wp-content/uploads/2020/12/multicloud.png"
+  ogImage: "2020/12/multicloud.png"
   robots: "index, follow"
 ---
 
@@ -81,6 +81,6 @@ Isso é algo que as companhias precisam ser capazes de fazer, uma lição que pr
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+[![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Accounts Payable/Accounts Receivable management, which encompasses both accounts payable and accounts receivable operations, is central to the financial operations of banks, fintechs, credit unions, and other institutions in the sector. It is the flow responsible for controlling inflows and outflows, honoring commitments to suppliers and partners, processing receivables, and ensuring the integrity of the financial […]"
 categories: ["apis", "setor-financeiro"]
 tags: ["setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
+featuredImage: "2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
 featuredImageAlt: "7 gargalos setor financeiro brasileiro"
 seo:
   title: "Accounts payable and accounts receivable: 7 bottlenecks draining the Brazilian financial sector - Vertigo"
   description: "Accounts payable and receivable are crippling the finance sector. See the 7 bottlenecks in accounts payable/receivable that compromise efficiency, compliance, and scalability."
   canonical: "https://vertigo.com.br/en/contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro/"
-  ogImage: "/wp-content/uploads/2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
+  ogImage: "2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
   robots: "index, follow"
 ---
 

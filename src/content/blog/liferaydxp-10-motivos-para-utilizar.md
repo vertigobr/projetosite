@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A transformação digital está cada vez mais presente nas estratégias de crescimento e inovação das empresas, e para isso, contar com uma plataforma robusta e flexível é essencial.  Considerando esse contexto, o Liferay DXP (Digital Experience Platform) é uma solução amplamente adotada por empresas globais para otimizar a experiência do cliente, integrar sistemas e agilizar […]"
 categories: ["liferay"]
 tags: ["dxp", "liferay"]
-featuredImage: "/wp-content/uploads/2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
+featuredImage: "2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
 seo:
   title: "Liferay DXP - 10 motivos para utilizar na sua empresa - Vertigo"
   description: "Sua empresa quer reduzir custos e otimizar resultados? Veja 10 motivos para utilizar Liferay DXP e modernizar o seu Portal e atendimentos!"
   canonical: "https://vertigo.com.br/liferaydxp-10-motivos-para-utilizar/"
-  ogImage: "/wp-content/uploads/2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
+  ogImage: "2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
   robots: "index, follow"
 ---
 
@@ -46,7 +46,7 @@ A capacidade de integrar sistemas é crucial para a transformação digital, e o
 
 Com ele, você pode unificar todos os seus sistemas e dados em uma única plataforma, conectando facilmente software de terceiros e tecnologias legadas, sem precisar se preocupar com incompatibilidades.
 
-[![Case de sucesso Vertigo Tecnologia Multinacional de gás](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Case de sucesso Vertigo Tecnologia Multinacional de gás](../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## 5. Personalização e Segmentação Avançada
 
@@ -66,7 +66,7 @@ O Liferay DXP é altamente versátil, permitindo sua aplicação em diferentes c
 
 O Liferay DXP não é apenas uma plataforma para portais e conteúdo. Ele também oferece recursos avançados de e-commerce, permitindo que sua empresa execute múltiplas lojas online B2B, B2C ou D2C em uma única plataforma. Além disso, o foco no e-commerce baseado em experiência garante que a jornada de compra dos seus clientes seja rica e personalizada, aumentando as chances de conversão e retenção.
 
-[![Case de sucesso Vertigo Tecnologia instituição pública rj](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Case de sucesso Vertigo Tecnologia instituição pública rj](../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## 9. Formulários, Workflows e Colaboração
 

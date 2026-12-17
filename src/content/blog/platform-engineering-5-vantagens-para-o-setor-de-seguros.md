@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No setor de seguros, a adoção de Platform Engineering está se tornando uma estratégia fundamental para enfrentar desafios operacionais e tecnológicos, garantindo a competitividade em um mercado cada vez mais dinâmico. Quando apontamos a nossa lupa para as seguradoras, sabemos que elas lidam diariamente com a complexidade de sistemas legados, a necessidade de integrar grandes […]"
 categories: ["a-vertigo", "ia", "inteligencia-artificial", "platform-engineering"]
 tags: ["platform-engineering", "seguros", "setor-de-seguros", "veecode"]
-featuredImage: "/wp-content/uploads/2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
+featuredImage: "2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
 seo:
   title: "Platform Engineering: 5 vantagens para o setor de seguros - Vertigo"
   description: "Descubra 5 vantagens da Platform Engineering para o setor de seguros e veja como sua empresa pode se beneficiar. Leia mais."
   canonical: "https://vertigo.com.br/platform-engineering-5-vantagens-para-o-setor-de-seguros/"
-  ogImage: "/wp-content/uploads/2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
+  ogImage: "2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
   robots: "index, follow"
 ---
 
@@ -54,7 +54,7 @@ Essa integração garante que as seguradoras possam implementar uma infraestrutu
 
 No setor de seguros, onde a confiança e a eficiência são fundamentais, a VeeCode Platform se posiciona como a escolha ideal para empresas que buscam modernizar suas operações, superar desafios tecnológicos e entregar valor de forma consistente aos seus clientes.
 
-[![jornada cloud veecode kong](/wp-content/uploads/2025/01/BANNER_-jornada-nuvem_VeeCode.png)](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway)
+[](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway)
 
 ## Platform Engineering: 5 Motivos para o Setor de Seguros de Saúde se Beneficiar
 

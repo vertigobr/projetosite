@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Adopting digital experience platforms offers numerous benefits to end users, in addition to having a direct impact on business results. Therefore, we have prepared a publication highlighting the new features and improvements of Liferay DXP 7.4, a digital platform that facilitates the creation and management of content within your company's portal, as well as optimizing […]"
 categories: ["liferay"]
 tags: ["liferay"]
-featuredImage: "/wp-content/uploads/2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
+featuredImage: "2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
 featuredImageAlt: "Liferay DXP"
 seo:
   title: "Liferay DXP 7.4: Everything about the digital experience platform - Vertigo"
   description: "See the latest news about Liferay DXP 7.4 and learn how to create the best experience for your customers. Read more."
   canonical: "https://vertigo.com.br/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
-  ogImage: "/wp-content/uploads/2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
+  ogImage: "2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
   robots: "index, follow"
 ---
 
@@ -88,7 +88,7 @@ The Vertigo Tecnologia team has experience implementing Liferay DXP, so much so 
 
 Check out one of our most famous case studies with a public institution in Rio de Janeiro below.
 
-[![Case TJRJ BANNER INTERNO](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
+[![Case TJRJ BANNER INTERNO](../../../assets/img/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## How do I implement Liferay DXP in my company?
 

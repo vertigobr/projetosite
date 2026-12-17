@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Realizar a integração do Terraform Cloud com pipelines de CI/CD (integração contínua e entrega contínua) pode trazer diversos benefícios para a sua empresa, como a automação do processo de provisionamento de infraestrutura, padronizando o processo de deploy, gerando maior segurança e controle sobre as mudanças na infraestrutura. Através da integração com pipelines de CI/CD, as […]"
 categories: ["cloud-native", "hashicorp", "terraform"]
 tags: ["cloud-computing", "cloud-native", "hashicorp", "terraform"]
-featuredImage: "/wp-content/uploads/2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
+featuredImage: "2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
 featuredImageAlt: "Terraform Cloud pipelines"
 seo:
   title: "Terraform Cloud: como integrar com pipelines de CI/CD - Vertigo"
   description: "Veja como integrar pipelines de CI/CD com Terraform Cloud. Ganhe escalabilidade e otimize a entrega dos times. Leia mais."
   canonical: "https://vertigo.com.br/terraform-cloud-integrar-pipelines-cicd/"
-  ogImage: "/wp-content/uploads/2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
+  ogImage: "2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
   robots: "index, follow"
 ---
 

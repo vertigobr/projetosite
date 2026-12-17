@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "API é o assunto do momento e muitas empresas estão se beneficiando, é verdade, mas uma parte apresenta um certo desconforto para disponibilizar os serviços e dados via APIs para parceiros externos ou para desenvolvedores de terceiros. Uma maneira de começar a avaliar os benefícios de uma estratégia de negócios via API é começar a […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-interna", "api-management", "api-privada", "soa"]
-featuredImage: "/wp-content/uploads/2015/10/api-banner-e1445528325826.gif"
+featuredImage: "2015/10/api-banner-e1445528325826.gif"
 seo:
   title: "API interna e privada, conheça 5 benefícios"
   description: "APIs privadas podem oferecer benefícios substanciais em eficiência e produtividade, de 20 até 25% segundo a McKinsey Global. Clique aqui para saber mais!"
   canonical: "http://blog.vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/"
-  ogImage: "/wp-content/uploads/2015/10/api-banner-e1445528325826.gif"
+  ogImage: "2015/10/api-banner-e1445528325826.gif"
   robots: "index, follow"
 ---
 

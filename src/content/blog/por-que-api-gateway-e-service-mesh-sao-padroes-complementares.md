@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Por muitos anos, API Management (APIM), e a adoção de um API gateway, foi a principal metodologia usada para implementar APIs dentro e fora do data center. Porém, essas tecnologias evoluíram muito na última década. Não é apenas o tempo de execução que conecta, protege e governa o tráfego de API no plano de dados […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-gateway", "api-management", "arquitetura-de-microsservicos", "microservices", "microsservicos", "service-mesh"]
-featuredImage: "/wp-content/uploads/2020/12/API-gateway.png"
+featuredImage: "2020/12/API-gateway.png"
 seo:
   title: "Por que API gateway e Service Mesh são padrões complementares? - Vertigo"
   description: "O padrão de API gateway realiza um salto adicional na rede pelo qual cada solicitação terá que passar para consumir as APIs subjacentes."
   canonical: "https://vertigo.com.br/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
-  ogImage: "/wp-content/uploads/2020/12/API-gateway.png"
+  ogImage: "2020/12/API-gateway.png"
   robots: "index, follow"
 ---
 
@@ -122,6 +122,6 @@ Para implantar e gerenciar o melhor padrão de integração para a sua aplicaç�
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+[![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

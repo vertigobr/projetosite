@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In today's competitive landscape, a company's value delivery is closely linked to its ability to create exceptional customer experiences. This almost always means that the ability to consistently deliver reliable software is an indispensable competitive advantage: every company is a software company . In modern IT, teams responsible for delivering applications have taken on a […]"
 categories: ["devops"]
 tags: ["cloud-native", "devops", "esteira-de-entregas-continuas", "ti-moderna", "ti-tradicional"]
-featuredImage: "/wp-content/uploads/2020/09/blog-6.png"
+featuredImage: "2020/09/blog-6.png"
 seo:
   title: "From traditional IT to modern IT: the main changes regarding continuous delivery - Vertigo"
   description: "After the automation of builds and integration tests in CI, continuous delivery automates the release of this validated code to a repository."
   canonical: "https://vertigo.com.br/en/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
-  ogImage: "/wp-content/uploads/2020/09/blog-6.png"
+  ogImage: "2020/09/blog-6.png"
   robots: "index, follow"
 ---
 
@@ -86,6 +86,6 @@ Did you enjoy our content? Want to learn more about modern IT, DevOps, continuou
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

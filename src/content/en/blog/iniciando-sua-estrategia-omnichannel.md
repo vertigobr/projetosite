@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "New technologies have changed the way people access information and initiate their omnichannel strategy. Google searches, anywhere, using a smartphone; Social networks that facilitate recommendations between friends; Different applications that communicate through partnerships. These are examples of the possibilities that the modern world offers us; these innovations have also changed the way consumers shop, and […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "integracao", "integracao-de-sistemas", "mulesoft", "omnichannel", "wso2"]
-featuredImage: "/wp-content/uploads/2016/01/Omni_Channel_Blog_Graphic.png"
+featuredImage: "2016/01/Omni_Channel_Blog_Graphic.png"
 seo:
   title: "Starting your omnichannel strategy"
   description: "Omnichannel strategy: customers search for products on e-commerce sites and make purchases in physical stores. That's omnichannel."
   canonical: "https://vertigo.com.br/en/iniciando-sua-estrategia-omnichannel/"
-  ogImage: "/wp-content/uploads/2016/01/Omni_Channel_Blog_Graphic.png"
+  ogImage: "2016/01/Omni_Channel_Blog_Graphic.png"
   robots: "index, follow"
 ---
 

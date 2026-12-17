@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Spreadsheets were born as a solution. Decades later, they have become one of the main obstacles to the operational efficiency of banks, fintechs, credit unions, and other institutions in the Brazilian financial sector. But this article is not about the problem. It's about what comes after it: how institutions that have decided to overcome this […]"
 categories: ["apis", "ia"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
+featuredImage: "2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
 featuredImageAlt: "Setor Financeiro"
 seo:
   title: "Why the financial sector still relies on spreadsheets and what it costs your business - Vertigo"
   description: "Discover why relying on spreadsheets is costly for the finance industry and how modernization with APIs and automation is transforming the reality."
   canonical: "https://vertigo.com.br/en/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
-  ogImage: "/wp-content/uploads/2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
+  ogImage: "2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
   robots: "index, follow"
 ---
 

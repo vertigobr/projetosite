@@ -1,6 +1,7 @@
 ---
 import Section from "../ds/Section.astro";
 import Button from "../ds/Button.astro";
+import Img from "../ds/Img.astro";
 import { homeOf } from "../../lib/home";
 import { langOf, ui } from "../../lib/i18n";
 const lang = langOf(Astro.url);
@@ -8,7 +9,7 @@ const c = homeOf(lang).carreiras;
 ---
 <Section tone="inverse" eyebrow={c.eyebrow} title={c.title}>
   <div class="split">
-    <img src={c.image} alt="Vertigo Driven" loading="lazy" width="627" height="470" />
+    <Img src={c.image} alt="Vertigo Driven" widths={[480, 627, 1254]} sizes="(min-width: 1024px) 627px, 100vw" />
     <div class="copy">
       <h3 class="t-h3">{c.heading}</h3>
       {c.paragraphs.map((p) => <p>{p}</p>)}
@@ -19,7 +20,7 @@ const c = homeOf(lang).carreiras;
 <style>
   .split { display: grid; gap: var(--space-8); align-items: center; }
   @media (min-width: 900px) { .split { grid-template-columns: 1fr 1fr; gap: var(--space-16); } }
-  img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+  :global(img) { width: 100%; height: auto; border-radius: var(--radius-lg); }
   .copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
   .copy h3, .copy p { margin: 0; }
   .copy p { color: var(--text-on-dark); }

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The integration between generative artificial intelligence (GenAI) tools and database solutions is fundamentally transforming the approach to application development in a digital transformation scenario. With the recent introduction of the GenAI Stack, the result of an innovative collaboration between Neo4j , Docker, LangChain, and Ollama, entirely new horizons are emerging, simplifying and enhancing the ability […]"
 categories: ["ia", "neo4j"]
 tags: ["banco-de-dados", "ia", "inteligencia-artificial", "neo4j"]
-featuredImage: "/wp-content/uploads/2026/02/nova-genai-stack-para-desenvolvedores.jpg"
+featuredImage: "2026/02/nova-genai-stack-para-desenvolvedores.jpg"
 seo:
   title: "New GenAI Stack for Developers. The Power of Generative Artificial Intelligence - Vertigo"
   description: "Discover the new GenAI Stack developed by Neo4j in collaboration with partners Neo4j, LangChain, and Ollama. Read more!"
   canonical: "https://vertigo.com.br/en/nova-genai-stack-para-desenvolvedores/"
-  ogImage: "/wp-content/uploads/2026/02/nova-genai-stack-para-desenvolvedores.jpg"
+  ogImage: "2026/02/nova-genai-stack-para-desenvolvedores.jpg"
   robots: "index, follow"
 ---
 
@@ -54,7 +54,7 @@ The user experience becomes more enjoyable because it allows them to experiment 
 
 The GenAI Stack is already configured to help you use the [Retrieval Augmented Generation](https://neo4j.com/developer-blog/genai-app-how-to-build/) (RAG) architecture for LLM applications, which, in their opinion, is the easiest way to integrate an LLM into an application and give it access to its own data.
 
-![](/wp-content/uploads/2023/11/genai-stack-support-agent-768x432-1.png)
+
 
 Original image by Neo4j
 
@@ -88,7 +88,7 @@ It consists of several configurations, specifically designed to meet the most co
 
 Among its features, highlights include open-source LLMs, pre-configured via Ollama, the graph database and knowledge graphs from Neo4j, LangChain orchestration, as well as a range of supporting tools, code templates, practical guidelines, and GenAI best practices.
 
-![](/wp-content/uploads/2023/11/docker-learning-center-768x412-1.png)
+
 
 Original image by Neo4j
 

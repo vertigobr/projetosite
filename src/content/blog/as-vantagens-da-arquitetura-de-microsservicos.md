@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "Independentemente do setor em que você atue, já aprendeu isso ou em breve aprenderá: a era das arquiteturas monolíticas de serviços acabou. Ou seja, já se foi o tempo de um sistema complexo, onde todas as funções do negócio eram implementadas em um único processo. Portanto, como a necessidade de mais agilidade tem prioridade, organizações […]"
 categories: ["microsservicos"]
-featuredImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
+featuredImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
 seo:
   title: "As vantagens da arquitetura de Microsserviços - Vertigo"
   description: "Independentemente do setor em que você atue, já aprendeu isso ou em breve aprenderá: a era das arquiteturas monolíticas de serviços acabou. Ou seja, já se foi o tempo de um sistema complexo, onde todas as funções do negócio eram implementadas em um único processo. Portanto, como a necessidade de mais agilidade tem prioridade, organizações [&hellip;]"
   canonical: "https://vertigo.com.br/as-vantagens-da-arquitetura-de-microsservicos/"
-  ogImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
+  ogImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
   robots: "index, follow"
 ---
 
@@ -33,7 +33,7 @@ Na corrida para manter a competitividade, as empresas estão adotando cada vez m
 
 Desse modo, estruturas monolíticas são mais difíceis de escalar, atualizar e manter, especialmente à medida que uma empresa cresce e evolui. Os usuários finais de hoje, além disso, esperam por experiências dinâmicas e consistentes em vários  de seus dispositivos. E para que isso aconteça, organizações de todos os tamanhos estão adotando uma arquitetura de microsserviços.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
 
 ### **Mais oportunidades para experiências exclusivas**
 
@@ -74,7 +74,7 @@ SOA é Arquitetura Orientada a Serviços – e os microsserviços também são c
 
 Os microsserviços foram chamados de “SOA de baixa granularidade”, o que é, portanto, um indicativo das semelhanças entre as duas arquiteturas, bem como da natureza leve e simplificada dos microsserviços individuais.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
 
 ### **Quais são as vantagens dos microsserviços?**
 
@@ -103,7 +103,7 @@ Um gateway de API pode servir como ponto de entrada único do cliente no sistema
 
 Tudo isso conduzido de maneira a parecer um ponto de contato universal com o aplicativo.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
 
 ### **Os serviços da web são microsserviços?**
 
@@ -111,7 +111,7 @@ Os microsserviços e os serviços da web são amplamente semelhantes, mas as def
 
 Por outro lado, a arquitetura de microsserviço é mais sobre a maneira como o aplicativo é criado e implantado – sua forma, e não sua função. Os serviços da Web podem ser microsserviços e os microsserviços podem ser serviços da Web, embora esse não seja necessariamente o caso 100% do tempo.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
 
 ### **Quais problemas podem surgir ao usar microsserviços?**
 

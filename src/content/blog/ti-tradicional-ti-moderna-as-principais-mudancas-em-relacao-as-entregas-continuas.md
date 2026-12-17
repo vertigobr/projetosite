@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No cenário competitivo moderno, a entrega de valor de uma companhia está intimamente ligada à sua capacidade de criar experiências excepcionais para seus clientes. Quase sempre isto significa que a capacidade de entregar software confiável continuamente é um diferencial competitivo indispensável: toda empresa é uma empresa de software.  Em uma TI moderna, as equipes responsáveis […]"
 categories: ["devops"]
 tags: ["cloud-native", "devops", "esteira-de-entregas-continuas", "ti-moderna", "ti-tradicional"]
-featuredImage: "/wp-content/uploads/2020/09/blog-6.png"
+featuredImage: "2020/09/blog-6.png"
 seo:
   title: "Da TI tradicional para a TI moderna: as principais mudanças em relação às entregas contínuas - Vertigo"
   description: "Após a automação de compilações e testes de integração na CI, as entregas contínuas automatizam o lançamento desse código validado em um repositório. "
   canonical: "https://vertigo.com.br/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
-  ogImage: "/wp-content/uploads/2020/09/blog-6.png"
+  ogImage: "2020/09/blog-6.png"
   robots: "index, follow"
 ---
 
@@ -85,6 +85,6 @@ Gostou do nosso conteúdo? Quer saber mais sobre TI moderna, DevOps, entregas co
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+[![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

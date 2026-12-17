@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A sigla OWASP significa Open Web Application Security Project e representa uma organização internacional sem fins lucrativos, que tem suas operações focadas no desenvolvimento de práticas dedicadas à segurança de aplicações web. A organização é conhecida por disponibilizar o Top 10 do OWASP, que lista as 10 maiores preocupações de segurança para aplicações web. Vale […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Segurança de APIs: confira as top 10 falhas de segurança do OWASP  - Vertigo"
   description: "Segurança das APIs. Confira as top 10 falhas de segurança do OWASP. Acesse agora e leia mais em nosso blog."
   canonical: "https://vertigo.com.br/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
-  ogImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Segundo um relatório produzido pelo We Are Social e Hootsuite de janeiro de 2021, existem atualmente 4,66 bilhões de usuários na internet em todo o mundo. Como a população global está na casa de 7,8 bilhões de pessoas, podemos afirmar que mais da metade da população mundial está ligada na rede. Isso significa que a […]"
 categories: ["a-vertigo", "acessibilidade"]
 tags: ["acessibilidade", "liferay", "liferay-dxp"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
 featuredImageAlt: "Acessibilidade Digital"
 seo:
   title: "Acessibilidade Digital: um guia rápido sobre as melhores práticas -"
   description: "Acessibilidade Digital: veja como o Liferay DXP pode tornar a sua empresa mais inclusiva. Leia o blog e saiba mais."
   canonical: "https://vertigo.com.br/acessibilidade-digital-melhores-praticas/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
   robots: "index, follow"
 ---
 

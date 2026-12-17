@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Muitas empresas realizam a containerização das suas aplicações transferindo os dados do projeto para infraestruturas em nuvem. Este processo, depende de containers que empacotam o código para que as aplicações sejam executadas, durante a migração de um ambiente para outro. Estruturas containerizadas, como as soluções Docker, tornam o processo de distribuição de permissões de acesso […]"
 categories: ["containers", "devops", "dockeree", "kubernetes"]
 tags: ["devops", "docker", "kubernetes", "orquestracao-de-containers"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
 featuredImageAlt: "6 erros na containerização"
 seo:
   title: "Containerização: 6 erros comuns de segurança - Vertigo"
   description: "Containerização: veja os 6 erros mais comuns de segurança ao adotar a estratégia. Leia o nosso blog e fique por dentro do melhor conteúdo."
   canonical: "https://vertigo.com.br/containerizacao-6-erros-comuns-de-seguranca/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "DevOps culture is becoming increasingly widespread among companies, forcing them to plan for higher levels of interactivity, as well as evolve their security measures. Microservices, for example, can be deployed anywhere, regardless of where they are hosted, so they require an effective and scalable security strategy. Delivering security at scale becomes difficult for organizations migrating […]"
 categories: ["microsservicos"]
 tags: ["api", "arquitetura-de-microsservicos", "devops", "docker", "kong", "microservices", "microsservicos", "plataformas-digitais"]
-featuredImage: "/wp-content/uploads/2020/12/microsservicos-3.png"
+featuredImage: "2020/12/microsservicos-3.png"
 seo:
   title: "Best practices for securing microservices at scale - Vertigo"
   description: "A more established and experienced company will not necessarily have an advantage when dealing with the security or threat ecosystem of interconnected microservices."
   canonical: "https://vertigo.com.br/en/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
-  ogImage: "/wp-content/uploads/2020/12/microsservicos-3.png"
+  ogImage: "2020/12/microsservicos-3.png"
   robots: "index, follow"
 ---
 
@@ -90,6 +90,6 @@ Become a success story too! If you don't take action now, your company will be l
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![Cloud Native Assessment](/wp-content/uploads/2020/12/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![Cloud Native Assessment](../../../assets/img/2020/12/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

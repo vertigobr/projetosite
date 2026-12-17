@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O Gartner previu que até o final de 2015 as empresas brasileiras devem investir massivamente em Cloud Computing, e de acordo com a gigante de consultoria, o país deve movimentar US$ 116 bilhões nessa área. Essa previsão mostra o quanto a computação em nuvem está sendo amplamente adotada para dar escalabilidade tecnológica e competitividade ao […]"
 categories: ["mundo-das-apis"]
 tags: ["cloud", "cloud-computing"]
-featuredImage: "/wp-content/uploads/2026/02/solucoes-em-nuvem-4-razoes-para-adotar.png"
+featuredImage: "2026/02/solucoes-em-nuvem-4-razoes-para-adotar.png"
 seo:
   title: "Soluções em Nuvem: 4 razões para adotar"
   description: "Conheça 4 benefícios que a cloud computing pode te oferecer e entenda por que ela é essencial para sua empresa. Clique no link e saiba mais!"
   canonical: "http://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar"
-  ogImage: "/wp-content/uploads/2026/02/solucoes-em-nuvem-4-razoes-para-adotar.png"
+  ogImage: "2026/02/solucoes-em-nuvem-4-razoes-para-adotar.png"
   robots: "index, follow"
 ---
 

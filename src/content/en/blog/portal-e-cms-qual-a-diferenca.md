@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "It's very common for people to be unaware of the difference between CMS or WCM and portal tools when evaluating products designed to enable an online presence (website, blog, intranet, etc.). And, as we know, choosing the right tool is crucial for a company's success. Therefore, it's very important to understand this difference even before […]"
 categories: ["plataformas-digitais"]
 tags: ["cms", "liferay", "portal"]
-featuredImage: "/wp-content/uploads/2015/10/portais-cms.png"
+featuredImage: "2015/10/portais-cms.png"
 seo:
   title: "Portal and CMS tools: what's the difference?"
   description: "Knowing the differences between Portal and CMS tools is fundamental to having a good online strategy. Click here to learn what they are."
   canonical: "https://vertigo.com.br/en/portal-e-cms-qual-a-diferenca/"
-  ogImage: "/wp-content/uploads/2015/10/portais-cms.png"
+  ogImage: "2015/10/portais-cms.png"
   robots: "index, follow"
 ---
 
@@ -43,7 +43,7 @@ One example of a portal platform is [Liferay](http://www.liferay.com/pt?utm_sour
 
 CMS refers to content management tools, while a portal tool is a software platform used to build websites and other types of web applications. Therefore, we can say that a portal solution contains a CMS tool, as illustrated in the image below.
 
-![](/wp-content/uploads/2015/10/Liferay-Portal.jpg)
+![](../../../assets/img/2015/10/Liferay-Portal.jpg)
 
 It may not seem like it, but knowing this difference can make a big difference when designing or improving your company's online communication or when thinking about your digital platform.
 Understanding these concepts will make all the difference when developing a website, blog, or any other type of application. However, relying on a specialized company can be very advantageous. [Vertigo Technology](/en/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), for example, is [official Liferay partner](/en/partnerships/Liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a)Gold level partnership.

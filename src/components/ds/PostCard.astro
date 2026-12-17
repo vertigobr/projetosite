@@ -1,6 +1,7 @@
 ---
 // Card de post (o DS não tem um): imagem, categorias, título e resumo, sobre o Card do DS.
 import Icon from "./Icon.astro";
+import Img from "./Img.astro";
 import { categoryNames, entryLang, pathOf, type PostEntry } from "../../lib/routes";
 import { ui } from "../../lib/i18n";
 interface Props { post: PostEntry }
@@ -12,7 +13,7 @@ const cats = categoryNames(post.data.categories, { lang }).join(", ");
 const excerpt = (post.data.excerpt ?? "").replace(/\s*\[…\]$/, "…");
 ---
 <article class="post vtg-card vtg-card--interactive">
-  {post.data.featuredImage ? <img class="thumb" src={post.data.featuredImage} alt={post.data.featuredImageAlt ?? ""} loading="lazy" width="400" height="245" /> : <span class="thumb ph" aria-hidden="true" />}
+  {post.data.featuredImage ? <Img class="thumb" src={post.data.featuredImage} alt={post.data.featuredImageAlt ?? ""} width={400} height={245} /> : <span class="thumb ph" aria-hidden="true" />}
   <div class="body">
     {cats && <p class="t-eyebrow">{cats}</p>}
     <h2 class="t-h4"><a class="stretch" href={href}>{post.data.title}</a></h2>
@@ -22,7 +23,7 @@ const excerpt = (post.data.excerpt ?? "").replace(/\s*\[…\]$/, "…");
 </article>
 <style>
   .post { position: relative; overflow: hidden; height: 100%; }
-  .thumb { width: 100%; aspect-ratio: 400 / 245; object-fit: cover; display: block; background: var(--surface-subtle); }
+  .post :global(.thumb), .thumb { width: 100%; aspect-ratio: 400 / 245; object-fit: cover; display: block; background: var(--surface-subtle); }
   .body { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); flex: 1; }
   .stretch { color: var(--text-strong); text-decoration: none; }
   .stretch::after { content: ""; position: absolute; inset: 0; }

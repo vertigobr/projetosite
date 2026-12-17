@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "With the increasing digitization of services provided by public bodies, there is also growing concern about the digital security of infrastructures. Recently, the city hall of Rio de Janeiro had its services stopped by hacker attacks on its servers, the case occurred last Monday (15). Because of this, some of its services such as Nota […]"
 categories: ["aws", "devsecops", "nuvem", "seguranca-digital", "setor-publico"]
 tags: ["aws", "devsecops", "nuvem", "setor-publico"]
-featuredImage: "/wp-content/uploads/2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
+featuredImage: "2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
 featuredImageAlt: "Segurança Digital para o setor público"
 seo:
   title: "Digital Security: 4 tips to increase protection in public institutions - Vertigo"
   description: "Here are 4 tips to increase digital security in public institutions, enhancing safety and optimizing services."
   canonical: "https://vertigo.com.br/en/seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos/"
-  ogImage: "/wp-content/uploads/2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
+  ogImage: "2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
   robots: "index, follow"
 ---
 

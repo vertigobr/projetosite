@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Redesigning squads and platforms solves the first bottleneck any company at scale faces when investing in AI: coordination between teams no longer consumes time that should be spent on delivery. But clear boundaries and well defined interaction modes, on their own, still don't answer a question that arises as soon as Team Topologies is applied: […]"
 categories: ["ia", "team-topologies"]
 tags: ["ia", "team-topologies"]
-featuredImage: "/wp-content/uploads/2026/08/Team-Topologies-na-pratica.jpg"
+featuredImage: "2026/08/Team-Topologies-na-pratica.jpg"
 featuredImageAlt: "Team Topologies na prática: o operating model que sustenta a adoção de IA"
 seo:
   title: "Team Topologies in Practice: AI Operating Model | Vertigo"
   description: "Team Topologies redesigns squads. The Vertigo module transforms this redesign into an AI operating model that the company uses every day."
   canonical: "https://vertigo.com.br/en/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/"
-  ogImage: "/wp-content/uploads/2026/08/Team-Topologies-na-pratica.jpg"
+  ogImage: "2026/08/Team-Topologies-na-pratica.jpg"
   robots: "index, follow"
 ---
 

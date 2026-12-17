@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Quando falamos sobre um iPaaS, nos referimos a uma plataforma de gerenciamento de identidade e acesso (IAM) que oferece às empresas uma solução completa para gerenciar o acesso dos usuários aos recursos da empresa. Com o iPaaS, as empresas podem controlar quem tem acesso a quais recursos, quando e como, o que é essencial em […]"
 categories: ["ipaas"]
 tags: ["cloud", "cloud-native", "digibee", "ipaas"]
-featuredImage: "/wp-content/uploads/2024/03/5-Beneficios-do-iPasS-Digibee.png"
+featuredImage: "2024/03/5-Beneficios-do-iPasS-Digibee.png"
 featuredImageAlt: "5 beneficios do IpasS Digibee"
 seo:
   title: "5 Benefícios do iPaaS Digibee - Vertigo"
   description: "Simplifique sua integração de sistemas com o iPaaS Digibee. Explore uma solução de nuvem que oferece inovação acelerada e redução de custos."
   canonical: "https://vertigo.com.br/5-beneficios-do-ipaas-digibee/"
-  ogImage: "/wp-content/uploads/2024/03/5-Beneficios-do-iPasS-Digibee.png"
+  ogImage: "2024/03/5-Beneficios-do-iPasS-Digibee.png"
   robots: "index, follow"
 ---
 

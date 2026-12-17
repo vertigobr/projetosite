@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No competitivo mundo do desenvolvimento de software, a eficiência e performance das APIs são fundamentais para o sucesso de qualquer aplicação. Com a crescente complexidade das infraestruturas tecnológicas, as empresas buscam soluções que simplifiquem e otimizem suas operações. Dessa forma, o Kong Gateway, uma solução robusta e versátil de gerenciamento de APIs, surge como uma […]"
 categories: ["apis", "kong"]
 tags: ["api", "kong"]
-featuredImage: "/wp-content/uploads/2026/02/kong-gateway-6-dicas-para-melhorar-performance-da-api.jpg"
+featuredImage: "2026/02/kong-gateway-6-dicas-para-melhorar-performance-da-api.jpg"
 seo:
   title: "Kong Gateway: 6 dicas para Melhorar a Performance da sua API - Vertigo"
   description: "No competitivo mundo do desenvolvimento de software, a eficiência e performance das APIs são fundamentais para o sucesso de qualquer aplicação. Com a crescente complexidade das infraestruturas tecnológicas, as empresas buscam soluções que simplifiquem e otimizem suas operações. Dessa forma, o Kong Gateway, uma solução robusta e versátil de gerenciamento de APIs, surge como uma [&hellip;]"
   canonical: "https://vertigo.com.br/kong-gateway-6-dicas-para-melhorar-performance-da-api/"
-  ogImage: "/wp-content/uploads/2026/02/kong-gateway-6-dicas-para-melhorar-performance-da-api.jpg"
+  ogImage: "2026/02/kong-gateway-6-dicas-para-melhorar-performance-da-api.jpg"
   robots: "index, follow"
 ---
 

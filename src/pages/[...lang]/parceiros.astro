@@ -17,11 +17,11 @@ const lang = langOf(Astro.url);
 const en = lang === "en";
 const T = <A,>(pt: A, e: A) => (en ? e : pt);
 const page = await pageAt("/parceiros/", lang);
-const logo = (n: string) => `/wp-content/uploads/2026/02/vertigo-parceiro-${n}.png`;
+const logo = (n: string) => `2026/02/vertigo-parceiro-${n}.png`;
 
 const parceiros = [
-  { name: "GitLab", logo: "/theme/parceiros/gitlab.png", text: T("Com a GitLab, a Vertigo leva DevSecOps com IA aos processos de engenharia, com pipelines, qualidade de código e entrega de software em uma única plataforma.", "With GitLab, Vertigo brings AI-powered DevSecOps to engineering processes, with pipelines, code quality, and software delivery all on a single platform.") },
-  { name: "Claude Partner Network — Certified Partner", logo: "/theme/parceiros/claude-certified-partner.svg", badge: true, text: T("Como Certified Partner da Claude Partner Network, a Vertigo leva o Claude para produção em ambientes críticos, com times certificados.", "As a Certified Partner of the Claude Partner Network, Vertigo brings Claude to production in mission-critical environments with certified teams.") },
+  { name: "GitLab", logo: "site/parceiros/gitlab.png", text: T("Com a GitLab, a Vertigo leva DevSecOps com IA aos processos de engenharia, com pipelines, qualidade de código e entrega de software em uma única plataforma.", "With GitLab, Vertigo brings AI-powered DevSecOps to engineering processes, with pipelines, code quality, and software delivery all on a single platform.") },
+  { name: "Claude Partner Network — Certified Partner", logo: "site/parceiros/claude-certified-partner.svg", badge: true, text: T("Como Certified Partner da Claude Partner Network, a Vertigo leva o Claude para produção em ambientes críticos, com times certificados.", "As a Certified Partner of the Claude Partner Network, Vertigo brings Claude to production in mission-critical environments with certified teams.") },
   { name: "AWS", logo: logo("aws"), text: T("Com a AWS, a Vertigo provê suporte a computação em nuvem baseada em melhores práticas de arquitetura e operação.", "With AWS, Vertigo provides cloud computing support based on best architectural and operational practices.") },
   { name: "Blip", logo: logo("blip"), text: T("Com a Blip, a Vertigo auxilia a automação e personalização do seu atendimento ao cliente com conversas inteligentes baseadas em IA.", "With Blip, Vertigo helps automate and personalize your customer service with intelligent, AI-powered conversations.") },
   { name: "Digibee", logo: logo("digibee"), text: T("Com a Digibee, a Vertigo apoia a integração de sistemas por meio de uma plataforma iPaaS que reduz a complexidade e aumenta a velocidade.", "With Digibee, Vertigo supports systems integration through an iPaaS platform that reduces complexity and increases speed.") },

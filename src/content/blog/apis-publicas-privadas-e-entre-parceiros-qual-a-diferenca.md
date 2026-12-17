@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Sistemas operacionais, navegadores, aplicativos para celular e sites. Todos esses programas trabalham de alguma forma com APIs, fazendo com que seja possível desenvolver ferramentas em cima de plataformas já existentes, sem que seja necessário construir funcionalidades secundárias do zero. É graças a elas que podemos ver localizações de negócios em mapas do Google, fazer login […]"
 categories: ["mundo-das-apis"]
 tags: ["api-entre-parceiros", "api-interna", "api-management", "api-privada", "api-publica", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2015/09/apis-publicas-privadas.png"
+featuredImage: "2015/09/apis-publicas-privadas.png"
 seo:
   title: "API pública, privada e entre parceiros: qual a diferença?"
   description: "Compreender os diferentes benefícios e limitações que cada modelo de API oferece é primordial para o sucesso. Conheça essas diferenças, clique aqui!"
   canonical: "http://blog.vertigo.com.br/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca"
-  ogImage: "/wp-content/uploads/2015/09/apis-publicas-privadas.png"
+  ogImage: "2015/09/apis-publicas-privadas.png"
   robots: "index, follow"
 ---
 

@@ -9,18 +9,18 @@ author: "admin"
 excerpt: "Existem usuários da rede que são robôs (bots) alguns de busca (Tipo Google) e outros não, são ferramentas digitais que executam tarefas sem a interferência humana! E mais: são diferentes tipos de bots. E o mais surpreendente, eles já são a maioria de usuários no tráfego online. Como isso acontece? Por que isso acontece? Como […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance", "monitorar-aplicacao"]
-featuredImage: "/wp-content/uploads/2016/06/bots.png"
+featuredImage: "2016/06/bots.png"
 seo:
   title: "Você sabia que mais da metade do tráfego on-line é gerado por robôs?"
   description: "É possível separar as visitas humanas daquelas feitas por robôs? Essas são algumas perguntas esclareceremos no artigo de hoje"
   canonical: "https://vertigo.com.br/trafego-online-robos-de-busca-metricas-digitais/"
-  ogImage: "/wp-content/uploads/2016/06/bots.png"
+  ogImage: "2016/06/bots.png"
   robots: "index, follow"
 ---
 
 Existem usuários da rede que são robôs (bots) alguns de busca (Tipo Google) e outros não, são ferramentas digitais que executam tarefas sem a interferência humana! E mais: são diferentes tipos de bots. E o mais surpreendente, eles já são a maioria de usuários no tráfego online. Como isso acontece? Por que isso acontece? Como isso afeta as visitas ao site de sua empresa? É possível separar as visitas humanas daquelas feitas por robôs? Essas são algumas perguntas esclareceremos no artigo de hoje. Continue a leitura!
 
-![](/wp-content/uploads/2016/06/voce-sabia-que-mais-da-metade-do-trafego-online-e-gerado-por-robos19217.jpg)
+
 
 ## Quais são os percentuais de tráfego on-line?
 

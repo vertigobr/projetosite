@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The year 2022 has arrived, bringing with it new opportunities to boost the Digital Transformation of your business. Gartner, a company specializing in technology consulting, has mapped the main trends for the sector. We've prepared this article with 12 strategic trends that will help business leaders pursue growth, digitalization, and efficiency in their projects, as […]"
 categories: ["transformacao-digital", "trends"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
+featuredImage: "2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
 featuredImageAlt: "Vejas as tendências de tecnologias mapeadas pela Gartner."
 seo:
   title: "Digital Transformation: Gartner reveals strategic technology trends for 2022 - Vertigo"
   description: "See the main technology trends for 2022, as mapped by Gartner. Read more on our blog."
   canonical: "https://vertigo.com.br/en/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
-  ogImage: "/wp-content/uploads/2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
+  ogImage: "2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
   robots: "index, follow"
 ---
 

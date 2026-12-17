@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Quando falamos sobre integração de API, podemos citar uma grande variedade de tecnologias que fazem isso. Uma delas é a WSO2. Apesar dessa ferramenta open-source ter problemas, como a elevadíssima curva de aprendizado, algumas empresas como Ebay, Cisco e HP e outras, utilizam o WSO2 como ferramenta de Middleware. Mas, o que tudo isso tem a […]"
 categories: ["mundo-das-apis"]
 tags: ["api-management", "bps", "business-process-server", "data-services-server", "dss", "enterprise-service-bus", "esb", "message-broker-3-0", "wso2"]
-featuredImage: "/wp-content/uploads/2015/11/wso2-e-a-internet-das-coisas.png"
+featuredImage: "2015/11/wso2-e-a-internet-das-coisas.png"
 seo:
   title: "WSO2 e a Internet das Coisas"
   description: "Quando falamos sobre integração de API, podemos citar uma grande variedade de tecnologias que fazem isso. Uma delas é a WSO2. Em nosso artigo você vê uma relatório aprofundado sobre essa ferramenta. Confira aqui!"
   canonical: "https://vertigo.com.br/wso2-e-a-internet-das-coisas/"
-  ogImage: "/wp-content/uploads/2015/11/wso2-e-a-internet-das-coisas.png"
+  ogImage: "2015/11/wso2-e-a-internet-das-coisas.png"
   robots: "index, follow"
 ---
 
@@ -28,7 +28,7 @@ A **Internet das Coisas** está promovendo novos modelos de negócios em uma var
 - **WSO2 Business Process Server (WSO2 BPS) 3.5**: Possui o motor *Open Source Activiti* para gerenciamento de processos de negócios (BPM). Este, faz uso do *Business Process Modeling Notation (BPMN) 2.0*, que é reconhecido como um dos mais abrangentes *softwares* para modelagem de processos.
 - **WSO2 Data Services Server** **(WSO2 DSS) 3.5**: Adiciona suporte para o protocolo *Open Data* 4.0 (OData), fornecendo assim, a capacidade de consultar dados de uma variedade de fontes via padrão APIs RESTful, abertas. Esses recursos podem trabalhar tanto em dispositivos móveis, tanto quanto em sistemas Web, seja em nuvem ou não.
 
-![](/wp-content/uploads/2015/11/das-overview.png)
+
 
 ## **A otimização dos novos recursos**
 
@@ -72,4 +72,4 @@ A versão 3.5 permite o uso de APIs RESTful para consultar dados de fontes varie
 Esperamos que você tenha gostado dessa grande ficha técnica sobre a WSO2. Como citamos no início deste conteúdo, existem diversas ferramentas que fazem integrações e APIs. A Sensedia e tem grande expertise em [Mulesoft](/mulesoft/), duas excelentes plataformas de APIs.
 **Temos um super material para te oferecer.** Já que você parece interessado em APIs, veja este super conteúdo sobre o API Any Point da Mulesoft. Tenha acesso clicando na imagem abaixo!
 
-[![Anypoint Platform Guia de Inicio Rapido CTA](/wp-content/uploads/2015/11/Anypoint-Platform-Guia-de-Inicio-Rapido-CTA.png)](https://materiais.vertigo.com.br/mulesoft-anypoint-platform-guia-rapido?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Anypoint Platform Guia de Inicio Rapido CTA](../../assets/img/2015/11/Anypoint-Platform-Guia-de-Inicio-Rapido-CTA.png)](https://materiais.vertigo.com.br/mulesoft-anypoint-platform-guia-rapido?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

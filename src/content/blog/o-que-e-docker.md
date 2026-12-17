@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Docker é uma plataforma Open Source que possibilita o empacotamento de uma aplicação dentro de um contêiner. A partir desse momento, um software consegue se adequar e rodar em qualquer máquina que tenha essa tecnologia instalada. Abaixo você pode conferir o vídeo apresentado por Thor Salgado, um dos nossos grandes entusiastas da tecnologia. Ele dá um […]"
 categories: ["blog", "devops"]
 tags: ["container", "conteiner", "conteinerizacao", "docker", "o-que-e-docker"]
-featuredImage: "/wp-content/uploads/2018/07/o-que-e-docker.png"
+featuredImage: "2018/07/o-que-e-docker.png"
 seo:
   title: "Aprenda o que é Docker - Modernize a TI da sua empresa!"
   description: "Docker é uma plataforma Open Source que possibilita o empacotamento de uma aplicação dentro de contêineres. A partir desse momento um software consegue se adequar e rodar em qualquer máquina que tenha essa tecnologia instalada.Saiba mais sobre o assunto aqui!"
   canonical: "https://vertigo.com.br/o-que-e-docker/"
-  ogImage: "/wp-content/uploads/2018/07/o-que-e-docker.png"
+  ogImage: "2018/07/o-que-e-docker.png"
   robots: "index, follow"
 ---
 
@@ -74,7 +74,7 @@ Nós da Vertigo Tecnologia também queremos contribuir com seu aprendizado. Sabe
 
 Elaboramos um material detalhados explicando as melhorias a fundo. Você, com toda certeza, vai aumentar ainda mais sua curiosidade sobre a tecnologia. Para baixar basta clicar na imagem.
 
-[![IMAGEM BLOG 1](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](http://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](http://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Esperamos que esse texto tenha sido interessante para você. Aproveitamos sua atenção para te convidar a fazer parte da nossa newsletter para receber nossos conteúdos diretamente em seu e-mail. Basta inserir seu endereço eletrônico no campo localizado no rodapé desta página.
 

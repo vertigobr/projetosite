@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "As tecnologias, em grande partes das vezes, são criadas e evoluídas com o objetivo de melhorar nossas vidas. Foi assim quando inventaram o telefone, por exemplo. O Portal Carioca Digital foi criado com um objetivo semelhante: otimizar tempo e esforço. É um consenso de que a burocracia é um dos problemas do nosso país. Serviços […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "liferay", "liferay-dxp", "plataformas-digitais", "portais-inteligentes"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-a-liferay-carioca-digital.png"
+featuredImage: "2026/02/vertigo-a-liferay-carioca-digital.png"
 seo:
   title: "A Vertigo, a Liferay e o Carioca Digital - Uma história de sucesso"
   description: "As tecnologias, em grande partes das vezes, são criadas e evoluídas com o objetivo de melhorar nossas vidas. Foi assim quando inventaram a roda. O Portal Carioca Digital foi criado com um objetivo semelhante: otimizar tempo e esforço."
   canonical: "https://vertigo.com.br/vertigo-a-liferay-carioca-digital/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-a-liferay-carioca-digital.png"
+  ogImage: "2026/02/vertigo-a-liferay-carioca-digital.png"
   robots: "index, follow"
 ---
 

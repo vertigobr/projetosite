@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "O setor financeiro brasileiro atravessa uma transformação que não é linear nem gradual. Ela é simultânea, estrutural e, em grande medida, irreversível. As forças que moldam esse cenário, a consolidação do Open Finance, a adoção acelerada de inteligência artificial, o avanço do Banking as a Service (BaaS) e a intensificação da pressão regulatória, não operam […]"
 categories: ["ia", "setor-financeiro"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
+featuredImage: "2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
 featuredImageAlt: "Setor Financeiro"
 seo:
   title: "Setor financeiro em 2026: IA, Open Finance, BaaS e as tendências que já estão mudando as regras - Vertigo"
   description: "IA, Open Finance e BaaS já estão mudando as regras do setor financeiro. Entenda as tendências e como posicionar sua instituição à frente."
   canonical: "https://vertigo.com.br/setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias/"
-  ogImage: "/wp-content/uploads/2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
+  ogImage: "2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
   robots: "index, follow"
 ---
 

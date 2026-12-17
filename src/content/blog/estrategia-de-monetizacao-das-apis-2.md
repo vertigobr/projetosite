@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Em alguns programas e sistemas que utilizamos, há um conjunto de rotinas e padrões que permite a conexão com outros sistemas sem a intervenção direta do usuário. Isso acontece por causa das APIs, que são utilizadas por empresas que desejam que seus softwares possam ser associados a outros tipos de serviços. Muitas organizações estão gerando […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-netflix", "bmw-api", "mulesoft", "philips-api", "uol-api", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-monetizacao-das-apis-2.png"
+featuredImage: "2026/02/estrategia-de-monetizacao-das-apis-2.png"
 seo:
   title: "Você sabe o que é uma Estratégia de monetização das APIs?"
   description: "Muitas organizações estão gerando dinheiro e ampliando seu poder de mercado dessa maneira. Gigantes como o UOL, Google, Philips, Samsung, BMW, Mailchimp e o Serasa estão tendo ganhos significativos com estratégias de monetização de API."
   canonical: "http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-monetizacao-das-apis-2.png"
+  ogImage: "2026/02/estrategia-de-monetizacao-das-apis-2.png"
   robots: "index, follow"
 ---
 
@@ -77,4 +77,4 @@ Que tal agora continuar estudando sobre o assunto? Descubra na sequência [como 
 
 Este texto foi interessante para você? Então clique no botão azul abaixo e receba o nosso conteúdo direto no seu e-mail, sem spam, é claro!
 
-[![NEWSLETTER HIPERLINK](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)
+[![NEWSLETTER HIPERLINK](../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)

@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "A Vertigo foi nomeada Parceiro do Ano 2025 da Liferay na categoria Marketing Excellence, um reconhecimento que destaca parceiros que desenvolvem programas de marketing integrados, estratégicos e com resultados mensuráveis para soluções Liferay. O prêmio foi entregue em 3 de fevereiro de 2026, durante o Sales Kickoff da Liferay, realizado em Viena, Áustria, e foi […]"
 categories: ["a-vertigo", "liferay"]
 tags: ["liferay", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/Vertigo-Parceiro-Liferay.jpeg"
+featuredImage: "2026/02/Vertigo-Parceiro-Liferay.jpeg"
 featuredImageAlt: "Vertigo recebe premio Liferay"
 seo:
   title: "Vertigo é reconhecida como Parceiro do Ano da Liferay em Marketing Excellence - Vertigo"
   description: "Vertigo é reconhecida como Parceiro do Ano da Liferay em Marketing Excellence. Estratégia integrada para seguros levou ao prêmio recebido em Viena."
   canonical: "https://vertigo.com.br/vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence/"
-  ogImage: "/wp-content/uploads/2026/02/Vertigo-Parceiro-Liferay.jpeg"
+  ogImage: "2026/02/Vertigo-Parceiro-Liferay.jpeg"
   robots: "index, follow"
 ---
 
@@ -29,7 +29,7 @@ O prêmio Marketing Excellence Partner of the Year é concedido pela Liferay a p
 
 O reconhecimento vai além da execução tática. A Liferay busca identificar parceiros que entendem as dinâmicas do mercado, desenvolvem narrativas consistentes e conseguem traduzir estratégia em resultados concretos. Os vencedores são selecionados através de um processo rigoroso que avalia não apenas o volume de ações, mas principalmente a qualidade, a coerência e o impacto das campanhas desenvolvidas.
 
-![](/wp-content/uploads/2026/02/Bruno-Badini-e-Vinicius-Siani-scaled.jpeg)
+![](../../assets/img/2026/02/Bruno-Badini-e-Vinicius-Siani-scaled.jpeg)
 
 Bruno Badini (CEO) & Vinicius Siani (CTO) recebendo o Prêmio Parceiros do Ano em nome da Vertigo
 

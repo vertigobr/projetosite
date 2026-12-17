@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A pandemia de Covid-19 obrigou empresas de todos os portes a pensarem em Transformação Digital e se adaptarem para sobreviver. Nesse contexto, líderes inovadores estão realizando mudanças significativas em seus modelos de negócio para obterem destaque e melhores resultados. No entanto, muitas empresas ainda estão em fase inicial no processo de Transformação Digital, seja por […]"
 categories: ["transformacao-digital"]
 tags: ["api", "cloud-native", "devops", "plataformas-digitais", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-transformacao-digital-pos-pandemia.png"
+featuredImage: "2026/02/estrategia-transformacao-digital-pos-pandemia.png"
 seo:
   title: "Como desenvolver uma estratégia de Transformação Digital pós-pandemia? -"
   description: "Veja a melhor estratégia para implementar a Transformação Digital pós pandemia de covid-19. Acesse o nosso blog e fique por dentro."
   canonical: "https://vertigo.com.br/estrategia-transformacao-digital-pos-pandemia/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-transformacao-digital-pos-pandemia.png"
+  ogImage: "2026/02/estrategia-transformacao-digital-pos-pandemia.png"
   robots: "index, follow"
 ---
 

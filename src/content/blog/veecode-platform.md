@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Já imaginou ter uma plataforma capaz de acelerar a modernização da sua infraestrutura sem exigir do seu time uma carga técnica complexa ou longos ciclos de aprendizado? A VeeCode Platform é uma API Platform completa, criada para entregar muito mais do que templates e ferramentas isoladas. Ela une Platform Engineering, DevPortal integrado, suporte a plugins […]"
 categories: ["apis", "kong", "kubernetes"]
 tags: ["api", "cloud", "kong"]
-featuredImage: "/wp-content/uploads/2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "Vee Code Platform"
 seo:
   title: "Modernize sua infraestrutura com Platform Engineering e DevPortal: Conheça a VeeCode Platform - Vertigo"
   description: "VeeCode Platform: Conheça o hub de produtos desenvolvido para modernizar a gestão de TI de forma ágil. Leia mais."
   canonical: "https://vertigo.com.br/veecode-platform/"
-  ogImage: "/wp-content/uploads/2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The insurance sector is undergoing a period of accelerated transformation. The pressure for digitalization, coupled with growing customer expectations for instant answers and simplified processes, is forcing insurers to rethink their operations. In this scenario, AI agents emerge as a promising solution to automate analyses, accelerate decisions, and personalize experiences. However, simply adopting technology does […]"
 categories: ["ia", "inteligencia-artificial", "team-topologies"]
 tags: ["ia", "setor-de-seguros", "team-topologies"]
-featuredImage: "/wp-content/uploads/2026/01/IA_Team_Topologies.jpg"
+featuredImage: "2026/01/IA_Team_Topologies.jpg"
 featuredImageAlt: "IA com seguradoras e Team Topologies"
 seo:
   title: "AI agents in the insurance sector: Team Topologies"
   description: "AI agents in the insurance sector: how to structure teams with Team Topologies to scale automation, reduce costs, and accelerate innovation."
   canonical: "https://vertigo.com.br/en/agentes-ia-seguradoras-team-topologies/"
-  ogImage: "/wp-content/uploads/2026/01/IA_Team_Topologies.jpg"
+  ogImage: "2026/01/IA_Team_Topologies.jpg"
   robots: "index, follow"
 ---
 

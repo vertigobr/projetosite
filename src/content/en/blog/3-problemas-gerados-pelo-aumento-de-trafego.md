@@ -13,7 +13,7 @@ seo:
   title: "3 problems caused by increased traffic volume"
   description: "What happens when there's an increase in website or application traffic? Read our blog to find out! Subscribe to our newsletter."
   canonical: "https://vertigo.com.br/en/3-problemas-gerados-pelo-aumento-de-trafego/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

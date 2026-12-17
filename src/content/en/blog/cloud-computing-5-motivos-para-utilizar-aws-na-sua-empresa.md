@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "When we talk about cloud computing, Amazon Web Services (AWS) stands out among various solutions for the cloud computing segment. Launched in 2016, AWS is the leader in Gartner's 2021 Magic Quadrant as a specialist technology consulting company. Amazon's cloud solution is the most widely adopted in the world and offers hundreds of services to […]"
 categories: ["cloud-native"]
 tags: ["aws", "cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2022/07/5-motivos-para-utilizar.png"
+featuredImage: "2022/07/5-motivos-para-utilizar.png"
 featuredImageAlt: "5 motivos para utilizar aws"
 seo:
   title: "Cloud Computing: 5 Reasons to Use Amazon Web Services (AWS) in Your Company - Vertigo"
   description: "Discover 5 reasons to use AWS within your company. Learn how to start your cloud computing strategy. Read more!"
   canonical: "https://vertigo.com.br/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/"
-  ogImage: "/wp-content/uploads/2022/07/5-motivos-para-utilizar.png"
+  ogImage: "2022/07/5-motivos-para-utilizar.png"
   robots: "index, follow"
 ---
 

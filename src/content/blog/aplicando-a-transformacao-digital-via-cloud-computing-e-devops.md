@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "A dupla Cloud Computing e DevOps já está presente em grande parte dos projetos de TI. Essa tendência segue em crescimento, à medida que as vantagens na adoção dessas soluções estão cada vez mais claras e definidas. Empresas que implementam a Transformação Digital beneficiam as suas equipes de TI com o ganho de velocidade no […]"
 categories: ["cloud-native", "devops"]
 tags: ["cloud", "cloud-native", "devops"]
-featuredImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+featuredImage: "2021/11/DevOps_Cloud.png"
 featuredImageAlt: "DevOps e Cloud Computing."
 seo:
   title: "Aplicando a Transformação Digital via Cloud Computing e DevOps -"
   description: "Veja como a Cloud Computing e o DevOps atual lado a lado para potencializar bons resultados da Transformação Digital do seu negócio. Leia."
   canonical: "https://vertigo.com.br/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
-  ogImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+  ogImage: "2021/11/DevOps_Cloud.png"
   robots: "index, follow"
 ---
 

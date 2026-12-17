@@ -3,6 +3,7 @@ import Layout from "./Layout.astro";
 import PageHero from "../components/ds/PageHero.astro";
 import Section from "../components/ds/Section.astro";
 import Button from "../components/ds/Button.astro";
+import Img from "../components/ds/Img.astro";
 import PostCard from "../components/ds/PostCard.astro";
 import HubSpotForm from "../components/ds/HubSpotForm.astro";
 import BlogBreadcrumb from "../components/blog/BlogBreadcrumb.astro";
@@ -33,7 +34,7 @@ const share = [
   </PageHero>
   <Section>
     <article class="post">
-      {featuredImage && <img class="cover" src={featuredImage} alt={featuredImageAlt ?? ""} width="960" height="540" />}
+      {featuredImage && <Img class="cover" src={featuredImage} alt={featuredImageAlt ?? ""} widths={[640, 960, 1920]} sizes="(min-width: 1000px) 960px, 100vw" loading="eager" fetchpriority="high" />}
       <div class="prose"><slot /></div>
       <footer class="share">
         <span class="t-small">{t.share}:</span>
@@ -50,7 +51,7 @@ const share = [
 </Layout>
 <style>
   .post { max-width: 760px; margin-inline: auto; }
-  .cover { width: 100%; height: auto; border-radius: var(--radius-lg); margin-bottom: var(--space-8); }
+  :global(.cover) { width: 100%; height: auto; border-radius: var(--radius-lg); margin-bottom: var(--space-8); }
   .post .prose { max-width: none; overflow-wrap: break-word; }
   .post .prose :global(img) { max-width: 100%; height: auto; }
   .post .prose :global(iframe) { max-width: 100%; }

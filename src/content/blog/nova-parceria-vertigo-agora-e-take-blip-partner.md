@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A Vertigo Tecnologia tem o prazer em anunciar a Take Blip como nova parceira de soluções para serviços de mensageria e interface conversacional. Através dessa parceria, a Vertigo se qualifica como especialista na integração de APIs junto aos grandes serviços de mensagem instantânea como o WhatsApp, Google Business Messages, Apple Business Chat, Facebook Messenger, Google […]"
 categories: ["a-vertigo", "mensageria", "take-blip"]
 tags: ["mensageria", "take-blip", "transformacao-digital", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
+featuredImage: "2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
 seo:
   title: "Nova parceria: Vertigo agora é Take Blip Partner! - Vertigo"
   description: "A Vertigo agora é Take Blip Partner. Veja como os serviços de mensageria podem ajudar o seu negócio. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/nova-parceria-vertigo-agora-e-take-blip-partner/"
-  ogImage: "/wp-content/uploads/2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
+  ogImage: "2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
   robots: "index, follow"
 ---
 

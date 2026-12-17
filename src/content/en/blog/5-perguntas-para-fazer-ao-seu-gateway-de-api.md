@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Does your company already use an API gateway? In an increasingly digital business environment, customers' online experiences are determined by the applications they use to interact with companies. To facilitate these interactions, API gateways are essential, as they act as intermediaries between back end services and end users, providing secure, agile, and functional digital experiences. […]"
 categories: ["apis"]
 tags: ["api", "api-gateway", "kong"]
-featuredImage: "/wp-content/uploads/2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
+featuredImage: "2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
 featuredImageAlt: "Confira as 5 perguntas para fazer ao seu gateway de API"
 seo:
   title: "5 questions to ask your API gateway provider - Vertigo"
   description: "Check out these 5 questions you should ask your API gateway and get better results from your company's applications. Read more."
   canonical: "https://vertigo.com.br/en/5-perguntas-para-fazer-ao-seu-gateway-de-api/"
-  ogImage: "/wp-content/uploads/2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
+  ogImage: "2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
   robots: "index, follow"
 ---
 
@@ -25,7 +25,7 @@ This ebook, offered by business partner Kong Inc and translated into Portuguese 
 
 For a deeper understanding and access to detailed information, download the ebook from the banner below.
 
-[![ebook: 5 questions to ask your API gateway](/wp-content/uploads/2024/05/banner-perguntas-para-fazer-ao-seu-gateway-de-api.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
+[![ebook: 5 questions to ask your API gateway](../../../assets/img/2024/05/banner-perguntas-para-fazer-ao-seu-gateway-de-api.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
 
 ## What questions should I ask my API gateway?
 

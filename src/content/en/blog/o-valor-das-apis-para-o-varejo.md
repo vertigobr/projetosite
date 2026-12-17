@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "We live in a digital reality where APIs are gaining prominence. They are becoming increasingly important within the new Digital Economy, especially for those who want to start a business and bring innovation to companies and markets. In this content, we will talk about API strategy for Retail. Keep reading to learn more! In today's […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-b2w", "api-banco-original", "api-cnova", "apm", "b2w", "banco-original", "bw2-markertplace", "cnova", "cnova-markertplace", "dynatrace", "integracao-de-sistemas", "smart-bot"]
-featuredImage: "/wp-content/uploads/2026/02/o-valor-das-apis-para-o-varejo.png"
+featuredImage: "2026/02/o-valor-das-apis-para-o-varejo.png"
 seo:
   title: "The value of APIs for Retail - See examples of this strategy!"
   description: "Many companies are adopting the strategy of first creating the API and then worrying about the device. This is making the creation of Marketplaces easier! Discover several examples of how this technology is being applied here!"
   canonical: "https://vertigo.com.br/en/o-valor-das-apis-para-o-varejo/"
-  ogImage: "/wp-content/uploads/2026/02/o-valor-das-apis-para-o-varejo.png"
+  ogImage: "2026/02/o-valor-das-apis-para-o-varejo.png"
   robots: "index, follow"
 ---
 
@@ -42,7 +42,7 @@ Furthermore, it's possible to integrate a multitude of applications into your pl
 
 The truth is that retail is one of the commercial sectors that most needs to adapt to changes in consumer behavior for various reasons, especially when it comes to purchasing behavior. It is precisely in this sector that contact with the end consumer has a direct impact on almost the entire production chain, and these retail companies already know this!
 
-![](/wp-content/uploads/2017/01/submarino_Marketplace.png)
+
 
 ## Marketplace
 
@@ -52,21 +52,21 @@ Today, more and more companies, such as startups, large e-commerce businesses, a
 
 Just to give you an idea, companies like [Cnova](https://desenvolvedores.cnova.com/api-portal/) , [B2W,](https://api-sandbox.bonmarketplace.com.br/docs/) and Magazine Luiza have been investing resources since 2010 to improve their digital channels through APIs. Thanks to this movement, these retail giants have been developing various innovation processes that allow for savings in resources and time, as well as ensuring greater operational versatility. It's worth remembering that all these companies are increasingly improving their own marketplaces.
 
-![](/wp-content/uploads/2017/01/API_Cnova.jpg)
+![](../../../assets/img/2017/01/API_Cnova.jpg)
 
 Retailers are increasingly aware that the migration to e-commerce, including the mobile environment, is irreversible. However, more than just focusing on digitizing stores, it's necessary to develop an attractive and engaging user experience, and [monitoring that experience](https://hml.blog.vertigo.com.br/por-que-devo-monitorar-a-performance-online-do-meu-negocio/) is extremely important. This is perhaps the biggest challenge for those working to develop new services using APIs.
 
-![](/wp-content/uploads/2017/01/API_B2W.jpg)
+
 
 ## Services and tools
 
 It's important to highlight that this reinvention of retail isn't happening only in product retail. In fact, companies in the financial sector are also undergoing this restructuring driven by the *API-First concept.* Banco Original, a retail bank, is a good example of a company investing heavily in this IT area. Other banks and investors are following the same path. It's worthwhile to research and learn more.
 
-![](/wp-content/uploads/2017/01/API_Banco-Original.jpg)
+![](../../../assets/img/2017/01/API_Banco-Original.jpg)
 
 Other tools are emerging during this revolution that **Fintechs** are causing in the market. New companies are appearing, and they are all using APIs as the basis for creating their business models.
 
-![](/wp-content/uploads/2017/01/API_SmartBot.jpg)
+
 
 ## **Technology lovers**
 
@@ -76,6 +76,6 @@ APIs allow applications to communicate with each other without user knowledge or
 
 Let's advance your knowledge about retail! The **ebook: The IT Revolution in Retail** addresses several issues that are fundamental to a better understanding of the sector. **Click on the image below to access it!** Enjoy your reading.
 
-[![A Revolucao da TI no Varejo CTA](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![A Revolucao da TI no Varejo CTA](../../../assets/img/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *

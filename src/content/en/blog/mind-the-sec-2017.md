@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "On May 18th, the Mind The Sec information security event took place in Rio de Janeiro . This event aims to exchange knowledge on the subject, explore market opportunities and trends, and foster relationships between companies and professionals in the field. It's not only for specialists but also for those directly or indirectly interested in […]"
 categories: ["novidades-na-ti"]
-featuredImage: "/wp-content/uploads/2026/02/mind-the-sec-2017.jpg"
+featuredImage: "2026/02/mind-the-sec-2017.jpg"
 seo:
   title: "Mind The Sec 2017 - Vertigo"
   description: "On May 18th, the Mind The Sec information security event took place in Rio de Janeiro. Read our blog to learn more."
   canonical: "https://vertigo.com.br/en/mind-the-sec-2017/"
-  ogImage: "/wp-content/uploads/2026/02/mind-the-sec-2017.jpg"
+  ogImage: "2026/02/mind-the-sec-2017.jpg"
   robots: "index, follow"
 ---
 

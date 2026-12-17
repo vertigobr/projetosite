@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Você sabe o que é API? API (Application Program Interface) é uma interface que permite a comunicação entre dispositivos ou sistemas. Na era da internet das coisas, dos novos modelos de negócio e novas aplicações, as APIs tornaram-se ferramentas fundamentais para permitir que diferentes sistemas e “coisas” se comuniquem. É uma “ponte” que liga o sistema “A” […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "integracao", "integracao-de-sistemas", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/entenda-o-que-e-uma-api.png"
+featuredImage: "2026/02/entenda-o-que-e-uma-api.png"
 seo:
   title: "Entenda o que é uma API! Aprenda com quem é especialista no assunto."
   description: "Quando você ouvir API, pense em uma ponte ligando 2 ou mais pontos, é uma interface que permite a comunicação entre dispositivos ou sistemas. Clique aqui para ver de forma resumida e objetiva o que é API. Veja também nossos outros artigos e saiba tudo o que você precisa saber sobre esta tecnologia."
   canonical: "http://blog.vertigo.com.br/entenda-o-que-e-uma-api"
-  ogImage: "/wp-content/uploads/2026/02/entenda-o-que-e-uma-api.png"
+  ogImage: "2026/02/entenda-o-que-e-uma-api.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "API Por trás de alguns programas e sistemas que utilizamos, há um conjunto de rotinas e padrões que permite sua conexão com outros sistemas sem a intervenção direta do usuário, isso acontece via API. Elas são desenvolvidas por empresas que desejam que seus softwares possam ser associados a outros tipos de serviços. E é esse […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "api-netflix", "bmw-api", "mulesoft", "philips-api", "uol-api", "wso2"]
-featuredImage: "/wp-content/uploads/2015/10/Magento-API-Integration-Computergeekblog-21.jpg"
+featuredImage: "2015/10/Magento-API-Integration-Computergeekblog-21.jpg"
 seo:
   title: "Estratégia de monetização das APIs"
   description: "Muitas empresas querem monetizar suas APIs, mas como escolher entre receita direta, pacotes/planos ou programa de afiliados? Entre no link e saiba mais!"
   canonical: "http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis"
-  ogImage: "/wp-content/uploads/2015/10/Magento-API-Integration-Computergeekblog-21.jpg"
+  ogImage: "2015/10/Magento-API-Integration-Computergeekblog-21.jpg"
   robots: "index, follow"
 ---
 

@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "MuleSoft , a global leader in connectivity solutions between systems and APIs, has just achieved another major milestone. The company has been recognized as a leader in Gartner's Magic Quadrant for Enterprise Integration Platform as a Service ( iPaaS ). The company has also been named a leader in Gartner's Magic Quadrant for Full Lifecycle […]"
 categories: ["gartner"]
-featuredImage: "/wp-content/uploads/2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
+featuredImage: "2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
 seo:
   title: "MuleSoft has become a double leader in Gartner's Magic Quadrant."
   description: "MuleSoft, a global leader in connectivity solutions between systems and APIs, has just achieved another major milestone. The company has been recognized as a leader in Gartner's Magic Quadrant for Enterprise Integration Platform as a Service (iPaaS). The company has also been named a leader in Gartner's Magic Quadrant for Full Lifecycle API Management for the third consecutive time."
   canonical: "https://vertigo.com.br/en/mulesoft-lider-absoluto-no-gartner/"
-  ogImage: "/wp-content/uploads/2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
+  ogImage: "2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
   robots: "index, follow"
 ---
 

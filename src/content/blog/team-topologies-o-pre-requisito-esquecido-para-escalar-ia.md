@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "O investimento em tecnologia das empresas brasileiras cresceu de forma consistente nos últimos anos, impulsionado pela corrida por adoção de IA. Times ganharam acesso a copilotos de código, plataformas de automação e ferramentas de geração de conteúdo. O resultado esperado era simples: entregar mais rápido ao cliente final. Na prática, muitas lideranças de tecnologia observam […]"
 categories: ["ia", "team-topologies"]
 tags: ["ia", "setor-de-seguros", "setor-financeiro", "team-topologies"]
-featuredImage: "/wp-content/uploads/2026/08/Tem-Topologies-escalar-IA.png"
+featuredImage: "2026/08/Tem-Topologies-escalar-IA.png"
 featuredImageAlt: "Tem Topologies escalar IA"
 seo:
   title: "Team Topologies: o pré-requisito esquecido para escalar IA - Vertigo"
   description: "Team Topologies é a estrutura organizacional que faltava para escalar IA com qualidade e sem gargalos na produção."
   canonical: "https://vertigo.com.br/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/"
-  ogImage: "/wp-content/uploads/2026/08/Tem-Topologies-escalar-IA.png"
+  ogImage: "2026/08/Tem-Topologies-escalar-IA.png"
   robots: "index, follow"
 ---
 

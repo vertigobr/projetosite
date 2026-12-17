@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "A transformação digital é uma necessidade crescente no setor financeiro, impulsionada pelas demandas por maior agilidade, eficiência e segurança. A migração para a nuvem é um passo essencial para instituições financeiras que desejam modernizar suas operações e permanecer competitivas. Este blog apresenta uma visão abrangente sobre como implementar soluções cloud no setor financeiro, destacando as […]"
 categories: ["cloud-native", "nuvem"]
 tags: ["cloud-native", "nuvem", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
+featuredImage: "2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
 featuredImageAlt: "Confira os 6 passos para migração para nuvem no setor financeiro"
 seo:
   title: "6 passos para a Migração para a Nuvem no Setor Financeiro - Vertigo"
   description: "Veja 6 passos para migrar para a nuvem no setor financeiro, transformando sua operação com segurança, eficiência e tecnologias cloud native"
   canonical: "https://vertigo.com.br/6-passos-para-a-migracao-para-a-nuvem-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
+  ogImage: "2024/05/6-passos-para-a-Migracao-para-a-Nuvem-no-Setor-Financeiro.png"
   robots: "index, follow"
 ---
 
@@ -25,7 +25,7 @@ Este blog apresenta uma visão abrangente sobre como implementar soluções clou
 
 Se você está pronto para transformar seu negócio com as mais recentes tecnologias de nuvem, baixe nosso eBook “6 Passos para Migrar para a Nuvem no Setor Financeiro” e obtenha um guia detalhado para uma transição eficiente e segura.
 
-[![banner ebook migracao nuvem setor financeiro](/wp-content/uploads/2024/05/banner_ebook_migracao_nuvem_setor_financeiro.png)](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
+[](https://materiais.vertigo.com.br/ebook-6-passos-para-adocao-da-nuvem-no-setor-financeiro)
 
 ## Entendendo a Necessidade da Nuvem no Setor Financeiro
 

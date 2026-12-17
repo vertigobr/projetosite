@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "An online presence is a reality for most companies, and those that are still outside this scenario are already seeking options for their inclusion, usually opting for digital marketing strategies such as social media, sponsored links, and SEO. Many, however, forget the importance of solutions that optimize the results of these strategies, such as performance […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance-digital", "monitoramento-das-aplicacoes"]
-featuredImage: "/wp-content/uploads/2016/05/SEO-gestao-de-performance.png"
+featuredImage: "2016/05/SEO-gestao-de-performance.png"
 seo:
   title: "SEO and Performance Management: Why should they always be linked?"
   description: "Can you pinpoint exactly what's causing your website to slow down to the point where users abandon their purchase/browsing journey?"
   canonical: "https://vertigo.com.br/en/seo-e-gestao-de-performance-por-que-devem-estar-sempre-unidas/"
-  ogImage: "/wp-content/uploads/2016/05/SEO-gestao-de-performance.png"
+  ogImage: "2016/05/SEO-gestao-de-performance.png"
   robots: "index, follow"
 ---
 
@@ -62,7 +62,7 @@ In this scenario, another factor cannot be ignored: the website's mobile experie
 
 Search engines, especially Google, are increasingly focused on providing users with truly positive experiences. A recent test conducted by Google placed a red label saying "Slow" before addresses that appeared in search results but likely weren't aligned with an efficient performance management strategy. This type of "alert" should become more frequent, preventing users from wasting time on bad internet experiences, which ultimately harms the entire business.
 
-![ads](/wp-content/uploads/2016/05/google-mobile-slow-label-1424870455-240x300.png)
+
 
 ## Conclusion
 

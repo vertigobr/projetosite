@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Migrating to a cloud infrastructure is always a challenge for infrastructure managers, whether we're talking about AWS or another solution. Therefore, it's important to understand the necessary steps to ensure the entire process is structured and delivers satisfactory results. Even if your company isn't in the cloud, it can already adopt cloud native practices so […]"
 categories: ["aws", "nuvem", "transformacao-cloud-native"]
 tags: ["aws", "cloud-computing"]
-featuredImage: "/wp-content/uploads/2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
+featuredImage: "2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
 seo:
   title: "Migrating to the AWS cloud: key tips for success - Vertigo"
   description: "Learn how to migrate to the AWS cloud and achieve better results for your project. Read more on our blog."
   canonical: "https://vertigo.com.br/en/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
-  ogImage: "/wp-content/uploads/2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
+  ogImage: "2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
   robots: "index, follow"
 ---
 
@@ -84,7 +84,7 @@ Before embarking on the full transition, it is advisable to conduct preliminary 
 
 Furthermore, it is crucial to consider exploring supplementary resources, such as the guidance provided by [AWS](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) and assistance from AWS migration specialists. These resources can provide targeted guidance and best practices for evaluating your current infrastructure.
 
-[![Ebook Privacy Cloud AWS](/wp-content/uploads/2023/08/Banner_Ebook_Privacidade_Nuvem_AWS.jpg)](https://materiais.vertigo.com.br/ebook-como-manter-a-privacidade-dos-dados-na-nuvem-com-aws)
+[![Ebook Privacy Cloud AWS](../../../assets/img/2023/08/Banner_Ebook_Privacidade_Nuvem_AWS.jpg)](https://materiais.vertigo.com.br/ebook-como-manter-a-privacidade-dos-dados-na-nuvem-com-aws)
 
 ## Poorly planned migration to the AWS cloud: what are the risks?
 

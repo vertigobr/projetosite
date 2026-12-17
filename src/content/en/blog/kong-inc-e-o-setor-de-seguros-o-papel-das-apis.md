@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The insurance sector is undergoing a moment of reinvention. Driven by new demands from digital consumers and more agile entrants, the market faces the challenge of modernizing processes, integrating systems, and delivering connected experiences. This digital transformation, while inevitable, encounters structural barriers typical of established organizations, such as the use of legacy systems, low interoperability, […]"
 categories: ["kong", "setor-publico"]
 tags: ["kong", "setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
+featuredImage: "2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
 seo:
   title: "Kong Inc and the Insurance Sector: The Role of APIs"
   description: "See how using the Kong API in the insurance industry can help your company gain scalability and modernize."
   canonical: "https://vertigo.com.br/en/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/"
-  ogImage: "/wp-content/uploads/2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
+  ogImage: "2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
   robots: "index, follow"
 ---
 

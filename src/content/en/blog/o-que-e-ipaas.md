@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "iPaaS is a cloud based systems integration solution considered the next generation integration technology. Despite this, many people still don't know what iPaaS is , what it actually does, and why this technology is gaining increasing prominence in major IT projects. In this content, we will delve deeper into this concept, explaining what iPaaS is, […]"
 categories: ["blog", "mundo-das-apis", "plataformas-digitais"]
 tags: ["api", "cloud", "ipaas", "mulesoft", "mulesoft-anypoint-platform", "mulesoft-on-premise"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-ipaas.png"
+featuredImage: "2026/02/o-que-e-ipaas.png"
 seo:
   title: "What is iPaaS? Learn about the cloud-based systems integration solution."
   description: "What is iPaaS? It stands for Integration Platform as a Service. It's a cloud-based systems integration solution considered the next-generation integration technology. Check out our full article."
   canonical: "https://vertigo.com.br/en/o-que-e-ipaas/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-ipaas.png"
+  ogImage: "2026/02/o-que-e-ipaas.png"
   robots: "index, follow"
 ---
 
@@ -86,7 +86,7 @@ To choose an iPaaS that truly meets a company's needs, many factors must be cons
 
 When selecting the best platform, an important point to consider is that the solution has a robust set of connectors for SaaS and cloud services, ensuring rapid updates as new cloud technologies emerge. Furthermore, an iPaaS needs to be prepared to integrate both on-premises and cloud solutions, providing a secure integration option with the company's infrastructure and legacy systems.
 
-![](/wp-content/uploads/2019/01/IpaaS-segundo-o-Gartner.png)
+![](../../../assets/img/2019/01/IpaaS-segundo-o-Gartner.png)
 
 Furthermore, an iPaaS should give developers the autonomy to build customized integration solutions that meet the specific needs of the SaaS world. In addition, it should allow for the creation of user-friendly and manageable integration flows.
 

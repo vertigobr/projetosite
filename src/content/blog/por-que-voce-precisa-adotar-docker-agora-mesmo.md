@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A Velhinha de Taubaté é um clássico personagem do Veríssimo, criada ao final da ditadura militar (durante o governo Figueiredo). Embora antiga, a Velhinha é atemporal – era a última pessoa no Brasil que ainda acreditava no governo, e, portanto, era constantemente monitorada pelo Planalto. Em suas saudosas crônicas, nossos políticos respiravam aliviados quando a […]"
 categories: ["mundo-das-apis"]
 tags: ["container", "docker", "docker-container"]
-featuredImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
+featuredImage: "2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
 seo:
   title: "Você precisa adotar Docker agora mesmo! Saiba aqui os motivos"
   description: "Docker é uma tecnologia incrível! Em nosso artigo você vai ver as vantagens dessa ferramenta que amplifica a capacidade de entrega de software de diversas empresas ao redor do planeta. Confira aqui!"
   canonical: "https://vertigo.com.br/por-que-voce-precisa-adotar-docker-agora-mesmo/"
-  ogImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
+  ogImage: "2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
   robots: "index, follow"
 ---
 
@@ -74,5 +74,5 @@ Para o mundo JEE, *containers* representam uma rota de fuga segura do modelo de
 > ### **Próximos artigos**
 
 Nos próximos artigos iremos discutir estratégias de adoção de *contêineres* em ambientes corporativos.  Quer saber uma forma de não perder nada do que falamos sobre Docker? Personalize seu conteúdo. Nós prometemos levar até a sua caixa de mensagens apenas assuntos do seu interesse. Se deseja isso, basta clicar na imagem abaixo.
-[![CTAs CONTEUDO PERSONALIZADO](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 Até mais!

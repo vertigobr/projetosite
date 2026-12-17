@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Digital Marketing and IT are powerful allies and together, they can achieve incredible results. You know that saying that the journey itself can be more important than the destination? The famous customer experience (CX), in the digital environment, is becoming more crucial than conversion. Yes, you read that right! How so, you might be wondering, […]"
 categories: ["plataformas-digitais"]
 tags: ["customer-experience", "dynatrace", "experiencia-do-cliente", "gestao-de-performance", "gestao-de-performance-digital", "marketing", "omni-channel"]
-featuredImage: "/wp-content/uploads/2016/12/about_banner.png"
+featuredImage: "2016/12/about_banner.png"
 seo:
   title: "Digital Marketing + Information Technology = Customer Experience"
   description: "Digital marketing and IT are powerful allies and together, they can achieve incredible results. Read our blog!"
   canonical: "https://vertigo.com.br/en/marketing-digital-tecnologia-da-informacao-customer-experience/"
-  ogImage: "/wp-content/uploads/2016/12/about_banner.png"
+  ogImage: "2016/12/about_banner.png"
   robots: "index, follow"
 ---
 

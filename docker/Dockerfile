@@ -16,11 +16,14 @@ FROM deps AS build
 COPY . .
 RUN npm run build \
  && npm run check:routes \
- && node docker/wp-ids.mjs > /tmp/wp-ids.map
+ && node docker/legacy-ids.mjs > /tmp/legacy-ids.map \
+ && mv dist/redirects/imagens.map /tmp/legacy-images.map \
+ && rmdir dist/redirects
 
 FROM nginx:1.29-alpine AS preview
 COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
-COPY --from=build /tmp/wp-ids.map /etc/nginx/wp-ids.map
+COPY --from=build /tmp/legacy-ids.map /etc/nginx/legacy-ids.map
+COPY --from=build /tmp/legacy-images.map /etc/nginx/legacy-images.map
 COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 8080
 HEALTHCHECK --interval=10s --timeout=3s CMD wget -qO- http://127.0.0.1:8080/healthz || exit 1

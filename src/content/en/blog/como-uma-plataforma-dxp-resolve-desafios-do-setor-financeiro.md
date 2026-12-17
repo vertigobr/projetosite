@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The financial sector is undergoing a period of accelerated transformation. The digitalization of services has gone from being a differentiator to a basic requirement for competitiveness. In this scenario, companies offering investment portals face increasing pressure to deliver personalized, secure, and high performance digital experiences. The shift in investor behavior is one of the main […]"
 categories: ["liferay", "plataformas-de-integracao", "setor-financeiro"]
 tags: ["dxp", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/08/portais-dxp-para-setor-financeiro.png"
+featuredImage: "2025/08/portais-dxp-para-setor-financeiro.png"
 featuredImageAlt: "Plataforma DXP para setor financeiro e o suporte da Vertigo Tecnologia"
 seo:
   title: "How a DXP Platform Solves Challenges in the Financial Sector"
   description: "Discover how a DXP Platform can transform investment portals and improve the investor experience. Read more."
   canonical: "https://vertigo.com.br/en/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2025/08/portais-dxp-para-setor-financeiro.png"
+  ogImage: "2025/08/portais-dxp-para-setor-financeiro.png"
   robots: "index, follow"
 ---
 

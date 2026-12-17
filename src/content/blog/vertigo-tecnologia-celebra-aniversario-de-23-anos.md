@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No último sábado (23/07), a Vertigo Tecnologia completou 23 anos de vida, ocasião que simboliza o início de toda a trajetória da empresa, fundada pelo nosso atual CPO, André Fernandes. A jornada da Vertigo para levar a transformação digital aos clientes começou em uma pequena sala de 30 m², no Centro do Rio de Janeiro […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-celebra-aniversario-de-23-anos.png"
+featuredImage: "2026/02/vertigo-tecnologia-celebra-aniversario-de-23-anos.png"
 seo:
   title: "Vertigo Tecnologia celebra aniversário de 23 anos e expande sua atuação pela Europa - Vertigo"
   description: "A Vertigo Tecnologia completa 23 anos de existência! Veja um pouco mais sobre a trajetória de sucesso no mercado de TI."
   canonical: "https://vertigo.com.br/vertigo-tecnologia-celebra-aniversario-de-23-anos/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-celebra-aniversario-de-23-anos.png"
+  ogImage: "2026/02/vertigo-tecnologia-celebra-aniversario-de-23-anos.png"
   robots: "index, follow"
 ---
 
@@ -36,7 +36,7 @@ O processo de internacionalização da marca chegou a Portugal, através da atua
 
 Recentemente, ampliamos nosso crescimento vertical com o mais novo projeto, o Vee Academy, uma EdTech que é o braço educacional da Vertigo e investe na capacitação e reciclagem de profissionais no ramo de tecnologia.
 
-![Vertigo 23 anos](/wp-content/uploads/2022/07/vertigo_23_anos.png)
+
 
 ## Quer fazer parte da história da Vertigo?
 

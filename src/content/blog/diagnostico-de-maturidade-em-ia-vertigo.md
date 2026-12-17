@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "A maioria das empresas brasileiras já têm alguma iniciativa de inteligência artificial em andamento. Pilotos de automação, assistentes de atendimento, modelos de análise de dados. O problema raramente é a falta de investimento. É a falta de clareza sobre onde essas iniciativas estão, por que algumas funcionam e por que a maioria não chega à […]"
 categories: ["a-vertigo", "ia"]
 tags: ["ia", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/06/grau_maturidade_ia.png"
+featuredImage: "2026/06/grau_maturidade_ia.png"
 featuredImageAlt: "maturidade IA Vertigo"
 seo:
   title: "Diagnóstico de maturidade em IA em 5 minutos"
   description: "Diagnóstico de maturidade em IA em 5 minutos: avalie sua empresa nas 5 dimensões que definem ROI real com inteligência artificial. Acesse!"
   canonical: "https://vertigo.com.br/diagnostico-de-maturidade-em-ia-vertigo/"
-  ogImage: "/wp-content/uploads/2026/06/grau_maturidade_ia.png"
+  ogImage: "2026/06/grau_maturidade_ia.png"
   robots: "index, follow"
 ---
 

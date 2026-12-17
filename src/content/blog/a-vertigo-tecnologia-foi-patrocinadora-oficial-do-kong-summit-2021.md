@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Durante os dias 28 e 29 de setembro aconteceu o Kong Summit 2021. O evento digital, patrocinado pela Vertigo Tecnologia, reuniu profissionais de tecnologia de diversas empresas globais e promoveu o debate sobre as ferramentas necessárias para envolver as organizações no processo de transformação digital, apresentando as inovações que estão aquecendo o mercado mundial. Profissionais […]"
 categories: ["a-vertigo", "cloud-native", "devops", "kong"]
 tags: ["cloud-native", "devops", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
+featuredImage: "2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
 seo:
   title: "A Vertigo Tecnologia foi patrocinadora oficial do Kong Summit 2021 -"
   description: "Kong Summit 2021: A Vertigo Tecnologia foi patrocinadora oficial do que abordou diversas soluções cloud native para grandes empresas. Leia!"
   canonical: "https://vertigo.com.br/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021/"
-  ogImage: "/wp-content/uploads/2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
+  ogImage: "2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
   robots: "index, follow"
 ---
 

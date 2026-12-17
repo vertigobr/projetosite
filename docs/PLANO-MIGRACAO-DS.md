@@ -119,3 +119,12 @@ Quatro unidades em worktrees separados, integradas por merge sem conflito, mais 
 Legados removidos: `BaseLayout`, `global.css`, `motion.ts` e os componentes antigos de `src/components/*.astro`.
 
 Checagens novas: `npm run check:tokens` falha quando um `var(--x)` não está definido (token inexistente não quebra o build, só o layout).
+
+## Fase 4: resultado
+
+- Tag local `wp-archive-2026-12-17` aponta para o commit `4bdbe5d` (último estado com `raw-html/`, `scripts/`, `tools/extract_*.py`, plugins e Elementor). O push do tag foi recusado pelo proxy da sessão; o conteúdo continua em `4bdbe5d` na branch remota.
+- Imagens: `public/wp-content/uploads` e `public/theme` foram para `src/assets/img/` (chave = caminho relativo, ex. `2024/05/foo.png`, `site/bg/x.jpg`). `src/lib/img.ts` resolve a chave (falha o build se não existir), `ds/Img.astro` gera WebP com srcset, og:image sai em JPEG 1200px. No Markdown o caminho é relativo e o Astro otimiza.
+- 163 imagens referenciadas nunca existiram no dump (404 no WordPress): as marcações foram removidas.
+- `tools/prune-originals.mjs` roda após o build: o Astro emite o original de toda imagem importada por glob, e o script remove os não referenciados.
+- Redirects (nginx): `?p=`/`?page_id=` (`docker/legacy-ids.mjs`), `/wp-content/uploads/*` → versão otimizada (mapa gerado no build) ou 410, PDFs → `/files/`.
+- Removidos: `raw-html/`, `scripts/`, extratores Python, `public/wp-content`, `public/theme`, `src/data/pages.json`, manifestos do dump, `data/site-chrome.json`, serviço `tools` do compose.

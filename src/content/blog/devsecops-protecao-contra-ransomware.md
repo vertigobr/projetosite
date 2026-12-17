@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A cultura DevSecOps tem se tornado uma grande aliada na proteção contra ataques cibernéticos e sequestro de dados, mais conhecido como ransomware. Essa prática criminosa tem afetado grandes empresas e vem chamando a atenção de gestores e profissionais da área de segurança da informação ao redor do mundo. Os recentes casos da Lojas Renner e […]"
 categories: ["devsecops"]
 tags: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
+featuredImage: "2026/02/devsecops-protecao-contra-ransomware.png"
 seo:
   title: "DevSecOps: a chave de proteção contra ataques ransomware - Vertigo"
   description: "Veja como a filosofia DevSecOps, presente nas soluções da Vertigo, pode salvar seus dados de ataques ransomware. Leia mais."
   canonical: "https://vertigo.com.br/devsecops-protecao-contra-ransomware/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
+  ogImage: "2026/02/devsecops-protecao-contra-ransomware.png"
   robots: "index, follow"
 ---
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Marketing Digital e TI são poderosos aliados e juntos, podem atingir resultados incríveis. Você conhece aquele ditado que diz que a viagem a ser percorrida pode ser muito mais importante do que a chegada? A famosa experiência do cliente (CX ou Customer Experience), no ambiente digital,  está se tornando mais crucial do que a conversão. […]"
 categories: ["plataformas-digitais"]
 tags: ["customer-experience", "dynatrace", "experiencia-do-cliente", "gestao-de-performance", "gestao-de-performance-digital", "marketing", "omni-channel"]
-featuredImage: "/wp-content/uploads/2016/12/about_banner.png"
+featuredImage: "2016/12/about_banner.png"
 seo:
   title: "Marketing Digital + Tecnologia da Informação = Customer Experience"
   description: "Marketing Digital e TI são poderosos aliados e juntos, podem atingir resultados incríveis. Leia o nosso blog!"
   canonical: "https://vertigo.com.br/marketing-digital-tecnologia-da-informacao-customer-experience/"
-  ogImage: "/wp-content/uploads/2016/12/about_banner.png"
+  ogImage: "2016/12/about_banner.png"
   robots: "index, follow"
 ---
 

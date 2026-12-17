@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Companies with high quality customer service tend to stand out amidst the intense market competition, and chatbots emerge as an excellent resource for automating repetitive tasks and improving relationships with their audience. Implementing automation through chatbot APIs is one of the main customer service mechanisms for automating and registering leads. Promoting Digital Transformation through bots […]"
 categories: ["chatbot"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
+featuredImage: "2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
 seo:
   title: "Chatbots: Does your company already use them? Check out 5 sectors that benefit - Vertigo"
   description: "Chatbots: Does your company already use them? Check out 5 sectors that benefit from this solution that uses AI in their daily operations. Read more."
   canonical: "https://vertigo.com.br/en/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
-  ogImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
+  ogImage: "2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
   robots: "index, follow"
 ---
 

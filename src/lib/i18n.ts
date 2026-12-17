@@ -7,7 +7,7 @@ export const langOf = (url: URL | string): Lang => {
   return p === "/en" || p.startsWith("/en/") ? "en" : "pt";
 };
 
-const isAsset = (p: string) => /^\/(wp-content|theme|_astro|favicon)/.test(p);
+const isAsset = (p: string) => /^\/(_astro|favicon|files)/.test(p);
 
 /** Prefixa caminhos internos com /en quando o idioma é inglês. */
 export const href = (lang: Lang, path: string) =>

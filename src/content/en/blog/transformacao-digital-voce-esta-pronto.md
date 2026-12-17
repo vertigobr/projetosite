@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Digital transformation is one of the hottest terms in the corporate world right now. The term refers to a movement by which companies use technology to innovate, reinvent their business models, and grow exponentially. This action implies structural changes, in terms of infrastructure and software, but also profound cultural changes. There is no checklist to […]"
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["devops", "integracao-de-sistemas", "plataformas-digitais", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/04/transformacao-digital-voce-esta-pronto.jpg"
+featuredImage: "2018/04/transformacao-digital-voce-esta-pronto.jpg"
 seo:
   title: "Digital Transformation - Are you ready for the present?"
   description: "The concept of Digital Transformation emerges at a time of heightened consumer empowerment. You, me, and possibly even your grandmother, are much more discerning when buying products and services. We research and ask many questions before deciding which product or service to buy."
   canonical: "https://vertigo.com.br/en/transformacao-digital-voce-esta-pronto/"
-  ogImage: "/wp-content/uploads/2018/04/transformacao-digital-voce-esta-pronto.jpg"
+  ogImage: "2018/04/transformacao-digital-voce-esta-pronto.jpg"
   robots: "index, follow"
 ---
 
@@ -30,7 +30,7 @@ The concept of **Digital Transformation** emerges at a time of heightened consum
 
 The internet has given us control over the purchasing process. The world is changing very rapidly, and future consumers will be even more demanding than today's. Soon, the generation of digital natives – the so-called Generation Z – will be the majority of the economically active population, and this group does not differentiate between online and offline life. With these considerations, the guiding principle of Digital Transformation emerged: **Customer Experience**.
 
-![](/wp-content/uploads/2018/04/Plataforma-Digital-Portal-x-Intranet-x-Mobile-min-1024x683-1.jpg)
+![](../../../assets/img/2018/04/Plataforma-Digital-Portal-x-Intranet-x-Mobile-min-1024x683-1.jpg)
 
 ### **Far beyond Customer Experience**
 

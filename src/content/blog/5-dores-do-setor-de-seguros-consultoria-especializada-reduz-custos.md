@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "O setor de seguros brasileiro vive um momento de transformação profunda. Apesar dos investimentos bilionários em tecnologia e da trajetória consistente de crescimento, as seguradoras ainda enfrentam dores operacionais persistentes que drenam recursos, limitam a agilidade e comprometem a competitividade em um mercado cada vez mais disputado por insurtechs e players digitais. Essas dores não […]"
 categories: ["apis", "ia", "inteligencia-artificial"]
 tags: ["setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
+featuredImage: "2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
 featuredImageAlt: "5 dores setor de seguros. Consultoria especializada"
 seo:
   title: "5 dores do setor de seguros: como uma consultoria especializada gera eficiência e reduz custos - Vertigo"
   description: "Descubra as 5 principais dores do setor de seguros e como consultoria especializada gera eficiência operacional e reduz custos."
   canonical: "https://vertigo.com.br/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
-  ogImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
+  ogImage: "2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
   robots: "index, follow"
 ---
 

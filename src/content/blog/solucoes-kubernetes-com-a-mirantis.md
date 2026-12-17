@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Promover a Transformação Digital através de soluções Kubernetes é uma questão que envolve muitos fatores referentes à gestão de negócios, escolha de infraestrutura adequada e o parceiro ideal. A empresa de tecnologia, Mirantis, realizou a compra da Docker, conhecida aqui em nosso blog e no mercado global,a qual já mencionamos por diversas vezes a sua […]"
 categories: ["devops", "kubernetes", "mirantis"]
 tags: ["kubernetes", "mirantis"]
-featuredImage: "/wp-content/uploads/2021/10/BLOG_ImgDestaque_Mirantis_27-10-21.png"
+featuredImage: "2021/10/BLOG_ImgDestaque_Mirantis_27-10-21.png"
 featuredImageAlt: "Soluções Kubernetes Vertigo e Mirantis"
 seo:
   title: "Soluções Kubernetes com a Mirantis - Vertigo"
   description: "Soluções Kubernetes com a Mirantis. Conheça a nova parceira da Vertigo e prepare a melhor estratégia de Transformação Digital."
   canonical: "https://vertigo.com.br/solucoes-kubernetes-com-a-mirantis/"
-  ogImage: "/wp-content/uploads/2021/10/BLOG_ImgDestaque_Mirantis_27-10-21.png"
+  ogImage: "2021/10/BLOG_ImgDestaque_Mirantis_27-10-21.png"
   robots: "index, follow"
 ---
 

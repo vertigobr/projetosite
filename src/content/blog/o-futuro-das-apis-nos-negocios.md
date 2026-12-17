@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A forma como a tecnologia muda a lógica das nossas vidas é impressionante. Atualmente estamos tão imersos na Era Digital que é impossível executar (arrisco dizer) qualquer coisa sem uso de smartphone e internet. A tecnologia também mudou a lógica de se fazer negócios. Para discutir sobre o assunto falaremos neste texto sobre uma grande […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "apis", "apis-nos-negocios", "estrategia-de-api"]
-featuredImage: "/wp-content/uploads/2018/09/O-Futuro-das-APIs-nos-negocios.png"
+featuredImage: "2018/09/O-Futuro-das-APIs-nos-negocios.png"
 seo:
   title: "Descubra o potencial das APIs para inserir as empresas no futuro!"
   description: "A tecnologia também mudou a lógica de se fazer negócios. Para discutir sobre o assunto falaremos neste texto sobre uma grande protagonista da pauta Tecnologia: As APIs. Em nosso artigo vamos falar sobre as formas como essas tecnologias está sendo utilizadas para alavancar negócios. Confira aqui!"
   canonical: "https://vertigo.com.br/o-futuro-das-apis-nos-negocios/"
-  ogImage: "/wp-content/uploads/2018/09/O-Futuro-das-APIs-nos-negocios.png"
+  ogImage: "2018/09/O-Futuro-das-APIs-nos-negocios.png"
   robots: "index, follow"
 ---
 
@@ -82,4 +82,4 @@ As APIs são revolucionárias não é mesmo? São infinitas as possibilidades qu
 
 A essa altura do nosso conteúdo você provavelmente já está convencido dos benefícios das APIs. **É hora de avançar nos seus conhecimentos sobre API.** Estamos disponibilizando um super material que vai te dar uma visão bastante estratégica sobre esse assunto importantíssimo: **Como criar uma visão única do cliente usando APIs!** **Clique na imagem abaixo para ter acesso ao material.**
 
-[![Criando uma Visao Unica CTA](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Criando uma Visao Unica CTA](../../assets/img/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

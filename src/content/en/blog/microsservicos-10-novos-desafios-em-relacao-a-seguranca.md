@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "For DevOps teams working with microservices architecture , the challenges are constantly reinventing themselves, and they need to be prepared. To ensure that the microservices architecture works well for the business in relation to already common threat versions, and even evolving next generation ones, perspectives need to be renewed and, at the same time, intuitive. […]"
 categories: ["devops", "devsecops", "microsservicos"]
 tags: ["devops", "devsecops", "microservices"]
-featuredImage: "/wp-content/uploads/2020/07/blog-4.png"
+featuredImage: "2020/07/blog-4.png"
 seo:
   title: "Microservices: 10 new security challenges - Vertigo"
   description: "For DevOps teams working with microservices architecture, the challenges are constantly reinventing themselves, and they need to be prepared. To ensure that the microservices architecture works well for the business in relation to already common threat versions, and even evolving next-generation ones, perspectives need to be renewed and, […]"
   canonical: "https://vertigo.com.br/en/microsservicos-10-novos-desafios-em-relacao-a-seguranca/"
-  ogImage: "/wp-content/uploads/2020/07/blog-4.png"
+  ogImage: "2020/07/blog-4.png"
   robots: "index, follow"
 ---
 
@@ -84,6 +84,6 @@ To better understand how microservices architecture can help in the digital deve
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Indice de Maturidade DevOps](/wp-content/uploads/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
+[![Indice de Maturidade DevOps](../../../assets/img/2020/08/Indice-de-Maturidade-DevOps.png)](/en/DevOps-maturity-index/)
 
 ### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.

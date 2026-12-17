@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Implementing a digital security policy within a company requires taking the challenge seriously. The DevSecOps strategy is increasingly present in the planning and strategy for protecting sensitive data. Therefore, it is responsible for mitigating idle resources and identifying limitations within your infrastructure. The strategy increases data protection and keeps it out of the reach of […]"
 categories: ["devsecops"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
+featuredImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
 seo:
   title: "Digital Security Strategy: 3 Most Common Mistakes That Compromise Data Security - Vertigo"
   description: "Digital Security: Discover the 3 most common mistakes found in large companies. Read the blog to learn more."
   canonical: "https://vertigo.com.br/en/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
+  ogImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
   robots: "index, follow"
 ---
 
@@ -58,7 +58,7 @@ See how a company's security processes should be taken seriously and planned thr
 
 Protect your company's data from hackers and [ransomware attacks](/en/devsecops-ransomware-protection/) , strengthen security barriers to eliminate idle resources, and identify limitations in your infrastructure.
 
-[![Ebook Digital Security DevSecOps](/wp-content/uploads/2022/03/Linkedin_Ad_Ebook-HashiCorp_30-03-22.png)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## It's worth remembering: data privacy is now the law.
 

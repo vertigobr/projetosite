@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "No momento em que a pandemia fez grandes empresas repensarem as suas estratégias de negócio, muitas buscam implementar a cultura DevOps e DevSecOps, dentro da jornada de Transformação Digital. Neste processo, a preocupação com a segurança é um passo decisivo e determinante para o sucesso de toda operação. É nesta etapa que começamos a desbravar […]"
 categories: ["devsecops"]
 tags: ["devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-5-passos-para-implementar.png"
+featuredImage: "2026/02/devsecops-5-passos-para-implementar.png"
 seo:
   title: "DevSecOps: 5 passos para implementar - Vertigo"
   description: "DevSecOps: Veja 5 passos para implementar de forma simples e eficiente. Leia a blog e saiba mais detalhes."
   canonical: "https://vertigo.com.br/devsecops-5-passos-para-implementar/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-5-passos-para-implementar.png"
+  ogImage: "2026/02/devsecops-5-passos-para-implementar.png"
   robots: "index, follow"
 ---
 

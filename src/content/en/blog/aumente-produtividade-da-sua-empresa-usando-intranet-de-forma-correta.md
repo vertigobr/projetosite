@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Productivity in the workplace This is one of the main challenges for modern companies, especially for knowledge workers. We are experiencing an endless explosion of information, so what is actually important and should be prioritized? For example, latest official data from Google They mention 1,2 trillion searches per year, which is more than eight times […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "intranet-corporativa", "liferay", "liferay-portal", "plataforma-digital", "portal"]
-featuredImage: "/wp-content/uploads/2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
+featuredImage: "2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
 seo:
   title: "Increase your company's productivity by using the Intranet correctly!"
   description: "We are experiencing an endless explosion of information, so what is actually important and should be prioritized within your intranet?"
   canonical: "https://vertigo.com.br/en/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/"
-  ogImage: "/wp-content/uploads/2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
+  ogImage: "2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
   robots: "index, follow"
 ---
 

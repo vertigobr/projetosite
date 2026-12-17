@@ -7,14 +7,14 @@ modified: "2026-09-23T19:22:23"
 status: "publish"
 author: "admin"
 excerpt: "Fly your business Mais de 25 anos de Inteligência Digital para acelerar a transformação de negócios. Converse com um Consultor Inteligente. Ágil. Digital. Somos uma consultoria de tecnologia que integra estratégia, dados, cloud e inteligência artificial para acelerar resultados de negócio. Há mais de 25 anos, apoiamos executivos que precisam mover suas organizações sem perder […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 heading: "Fly your business"
-heroImage: "/theme/bg/vertigo-hero-home.jpg"
+heroImage: "site/bg/vertigo-hero-home.jpg"
 seo:
   title: "Vertigo - Digital Intelligence For Business"
   description: "Mais de 25 anos de Inteligência Digital, integrando estratégia, dados, cloud e inteligência artificial para acelerar resultados de negócio."
   canonical: "https://vertigo.com.br/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -52,27 +52,27 @@ projetos entregues
 
 ## Somos especialistas em
 
-![](/wp-content/uploads/2025/12/Estrategia-de-tecnologia-de-IA.svg)
+![](../../assets/img/2025/12/Estrategia-de-tecnologia-de-IA.svg)
 
 ### Estratégia de Tecnologia e IA
 
-![](/wp-content/uploads/2025/12/Modernizacao-e-Jornada-para-Cloud.svg)
+![](../../assets/img/2025/12/Modernizacao-e-Jornada-para-Cloud.svg)
 
 ### Modernização e Jornada para Cloud
 
-![](/wp-content/uploads/2025/12/Aceleracao-Digital-de-Negocios.svg)
+![](../../assets/img/2025/12/Aceleracao-Digital-de-Negocios.svg)
 
 ### Aceleração Digital de Negócios
 
-![](/wp-content/uploads/2025/12/Solucoes-para-setores-Regulados.svg)
+![](../../assets/img/2025/12/Solucoes-para-setores-Regulados.svg)
 
 ### Soluções para Setores Regulados
 
-![](/wp-content/uploads/2025/12/Engenharia-de-Plataformas.svg)
+![](../../assets/img/2025/12/Engenharia-de-Plataformas.svg)
 
 ### Engenharia de Plataformas
 
-![](/wp-content/uploads/2025/12/Dados-Integracao-e-IA.svg)
+![](../../assets/img/2025/12/Dados-Integracao-e-IA.svg)
 
 ### Dados, Integração e Inteligência Artificial
 
@@ -209,121 +209,121 @@ Soluções que estruturam a base tecnológica que sustenta crescimento: platafor
 
 Faça parte das organizações que estão acelerando seus negócios com a Vertigo.
 
-![vertigo-cliente-ab-inbev](/wp-content/uploads/2025/12/vertigo-cliente-ab-inbev-2.png)
+![vertigo-cliente-ab-inbev](../../assets/img/2025/12/vertigo-cliente-ab-inbev-2.png)
 
-![vertigo-cliente-ambima](/wp-content/uploads/2025/12/vertigo-cliente-ambima-2.png)
+![vertigo-cliente-ambima](../../assets/img/2025/12/vertigo-cliente-ambima-2.png)
 
-![vertigo-cliente-arcelor-mittal](/wp-content/uploads/2025/12/vertigo-cliente-arcelor-mittal-2.png)
+![vertigo-cliente-arcelor-mittal](../../assets/img/2025/12/vertigo-cliente-arcelor-mittal-2.png)
 
-![vertigo-cliente-b2w](/wp-content/uploads/2025/12/vertigo-cliente-b2w-2.png)
+![vertigo-cliente-b2w](../../assets/img/2025/12/vertigo-cliente-b2w-2.png)
 
-![vertigo-cliente-banco-sofisa](/wp-content/uploads/2025/12/vertigo-cliente-banco-sofisa-2.png)
+![vertigo-cliente-banco-sofisa](../../assets/img/2025/12/vertigo-cliente-banco-sofisa-2.png)
 
-![vertigo-cliente-gpa](/wp-content/uploads/2025/12/vertigo-cliente-gpa-2.png)
+![vertigo-cliente-gpa](../../assets/img/2025/12/vertigo-cliente-gpa-2.png)
 
-![vertigo-cliente-b3](/wp-content/uploads/2025/12/vertigo-cliente-b3.png)
+![vertigo-cliente-b3](../../assets/img/2025/12/vertigo-cliente-b3.png)
 
-![vertigo-cliente-ben](/wp-content/uploads/2025/12/vertigo-cliente-ben.png)
+![vertigo-cliente-ben](../../assets/img/2025/12/vertigo-cliente-ben.png)
 
-![vertigo-cliente-bs2](/wp-content/uploads/2025/12/vertigo-cliente-bs2.png)
+![vertigo-cliente-bs2](../../assets/img/2025/12/vertigo-cliente-bs2.png)
 
-![vertigo-cliente-credsystem](/wp-content/uploads/2025/12/vertigo-cliente-credsystem.png)
+![vertigo-cliente-credsystem](../../assets/img/2025/12/vertigo-cliente-credsystem.png)
 
-![vertigo-cliente-yara](/wp-content/uploads/2025/12/vertigo-cliente-yara.png)
+![vertigo-cliente-yara](../../assets/img/2025/12/vertigo-cliente-yara.png)
 
-![vertigo-cliente-araguaia](/wp-content/uploads/2025/12/vertigo-cliente-araguaia.png)
+![vertigo-cliente-araguaia](../../assets/img/2025/12/vertigo-cliente-araguaia.png)
 
-![vertigo-cliente-engie](/wp-content/uploads/2025/12/vertigo-cliente-engie.png)
+![vertigo-cliente-engie](../../assets/img/2025/12/vertigo-cliente-engie.png)
 
-![vertigo-cliente-grupo-petropolis](/wp-content/uploads/2025/12/vertigo-cliente-grupo-petropolis.png)
+![vertigo-cliente-grupo-petropolis](../../assets/img/2025/12/vertigo-cliente-grupo-petropolis.png)
 
-![vertigo-cliente-icatu](/wp-content/uploads/2025/12/vertigo-cliente-icatu.png)
+![vertigo-cliente-icatu](../../assets/img/2025/12/vertigo-cliente-icatu.png)
 
-![vertigo-cliente-valia](/wp-content/uploads/2025/12/vertigo-cliente-valia.png)
+![vertigo-cliente-valia](../../assets/img/2025/12/vertigo-cliente-valia.png)
 
-![vertigo-cliente-vicunha](/wp-content/uploads/2025/12/vertigo-cliente-vicunha.png)
+![vertigo-cliente-vicunha](../../assets/img/2025/12/vertigo-cliente-vicunha.png)
 
-![vertigo-cliente-hispamar](/wp-content/uploads/2025/12/vertigo-cliente-hispamar.png)
+![vertigo-cliente-hispamar](../../assets/img/2025/12/vertigo-cliente-hispamar.png)
 
-![vertigo-cliente-pdteh](/wp-content/uploads/2025/12/vertigo-cliente-pdteh.png)
+![vertigo-cliente-pdteh](../../assets/img/2025/12/vertigo-cliente-pdteh.png)
 
-![vertigo-cliente-rnp](/wp-content/uploads/2025/12/vertigo-cliente-rnp.png)
+![vertigo-cliente-rnp](../../assets/img/2025/12/vertigo-cliente-rnp.png)
 
-![vertigo-cliente-edify](/wp-content/uploads/2025/12/vertigo-cliente-edify.png)
+![vertigo-cliente-edify](../../assets/img/2025/12/vertigo-cliente-edify.png)
 
-![vertigo-cliente-monsanto](/wp-content/uploads/2025/12/vertigo-cliente-monsanto.png)
+![vertigo-cliente-monsanto](../../assets/img/2025/12/vertigo-cliente-monsanto.png)
 
-![vertigo-cliente-p&g](/wp-content/uploads/2025/12/vertigo-cliente-pg.png)
+![vertigo-cliente-p&g](../../assets/img/2025/12/vertigo-cliente-pg.png)
 
-![vertigo-cliente-philip-morris](/wp-content/uploads/2025/12/vertigo-cliente-philip-morris.png)
+![vertigo-cliente-philip-morris](../../assets/img/2025/12/vertigo-cliente-philip-morris.png)
 
-![vertigo-cliente-privacy-dynamics](/wp-content/uploads/2025/12/vertigo-cliente-privacy-dynamics.png)
+![vertigo-cliente-privacy-dynamics](../../assets/img/2025/12/vertigo-cliente-privacy-dynamics.png)
 
-![vertigo-cliente-prominent](/wp-content/uploads/2025/12/vertigo-cliente-prominent.png)
+![vertigo-cliente-prominent](../../assets/img/2025/12/vertigo-cliente-prominent.png)
 
-![vertigo-cliente-prudential](/wp-content/uploads/2025/12/vertigo-cliente-prudential.png)
+![vertigo-cliente-prudential](../../assets/img/2025/12/vertigo-cliente-prudential.png)
 
-![vertigo-cliente-queiroz-galvao](/wp-content/uploads/2025/12/vertigo-cliente-queiroz-galvao.png)
+![vertigo-cliente-queiroz-galvao](../../assets/img/2025/12/vertigo-cliente-queiroz-galvao.png)
 
-![vertigo-cliente-sharecare](/wp-content/uploads/2025/12/vertigo-cliente-sharecare.png)
+![vertigo-cliente-sharecare](../../assets/img/2025/12/vertigo-cliente-sharecare.png)
 
-![vertigo-cliente-sulamerica](/wp-content/uploads/2025/12/vertigo-cliente-sulamerica.png)
+![vertigo-cliente-sulamerica](../../assets/img/2025/12/vertigo-cliente-sulamerica.png)
 
-![vertigo-cliente-tigre](/wp-content/uploads/2025/12/vertigo-cliente-tigre.png)
+![vertigo-cliente-tigre](../../assets/img/2025/12/vertigo-cliente-tigre.png)
 
-![vertigo-cliente-tim](/wp-content/uploads/2025/12/vertigo-cliente-tim.png)
+![vertigo-cliente-tim](../../assets/img/2025/12/vertigo-cliente-tim.png)
 
-![vertigo-cliente-casa da moeda](/wp-content/uploads/2025/12/vertigo-cliente-casa-da-moeda.png)
+![vertigo-cliente-casa da moeda](../../assets/img/2025/12/vertigo-cliente-casa-da-moeda.png)
 
-![vertigo-cliente-cni](/wp-content/uploads/2025/12/vertigo-cliente-cni.png)
+![vertigo-cliente-cni](../../assets/img/2025/12/vertigo-cliente-cni.png)
 
-![vertigo-cliente-ibge](/wp-content/uploads/2025/12/vertigo-cliente-ibge.png)
+![vertigo-cliente-ibge](../../assets/img/2025/12/vertigo-cliente-ibge.png)
 
-![vertigo-cliente-mprj](/wp-content/uploads/2025/12/vertigo-cliente-mprj.png)
+![vertigo-cliente-mprj](../../assets/img/2025/12/vertigo-cliente-mprj.png)
 
-![vertigo-cliente-puravida](/wp-content/uploads/2025/12/vertigo-cliente-puravida.png)
+![vertigo-cliente-puravida](../../assets/img/2025/12/vertigo-cliente-puravida.png)
 
-![vertigo-cliente-banco-do-brasil](/wp-content/uploads/2025/12/vertigo-cliente-banco-do-brasil-1.png)
+![vertigo-cliente-banco-do-brasil](../../assets/img/2025/12/vertigo-cliente-banco-do-brasil-1.png)
 
-![vertigo-cliente-cnp-seguros](/wp-content/uploads/2025/12/vertigo-cliente-cnp-seguros-3.png)
+![vertigo-cliente-cnp-seguros](../../assets/img/2025/12/vertigo-cliente-cnp-seguros-3.png)
 
-![vertigo-cliente-governo-rj](/wp-content/uploads/2025/12/vertigo-cliente-governo-rj-1.png)
+![vertigo-cliente-governo-rj](../../assets/img/2025/12/vertigo-cliente-governo-rj-1.png)
 
-![vertigo-cliente-grupo-livelo](/wp-content/uploads/2025/12/vertigo-cliente-grupo-livelo-1.png)
+![vertigo-cliente-grupo-livelo](../../assets/img/2025/12/vertigo-cliente-grupo-livelo-1.png)
 
-![vertigo-cliente-ipiranga](/wp-content/uploads/2025/12/vertigo-cliente-ipiranga-1.png)
+![vertigo-cliente-ipiranga](../../assets/img/2025/12/vertigo-cliente-ipiranga-1.png)
 
-![vertigo-cliente-itau](/wp-content/uploads/2025/12/vertigo-cliente-itau-3.png)
+![vertigo-cliente-itau](../../assets/img/2025/12/vertigo-cliente-itau-3.png)
 
-![vertigo-cliente-petrobras](/wp-content/uploads/2025/12/vertigo-cliente-petrobras-1.png)
+![vertigo-cliente-petrobras](../../assets/img/2025/12/vertigo-cliente-petrobras-1.png)
 
-![vertigo-cliente-prefeitura-rj](/wp-content/uploads/2025/12/vertigo-cliente-prefeitura-rj-1.png)
+![vertigo-cliente-prefeitura-rj](../../assets/img/2025/12/vertigo-cliente-prefeitura-rj-1.png)
 
-![vertigo-cliente-unimed](/wp-content/uploads/2025/12/vertigo-cliente-unimed-1.png)
+![vertigo-cliente-unimed](../../assets/img/2025/12/vertigo-cliente-unimed-1.png)
 
-![vertigo-cliente-adasa](/wp-content/uploads/2025/12/vertigo-cliente-adasa.png)
+![vertigo-cliente-adasa](../../assets/img/2025/12/vertigo-cliente-adasa.png)
 
-![vertigo-cliente-defensoria-publica-sp](/wp-content/uploads/2025/12/vertigo-cliente-defensoria-publica-sp.png)
+![vertigo-cliente-defensoria-publica-sp](../../assets/img/2025/12/vertigo-cliente-defensoria-publica-sp.png)
 
-![vertigo-cliente-firjan](/wp-content/uploads/2025/12/vertigo-cliente-firjan.png)
+![vertigo-cliente-firjan](../../assets/img/2025/12/vertigo-cliente-firjan.png)
 
-![vertigo-cliente-mpsp](/wp-content/uploads/2025/12/vertigo-cliente-mpsp.png)
+![vertigo-cliente-mpsp](../../assets/img/2025/12/vertigo-cliente-mpsp.png)
 
-![vertigo-cliente-rodonaves](/wp-content/uploads/2025/12/vertigo-cliente-rodonaves.png)
+![vertigo-cliente-rodonaves](../../assets/img/2025/12/vertigo-cliente-rodonaves.png)
 
-![vertigo-cliente-semad-mg](/wp-content/uploads/2025/12/vertigo-cliente-semad-mg.png)
+![vertigo-cliente-semad-mg](../../assets/img/2025/12/vertigo-cliente-semad-mg.png)
 
-![vertigo-cliente-shankya](/wp-content/uploads/2025/12/vertigo-cliente-shankya.png)
+![vertigo-cliente-shankya](../../assets/img/2025/12/vertigo-cliente-shankya.png)
 
-![vertigo-cliente-sompo](/wp-content/uploads/2025/12/vertigo-cliente-sompo.png)
+![vertigo-cliente-sompo](../../assets/img/2025/12/vertigo-cliente-sompo.png)
 
-![vertigo-cliente-tbg](/wp-content/uploads/2025/12/vertigo-cliente-tbg.png)
+![vertigo-cliente-tbg](../../assets/img/2025/12/vertigo-cliente-tbg.png)
 
-![vertigo-cliente-tjpr](/wp-content/uploads/2025/12/vertigo-cliente-tjpr.png)
+![vertigo-cliente-tjpr](../../assets/img/2025/12/vertigo-cliente-tjpr.png)
 
-![vertigo-cliente-tjrj](/wp-content/uploads/2025/12/vertigo-cliente-tjrj.png)
+![vertigo-cliente-tjrj](../../assets/img/2025/12/vertigo-cliente-tjrj.png)
 
-![vertigo-cliente-tjrr](/wp-content/uploads/2025/12/vertigo-cliente-tjrr.png)
+![vertigo-cliente-tjrr](../../assets/img/2025/12/vertigo-cliente-tjrr.png)
 
 ###### Feedbacks
 
@@ -345,23 +345,23 @@ Coordenador de Sustentação da Rede Nacional de Pesquisa - RNP
 
 Nossas parcerias tecnológicas fortalecem a arquitetura das soluções que entregamos, garantindo interoperabilidade, segurança e escala em ambientes críticos.
 
-![AWS](/wp-content/uploads/2025/12/AWS.png)
+![AWS](../../assets/img/2025/12/AWS.png)
 
-![Blip Partner - branco](/wp-content/uploads/2025/12/Blip-Partner-branco.png)
+![Blip Partner - branco](../../assets/img/2025/12/Blip-Partner-branco.png)
 
-![Digibee-logo-branca](/wp-content/uploads/2025/12/Digibee-logo-branca.png)
+![Digibee-logo-branca](../../assets/img/2025/12/Digibee-logo-branca.png)
 
-![Logo_Hashicorp](/wp-content/uploads/2025/12/Logo_Hashicorp.svg)
+![Logo_Hashicorp](../../assets/img/2025/12/Logo_Hashicorp.svg)
 
-![Logo_Kong](/wp-content/uploads/2025/12/Logo_Kong.svg)
+![Logo_Kong](../../assets/img/2025/12/Logo_Kong.svg)
 
-![Logo_Liferay](/wp-content/uploads/2025/12/Logo_Liferay.svg)
+![Logo_Liferay](../../assets/img/2025/12/Logo_Liferay.svg)
 
-![Logo_Mirantis](/wp-content/uploads/2025/12/Logo_Mirantis.svg)
+![Logo_Mirantis](../../assets/img/2025/12/Logo_Mirantis.svg)
 
-![neo4j](/wp-content/uploads/2025/12/neo4j.png)
+![neo4j](../../assets/img/2025/12/neo4j.png)
 
-![veecode](/wp-content/uploads/2025/12/veecode.svg)
+![veecode](../../assets/img/2025/12/veecode.svg)
 
 [Saiba mais](/parceiros)
 
@@ -369,7 +369,7 @@ Nossas parcerias tecnológicas fortalecem a arquitetura das soluções que entre
 
 Vá além do hype. Implante, governe e escale com método.
 
-![](/wp-content/uploads/2026/07/claude-ai-logo.png)
+![](../../assets/img/2026/07/claude-ai-logo.png)
 
 Registrada no Claude Partner Network
 
@@ -379,9 +379,9 @@ Em poucos minutos, você sai com uma visão clara do que já funciona, do que pr
 
 [Saiba Mais](/ai-journey/)
 
-![](/wp-content/uploads/2026/07/Diagnostico-VAIM.jpg)
+![](../../assets/img/2026/07/Diagnostico-VAIM.jpg)
 
-![](/wp-content/uploads/2025/12/vertigo-veecode.jpg)
+![](../../assets/img/2025/12/vertigo-veecode.jpg)
 
 ###### VeeCode
 
@@ -461,19 +461,19 @@ Saiba mais](https://materiais.vertigo.com.br/material-ebook-seguranca-em-aplicac
 
 Nossas certificações refletem experiência técnica, conformidade com padrões de mercado e capacidade de atuar em ambientes complexos com segurança e escala.
 
-![a6](/wp-content/uploads/2026/01/a6.png)
+![a6](../../assets/img/2026/01/a6.png)
 
-![a3](/wp-content/uploads/2026/01/a3.png)
+![a3](../../assets/img/2026/01/a3.png)
 
-![a4](/wp-content/uploads/2026/01/a4.png)
+![a4](../../assets/img/2026/01/a4.png)
 
-![a5](/wp-content/uploads/2026/01/a5.png)
+![a5](../../assets/img/2026/01/a5.png)
 
-![b1](/wp-content/uploads/2026/01/b1.png)
+![b1](../../assets/img/2026/01/b1.png)
 
-![b2](/wp-content/uploads/2026/01/b2.png)
+![b2](../../assets/img/2026/01/b2.png)
 
-![Frame 141](/wp-content/uploads/2026/01/Frame-141.png)
+![Frame 141](../../assets/img/2026/01/Frame-141.png)
 
 # TRABALHE CONOSCO
 

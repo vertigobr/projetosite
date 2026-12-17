@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Os termos microsserviços e APIs vêm sendo utilizados de forma crescente nos últimos anos. Ambos são incrivelmente importantes e, considerando a forma como são usados, é quase como se os dois termos fossem intercambiáveis – embora, na prática, sejam tecnologias diferentes. Neste artigo, apresentaremos os dois conceitos e examinaremos a pequena sobreposição entre eles. Ao […]"
 categories: ["blog", "devops", "mundo-das-apis"]
 tags: ["apis", "integracao-de-sistemas", "microservices", "microsservicos", "mulesoft"]
-featuredImage: "/wp-content/uploads/2019/01/Qual-a-diferenca-entre-microsservicos-e-APIs_.png"
+featuredImage: "2019/01/Qual-a-diferenca-entre-microsservicos-e-APIs_.png"
 seo:
   title: "Qual a diferença entre microsserviços e APIs? - Vertigo"
   description: "Os termos microsserviços e APIs vêm sendo utilizados de forma crescente nos últimos anos. Ambos são incrivelmente importantes e, considerando a forma como são usados, é quase como se os dois termos fossem intercambiáveis – embora, na prática, sejam tecnologias diferentes. Continue lendo e descubra a diferença."
   canonical: "https://vertigo.com.br/diferenca-entre-microsservicos-e-apis/"
-  ogImage: "/wp-content/uploads/2019/01/Qual-a-diferenca-entre-microsservicos-e-APIs_.png"
+  ogImage: "2019/01/Qual-a-diferenca-entre-microsservicos-e-APIs_.png"
   robots: "index, follow"
 ---
 

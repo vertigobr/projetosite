@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Do you know how graph databases are used in the financial sector? Within large institutions that play a crucial role in the global economy, managing transactions, investments, and monetary resources, having a solution that provides structure and security for operations is fundamental. Therefore, to optimize their operations and offer efficient services, financial institutions have extensively […]"
 categories: ["banco-de-dados"]
 tags: ["banco-de-dados-em-grafos", "grafos", "neo4j", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/02/banco-de-dados-grafos-setor-financeiro.png"
+featuredImage: "2026/02/banco-de-dados-grafos-setor-financeiro.png"
 seo:
   title: "Graph databases in the financial sector: how are they used? - Vertigo"
   description: "Discover how graph databases are used in the financial sector and how they contribute to security."
   canonical: "https://vertigo.com.br/en/banco-de-dados-grafos-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/banco-de-dados-grafos-setor-financeiro.png"
+  ogImage: "2026/02/banco-de-dados-grafos-setor-financeiro.png"
   robots: "index, follow"
 ---
 

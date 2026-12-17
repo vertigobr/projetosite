@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Customer experience is one of the most discussed topics today, and this discussion is increasingly moving beyond the exclusive domain of Marketing. Professionals from other areas, such as IT and Sales, are joining in to contribute to these discussions on how to monitor the Digital Experience. This is no coincidence, as these areas have recognized […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "gestao-de-performance", "gestao-de-performance-digital"]
-featuredImage: "/wp-content/uploads/2026/02/monitoria-da-experiencia-digital.png"
+featuredImage: "2026/02/monitoria-da-experiencia-digital.png"
 seo:
   title: "The evolution of Digital Experience Management"
   description: "Customer experience is an important topic, as is digital experience. Learn how IT and Marketing are integrated."
   canonical: "https://vertigo.com.br/en/monitoria-da-experiencia-digital/"
-  ogImage: "/wp-content/uploads/2026/02/monitoria-da-experiencia-digital.png"
+  ogImage: "2026/02/monitoria-da-experiencia-digital.png"
   robots: "index, follow"
 ---
 
@@ -46,7 +46,7 @@ The digital experience is so important that it can be considered a fundamental p
 
 Ultimately, the company can increase its customer base by retaining them for longer, boosting sales, and generating a positive market image. In other words, the digital experience is also fundamental for developing a strong competitive advantage over the competition.
 
-![](/wp-content/uploads/2016/11/Dyantrace_Hisoria_1.png)
+
 
 ## **Monitoring beyond the purchase journey.**
 

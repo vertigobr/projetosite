@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Data centers have historically established themselves as the best locations for storing information and running systems. The world's largest banks – a market that highly values ​​security – have their own dedicated spaces to house the machines that store their information. Nowadays, companies have the possibility of using adaptable structures in public clouds (such as […]"
 categories: ["blog", "devops"]
 tags: ["data-center", "docker", "docker-container"]
-featuredImage: "/wp-content/uploads/2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
+featuredImage: "2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
 seo:
   title: "Reasons why your company shouldn't have its own data center - Vertigo"
   description: "Data centers have historically established themselves as the best locations for storing information and running systems. The world's largest banks – a market that highly values ​​security – have their own dedicated spaces to house the machines that store their information. Nowadays, companies have the option of using adaptable structures in public clouds (such as […]"
   canonical: "https://vertigo.com.br/en/motivos-para-sua-empresa-nao-ter-um-data-center-proprio/"
-  ogImage: "/wp-content/uploads/2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
+  ogImage: "2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
   robots: "index, follow"
 ---
 

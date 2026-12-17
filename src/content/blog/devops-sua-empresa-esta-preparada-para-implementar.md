@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Não é novidade que o DevOps está cada vez mais incorporado no cotidiano das empresas. A adesão à metodologia entrou definitivamente na pauta das lideranças de TI de todo o mundo, e surgiu da necessidade de melhorias nas entregas do setor através da evolução da metodologia Agile. O DevOps visa a colaboração e integração entre […]"
 categories: ["a-vertigo", "devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque-04-11-21.png"
+featuredImage: "2021/11/BLOG_ImgDestaque-04-11-21.png"
 featuredImageAlt: "DevOps: sua empresa está preparada?"
 seo:
   title: "DevOps: Sua empresa está preparada para implementar? -"
   description: "DevOps: sua empresa está preparada para implementar? Conheça as vantagens ao aplicar essa metodologia. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/devops-sua-empresa-esta-preparada-para-implementar/"
-  ogImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque-04-11-21.png"
+  ogImage: "2021/11/BLOG_ImgDestaque-04-11-21.png"
   robots: "index, follow"
 ---
 

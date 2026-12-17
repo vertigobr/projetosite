@@ -8,12 +8,12 @@ status: "publish"
 author: "admin"
 excerpt: "The general availability of the latest version of Kong Enterprise 2020 has been announced. At last year's Kong Summit, the creators of this solution expressed their vision for the service control platform as a tool that serves as an intelligent information provider for the enterprise . Now, it has been announced that they have taken […]"
 categories: ["kong", "plataformas-de-integracao"]
-featuredImage: "/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
+featuredImage: "2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
 seo:
   title: "General availability of Kong Enterprise 2020 - The platform that controls the complete service lifecycle - Vertigo"
   description: "The general availability of the latest version of Kong Enterprise 2020 has been announced. At last year's Kong Summit, the creators of this solution expressed their vision for the service control platform as a tool that serves as an intelligent information provider for the enterprise. Now, it has been announced that they have taken that vision further […]"
   canonical: "https://vertigo.com.br/en/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
-  ogImage: "/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
+  ogImage: "2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
   robots: "index, follow"
 ---
 
@@ -35,7 +35,7 @@ KE 2020 expands the commitment to giving developers the freedom to build in the 
 
 ## How works
 
-### ![](/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-2.png)
+### ![](../../../assets/img/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-2.png)
 
 Keep reading to get a preview of some of the exciting new features in this release. We'll detail how these features can help you go beyond simple API management to intelligently control the entire service lifecycle.
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Muitos profissionais de tecnologia precisam analisar o cenário e possibilidades ao implementar a observabilidade em seus projetos, assim como seu grau de dificuldade. No momento em que é necessário monitorar e gerenciar um cluster Kubernetes, mesmo um profissional de TI experiente pode esbarrar na complexidade do processo. O Kubernetes é um sistema eficiente, mas não […]"
 categories: ["containers", "kubernetes", "observabilidade"]
 tags: ["kubernetes", "observabilidade"]
-featuredImage: "/wp-content/uploads/2026/02/aplicando-a-observabilidade-no-kubernetes.png"
+featuredImage: "2026/02/aplicando-a-observabilidade-no-kubernetes.png"
 seo:
   title: "Aplicando a observabilidade no Kubernetes - Vertigo"
   description: "Saiba como aplicar a observabilidade no Kubernetes e automatizar o monitoramento em tempo real da sua aplicação. Acesse o blog e confira!"
   canonical: "https://vertigo.com.br/aplicando-a-observabilidade-no-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/aplicando-a-observabilidade-no-kubernetes.png"
+  ogImage: "2026/02/aplicando-a-observabilidade-no-kubernetes.png"
   robots: "index, follow"
 ---
 

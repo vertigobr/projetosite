@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Last Wednesday, April 27th, the first edition of Cloud Native Sessions took place, a free digital event aimed at discussing the Cloud Native journey and its benefits for businesses. The digital meeting featured Richard McElroy, Partner Sales Manager LATAM at HashiCorp, who spoke about the challenges of the Cloud Operating Model and presented tools aimed […]"
 categories: ["a-vertigo", "cloud-native", "hashicorp"]
 tags: ["cloud-native", "hashicorp", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2022/04/cloud-native_sessions_dia1.png"
+featuredImage: "2022/04/cloud-native_sessions_dia1.png"
 featuredImageAlt: "Cloud Native Sessions Dia 1"
 seo:
   title: "The first edition of Cloud Native Sessions is a success - Vertigo"
   description: "Cloud Native Sessions: See how the first day of the event promoted by Vertigo Tecnologia went. Learn more about Cloud Native solutions."
   canonical: "https://vertigo.com.br/en/primeira-edicao-do-cloud-native-sessions-e-um-sucesso/"
-  ogImage: "/wp-content/uploads/2022/04/cloud-native_sessions_dia1.png"
+  ogImage: "2022/04/cloud-native_sessions_dia1.png"
   robots: "index, follow"
 ---
 
@@ -67,7 +67,7 @@ At the end of the event, Vertigo held a raffle for a Fast Consulting session for
 
 The second Cloud Native Sessions meeting will be on May 04th at 15 PM and will feature our [partner Kong](/en/partnerships/kong/) . If you want to know the latest trends in API management and integration, this edition is for you!
 
-[![Cloud Native Sessions Day 2](/wp-content/uploads/2022/04/cloud_native_sessions_dia2-1024x535.png)](https://bit.ly/3LZKoYL)
+[](https://bit.ly/3LZKoYL)
 
 Min Kyung Chung, Senior Customer Experience Manager at Kong, will be our guest speaker and will give a presentation on "Best Practices for Connectivity in API Management," a very relevant topic for the market.
 

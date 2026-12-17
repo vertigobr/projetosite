@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Na base de todo fluxo de trabalho bem sucedido em DevOps está o método de integração e entrega contínua, popularmente conhecida pela sigla CI/CD – continuous integration e continuous delivery. Entregar aplicações com frequência aos clientes é uma das premissas da cultura DevOps, que torna o teste e a entrega de softwares mais estáveis e […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
+featuredImage: "2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
 seo:
   title: "O que é um pipeline de CI/CD? Entenda - Vertigo"
   description: "O que é CI/CD? Entenda o processo integração e entrega contínua que faz parte da Cultura DevOps. Leia mais em nosso blog!"
   canonical: "https://vertigo.com.br/o-que-e-um-pipeline-de-ci-cd-entenda/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
+  ogImage: "2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
   robots: "index, follow"
 ---
 

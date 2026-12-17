@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "OWASP stands for Open Web Application Security Project and represents an international non profit organization focused on developing best practices for web application security. The organization is known for its OWASP Top 10 list, which identifies the 10 biggest security concerns for web applications. It's worth noting that OWASP also maintains a separate, similar list […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "API Security: Check out the top 10 security flaws from OWASP - Vertigo"
   description: "API Security. Check out the top 10 security flaws from OWASP. Access it now and read more on our blog."
   canonical: "https://vertigo.com.br/en/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
-  ogImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

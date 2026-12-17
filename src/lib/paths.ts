@@ -1,5 +1,6 @@
 // getStaticPaths compartilhados pelas rotas em português (raiz) e em inglês (/en/).
 import { CUSTOM_ROUTES, PER_PAGE, casesOf, categoryNames, isPublished, pagesOf, pathOf, postsOf, sortPosts, toParam } from "./routes";
+import { thumbUrl } from "./img";
 import type { Lang } from "./i18n";
 
 const strip = (lang: Lang, path: string) => (lang === "en" ? path.replace(/^\/en(?=\/)/, "") : path);
@@ -42,13 +43,13 @@ export async function casePaths(lang: Lang) {
 /** Índice estático da busca do blog. */
 export async function blogSearch(lang: Lang) {
   const posts = sortPosts(await postsOf(lang));
-  const index = posts.map((p) => ({
+  const index = await Promise.all(posts.map(async (p) => ({
     t: p.data.title,
     u: pathOf(p),
     e: (p.data.excerpt ?? "").slice(0, 220),
     c: categoryNames(p.data.categories, { lang }).join(", "),
-    i: p.data.featuredImage,
-  }));
+    i: p.data.featuredImage ? await thumbUrl(p.data.featuredImage) : undefined,
+  })));
   return new Response(JSON.stringify(index), { headers: { "Content-Type": "application/json" } });
 }
 

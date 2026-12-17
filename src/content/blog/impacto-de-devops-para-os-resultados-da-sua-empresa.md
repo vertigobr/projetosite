@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Muitas empresas vivem em busca de soluções para uma transformação digital eficaz e que aumente a produtividade, sem perder em relação ao tempo e recursos para aplicação. O DevOps é uma alternativa revolucionária, pensada para quem deseja obter resultados concretos em produção, de maneira inteligente. Para a sua melhor aplicação, uma consultoria é bastante recomendada, e, […]"
 categories: ["blog", "devops"]
 tags: ["devops", "mta-docker", "o-impacto-de-devops"]
-featuredImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
+featuredImage: "2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
 seo:
   title: "O impacto de DevOps nos resultados da sua empresa- É hora de evoluir!"
   description: "É a prática de DevOps que irá transformar uma empresa comum em uma empresa de software. E, sim, toda empresa é uma empresa de software (ou deve vir a ser para sobreviver). Nosso conteúdo, elaborado pelo nosso CTIO - André Fernandes - aborda a questão de forma interessante. Confira aqui!"
   canonical: "https://vertigo.com.br/impacto-de-devops-para-os-resultados-da-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
+  ogImage: "2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
   robots: "index, follow"
 ---
 
@@ -100,4 +100,4 @@ Com a consultoria DevOps Vertigo você não só adquire auxílio na modernizaç�
 
 #### Baixe nosso material sobre Docker e a MetLife clicando na imagem abaixo!
 
-[![MATERIAIS Como reduzir custos de Ti e acelerar a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Como-reduzir-custos-de-Ti-e-acelerar-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

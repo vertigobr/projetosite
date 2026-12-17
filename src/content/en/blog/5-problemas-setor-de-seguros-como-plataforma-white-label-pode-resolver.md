@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The insurance sector is experiencing a growing contradiction. On one hand, there is pressure for digitalization, expansion of channels, and modern experiences for the end customer. On the other, there is an infrastructure that still carries the burden of legacy systems, manual processes, and partner ecosystems that are difficult to manage at scale. The result […]"
 categories: ["setor-de-seguros", "setor-financeiro"]
 tags: ["setor-de-seguros", "setor-financeiro", "white-label"]
-featuredImage: "/wp-content/uploads/2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
+featuredImage: "2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
 featuredImageAlt: "5 problemas no setor de seguros e como uma plataforma white label pode resolve-los"
 seo:
   title: "5 problems in the insurance industry and how a white-label platform can solve them - Vertigo"
   description: "Discover the top 5 problems in the insurance industry and how a white-label platform solves each one with scale, governance, and agility."
   canonical: "https://vertigo.com.br/en/5-problemas-setor-de-seguros-como-plataforma-white-label-pode-resolver/"
-  ogImage: "/wp-content/uploads/2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
+  ogImage: "2026/02/5-problemas-no-setor-de-seguros-e-como-uma-plataforma-white-label-pode-resolve-los.jpg"
   robots: "index, follow"
 ---
 

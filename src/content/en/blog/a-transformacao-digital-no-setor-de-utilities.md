@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "As a result of the crisis triggered by the Covid 19 pandemic, several markets accelerated their Digital Transformation processes on a global scale. In Brazil, the utilities sector, comprised of essential services for society such as gas, energy, and water, was no exception. Social isolation has led to a need for companies to reinvent themselves, […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/a-transformacao-digital-no-setor-de-utilities.png"
+featuredImage: "2026/02/a-transformacao-digital-no-setor-de-utilities.png"
 seo:
   title: "Digital Transformation in the Utilities Sector - Vertigo"
   description: "Digital transformation in the utilities sector has arrived to make the market more competitive. Read the article and find out!"
   canonical: "https://vertigo.com.br/en/a-transformacao-digital-no-setor-de-utilities/"
-  ogImage: "/wp-content/uploads/2026/02/a-transformacao-digital-no-setor-de-utilities.png"
+  ogImage: "2026/02/a-transformacao-digital-no-setor-de-utilities.png"
   robots: "index, follow"
 ---
 

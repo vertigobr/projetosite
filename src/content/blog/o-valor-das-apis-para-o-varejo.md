@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Vivemos em uma realidade digital em que as APIs vêm ganhando destaque. Cada vez elas são mais importantes dentro da nova Economia Digital, especialmente para quem quer empreender e levar inovação para dentro de empresas e mercados. Neste conteúdo nós falaremos sobre a estratégia de APIs para o Varejo. Continue conosco para saber mais! Nesse […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-b2w", "api-banco-original", "api-cnova", "apm", "b2w", "banco-original", "bw2-markertplace", "cnova", "cnova-markertplace", "dynatrace", "integracao-de-sistemas", "smart-bot"]
-featuredImage: "/wp-content/uploads/2026/02/o-valor-das-apis-para-o-varejo.png"
+featuredImage: "2026/02/o-valor-das-apis-para-o-varejo.png"
 seo:
   title: "O valor das APIs para o Varejo - Veja exemplos dessa estratégia!"
   description: "Muitas empresas estão adotando a estratégia de primeiro criar a API e depois se preocupar com o dispositivo. Isso está facilita a criação dos Marketplaces! Conheça aqui vários exemplos de aplicação dessa tecnologia!"
   canonical: "https://vertigo.com.br/o-valor-das-apis-para-o-varejo/"
-  ogImage: "/wp-content/uploads/2026/02/o-valor-das-apis-para-o-varejo.png"
+  ogImage: "2026/02/o-valor-das-apis-para-o-varejo.png"
   robots: "index, follow"
 ---
 
@@ -42,7 +42,7 @@ Além disso é possível integrar uma infinidade de aplicações à sua platafor
 
 A verdade é que o varejo é um dos setores comerciais que mais precisa se adaptar às mudanças de comportamento dos consumidores por diferentes motivos, principalmente quando o assunto é relacionado ao comportamento de compra. É justamente nesse setor que o contato com o consumidor final provoca impactos diretos em quase toda a cadeia produtiva, e essas empresas de varejo já sabem disso!
 
-![](/wp-content/uploads/2017/01/submarino_Marketplace.png)
+
 
 ## Marketplace
 
@@ -52,21 +52,21 @@ Hoje, cada vez mais empresas como startups, grandes e-commerces e fintech estão
 
 Apenas para se ter uma ideia, empresas como a [Cnova](https://desenvolvedores.cnova.com/api-portal/), [B2W](https://api-sandbox.bonmarketplace.com.br/docs/) e Magazine Luiza, desde 2010 vêm aplicando recursos para aprimorar seus canais digitais por meio de APIs. Graças a esse movimento, essas gigantes do varejo vêm desenvolvendo diversos processos de inovação que permitem economia de recursos e tempo, além de garantir maior versatilidade das operações. Vale lembrar que todas essas empresas estão aprimorando, cada vez mais, os próprios marketplace.
 
-![](/wp-content/uploads/2017/01/API_Cnova.jpg)
+![](../../assets/img/2017/01/API_Cnova.jpg)
 
 Varejistas vêm atentando ao fato de a migração para o e-commerce, como o ambiente mobile, é um caminho sem volta. Porém, mais do que se preocupar com a digitalização das lojas, é necessário desenvolver uma experiência atrativa e envolvente para o usuário, e [monitorar a experiência do usuário](http://hml.blog.vertigo.com.br/por-que-devo-monitorar-a-performance-online-do-meu-negocio/) é extremamente importante. Esse, talvez seja o maior desafio de quem está trabalhando para desenvolver novos serviços a partir das APIs.
 
-![](/wp-content/uploads/2017/01/API_B2W.jpg)
+
 
 ## Serviços e ferramentas
 
 É importante ressaltar que essa reinvenção do varejo não está acontecendo somente para o varejo de produto. Na verdade, as empresas do setor financeiro também estão passando por essa reestruturação provocada pelo conceito de *API First.* O Banco Original, que é um banco de varejo, é um bom exemplo de quem está investindo bastante nesta frente de TI. Existem outros bancos e investidores que estão na mesma linha. Vale a pena buscar e saber mais.
 
-![](/wp-content/uploads/2017/01/API_Banco-Original.jpg)
+![](../../assets/img/2017/01/API_Banco-Original.jpg)
 
 Existem outras ferramentas surgindo durante essa revolução que as **Fintechs** estão causando dentro do mercado. Novas empresas surgindo e todas elas estão utilizando as APIs como a base para criar os seus modelos de negócios.
 
-![](/wp-content/uploads/2017/01/API_SmartBot.jpg)
+
 
 ## **Amantes da tecnologia**
 
@@ -76,6 +76,6 @@ As APIs permitem que aplicativos se comuniquem uns com os outros, sem que haja c
 
 Vamos avançar em seus conhecimentos sobre o varejo! O **Ebook: A Revolução da TI no Varejo** aborda diversas questões que são fundamentais para uma melhor compreensão do setor. **Clique na imagem abaixo para ter acesso!**Tenha uma excelente leitura.
 
-[![A Revolucao da TI no Varejo CTA](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![A Revolucao da TI no Varejo CTA](../../assets/img/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---

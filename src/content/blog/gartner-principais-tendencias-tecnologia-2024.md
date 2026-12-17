@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Recentemente, a Gartner Inc, analisou e definiu as principais tecnologias para 2024 dentro do cenário corporativo. Quando falamos de um cenário em que a velocidade da evolução tecnológica define a competitividade, a inteligência artificial (IA) emerge como uma força impulsionadora para o crescimento e a segurança organizacional. Nesta era de inovação constante, as empresas têm […]"
 categories: ["cloud-native", "ia"]
 tags: ["cloud", "ia"]
-featuredImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
+featuredImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
 seo:
   title: "Gartner revela principais tendências de tecnologia para 2024 - Vertigo"
   description: "Gartner revela as principais tendências de tecnologia para 2024. Confira quais são as indicadas e destaque a sua empresa!"
   canonical: "https://vertigo.com.br/gartner-principais-tendencias-tecnologia-2024/"
-  ogImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
+  ogImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
   robots: "index, follow"
 ---
 

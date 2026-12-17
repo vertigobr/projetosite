@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Developing an API strategy has become a major differentiator for companies today, and entire business models can revolve around them. In the era of Digital Transformation , APIs are true drivers for the relationship between companies, customers, and society as a whole through intelligent solutions. The use of APIs is present in our daily lives, […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade.png"
+featuredImage: "2026/02/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade.png"
 seo:
   title: "The role of APIs in the Digital Transformation process of society - Vertigo"
   description: "See the role that APIs have taken on in modern times. Vertigo has experience in intelligent solutions for your business."
   canonical: "https://vertigo.com.br/en/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/"
-  ogImage: "/wp-content/uploads/2026/02/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade.png"
+  ogImage: "2026/02/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade.png"
   robots: "index, follow"
 ---
 

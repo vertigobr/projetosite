@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Chatbots have gained prominence with the popularization of artificial intelligence, being widely incorporated into the IT world, a sector where demands are as dynamic as technological advances. In this way, chatbots have become a powerful ally in improving the performance of IT teams. Far beyond a mere virtual assistant, chatbots are emerging as tools capable […]"
 categories: ["chatbot", "take-blip"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2023/10/blog_imagem_chatbots.jpg"
+featuredImage: "2023/10/blog_imagem_chatbots.jpg"
 seo:
   title: "Chatbots: How can they improve IT team performance? - Vertigo"
   description: "Discover how chatbots can optimize IT team results through well-executed API integrations. Read more!"
   canonical: "https://vertigo.com.br/en/chatbots-como-podem-melhorar-o-desempenho-do-time-de-ti/"
-  ogImage: "/wp-content/uploads/2023/10/blog_imagem_chatbots.jpg"
+  ogImage: "2023/10/blog_imagem_chatbots.jpg"
   robots: "index, follow"
 ---
 
@@ -46,7 +46,7 @@ Chatbots can be used to improve employee productivity in IT in several ways, fun
 
 7.  **Making data management easier:** Chatbots are useful in data management, offering information about databases and assisting in locating specific information.
 
-## [![Case Araguaia BANNER INTERNO](/wp-content/uploads/2023/10/Case-Araguaia_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/case-araguaia-chatbot)
+## [![Case Araguaia BANNER INTERNO](../../../assets/img/2023/10/Case-Araguaia_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/case-araguaia-chatbot)
 
 ## What are the challenges for implementing chatbots?
 

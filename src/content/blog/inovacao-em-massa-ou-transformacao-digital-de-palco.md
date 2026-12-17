@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Este artigo é uma tradução adaptada do original escrito por Saul Kaplan (“So Many Corporate Innovation Labs, So Little Innovation“). Os comentários ao final são de autoria de André Fernandes, CTO da Vertigo Tecnologia. Todos já decoraram o mantra: “inovar para sobreviver”. Em um mundo em rápida transformação é imperativo ser capaz de se reinventar […]"
 categories: ["novidades-na-ti"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
+featuredImage: "2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
 seo:
   title: "Inovação em Massa ou Transformação Digital de Palco? - Vertigo"
   description: "Este artigo é uma tradução adaptada do original escrito por Saul Kaplan (&#8220;So Many Corporate Innovation Labs, So Little Innovation&#8220;). Os comentários ao final são de autoria de André Fernandes, CTO da Vertigo Tecnologia. Todos já decoraram o mantra: &#8220;inovar para sobreviver&#8221;. Em um mundo em rápida transformação é imperativo ser capaz de se reinventar [&hellip;]"
   canonical: "https://vertigo.com.br/inovacao-em-massa-ou-transformacao-digital-de-palco/"
-  ogImage: "/wp-content/uploads/2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
+  ogImage: "2026/02/inovacao-em-massa-ou-transformacao-digital-de-palco.jpg"
   robots: "index, follow"
 ---
 

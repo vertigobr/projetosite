@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Function as a Service (FaaS) é um serviço de computação em nuvem que busca abstrair a questão de servidor e máquinas onde rodam os seus programas. Em detalhes, ela deriva da filosofia Servless, que delega ao provedor de computação em nuvem (Cloud Provider) provisionar uma plataforma que permita ao cliente: desenvolver, rodar e gerenciar aplicações. […]"
 categories: ["blog"]
 tags: ["faas"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
+featuredImage: "2026/02/o-que-e-faas-function-as-a-service-3.png"
 seo:
   title: "O que é Faas (function-as-a-service)? - Vertigo"
   description: "Function as a Service (FaaS) é um serviço de computação em nuvem que busca abstrair a questão de servidor e máquinas onde rodam os seus programas."
   canonical: "https://vertigo.com.br/o-que-e-faas-function-as-a-service-3/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
+  ogImage: "2026/02/o-que-e-faas-function-as-a-service-3.png"
   robots: "index, follow"
 ---
 
@@ -80,37 +80,37 @@ Compartilhe:
 
 #### Últimos artigos
 
-[![IA Conversacional em Seguradoras Chatbot vs Agente](/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)](/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
+[![IA Conversacional em Seguradoras Chatbot vs Agente](../../assets/img/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)](/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
 [IA conversacional em seguradoras: como sair do chatbot reativo para o agente com contexto](/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
 28 de setembro de 2026
 
-[![Transparência salarial](/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg)](/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
+[![Transparência salarial](../../assets/img/2026/09/equidade-salarial-vertigo-2026.jpeg)](/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
 
 [Vertigo divulga Relatório de Transparência e Igualdade Salarial entre Homens e Mulheres – 2º Semestre 2026](/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
 
 22 de setembro de 2026
 
-[![Agentes de IA para seguradoras](/wp-content/uploads/2026/09/Open-Insurance-e-Agentes-de-IA.jpeg)](/open-insurance-agentes-de-ia-dados-regulatorios/)
+[![Agentes de IA para seguradoras](../../assets/img/2026/09/Open-Insurance-e-Agentes-de-IA.jpeg)](/open-insurance-agentes-de-ia-dados-regulatorios/)
 
 [Open Insurance e Agentes de IA: Como Acelerar Decisões com Dados Regulatórios Integrados](/open-insurance-agentes-de-ia-dados-regulatorios/)
 
 10 de setembro de 2026
 
-[![Team Topologies na prática: o operating model que sustenta a adoção de IA](/wp-content/uploads/2026/08/Team-Topologies-na-pratica.jpg)](/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/)
+[![Team Topologies na prática: o operating model que sustenta a adoção de IA](../../assets/img/2026/08/Team-Topologies-na-pratica.jpg)](/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/)
 
 [Team Topologies na prática: o operating model que sustenta a adoção de IA](/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/)
 
 25 de agosto de 2026
 
-[![Tem Topologies escalar IA](/wp-content/uploads/2026/08/Tem-Topologies-escalar-IA.png)](/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)
+[![Tem Topologies escalar IA](../../assets/img/2026/08/Tem-Topologies-escalar-IA.png)](/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)
 
 [Team Topologies: o pré-requisito esquecido para escalar IA](/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)
 
 12 de agosto de 2026
 
-[![Vertigo celebra 27 anos](/wp-content/uploads/2026/07/vertigo-27-anos.png)](/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/)
+[![Vertigo celebra 27 anos](../../assets/img/2026/07/vertigo-27-anos.png)](/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/)
 
 [Vertigo completa 27 anos e coloca IA em produção com governança](/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/)
 

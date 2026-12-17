@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The pressure for digitalization has accelerated the adoption of white label platforms in the insurance market. In a sector that increasingly relies on indirect channels to distribute products and scale operations, the idea of ​​delivering a ready made, customizable, and functional technological solution with the partner's brand in weeks is undoubtedly attractive. However, not every […]"
 categories: ["setor-de-seguros"]
 tags: ["setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2026/03/Plataformas-white-label-no-setor-de-seguros-quando-fazem-sentido-e-quando-viram-risco.jpg"
+featuredImage: "2026/03/Plataformas-white-label-no-setor-de-seguros-quando-fazem-sentido-e-quando-viram-risco.jpg"
 featuredImageAlt: "Plataforma white label"
 seo:
   title: "White-label platforms in the insurance sector: when they make sense and when they become a risk - Vertigo"
   description: "Understand when a white-label insurance platform makes sense and when it poses operational, regulatory, and compliance risks."
   canonical: "https://vertigo.com.br/en/plataforma-white-label-seguros-quando-faz-sentido/"
-  ogImage: "/wp-content/uploads/2026/03/Plataformas-white-label-no-setor-de-seguros-quando-fazem-sentido-e-quando-viram-risco.jpg"
+  ogImage: "2026/03/Plataformas-white-label-no-setor-de-seguros-quando-fazem-sentido-e-quando-viram-risco.jpg"
   robots: "index, follow"
 ---
 

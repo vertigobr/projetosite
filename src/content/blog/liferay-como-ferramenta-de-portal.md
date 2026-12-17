@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Estar conectado significa estar disponível para novas oportunidades de negócio, com um contato maior com clientes, parceiros comerciais e colaboradores internos. Saber construir um bom Portal (saiba mais sobre Portal) é fundamental para a competitividade de qualquer negócio. Já uma boa intranet aumenta a integração entre setores, aumenta a produtividade entre colaboradores e a disseminação de informação. Confira […]"
 categories: ["plataformas-digitais"]
 tags: ["ibm", "integracao", "intranet", "liferay", "mobile", "plataforma-digital", "portal"]
-featuredImage: "/wp-content/uploads/2015/11/Liferay-Portal-01a.jpg"
+featuredImage: "2015/11/Liferay-Portal-01a.jpg"
 seo:
   title: "Liferay como Plataforma de Portal"
   description: "O Liferay é uma plataforma de portal baseado em Java. Existem diversas funcionalidades e aplicações que você pode desenvolver utilizando essa plataforma. Clique aqui e saiba mais!"
   canonical: "https://vertigo.com.br/liferay-como-ferramenta-de-portal/"
-  ogImage: "/wp-content/uploads/2015/11/Liferay-Portal-01a.jpg"
+  ogImage: "2015/11/Liferay-Portal-01a.jpg"
   robots: "index, follow"
 ---
 
@@ -74,6 +74,6 @@ O [Liferay Portal](http://blog.vertigo.com.br/liferay-lider-em-portais-horizonta
 
 O [Liferay](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) pode ser definido como uma ferramenta de portal bem completa, afinal aparece pelo sexto ano consecutivo como líder no quadrante mágico do Gartner ([entre nesse link e veja a publicação completa](https://www.liferay.com/pt/about-us/awards/gartnermq-portals)).  Entre nesse link e conheça as principais funcionalidades do Liferay.
 
-[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 E você, está querendo construir um portal, mas quer ajuda de um especialista para avaliar qual a melhor ferramenta para você? Converse conosco, nós podemos te ajudar nessa tarefa!

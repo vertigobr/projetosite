@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "O mercado de tecnologia vive um paradoxo. Nunca se falou tanto de inteligência artificial, e nunca foi tão difícil separar quem realmente coloca IA em produção de quem apenas testa o discurso. A pergunta que a liderança deveria fazer não é mais “vamos usar IA?”. É quem coloca essa tecnologia em produção com governança, segurança […]"
 categories: ["a-vertigo", "agentes-de-ia", "ia"]
 tags: ["ia", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/07/vertigo-27-anos.png"
+featuredImage: "2026/07/vertigo-27-anos.png"
 featuredImageAlt: "Vertigo celebra 27 anos"
 seo:
   title: "Vertigo completa 27 anos e coloca IA em produção com governança - Vertigo"
   description: "Vertigo completa 27 anos e consolida IA em produção com governança, integração e resultado de negócio mensurável."
   canonical: "https://vertigo.com.br/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/"
-  ogImage: "/wp-content/uploads/2026/07/vertigo-27-anos.png"
+  ogImage: "2026/07/vertigo-27-anos.png"
   robots: "index, follow"
 ---
 

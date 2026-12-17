@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Realizar a containerização das suas aplicações significa adotar um conjunto de práticas que isolam trechos de código em containers. As ferramentas para gerenciar os containers tornam automático todo o processo de criação, implantação, destruição e dimensionamento de containers das aplicações. A principal diferença das Virtual Machines (VM) para os containers, é que as VM necessitam […]"
 categories: ["devops", "dockeree", "kubernetes"]
 tags: ["conteineres-docker", "devops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
+featuredImage: "2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
 seo:
   title: "Containerização: a importância do gerenciamento de containers - Vertigo"
   description: "Veja como a containerização pode acelerar e otimizar os resultados das suas aplicações. Leia o nosso blog e fique por dentro das novidades."
   canonical: "https://vertigo.com.br/containerizacao-a-importancia-do-gerenciamento-de-containers/"
-  ogImage: "/wp-content/uploads/2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
+  ogImage: "2026/02/containerizacao-a-importancia-do-gerenciamento-de-containers.png"
   robots: "index, follow"
 ---
 

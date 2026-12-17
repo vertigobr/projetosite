@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Investment in technology by Brazilian companies has grown consistently in recent years, driven by the race to adopt AI. Teams gained access to code co pilots, automation platforms, and content generation tools. The expected result was simple: faster delivery to the end customer. In practice, many technology leaders observe the opposite. The budget increases, but […]"
 categories: ["ia", "team-topologies"]
 tags: ["ia", "setor-de-seguros", "setor-financeiro", "team-topologies"]
-featuredImage: "/wp-content/uploads/2026/08/Tem-Topologies-escalar-IA.png"
+featuredImage: "2026/08/Tem-Topologies-escalar-IA.png"
 featuredImageAlt: "Tem Topologies escalar IA"
 seo:
   title: "Team Topologies: The Forgotten Prerequisite for Scaling AI - Vertigo"
   description: "Team Topologies is the organizational structure that was missing to scale AI with quality and without production bottlenecks."
   canonical: "https://vertigo.com.br/en/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/"
-  ogImage: "/wp-content/uploads/2026/08/Tem-Topologies-escalar-IA.png"
+  ogImage: "2026/08/Tem-Topologies-escalar-IA.png"
   robots: "index, follow"
 ---
 

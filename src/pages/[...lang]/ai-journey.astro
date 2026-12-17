@@ -7,6 +7,7 @@ import PageHero from "../../components/ds/PageHero.astro";
 import Section from "../../components/ds/Section.astro";
 import Button from "../../components/ds/Button.astro";
 import Badge from "../../components/ds/Badge.astro";
+import Img from "../../components/ds/Img.astro";
 import ContactCta from "../../components/ds/ContactCta.astro";
 import AiJourneyPhases from "../../components/ds/AiJourneyPhases.astro";
 import { pageAt } from "../../lib/routes";
@@ -16,7 +17,7 @@ const lang = langOf(Astro.url);
 const en = lang === "en";
 const T = <A,>(pt: A, e: A) => (en ? e : pt);
 const page = await pageAt("/ai-journey/", lang);
-const diagImg = "/wp-content/uploads/2026/07/Diagnostico-VAIM.jpg";
+const diagImg = "2026/07/Diagnostico-VAIM.jpg";
 
 const stats = [
   { prefix: "", value: "100", suffix: "%", label: T("Colaboradores certificados em IA", "Employees certified in AI") },
@@ -36,7 +37,7 @@ const fases = [
 <Layout title="AI Journey" seo={page?.data.seo}>
   <PageHero title="Vertigo AI Journey" lead={T("Vá além do hype. Implante, governe e escale com método.", "Go beyond the hype. Implement, govern, and scale with method.")}>
     <div class="claude">
-      <img src="/theme/parceiros/claude-certified-partner.svg" alt="Claude Partner Network — Certified Partner" width="64" height="64" />
+      <Img src="site/parceiros/claude-certified-partner.svg" alt="Claude Partner Network — Certified Partner" width={64} height={64} />
       <Badge tone="blue" variant="solid">{T("Registrada no Claude Partner Network", "Registered with the Claude Partner Network")}</Badge>
     </div>
   </PageHero>
@@ -65,7 +66,7 @@ const fases = [
         <p>{T("Em poucos minutos, você sai com uma visão clara do que já funciona, do que precisa evoluir e por onde começar.", "In just a few minutes, you'll leave with a clear vision of what already works, what needs improvement, and where to begin.")}</p>
         <div><Button href="https://diagnosticoai.vertigo.com.br" size="lg" target="_blank" rel="noopener">{T("Faça seu diagnóstico gratuito", "Get your free diagnosis")}</Button></div>
       </div>
-      <img src={diagImg} alt={T("Tela do diagnóstico de maturidade em IA", "AI maturity diagnosis screen")} loading="lazy" width="627" height="518" />
+      <Img src={diagImg} alt={T("Tela do diagnóstico de maturidade em IA", "AI maturity diagnosis screen")} widths={[480, 627, 1254]} sizes="(min-width: 1024px) 627px, 100vw" />
     </div>
   </Section>
 
@@ -76,7 +77,7 @@ const fases = [
 </Layout>
 <style>
   .claude { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
-  .claude img { border-radius: var(--radius-sm); }
+  .claude :global(img) { border-radius: var(--radius-sm); }
   .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-8) var(--space-6); margin: 0; }
   @media (min-width: 900px) { .stats { grid-template-columns: repeat(4, 1fr); } }
   dt { font: var(--text-type-display); letter-spacing: -0.02em; color: var(--neutral-0); }
@@ -86,5 +87,5 @@ const fases = [
   @media (min-width: 900px) { .vaim { grid-template-columns: 1fr 1fr; gap: var(--space-16); } }
   .copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
   .copy > * { margin: 0; }
-  .vaim img { width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+  .vaim :global(img) { width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
 </style>

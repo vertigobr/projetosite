@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "By: Carlos Aiello Amidst a scenario of so much uncertainty due to the current coronavirus (COVID 19) pandemic, it is natural that doubts arise due to the lack of economic predictability, public health problems, and a lack of knowledge about how the world will behave in the short and medium term. It is an unprecedented […]"
 categories: ["devops"]
 tags: ["devops", "microservices", "transformacao-digital", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/07/blog-3-1.png"
+featuredImage: "2020/07/blog-3-1.png"
 seo:
   title: "Benefits of adopting a DevOps culture in times of crisis - Vertigo"
   description: "By: Carlos Aiello Amidst a scenario of so much uncertainty due to the current pandemic caused by the coronavirus (COVID-19), it is natural that doubts arise due to the lack of economic predictability, problems in public health, and a lack of knowledge about how the world will behave in the short and medium term. It is an unprecedented scenario in contemporary society, […]"
   canonical: "https://vertigo.com.br/en/beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise/"
-  ogImage: "/wp-content/uploads/2020/07/blog-3-1.png"
+  ogImage: "2020/07/blog-3-1.png"
   robots: "index, follow"
 ---
 
@@ -44,6 +44,6 @@ The world was already moving rapidly in this direction, opting for the convenien
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

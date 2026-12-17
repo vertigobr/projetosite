@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The Old Lady of Taubaté is a classic character created by Veríssimo at the end of the military dictatorship (during the Figueiredo government). Although old, the Old Lady is timeless – she was the last person in Brazil who still believed in the government, and therefore was constantly monitored by the Presidential Palace. In her […]"
 categories: ["mundo-das-apis"]
 tags: ["container", "docker", "docker-container"]
-featuredImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
+featuredImage: "2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
 seo:
   title: "You need to adopt Docker right now! Find out why here."
   description: "Docker is an amazing technology! In our article, you'll see the advantages of this tool that amplifies the software delivery capabilities of many companies around the world. Check it out here!"
   canonical: "https://vertigo.com.br/en/por-que-voce-precisa-adotar-docker-agora-mesmo/"
-  ogImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
+  ogImage: "2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
   robots: "index, follow"
 ---
 
@@ -74,5 +74,5 @@ For the JEE world, *containers* They represent a safe escape route from the mon
 > ### **Next articles**
 
 In the following articles we will discuss adoption strategies for *containers* In corporate environments. Want to know a way to not miss anything we talk about Docker? Customize your content. We promise to deliver only topics of interest to you to your inbox. If you want this, just click on the image below.
-[![CTAs CONTEUDO PERSONALIZADO](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 Until later!

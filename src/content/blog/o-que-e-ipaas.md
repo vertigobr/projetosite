@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O iPaaS é uma solução de integração de sistemas baseada em nuvem que é considerada a tecnologia de integração da próxima geração. Apesar disso, muitas pessoas ainda não sabem o que é iPaaS, o que realmente faz e porquê esta tecnologia está ganhando cada vez mais destaque na pauta dos grandes projetos de TI. Neste […]"
 categories: ["blog", "mundo-das-apis", "plataformas-digitais"]
 tags: ["api", "cloud", "ipaas", "mulesoft", "mulesoft-anypoint-platform", "mulesoft-on-premise"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-ipaas.png"
+featuredImage: "2026/02/o-que-e-ipaas.png"
 seo:
   title: "O que é iPaas? Conheça a solução de integração de sistemas em cloud"
   description: "O que é iPaas? Significa Integration Platform as a Service ou Integração de Sistemas como Serviço. É uma solução de integração de sistemas baseada em nuvem que é considerada a tecnologia de integração da próxima geração. Confira nosso artigo completo."
   canonical: "https://vertigo.com.br/o-que-e-ipaas/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-ipaas.png"
+  ogImage: "2026/02/o-que-e-ipaas.png"
   robots: "index, follow"
 ---
 
@@ -86,7 +86,7 @@ Para escolher um iPaaS que realmente atenda às necessidades da empresa, muitos 
 
 Na hora de selecionar a melhor plataforma, um ponto importante a observar é que a solução tenha um conjunto robusto de conectores para SaaS e cloud services, garantindo rápida atualização, conforme novas tecnologias em nuvem forem surgindo. Além disto, um iPaaS precisa estar preparado para integrar tanto as soluções locais, quanto soluções em nuvem, de modo a fornecer uma opção segura de integração com a infraestrutura e com os sistemas legados da empresa.
 
-![](/wp-content/uploads/2019/01/IpaaS-segundo-o-Gartner.png)
+![](../../assets/img/2019/01/IpaaS-segundo-o-Gartner.png)
 
 Além disto, um iPaaS deve dar autonomia ao desenvolvedor para construir soluções de integração personalizadas, que atendam às especificidades típicas do mundo de SaaS. Além, claro, de permitir a criação de fluxos de integrações amigáveis e gerenciáveis.
 

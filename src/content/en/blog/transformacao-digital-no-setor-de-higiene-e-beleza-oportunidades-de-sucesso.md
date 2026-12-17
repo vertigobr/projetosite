@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "The Digital Transformation process for the hygiene and beauty sector has gained even more traction in recent months, with a 20,04% increase in revenue in August 2021 recorded in Brazilian e commerce. If we consider the year to date figures, the increase is even more significant, totaling 26,97%. Health and hygiene products have gained strength […]"
 categories: ["case", "transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
+featuredImage: "2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
 featuredImageAlt: "TD Digital saúde e beleza"
 seo:
   title: "Digital Transformation in the Hygiene and Beauty Sector: Opportunities for Success - Vertigo"
   description: "See how the Digital Transformation in the hygiene and beauty sector saw its market boom during the pandemic. Read more!"
   canonical: "https://vertigo.com.br/en/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/"
-  ogImage: "/wp-content/uploads/2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
+  ogImage: "2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
   robots: "index, follow"
 ---
 

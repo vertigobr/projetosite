@@ -1,13 +1,9 @@
-// Configuração global do tema (espelha header/footer do Elementor).
+// Configuração global do tema (cabeçalho, rodapé e contatos).
 export const site = {
   name: "Vertigo",
   tagline: "Digital Intelligence For Business",
   url: "https://vertigo.com.br",
   gtm: "GTM-M7B49TS",
-  logo: {
-    light: "/theme/img/vertigo-logo-tagline.png",
-    dark: "/wp-content/uploads/2025/11/Vertigo_Version_Color_Dark_Backgrounds-scaled.png",
-  },
   address: "Rua Visconde de Inhaúma, nº 134, Sala 2001, Parte. Centro, Rio de Janeiro-RJ - CEP 20.091-901",
   social: [
     { name: "Instagram", href: "https://www.instagram.com/vertigo.tech", icon: "instagram" },
@@ -16,7 +12,7 @@ export const site = {
     { name: "YouTube", href: "https://www.youtube.com/user/brvertigo", icon: "youtube" },
   ],
   cta: { label: "Converse com um Consultor", href: "/contato/" },
-  credits: { label: "Desenvolvido por:", href: "https://mov4.com.br/?utm_source=site-vertigo", logo: "/wp-content/uploads/2025/11/Logo-Mov4-Preto-2-copiar-scaled.webp" },
+  credits: { label: "Desenvolvido por:", href: "https://mov4.com.br/?utm_source=site-vertigo" },
 } as const;
 
 // HubSpot (portal único, formulários PT)
@@ -37,7 +33,7 @@ import { href, type Lang } from "../lib/i18n";
 
 export type NavItem = { label: string; href: string; children?: { label: string; items: { label: string; href: string }[] }[] };
 
-/** Menu principal no idioma (rótulos do header do Elementor / GTranslate). */
+/** Menu principal no idioma (rótulos do cabeçalho). */
 export function mainNav(lang: Lang): NavItem[] {
   const en = lang === "en";
   const h = (p: string) => href(lang, p);

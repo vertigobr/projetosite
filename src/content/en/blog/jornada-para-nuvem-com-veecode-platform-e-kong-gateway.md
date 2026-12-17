@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Digital transformation is a necessity for modern organizations that wish to remain competitive. In this context, the use of APIs (Application Programming Interfaces) becomes essential for the integration and automation of processes. Kong Gateway, together with the VeeCode Platform , offers a robust solution for managing and optimizing APIs, facilitating the implementation of APIOps practices […]"
 categories: ["apis", "cloud-native"]
 tags: ["api", "cloud-native", "platform-engineering"]
-featuredImage: "/wp-content/uploads/2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
+featuredImage: "2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
 seo:
   title: "How to Optimize Your Journey to the Cloud with VeeCode Platform and Kong Gateway - Vertigo"
   description: "Learn how your company can optimize its journey to the cloud with VeeCode Platform and Kong Gateway. Read more on our blog."
   canonical: "https://vertigo.com.br/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
-  ogImage: "/wp-content/uploads/2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
+  ogImage: "2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
   robots: "index, follow"
 ---
 

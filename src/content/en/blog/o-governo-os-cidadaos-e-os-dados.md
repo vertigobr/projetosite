@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The way the Public Administration handles the data it possesses, and how this data is presented to the public, has a significant impact not only on transparency but also on the quality of services provided to citizens and even to local businesses. This issue points to what we understand as... Smart CitiesWe have a post […]"
 categories: ["mundo-das-apis", "plataformas-digitais"]
 tags: ["carioca-digital", "cidades-inteligentes", "rio-de-janeiro", "smart-city"]
-featuredImage: "/wp-content/uploads/2016/02/smart-city-2.png"
+featuredImage: "2016/02/smart-city-2.png"
 seo:
   title: "Government, data, and smart cities."
   description: "Many cities are discovering how to use data – through APIs – to their advantage, stimulating innovation in the provision of public services."
   canonical: "https://vertigo.com.br/en/o-governo-os-cidadaos-e-os-dados/"
-  ogImage: "/wp-content/uploads/2016/02/smart-city-2.png"
+  ogImage: "2016/02/smart-city-2.png"
   robots: "index, follow"
 ---
 

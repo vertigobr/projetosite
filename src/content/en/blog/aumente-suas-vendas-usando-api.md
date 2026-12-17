@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "An API ( click here to understand what an API is ) is used to facilitate and expedite communication between systems and devices. In recent years, it has become fundamental for those who intend to create richer, more scalable, and dynamic systems. With the help of cloud computing, mobile applications, and other revolutions within IT, […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "apps", "b2b", "b2c", "cloud", "integracao", "mulesoft", "oracle", "wso2"]
-featuredImage: "/wp-content/uploads/2015/09/stateOFtheWorld_9_B-Copia.png"
+featuredImage: "2015/09/stateOFtheWorld_9_B-Copia.png"
 seo:
   title: "Increase your sales using API!"
   description: "Although typically associated with the B2C market, APIs can also be integrated with various enterprise systems, click here."
   canonical: "https://vertigo.com.br/en/aumente-suas-vendas-usando-api/"
-  ogImage: "/wp-content/uploads/2015/09/stateOFtheWorld_9_B-Copia.png"
+  ogImage: "2015/09/stateOFtheWorld_9_B-Copia.png"
   robots: "index, follow"
 ---
 

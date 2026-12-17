@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "4 Tools to Organize Your Company's Information. Investing time in data management to obtain relevant information is becoming increasingly necessary, a current challenge. Another much discussed point is where to store this data and how to find it quickly, easily, and in an up to date manner. Below are some of these options and how […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "organizar-informacoes", "planilhas", "portais"]
-featuredImage: "/wp-content/uploads/2015/08/4ferramentas1.png"
+featuredImage: "2015/08/4ferramentas1.png"
 seo:
   title: "4 Ways to Organize Your Company's Information"
   description: "Discover 4 ways to organize your company's information. This ranges from using a spreadsheet to creating an intranet. Click the link to learn more."
   canonical: "https://vertigo.com.br/en/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/"
-  ogImage: "/wp-content/uploads/2015/08/4ferramentas1.png"
+  ogImage: "2015/08/4ferramentas1.png"
   robots: "index, follow"
 ---
 

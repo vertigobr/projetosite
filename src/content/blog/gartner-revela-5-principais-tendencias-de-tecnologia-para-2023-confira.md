@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A Gartner, empresa especializada em consultorias de tecnologias, mapeou as principais tendências de tecnologia para 2023. Organizações que desejam largar na frente da concorrência e ficarem alinhadas com as melhores soluções do mercado, precisam manter-se atualizadas sobre as principais novidades para o setor. Podemos destacar que a computação em nuvem segue como uma forte tendência […]"
 categories: ["aws", "cloud-native", "devops", "inteligencia-artificial", "novidades-na-ti", "nuvem", "transformacao-cloud-native"]
 tags: ["cloud", "cloud-computing", "cloud-native", "devops", "gartner", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Gartner revela 5 principais tendências de tecnologia para 2023. Confira! - Vertigo"
   description: "Vejas as principais tendências de tecnologia para 2023, segundo a Gartner. Prepare a sua empresa para se destacar no mercado."
   canonical: "https://vertigo.com.br/gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira/"
-  ogImage: "/wp-content/uploads/2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

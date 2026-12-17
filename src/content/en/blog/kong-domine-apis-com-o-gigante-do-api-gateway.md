@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "When I first heard about Kong, I confess that my first reaction was to think of the character from the King Kong movies. Like most people, the association was immediate and sparked my curiosity about this powerful protagonist in the world of API Gateways. During this first contact with Kong, I was puzzled by the […]"
 categories: ["kong"]
 tags: ["kong"]
-featuredImage: "/wp-content/uploads/2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
+featuredImage: "2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
 seo:
   title: "Kong: Master APIs with the API Gateway Giant - Vertigo"
   description: "See how Kong can help your company manage its APIs efficiently, delivering better results. Read more."
   canonical: "https://vertigo.com.br/en/kong-domine-apis-com-o-gigante-do-api-gateway/"
-  ogImage: "/wp-content/uploads/2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
+  ogImage: "2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
   robots: "index, follow"
 ---
 
@@ -48,7 +48,7 @@ If you comply with the rules, the gatekeeper will authorize your entry and provi
 
 This is exactly what an [API Gateway](https://materiais.vertigo.com.br/ebook-esb-versus-gateway-de-api) does: check permissions and route requests to the corresponding internal services. This function can be compared to your visit to one of the condominium buildings in this example:
 
-![](/wp-content/uploads/2023/07/kong_vertigo_1.jpg)
+
 
 Now that we understand what an API Gateway is and its function within an organization's environment, let's understand Kong better.
 
@@ -90,4 +90,4 @@ Speak with our [sales team](/en/us/) and get your questions answered; see how to
 
 *This article is authored by our DevOps Practice Leader, Carlos Aiello.*
 
-![](/wp-content/uploads/2023/06/Assinaturas-site_Aielo.png)
+![](../../../assets/img/2023/06/Assinaturas-site_Aielo.png)

@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "AI agents are moving from prototypes in test environments to becoming digital operators in real corporate environments. Banks already use agents for document screening, insurance companies automate steps in claims analysis, and fintechs explore assistants that execute end to end operational workflows. This evolution, however, brings an infrastructure challenge that still goes unnoticed by many […]"
 categories: ["ia"]
 tags: ["api", "ia"]
-featuredImage: "/wp-content/uploads/2026/04/O-que-e-um-MCP-Gateway-e-como-ele-viabiliza-agentes-de-IA-em-escala.jpg"
+featuredImage: "2026/04/O-que-e-um-MCP-Gateway-e-como-ele-viabiliza-agentes-de-IA-em-escala.jpg"
 featuredImageAlt: "O que é um MCP"
 seo:
   title: "What is an MCP Gateway and how does it enable AI agents at scale? - Vertigo"
   description: "MCP Gateway: Understand how this infrastructure layer enables AI agents in production with security, traceability, and control."
   canonical: "https://vertigo.com.br/en/o-que-e-um-mcp-gateway-e-como-ele-viabiliza-agentes-de-ia-em-escala/"
-  ogImage: "/wp-content/uploads/2026/04/O-que-e-um-MCP-Gateway-e-como-ele-viabiliza-agentes-de-IA-em-escala.jpg"
+  ogImage: "2026/04/O-que-e-um-MCP-Gateway-e-como-ele-viabiliza-agentes-de-IA-em-escala.jpg"
   robots: "index, follow"
 ---
 

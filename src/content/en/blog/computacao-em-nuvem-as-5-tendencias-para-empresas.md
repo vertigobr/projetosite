@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Adopting a cloud computing strategy requires an analysis of the best solutions available on the market, as well as a change in the business model. Migrating infrastructure to the cloud has brought numerous possibilities for companies. Beyond optimizing results, it has also generated a new way of working through hybrid models. With the increased use […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["aws", "cloud-computing", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/09/5_Tendencias_computacao_nuvem.png"
+featuredImage: "2022/09/5_Tendencias_computacao_nuvem.png"
 featuredImageAlt: "5 tendências computação em nuvem"
 seo:
   title: "Cloud computing: the 5 trends for businesses - Vertigo"
   description: "Cloud Computing: Discover 5 trends for companies that want to optimize results and implement digital transformation."
   canonical: "https://vertigo.com.br/en/computacao-em-nuvem-as-5-tendencias-para-empresas/"
-  ogImage: "/wp-content/uploads/2022/09/5_Tendencias_computacao_nuvem.png"
+  ogImage: "2022/09/5_Tendencias_computacao_nuvem.png"
   robots: "index, follow"
 ---
 

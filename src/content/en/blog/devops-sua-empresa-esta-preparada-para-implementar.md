@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "It's no surprise that DevOps is becoming increasingly integrated into the daily operations of companies. Adoption of the methodology has definitively entered the agenda of IT leaders worldwide, arising from the need for improvements in the sector's deliverables through the evolution of the Agile methodology. DevOps aims for collaboration and integration between employees working in […]"
 categories: ["a-vertigo", "devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque-04-11-21.png"
+featuredImage: "2021/11/BLOG_ImgDestaque-04-11-21.png"
 featuredImageAlt: "DevOps: sua empresa está preparada?"
 seo:
   title: "DevOps: Is your company ready to implement it?"
   description: "DevOps: Is your company ready to implement it? Discover the advantages of applying this methodology. Read more on our blog."
   canonical: "https://vertigo.com.br/en/devops-sua-empresa-esta-preparada-para-implementar/"
-  ogImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque-04-11-21.png"
+  ogImage: "2021/11/BLOG_ImgDestaque-04-11-21.png"
   robots: "index, follow"
 ---
 

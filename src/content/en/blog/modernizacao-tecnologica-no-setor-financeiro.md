@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Few projects in the financial sector generate as much expectation and, at the same time, as much friction as technological modernization initiatives. The technical rationale for modernization is often clear: legacy systems increase maintenance costs, hinder integrations, limit the launch of new products, and expose the institution to growing regulatory risks. Even so, modernization projects […]"
 categories: ["ia", "setor-financeiro"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
+featuredImage: "2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
 featuredImageAlt: "Modernização setor financeiro"
 seo:
   title: "Technological modernization in the financial sector: how to overcome internal resistance - Vertigo"
   description: "Technological modernization in the financial sector is hampered by internal resistance. Learn how to overcome it with strategy and a specialized partner."
   canonical: "https://vertigo.com.br/en/modernizacao-tecnologica-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
+  ogImage: "2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
   robots: "index, follow"
 ---
 

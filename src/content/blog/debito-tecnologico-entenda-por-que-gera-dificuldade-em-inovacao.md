@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "O débito tecnológico é, ainda hoje, muito percebido em empresas de diversos portes, como bancos, start-ups e, inclusive, por empresas ditas “born cloud”, ou seja, que já nasceram em um ambiente propício para a inovação digital. Esse débito tecnológico traz diversas desvantagens para as empresas, deixando-as com um grande déficit quando falamos de transformação digital. […]"
 categories: ["cloud-native"]
 tags: ["nuvem"]
-featuredImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
+featuredImage: "2022/09/Debito_Tecnologico.png"
 seo:
   title: "Débito Tecnológico: entenda por que gera dificuldade em inovação - Vertigo"
   description: "Débito Tecnológico - Saiba porque as empresas têm dificuldades de inovação e geração de novos produtos. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-  ogImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
+  ogImage: "2022/09/Debito_Tecnologico.png"
   robots: "index, follow"
 ---
 

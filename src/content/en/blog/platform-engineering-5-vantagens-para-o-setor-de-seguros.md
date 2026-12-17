@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "In the insurance sector, the adoption of Platform Engineering is becoming a fundamental strategy for addressing operational and technological challenges, ensuring competitiveness in an increasingly dynamic market. When we focus our attention on insurance companies, we know that they deal daily with the complexity of legacy systems, the need to integrate large volumes of data, […]"
 categories: ["a-vertigo", "ia", "inteligencia-artificial", "platform-engineering"]
 tags: ["platform-engineering", "seguros", "setor-de-seguros", "veecode"]
-featuredImage: "/wp-content/uploads/2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
+featuredImage: "2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
 seo:
   title: "Platform Engineering: 5 advantages for the insurance sector - Vertigo"
   description: "Discover 5 advantages of Platform Engineering for the insurance industry and see how your company can benefit. Read more."
   canonical: "https://vertigo.com.br/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/"
-  ogImage: "/wp-content/uploads/2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
+  ogImage: "2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
   robots: "index, follow"
 ---
 
@@ -54,7 +54,7 @@ This integration ensures that insurers can implement an agile and resilient infr
 
 In the insurance sector, where trust and efficiency are paramount, the VeeCode Platform positions itself as the ideal choice for companies seeking to modernize their operations, overcome technological challenges, and consistently deliver value to their clients.
 
-[![cloud journey veecode kong](/wp-content/uploads/2025/01/BANNER_-jornada-nuvem_VeeCode.png)](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway)
+[](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway)
 
 ## Platform Engineering: 5 Reasons Why the Healthcare Insurance Sector Should Benefit
 

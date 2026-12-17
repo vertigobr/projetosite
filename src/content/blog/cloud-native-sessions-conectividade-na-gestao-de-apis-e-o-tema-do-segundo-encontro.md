@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Na última quarta-feira, dia 04 de maio de 2022, aconteceu o segundo encontro do Cloud Native Sessions, evento digital e gratuito organizado pela Vertigo Tecnologia. O encontro digital trouxe para o debate a importância da conectividade na gestão de APIs e evidenciou os benefícios da prática em grandes empresas. A palestra contou com a participação […]"
 categories: ["apis", "devops"]
 tags: ["api", "devops", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2022/05/BLOG_ImgDestaque_06-05-22.png"
+featuredImage: "2022/05/BLOG_ImgDestaque_06-05-22.png"
 featuredImageAlt: "Cloud Native Sessions"
 seo:
   title: "Cloud Native Sessions: conectividade na Gestão de APIs é o tema do segundo encontro -"
   description: "Saiba como a gestão de APIs em conjunto com a cultura DevOps pode ajudar a sua empresa a se destacar no mercado."
   canonical: "https://vertigo.com.br/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/"
-  ogImage: "/wp-content/uploads/2022/05/BLOG_ImgDestaque_06-05-22.png"
+  ogImage: "2022/05/BLOG_ImgDestaque_06-05-22.png"
   robots: "index, follow"
 ---
 

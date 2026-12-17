@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "API integration for the industrial sector is a growing movement, gaining increasing momentum and establishing itself firmly, representing a major trend for the coming years. Since the Industrial Revolution, which began in England in the 18th century, the sector has emerged as a strong catalyst for trends affecting society and the economic system, being the […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+featuredImage: "2022/05/criando-conectividade-no-setor-industrial.png"
 featuredImageAlt: "criando conectividade no setor industrial"
 seo:
   title: "API Integration: Creating Connectivity in the Industrial Sector - Vertigo"
   description: "See how API connectivity is becoming increasingly present in the daily operations of the industrial sector. Read more on our blog!"
   canonical: "https://vertigo.com.br/en/integracao-de-apis-criando-conectividade-no-setor-industrial/"
-  ogImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+  ogImage: "2022/05/criando-conectividade-no-setor-industrial.png"
   robots: "index, follow"
 ---
 

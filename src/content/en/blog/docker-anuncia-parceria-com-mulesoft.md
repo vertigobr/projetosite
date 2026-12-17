@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Docker and MuleSoft together? It looks like something good is coming! Recently the Docker announced a partnership with MuleSoft which promises to enhance the digital transformation process for its clients. A convergence of forces between SaaS, IoT, Cloud, and Mobile has brought unprecedented demands for companies to accelerate their innovation and meet constantly changing needs. […]"
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["docker", "mulesoft", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/docker-anuncia-parceria-com-mulesoft.png"
+featuredImage: "2026/02/docker-anuncia-parceria-com-mulesoft.png"
 seo:
   title: "Docker announces partnership with MuleSoft - Vertigo"
   description: "Docker recently announced a partnership with MuleSoft that promises to enhance the digital transformation process for its customers. Read the full summary of this news here."
   canonical: "https://vertigo.com.br/en/docker-anuncia-parceria-com-mulesoft/"
-  ogImage: "/wp-content/uploads/2026/02/docker-anuncia-parceria-com-mulesoft.png"
+  ogImage: "2026/02/docker-anuncia-parceria-com-mulesoft.png"
   robots: "index, follow"
 ---
 
@@ -36,7 +36,7 @@ MuleSoft offers a "top-down" architectural approach, with design and deployment.
 
 The Docker approach is **“bottom-up”**when viewed from the perspective of application containerization, both in modernizing traditional applications and in creating new applications.
 
-![](/wp-content/uploads/2018/11/DOCKER-imagem.png)
+
 
 The combination of these two approaches, along with the proposed platform, tools, and methodology, allows both organizations to help your company modernize faster than ever before.
 
@@ -64,7 +64,7 @@ This allows the **Anypoint Platform** Provide an additional layer of security, o
 
 3) Improve the overall security, manageability, and monitoring capabilities of the application using the **DockerEnterprise** to manage container workloads and the MuleSoft Anypoint Platform to run and manage the application network.
 
-![](/wp-content/uploads/2018/11/DOCKER-imagem.png)
+
 With this partnership, Docker and MuleSoft promise a complete solution, tools, methodology, and know-how to execute a multifaceted approach to promote profound transformation in your business.
 
 A [Vertigo](/en/) is the only official partner of [Docker](/en/docker/) in Latin America and the company with the most successful Mulesoft platform implementation cases in Brazil.

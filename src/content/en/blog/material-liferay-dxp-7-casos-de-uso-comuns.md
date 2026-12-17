@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Below you will find the material \"7 Common Use Cases in Liferay DXP\", provided by Vertigo Tecnologia in partnership with Liferay. For over a decade, we've seen companies leverage the capabilities and flexibility of Liferay DXP to transform themselves into truly digital businesses. While DXPs are undeniably powerful, their flexibility can present the challenge of […]"
 categories: ["liferay"]
 tags: ["liferay", "liferay-dxp"]
-featuredImage: "/wp-content/uploads/2024/09/7-Casos-comuns-de-uso-liferay.jpg"
+featuredImage: "2024/09/7-Casos-comuns-de-uso-liferay.jpg"
 featuredImageAlt: "Liferay DXP, 7 casos para usar"
 seo:
   title: "Liferay DXP Material - 7 Common Use Cases - Vertigo"
   description: "See the material that demonstrates the 7 most common use cases for Liferay DXP. Ensure a modern and secure institutional portal."
   canonical: "https://vertigo.com.br/en/material-liferay-dxp-7-casos-de-uso-comuns/"
-  ogImage: "/wp-content/uploads/2024/09/7-Casos-comuns-de-uso-liferay.jpg"
+  ogImage: "2024/09/7-Casos-comuns-de-uso-liferay.jpg"
   robots: "index, follow"
 ---
 
@@ -37,7 +37,7 @@ With a unified solution for its customers:
 - Offer personalized experiences based on the behavior, roles, and preferences of your audience.
 - Integrate existing systems and services to deliver a streamlined customer experience.
 
-[![Vertigo Technology Success Story: Multinational Gas Company](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Vertigo Technology Success Story: Multinational Gas Company](../../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## **Making the customer experience easier**
 
@@ -120,7 +120,7 @@ Channel partners don't have to be a neglected, secondary character. Instead, the
 - Support for large global networks with granular roles and permissions.
 - Encouraging its adoption through easy self-service experiences.
 
-[![Vertigo Technology Case Study - Personal Hygiene Banner](/wp-content/uploads/2024/09/banner_case_higiene_pessoal.jpg)](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
+[](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
 ## **A partner for success**
 
@@ -151,7 +151,7 @@ To overcome this challenge, AGIA used [Liferay](/en/Liferay-DXP-for-insurance-co
 - To improve the website's usability, making the experience simple and optimized.
 - Launching over 300 websites in just 9 months.
 
-[![Vertigo Technology Case Study: Public Institution in Rio de Janeiro ](/wp-content/uploads/2024/09/Case_vertigo_instituicao_rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
+[](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## **Campus Portals**
 
@@ -183,7 +183,7 @@ Through business and technology solutions, the company aims to make a positive i
 
 For more information on the cases mentioned, download the complete material from the banner below.
 
-[![Vertigo Liferay success story](/wp-content/uploads/2024/09/banner_7_casos_comuns_liferay.jpg)](https://materiais.vertigo.com.br/ebook-7-casos-de-uso-comum-em-liferay)
+[![Vertigo Liferay success story](../../../assets/img/2024/09/banner_7_casos_comuns_liferay.jpg)](https://materiais.vertigo.com.br/ebook-7-casos-de-uso-comum-em-liferay)
 
 ## **How do I implement Liferay DXP in my company?**
 

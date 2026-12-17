@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Thanks to contributions from the open source community, the use of Kubernetes has flourished. Its popularity is so great that some professionals claim every company should use it. But what is the appeal of Kubernetes, and why has it become so popular? Kubernetes has extensive features, which adds power and complexity. This can be overwhelming […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "kubernetes", "multicloud", "nuvem", "seguranca", "ti-moderna", "transformacao-cloud-native", "vault"]
-featuredImage: "/wp-content/uploads/2021/01/kubernetes.png"
+featuredImage: "2021/01/kubernetes.png"
 seo:
   title: "How Kubernetes can reduce cloud complexity - Vertigo"
   description: "Kubernetes has extensive features, which adds both power and complexity. This can be overwhelming and a real obstacle for those who are just starting to use it."
   canonical: "https://vertigo.com.br/en/como-kubernetes-pode-reduzir-complexidade-da-nuvem/"
-  ogImage: "/wp-content/uploads/2021/01/kubernetes.png"
+  ogImage: "2021/01/kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -79,6 +79,6 @@ Rely on our expertise, in partnership with Docker, to help you adopt a Kubernete
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

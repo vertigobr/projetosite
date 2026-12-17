@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "We have already discussed in other articles the importance and benefits of adopting chatbots within the Digital Transformation process of companies. In addition to choosing experienced partners for implementation and understanding the functions that bots can provide for top leaders, we address another topic here: What is needed to implement a chatbot? The question may […]"
 categories: ["chatbot", "take-blip", "transformacao-digital"]
 tags: ["chatbot", "take-blip", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-necessario-para-implementar-um-chatbot-confira.png"
+featuredImage: "2026/02/o-que-e-necessario-para-implementar-um-chatbot-confira.png"
 seo:
   title: "What is needed to implement a chatbot? Check it out."
   description: "Learn what your company needs to implement an efficient chatbot. Read the article and stay up-to-date on IT news."
   canonical: "https://vertigo.com.br/en/o-que-e-necessario-para-implementar-um-chatbot-confira/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-necessario-para-implementar-um-chatbot-confira.png"
+  ogImage: "2026/02/o-que-e-necessario-para-implementar-um-chatbot-confira.png"
   robots: "index, follow"
 ---
 

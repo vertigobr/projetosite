@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "O setor de seguros e financeiro depende cada vez mais da integração de sistemas para oferecer serviços digitais completos, seguros e centrados no cliente. Essa integração só é possível graças às APIs, que funcionam como conectores entre instituições, plataformas e ecossistemas digitais. No entanto, apesar do papel central, a gestão de APIs ainda é fonte […]"
 categories: ["apis", "kong", "setor-financeiro"]
 tags: ["api", "kong", "setor-de-seguros", "setor-financeiro", "veecode"]
-featuredImage: "/wp-content/uploads/2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
+featuredImage: "2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
 featuredImageAlt: "APIs no setor de seguros e financeiro com a vertigo tecnologia"
 seo:
   title: "APIs no setor de seguros e financeiro inovação com a Vertigo Tecnologia"
   description: "Transforme a gestão de APIs no setor de seguros e financeiro com o VeeCode API Manager da Vertigo Tecnologia, baseado em Kong e integrado à VeeCode Platform."
   canonical: "https://vertigo.com.br/apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
+  ogImage: "2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
   robots: "index, follow"
 ---
 

@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "When we talk about graph databases, we are referring to a technology that has become increasingly popular among companies seeking to organize and analyze large volumes of data efficiently. However, with growing concerns about digital security, it is important to ensure that your data is protected. To achieve this, it is essential to adopt DevSecOps […]"
 categories: ["banco-de-dados", "devsecops", "neo4j"]
 tags: ["banco-de-dados-em-grafos", "devsecops", "neo4j"]
-featuredImage: "/wp-content/uploads/2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
+featuredImage: "2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
 featuredImageAlt: "Segurança Digital com a Neo4j: Protegendo um Banco de Dados em Grafos"
 seo:
   title: "Digital Security with Neo4j: Protecting a Graph Database - Vertigo"
   description: "Neo4j and Vertigo Tecnologia: Learn how to implement best practices for secure graph databases. Read more!"
   canonical: "https://vertigo.com.br/en/seguranca-digital-neo4j-banco-de-dados-em-grafos/"
-  ogImage: "/wp-content/uploads/2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
+  ogImage: "2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
   robots: "index, follow"
 ---
 

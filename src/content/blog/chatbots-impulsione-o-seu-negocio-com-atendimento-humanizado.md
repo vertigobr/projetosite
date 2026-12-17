@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Você já se perguntou a importância dos chatbots para a gerar excelência no atendimento e tornar a sua jornada especial para o cliente? Essa tendência está mais aquecida do que nunca, sendo o foco de muitas corporações ao redor do mundo. De acordo com o estudo feito pela Gartner, 85% das empresas irão aumentar ou […]"
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["chatbot", "take-blip"]
-featuredImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
+featuredImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
 seo:
   title: "Chatbots: impulsione o seu negócio com atendimento humanizado - Vertigo"
   description: "Sua empresa utiliza chatbots para realizar um atendimento humanizado? Saiba as vantagens em aplicar essa metodologia no seu negócio."
   canonical: "https://vertigo.com.br/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-  ogImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
+  ogImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
   robots: "index, follow"
 ---
 

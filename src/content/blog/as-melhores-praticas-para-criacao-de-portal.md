@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Se você já está convencido de que irá adotar uma Plataforma de Portal para criar ou melhorar a Experiência Digital do seu cliente, agora é hora de se inteirar sobre quais são os pontos mais importantes em seu planejamento, para que possa executar o projeto da melhor forma possível. Aqui na Vertigo, usamos fortemente o Liferay, […]"
 categories: ["plataformas-digitais"]
 tags: ["digital-platform", "experiencia-digital", "liferay", "liferay-portal", "plataforma-digital"]
-featuredImage: "/wp-content/uploads/2016/01/portais-1.png"
+featuredImage: "2016/01/portais-1.png"
 seo:
   title: "As melhores práticas para criação de Portal - Vertigo"
   description: "Se você já está convencido de que irá adotar uma Plataforma de Portal para criar ou melhorar a Experiência Digital do seu cliente, agora é hora de se inteirar sobre quais são os pontos mais importantes em seu planejamento, para que possa executar o projeto da melhor forma possível. Aqui na Vertigo, usamos fortemente o Liferay, [&hellip;]"
   canonical: "https://vertigo.com.br/as-melhores-praticas-para-criacao-de-portal/"
-  ogImage: "/wp-content/uploads/2016/01/portais-1.png"
+  ogImage: "2016/01/portais-1.png"
   robots: "index, follow"
 ---
 
@@ -64,7 +64,7 @@ Empresas muitas vezes cometem o erro de tomar uma abordagem “big bang” para 
 
 O ideal é produzir partes e submete-las a avaliação dos usuários. Isto irá assegurar que eles estão recebendo o que eles querem/necessitam.
 
-[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 5. Pense além do portal
 

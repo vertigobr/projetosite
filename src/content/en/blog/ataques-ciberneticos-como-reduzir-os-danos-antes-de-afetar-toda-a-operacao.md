@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "With the constant increase in digitalization, cybersecurity has become a major concern for businesses. Every day, new threats and vulnerabilities emerge that can result in significant losses for organizations, including the loss of sensitive data, downtime, damage to brand reputation, and increased costs. Cyberattacks can occur in various forms, including phishing, malware, ransomware, and denial […]"
 categories: ["blog"]
 tags: ["seguranca-digital"]
-featuredImage: "/wp-content/uploads/2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Cyberattacks: how to minimize damage before they affect your entire operation? - Vertigo"
   description: "With the constant increase in digitalization, cybersecurity has become a major concern for businesses. Every day, new threats and vulnerabilities emerge that can result in significant losses for organizations, including the loss of sensitive data, downtime, damage to brand reputation, and increased costs. Cyberattacks can […]"
   canonical: "https://vertigo.com.br/en/ataques-ciberneticos-como-reduzir-os-danos-antes-de-afetar-toda-a-operacao/"
-  ogImage: "/wp-content/uploads/2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/04/Ataques-ciberneticos_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

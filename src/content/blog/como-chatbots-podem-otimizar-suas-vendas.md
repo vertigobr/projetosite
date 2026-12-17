@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Você sabe a importância dos chatbots para sua estratégia de vendas? Vamos começar pelo princípio básico no mundo dos negócios, quase todas as vendas se iniciam através de uma conversa antes de prosseguir para os estágios finais. É nesse momento, que os chatbots se tornam poderosas ferramentas para ajudar na construção dos seus argumentos de […]"
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["api", "chatbot", "mensageria", "take-blip"]
-featuredImage: "/wp-content/uploads/2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
+featuredImage: "2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
 featuredImageAlt: "Como chatbots podem alavancar vendas"
 seo:
   title: "Como chatbots podem otimizar suas vendas? - Vertigo"
   description: "Veja como os chatbots podem otimizar as vendas da sua empresa. Acesse o nosso blog para ler mais conteúdos sobre tecnologia."
   canonical: "https://vertigo.com.br/como-chatbots-podem-otimizar-suas-vendas/"
-  ogImage: "/wp-content/uploads/2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
+  ogImage: "2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
   robots: "index, follow"
 ---
 

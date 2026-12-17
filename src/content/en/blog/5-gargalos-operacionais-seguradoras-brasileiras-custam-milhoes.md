@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The insurance sector in Brazil is experiencing a paradox that exposes the fragility of its operational structures. In 2024, companies in the segment recorded record revenue of R$ 207,6 billion, a growth of 10,2% compared to the previous year. But at the same time, net profit fell 4,1%, from R$ 37,4 billion to R$ 35,9 […]"
 categories: ["setor-de-seguros"]
 tags: ["api", "setor-de-seguros", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
+featuredImage: "2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
 featuredImageAlt: "5 gargalos de seguradoras brasileiras"
 seo:
   title: "5 operational bottlenecks in Brazilian insurance companies that cost millions."
   description: "Discover the 5 operational bottlenecks that cost Brazilian insurance companies millions and how technology can transform costs into growth."
   canonical: "https://vertigo.com.br/en/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
-  ogImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
+  ogImage: "2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
   robots: "index, follow"
 ---
 
@@ -67,7 +67,7 @@ This fragmentation also makes maintenance difficult. Updates need to be manually
 
 Furthermore, the lack of centralized governance prevents complete visibility into what is being executed, who is accessing which systems, and where the main operational or regulatory risk points are.
 
-[![Case study of CNP Seguradoras with Vertigo's involvement.](/wp-content/uploads/2026/02/banner_case_cnp.png)](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
+[![Case study of CNP Seguradoras with Vertigo's involvement.](../../../assets/img/2026/02/banner_case_cnp.png)](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
 
 ## **How CNP Seguradora overcame these bottlenecks with strategic technology.**
 

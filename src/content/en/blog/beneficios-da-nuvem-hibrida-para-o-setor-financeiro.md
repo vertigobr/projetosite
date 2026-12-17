@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "The financial sector began its Digital Transformation very cautiously. Currently, almost all banks use the cloud in some way, but few are exploring the full potential of this technology. To offer the benefits of hybrid cloud solutions, it is necessary to balance immediate business requirements with the provision of a consistent enterprise infrastructure. Hybrid cloud […]"
 categories: ["transformacao-cloud-native"]
 tags: ["adotar-devops", "conteineres-docker", "devops", "docker", "multi-cloud", "multicloud", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/02/Nuvem-hibrida.png"
+featuredImage: "2021/02/Nuvem-hibrida.png"
 seo:
   title: "Benefits of hybrid cloud for the financial sector - Vertigo"
   description: "A hybrid cloud is the combination of more than one public or private cloud. Using tools and technologies, it's possible to achieve unified management, orchestration, integration, and portability of workloads."
   canonical: "https://vertigo.com.br/en/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2021/02/Nuvem-hibrida.png"
+  ogImage: "2021/02/Nuvem-hibrida.png"
   robots: "index, follow"
 ---
 
@@ -63,6 +63,6 @@ Get fully portable applications between public and private clouds without needin
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

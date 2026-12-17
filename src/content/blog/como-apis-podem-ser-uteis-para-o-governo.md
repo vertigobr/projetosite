@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A conectividade é algo realmente impressionante e está cada vez mais disseminada no mundo. Através dela, conseguimos comprar, publicar, comentar e realizar tantas outras funções que facilitam nossa rotina pessoal e profissional, virtualmente. Fazemos isso de qualquer lugar, seja a partir do nosso computador ou de dispositivos móveis. As APIs do Governo fazem com que tenhamos […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-e-governo", "api-federal", "api-governo-federal", "carioca-digital", "educacao", "transparencia"]
-featuredImage: "/wp-content/uploads/2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
+featuredImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
 seo:
   title: "O Governo e suas APIs - Elas também são úteis para o setor público!"
   description: "Com os avanços da informação dentro da iniciativa privada, podemos destacar algumas APIs do Governo que utilizam dados interessantes que podem ajudar no planejamento estratégico da sociedade e empresas. Saiba tudo sobre o assunto aqui!"
   canonical: "http://blog.vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/"
-  ogImage: "/wp-content/uploads/2026/02/como-apis-podem-ser-uteis-para-o-governo.png"
+  ogImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo.png"
   robots: "index, follow"
 ---
 
@@ -78,6 +78,6 @@ Que tal saber mais sobre isso? Abaixo vamos listar alguns conteúdos que são fu
 
 Fique à vontade para comentar sobre os conteúdos apresentados na caixa abaixo. Que tal aprender ainda mais? **Baixe o nosso paper e veja como uma Estratégia de APIs pode ajudar a criar uma visão 360 do cliente e impactar radicalmente os resultados da companhia.**
 
-[![Criando uma Visao Unica CTA](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Criando uma Visao Unica CTA](../../assets/img/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---

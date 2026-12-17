@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A computação em nuvem desempenha um papel fundamental na transformação digital, oferecendo escalabilidade, acessibilidade, segurança e produtividade para processos empresariais. Contudo, os custos associados à nuvem podem ser um desafio para as empresas. Como, então, gerir esses custos de forma a manter os benefícios e vantagens da nuvem? À medida que as empresas buscam otimizar […]"
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
+featuredImage: "2023/08/BLOG_IMAGEM_custo.png"
 seo:
   title: "Custo Elevado de Operações: Otimização de Despesas e Recursos na Nuvem - Vertigo"
   description: "Custo elevado de operações: otimização de despesas e recursos na nuvem. Veja como otimizar. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
-  ogImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
+  ogImage: "2023/08/BLOG_IMAGEM_custo.png"
   robots: "index, follow"
 ---
 

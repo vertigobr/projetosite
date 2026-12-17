@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "International Women's Day is celebrated on March 8th, and this commemorative date symbolizes women's struggle for equality in a structurally patriarchal society. Furthermore, it represents a milestone in the feminist fight for respect, equal working conditions to those of men, and the fight against violence against women. We asked some of our female employees what […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
+featuredImage: "2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
 seo:
   title: "International Women's Day: Discover the journey and achievements of Vertigo's female employees - Vertigo"
   description: "International Women's Day is celebrated on March 8th, and this commemorative date symbolizes women's struggle for equality in a structurally patriarchal society. Furthermore, it represents a milestone in the feminist fight for respect, equal working conditions to men, and the fight against violence against women."
   canonical: "https://vertigo.com.br/en/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo/"
-  ogImage: "/wp-content/uploads/2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
+  ogImage: "2026/02/dia-internacional-da-mulher-conheca-a-trajetoria-e-a-superacao-de-colaboradoras-da-vertigo.jpg"
   robots: "index, follow"
 ---
 
@@ -28,7 +28,7 @@ Below are some of the stories that represent the women of Vertigo and so many ot
 
 ## Testimonials from Vertigo collaborators
 
-**![](/wp-content/uploads/2022/03/claudia-meire-235x300.jpg)Name: Claudia Mere** 
+**Name: Claudia Mere** 
 
 **Role: Project Coordinator** 
 
@@ -54,7 +54,7 @@ In different groups and organizations, friction and discomfort still exist, and 
 
 * * *
 
-**![](/wp-content/uploads/2022/03/fernanda-araujo-300x297.jpg)Name: Fernanda Araujo** 
+**Name: Fernanda Araujo** 
 
 **Role: Project Coordinator** 
 
@@ -70,7 +70,7 @@ If you, the reader of this message, are a woman interested in entering this mark
 
 * * *
 
-**![](/wp-content/uploads/2022/03/cristiane-portugal-191x300.jpg)Name: Cristiane Portugal**
+**Name: Cristiane Portugal**
 
 **Role: Project Manager** 
 
@@ -84,7 +84,7 @@ Come to the IT field without fear, because your place is already yours!
 
 * * *
 
-**![](/wp-content/uploads/2022/03/jessica-silva-225x300.jpg)Name: Jessica Silva**
+**Name: Jessica Silva**
 
 **Role: Project Coordinator**
 
@@ -100,7 +100,7 @@ My greatest wish is that we women can reach high-level positions in the technolo
 
 * * *
 
-**![](/wp-content/uploads/2022/03/Lizandra-253x300.jpg)Name: Lizandra Duarte** 
+**Name: Lizandra Duarte** 
 
 **Role: Project Coordinator**
 
@@ -120,7 +120,7 @@ When we act outside our comfort zone, growth, satisfaction, and well-being certa
 
 * * *
 
-**![](/wp-content/uploads/2022/03/Priscila-Madeira-300x220.jpg)Name: Priscila Madeira** 
+**Name: Priscila Madeira** 
 
 **Job Title: Director of Operations**
 
@@ -144,7 +144,7 @@ Make the most of learning opportunities; many companies are encouraging female p
 
 * * *
 
-**![](/wp-content/uploads/2022/03/Daniella-Barros-271x300.jpg)Name: Daniela Barros**  
+**Name: Daniela Barros**  
 
 **Role: Project Manager**
 
@@ -162,7 +162,7 @@ Over the years, I've discovered that I can make the most of the resources we wom
 
 * * *
 
-**![](/wp-content/uploads/2022/03/Priscila-Bacelar-300x297.jpg)Name: Priscila Bacelar**
+**Name: Priscila Bacelar**
 
 **Job Title: Human Resources Specialist**
 

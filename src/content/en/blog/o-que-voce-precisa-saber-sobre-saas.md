@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "SaaS ( Software as a Service ) is part of the daily routine for many companies and is only expected to grow even more – driven by increasing market demand. We can say that the SaaS model has played an important role in the revolution of user consumption patterns. Increasingly, people are seeking pay per […]"
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["cloud", "novidades", "saas", "vertigo"]
-featuredImage: "/wp-content/uploads/2019/02/SaaS.png"
+featuredImage: "2019/02/SaaS.png"
 seo:
   title: "Everything you need to know about SaaS - Software as a Service"
   description: "SaaS (Software as a Service) is part of the routine of many companies and is only expected to grow even more – driven by increasing market demand. In this content, we will discuss what SaaS is and what real benefits this model has brought, both to the corporate world and to users."
   canonical: "https://vertigo.com.br/en/o-que-voce-precisa-saber-sobre-saas/"
-  ogImage: "/wp-content/uploads/2019/02/SaaS.png"
+  ogImage: "2019/02/SaaS.png"
   robots: "index, follow"
 ---
 
@@ -44,7 +44,7 @@ The concept of Software as a Service emerged in the early 2000s as a major innov
 The CRM market has transitioned from a large, complex on-premise deployment to a cloud-based service at an unexpectedly rapid pace. By the end of the decade, emerging SaaS offerings existed for almost every type of application, with new competitors appearing every day.
 
 Today, the SaaS, PaaS, and IaaS triad is part of the reality of corporate IT and is a vibrant market, still full of opportunities.
-![](/wp-content/uploads/2019/02/what-is-saas.png)
+![](../../../assets/img/2019/02/what-is-saas.png)
 
 ## Examples of SaaS
 

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Time is running faster and faster, and with it new technologies emerge while others become obsolete. Therefore, the need for any company to become digital is only growing! This digital acceleration is quite recent, since less than a decade ago organizations were focused on improving the data mining and virtual collaboration in their Traditional IT. […]"
 categories: ["transformacao-cloud-native"]
 tags: ["devops", "devsecops", "multicloud", "ti-moderna", "ti-tradicional", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/10/blog-5-1.png"
+featuredImage: "2020/10/blog-5-1.png"
 seo:
   title: "Transform your corporate IT into an enabler of innovation with Cloud Native - Vertigo"
   description: "The cloud-native approach requires investment and a new way of thinking, with new development paradigms. Learn more about Cloud Native!"
   canonical: "https://vertigo.com.br/en/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/"
-  ogImage: "/wp-content/uploads/2020/10/blog-5-1.png"
+  ogImage: "2020/10/blog-5-1.png"
   robots: "index, follow"
 ---
 
@@ -117,6 +117,6 @@ Did you like our content? [Talk to one of our experts](/en/us/) to discover how 
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)
+[![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Thinking about the future of IT is a constant challenge for managers worldwide; staying connected to key trends with the potential to change the routines of these professionals and revolutionize internal processes is essential if your company wants to remain competitive. So, we've listed the main IT challenges for you to keep an eye on. […]"
 categories: ["blog", "gestao-de-performance-digital", "mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "apm", "integracao-de-sistema", "monitorar-aplicacao", "monitorar-performance"]
-featuredImage: "/wp-content/uploads/2026/02/5-principais-desafios-tecnologia-o-segundo-e-urgente-2.jpg"
+featuredImage: "2026/02/5-principais-desafios-tecnologia-o-segundo-e-urgente-2.jpg"
 seo:
   title: "5 main IT challenges (The second one is urgent!)"
   description: "Thinking about the future of IT is a constant challenge for managers worldwide; staying connected to key trends with the potential to change the routines of these professionals and revolutionize internal processes is essential if your company wants to remain competitive."
   canonical: "https://vertigo.com.br/en/5-principais-desafios-tecnologia-o-segundo-e-urgente/"
-  ogImage: "/wp-content/uploads/2026/02/5-principais-desafios-tecnologia-o-segundo-e-urgente-2.jpg"
+  ogImage: "2026/02/5-principais-desafios-tecnologia-o-segundo-e-urgente-2.jpg"
   robots: "index, follow"
 ---
 

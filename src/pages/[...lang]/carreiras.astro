@@ -7,6 +7,7 @@ import PageHero from "../../components/ds/PageHero.astro";
 import Section from "../../components/ds/Section.astro";
 import Button from "../../components/ds/Button.astro";
 import Badge from "../../components/ds/Badge.astro";
+import Img from "../../components/ds/Img.astro";
 import CareerIconCard from "../../components/ds/CareerIconCard.astro";
 import LogoDriven from "../../components/ds/LogoDriven.astro";
 import ContactCta from "../../components/ds/ContactCta.astro";
@@ -18,7 +19,7 @@ const lang = langOf(Astro.url);
 const en = lang === "en";
 const page = await pageAt("/carreiras/", lang);
 const T = <A,>(pt: A, e: A) => (en ? e : pt);
-const drivenImg = "/wp-content/uploads/2026/02/vertigo-driven-pg-carreiras.jpeg";
+const drivenImg = "2026/02/vertigo-driven-pg-carreiras.jpeg";
 
 const motivos = [
   { icon: "verified", title: T("Cultura que cuida e desafia", "A culture that cares and challenges."), text: T("Você é apoiado como pessoa e provocado como profissional.", "You are supported as a person and challenged as a professional.") },
@@ -107,7 +108,7 @@ const beneficios = [
 
   <Section tone="subtle">
     <div class="driven">
-      <img src={drivenImg} alt="Vertigo Driven" loading="lazy" width="627" height="470" />
+      <Img src={drivenImg} alt="Vertigo Driven" widths={[480, 627, 1254]} sizes="(min-width: 1024px) 627px, 100vw" />
       <div class="copy">
         <LogoDriven height={36} />
         <Badge tone="blue">{T("Mentalidade", "Mindset")}</Badge>
@@ -153,7 +154,7 @@ const beneficios = [
   @media (min-width: 1024px) { .three { grid-template-columns: repeat(3, 1fr); } }
   .driven { display: grid; gap: var(--space-8); align-items: center; margin-bottom: var(--space-12); }
   @media (min-width: 900px) { .driven { grid-template-columns: 1fr 1fr; gap: var(--space-16); } }
-  .driven img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+  .driven :global(img) { width: 100%; height: auto; border-radius: var(--radius-lg); }
   .copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
   .copy > * { margin: 0; }
 </style>

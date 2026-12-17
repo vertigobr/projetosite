@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "iPaaS is an essential solution for banks and fintechs seeking to modernize their operations and overcome challenges related to systems integration. Financial institutions often work with robust but inflexible legacy systems that hinder the innovation and agility needed in today's market. These systems, which were once the foundation of financial operations, now face limitations in […]"
 categories: ["ia", "ipaas", "setor-financeiro"]
 tags: ["digibee", "ipaas", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/02/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios.jpg"
+featuredImage: "2026/02/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios.jpg"
 seo:
   title: "How iPaaS Optimizes Banking System Integration"
   description: "Learn how iPaaS can benefit the financial sector through integrations and the help of artificial intelligence. Read more!"
   canonical: "https://vertigo.com.br/en/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios/"
-  ogImage: "/wp-content/uploads/2026/02/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios.jpg"
+  ogImage: "2026/02/como-o-ipaas-otimiza-a-integracao-de-sistemas-bancarios.jpg"
   robots: "index, follow"
 ---
 

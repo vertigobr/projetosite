@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Vertigo Tecnologia and Neo4j have formed a partnership that will offer the market graph oriented data analysis solutions for the development of high performance applications. Rio de Janeiro, September 2023 Vertigo Tecnologia , a Brazilian Digital Transformation consultancy with over two decades of experience, has formed a partnership with Neo4j , a leading company in […]"
 categories: ["nao-categorizado"]
 tags: ["grafos", "neo4j", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
+featuredImage: "2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
 seo:
   title: "Vertigo Tecnologia and Neo4j announce partnership in data analytics - Vertigo"
   description: "Vertigo Tecnologia and Neo4j announce a partnership in data analytics. Find out how your company can achieve better results right away."
   canonical: "https://vertigo.com.br/en/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
+  ogImage: "2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
   robots: "index, follow"
 ---
 

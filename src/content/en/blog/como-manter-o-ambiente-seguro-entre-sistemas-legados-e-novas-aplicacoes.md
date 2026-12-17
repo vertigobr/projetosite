@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Currently, companies face an increasing challenge regarding the security of their information systems. Managing environments that combine legacy systems and new applications can bring numerous risks, both to security and to the efficiency of processes. It is important to understand that information security is one of the main pillars for the success of a business, […]"
 categories: ["blog"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
+featuredImage: "2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
 seo:
   title: "How to maintain a secure environment between legacy systems and new applications - Vertigo"
   description: "Currently, companies face an increasing challenge regarding the security of their information systems. Managing environments that combine legacy systems and new applications can bring numerous risks, both to security and to the efficiency of processes. It is important to understand that information security is one of the main […]"
   canonical: "https://vertigo.com.br/en/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes/"
-  ogImage: "/wp-content/uploads/2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
+  ogImage: "2026/02/como-manter-o-ambiente-seguro-entre-sistemas-legados-e-novas-aplicacoes.jpg"
   robots: "index, follow"
 ---
 

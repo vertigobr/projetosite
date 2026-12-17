@@ -5,10 +5,9 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node tools/prune-originals.mjs",
     "preview": "astro preview",
     "check:routes": "node tools/check-routes.mjs",
-    "extract": ".venv/bin/python tools/extract_home.py && .venv/bin/python tools/extract_pages.py",
     "check:tokens": "node tools/check-tokens.mjs"
   },
   "dependencies": {

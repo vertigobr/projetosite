@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Application containerization is a growing trend as agile software development methods, DevOps, and containerized microservices become more established . However, many IT teams have questions about how to implement a successful container strategy. Therefore, we have prepared this article with the purpose of sharing best practices for a good application containerization strategy . Are you […]"
 categories: ["blog", "devops"]
 tags: ["conteiner", "conteineres-docker", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
+featuredImage: "2026/02/estrategia-de-container.png"
 seo:
   title: "How to build a successful container strategy - Vertigo"
   description: "Application containerization is growing rapidly as agile software development methods, DevOps, and containerized microservices become more established. However, many IT teams have questions about how to implement a successful container strategy. Learn about best practices here."
   canonical: "https://vertigo.com.br/en/estrategia-de-container/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
+  ogImage: "2026/02/estrategia-de-container.png"
   robots: "index, follow"
 ---
 
@@ -74,7 +74,7 @@ So, did you like these tips?
 
 If so, be sure to check out the ebook below with the main questions that IT leaders have about Docker!
 
-[![O que os lideres de TI querem saber sobre Docker CTA 1](/wp-content/uploads/2018/10/O-que-os-lideres-de-TI-querem-saber-sobre-Docker-CTA-1.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *
 

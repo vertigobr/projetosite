@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Arquitetura de Microsserviços é um modelo que vem ganhando força e popularidade em empresas com equipes de desenvolvimento de todos os tamanhos. Embora o termo esteja “em alta”, muitos líderes de TI ainda não têm clareza sobre o que são microsserviços e como a adoção de uma arquitetura de microsserviços pode beneficiar a TI de […]"
 categories: ["blog", "microsservicos"]
 tags: ["api-led-connectivity", "arquitetura-de-microsservicos", "devops", "microservices", "microsservicos", "mulesoft", "soa"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-sao-microsservicos.jpg"
+featuredImage: "2026/02/o-que-sao-microsservicos.jpg"
 seo:
   title: "Você sabe o que são e para o que servem os microsserviços?"
   description: "Embora o termo esteja “em alta”, muitos líderes de TI ainda não têm clareza sobre o que são microsserviços e como a adoção de uma arquitetura de microsserviços pode beneficiar a TI de sua empresa. Leia este artigo e aprenda de uma vez por todas o que são microsserviços e quais os seus benefícios."
   canonical: "https://vertigo.com.br/o-que-sao-microsservicos/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-sao-microsservicos.jpg"
+  ogImage: "2026/02/o-que-sao-microsservicos.jpg"
   robots: "index, follow"
 ---
 
@@ -30,7 +30,7 @@ Neste artigo, vamos entender melhor o que são os microsserviços e como eles aj
 
 Imagine que uma aplicação é um quebra-cabeças grande e complexo, no qual todas as peças são importantes para o todo. Cada pecinha seria um microsserviço que, apesar da individualidade (tamanho, forma e etc), precisa estar conectada às outras para que juntas completem o quebra-cabeças.
 
-![](/wp-content/uploads/2019/02/microsservicos-2.png)
+
 
 Aprofundando mais o entendimento, podemos definir que os microsserviços são uma nova maneira de criar aplicações, onde as aplicações são divididas em serviços menores e independentes, que não precisam de uma linguagem de programação específica. Ou seja, as equipes de desenvolvimento podem usar as ferramentas de linguagem com as quais se sentem mais confortáveis ​​e ainda obter sinergia no processo de desenvolvimento de aplicações.
 
@@ -50,7 +50,7 @@ Estas tecnologias podem ser usadas em conjunto com ferramentas de conteinerizaç
 
 Combinando isso, cria-se um ambiente de desenvolvimento que se concentra mais na colaboração do que na governança de código, resultando em maior produtividade.
 
-![](/wp-content/uploads/2019/02/estrutura-de-microsservicos.png)
+
 
 ## O que é uma arquitetura de microsserviços?
 
@@ -62,7 +62,7 @@ Os microsserviços podem ser alinhados com a migração para ofertas baseadas em
 
 Além disto, uma arquitetura baseada em microsserviços mostra-se útil para implementações de nuvem pública, privada e híbrida, em que o conceito de usar uma coleção de pequenos serviços independentes pode ser acessado usando uma interface leve, como uma API RESTful.
 
-![](/wp-content/uploads/2019/02/arquitetura-de-microsservicos.png)
+![](../../assets/img/2019/02/arquitetura-de-microsservicos.png)
 
 ## Arquitetura de microsserviços é baseada em SOA?
 

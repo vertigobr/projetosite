@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Quando falamos sobre Terraform, nos referimos a uma ferramenta de software livre capaz de gerar uma “infraestrutura como código” (IaC), solução essa criada pela HashiCorp. A Vertigo Tecnologia já implementou o Terraform em clientes internacionais como no case de sucesso da Privacy Dynamics, uma startup americana especializada em proteção de dados, que foi capaz de […]"
 categories: ["cloud-native", "hashicorp", "nao-categorizado"]
 tags: ["cloud", "terraform"]
-featuredImage: "/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "Terraform Cloud"
 seo:
   title: "Terraform Cloud: Por que usar? - Vertigo"
   description: "Veja porque utilizar o Terraform Cloud e saiba quais vantagens a sua empresa terá após a atualização do serviço. Leia mais!"
   canonical: "https://vertigo.com.br/terraform-cloud-por-que-usar/"
-  ogImage: "/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

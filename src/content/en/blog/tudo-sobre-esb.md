@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "One of the most popular technologies for solving system integration problems is ESB (Enterprise Service Bus). This technology operates at the service orchestration layer, in SOA (Service Oriented Architecture) oriented architectures. Although the trend is for this technology to gradually be replaced by the microservices model, ESB is far from being a legacy. On the […]"
 categories: ["blog", "plataformas-de-integracao"]
 tags: ["esb", "esb-mulesoft", "integracao-de-sistemas", "mulesoft-anypoint-platform", "soa"]
-featuredImage: "/wp-content/uploads/2019/02/ESB-2.png"
+featuredImage: "2019/02/ESB-2.png"
 seo:
   title: "Everything you need to know about the best ESB tool."
   description: "Learn about one of the most popular technologies for solving system integration problems, ESB (Enterprise Service Bus), in this comprehensive article. Understand how to choose the best ESB tool. Watch a demonstration of Mule ESB."
   canonical: "https://vertigo.com.br/en/tudo-sobre-esb/"
-  ogImage: "/wp-content/uploads/2019/02/ESB-2.png"
+  ogImage: "2019/02/ESB-2.png"
   robots: "index, follow"
 ---
 
@@ -38,7 +38,7 @@ The concept of ESB (Enterprise Support Branch) arose from the need to obtain an 
 
 Integration without the right tools is complicated. Many companies implement custom integration to solve the challenge of creating seamless connectivity. This method requires a developer to create **point-to-point integrations** between applications and services. As a business grows and the number of integrations increases, the point-to-point architecture or "spaghetti code" becomes complex, fragile, and expensive to maintain.
 
-![](/wp-content/uploads/2019/02/arquitetura-espaguete-768x432-1.png)
+![](../../../assets/img/2019/02/arquitetura-espaguete-768x432-1.png)
 
 ## What does an ESB tool do?
 
@@ -81,7 +81,7 @@ An ESB prevents developer rework, reduces system downtime, decreases troubleshoo
 
 With all these benefits, many IT leaders are able to justify the ESB not as a cost, but as an investment, since it is possible to calculate the **positive ROI of the tool**.
 
-![](/wp-content/uploads/2019/02/ESB.png)
+![](../../../assets/img/2019/02/ESB.png)
 
 ## Getting to know the Mule ESB better
 
@@ -109,19 +109,19 @@ Most organizations want to increase agility by reducing the time to launch new i
 
 The image below shows Anypoint Studio, where integrations that run on the ESB are developed.
 
-![](/wp-content/uploads/2019/02/esb-anypoint.png)
+![](../../../assets/img/2019/02/esb-anypoint.png)
 
 With MuleSoft's ESB, it's possible to generate a workflow, for example, to create a user account.
 
-![](/wp-content/uploads/2019/02/ESB-accounts-for-user.png)
+![](../../../assets/img/2019/02/ESB-accounts-for-user.png)
 
 Here's a snippet of an integration that finds the price of products using the item ID.
 
-![](/wp-content/uploads/2019/02/ESB-find-price.png)
+![](../../../assets/img/2019/02/ESB-find-price.png)
 
 In this other screen, we present an integration snippet that returns shipping packets for an order.
 
-![](/wp-content/uploads/2019/02/ESB-load-Package-for-orders.png)
+![](../../../assets/img/2019/02/ESB-load-Package-for-orders.png)
 
 To better illustrate this, we've created a video with an example of an integration flow done in Anypoint Studio.
 

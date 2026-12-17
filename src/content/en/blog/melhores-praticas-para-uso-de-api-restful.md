@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Representational State Transfer REST is a software architecture model used in the development of online services known as RESTful Web Services. In terms of RESTful API Specifically, the API is merely the surface layer of the underlying service: what end users see and interact with, the front end that transmits the entered data to the […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "api-rest", "api-restful", "apis", "estrategia-soa", "kong", "rest", "soa"]
-featuredImage: "/wp-content/uploads/2021/02/869683e77646455c99958694fc1b6d78_original.png"
+featuredImage: "2021/02/869683e77646455c99958694fc1b6d78_original.png"
 seo:
   title: "Best practices for using RESTful APIs - Vertigo"
   description: "A RESTful API is the intermediary layer between these resources and the end user, which can be accessed through web browsers."
   canonical: "https://vertigo.com.br/en/melhores-praticas-para-uso-de-api-restful/"
-  ogImage: "/wp-content/uploads/2021/02/869683e77646455c99958694fc1b6d78_original.png"
+  ogImage: "2021/02/869683e77646455c99958694fc1b6d78_original.png"
   robots: "index, follow"
 ---
 

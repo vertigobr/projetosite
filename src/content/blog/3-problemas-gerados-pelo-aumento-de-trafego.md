@@ -13,7 +13,7 @@ seo:
   title: "3 problemas gerados pelo aumento do volume de tráfego"
   description: "O que ocorre quando já um aumento do volume de tráfego no site ou aplicação? Leia o nosso blog e entenda! Assine a newsletter."
   canonical: "https://vertigo.com.br/3-problemas-gerados-pelo-aumento-de-trafego/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 

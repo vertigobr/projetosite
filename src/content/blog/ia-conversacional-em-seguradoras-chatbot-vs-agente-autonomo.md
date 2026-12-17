@@ -9,12 +9,12 @@ author: "Marketing Vertigo"
 excerpt: "O atendimento ao segurado carrega uma expectativa que cresceu mais rápido do que a maioria das operações consegue acompanhar: resposta imediata, contextualizada e sem repetição de informação, em qualquer canal. Chatbots resolveram parte desse problema, mas resolveram a parte mais simples. O avanço seguinte depende de uma arquitetura diferente, capaz de sustentar agentes autônomos com […]"
 categories: ["agentes-de-ia", "setor-de-seguros"]
 tags: ["agentes-de-ia", "ia", "seguradoras"]
-featuredImage: "/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg"
+featuredImage: "2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg"
 seo:
   title: "IA conversacional em seguradoras: como sair do chatbot reativo para o agente com contexto - Vertigo"
   description: "Descubra como a IA conversacional em seguradoras evolui do chatbot de script fixo para agentes autônomos com contexto e governança."
   canonical: "https://vertigo.com.br/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/"
-  ogImage: "/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg"
+  ogImage: "2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg"
   robots: "index, follow"
 ---
 

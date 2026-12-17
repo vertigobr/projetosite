@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "A integração entre ferramentas inteligência artificial generativa (GenAI) e as soluções de banco de dados estão transformando fundamentalmente a abordagem no desenvolvimento de aplicações em um cenário de transformação digital. Com a recente introdução da GenAI Stack, fruto de uma colaboração inovadora entre Neo4j, Docker, LangChain e Ollama, surgem horizontes completamente novos, simplificando e aprimorando […]"
 categories: ["ia", "neo4j"]
 tags: ["banco-de-dados", "ia", "inteligencia-artificial", "neo4j"]
-featuredImage: "/wp-content/uploads/2026/02/nova-genai-stack-para-desenvolvedores.jpg"
+featuredImage: "2026/02/nova-genai-stack-para-desenvolvedores.jpg"
 seo:
   title: "Nova GenAI Stack para Desenvolvedores. O Poder da Inteligência Artificial Generativa - Vertigo"
   description: "Conheça a nova GenAI Stack desenvolvida pela Neo4j em colaboração com os parceiros Neo4j, LangChain e Ollama. Leia mais!"
   canonical: "https://vertigo.com.br/nova-genai-stack-para-desenvolvedores/"
-  ogImage: "/wp-content/uploads/2026/02/nova-genai-stack-para-desenvolvedores.jpg"
+  ogImage: "2026/02/nova-genai-stack-para-desenvolvedores.jpg"
   robots: "index, follow"
 ---
 
@@ -54,7 +54,7 @@ Emil Eifrem, CEO & Co-Founder, Neo4j, Inc, destacou alguns pontos sobre a GenAI 
 
 – A GenAI Stack já está configurada para ajudá-lo a usar a arquitetura de [Retrieval Augmented Generation](https://neo4j.com/developer-blog/genai-app-how-to-build/) (RAG) para aplicações LLM, que, em sua opinião, é a maneira mais fácil de integrar um LLM em um aplicativo e dar a ele acesso aos seus próprios dados.
 
-![](/wp-content/uploads/2023/11/genai-stack-support-agent-768x432-1.png)
+
 
 Imagem original por Neo4j
 
@@ -88,7 +88,7 @@ Ele é composto por diversas configurações, especificamente concebidas para at
 
 Entre seus elementos, destacam-se os LLMs de código aberto, pré-configurados via Ollama, o banco de dados de grafo e os grafos de conhecimento da Neo4j, a orquestração LangChain, bem como uma série de ferramentas de suporte, modelos de código, diretrizes práticas e melhores práticas do GenAI.
 
-![](/wp-content/uploads/2023/11/docker-learning-center-768x412-1.png)
+
 
 Imagem original por Neo4j
 

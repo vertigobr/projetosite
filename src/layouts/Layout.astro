@@ -7,7 +7,7 @@ import SiteHeader from "../components/ds/SiteHeader.astro";
 import SiteFooter from "../components/ds/SiteFooter.astro";
 import WhatsAppButton from "../components/ds/WhatsAppButton.astro";
 import { site } from "../data/site";
-import chrome from "../../data/site-chrome.json";
+import { ogImageUrl } from "../lib/img";
 import { langOf, pathIn, ui } from "../lib/i18n";
 
 export interface Seo { title?: string; description?: string; canonical?: string; ogImage?: string; robots?: string }
@@ -16,7 +16,7 @@ interface Props { title: string; seo?: Seo; type?: "website" | "article"; publis
 const { title, seo = {}, type = "website", publishedTime, modifiedTime } = Astro.props;
 const pageTitle = seo.title ?? `${title} - ${site.name}`;
 const canonical = seo.canonical ?? new URL(Astro.url.pathname, site.url).href;
-const ogImage = seo.ogImage ? new URL(seo.ogImage, site.url).href : undefined;
+const ogImage = seo.ogImage ? await ogImageUrl(seo.ogImage) : undefined;
 const lang = langOf(Astro.url);
 const t = ui(lang);
 const alternates = [
@@ -24,7 +24,11 @@ const alternates = [
   { hreflang: "en-US", href: new URL(pathIn("en", Astro.url.pathname), site.url).href },
   { hreflang: "x-default", href: new URL(pathIn("pt", Astro.url.pathname), site.url).href },
 ];
-const icons = (chrome as { icons?: { rel: string; href: string; sizes?: string | null }[] }).icons ?? [];
+const icons = [
+  { rel: "icon", href: "/favicon/favicon-32.png", sizes: "32x32" },
+  { rel: "icon", href: "/favicon/favicon-192.png", sizes: "192x192" },
+  { rel: "apple-touch-icon", href: "/favicon/apple-touch-icon.png", sizes: undefined },
+];
 ---
 <!doctype html>
 <html lang={t.htmlLang}>
@@ -46,7 +50,7 @@ const icons = (chrome as { icons?: { rel: string; href: string; sizes?: string |
     {publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
     {modifiedTime && <meta property="article:modified_time" content={modifiedTime.toISOString()} />}
     <meta name="twitter:card" content="summary_large_image" />
-    {icons.map((i) => <link rel={i.rel} href={i.href} sizes={i.sizes ?? undefined} />)}
+    {icons.map((i) => <link rel={i.rel} href={i.href} sizes={i.sizes} />)}
     {import.meta.env.PROD && (
       <script is:inline define:vars={{ gtm: site.gtm }}>
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtm);

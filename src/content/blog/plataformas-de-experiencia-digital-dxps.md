@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "As Plataformas de Experiência Digital (DXP Platform) são uma evolução das Plataformas de Portais e dos ainda tradicionais Sistemas de Gerenciamento de Conteúdo (CMS). São uma resposta tecnológica à crescente demanda por personalização na experiência do usuário e também por uma maior gestão ponta a ponta da jornada online do cliente. Toda vez que você acessa […]"
 categories: ["blog", "gestao-de-performance-digital", "plataformas-digitais"]
 tags: ["liferay-dxp-7-1", "plataforma-de-experiencia-digital", "plataforma-de-portal", "plataforma-dxp"]
-featuredImage: "/wp-content/uploads/2018/09/dxp2.png"
+featuredImage: "2018/09/dxp2.png"
 seo:
   title: "Você sabe o que são Plataformas de Experiência Digital (DXP Platform)?"
   description: "As Plataformas de Experiência Digital (DXP Platform), são uma evolução das Plataformas de Portais e dos ainda tradicionais Sistema de Gerenciamento de Conteúdo (CMS). Confira aqui tudo o que você precisa saber sobre Plataformas DXP e o que podem fazer pelo seu negócio."
   canonical: "https://vertigo.com.br/plataformas-de-experiencia-digital-dxps/"
-  ogImage: "/wp-content/uploads/2018/09/dxp2.png"
+  ogImage: "2018/09/dxp2.png"
   robots: "index, follow"
 ---
 

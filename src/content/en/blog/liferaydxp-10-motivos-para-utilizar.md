@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Digital transformation is increasingly present in companies' growth and innovation strategies, and for this, having a robust and flexible platform is essential. Considering this context, Liferay DXP (Digital Experience Platform) is a solution widely adopted by global companies to optimize customer experience, integrate systems, and streamline processes. In this blog, we'll explore 10 reasons why […]"
 categories: ["liferay"]
 tags: ["dxp", "liferay"]
-featuredImage: "/wp-content/uploads/2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
+featuredImage: "2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
 seo:
   title: "Liferay DXP - 10 reasons to use it in your company - Vertigo"
   description: "Does your company want to reduce costs and optimize results? Check out 10 reasons to use Liferay DXP and modernize your portal and customer service!"
   canonical: "https://vertigo.com.br/en/liferaydxp-10-motivos-para-utilizar/"
-  ogImage: "/wp-content/uploads/2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
+  ogImage: "2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
   robots: "index, follow"
 ---
 
@@ -46,7 +46,7 @@ The ability to integrate systems is crucial for digital transformation, and Life
 
 With it, you can unify all your systems and data on a single platform, easily connecting third-party software and legacy technologies without having to worry about incompatibilities.
 
-[![Vertigo Technology Success Story: Multinational Gas Company](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Vertigo Technology Success Story: Multinational Gas Company](../../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## 5\. Advanced Personalization and Segmentation
 
@@ -66,7 +66,7 @@ Liferay DXP is highly versatile, allowing its application in different scenarios
 
 Liferay DXP is not just a platform for portals and content. It also offers advanced e-commerce capabilities, allowing your company to run multiple B2B, B2C, or D2C online stores on a single platform. Furthermore, its focus on experience-based e-commerce ensures that your customers' buying journey is rich and personalized, increasing the chances of conversion and retention.
 
-[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](../../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## 9\. Forms, Workflows, and Collaboration
 

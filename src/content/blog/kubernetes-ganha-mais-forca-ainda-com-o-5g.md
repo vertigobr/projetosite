@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "No momento em que as empresas estão buscando uma infraestrutura de dados cada vez mais estratégica e trabalhando com aplicativos em ambientes distribuídos, o Kubernetes vem ganhando força e destaque entre as lideranças de TI. O orquestrador de  containers realiza o escalonamento e gerenciamento de aplicações, na medida que a demanda por soluções orquestradas ganha […]"
 categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
 featuredImageAlt: "Kubernetes e o 5G"
 seo:
   title: "Kubernetes ganha mais força ainda com a chegada do 5G -"
   description: "Veja como o Kubernetes e o 5G se complementam. Grandes empresas de Telecomunicações já adotaram. Confira o blog!"
   canonical: "https://vertigo.com.br/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
   robots: "index, follow"
 ---
 

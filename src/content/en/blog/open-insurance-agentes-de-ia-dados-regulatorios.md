@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Open Insurance increases the volume and complexity of data that insurers, banks, and cooperatives need to exchange in a standardized and secure way. The more institutions that participate in the ecosystem, the greater the pressure on technology and compliance teams to transform regulatory data into timely business decisions. In this scenario, AI agents applied to […]"
 categories: ["agentes-de-ia", "ia", "setor-de-seguros"]
 tags: ["agentes-de-ia", "ia", "seguradoras"]
-featuredImage: "/wp-content/uploads/2026/09/Open-Insurance-e-Agentes-de-IA.jpeg"
+featuredImage: "2026/09/Open-Insurance-e-Agentes-de-IA.jpeg"
 featuredImageAlt: "Agentes de IA para seguradoras"
 seo:
   title: "Open Insurance and AI Agents: Regulatory Data"
   description: "Conversational AI in customer service: understand why autonomous agents with context are replacing rule-based chatbots."
   canonical: "https://vertigo.com.br/en/open-insurance-agentes-de-ia-dados-regulatorios/"
-  ogImage: "/wp-content/uploads/2026/09/Open-Insurance-e-Agentes-de-IA.jpeg"
+  ogImage: "2026/09/Open-Insurance-e-Agentes-de-IA.jpeg"
   robots: "index, follow"
 ---
 

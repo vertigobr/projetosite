@@ -9,13 +9,13 @@ author: "admin"
 excerpt: "Have you ever heard of the term DevSecOps? Nowadays, security has become a crucial and determining element for the success of any operation. In summary, DevOps aims to align development and operations teams, while DevSecOps adds the element of security to this equation. Therefore, when planning your Digital Transformation strategy, in addition to establishing a […]"
 categories: ["blog", "devops"]
 tags: ["devops", "devsecops", "docker"]
-featuredImage: "/wp-content/uploads/2018/09/BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2018/09/BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "DevSecOps: tudo sobre"
 seo:
   title: "Have you heard of the DevSecOps concept, the evolution of DevOps?"
   description: "For many experts, DevSecOps is an evolution of DevOps, as it brings the key factor of security to the method. Read more."
   canonical: "https://vertigo.com.br/en/devsecops/"
-  ogImage: "/wp-content/uploads/2018/09/BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2018/09/BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -67,7 +67,7 @@ However, effective DevOps security requires more than just new tools. It relies 
 
 This new approach requires a new mindset, a cultural shift that must be embraced and integrated by all sectors of the company.
 
-[![Como reduzir custos na nuvem e manter sua empresa segura com DevSecOps BANNER INTERNO](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## **Integration and automation are key to the success of DevSecOps.**
 
@@ -98,7 +98,7 @@ Below is a step-by-step guide to help you:
 
 If you consider a simple mathematical operation, using DevOps + Automation as the factors in the addition, you will get the answer that DevSecOps delivers efficiently: **security.**
 
-![](/wp-content/uploads/2018/09/1-1.png)
+
 
 Organizations must step back and consider the entire development and operations environment.
 

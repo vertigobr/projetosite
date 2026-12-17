@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Como causa e efeito da crise provocada pela pandemia da Covid-19, diversos mercados aceleraram seus processos de Transformação Digital em escala global. No Brasil, o setor de utilities, composto por serviços essenciais para sociedade como gás, energia e água, não foi diferente. O isolamento social provocou a necessidade de reinvenção das empresas que precisaram investir […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/a-transformacao-digital-no-setor-de-utilities.png"
+featuredImage: "2026/02/a-transformacao-digital-no-setor-de-utilities.png"
 seo:
   title: "A Transformação Digital no setor de Utilities - Vertigo"
   description: "A Transformação Digital no setor de Utilities chegou para tornar o mercado mais competitivo. Leia o artigo e confira!"
   canonical: "https://vertigo.com.br/a-transformacao-digital-no-setor-de-utilities/"
-  ogImage: "/wp-content/uploads/2026/02/a-transformacao-digital-no-setor-de-utilities.png"
+  ogImage: "2026/02/a-transformacao-digital-no-setor-de-utilities.png"
   robots: "index, follow"
 ---
 

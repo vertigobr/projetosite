@@ -9,13 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Most Brazilian companies already have some kind of artificial intelligence initiative underway. Automation pilots, customer service assistants, data analysis models. The problem is rarely a lack of investment. It's a lack of clarity about where these initiatives are, why some work, and why most don't reach production. Investing in AI without a maturity assessment is […]"
 categories: ["a-vertigo", "ia"]
 tags: ["ia", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/06/grau_maturidade_ia.png"
+featuredImage: "2026/06/grau_maturidade_ia.png"
 featuredImageAlt: "maturidade IA Vertigo"
 seo:
   title: "AI maturity diagnosis in 5 minutes."
   description: "AI maturity diagnosis in 5 minutes: assess your company across the 5 dimensions that define real ROI with artificial intelligence. Access it now!"
   canonical: "https://vertigo.com.br/en/diagnostico-de-maturidade-em-ia-vertigo/"
-  ogImage: "/wp-content/uploads/2026/06/grau_maturidade_ia.png"
+  ogImage: "2026/06/grau_maturidade_ia.png"
   robots: "index, follow"
 ---
 

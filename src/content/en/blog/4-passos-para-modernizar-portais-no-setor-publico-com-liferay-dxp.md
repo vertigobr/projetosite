@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Modernizing institutional portals in the public sector is a fundamental strategy for institutions to offer faster and more accessible services to citizens. Within this context, the Liferay DXP platform stands out as a complete solution to facilitate the digital transformation process, allowing the integration of legacy systems, strengthening security, and offering a better user experience. […]"
 categories: ["liferay"]
 tags: ["dxp", "liferay-dxp", "setor-publico"]
-featuredImage: "/wp-content/uploads/2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
+featuredImage: "2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
 seo:
   title: "4 Steps to Modernize Public Sector Portals with Liferay DXP - Vertigo"
   description: "See how to modernize portals in public institutions with Liferay DXP and achieve better results. Learn more on our blog!"
   canonical: "https://vertigo.com.br/en/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
+  ogImage: "2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
   robots: "index, follow"
 ---
 
@@ -46,7 +46,7 @@ Interoperability between systems ensures that information is always accessible a
 
 Compatibility with modern systems reduces the risk of failures and strengthens the security of the institutional portal, increasing the public sector's ability to react quickly to new needs and demands from citizens.
 
-[![Vertigo Technology Success Story: Multinational Gas Company](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Vertigo Technology Success Story: Multinational Gas Company](../../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## 2- Security and Compliance in Liferay DXP
 
@@ -92,7 +92,7 @@ Digital accessibility is a priority for the public sector, and Liferay DXP facil
 
 This optimization improves digital inclusion and expands access to services, reflecting the public sector's commitment to diversity and accessibility.
 
-[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](../../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## 4 – Process Automation for Cost Reduction and Operational Efficiency
 

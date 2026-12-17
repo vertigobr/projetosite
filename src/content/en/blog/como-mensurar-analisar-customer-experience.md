@@ -9,12 +9,12 @@ author: "admin"
 excerpt: "Customer Experience is a term that is part of the daily lives of leaders in the world's leading companies. It's a key theme emphasized in many digital transformation manuals worldwide. Click here to learn what Digital Transformation means for Vertigo Tecnologia. Regardless of the sector, customer experiences that meet the needs of the target audience […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["customer-experience", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
+featuredImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
 seo:
   title: "Understand how to measure and analyze Customer Experience."
   description: "Customer Experience is a term that's part of the daily lives of leaders at the world's leading companies. It's a key theme in many Digital Transformation manuals worldwide. Click here to learn more about it!"
   canonical: "https://vertigo.com.br/en/como-mensurar-analisar-customer-experience/"
-  ogImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
+  ogImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -30,7 +30,7 @@ Considering these facts, check out below some ideal points for you who want to i
 
 ## **How does your customer perceive your brand?**
 
-![](/wp-content/uploads/2018/05/441-768x480-1.jpg)
+![](../../../assets/img/2018/05/441-768x480-1.jpg)
 
 What's going wrong? What's working well? What new things can be created? These are questions that companies concerned with Customer Experience are constantly chasing answers to.
 
