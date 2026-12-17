@@ -1,0 +1,92 @@
+# Plano: migrar o site da Vertigo para o Vertigo Design System, sem resíduo de WordPress
+
+Resultado: um projeto Astro de verdade, sobre o Design System (DS) padrão da Vertigo, com o Markdown do repo como fonte da verdade e sem WordPress/Elementor no runtime. Quem é afetado: visitantes (novo visual, mesmas URLs), time de conteúdo (edita Markdown com schema estrito) e quem mantém o repo (sem scraping, sem plugins WP). Método: playbook `plan-phases` do vtgstack, com `foundations-first`, `verify-each-step` e `prove-it-works`.
+
+Branch de trabalho: `claude/sharp-carson-ja6pou`. Sem PR e sem merge até pedido explícito.
+
+## Decisões (fechadas)
+
+1. Redesign completo sobre o DS, com o kit `Website` (`project/components/Website/Site.jsx`) como referência. Sem paridade pixel a pixel com o WordPress.
+2. Todas as rotas atuais ficam: 1872 páginas, incluindo as 388 URLs de `data/url-map.json`.
+3. Imagens otimizadas e mantidas no repo (`astro:assets`). CDN fica fora do escopo.
+4. O Markdown do repo é a fonte da verdade. O scraping do WordPress está encerrado.
+
+## Regras do DS (fonte: artifact "Vertigo Design System", lido em 17/12/2026)
+
+- Tokens de `tokens.css` e `components/bundle.css`; nenhum hex escrito à mão.
+- Fonte Google Sans Flex, **self-hosted** (`fonts/GoogleSansFlex-Variable.ttf`). O `bundle.css` importa do Google Fonts: o import é removido na cópia local.
+- Container 1200px, grid de 12 colunas (gutter 24px), raios 8/12px, tema claro.
+- Logo e asa só pelos SVGs do DS (`assets/logo/`, `assets/shapes/vertigo-wing.svg`). Nunca redesenhar.
+- Ícones Material Symbols Rounded. Sem emoji. Texto novo sem metáforas aeronáuticas, sem jargão vazio, sentence case.
+- Texto de destaque em fundo escuro usa `text-accent`. Seções escuras de marca (hero, footer) usam `surface-inverse`/`surface-brand`.
+- Componentes do DS são React. Aqui são portados para `.astro` a partir dos `.jsx`, usando as classes do `bundle.css`, sem carregar React.
+- O DS não tem footer, carousel, hero de página interna, paginação nem card de post. Esses são compostos com tokens e listados como pedido ao DS no relatório final.
+- Checklist "Before delivering" do README do DS roda antes de entregar cada fase.
+
+## Fases
+
+| Fase | Escopo | Critério de saída |
+|---|---|---|
+| 0 | Linha de base, `tools/snapshot-dist.mjs`, inventário do resíduo WP, este plano | tabela medida abaixo, `--diff` limpo contra si mesmo |
+| 1 | Fundação (serial): modelo de conteúdo (`url`, `lang`, schema estrito), Markdown sem Elementor, DS importado, componentes `.astro`, `/_ds`, layout base, header, footer | build verde e `--diff` sem rota removida a cada passo |
+| 2 | Piloto: home, um post, uma página institucional | capturas Playwright (desktop e mobile), contraste 4.5:1, `--diff` |
+| 3 | Fan-out em worktrees, arquivos disjuntos: (1) blog, (2) institucionais e tiers, (3) cases e materiais, (4) carreiras, parceiros, AI Journey, contato, (5) inglês via rota `[lang]` | por unidade: build, `--diff`, capturas, revisão independente |
+| 4 | Remover WordPress: plugins, CSS Elementor, imagens em `src/assets` via `astro:assets`, redirects estáticos, `?p=`/`?page_id=` estático, tag que preserva `raw-html/` e scripts de dump | `grep -ri "wp-content\|elementor\|wpId\|originalUrl"` vazio no runtime |
+| 5 | Endurecimento: Lighthouse, acessibilidade, `tools/check-links.mjs`, CI, Docker, limpeza, `adversarial-review` da branch | relatório final |
+
+Arquivos compartilhados (CSS global, layouts) pertencem à fase 1; as unidades da fase 3 não os editam. Mudança necessária neles volta para a fase 1 como pedido.
+
+Verificação a cada passo: `npm run build`, `node tools/snapshot-dist.mjs --diff docs/baseline/dist-snapshot.json`, `npm run check:routes`.
+
+## `tools/snapshot-dist.mjs`
+
+- `node tools/snapshot-dist.mjs <saida.json>`: por rota do `dist/`, grava title, canonical, description, robots, `lang`, nº de `<h1>`, nº de palavras do `<main>`, imagens e links internos, mais a lista de links internos já quebrados na base.
+- `node tools/snapshot-dist.mjs --diff <base.json>`: sai com 1 em rota removida, mudança de title/canonical/description/robots/lang, queda de texto maior que 10%, ou link interno quebrado **novo**. A contagem de `<h1>` só falha se mudar e não for 1 (hoje há páginas com 2).
+- Desvio do pedido: a base já tem 1435 links internos quebrados (medido). O `--diff` falha só nos quebrados novos e lista quantos herdados ainda existem; a fase 5 zera os herdados.
+- Ao mudar um title ou texto de propósito (redesign), o snapshot é regravado no mesmo commit, com a razão no corpo da mensagem.
+
+## Linha de base medida (fase 0, 17/12/2026)
+
+| Medida | Valor |
+|---|---|
+| Páginas geradas (`index.html` em `dist/`) | 1872 (936 em `/en/`) |
+| Tempo de build | 21,9 s de render; 31,7 s com `npm ci` |
+| `dist/` | 296 MB |
+| `public/wp-content/uploads` | 206 MB, 1164 arquivos (746 png, 276 jpg, 24 jpeg, 18 webp, 25 svg; 96 não são imagem: css, fontes) |
+| `public/wp-content/plugins` | 16 MB (11 plugins, 41 arquivos citam elementor) |
+| `public/wp-content/cache` e `themes` | 892 KB e 20 KB |
+| `public/theme` | 5,5 MB |
+| `raw-html/` | 82 MB |
+| `npm run check:routes` | 388/388 URLs do WP presentes |
+| Arquivos Markdown de conteúdo | 776 (360 blog, 7 cases, 21 pages; mesmo número em `en/`) |
+| Com `wpId`, `originalUrl` e `contentSource` | 776 (todos) |
+| Com `elementor` no Markdown | 40 |
+| Com `wp-content` no Markdown | 776 |
+| `src` fora do conteúdo: wpId / originalUrl / contentSource / wp-content / elementor | 3 / 2 / 1 / 8 / 16 arquivos |
+| `public` (texto, fora de uploads/plugins): wp-content / elementor | 0 / 3 arquivos |
+| `<h1>` por página | 1 em 1149; 2 em 721; 3 em 1; 5 em 1 |
+| Páginas sem meta description | 14 |
+| Uploads com mais de 500 KB | 141 arquivos |
+| Cópias redimensionadas pelo WP (`-NNNxNNN`) | 429 arquivos, 27 MB |
+| Links internos quebrados herdados | 1435 (maioria em `/en/`: links para slugs que não existem na versão inglesa) |
+
+Os números batem com a referência da sessão anterior, exceto a contagem de imagens (a referência diz 1093; medi 1068 por extensão png/jpg/jpeg/webp, 1093 incluindo svg).
+
+## Riscos
+
+| Risco | Fase | Sinal | Resposta |
+|---|---|---|---|
+| Rota muda ao trocar `originalUrl` por `url` | 1 | `--diff` com rota removida; `check:routes` | migração por script idempotente; a rota vem do `originalUrl` antigo, byte a byte |
+| Redesign derruba texto ou SEO | 2–3 | `--diff` (title, description, queda de texto) | snapshot só regravado com justificativa |
+| DS não cobre footer, carousel, hero, paginação, card de post | 1 | `/_ds` | compor com tokens; listar como pedido ao DS |
+| `bundle.css` importa Google Fonts | 1 | requisição externa no navegador | remover o import, self-host da variável |
+| Tabs, carrosséis e contadores do Elementor perdidos no Markdown | 1–3 | comparar com `raw-html/` | ler `raw-html/` antes da fase 4; recriar em `.astro` |
+| 721 páginas com `<h1>` duplicado | 3 | contagem de `<h1>` | corrigir no layout do post (fase 3.1) |
+| Imagens: 1164 arquivos, caminhos nos Markdown e redirects | 4 | `check:routes`, links quebrados | script de reescrita idempotente, redirects estáticos, tag de preservação antes de apagar |
+| Worktrees tocam arquivo compartilhado | 3 | `git diff --stat` por unidade | contrato de arquivos disjuntos; compartilhados só na fase 1 |
+| Build de ~1900 páginas com otimização de imagem fica lento | 4 | tempo de build | cache de `astro:assets`, medir antes e depois |
+| Links `/en/` quebrados herdados | 3.5 | `snapshot --diff` | rota `[lang]` com fallback explícito; decisão de produto se faltar tradução |
+
+## Fora do escopo
+
+CDN de imagens; novas funcionalidades; mudança de URL; conteúdo novo além do necessário para o DS.
