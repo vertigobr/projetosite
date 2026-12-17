@@ -10,7 +10,7 @@ const en = lang === "en";
 const labels = {
   one: en ? "result" : "resultado", many: en ? "results" : "resultados", for: en ? "for" : "para",
   more: en ? "Showing the first" : "Mostrando os primeiros", clear: en ? "Clear search" : "Limpar busca",
-  learn: t.learnMore, none: en ? "No articles found for" : "Nenhum artigo encontrado para",
+  error: en ? "Search is unavailable right now. Use the list below." : "A busca está indisponível agora. Use a lista abaixo.", none: en ? "No articles found for" : "Nenhum artigo encontrado para",
   hint: en ? "Try fewer words or a category above." : "Tente menos palavras ou uma categoria acima.",
 };
 ---
@@ -40,14 +40,19 @@ const labels = {
     const ex = h.e.replace(/\s*\[…\]$/, "…");
     return `<article class="post vtg-card vtg-card--interactive">${h.i ? `<img class="thumb" src="${esc(h.i)}" alt="" loading="lazy" width="400" height="245">` : `<span class="thumb ph" aria-hidden="true"></span>`}<div class="body">${h.c ? `<p class="t-eyebrow">${esc(h.c)}</p>` : ""}<h2 class="t-h4"><a class="stretch" href="${esc(h.u)}">${esc(h.t)}</a></h2>${ex ? `<p class="excerpt">${esc(ex)}</p>` : ""}</div></article>`;
   };
-  const reset = () => { results.hidden = true; results.innerHTML = ""; list.hidden = false; status.textContent = ""; status.classList.remove("sr-only"); };
+  const reset = () => { seq++; results.hidden = true; results.innerHTML = ""; list.hidden = false; status.textContent = ""; status.classList.remove("sr-only"); };
 
   const run = async () => {
     const raw = input.value.trim();
     const q = norm(raw);
     if (!q) { reset(); return; }
     const mine = ++seq;
-    index ??= await fetch(form.dataset.index!).then((r) => r.json());
+    try {
+      index ??= await fetch(form.dataset.index!).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+    } catch {
+      if (mine === seq) { status.classList.remove("sr-only"); status.textContent = L.error; }
+      return;
+    }
     if (mine !== seq) return;
     const terms = q.split(/\s+/);
     const all = index!.filter((h) => { const hay = norm(`${h.t} ${h.e} ${h.c}`); return terms.every((x) => hay.includes(x)); });
@@ -76,7 +81,7 @@ const labels = {
 
 <style>
   .search { max-width: 480px; }
-  .status { min-height: 1.5em; margin-top: var(--space-3); color: var(--text-muted); }
+  .status { margin-top: var(--space-3); color: var(--text-muted); }
   .results { margin-top: var(--space-6); }
   .results :global(.posts-grid) { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
   @media (min-width: 640px) { .results :global(.posts-grid) { grid-template-columns: repeat(2, 1fr); } }
