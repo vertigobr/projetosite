@@ -1,5 +1,5 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
+import Layout from "../layouts/Layout.astro";
 import Hero from "../components/home/Hero.astro";
 import Intro from "../components/home/Intro.astro";
 import Especialistas from "../components/home/Especialistas.astro";
@@ -22,7 +22,7 @@ const en = lang === "en";
 const home = homeOf(lang);
 const page = await pageAt("/", lang);
 ---
-<BaseLayout title="Home" seo={page?.data.seo}>
+<Layout title="Home" seo={page?.data.seo}>
   <Hero />
   <Intro />
   <Especialistas />
@@ -44,8 +44,8 @@ const page = await pageAt("/", lang);
     title={en ? "Certifications" : "Certificações"}
     lead={en ? "Our certifications reflect technical expertise, compliance with market standards, and the ability to operate safely and scalably in complex environments." : "Nossas certificações refletem experiência técnica, conformidade com padrões de mercado e capacidade de atuar em ambientes complexos com segurança e escala."}
     logos={home.certificacoes}
-    tone="light"
-    logoHeight={150}
+    tone="page"
+    logoHeight={120}
   />
   <Carreiras />
-</BaseLayout>
+</Layout>

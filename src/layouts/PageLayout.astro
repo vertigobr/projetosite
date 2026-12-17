@@ -1,61 +1,31 @@
 ---
-// Página interna genérica: hero + conteúdo. Se a página tiver formulário
-// HubSpot (páginas de Tier, contato), o conteúdo divide com o painel escuro.
-import BaseLayout, { type Seo } from "./BaseLayout.astro";
-import PageHero from "../components/PageHero.astro";
-import HubSpotForm from "../components/HubSpotForm.astro";
+// Página interna: hero do DS e conteúdo. Com formulário HubSpot (Tiers, contato), o texto divide a linha com um card.
+import Layout, { type Seo } from "./Layout.astro";
+import PageHero from "../components/ds/PageHero.astro";
+import Section from "../components/ds/Section.astro";
+import Card from "../components/ds/Card.astro";
+import HubSpotForm from "../components/ds/HubSpotForm.astro";
 
-interface Props {
-  title: string;
-  eyebrow?: string;
-  heroImage?: string;
-  seo?: Seo;
-  formId?: string;
-  formTitle?: string;
-  /** Animações de entrada do original: "tier" (páginas de Tier) ou "left" (Denúncias/Ouvidoria). */
-  motion?: "tier" | "left";
-}
-const { title, eyebrow, heroImage, seo, formId, formTitle, motion } = Astro.props;
-// Tier: texto de abertura entra pela direita; subtítulos antes das listas sobem.
-const proseMotion =
-  motion === "tier" ? { "data-anim-children": "p:first-of-type|fadeInRight|350;p:has(+ ul)|fadeInUp|350" }
-  : motion === "left" ? { "data-anim": "fadeInLeft", "data-delay": "200" }
-  : {};
-const formMotion = motion ? { "data-anim": "fadeInUp", "data-delay": "200" } : {};
+interface Props { title: string; eyebrow?: string; seo?: Seo; formId?: string; formTitle?: string }
+const { title, eyebrow, seo, formId, formTitle } = Astro.props;
 ---
-<BaseLayout title={title} seo={seo}>
-  <PageHero title={title} eyebrow={eyebrow} image={heroImage} />
-  {formId ? (
-    <section class="section">
-      <div class="container split">
-        <div class="prose checks" {...proseMotion}><slot /></div>
-        <aside class="form-panel" {...formMotion}>
-          {formTitle && <h2 class="t-h3">{formTitle}</h2>}
-          <HubSpotForm formId={formId} dark />
-        </aside>
+<Layout title={title} seo={seo}>
+  <PageHero title={title} eyebrow={eyebrow} />
+  <Section>
+    {formId ? (
+      <div class="split">
+        <div class="prose checks"><slot /></div>
+        <aside><Card title={formTitle} headingLevel={2} padding={32}><HubSpotForm formId={formId} /></Card></aside>
       </div>
-    </section>
-  ) : (
-    <section class="section">
-      <div class="container prose narrow" {...proseMotion}><slot /></div>
-    </section>
-  )}
-</BaseLayout>
-
+    ) : (
+      <div class="prose"><slot /></div>
+    )}
+  </Section>
+</Layout>
 <style>
-  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 104px; align-items: start; }
-  .form-panel { background: var(--vt-ink); color: var(--vt-white); padding: 48px; border-radius: 4px; box-shadow: 0 10px 40px rgb(0 0 0 / .12); position: sticky; top: calc(var(--vt-header-h) + 24px); }
-  .form-panel h2 { color: var(--vt-white); line-height: 1.1; margin-bottom: 24px; }
-  .narrow { max-width: 960px; }
-  /* subtítulos antes das listas ("Quais desafios resolve?") */
-  .checks :global(p:has(+ ul)) { font-size: var(--fs-large); line-height: 1.4; }
-  .checks :global(ul) { list-style: none; padding: 0; margin: 0 0 32px; padding-bottom: 32px; border-bottom: 1px solid var(--vt-line); }
-  .checks :global(ul:last-child) { border-bottom: 0; }
-  .checks :global(li) { position: relative; padding-left: 30px; font-weight: 600; margin: 10px 0; }
-  .checks :global(li)::before {
-    content: ""; position: absolute; left: 0; top: .2em; width: 20px; height: 20px; background: var(--vt-blue);
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round' d='m4 12.5 5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
-  }
-  @media (max-width: 1024px) { .split { grid-template-columns: 1fr; gap: 48px; } .form-panel { position: static; padding: 32px 24px; } }
-  @media (max-width: 767px) { .form-panel h2 { font-size: 24px; } }
+  .split { display: grid; gap: var(--space-10, 40px); align-items: start; }
+  @media (min-width: 1024px) { .split { grid-template-columns: 1fr 1fr; gap: var(--space-16); } aside { position: sticky; top: calc(var(--header-h, 72px) + var(--space-6)); } }
+  .checks :global(ul) { list-style: none; padding: 0; }
+  .checks :global(li) { position: relative; padding-left: var(--space-8); font-weight: var(--fw-medium); }
+  .checks :global(li)::before { content: ""; position: absolute; left: 0; top: .25em; width: 20px; height: 20px; background: var(--text-accent); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='m4 12.5 5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat; }
 </style>

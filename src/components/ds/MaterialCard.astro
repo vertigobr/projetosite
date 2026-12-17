@@ -1,0 +1,25 @@
+---
+// Card de case ou ebook (o DS não tem card de material): capa, título, resumo e chamada.
+import Icon from "./Icon.astro";
+import type { Material } from "../../lib/materiais";
+import { langOf, ui } from "../../lib/i18n";
+interface Props { item: Material }
+const { item } = Astro.props;
+const more = ui(langOf(Astro.url)).learnMore;
+---
+<a class="vtg-card vtg-card--interactive mat" href={item.href} target={item.external ? "_blank" : undefined} rel={item.external ? "noopener" : undefined} data-cats={item.categories.join(" ")}>
+  {item.image && <img src={item.image} alt="" loading="lazy" width="847" height="1024" />}
+  <span class="body">
+    <h3 class="t-h4">{item.title}</h3>
+    {item.description && <span class="desc">{item.description}</span>}
+    <span class="more">{more}<Icon name="arrow_forward" size={16} /></span>
+  </span>
+</a>
+<style>
+  .mat { display: flex; flex-direction: column; overflow: hidden; text-decoration: none; color: inherit; height: 100%; padding: 0; }
+  img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; background: var(--surface-subtle); }
+  .body { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); flex: 1; }
+  h3 { color: var(--text-strong); margin: 0; }
+  .desc { font: var(--text-type-body-sm); color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .more { margin-top: auto; padding-top: var(--space-2); display: inline-flex; align-items: center; gap: var(--space-1); font: var(--text-type-body-sm); font-weight: var(--fw-medium); color: var(--text-accent); }
+</style>

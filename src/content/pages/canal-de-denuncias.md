@@ -41,6 +41,6 @@ Para reclamações, sugestões, elogios, solicitações e críticas construtivas
 
 Sua contribuição é essencial para que possamos continuar construindo uma Vertigo íntegra, ética e respeitada.
 
-# Envie sua manifestação
+## Envie sua manifestação
 
 {"nome":{"display\_mode":"hide","fire\_action":"All","file\_types":"png","logic\_data":[{"cfef\_logic\_field\_id":"identificar","cfef\_logic\_field\_is":"!=","cfef\_logic\_compare\_value":"sim","\_id":"aeea074"}]},"email\_telefone":{"display\_mode":"hide","fire\_action":"All","file\_types":"png","logic\_data":[{"cfef\_logic\_field\_id":"identificar","cfef\_logic\_field\_is":"!=","cfef\_logic\_compare\_value":"sim","\_id":"3ab7f10"}]},"especifique":{"display\_mode":"hide","fire\_action":"All","file\_types":"png","logic\_data":[{"cfef\_logic\_field\_id":"manifestacao","cfef\_logic\_field\_is":"!=","cfef\_logic\_compare\_value":"outro","\_id":"0d89e28"}]},"envio":{"display\_mode":"hide","fire\_action":"All","file\_types":"jpg, gif, pdf, docs, docx, txt, csv, png, webp","logic\_data":[{"cfef\_logic\_field\_id":"documentos","cfef\_logic\_field\_is":"!=","cfef\_logic\_compare\_value":"sim","\_id":"f2214ea"}]}}

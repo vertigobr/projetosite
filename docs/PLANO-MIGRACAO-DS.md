@@ -90,3 +90,18 @@ Os números batem com a referência da sessão anterior, exceto a contagem de im
 ## Fora do escopo
 
 CDN de imagens; novas funcionalidades; mudança de URL; conteúdo novo além do necessário para o DS.
+
+## Fase 2 (piloto): resultado e ajustes para os briefs da fase 3
+
+Migrados para `Layout.astro` e componentes do DS: home (PT e EN), `PostLayout` (todos os posts), `PageLayout` (todas as páginas do catch-all, com ou sem formulário HubSpot). Verificado com `tools/verify-pages.mjs` (desktop 1280 e mobile 390, axe com contraste 4.5:1, uma `<h1>`, sem overflow, sem requisição externa além de GTM/HubSpot) e `snapshot-dist --diff` limpo.
+
+Ajustes que os briefs da fase 3 devem herdar:
+
+- **Arquivos compartilhados continuam com a fase 1:** `Layout.astro`, `site.css`, `src/components/ds/*`. Quem precisar de um componente novo cria `src/components/ds/<Nome>.astro` (nome novo, sem editar os existentes) e avisa.
+- **Páginas que ainda usam `BaseLayout` e componentes legados** (`BlogIndex`, `TaxonomyIndex`, cases, ai-journey, carreiras, contato, materiais, parceiros, solucoes): cada unidade troca para `Layout` + DS e, ao terminar, nenhum arquivo da sua unidade importa `BaseLayout`, `components/*.astro` legados nem `global.css`.
+- **Componentes novos do piloto para reutilizar:** `TierColumns` (DS), `MaterialCard`, `PostCard`, `Carousel` (scroll-snap e marquee), `Tabs`.
+- **Contraste:** `text-accent` só sobre `surface-page` e `surface-card`; sobre `surface-subtle` use `--blue-700` (regra em `site.css`). Verde e âmbar do DS não servem como texto: use `--success-text`, `--warning-text`, `--error-text`.
+- **Markdown:** corpo sem `#` (a `<h1>` é do hero) e sem linhas `====` (viram cabeçalho setext). `snapshot-dist --diff` pega regressão de `<h1>`.
+- **Animações do Elementor** (`data-anim`, motion de Tier) foram removidas, não portadas. Se quiserem de volta, é decisão de produto.
+- **Imagens** continuam em `/wp-content/uploads` até a fase 4. Nada novo deve apontar para lá sem necessidade.
+- Decisão de copy pendente: o título da home ("Fly your business") é metáfora aeronáutica, vem do conteúdo atual e foi mantido; trocar é decisão de produto.

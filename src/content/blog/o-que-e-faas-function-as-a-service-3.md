@@ -24,7 +24,7 @@ Function as a Service (FaaS) é um serviço de computação em nuvem que busca a
 Em detalhes, ela deriva da filosofia [Servless](/conheca-serverless-baas-faas-e-conteiner/), que delega ao provedor de computação em nuvem (Cloud Provider) provisionar uma plataforma que permita ao cliente: desenvolver, rodar e gerenciar aplicações.
 Nestes moldes, reduz-se a complexidade de uma pessoa ter que montar e manter a infraestrutura, atual padrão de todo mercado corporativo. Montando uma aplicação com este padrão, implementamos a teoria Servless e criamos uma arquitetura nativa de microsserviços.
 
-# **Provedores de Function-as-a-Service**
+## **Provedores de Function-as-a-Service**
 
 A FaaS é muito recente. Primeiramente fora disponibilizado pela Hook.io em 2014 e seguido por grandes players: Amazon AWS Lambda, Google Cloud Functions, MS Azure Functions, IBM / Apache OpenWhisk e recentemente até Oracle Cloud Fn.
 Usando FaaS, seu código é executado em resposta a eventos definidos por você. Porém, os recursos computacionais você não administra ou controla. Deve-se focar na construção de aplicações que respondam mais rápido as mudanças e as novas informações.
@@ -35,11 +35,11 @@ Um evento que inicia a execução citada acima seria a de parâmetros escolhidos
 Outro ponto interessante é o modelo de cobrança baseado em tempo de execução, diferente dos custos de manter máquinas virtuais com clusters e hosts de container. Você tem a cobrança ligada ao que executou, seja algumas vezes por dia ou milhares de vezes por segundo.
 De forma bem simplificada, FaaS é um jeito de executar uma regra de negócio, a partir de algum outro evento que a dispare.
 Um exemplo em Amazon Lambda para quem curte código é o famoso “Hello, world!”:
-==================================================================
+```js
 exports.handler = function (event, context) {
     context.succeed(‘hello world’);
 };
-==================================================================
+```
 Ao chamar a URL associada a essa function, ela retorna uma página escrita “Hello, world!”, algo que, para quem bota a mão na massa, realmente não há um código menor que esse.
 Desenvolvedores “raiz” não se preocupam com servidores. Portanto, por ser algo que ajuda a abstrair o servidor, essa tecnologia ganha força. Mas isto é diferente do DevOps, que sabe e se preocupa com a trajetória do ambiente de Produção.    
 

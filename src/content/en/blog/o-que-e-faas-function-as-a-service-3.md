@@ -22,7 +22,7 @@ seo:
 
 Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run. In detail, it derives from philosophy. [Serverless](/en/Learn-about-serverless-BAAS-FAAS-and-container./), which delegates to the cloud computing provider the responsibility of provisioning a platform that allows the client to develop, run, and manage applications. In this way, the complexity of a person having to assemble and maintain the infrastructure, the current standard in the entire corporate market, is reduced. By building an application with this pattern, we implement the Serverless theory and create a native microservices architecture.
 
-# **Function-as-a-Service Providers**
+## **Function-as-a-Service Providers**
 
 FaaS is a very recent technology. It was first made available by Hook.io in 2014 and followed by major players: Amazon AWS Lambda, Google Cloud Functions, MS Azure Functions, IBM / Apache OpenWhisk, and recently even Oracle Cloud Functions. Using FaaS, your code runs in response to events you define. However, you don't manage or control the computing resources. You should focus on building applications that respond faster to changes and new information. An event that initiates the execution mentioned above would be one of parameters chosen by the developer, such as: a URL call, a timer, an image upload, or a connected device.
 

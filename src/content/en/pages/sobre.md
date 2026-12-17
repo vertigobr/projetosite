@@ -107,7 +107,7 @@ Making mistakes is part of the process, and correcting them quickly is too. That
 
 • Taking responsibility for one's own development, seeking to learn and putting it into practice continuously.
 
-# Our Benefits
+## Our Benefits
 
 ### Continuing Training
 

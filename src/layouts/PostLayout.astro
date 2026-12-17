@@ -1,47 +1,54 @@
 ---
-import BaseLayout from "./BaseLayout.astro";
-import PageHero from "../components/PageHero.astro";
-import PostSidebar from "../components/PostSidebar.astro";
-import Icon from "../components/Icon.astro";
-import { categoryNames, entryLang, formatDate, type PostEntry } from "../lib/routes";
+import Layout from "./Layout.astro";
+import PageHero from "../components/ds/PageHero.astro";
+import Section from "../components/ds/Section.astro";
+import Button from "../components/ds/Button.astro";
+import PostCard from "../components/ds/PostCard.astro";
+import HubSpotForm from "../components/ds/HubSpotForm.astro";
+import { categoryNames, entryLang, formatDate, postsOf, sortPosts, type PostEntry } from "../lib/routes";
+import { hubspot } from "../data/site";
 import { ui } from "../lib/i18n";
 
 interface Props { post: PostEntry }
 const { post } = Astro.props;
-const { title, date, modified, featuredImage, seo } = post.data;
-// O hero mostra todas as categorias, como o original ("A VERTIGO, BLOG")
-const url = new URL(Astro.url.pathname, Astro.site).href;
+const { title, date, modified, featuredImage, featuredImageAlt, seo } = post.data;
 const lang = entryLang(post);
 const t = ui(lang);
+const url = new URL(Astro.url.pathname, Astro.site).href;
 const eyebrow = categoryNames(post.data.categories, { keepBlog: true, lang }).join(", ");
+const related = sortPosts(await postsOf(lang)).filter((p) => p.id !== post.id).slice(0, 3);
+const share = [
+  ["LinkedIn", `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`],
+  ["Facebook", `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`],
+  ["X", `https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(title)}`],
+] as const;
 ---
-<BaseLayout title={title} seo={seo} type="article" publishedTime={date} modifiedTime={modified}>
-  <PageHero title={title} eyebrow={eyebrow || "Blog"} image={featuredImage} meta={formatDate(date, lang)}>
-    <Icon slot="meta-icon" name="calendar" size={14} />
-  </PageHero>
-  <section class="section">
-    <div class="container layout">
-      <article class="prose">
-        <h1>{title}</h1>
-        <slot />
-        <div class="share">
-          <span>{t.share}:</span>
-          <a class="fb" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener" aria-label={`${t.shareOn} Facebook`}><Icon name="facebook" size={16} /></a>
-          <a class="tw" href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(title)}`} target="_blank" rel="noopener" aria-label={`${t.shareOn} X/Twitter`}><Icon name="twitter" size={16} /></a>
-          <a class="li" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`} target="_blank" rel="noopener" aria-label={`${t.shareOn} LinkedIn`}><Icon name="linkedin" size={16} /></a>
-        </div>
-      </article>
-      <PostSidebar exclude={post.id} />
-    </div>
-  </section>
-</BaseLayout>
-
+<Layout title={title} seo={seo} type="article" publishedTime={date} modifiedTime={modified}>
+  <PageHero title={title} eyebrow={eyebrow || "Blog"} meta={formatDate(date, lang)} />
+  <Section>
+    <article class="post">
+      {featuredImage && <img class="cover" src={featuredImage} alt={featuredImageAlt ?? ""} width="960" height="540" />}
+      <div class="prose"><slot /></div>
+      <footer class="share">
+        <span class="t-small">{t.share}:</span>
+        {share.map(([name, href]) => <Button href={href} variant="secondary" size="sm" target="_blank" rel="noopener" aria-label={`${t.shareOn} ${name}`}>{name}</Button>)}
+      </footer>
+    </article>
+  </Section>
+  <Section tone="subtle" title={t.latest}>
+    <div class="related">{related.map((p) => <PostCard post={p} />)}</div>
+  </Section>
+  <Section tone="inverse" title={t.sidebarNews}>
+    <div class="news"><HubSpotForm formId={hubspot.forms.newsletter} dark /></div>
+  </Section>
+</Layout>
 <style>
-  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 368px; gap: 48px; align-items: start; }
-  .prose :global(h1) { font-size: var(--fs-h1); }
-  .share { display: flex; align-items: center; gap: 6px; margin-top: 48px; padding: 20px 0; border-top: 1px solid #90a4ae; border-bottom: 1px solid #90a4ae; }
-  .share span { font-weight: 600; margin-right: 14px; }
-  .share a { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: var(--vt-white); text-decoration: none; }
-  .share .fb { background: #3b5998; } .share .tw { background: #1da1f2; } .share .li { background: #0077b5; }
-  @media (max-width: 1024px) { .layout { grid-template-columns: 1fr; } }
+  .post { max-width: 760px; margin-inline: auto; }
+  .cover { width: 100%; height: auto; border-radius: var(--radius-lg); margin-bottom: var(--space-8); }
+  .post .prose { max-width: none; }
+  .share { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-12); padding-top: var(--space-6); border-top: 1px solid var(--border-subtle); }
+  .share span { margin-right: var(--space-2); color: var(--text-muted); }
+  .related { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+  @media (min-width: 900px) { .related { grid-template-columns: repeat(3, 1fr); } }
+  .news { max-width: 560px; }
 </style>

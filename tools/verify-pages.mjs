@@ -46,6 +46,14 @@ for (const route of routes) {
     await page.addScriptTag({ content: axeSource });
     const axe = await page.evaluate(() => axe.run(document, { runOnly: ["color-contrast", "image-alt", "label", "link-name", "button-name", "html-has-lang"] }));
     const bad = axe.violations.flatMap((v) => v.nodes.map((n) => `${v.id}: ${n.target.join(" ")} ${n.any[0]?.message ?? ""}`.slice(0, 200)));
+    // imagens loading="lazy" só carregam ao entrar na viewport: rola a página e espera antes de capturar
+    await page.evaluate(async () => {
+      for (let y = 0; y < document.body.scrollHeight; y += innerHeight / 2) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 80)); }
+      scrollTo(0, 0);
+      // imagens fora do trilho horizontal de carrosséis nunca entram na viewport: força o carregamento, com limite de tempo
+      document.querySelectorAll('img[loading=lazy]').forEach((i) => { i.loading = 'eager'; });
+      await Promise.race([new Promise((r) => setTimeout(r, 8000)), Promise.all([...document.images].map((i) => (i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; })))) ]);
+    });
     await page.screenshot({ path: join(out, `${slug(route)}-${name}.png`), fullPage: true });
     const problems = [];
     if (!info.fontLoaded) problems.push("fonte Google Sans Flex não carregou");

@@ -1,66 +1,24 @@
 ---
-import TierColumns from "../TierColumns.astro";
-import Icon from "../Icon.astro";
+import Section from "../ds/Section.astro";
+import Tabs from "../ds/Tabs.astro";
+import TierColumns from "../ds/TierColumns.astro";
 import { homeOf } from "../../lib/home";
 import { langOf } from "../../lib/i18n";
 const lang = langOf(Astro.url);
 const home = homeOf(lang);
+const tabs = home.tiers.map((t, i) => ({ id: `tier-${i}`, label: t.title }));
 ---
-<section class="head section-dark">
-  <h2 class="t-section" data-anim="fadeInUp" data-delay="300">{lang === "en" ? "Our Solutions" : "Nossas Soluções"}</h2>
-</section>
-<section class="tabs" data-tabs>
-  <div class="tablist" role="tablist" aria-label={lang === "en" ? "Solution tiers" : "Tiers de soluções"}>
+<Section title={lang === "en" ? "Our solutions" : "Nossas soluções"} id="solucoes">
+  <Tabs tabs={tabs} ariaLabel={lang === "en" ? "Solution tiers" : "Tiers de soluções"}>
     {home.tiers.map((t, i) => (
-      <button role="tab" id={`tier-tab-${i}`} aria-controls={`tier-panel-${i}`} aria-selected={i === 0 ? "true" : "false"} tabindex={i === 0 ? 0 : -1}>
-        {t.title} <Icon name="chevron-down" size={16} />
-      </button>
+      <div slot={`tier-${i}`} class="tier">
+        <p class="t-lead desc">{t.description}</p>
+        <TierColumns columns={t.columns} />
+      </div>
     ))}
-  </div>
-  <div class="panels">
-    <div class="container">
-      {home.tiers.map((t, i) => (
-        <div role="tabpanel" id={`tier-panel-${i}`} aria-labelledby={`tier-tab-${i}`} hidden={i !== 0}>
-          <p class="desc">{t.description}</p>
-          <TierColumns columns={t.columns} />
-        </div>
-      ))}
-    </div>
-  </div>
-</section>
-<script>
-  document.querySelectorAll<HTMLElement>("[data-tabs]").forEach((root) => {
-    const tabs = [...root.querySelectorAll<HTMLButtonElement>("[role=tab]")];
-    const select = (idx: number) =>
-      tabs.forEach((t, i) => {
-        const on = i === idx;
-        t.setAttribute("aria-selected", String(on));
-        t.tabIndex = on ? 0 : -1;
-        root.querySelector<HTMLElement>(`#${t.getAttribute("aria-controls")}`)!.hidden = !on;
-        if (on) t.focus({ preventScroll: true });
-      });
-    tabs.forEach((t, i) => {
-      t.addEventListener("click", () => select(i));
-      t.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowRight") select((i + 1) % tabs.length);
-        if (e.key === "ArrowLeft") select((i - 1 + tabs.length) % tabs.length);
-      });
-    });
-  });
-</script>
+  </Tabs>
+</Section>
 <style>
-  .head { padding: 128px 0 124px; }
-  .head .t-section { margin: 0; }
-  .tablist { display: flex; justify-content: center; background: var(--vt-navy); }
-  [role=tab] { display: inline-flex; align-items: center; gap: 24px; padding: 28px 56px; border: 0; background: none; color: var(--vt-white); font: 500 22px/21px var(--vt-font); cursor: pointer; transition: background-color .3s; }
-  [role=tab][aria-selected=true] { background: var(--vt-blue); }
-  [role=tab]:hover { background: rgb(7 108 254 / .5); }
-  .panels { background: var(--vt-line); padding: 40px 0 176px; }
-  .desc { font-size: var(--fs-lead); margin: 0 0 20px; }
-  @media (max-width: 767px) {
-    .head { padding: 64px 0; }
-    .tablist { flex-direction: column; }
-    [role=tab] { justify-content: space-between; padding: 18px 24px; font-size: 18px; }
-    .panels { padding: 32px 0 64px; }
-  }
+  .tier { display: grid; gap: var(--space-6); padding-top: var(--space-4); }
+  .desc { max-width: 760px; margin: 0; }
 </style>

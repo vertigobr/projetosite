@@ -1,32 +1,26 @@
 ---
+import Section from "../ds/Section.astro";
+import Button from "../ds/Button.astro";
 import { homeOf } from "../../lib/home";
 import { langOf, ui } from "../../lib/i18n";
 const lang = langOf(Astro.url);
-const home = homeOf(lang);
-const c = home.carreiras;
+const c = homeOf(lang).carreiras;
 ---
-<section class="car" style={`--bg:url('${c.background}')`}>
-  <div class="container">
-    <h2 class="t-section" data-anim="fadeInUp" data-delay="300">{c.title}</h2>
-    <div class="grid">
-      <img src={c.image} alt="Vertigo Driven" loading="lazy" width="627" height="470" />
-      <div>
-        <span class="chip" data-anim="fadeInUp" data-delay="200">{c.eyebrow}</span>
-        <h3>{c.heading}</h3>
-        {c.paragraphs.map((p) => <p data-anim="fadeInUp" data-delay="350">{p}</p>)}
-        <a class="btn btn-primary" href={c.href}>{ui(lang).learnMore}</a>
-      </div>
+<Section tone="inverse" eyebrow={c.eyebrow} title={c.title}>
+  <div class="split">
+    <img src={c.image} alt="Vertigo Driven" loading="lazy" width="627" height="470" />
+    <div class="copy">
+      <h3 class="t-h3">{c.heading}</h3>
+      {c.paragraphs.map((p) => <p>{p}</p>)}
+      <div><Button href={c.href}>{ui(lang).learnMore}</Button></div>
     </div>
   </div>
-</section>
+</Section>
 <style>
-  .car { position: relative; background: var(--vt-ink) var(--bg) center / cover; color: var(--vt-white); padding: 100px 0 100px; isolation: isolate; }
-  .car::before { content: ""; position: absolute; inset: 0; background: rgb(16 24 32 / .72); z-index: -1; }
-  .t-section { margin-bottom: 48px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; }
-  img { width: 100%; border-bottom-right-radius: var(--vt-radius-card); }
-  h3 { font-size: var(--fs-h2); font-weight: 600; letter-spacing: -1px; line-height: 1.2; margin: 24px 0 32px; }
-  p { font-size: var(--fs-large); line-height: 1.4; margin: 0; }
-  .btn { margin-top: 56px; }
-  @media (max-width: 900px) { .car { padding: 64px 0; } .grid { grid-template-columns: 1fr; gap: 32px; } .btn { margin-top: 32px; } }
+  .split { display: grid; gap: var(--space-8); align-items: center; }
+  @media (min-width: 900px) { .split { grid-template-columns: 1fr 1fr; gap: var(--space-16); } }
+  img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+  .copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+  .copy h3, .copy p { margin: 0; }
+  .copy p { color: var(--text-on-dark); }
 </style>
