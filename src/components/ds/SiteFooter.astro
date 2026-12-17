@@ -18,8 +18,7 @@ const year = new Date().getFullYear();
 <footer class="site-footer">
   <div class="container cols">
     <div class="brand">
-      <a href={href(lang, "/")} aria-label={site.name}><Logo variant="color-dark" height={34} alt={site.name} /></a>
-      <p class="t-small tagline">{site.tagline}</p>
+      <a href={href(lang, "/")}><Logo variant="color-dark" tagline height={56} alt={`${site.name} — ${site.tagline}`} /></a>
       <ul class="social">
         {site.social.map((s) => (
           <li><a href={s.href} target="_blank" rel="noopener" aria-label={s.name}><img src={icons[s.icon as keyof typeof icons].src} alt="" width="32" height="32" loading="lazy" /></a></li>
@@ -51,7 +50,6 @@ const year = new Date().getFullYear();
   .cols { display: grid; gap: var(--space-8); padding-block: var(--space-16) var(--space-12); }
   @media (min-width: 768px) { .cols { grid-template-columns: 1.1fr 1fr 1.2fr 1.2fr; gap: var(--space-12); } }
   .brand { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; }
-  .tagline { color: var(--vtg-grey); }
   .social { display: flex; gap: var(--space-2); list-style: none; margin: 0; padding: 0; }
   .social img { display: block; width: 32px; height: 32px; }
   .social a { display: block; border-radius: 50%; transition: transform var(--dur-standard) var(--ease-standard); }
