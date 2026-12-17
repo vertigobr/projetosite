@@ -1,0 +1,60 @@
+---
+// Página de case/ebook: hero com categoria, capa, corpo, CTA do material (ou contato) e outros cases.
+import Layout, { type Seo } from "./Layout.astro";
+import PageHero from "../components/ds/PageHero.astro";
+import Section from "../components/ds/Section.astro";
+import Badge from "../components/ds/Badge.astro";
+import Button from "../components/ds/Button.astro";
+import Icon from "../components/ds/Icon.astro";
+import MaterialCard from "../components/ds/MaterialCard.astro";
+import { categoryOptions, materiais } from "../lib/materiais";
+import { href, langOf, ui } from "../lib/i18n";
+
+interface Props { title: string; seo?: Seo; categories: string[]; image?: string; externalUrl?: string; description?: string; slug: string }
+const { title, seo, categories, image, externalUrl, description, slug } = Astro.props;
+const lang = langOf(Astro.url);
+const t = ui(lang);
+const en = lang === "en";
+const names = categoryOptions(await materiais(lang)).filter((c) => categories.includes(c.slug)).map((c) => c.name);
+const own = href(lang, `/cases/${slug}/`);
+const others = (await materiais(lang)).filter((m) => m.href !== own).slice(0, 3);
+const copy = en
+  ? { others: "More materials", ctaTitle: "Talk to a Vertigo consultant", ctaText: "Tell us about your challenge and we will show how we can help.", all: "See all materials" }
+  : { others: "Outros materiais", ctaTitle: "Converse com um consultor da Vertigo", ctaText: "Conte o seu desafio e mostramos como podemos ajudar.", all: "Ver todos os materiais" };
+---
+<Layout title={title} seo={seo}>
+  <PageHero title={title}>
+    <div slot="before" class="badges">{names.map((n) => <Badge tone="blue" variant="solid">{n}</Badge>)}</div>
+  </PageHero>
+  <Section>
+    <article class="case">
+      {image && <img class="cover" src={image} alt="" width="847" height="1024" />}
+      <div class="text">
+        {description && <p class="t-lead">{description}</p>}
+        <div class="prose"><slot /></div>
+        {externalUrl && <div class="cta"><Button href={externalUrl} size="lg" target="_blank" rel="noopener">{t.learnMore}<Icon slot="right" name="arrow_forward" size={18} /></Button></div>}
+      </div>
+    </article>
+  </Section>
+  <Section tone="subtle" title={copy.others}>
+    <div class="others">{others.map((item) => <MaterialCard item={item} />)}</div>
+    <p class="all"><Button href={href(lang, "/materiais/")} variant="secondary">{copy.all}</Button></p>
+  </Section>
+  <Section tone="inverse" title={copy.ctaTitle} lead={copy.ctaText}>
+    <Button href={href(lang, "/contato/")} size="lg">{t.cta}</Button>
+  </Section>
+</Layout>
+<style>
+  .badges { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .case { display: grid; gap: var(--space-8); align-items: start; }
+  .cover { width: 100%; max-width: 360px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: var(--radius-lg); background: var(--surface-subtle); }
+  .text { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; }
+  .text .t-lead { margin: 0; }
+  .prose { max-width: 68ch; }
+  .prose:empty { display: none; }
+  .others { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+  .all { margin-top: var(--space-8); }
+  @media (min-width: 640px) { .others { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 900px) { .case { grid-template-columns: 360px 1fr; gap: var(--space-12); } }
+  @media (min-width: 1024px) { .others { grid-template-columns: repeat(3, 1fr); } }
+</style>

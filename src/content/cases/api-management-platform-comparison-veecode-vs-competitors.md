@@ -17,5 +17,3 @@ seo:
 ---
 
 A gestão de APIs é um dos maiores desafios para equipes de desenvolvimento em organizações modernas. À medida que APIs e sistemas integrados se tornam mais comuns, a necessidade de uma plataforma que simplifique o desenvolvimento, publicação e monitoramento dessas APIs é essencial para manter a eficiência organizacional.
-
-[Saiba mais](https://materiais.vertigo.com.br/material-ebook-api-management-platform-comparison-veecode-vs-competitors)

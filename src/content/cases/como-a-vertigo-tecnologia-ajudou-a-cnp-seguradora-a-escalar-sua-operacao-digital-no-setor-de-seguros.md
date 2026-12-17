@@ -17,5 +17,3 @@ seo:
 ---
 
 A CNP Seguradora, representante do grupo francês CNP Assurances no Brasil, construiu ao longo de sua trajetória um ecossistema digital robusto e multifuncional para atender às diferentes frentes de negócio.
-
-[Saiba mais](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)

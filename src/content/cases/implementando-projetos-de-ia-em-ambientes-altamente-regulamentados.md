@@ -17,5 +17,3 @@ seo:
 ---
 
 O conteúdo deste eBook é voltado para líderes técnicos, arquitetos de soluções e gestores de tecnologia que atuam em setores altamente regulados, como o farmacêutico, financeiro e de seguros, e que desejam implementar projetos de Inteligência Artificial (AI) de forma segura, escalável e em conformidade com exigências legais.
-
-[Saiba mais](https://materiais.vertigo.com.br/material-ebook-implementando-projetos-de-ia-em-setores-regulamentados)

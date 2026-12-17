@@ -2,6 +2,7 @@
 // Os 10 cases publicados depois do dump vêm de src/data/materiais-novos.json (imagens em public/wp-content/uploads/2026/11/,
 // baixadas de vertigo.com.br); os demais vêm da coleção "cases" do dump.
 import { getCollection } from "astro:content";
+import categorias from "../../data/case-categorias.json";
 import novos from "../data/materiais-novos.json";
 import en from "../data/materiais-en.json";
 import { href, type Lang } from "./i18n";
@@ -33,4 +34,13 @@ export async function materiais(lang: Lang = "pt"): Promise<Material[]> {
     }));
   const extra = novos.map((n) => ({ ...n, ...t(n.id), external: true }));
   return [...extra, ...dump];
+}
+
+export interface CategoryOption { slug: string; name: string; count: number }
+
+/** Categorias presentes nos itens (ordem do cadastro do WP), com o total de cada uma. */
+export function categoryOptions(items: Material[]): CategoryOption[] {
+  return categorias
+    .map((c) => ({ slug: c.slug, name: c.name, count: items.filter((i) => i.categories.includes(c.slug)).length }))
+    .filter((c) => c.count > 0);
 }

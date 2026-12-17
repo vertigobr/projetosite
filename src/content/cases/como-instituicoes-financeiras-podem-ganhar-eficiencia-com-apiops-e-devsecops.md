@@ -17,5 +17,3 @@ seo:
 ---
 
 O conteúdo deste eBook é voltado para líderes de TI, CTOs e gestores de tecnologia em instituições financeiras que buscam otimizar processos através de metodologias modernas como APIOps e DevSecOps, garantindo eficiência operacional, segurança e conformidade regulatória.
-
-[Saiba mais](https://materiais.vertigo.com.br/material-ebook-escalabilidade-como-institui%C3%A7%C3%B5es-financeiras-podem-ganhar-efici%C3%AAncia-com-apiops-e-devsecops)

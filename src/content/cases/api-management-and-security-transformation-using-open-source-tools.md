@@ -17,5 +17,3 @@ seo:
 ---
 
 Uma empresa confidencial do setor financeiro, com uma equipe de 50 profissionais e mais de 200 repositórios de código, enfrentava desafios comuns em ambientes corporativos de tecnologia, como altos custos de licenciamento por desenvolvedor, sobrecarga de gestão de múltiplas ferramentas e plataformas, pouca flexibilidade para personalizar processos de CI/CD e dificuldades na governança e padronização de APIs.
-
-[Saiba mais](https://materiais.vertigo.com.br/material-ebook-api-management-and-security-transformation-using-open-source-tools)

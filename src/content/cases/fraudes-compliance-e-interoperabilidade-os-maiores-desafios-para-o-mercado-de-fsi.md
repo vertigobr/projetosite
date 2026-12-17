@@ -17,5 +17,3 @@ seo:
 ---
 
 Segurança sem fricção no DevSecOps! Descubra como uma das maiores instituições financeiras do Brasil transformou seus fluxos de engenharia ao integrar segurança diretamente no Internal Developer Portal (IDP) com a VeeCode Platform.
-
-[Saiba mais](https://materiais.vertigo.com.br/ebook-abm-fraudes-compliance-e-interoperabilidade-os-maiores-desafios-para-o-mercado-de-fsi)

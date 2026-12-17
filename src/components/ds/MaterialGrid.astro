@@ -1,0 +1,52 @@
+---
+// Grade de materiais com filtro por categoria, contagem (aria-live) e estado vazio. Sem JS mostra todos os itens.
+import MaterialCard from "./MaterialCard.astro";
+import MaterialFilter from "./MaterialFilter.astro";
+import { categoryOptions, type Material } from "../../lib/materiais";
+import { langOf } from "../../lib/i18n";
+interface Props { items: Material[]; allLabel: string; filterLabel: string; emptyText: string }
+const { items, allLabel, filterLabel, emptyText } = Astro.props;
+const en = langOf(Astro.url) === "en";
+const unit = en ? ["material", "materials"] : ["material", "materiais"];
+---
+<div class="browser" data-material-browser data-unit-one={unit[0]} data-unit-many={unit[1]}>
+  <div class="bar">
+    <MaterialFilter options={categoryOptions(items)} allLabel={allLabel} ariaLabel={filterLabel} total={items.length} />
+    <p class="count t-small" role="status" aria-live="polite" data-count>{items.length} {items.length === 1 ? unit[0] : unit[1]}</p>
+  </div>
+  <div class="cards" data-grid>
+    {items.map((item) => <div class="cell" data-cats={item.categories.join(" ")}><MaterialCard item={item} /></div>)}
+  </div>
+  <p class="empty" data-empty hidden>{emptyText}</p>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>("[data-material-browser]").forEach((root) => {
+    const filter = root.querySelector<HTMLElement>("[data-material-filter]")!;
+    const chips = [...filter.querySelectorAll<HTMLButtonElement>("button")];
+    const cells = [...root.querySelectorAll<HTMLElement>("[data-grid] > .cell")];
+    const count = root.querySelector<HTMLElement>("[data-count]")!;
+    const empty = root.querySelector<HTMLElement>("[data-empty]")!;
+    const apply = (cat: string) => {
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.cat === cat)));
+      let n = 0;
+      cells.forEach((cell) => {
+        const show = !cat || cell.dataset.cats!.split(" ").includes(cat);
+        cell.hidden = !show;
+        if (show) n++;
+      });
+      count.textContent = `${n} ${n === 1 ? root.dataset.unitOne : root.dataset.unitMany}`;
+      empty.hidden = n > 0;
+    };
+    chips.forEach((c) => c.addEventListener("click", () => apply(c.dataset.cat!)));
+    filter.hidden = false;
+  });
+</script>
+<style>
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-8); }
+  .count { margin: 0; color: var(--text-muted); }
+  .cards { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+  .cell[hidden] { display: none; }
+  .empty { color: var(--text-muted); font: var(--text-type-body-lg); }
+  @media (min-width: 640px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+</style>

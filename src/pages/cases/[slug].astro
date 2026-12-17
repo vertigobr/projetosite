@@ -1,10 +1,9 @@
 ---
-// Os cases no WP não têm corpo: o conteúdo real é o material em materiais.vertigo.com.br.
+// Os cases do dump não têm corpo próprio: o conteúdo é o material em materiais.vertigo.com.br (externalUrl).
 import { render } from "astro:content";
-import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
+import CaseLayout from "../../layouts/CaseLayout.astro";
 import { casePaths } from "../../lib/paths";
-import { langOf, ui } from "../../lib/i18n";
+import { langOf } from "../../lib/i18n";
 import en from "../../data/materiais-en.json";
 
 export const getStaticPaths = () => casePaths("pt");
@@ -12,19 +11,16 @@ const { entry } = Astro.props;
 const lang = langOf(Astro.url);
 const { Content } = await render(entry);
 const tr = lang === "en" ? (en as Record<string, { title: string; description: string }>)[entry.id] : undefined;
-const title = tr?.title ?? entry.data.title;
-const url = entry.data.externalUrl;
+const slug = entry.id;
 ---
-<BaseLayout title={title} seo={entry.data.seo}>
-  <PageHero eyebrow={entry.data.caseCategories.join(", ") || (lang === "en" ? "Materials" : "Materiais")} title={title} image={entry.data.featuredImage} />
-  <section class="section">
-    <div class="container prose" style="max-width: 900px">
-      {tr ? (
-        <>
-          <p>{tr.description}</p>
-          {url && <p><a href={url}>{ui(lang).learnMore}</a></p>}
-        </>
-      ) : <Content />}
-    </div>
-  </section>
-</BaseLayout>
+<CaseLayout
+  title={tr?.title ?? entry.data.title}
+  seo={entry.data.seo}
+  categories={entry.data.caseCategories}
+  image={entry.data.featuredImage}
+  externalUrl={entry.data.externalUrl}
+  description={tr?.description}
+  slug={slug}
+>
+  {!tr && <Content />}
+</CaseLayout>

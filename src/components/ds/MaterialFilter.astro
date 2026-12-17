@@ -1,0 +1,23 @@
+---
+// Filtro por categoria: botões com aria-pressed. Fica oculto até o script ligá-lo, então sem JS a lista completa aparece.
+import type { CategoryOption } from "../../lib/materiais";
+interface Props { options: CategoryOption[]; allLabel: string; ariaLabel: string; total: number }
+const { options, allLabel, ariaLabel, total } = Astro.props;
+---
+<div class="filter" role="group" aria-label={ariaLabel} data-material-filter hidden>
+  <button type="button" class="chip" data-cat="" aria-pressed="true">{allLabel} <span class="n">{total}</span></button>
+  {options.map((o) => <button type="button" class="chip" data-cat={o.slug} aria-pressed="false">{o.name} <span class="n">{o.count}</span></button>)}
+</div>
+<style>
+  .filter { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .filter[hidden] { display: none; }
+  .chip {
+    display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--border-default); border-radius: var(--radius-full); background: var(--surface-card); color: var(--text-body);
+    font: var(--text-type-body); font-weight: var(--fw-medium); cursor: pointer;
+    transition: background var(--dur-standard) var(--ease-standard), border-color var(--dur-standard) var(--ease-standard);
+  }
+  .chip:hover { background: var(--surface-subtle); border-color: var(--border-strong); }
+  .chip[aria-pressed="true"] { background: var(--vtg-blue); border-color: var(--vtg-blue); color: var(--neutral-0); }
+  .n { font: var(--text-type-body-sm); }
+</style>
