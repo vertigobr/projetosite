@@ -1,0 +1,90 @@
+---
+import { langPaths } from "../../lib/paths";
+export const getStaticPaths = langPaths;
+// /ai-journey/: página de produto com hero, números, cinco fases, diagnóstico VAIM e chamada final. Idioma pela URL.
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../../components/ds/PageHero.astro";
+import Section from "../../components/ds/Section.astro";
+import Button from "../../components/ds/Button.astro";
+import Badge from "../../components/ds/Badge.astro";
+import ContactCta from "../../components/ds/ContactCta.astro";
+import AiJourneyPhases from "../../components/ds/AiJourneyPhases.astro";
+import { pageAt } from "../../lib/routes";
+import { href, langOf } from "../../lib/i18n";
+
+const lang = langOf(Astro.url);
+const en = lang === "en";
+const T = <A,>(pt: A, e: A) => (en ? e : pt);
+const page = await pageAt("/ai-journey/", lang);
+const diagImg = "/wp-content/uploads/2026/07/Diagnostico-VAIM.jpg";
+
+const stats = [
+  { prefix: "", value: "100", suffix: "%", label: T("Colaboradores certificados em IA", "Employees certified in AI") },
+  { prefix: "+", value: "45", suffix: "", label: T("Agentes em produção", "Agents in production") },
+  { prefix: "", value: "4", suffix: "K", label: T("Horas economizadas", "Hours saved") },
+  { prefix: "R$", value: "480", suffix: "K", label: T("Savings em 6 meses", "Savings in 6 months") },
+];
+
+const fases = [
+  { icon: "query_stats", name: "Discover", items: T(["Diagnóstico VAIM", "Programa de IA: Fundação, Capacidade e Direção"], ["VAIM Diagnosis", "AI Program: Foundation, Capability, and Direction"]) },
+  { icon: "school", name: "Empower", items: T(["Masterclass Team Topologies", "AI Fluency: Capacitação em IA"], ["Masterclass Team Topologies", "AI Fluency: AI Training"]) },
+  { icon: "hub", name: "Deploy", items: T(["Driven by Claude", "Agentes de IA", "Vertigo Software Lifecycle", "Modernização de Legados com IA"], ["Driven by Claude", "AI Agents", "Vertigo Software Lifecycle", "Modernizing Legacy Systems with AI"]) },
+  { icon: "shield_lock", name: "Sustain", items: T(["Governança de IA", "FDE as a Service"], ["AI Governance", "FDE as a Service"]) },
+  { icon: "neurology", name: "Intelligence", items: T(["Knowledge Intelligence", "Dados & Machine Learning"], ["Knowledge Intelligence", "Data & Machine Learning"]) },
+];
+---
+<Layout title="AI Journey" seo={page?.data.seo}>
+  <PageHero title="Vertigo AI Journey" lead={T("Vá além do hype. Implante, governe e escale com método.", "Go beyond the hype. Implement, govern, and scale with method.")}>
+    <div class="claude">
+      <img src="/theme/parceiros/claude-certified-partner.svg" alt="Claude Partner Network — Certified Partner" width="64" height="64" />
+      <Badge tone="blue" variant="solid">{T("Registrada no Claude Partner Network", "Registered with the Claude Partner Network")}</Badge>
+    </div>
+  </PageHero>
+
+  <Section tone="inverse" title={T("Tudo o que oferecemos ao mercado, aplicamos primeiro dentro de casa. Os números provam nossos resultados.", "Everything we offer to the market, we first apply internally. The numbers prove our results.")}>
+    <dl class="stats">
+      {stats.map((s) => (
+        <div>
+          <dt>{s.prefix}{s.value}{s.suffix}</dt>
+          <dd>{s.label}</dd>
+        </div>
+      ))}
+    </dl>
+  </Section>
+
+  <Section title={T("Cinco fases. Você começa por onde faz sentido para o seu momento.", "Five phases. You start where it makes sense for you right now.")}>
+    <AiJourneyPhases phases={fases} />
+  </Section>
+
+  <Section tone="subtle">
+    <div class="vaim">
+      <div class="copy">
+        <h2 class="t-h2">{T("Diagnóstico gratuito. Resultado imediato.", "Free diagnosis. Immediate result.")}</h2>
+        <p class="t-lead">{T("Antes de tudo, saiba onde você está.", "First of all, know where you are.")}</p>
+        <p>{T("O Vertigo AI Maturity Model é o diagnóstico gratuito que mapeia o nível de maturidade da sua organização em IA, identifica os principais gaps e aponta os caminhos mais eficientes para avançar com segurança.", "The Vertigo AI Maturity Model is a free diagnostic tool that maps your organization's AI maturity level, identifies key gaps, and points out the most efficient paths to move forward safely.")}</p>
+        <p>{T("Em poucos minutos, você sai com uma visão clara do que já funciona, do que precisa evoluir e por onde começar.", "In just a few minutes, you'll leave with a clear vision of what already works, what needs improvement, and where to begin.")}</p>
+        <div><Button href="https://diagnosticoai.vertigo.com.br" size="lg" target="_blank" rel="noopener">{T("Faça seu diagnóstico gratuito", "Get your free diagnosis")}</Button></div>
+      </div>
+      <img src={diagImg} alt={T("Tela do diagnóstico de maturidade em IA", "AI maturity diagnosis screen")} loading="lazy" width="627" height="518" />
+    </div>
+  </Section>
+
+  <ContactCta
+    title={T("Pronto para escalar IA e ir além do hype?", "Ready to scale AI and go beyond the hype?")}
+    cta={{ label: T("Converse com um consultor", "Talk to a consultant"), href: href(lang, "/contato/") }}
+  />
+</Layout>
+<style>
+  .claude { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+  .claude img { border-radius: var(--radius-sm); }
+  .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-8) var(--space-6); margin: 0; }
+  @media (min-width: 900px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+  dt { font: var(--text-type-display); letter-spacing: -0.02em; color: var(--neutral-0); }
+  dd { margin: var(--space-2) 0 0; font: var(--text-type-body-sm); font-weight: var(--fw-medium); text-transform: uppercase; color: var(--text-on-dark); }
+  @media (max-width: 767px) { dt { font-size: 36px; line-height: 40px; } }
+  .vaim { display: grid; gap: var(--space-8); align-items: center; }
+  @media (min-width: 900px) { .vaim { grid-template-columns: 1fr 1fr; gap: var(--space-16); } }
+  .copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+  .copy > * { margin: 0; }
+  .vaim img { width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+</style>

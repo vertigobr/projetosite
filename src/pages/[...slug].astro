@@ -4,9 +4,10 @@ import { render } from "astro:content";
 import PageLayout from "../layouts/PageLayout.astro";
 import PostLayout from "../layouts/PostLayout.astro";
 import { pathOf } from "../lib/routes";
-import { contentPaths } from "../lib/paths";
+import { contentAllPaths } from "../lib/paths";
 
-export const getStaticPaths = () => contentPaths("pt");
+// Português na raiz e inglês sob /en/ (o slug do inglês leva o prefixo en/).
+export const getStaticPaths = contentAllPaths;
 
 const { entry } = Astro.props;
 const { Content, headings } = await render(entry);

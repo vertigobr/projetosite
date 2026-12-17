@@ -1,0 +1,159 @@
+---
+import { langPaths } from "../../lib/paths";
+export const getStaticPaths = langPaths;
+// /carreiras/: proposta de valor, cultura Vertigo Driven, benefícios e vagas. Idioma pela URL.
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../../components/ds/PageHero.astro";
+import Section from "../../components/ds/Section.astro";
+import Button from "../../components/ds/Button.astro";
+import Badge from "../../components/ds/Badge.astro";
+import CareerIconCard from "../../components/ds/CareerIconCard.astro";
+import LogoDriven from "../../components/ds/LogoDriven.astro";
+import ContactCta from "../../components/ds/ContactCta.astro";
+import { pageAt } from "../../lib/routes";
+import { langOf } from "../../lib/i18n";
+
+const vagas = "https://vertigo.inhire.app/vagas";
+const lang = langOf(Astro.url);
+const en = lang === "en";
+const page = await pageAt("/carreiras/", lang);
+const T = <A,>(pt: A, e: A) => (en ? e : pt);
+const drivenImg = "/wp-content/uploads/2026/02/vertigo-driven-pg-carreiras.jpeg";
+
+const motivos = [
+  { icon: "verified", title: T("Cultura que cuida e desafia", "A culture that cares and challenges."), text: T("Você é apoiado como pessoa e provocado como profissional.", "You are supported as a person and challenged as a professional.") },
+  { icon: "work", title: T("Projetos que elevam sua carreira", "Projects that will elevate your career."), text: T("Problemas complexos que aceleram seu aprendizado.", "Complex problems that accelerate your learning.") },
+  { icon: "groups", title: T("Equipes de alto nível", "High-level teams"), text: T("Pessoas inteligentes, colaborativas e autônomas ao seu lado.", "Intelligent, collaborative, and autonomous people by your side.") },
+  { icon: "school", title: T("Ambiente de crescimento contínuo", "Environment of continuous growth"), text: T("Aprender, experimentar e evoluir faz parte do dia a dia.", "Learning, experimenting, and evolving are part of everyday life.") },
+];
+
+const valores = [
+  {
+    icon: "person", title: T("Protagonismo", "Leadership"),
+    text: T("Agimos com visão crítica e pensamento estratégico. Questionamos, propomos e assumimos responsabilidade por criar novos caminhos e estratégias.", "We act with critical thinking and strategic vision. We question, propose, and take responsibility for creating new paths and strategies."),
+    items: T([
+      "Pensar no impacto gerado, não apenas na entrega da tarefa ou no cumprimento do prazo.",
+      "Questionar, sugerir e provocar para gerar valor, propondo soluções e caminhos melhores.",
+      "Se antecipar às necessidades: identificar oportunidades e agir antes de ser solicitado.",
+    ], [
+      "Think about the impact generated, not just the delivery of the task or meeting the deadline.",
+      "Question, suggest, and provoke in order to generate value, proposing better solutions and paths forward.",
+      "Anticipate needs: identify opportunities and act before being asked.",
+    ]),
+  },
+  {
+    icon: "handshake", title: T("Colaboração", "Collaboration"),
+    text: T("Construímos juntos, com respeito, troca e envolvimento real. Colaborar é somar talentos para entregar a melhor experiência para o cliente de dentro ou de fora.", "We build together, with respect, exchange, and genuine engagement. Collaboration means combining talents to deliver the best experience for the customer, both internally and externally."),
+    items: T([
+      "Agir com respeito às pessoas, às diferenças e às ideias.",
+      "Compartilhar o conhecimento, experiências e aprendizados para fortalecer o todo.",
+      "Buscar alinhamento, construir consensos e tomar decisões com base no melhor para o time.",
+    ], [
+      "Act with respect for people, differences, and ideas.",
+      "Share knowledge, experiences, and lessons learned to strengthen the whole.",
+      "Seek alignment, build consensus, and make decisions based on what is best for the team.",
+    ]),
+  },
+  {
+    icon: "speed", title: T("Eficiência", "Efficiency"),
+    text: T("Ser eficiente é saber priorizar, usar IA e dados com propósito e transformar inteligência em impacto.", "Being efficient means knowing how to prioritize, using AI and data purposefully, and transforming intelligence into impact."),
+    items: T([
+      "Não decidir por impulso: usar análise, tecnologia e contexto.",
+      "Eliminar a complexidade desnecessária e entregar o essencial com excelência.",
+      "Usar IA, automação e ferramentas digitais para escalar resultados não tarefas.",
+    ], [
+      "Don't make impulsive decisions: use analysis, technology, and context.",
+      "Eliminate unnecessary complexity and deliver the essentials with excellence.",
+      "Use AI, automation, and digital tools to scale results, not tasks.",
+    ]),
+  },
+  {
+    icon: "trending_up", title: T("Evolução", "Evolution"),
+    text: T("Errar faz parte, corrigir rápido também. É assim que evoluímos. Transformamos o desconforto em combustível para avançar.", "Making mistakes is part of the process, and correcting them quickly is too. That's how we evolve. We transform discomfort into fuel to move forward."),
+    items: T([
+      "Experimentar, prototipar e aplicar aprendizados com agilidade e coragem.",
+      "Usar PDI, feedbacks, avaliações de desempenho e conversas diárias como ferramentas reais de crescimento.",
+      "Assumir responsabilidade pela própria evolução, buscando aprendizado e colocando em prática de forma contínua.",
+    ], [
+      "Experiment, prototype, and apply learnings with agility and courage.",
+      "Use Individual Development Plans (IDPs), feedback, performance reviews, and daily conversations as real tools for growth.",
+      "Take responsibility for your own development, seeking to learn and putting it into practice continuously.",
+    ]),
+  },
+];
+
+const beneficios = [
+  ...T([
+  { title: "Capacitação Continuada", items: ["Incentivo e investimento em capacitação continuada e certificação profissional", "Benefício Educação Personalizada | Unico Skill", "Feedbacks frequentes e estruturados"] },
+  { title: "Saúde e Bem-Estar", items: ["Plano de Saúde Nacional", "Plano Odontológico", "Seguro de Vida", "TotalPass"] },
+  { title: "Suporte ao Trabalho", items: ["Equipamento de ponta para Home Office", "Vale Alimentação", "Vale Refeição", "Auxílio Creche"] },
+], [
+  { title: "Continuing Training", items: ["Incentives and investment in ongoing training and professional certification", "Personalized Education Benefit | Unico Skill", "Frequent and structured feedback"] },
+  { title: "Health and Wellness", items: ["National Health Plan", "Dental Plan", "Life Insurance", "TotalPass"] },
+  { title: "Work Support", items: ["State-of-the-art equipment for home office", "Food voucher", "Meal voucher", "Childcare assistance"] },
+]),
+];
+---
+<Layout title={T("Carreiras", "Careers")} seo={page?.data.seo}>
+  <PageHero eyebrow={T("Carreiras", "Careers")} title={T("Por que trabalhar na Vertigo?", "Why work at Vertigo?")}>
+    <div><Button href={vagas} size="lg" target="_blank" rel="noopener">{T("Confira nossas vagas", "Check out our vacancies")}</Button></div>
+  </PageHero>
+
+  <Section title={T("Cresça, gere impacto e construa uma carreira na velocidade da transformação", "Grow, make an impact, and build a career at the speed of transformation.")}>
+    <div class="cards two">
+      {motivos.map((m) => <CareerIconCard icon={m.icon} title={m.title} text={m.text} />)}
+    </div>
+  </Section>
+
+  <Section tone="subtle">
+    <div class="driven">
+      <img src={drivenImg} alt="Vertigo Driven" loading="lazy" width="627" height="470" />
+      <div class="copy">
+        <LogoDriven height={36} />
+        <Badge tone="blue">{T("Mentalidade", "Mindset")}</Badge>
+        <h2 class="t-h2">{T("Mentalidade Vertigo Driven", "Vertigo Driven Mindset")}</h2>
+        {en ? (
+          <>
+            <p>The Vertigo Driven mindset is about accepting that all transformation is uncomfortable and that's part of the game.</p>
+            <p>It's about operating with clarity, intelligence, and speed in highly complex scenarios.</p>
+            <p>We are not seeking comfort. We are prepared to evolve continuously, make conscious decisions, and transform challenges into real progress.</p>
+            <p>Here, attitude matters more than intention. And culture only makes sense if it takes us forward and to the right place.</p>
+          </>
+        ) : (
+          <>
+            <p>Mentalidade Vertigo Driven é assumir que toda transformação é incômoda e isso faz parte do jogo.</p>
+            <p>É operar com clareza, inteligência e velocidade em cenários de alta complexidade.</p>
+            <p>Não buscamos conforto. Somos preparados para evoluir continuamente, tomar decisões conscientes e transformar desafios em progresso real.</p>
+            <p>Aqui, atitude vale mais que intenção. E cultura só faz sentido se nos levar para frente e para o lugar certo.</p>
+          </>
+        )}
+      </div>
+    </div>
+    <div class="cards two values">
+      {valores.map((v) => <CareerIconCard icon={v.icon} title={v.title} text={v.text} items={v.items} />)}
+    </div>
+  </Section>
+
+  <Section title={T("Nossos Benefícios", "Our Benefits")}>
+    <div class="cards three">
+      {beneficios.map((b) => <CareerIconCard icon="check_circle" title={b.title} items={b.items} check />)}
+    </div>
+  </Section>
+
+  <ContactCta
+    eyebrow={T("Trabalhe Conosco", "Work with us")}
+    title={T("Vem pra Vertigo!", "Come to Vertigo!")}
+    text={T("Ative a Mentalidade Vertigo Driven e construa seu futuro aqui com a gente.", "Activate the Vertigo Driven mindset and build your future here with us.")}
+    cta={{ label: T("Confira nossas vagas", "Check out our vacancies"), href: vagas, external: true }}
+  />
+</Layout>
+<style>
+  .cards { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+  @media (min-width: 768px) { .two { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .three { grid-template-columns: repeat(3, 1fr); } }
+  .driven { display: grid; gap: var(--space-8); align-items: center; margin-bottom: var(--space-12); }
+  @media (min-width: 900px) { .driven { grid-template-columns: 1fr 1fr; gap: var(--space-16); } }
+  .driven img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+  .copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+  .copy > * { margin: 0; }
+</style>

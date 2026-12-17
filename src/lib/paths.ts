@@ -51,3 +51,19 @@ export async function blogSearch(lang: Lang) {
   }));
   return new Response(JSON.stringify(index), { headers: { "Content-Type": "application/json" } });
 }
+
+/** Páginas fixas que existem nos dois idiomas: / (pt) e /en/ (en). O idioma segue vindo da URL (langOf). */
+export const langPaths = () => [{ params: { lang: undefined } }, { params: { lang: "en" } }];
+
+type WithParams = { params: Record<string, string | undefined> };
+/** Rotas com parâmetros próprios nos dois idiomas: pt na raiz (lang indefinido) e en em /en/. */
+export const bothLangs = <T extends WithParams>(paths: (lang: Lang) => T[] | Promise<T[]>) => async () => [
+  ...(await paths("pt")).map((r) => ({ ...r, params: { ...r.params, lang: undefined as string | undefined } })),
+  ...(await paths("en")).map((r) => ({ ...r, params: { ...r.params, lang: "en" as string | undefined } })),
+];
+
+/** Catch-all na raiz: o slug do inglês leva o prefixo en/. */
+export const contentAllPaths = async () => [
+  ...(await contentPaths("pt")),
+  ...(await contentPaths("en")).map((r) => ({ ...r, params: { slug: `en/${r.params.slug}` } })),
+];

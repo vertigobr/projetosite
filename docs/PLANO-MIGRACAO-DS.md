@@ -105,3 +105,17 @@ Ajustes que os briefs da fase 3 devem herdar:
 - **Animações do Elementor** (`data-anim`, motion de Tier) foram removidas, não portadas. Se quiserem de volta, é decisão de produto.
 - **Imagens** continuam em `/wp-content/uploads` até a fase 4. Nada novo deve apontar para lá sem necessidade.
 - Marca (decidido): "Digital Intelligence For Business" é a tagline principal e **só existe junto da logo** (a logo pode existir sem tagline; a tagline, nunca sem logo). Nunca como texto solto: use `<Logo tagline />` (lockups oficiais do DS). Hero da home e rodapé usam o lockup; o cabeçalho usa a logo sem tagline. "Fly your business" é slogan de campanha e fica como título do hero. Texto novo continua sem metáfora aeronáutica.
+
+## Fase 3: resultado
+
+Quatro unidades em worktrees separados, integradas por merge sem conflito, mais a unidade do inglês em série:
+
+1. **Blog**: índice, categorias, tags, busca (`/blog/busca.json` por idioma), `PostLayout`. Componentes em `src/components/blog/`.
+2. **Institucionais e Tiers**: `/solucoes/`, 18 páginas de Tier (PT e EN), política, denúncias, ouvidoria. `TierSections`, `TierOthers`, `DocToc`.
+3. **Cases e materiais**: `/materiais/` com filtro por categoria, `CaseLayout`.
+4. **Carreiras, parceiros, AI Journey, contato.**
+5. **Inglês**: o espelho `src/pages/en/*` foi removido. Cada rota fixa vive uma vez em `src/pages/[...lang]/` (parâmetro opcional: `lang` indefinido gera a rota em português na raiz, `lang: "en"` gera `/en/...`), com `getStaticPaths` por `langPaths`/`bothLangs` (`src/lib/paths.ts`). O catch-all `[...slug].astro` serve os dois idiomas (`contentAllPaths`). O idioma continua vindo da URL (`langOf`).
+
+Legados removidos: `BaseLayout`, `global.css`, `motion.ts` e os componentes antigos de `src/components/*.astro`.
+
+Checagens novas: `npm run check:tokens` falha quando um `var(--x)` não está definido (token inexistente não quebra o build, só o layout).
