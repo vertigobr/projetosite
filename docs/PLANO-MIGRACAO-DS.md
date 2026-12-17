@@ -104,4 +104,4 @@ Ajustes que os briefs da fase 3 devem herdar:
 - **Markdown:** corpo sem `#` (a `<h1>` é do hero) e sem linhas `====` (viram cabeçalho setext). `snapshot-dist --diff` pega regressão de `<h1>`.
 - **Animações do Elementor** (`data-anim`, motion de Tier) foram removidas, não portadas. Se quiserem de volta, é decisão de produto.
 - **Imagens** continuam em `/wp-content/uploads` até a fase 4. Nada novo deve apontar para lá sem necessidade.
-- Decisão de copy pendente: o título da home ("Fly your business") é metáfora aeronáutica, vem do conteúdo atual e foi mantido; trocar é decisão de produto.
+- Copy da home (decidido): a tagline principal é "Digital Intelligence For Business" (eyebrow do hero e rodapé); "Fly your business" é slogan de campanha e fica como título do hero. Texto novo continua sem metáfora aeronáutica.

@@ -3,9 +3,10 @@ import PageHero from "../ds/PageHero.astro";
 import Button from "../ds/Button.astro";
 import Icon from "../ds/Icon.astro";
 import { homeOf } from "../../lib/home";
+import { site } from "../../data/site";
 import { langOf } from "../../lib/i18n";
 const { hero } = homeOf(langOf(Astro.url));
 ---
-<PageHero title={hero.title} lead={hero.subtitle}>
+<PageHero eyebrow={site.tagline} title={hero.title} lead={hero.subtitle}>
   <div><Button href={hero.cta.href} size="lg"><Icon slot="right" name="arrow_forward" size={20} />{hero.cta.label}</Button></div>
 </PageHero>
