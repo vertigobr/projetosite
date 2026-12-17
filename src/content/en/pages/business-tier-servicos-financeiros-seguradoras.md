@@ -23,7 +23,7 @@ seo:
 
 Discover Vertigo's solutions for... **financial and insurance sector** that empower institutions to evolve their digital channels, automate processes, structure data-driven journeys, and meet regulatory requirements. We combine expertise in APIs, data, automation, and customer experience, always focusing on security, scalability, and governance.
 
-What challenges do they solve?
+## What challenges do they solve?
 
 - Fragmented experiences across digital channels and customer service.
 - Difficulty in complying with regulations such as Open Finance / Open Insurance.
@@ -31,7 +31,7 @@ What challenges do they solve?
 - Lack of real-time insights for sales and fraud prevention.
 - Technological bottlenecks that prevent personalized offers.
 
-Benefits for your business
+## Benefits for your business
 
 - A fluid, secure, and integrated digital journey.
 - Strengthening the regulatory and compliance strategy

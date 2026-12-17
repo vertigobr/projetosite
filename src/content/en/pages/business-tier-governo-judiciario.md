@@ -23,7 +23,7 @@ seo:
 
 Discover our solutions for digitizing public services, modernizing systems, enhancing transparency, and improving administrative efficiency. Vertigo delivers platforms that connect citizens with institutions, reduce bureaucracy, and strengthen internal controls, ensuring security, scalability, and adherence to public sector guidelines.
 
-What challenges do they solve?
+## What challenges do they solve?
 
 - Outdated systems that hinder the delivery of services to citizens.
 - Lack of interoperability and integration between agencies.
@@ -31,7 +31,7 @@ What challenges do they solve?
 - Low transparency and difficulties in making public data available.
 - Inconsistency in user experience on government portals.
 
-Benefits for your business
+## Benefits for your business
 
 - Complete digitization of essential services
 - Cost reduction and increased administrative efficiency.

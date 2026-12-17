@@ -23,7 +23,7 @@ seo:
 
 Conheça nossas soluções para digitalização de serviços públicos, modernização de sistemas, transparência e eficiência administrativa. A Vertigo atua na entrega de plataformas que aproximam o cidadão das instituições, reduzem a burocracia e reforçam controles internos, com segurança, escalabilidade e aderência às diretrizes do setor público.
 
-Quais desafios resolvem?
+## Quais desafios resolvem?
 
 - Sistemas antigos que dificultam entrega de serviços ao cidadão
 - Falta de interoperabilidade e integração entre órgãos
@@ -31,7 +31,7 @@ Quais desafios resolvem?
 - Baixa transparência e dificuldades para disponibilizar dados públicos
 - Inconsistência na experiência do usuário em portais governamentais
 
-Ganhos para o seu negócio
+## Ganhos para o seu negócio
 
 - Digitalização completa de serviços essenciais
 - Redução de custos e aumento de eficiência administrativa

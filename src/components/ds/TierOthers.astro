@@ -1,0 +1,25 @@
+---
+// "Outras soluções" nas páginas de Tier: todas as soluções da home (mesma ordem), menos a atual.
+import Section from "./Section.astro";
+import Card from "./Card.astro";
+import { homeOf } from "../../lib/home";
+import { langOf, stripLang, tr } from "../../lib/i18n";
+
+interface Props { current: string }
+const { current } = Astro.props;
+const lang = langOf(Astro.url);
+const here = stripLang(current);
+const items = homeOf(lang).tiers.flatMap((tier) => tier.columns.filter((c) => c.href && stripLang(c.href) !== here).map((c) => ({ tier: tier.title, title: c.title, href: c.href! })));
+const title = tr(lang, { pt: "Outras soluções", en: "Other solutions" });
+---
+<Section title={title}>
+  <ul class="others">
+    {items.map((i) => <li><Card href={i.href} eyebrow={i.tier} title={i.title} headingLevel={3} /></li>)}
+  </ul>
+</Section>
+<style>
+  .others { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
+  .others :global(.vtg-card) { height: 100%; }
+  @media (min-width: 640px) { .others { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .others { grid-template-columns: repeat(4, 1fr); } }
+</style>

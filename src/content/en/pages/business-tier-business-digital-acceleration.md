@@ -23,7 +23,7 @@ seo:
 
 Discover our solutions that accelerate the digital transformation of companies, focusing on automation, digital marketing, onboarding, user experience, and operational intelligence. They combine modern platforms and agile practices to improve productivity, reduce costs, and accelerate business results.
 
-What challenges do they solve?
+## What challenges do they solve?
 
 - Slow internal processes and reliance on manual activities.
 - Difficulty integrating marketing, sales, and operations.
@@ -31,7 +31,7 @@ What challenges do they solve?
 - Low observability of digital flows
 - Inconsistent experiences that harm retention and conversion.
 
-Benefits for your business
+## Benefits for your business
 
 - Automated processes with greater efficiency and lower cost.
 - Increased conversion and engagement in digital journeys.

@@ -26,13 +26,13 @@ The Whistleblowing Channel was created to ensure that employees, partners, custo
 
 Support can be provided via email [**at comite.integridade@vertigo.com.br**](mailto:comite.integridade@vertigo.com.br) or through the form on this page.
 
-**How does the channel work?**
+### How does the channel work?
 
 Through this channel, it is possible to register **complaints, reports, or questions** related to inappropriate behavior, fraud, harassment, conflicts of interest, misuse of company resources, or any practice that goes against Vertigo's Code of Conduct.
 
 The information submitted is treated with absolute confidentiality. All reports are analyzed with **secrecy, impartiality, and independence** by the **Integrity Committee** , which evaluates each case and takes appropriate action according to the severity of the situation.
 
-**Important**
+### Important
 
 The Whistleblowing Channel **should not be used** for emergency communications, requests for technical support, or administrative matters.
 

@@ -1,31 +1,74 @@
 ---
-// Página interna: hero do DS e conteúdo. Com formulário HubSpot (Tiers, contato), o texto divide a linha com um card.
+// Página interna sobre o DS. Três formas, escolhidas por `kind`:
+// tier: hero com CTA, introdução + desafios/ganhos em cards, formulário e outras soluções;
+// doc: texto legal ou institucional em coluna de leitura, com sumário quando é longo;
+// page: texto simples (com card do formulário ao lado, se houver).
 import Layout, { type Seo } from "./Layout.astro";
 import PageHero from "../components/ds/PageHero.astro";
 import Section from "../components/ds/Section.astro";
 import Card from "../components/ds/Card.astro";
+import Button from "../components/ds/Button.astro";
 import HubSpotForm from "../components/ds/HubSpotForm.astro";
+import TierSections from "../components/ds/TierSections.astro";
+import TierOthers from "../components/ds/TierOthers.astro";
+import DocToc from "../components/ds/DocToc.astro";
+import { langOf, ui } from "../lib/i18n";
 
-interface Props { title: string; eyebrow?: string; seo?: Seo; formId?: string; formTitle?: string }
-const { title, eyebrow, seo, formId, formTitle } = Astro.props;
+interface Props {
+  title: string; eyebrow?: string; seo?: Seo; formId?: string; formTitle?: string;
+  kind?: "page" | "tier" | "doc"; path?: string; headings?: { depth: number; slug: string; text: string }[];
+}
+const { title, eyebrow, seo, formId, formTitle, kind = "page", path = "", headings = [] } = Astro.props;
+const t = ui(langOf(Astro.url));
+const toc = kind === "doc" && headings.filter((h) => h.depth === 2).length >= 4;
 ---
 <Layout title={title} seo={seo}>
-  <PageHero title={title} eyebrow={eyebrow} />
-  <Section>
-    {formId ? (
-      <div class="split">
-        <div class="prose checks"><slot /></div>
-        <aside><Card title={formTitle} headingLevel={2} padding={32}><HubSpotForm formId={formId} /></Card></aside>
+  <PageHero title={title} eyebrow={eyebrow}>
+    {kind === "tier" && formId && <div class="cta"><Button href="#contato" size="lg">{t.cta}</Button></div>}
+  </PageHero>
+
+  {kind === "tier" ? (
+    <>
+      <Section><TierSections><slot /></TierSections></Section>
+      {formId && (
+        <Section tone="subtle" id="contato">
+          <div class="form-card"><Card title={formTitle} headingLevel={2} padding={32}><HubSpotForm formId={formId} /></Card></div>
+        </Section>
+      )}
+      <TierOthers current={path} />
+    </>
+  ) : kind === "doc" ? (
+    <Section>
+      <div class:list={["doc", { "doc--toc": toc }]}>
+        {toc && <aside class="doc-toc"><DocToc headings={headings} /></aside>}
+        <div class="prose"><slot /></div>
       </div>
-    ) : (
-      <div class="prose"><slot /></div>
-    )}
-  </Section>
+      {formId && <div class="form-card"><Card title={formTitle} headingLevel={2} padding={32}><HubSpotForm formId={formId} /></Card></div>}
+    </Section>
+  ) : (
+    <Section>
+      {formId ? (
+        <div class="split">
+          <div class="prose"><slot /></div>
+          <aside><Card title={formTitle} headingLevel={2} padding={32}><HubSpotForm formId={formId} /></Card></aside>
+        </div>
+      ) : (
+        <div class="prose"><slot /></div>
+      )}
+    </Section>
+  )}
 </Layout>
 <style>
-  .split { display: grid; gap: var(--space-10, 40px); align-items: start; }
+  .cta { margin-top: var(--space-4); }
+  .form-card { max-width: 640px; margin-inline: auto; }
+  .doc { display: grid; gap: var(--space-8); }
+  .doc :global(.prose) { max-width: 72ch; }
+  .doc :global(.prose > :first-child), .split :global(.prose > :first-child) { margin-top: 0; }
+  .doc-toc { order: -1; }
+  @media (min-width: 1024px) {
+    .doc--toc { grid-template-columns: 280px minmax(0, 1fr); gap: var(--space-16); align-items: start; }
+    .doc-toc { position: sticky; top: calc(var(--header-h, 72px) + var(--space-6)); }
+  }
+  .split { display: grid; gap: var(--space-8); align-items: start; }
   @media (min-width: 1024px) { .split { grid-template-columns: 1fr 1fr; gap: var(--space-16); } aside { position: sticky; top: calc(var(--header-h, 72px) + var(--space-6)); } }
-  .checks :global(ul) { list-style: none; padding: 0; }
-  .checks :global(li) { position: relative; padding-left: var(--space-8); font-weight: var(--fw-medium); }
-  .checks :global(li)::before { content: ""; position: absolute; left: 0; top: .25em; width: 20px; height: 20px; background: var(--text-accent); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='m4 12.5 5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat; }
 </style>

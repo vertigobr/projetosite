@@ -23,7 +23,7 @@ seo:
 
 A solução **AI Strategy & Operations** apoia organizações a evoluírem da base tecnológica estruturada para operações mais inteligentes, orientadas por dados e IA. Definimos estratégias, governança e roadmaps que conectam IA à operação e à tomada de decisão do negócio, ampliando eficiência, controle e previsibilidade. Essa solução potencializa o valor da modernização tecnológica ao transformar dados, plataformas e observabilidade em inteligência acionável.
 
-Quais desafios resolve?
+## Quais desafios resolve?
 
 - Estratégias de IA fragmentadas ou desconectadas das prioridades do negócio
 - Uso de IA sem governança clara, aumentando riscos operacionais e reputacionais
@@ -31,7 +31,7 @@ Quais desafios resolve?
 - Dificuldade em transformar dados e eventos operacionais em decisões inteligentes
 - Operações reativas, com alto custo e pouca previsibilidade
 
-Ganhos para o seu negócio
+## Ganhos para o seu negócio
 
 - Estratégia clara para adoção de IA com foco em valor e impacto real
 - Operações mais inteligentes, preditivas e eficientes

@@ -23,7 +23,7 @@ seo:
 
 Conheça as soluções da Vertigo para o **setor financeiro e de seguros** que capacitam instituições a evoluir seus canais digitais, automatizar processos, estruturar jornadas orientadas a dados e cumprir exigências regulatórias. Combinamos expertise em APIs, dados, automação e experiência do cliente, sempre com foco em segurança, escalabilidade e governança.
 
-Quais desafios resolvem?
+## Quais desafios resolvem?
 
 - Experiências fragmentadas entre canais digitais e atendimento
 - Dificuldade em atender regulações como Open Finance / Open Insurance
@@ -31,7 +31,7 @@ Quais desafios resolvem?
 - Ausência de insights em tempo real para vendas e prevenção a fraudes
 - Gargalos tecnológicos que impedem ofertas personalizadas
 
-Ganhos para o seu negócio
+## Ganhos para o seu negócio
 
 - Jornada digital fluida, segura e integrada
 - Fortalecimento da estratégia regulatória e de conformidade

@@ -23,7 +23,7 @@ seo:
 
 The solution **Technology Strategy** We support organizations in defining a solid technological foundation aligned with the strategic direction of the business. Based on a clear vision of the current scenario, we structure diagnoses, modernization plans, and roadmaps that connect architecture, investments, and measurable results. This step creates predictability, correct prioritization, and support for executive decisions and technological evolution at scale.
 
-What challenges does it solve?
+## What challenges does it solve?
 
 - Lack of technological prioritization and difficulties in justifying investments.
 - Legacy architectures that limit evolution and modernization.
@@ -31,7 +31,7 @@ What challenges does it solve?
 - Lack of a clear vision regarding the current and future landscape of technology.
 - Difficulty in creating viable and sustainable transformation plans.
 
-Benefits for your business
+## Benefits for your business
 
 - A clear roadmap that guides actions and investments.
 - Architecture aligned with the strategic objectives of the business.
