@@ -76,6 +76,6 @@ APIs allow applications to communicate with each other without user knowledge or
 
 Let's advance your knowledge about retail! The **ebook: The IT Revolution in Retail** addresses several issues that are fundamental to a better understanding of the sector. **Click on the image below to access it!** Enjoy your reading.
 
-[![](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![A Revolucao da TI no Varejo CTA](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *

@@ -163,4 +163,4 @@ Para isto, uma plataforma de experiência digital possibilita criar uma experiê
 
 Para conhecer mais sobre o que é uma plataforma de experiência digital, continue sua leitura através do enriquecedor ebook que disponibilizamos:
 
-[![](/wp-content/uploads/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)
+[![As Tres Principais Estrategias Para Experiencias Consistentes Do Cliente CTA](/wp-content/uploads/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)

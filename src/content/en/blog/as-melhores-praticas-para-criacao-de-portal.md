@@ -64,7 +64,7 @@ Companies often make the mistake of taking a "big bang" approach to portal deplo
 
 Ideally, you should produce parts of it and submit them for user evaluation. This will ensure that they are receiving what they want/need.
 
-[![](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 5\. Think beyond the portal
 

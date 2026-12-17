@@ -37,6 +37,6 @@ Especialmente construído para nossa plataforma de líder de experiências digit
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/)
+[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

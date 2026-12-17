@@ -92,6 +92,6 @@ We have a lot of excellent content on our page that helps you understand the wor
 
 Feel free to comment on the content in the box below. Since you've made it this far, **we have a great gift for you!** Advance your knowledge of APIs with our paper: How APIs can modernize your legacy systems. **Click the image below to download!**
 
-[![](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Como usar APIs para modernizar seus sistemas legados CTA 1](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *

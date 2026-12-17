@@ -64,7 +64,7 @@ Empresas muitas vezes cometem o erro de tomar uma abordagem “big bang” para 
 
 O ideal é produzir partes e submete-las a avaliação dos usuários. Isto irá assegurar que eles estão recebendo o que eles querem/necessitam.
 
-[![](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 5. Pense além do portal
 

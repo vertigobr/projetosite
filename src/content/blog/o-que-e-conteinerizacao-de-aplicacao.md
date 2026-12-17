@@ -76,4 +76,4 @@ Essa tecnologia, empregada aos métodos de DevOps, funciona muito bem para quem 
 
 A seguradora Metlife é um exemplo de empresa que utilizou Docker e colheu muitos benefícios. Você precisa ver esse super material que possui dados impressionantes sobre a ferramenta e os resultados obtidos pela seguradora. **Clique na imagem abaixo e baixe nosso material!**
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)
+[![Reduza custos de TI CTA 2](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)

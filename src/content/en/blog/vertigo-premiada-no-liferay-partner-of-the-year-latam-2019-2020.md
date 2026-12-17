@@ -49,6 +49,6 @@ Let us help you create an amazing digital experience for your customers and part
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

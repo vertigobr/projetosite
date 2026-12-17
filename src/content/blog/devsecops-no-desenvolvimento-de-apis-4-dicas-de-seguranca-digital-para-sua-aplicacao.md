@@ -34,7 +34,7 @@ Sendo assim, as equipes que antes trabalhavam separadas agora operam de maneira 
 
 Dessa forma, é possível que todos os envolvidos no projeto estejam alinhados e considerem a segurança seja a prioridade máxima na empresa.
 
-[![](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[![Como reduzir custos na nuvem e manter sua empresa segura com DevSecOps BANNER INTERNO](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## DevSecOps para APIs
 

@@ -132,7 +132,7 @@ Há controle rígido do acesso a segredos e chaves de criptografia por meio da a
 **Gestão de segredos:** armazena, acessa e distribui segredos dinâmicos, como tokens, senhas, certificados e chaves de criptografia, de maneira centralizada.
 **Proteção de dados:** mantêm seguros os dados das aplicações com gerenciamento centralizado de chaves e [APIs.](/como-fazer-api-uma-de-sucesso/)
 
-[![](/wp-content/uploads/2020/11/1534364757-vault-black-back.png)](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
+[![1534364757 vault black back](/wp-content/uploads/2020/11/1534364757-vault-black-back.png)](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
 
 ## Princípios do Hashicorp Vault
 
@@ -150,6 +150,6 @@ Conte com expertise da Vertigo para ajudá-lo a adotar uma esteira de conteineri
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

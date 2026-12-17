@@ -103,6 +103,6 @@ Uma lição importante é que **microsserviços devem ter prioridade**, ainda qu
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

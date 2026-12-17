@@ -78,6 +78,6 @@ How about learning more about this? Below we'll list some essential resources fo
 
 Feel free to comment on the content presented in the box below. How about learning even more? **Download our paper and see how an API Strategy can help create a 360-degree view of the customer and radically impact company results.**
 
-[![](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Criando uma Visao Unica CTA](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *

@@ -71,7 +71,7 @@ Com um sistema de hierarquia de permissões, os gerentes, por exemplo, poderão 
 A presença de todos esses itens na **Intranet** garantirá boa participação dos funcionários e proporcionará maior integração e utilização do Portal. Ter uma Intranet é um investimento que se faz cada vez mais necessário para quem quer ter informações atualizadas, centralizadas e em um único lugar.
 O seu aprendizado não precisa terminar por aqui. Por esse motivo, te oferecemos um super material para você expandir seus conhecimentos sobre experiências digitais. **No nosso Ebook você aprende 4 estratégias-chave** que promovem Transformação na Experiência do Cliente.  **Para baixar, basta clicar na imagem abaixo.**
 
-[![](/wp-content/uploads/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Quatro Estretegias para Transformar](/wp-content/uploads/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até mais!
 

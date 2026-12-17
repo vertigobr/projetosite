@@ -76,6 +76,6 @@ As APIs permitem que aplicativos se comuniquem uns com os outros, sem que haja c
 
 Vamos avançar em seus conhecimentos sobre o varejo! O **Ebook: A Revolução da TI no Varejo** aborda diversas questões que são fundamentais para uma melhor compreensão do setor. **Clique na imagem abaixo para ter acesso!**Tenha uma excelente leitura.
 
-[![](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![A Revolucao da TI no Varejo CTA](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---

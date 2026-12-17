@@ -51,6 +51,6 @@ Did you like it and want to know more about the subject? Count on us. Vertigo! W
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)
+[![Sem Titulo 1](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

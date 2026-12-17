@@ -77,4 +77,4 @@ Que tal agora continuar estudando sobre o assunto? Descubra na sequência [como 
 
 Este texto foi interessante para você? Então clique no botão azul abaixo e receba o nosso conteúdo direto no seu e-mail, sem spam, é claro!
 
-[![](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)
+[![NEWSLETTER HIPERLINK](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)

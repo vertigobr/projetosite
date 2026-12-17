@@ -130,7 +130,7 @@ There is strict control over access to encryption secrets and keys through authe
 **Managing secrets:** It stores, accesses, and distributes dynamic secrets, such as tokens, passwords, certificates, and encryption keys, in a centralized manner.
 **Data protection:** They keep application data secure with centralized key management and [APIs.](/en/How-to-make-a-successful-API/)
 
-[![](/wp-content/uploads/2020/11/1534364757-vault-black-back.png)](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
+[![1534364757 vault black back](/wp-content/uploads/2020/11/1534364757-vault-black-back.png)](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
 
 ## Hashicorp Vault Principles
 
@@ -149,6 +149,6 @@ Rely on Vertigo's expertise to help you adopt a safe containerization conveyor s
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+[![cloud native quadrado](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

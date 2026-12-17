@@ -100,4 +100,4 @@ Com a consultoria DevOps Vertigo você não só adquire auxílio na modernizaç�
 
 #### Baixe nosso material sobre Docker e a MetLife clicando na imagem abaixo!
 
-[![](/wp-content/uploads/2018/08/MATERIAIS-Como-reduzir-custos-de-Ti-e-acelerar-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Como reduzir custos de Ti e acelerar a modernizacao de suas aplicacoes com Docker](/wp-content/uploads/2018/08/MATERIAIS-Como-reduzir-custos-de-Ti-e-acelerar-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

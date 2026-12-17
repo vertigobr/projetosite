@@ -98,7 +98,7 @@ We hope that by the end of our content you will be convinced that using an **API
 
 On [our blog,](/en/blog/) we have a lot of great content about the world of APIs and their functionalities. Below, we've included essential material to complement what you've just read. You'll find the eBook: " **How APIs Can Modernize Your Legacy Systems".** To access it, simply click on the image. Happy reading!
 
-[![](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Como usar APIs para modernizar seus sistemas legados CTA 1](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Feel free to leave your feedback below. See you soon!
 

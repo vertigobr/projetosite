@@ -104,4 +104,4 @@ Você já viu as vantagens e os recursos, mas é bem possível que tenha ficado 
 
 Aqui na Vertigo Tecnologia temos excelentes experiências com a implementação do Liferay. Você pode ver algumas em nosso blog, como foi o caso do Carioca Digital. Só um software com a robustez do Liferay daria conta daquele desafio e de outros, conforme consta no material que oferecemos para você abaixo. **Clicando na imagem você terá acesso a um material que vai turbinar o marketing da sua empresa.**
 
-[![](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

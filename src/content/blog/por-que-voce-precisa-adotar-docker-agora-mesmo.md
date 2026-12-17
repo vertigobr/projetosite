@@ -74,5 +74,5 @@ Para o mundo JEE, *containers* representam uma rota de fuga segura do modelo de
 > ### **Próximos artigos**
 
 Nos próximos artigos iremos discutir estratégias de adoção de *contêineres* em ambientes corporativos.  Quer saber uma forma de não perder nada do que falamos sobre Docker? Personalize seu conteúdo. Nós prometemos levar até a sua caixa de mensagens apenas assuntos do seu interesse. Se deseja isso, basta clicar na imagem abaixo.
-[![](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CTAs CONTEUDO PERSONALIZADO](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 Até mais!

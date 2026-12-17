@@ -83,7 +83,7 @@ A integração de dados entre polícias, tribunais e penitenciárias é crítica
 
 APIs permitem cruzar dados de renda, CPF, carteira de trabalho e outros registros. Isso contribui para identificação automática de fraudes, concessão mais rápida de benefícios e uso de IA para análise preditiva de demanda social.
 
-[![](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Case TJRJ BANNER INTERNO](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## **Como construir uma arquitetura moderna com Kong no setor público**
 

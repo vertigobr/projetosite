@@ -74,6 +74,6 @@ O [Liferay Portal](http://blog.vertigo.com.br/liferay-lider-em-portais-horizonta
 
 O [Liferay](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) pode ser definido como uma ferramenta de portal bem completa, afinal aparece pelo sexto ano consecutivo como líder no quadrante mágico do Gartner ([entre nesse link e veja a publicação completa](https://www.liferay.com/pt/about-us/awards/gartnermq-portals)).  Entre nesse link e conheça as principais funcionalidades do Liferay.
 
-[![](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Guia Plataforma Digital](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 E você, está querendo construir um portal, mas quer ajuda de um especialista para avaliar qual a melhor ferramenta para você? Converse conosco, nós podemos te ajudar nessa tarefa!

@@ -32,7 +32,7 @@ Economicidade deve ser sempre a principal motivação e argumentação para quem
 “Art. 22. Desde que devidamente justificada a vantagem, a ata de registro de preços, durante sua vigência, poderá ser utilizada por qualquer órgão ou entidade da administração pública federal que não tenha participado do certame licitatório, mediante anuência do órgão gerenciador.”
 Apesar do parágrafo acima citar especificamente a administração pública federal, as estaduais e municipais podem se valer do mesmo entendimento.
 
-[![](/wp-content/uploads/2015/09/the-best.png)](http://materiais.vertigo.com.br/ata-de-registro-de-preco_liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaRegistroPreco&_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![the best](/wp-content/uploads/2015/09/the-best.png)](http://materiais.vertigo.com.br/ata-de-registro-de-preco_liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=AtaRegistroPreco&_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Conheça três justificativas para utilizar essa Ata de Registro de Preço:
 

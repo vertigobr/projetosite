@@ -76,6 +76,6 @@ Sim, sou um fanboy. Como não ser?
 
 Você já sabe as vantagens e agora é hora de botar a mão na massa. **Baixe nosso material completo clicando na imagem abaixo** e turbine seus conhecimentos!
 
-[![](/wp-content/uploads/2018/08/CRIANDO-SUA-REDE-ETHEREUM-PRIVADA-COM-DOCKER.png)](https://materiais.vertigo.com.br/rede-privada-ethereum-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CRIANDO SUA REDE ETHEREUM PRIVADA COM DOCKER](/wp-content/uploads/2018/08/CRIANDO-SUA-REDE-ETHEREUM-PRIVADA-COM-DOCKER.png)](https://materiais.vertigo.com.br/rede-privada-ethereum-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até mais!

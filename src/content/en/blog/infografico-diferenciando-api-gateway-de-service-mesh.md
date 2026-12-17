@@ -24,7 +24,7 @@ Do you want to deepen your understanding of API Gateways and Service Mesh?
 
 Our material, **"Differentiating API Gateway from Service Mesh,"** will help you better visualize where each technology fits into your microservices architecture. Don't miss this chance to gain valuable insights to optimize your projects.
 
-[![](/wp-content/uploads/2024/05/Infografico_Diferenciando-API-Gateway-de-Service-Mesh.png)](https://materiais.vertigo.com.br/infografico-diferenciando-gateway-de-api-e-service-mesh)
+[![Infografico Diferenciando API Gateway de Service Mesh](/wp-content/uploads/2024/05/Infografico_Diferenciando-API-Gateway-de-Service-Mesh.png)](https://materiais.vertigo.com.br/infografico-diferenciando-gateway-de-api-e-service-mesh)
 
 ## **What is an API Gateway?**
 

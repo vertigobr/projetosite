@@ -74,7 +74,7 @@ Nós da Vertigo Tecnologia também queremos contribuir com seu aprendizado. Sabe
 
 Elaboramos um material detalhados explicando as melhorias a fundo. Você, com toda certeza, vai aumentar ainda mais sua curiosidade sobre a tecnologia. Para baixar basta clicar na imagem.
 
-[![](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](http://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![IMAGEM BLOG 1](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](http://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Esperamos que esse texto tenha sido interessante para você. Aproveitamos sua atenção para te convidar a fazer parte da nossa newsletter para receber nossos conteúdos diretamente em seu e-mail. Basta inserir seu endereço eletrônico no campo localizado no rodapé desta página.
 

@@ -50,6 +50,6 @@ A melhor plataforma para o seu caso é aquela que tem mais a ver com os seus obj
 Fique à vontade para comentar sobre os conteúdos apresentados na caixa abaixo. Caso queira ficar por dentro de nosso blog, assine nossa newsletter e personalize seu conteúdo conosco! Clicando na imagem abaixo, você passa a receber em seu e-mail as novidades do nosso blog. Tudo de acordo com sua preferência por assunto.
 
  
-[![](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo)
+[![CTAs CONTEUDO PERSONALIZADO](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo)
 
 ---

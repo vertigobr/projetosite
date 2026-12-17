@@ -76,6 +76,6 @@ Yes, I'm a fanboy. How could I not be?
 
 You already know the advantages, and now it's time to get your hands dirty. **Download our complete material by clicking on the image below** and boost your knowledge!
 
-[![](/wp-content/uploads/2018/08/CRIANDO-SUA-REDE-ETHEREUM-PRIVADA-COM-DOCKER.png)](https://materiais.vertigo.com.br/rede-privada-ethereum-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CRIANDO SUA REDE ETHEREUM PRIVADA COM DOCKER](/wp-content/uploads/2018/08/CRIANDO-SUA-REDE-ETHEREUM-PRIVADA-COM-DOCKER.png)](https://materiais.vertigo.com.br/rede-privada-ethereum-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!

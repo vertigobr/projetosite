@@ -76,4 +76,4 @@ It's well known that containerization resources are incredibly effective when im
 
 MetLife insurance is an example of a company that used Docker and reaped many benefits. You need to see this great material that has impressive data about the tool and the results obtained by the insurance company. **Click on the image below and download our material!**
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)
+[![Reduza custos de TI CTA 2](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)

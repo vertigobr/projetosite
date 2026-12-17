@@ -67,7 +67,7 @@ However, effective DevOps security requires more than just new tools. It relies 
 
 This new approach requires a new mindset, a cultural shift that must be embraced and integrated by all sectors of the company.
 
-[![](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
+[![Como reduzir custos na nuvem e manter sua empresa segura com DevSecOps BANNER INTERNO](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## **Integration and automation are key to the success of DevSecOps.**
 

@@ -84,6 +84,6 @@ Furthermore, with **DevOps** , companies need to invest in knowledge and updates
 
 Stay up-to-date with our blog articles and subscribe to our newsletter. Just scroll to the bottom of this page. Feel free to comment below and on our social media. We have some material for you! **By clicking on the image below, you can check out the potential of Docker EE and see a great case study from the insurance company MetLife.** Enjoy!
 
-[![](/wp-content/uploads/2019/01/Reduza-custos-de-TI-CTA.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee)
+[![Reduza custos de TI CTA](/wp-content/uploads/2019/01/Reduza-custos-de-TI-CTA.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee)
 
 Until later!

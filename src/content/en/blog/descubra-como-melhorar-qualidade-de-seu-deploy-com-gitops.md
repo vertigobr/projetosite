@@ -116,6 +116,6 @@ We can help you perform deployments more securely and with less overhead using G
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
+[![Kubernetes com GitOps](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

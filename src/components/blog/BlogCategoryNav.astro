@@ -1,0 +1,48 @@
+---
+// Navegação por categorias: links reais (funcionam sem JS), a atual marcada com aria-current.
+import { categoryName, postsOf, sortPosts } from "../../lib/routes";
+import { href, type Lang } from "../../lib/i18n";
+interface Props { lang: Lang; active?: string }
+const { lang, active } = Astro.props;
+const counts = new Map<string, number>();
+for (const p of sortPosts(await postsOf(lang))) for (const c of p.data.categories) if (c !== "blog") counts.set(c, (counts.get(c) ?? 0) + 1);
+const cats = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+const en = lang === "en";
+const TOP = 10;
+const top = cats.slice(0, TOP);
+const activeEntry = cats.find(([slug]) => slug === active);
+if (activeEntry && !top.includes(activeEntry)) top.push(activeEntry);
+const rest = cats.filter((c) => !top.includes(c));
+const chip = ([slug, n]: [string, number]) => ({ slug, n });
+---
+<nav class="cats" aria-label={en ? "Categories" : "Categorias"}>
+  <ul>
+    <li><a href={href(lang, "/blog/")} aria-current={active ? undefined : "page"}>{en ? "All" : "Todos"}</a></li>
+    {top.map(chip).map(({ slug, n }) => (
+      <li><a href={href(lang, `/category/${slug}/`)} aria-current={slug === active ? "page" : undefined}>{categoryName(slug, lang)} <span class="n">{n}</span></a></li>
+    ))}
+  </ul>
+  {rest.length > 0 && (
+    <details>
+      <summary>{en ? `More categories (${rest.length})` : `Mais categorias (${rest.length})`}</summary>
+      <ul>
+        {rest.map(chip).map(({ slug, n }) => (
+          <li><a href={href(lang, `/category/${slug}/`)}>{categoryName(slug, lang)} <span class="n">{n}</span></a></li>
+        ))}
+      </ul>
+    </details>
+  )}
+</nav>
+<style>
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  a { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 40px; padding-inline: var(--space-4); border: 1px solid var(--border-default); border-radius: var(--radius-full); font: var(--text-type-body-sm); font-weight: var(--fw-medium); color: var(--text-body); text-decoration: none; background: var(--surface-page); }
+  a:hover { background: var(--surface-accent); border-color: var(--vtg-blue); color: var(--blue-700); }
+  a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+  a[aria-current="page"] { background: var(--vtg-blue); border-color: var(--vtg-blue); color: var(--neutral-0); }
+  .n { font-weight: var(--fw-regular); }
+  details { margin-top: var(--space-3); }
+  summary { display: inline-flex; align-items: center; min-height: 40px; cursor: pointer; font: var(--text-type-body-sm); font-weight: var(--fw-medium); color: var(--text-accent); }
+  summary:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: var(--radius-sm); }
+  details ul { margin-top: var(--space-3); }
+  @media (max-width: 767px) { ul { flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--space-2); scroll-snap-type: x proximity; } li { flex: none; } }
+</style>

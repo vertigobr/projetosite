@@ -82,4 +82,4 @@ APIs are revolutionary, aren't they? They offer endless possibilities for buildi
 
 By this point in our content, you're probably already convinced of the benefits of APIs. **It's time to advance your knowledge of APIs.** We're providing a fantastic resource that will give you a very strategic overview of this crucial topic: **How to create a single view of the customer using APIs!** **Click the image below to access the material.**
 
-[![](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Criando uma Visao Unica CTA](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

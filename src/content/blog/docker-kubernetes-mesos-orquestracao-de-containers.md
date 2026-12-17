@@ -119,4 +119,4 @@ Acreditamos que sempre partirá da Docker para os demais, conforme na imagem aba
 
 Chegamos ao final do nosso conteúdo. Esperamos de verdade que você tenha gostado. O seu aprendizado sobre as funcionalidades que os contêineres possuem não precisa parar por aqui. Por essa razão, oferecemos a você um super material.
 
-[![](/wp-content/uploads/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CTAs O que os lideres de TI querem saber sobre Docker](/wp-content/uploads/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
