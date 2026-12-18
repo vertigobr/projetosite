@@ -53,7 +53,7 @@ Ficam em `src/assets/img/` e passam pelo `astro:assets` (WebP, srcset).
 - Componentes do DS em `src/components/ds/`, de blog em `components/blog/`, da home em `components/home/`. Ícones: `ds/Icon.astro` (Material Symbols Rounded). Logo e asa só dos SVGs do DS (`src/assets/ds/`).
 - A tagline "Digital Intelligence For Business" aparece sempre junto do logo (`<Logo tagline />`), nunca como texto solto.
 - `npm run dev` e `/_ds/` mostram o catálogo de componentes.
-- Origem, decisões e pedidos ao DS: `docs/PLANO-MIGRACAO-DS.md`.
+- Origem, decisões e pedidos ao DS: `docs/PLANO-MIGRACAO-DS.md`. Estado, backlog e pendências da migração: `docs/ROADMAP.md`.
 
 ## Verificação
 
