@@ -12,6 +12,7 @@ import { site } from "../data/site";
 import { ogImageUrl } from "../lib/img";
 import { langOf, pathIn, ui } from "../lib/i18n";
 import { counterpart } from "../lib/routes";
+import { brtInstant } from "../lib/dates";
 import { article as articleNode, breadcrumbs as breadcrumbNode, organization, toJsonLd, webPage, website } from "../lib/schema";
 
 export interface Seo { title?: string; description?: string; canonical?: string; ogImage?: string; robots?: string }
@@ -19,9 +20,7 @@ interface ArticleMeta { author?: string; sections?: string[]; keywords?: string[
 interface Props { title: string; seo?: Seo; type?: "website" | "article"; publishedTime?: Date; modifiedTime?: Date; article?: ArticleMeta }
 
 const { title, seo = {}, type = "website", article } = Astro.props;
-// As datas do frontmatter são horário de Brasília sem fuso; o coerce do Zod as lê como UTC, então soma-se o offset (-03:00, sem horário de verão desde 2019).
-const BRT = 3 * 3600e3;
-const fixDate = (d?: Date) => (d ? new Date(d.getTime() + BRT) : undefined);
+const fixDate = (d?: Date) => (d ? brtInstant(d) : undefined);
 const publishedTime = fixDate(Astro.props.publishedTime);
 const modifiedTime = fixDate(Astro.props.modifiedTime);
 const pageTitle = seo.title ?? `${title} - ${site.name}`;
@@ -41,7 +40,7 @@ const inLanguage = t.htmlLang;
 const page = { url: canonical, name: pageTitle, description: seo.description, image: ogImage, inLanguage, published: publishedTime, modified: modifiedTime };
 const graph = [
   organization(),
-  website(inLanguage),
+  website(inLanguage, lang === "en"),
   webPage(page),
   ...(type === "article" ? [articleNode({ ...page, name: title, author: article?.author, section: article?.sections, keywords: article?.keywords })] : []),
   ...(article?.breadcrumbs ? [breadcrumbNode(canonical, article.breadcrumbs)] : []),

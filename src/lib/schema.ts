@@ -20,10 +20,10 @@ export const organization = () => ({
   },
 });
 
-export const website = (inLanguage: string) => ({
+export const website = (inLanguage: string, en = false) => ({
   "@type": "WebSite",
-  "@id": id("website"),
-  url: `${site.url}/`,
+  "@id": id(en ? "website-en" : "website"),
+  url: `${site.url}${en ? "/en/" : "/"}`,
   name: site.name,
   publisher: { "@id": id("organization") },
   inLanguage,
@@ -36,7 +36,7 @@ export const webPage = ({ url, name, description, image, inLanguage, published, 
   url,
   name,
   ...(description && { description }),
-  isPartOf: { "@id": id("website") },
+  isPartOf: { "@id": id(inLanguage === "en-US" ? "website-en" : "website") },
   inLanguage,
   ...(image && { primaryImageOfPage: { "@type": "ImageObject", url: image }, image: { "@type": "ImageObject", url: image } }),
   ...(published && { datePublished: published.toISOString() }),
@@ -54,7 +54,8 @@ export const article = ({ url, name, description, image, inLanguage, published, 
   ...(image && { image: { "@type": "ImageObject", url: image } }),
   ...(published && { datePublished: published.toISOString() }),
   ...(modified && { dateModified: modified.toISOString() }),
-  author: { "@type": "Person", name: author ?? site.name },
+  // "admin" é o usuário padrão do WordPress: sem autor real, quem assina é a empresa.
+  author: !author || author === "admin" ? { "@id": id("organization") } : { "@type": "Person", name: author },
   publisher: { "@id": id("organization") },
   inLanguage,
   ...(section?.length && { articleSection: section }),

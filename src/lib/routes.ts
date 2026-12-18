@@ -58,8 +58,9 @@ export function decodeHtml(s: string) {
   return s.replace(/&amp;/g, "&").replace(/&#8211;/g, "–").replace(/&#8217;/g, "’").replace(/&quot;/g, '"');
 }
 
+// UTC de propósito: a data do frontmatter é hora de parede de Brasília lida como UTC (ver lib/dates.ts).
 export const formatDate = (d?: Date, lang: Lang = "pt") =>
-  d ? d.toLocaleDateString(lang === "en" ? "en-US" : "pt-BR", { day: "numeric", month: "long", year: "numeric", timeZone: "America/Sao_Paulo" }) : "";
+  d ? d.toLocaleDateString(lang === "en" ? "en-US" : "pt-BR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : "";
 
 /** Posts publicados, do mais novo para o mais antigo. */
 export function sortPosts<T extends PostEntry>(posts: T[]): T[] {

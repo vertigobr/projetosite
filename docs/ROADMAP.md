@@ -53,7 +53,7 @@ compara status, redirects, title, description, canonical e texto com o preview e
 ## Pesquisas e decisões abertas
 - **Consentimento de cookies: implementado, falta validar.** O site atual usava o CookieYes (plugin `cookie-law-info`); o novo tem banner próprio e Consent Mode v2.
   Limites conhecidos: o CookieYes mantinha registro de consentimentos e geolocalização (não replicados); os formulários do HubSpot podem gravar o cookie `hubspotutk`
-  (avaliar `_hsp.push(['doNotTrack'])` ou categoria Funcional); decidir se vale migrar para um CMP gerenciado (CookieYes cloud, Cookiebot) se o jurídico exigir prova de consentimento.
+  (hoje o script `js.hsforms.net` carrega sem consultar `vtg_consent`, apesar de o banner listar formulários em "Funcionais"; decidir com o jurídico entre tratar o formulário como necessário, atrasar o script até haver consentimento funcional ou usar `_hsp.push(['doNotTrack'])`); decidir se vale migrar para um CMP gerenciado (CookieYes cloud, Cookiebot) se o jurídico exigir prova de consentimento.
 - **Feed RSS.** Hoje `/feed/` e variantes redirecionam para a home. Pesquisar: `@astrojs/rss` gerando `/feed.xml` (PT) e `/en/feed.xml`, com `<link rel="alternate" type="application/rss+xml">`
   no `<head>`; manter `/feed/` com um rewrite 200 no `_redirects` para o XML (leitores de feed antigos pedem `/feed/`); decidir se o feed leva o texto completo ou só o resumo; feeds por categoria.
 - **Fluxo de publicação (decisão).** Hoje é Markdown no Git. Pesquisar: (a) Cloudflare Pages com preview por branch (`<branch>.vertigo-site-pages.pages.dev`), com uma branch `staging`

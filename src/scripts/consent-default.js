@@ -1,5 +1,6 @@
 // Google Consent Mode v2: tudo negado até a pessoa escolher; a escolha salva em `vtg_consent` é reaplicada a cada página.
 // Roda antes do GTM. As tags do container só respeitam isso se tiverem "Consent Settings" configurados no GTM.
+(function () {
 window.dataLayer = window.dataLayer || [];
 function gtag() { dataLayer.push(arguments); }
 var granted = function (on) { return on ? "granted" : "denied"; };
@@ -20,3 +21,4 @@ window.vtgConsentUpdate = function (v) {
   gtag("consent", "update", signals(v));
   dataLayer.push({ event: "cookie_consent_update", cookie_consent: v });
 };
+})();

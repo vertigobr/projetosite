@@ -14,7 +14,7 @@ const cats = ["necessary", "functional", "analytics", "performance", "advertisem
       <h2 id="cc-title" class="t-h4">{c.title}</h2>
       <p class="t-small">{c.text} <a href={href(lang, "/politica-de-privacidade/")}>{c.policy}</a>.</p>
     </div>
-    <fieldset class="prefs" data-cc-prefs hidden>
+    <fieldset class="prefs" id="cc-prefs" data-cc-prefs hidden>
       <legend class="sr-only">{c.customize}</legend>
       {cats.map((k) => (
         <label class="cat">
@@ -24,7 +24,7 @@ const cats = ["necessary", "functional", "analytics", "performance", "advertisem
       ))}
     </fieldset>
     <div class="actions">
-      <Button variant="ghost" size="sm" data-cc-customize aria-expanded="false">{c.customize}</Button>
+      <Button variant="ghost" size="sm" data-cc-customize aria-expanded="false" aria-controls="cc-prefs">{c.customize}</Button>
       <Button variant="secondary" size="sm" data-cc-reject>{c.rejectAll}</Button>
       <Button variant="secondary" size="sm" data-cc-save hidden>{c.save}</Button>
       <Button size="sm" data-cc-accept>{c.acceptAll}</Button>
@@ -39,19 +39,23 @@ const cats = ["necessary", "functional", "analytics", "performance", "advertisem
   const boxes = [...prefs.querySelectorAll<HTMLInputElement>("input")];
   const customize = root.querySelector<HTMLButtonElement>("[data-cc-customize]")!;
   const save = root.querySelector<HTMLButtonElement>("[data-cc-save]")!;
+  let lastFocus: HTMLElement | null = null;
   const read = (): Record<Cat, boolean> | null => {
     const m = document.cookie.match(/(?:^|; )vtg_consent=([^;]*)/);
     if (!m) return null;
-    try { return JSON.parse(decodeURIComponent(m[1])); } catch { return null; }
+    try { const v = JSON.parse(decodeURIComponent(m[1])); return v && typeof v === "object" ? v : null; } catch { return null; }
   };
   const store = (v: Record<Cat, boolean>) => {
     document.cookie = `vtg_consent=${encodeURIComponent(JSON.stringify(v))}; max-age=31536000; path=/; SameSite=Lax; Secure`;
     (window as any).vtgConsentUpdate?.(v);
     root.hidden = true;
+    lastFocus?.focus();
   };
   const choose = (all: boolean | null) =>
     store(Object.fromEntries(CATS.map((k) => [k, all ?? boxes.find((b) => b.name === k)!.checked])) as Record<Cat, boolean>);
-  const open = () => {
+  const open = (opener?: HTMLElement) => {
+    lastFocus = opener ?? null;
+    prefs.hidden = true; save.hidden = true; customize.setAttribute("aria-expanded", "false");
     const v = read();
     boxes.forEach((b) => { if (b.name !== "necessary") b.checked = !!v?.[b.name as Cat]; });
     root.hidden = false;
@@ -66,7 +70,8 @@ const cats = ["necessary", "functional", "analytics", "performance", "advertisem
     save.hidden = !show;
     customize.setAttribute("aria-expanded", String(show));
   });
-  document.addEventListener("click", (e) => { if ((e.target as HTMLElement).closest("[data-cookie-prefs]")) { prefs.hidden = true; save.hidden = true; open(); } });
+  document.addEventListener("click", (e) => { const t = (e.target as HTMLElement).closest<HTMLElement>("[data-cookie-prefs]"); if (t) open(t); });
+  root.addEventListener("keydown", (e) => { if (e.key === "Escape" && read()) { root.hidden = true; lastFocus?.focus(); } });
   if (!read()) root.hidden = false;
 </script>
 <style>
