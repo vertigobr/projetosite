@@ -1,6 +1,7 @@
 ---
 title: "Anypoint Platform: conheça o API Management líder no Gartner"
-slug: "anypoint-platform"
+url: "/anypoint-platform/"
+lang: "pt"
 date: "2019-02-26T15:50:29"
 modified: "2026-02-02T20:35:51"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Se você está buscando informações sobre o MuleSoft Anypoint Platform, veio ao lugar certo. Neste artigo vamos destacar as informações mais interessantes para quem está avaliando esta ferramenta que é líder no quadrante Full Lifecycle API Management do Gartner. Talvez você saiba, talvez não, mas a Vertigo trabalha com a MuleSoft Inc, desde 2012, possuindo […]"
 categories: ["plataformas-de-integracao"]
 tags: ["integracao-de-api", "integracao-de-sistema", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2026/02/anypoint-platform.jpg"
-wpId: 4001
-originalUrl: "https://vertigo.com.br/anypoint-platform/"
-contentSource: "rest"
+featuredImage: "2026/02/anypoint-platform.jpg"
 seo:
   title: "Anypoint Platform: conheça o API Management líder no Gartner"
   description: "Neste artigo, iremos destacar as funções mais importantes para quem está avaliando implantar o Anypoint Platform, que é considerada líder pelo Gartner."
   canonical: "https://vertigo.com.br/anypoint-platform/"
-  ogImage: "/wp-content/uploads/2026/02/anypoint-platform.jpg"
+  ogImage: "2026/02/anypoint-platform.jpg"
   robots: "index, follow"
 ---
 
@@ -61,7 +59,7 @@ Confira agora as 10 principais funções do MuleSoft Anypoint Platform:
 
 O Anypoint Design Center oferece um conjunto abrangente de ferramentas de desenvolvimento que facilitam a criação, o teste e a implementação de uma API.
 Com Design Center, é possível: projetar, documentar automaticamente, fazer simulações, testar e validar especificações da API baseadas em RAML e OAS – OpenAPI Specification e criar fluxos de integração simples em um ambiente amigável e na nuvem.
-![](/wp-content/uploads/2019/02/IMAGEM1.jpg)
+
 Além disso, é possível conectar sistemas, integrar aplicativos e implementar APIs graficamente ou com código dentro do Anypoint Studio de forma robusta, em um ambiente de desenvolvimento local, que é integrado e unificado para o Anypoint Platform.
 
 ### 2. API-Led Connectivity
@@ -69,7 +67,7 @@ Além disso, é possível conectar sistemas, integrar aplicativos e implementar 
 Por definição a conectividade conduzida por API é uma maneira metódica de conectar dados a aplicativos por meio de APIs reutilizáveis e específicas. Essas APIs são desenvolvidas para desempenhar uma função específica – desbloquear dados de sistemas, compor dados em processos ou fornecer uma experiência.
 
 O Anypoint Platform é a ferramenta perfeita para a adoção do API-Led Connectivity em uma organização, pois seus componentes são voltados para esse tipo de desenvolvimento, feito em camadas.
-![](/wp-content/uploads/2019/02/2.-API-Led-Connectivity-1-1.jpg)
+
 
 ### 3. Anypoint Exchange
 
@@ -81,14 +79,14 @@ Outros recursos pertinentes ao Anypoint Exchange permitem que os usuários:
 - Testem especificações da API sem implementação usando um serviço simulado.
 - Gerem tutoriais interativos com o “API Notebook”, ambiente onde os desenvolvedores fazem os rascunhos da API.
 
-![](/wp-content/uploads/2019/02/Anypoint-Exchange.jpg.png)
+
 
 ### 4. API Manager
 
 Com o API Manager os responsáveis pela manutenção da API conseguem gerenciá-la de forma unificada, fazer proxy, controlar versões e construir a segurança das APIs. Outra função do API Manager é criar regras de acesso ou utilizar regras de acesso preexistentes com objetivo de criar uma camada de segurança para as APIs dentro Anypoint Platform.
 
-![](/wp-content/uploads/2019/02/4.0-API-Manager.jpg)
-![](/wp-content/uploads/2019/02/4.1-API-Manager.jpg)
+
+![](../../assets/img/2019/02/4.1-API-Manager.jpg)
 
 ### 5. Anypoint Studio
 
@@ -103,17 +101,17 @@ Outras funções do Anypoint Studio são:
 - Integrar o teste ao seu processo de CI / CD existente usando o MUnit
 - Implantar facilmente APIs e integrações construídas no Studio na nuvem ou no local
 
-![](/wp-content/uploads/2019/02/5.Anypoint-Studio-1.jpg)
+![](../../assets/img/2019/02/5.Anypoint-Studio-1.jpg)
 
 ### 6. Conectores e Transform Message
 
-![](/wp-content/uploads/2019/02/Anypoint-Conectores.jpg)
+![](../../assets/img/2019/02/Anypoint-Conectores.jpg)
 
 Os conectores Anypoint facilitam a integração com APIs próprias ou de terceiros, além de trabalhar com todos os protocolos de integração padrão, fornecendo meios para acessar serviços e recursos da web. Outra função é conseguir usar os conectores prontos nos fluxos do Mule para enviar e receber dados através de um protocolo ou usando uma API.
 
 Dentre os conectores que integram o Anypoint Platform, o Transform Message se destaca por ser o único que faz a transformação dos dados de entrada, que recebe com maior sofisticação. Deste modo, é possível tanto escrever explicitamente em linguagem DataWeave, quanto usar a interface do usuário para construí-la visualmente, arrastando e soltando elementos. Desta forma, a ferramenta permite trabalhar com duas representações da mesma transformação e quaisquer alterações feitas a uma são correspondidas em tempo real pela outra. Incrível, não é?
 
-![](/wp-content/uploads/2019/02/Transform-Message.jpg.png)
+
 
 ### 7. MUnit
 
@@ -144,6 +142,6 @@ O controle do código-fonte (ou controle de versões) é a prática de monitoram
 
 Neste sentido, contar com uma consultoria especializada conduz o processo de transformação digital de forma segura e assertiva e ainda diminui a curva de aprendizado da equipe.
 
-Com a expertise na plataforma da [Mulesoft](/mulesoft/), a [Vertigo](/) se tornou a empresa com mais cases de sucesso de implementação no Brasil.
+Com a expertise na plataforma da [Mulesoft](/tag/mulesoft/), a [Vertigo](/) se tornou a empresa com mais cases de sucesso de implementação no Brasil.
 
 Quer uma demonstração ao vivo da ferramenta? Preencha o formulário abaixo e um especialista logo fará contato.

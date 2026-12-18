@@ -1,6 +1,7 @@
 ---
 title: "Como escolher a ferramenta de Monitoramento de Performance de Aplicação certa"
-slug: "como-escolher-aplicacao-de-monitoramento-de-performance-correta"
+url: "/como-escolher-aplicacao-de-monitoramento-de-performance-correta/"
+lang: "pt"
 date: "2018-05-07T12:11:28"
 modified: "2026-02-02T20:37:01"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Sistemas estáveis significam negócios seguros e promissores. Monitorar a saúde de seus sistemas é fundamental para o sucesso de sua jornada Digital. As ferramentas de Monitoramento de Performance de Aplicações (APM) são as responsáveis por antecipar cenários e por propor oportunidades de otimização. Por isso, encontrar o software certo de APM é uma tarefa árdua."
 categories: ["blog", "gestao-de-performance-digital"]
 tags: ["amp", "aplicacao-de-monitoramento-de-performance", "apm", "monitoramento-de-sistema"]
-featuredImage: "/wp-content/uploads/2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
-wpId: 2423
-originalUrl: "https://vertigo.com.br/como-escolher-aplicacao-de-monitoramento-de-performance-correta/"
-contentSource: "rest"
+featuredImage: "2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
 seo:
   title: "A ferramenta de Monitoramento de Performance de Aplicação certa!"
   description: "Sistemas estáveis significam negócios seguros e promissores. As Aplicações de Monitoramento de Performance (APM) são as responsáveis por antecipar cenários e oportunidades de otimização. Por isso, encontrar o software certo de monitoramento de desempenho de aplicativos é uma tarefa árdua."
   canonical: "https://vertigo.com.br/como-escolher-aplicacao-de-monitoramento-de-performance-correta/"
-  ogImage: "/wp-content/uploads/2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
+  ogImage: "2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
   robots: "index, follow"
 ---
 
@@ -42,14 +40,14 @@ O Monitoramento Real do Usuário (Real User Monitoring, ou somente RUM) é uma f
 
 O RUM pode verificar desde a velocidade dos *requests* de rede até a eficiência das consultas de banco de dados, dependendo das habilidades do software de APM.
 
-Como regra geral, os fabricantes de APM que oferecem RUMs baseados na Web também tendem a oferecer monitoramento de desempenho baseado na web. A ferramenta da [**Dynatrace**](/dynatrace/), por exemplo, usa o monitoramento *browser-based* para identificar mensagens de erro JavaScript, e rastrear a latência do navegador para cada solicitação.
+Como regra geral, os fabricantes de APM que oferecem RUMs baseados na Web também tendem a oferecer monitoramento de desempenho baseado na web. A ferramenta da [**Dynatrace**](/tag/dynatrace/), por exemplo, usa o monitoramento *browser-based* para identificar mensagens de erro JavaScript, e rastrear a latência do navegador para cada solicitação.
 
 Neste caso, a atenção precisa estar nas aplicações de alto tráfego, que geram uma quantidade significativa de informações e, devido à variabilidade das versões dos browsers, podem generalizar demais as métricas de desempenho das aplicações Web.
 
 **Monitoramento sintético**
 Enquanto o monitoramento do RUM e do desempenho da Web rastreia o uso real da aplicação, o monitoramento sintético acompanha o uso comum da aplicação. Isso significa que, em vez de rastrear o comportamento de um usuário ativo, ele usa um procedimento pré-programado para identificar alterações nos dados de monitoramento. Isso pode ser útil para identificar possíveis problemas antes que os usuários reais os encontrem.
 
-![](/wp-content/uploads/2018/05/estatistica-apm-1024x596-1.jpg)
+![](../../assets/img/2018/05/estatistica-apm-1024x596-1.jpg)
 
 ## **Relatórios**
 

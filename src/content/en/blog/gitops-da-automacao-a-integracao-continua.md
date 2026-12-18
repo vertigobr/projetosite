@@ -1,6 +1,7 @@
 ---
 title: "GitOps: From Automation to Continuous Integration"
-slug: "gitops-da-automacao-a-integracao-continua"
+url: "/en/gitops-da-automacao-a-integracao-continua/"
+lang: "en"
 date: "2021-08-18T11:41:46"
 modified: "2021-08-18T11:41:46"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "Defined as an approach to infrastructure and application management that brings together best practices in software development and applies them to systems and IT, GitOps is growing in popularity among developers every day. Through this practice, it's possible to manage your application's settings using Git , an open source version control system. It's commonly used […]"
 categories: ["devops", "kubernetes"]
 tags: ["devops", "gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
-wpId: 157142
-originalUrl: "https://vertigo.com.br/gitops-da-automacao-a-integracao-continua/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
 seo:
   title: "GitOps: From Automation to Continuous Integration - Vertigo"
   description: "GitOps: See how this approach to infrastructure and application management emerged, which is also an operational model for Kubernetes."
   canonical: "https://vertigo.com.br/en/gitops-da-automacao-a-integracao-continua/"
-  ogImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
+  ogImage: "2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
   robots: "index, follow"
 ---
 
-Defined as an approach to infrastructure and application management that brings together best practices in software development and applies them to systems and IT, [GitOps](/en/How-Gitops-offers-high-speed-for-Kubernetes/) is growing in popularity among developers every day.
+Defined as an approach to infrastructure and application management that brings together best practices in software development and applies them to systems and IT, [GitOps](/en/como-gitops-oferece-alta-velocidade-para-kubernetes/) is growing in popularity among developers every day.
 
-Through this practice, it's possible to manage your application's settings using [Git](https://git-scm.com/) , an open-source version control system. It's commonly used for developing [cloud-native](/en/The-six-best-cloud-native-practices-for-IT-leaders/) applications and is also an operational model for Kubernetes.
+Through this practice, it's possible to manage your application's settings using [Git](https://git-scm.com/) , an open-source version control system. It's commonly used for developing [cloud-native](/en/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/) applications and is also an operational model for Kubernetes.
 
 But do you know how GitOps came about? In this article, we'll see how this practice was born through important milestones, from its initial idea to reaching the level of usability it has today.
 
@@ -31,13 +28,13 @@ Understand, in chronological order, the origin of this operational model for cre
 
 ## What was the world like before GitOps?
 
-In the mid- **2010s,** cloud service companies offered Virtual Machines that promised the ability to develop applications in any cloud environment with great ease of use. To some extent, this did work, but none of these solutions offered anything different from the already existing 12-factor methodology, which addresses a step-by-step process with 12 points to be followed for the development of a successful [SaaS project .](/en/What-you-need-to-know-about-SaaS/)
+In the mid- **2010s,** cloud service companies offered Virtual Machines that promised the ability to develop applications in any cloud environment with great ease of use. To some extent, this did work, but none of these solutions offered anything different from the already existing 12-factor methodology, which addresses a step-by-step process with 12 points to be followed for the development of a successful [SaaS project .](/en/o-que-voce-precisa-saber-sobre-saas/)
 
 With the launch of Docker containers **in 2013** , a fairly simple single-node operating model came into existence. A major advantage is that they do not require developers to have extensive infrastructure knowledge. Consequently, this has led to widespread adoption of containers across the industry.
 
 ## Container orchestration heats up the market.
 
-Recognizing the need for developers to manage and monitor containers in the cloud, **in 2015** the Weaveworks team developed Weave Cloud to minimize the operational complexity of Kubernetes clusters with [CI/CD pipelines](/en/What-is-a-CD-ROM-pipeline-Understand-it./).
+Recognizing the need for developers to manage and monitor containers in the cloud, **in 2015** the Weaveworks team developed Weave Cloud to minimize the operational complexity of Kubernetes clusters with [CI/CD pipelines](/en/o-que-e-um-pipeline-de-ci-cd-entenda/).
 
 Interestingly, Weave Cloud itself operates in containers, which is why an orchestrator was necessary. So, what was the ideal solution?
 
@@ -61,7 +58,7 @@ So, during one of the team meetings, Alexis Richardson, CEO of Weaveworks, came 
 
 ## GitOps – Mass market adoption
 
-It was only a matter of time before the simplicity of the GitOps approach quickly won over large companies that offer cloud services such as [AWS](/en/partnerships/aws/) , Azure, and Google Cloud.
+It was only a matter of time before the simplicity of the GitOps approach quickly won over large companies that offer cloud services such as [AWS](/en/parceiros/) , Azure, and Google Cloud.
 
 GitOps is a familiar term for software development teams in companies of all sizes. Its simplification of operations in Kubernetes and containers provides considerable confidence for organizations looking to deploy code from a Git repository to a Kubernetes cluster.
 

@@ -1,6 +1,7 @@
 ---
 title: "Porque utilizar uma Platform Engineering e sua importância para negócios de sucesso"
-slug: "porque-utilizar-uma-platform-engineering"
+url: "/porque-utilizar-uma-platform-engineering/"
+lang: "pt"
 date: "2024-02-16T18:17:25"
 modified: "2026-02-02T20:42:41"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O uso de Platform Engineering é uma prática que vem se popularizando e pode trazer muitos benefícios para empresas de diferentes segmentos. Talvez você ainda não tenha se perguntado, mas afinal, o que é Platform Engineering e por que utilizá-la? Em resumo, trata-se de uma abordagem que busca otimizar o desenvolvimento e a manutenção de […]"
 categories: ["platform-engineering"]
 tags: ["devops", "platform-engineering"]
-featuredImage: "/wp-content/uploads/2026/02/porque-utilizar-uma-platform-engineering.png"
-wpId: 163300
-originalUrl: "https://vertigo.com.br/porque-utilizar-uma-platform-engineering/"
-contentSource: "rest"
+featuredImage: "2026/02/porque-utilizar-uma-platform-engineering.png"
 seo:
   title: "Porque utilizar uma Platform Engineering e sua importância para negócios de sucesso - Vertigo"
   description: "Saiba porque utilizar uma Platform Engineering e como ela pode ajudar a sua empresa a obter melhores resultados."
   canonical: "https://vertigo.com.br/porque-utilizar-uma-platform-engineering/"
-  ogImage: "/wp-content/uploads/2026/02/porque-utilizar-uma-platform-engineering.png"
+  ogImage: "2026/02/porque-utilizar-uma-platform-engineering.png"
   robots: "index, follow"
 ---
 
@@ -32,7 +30,7 @@ Mas por que utilizar uma Platform Engineering? Como ela pode agregar um valor re
 
 A Platform Engineering é uma abordagem sistemática para construir e gerenciar plataformas de software, que são conjuntos de tecnologias e serviços compartilhados que suportam a entrega de aplicações. Essa abordagem é baseada em princípios de engenharia de software e visa aumentar a eficiência e a qualidade do desenvolvimento de software, bem como reduzir os custos e os riscos associados.
 
-As plataformas de software são cada vez mais importantes em empresas que desenvolvem e entregam software, pois permitem a reutilização de componentes, a padronização de processos e a otimização dos recursos. A [Platform Engineering](/parcerias/veecode-platform/) ajuda a criar e manter essas plataformas de forma eficaz, permitindo que as equipes de desenvolvimento se concentrem nas funcionalidades específicas das aplicações.
+As plataformas de software são cada vez mais importantes em empresas que desenvolvem e entregam software, pois permitem a reutilização de componentes, a padronização de processos e a otimização dos recursos. A [Platform Engineering](/parceiros/) ajuda a criar e manter essas plataformas de forma eficaz, permitindo que as equipes de desenvolvimento se concentrem nas funcionalidades específicas das aplicações.
 
 A Platform Engineering envolve várias atividades, como a definição da arquitetura da plataforma, a seleção de tecnologias e serviços, a implementação de componentes, a integração de sistemas e a automação de processos.
 

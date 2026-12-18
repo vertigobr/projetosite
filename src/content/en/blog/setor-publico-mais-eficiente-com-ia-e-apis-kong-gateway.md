@@ -1,6 +1,7 @@
 ---
 title: "A more efficient public sector with AI and APIs: discover how Kong Gateway can help."
-slug: "setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway"
+url: "/en/setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway/"
+lang: "en"
 date: "2025-06-05T11:14:30"
 modified: "2025-06-05T11:14:30"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The adoption of new technologies like Kong Gateway in the public sector is no longer an option: it's a necessity. The growing public demand for more accessible, faster, and more efficient services is pressuring government agencies to evolve their systems. In this scenario, technologies such as Artificial Intelligence and API integration play a central role, […]"
 categories: ["apis", "kong"]
 tags: ["ia", "kong"]
-featuredImage: "/wp-content/uploads/2025/06/kong-gateway-api-ia.png"
+featuredImage: "2025/06/kong-gateway-api-ia.png"
 featuredImageAlt: "Setor Público com Kong Gateway e IA"
-wpId: 166085
-originalUrl: "https://vertigo.com.br/setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "A more efficient public sector with AI, APIs, and Kong Gateway."
   description: "See how Kong Gateway and AI can help the public sector in various areas. Read on and discover how to reduce costs."
   canonical: "https://vertigo.com.br/en/setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway/"
-  ogImage: "/wp-content/uploads/2025/06/kong-gateway-api-ia.png"
+  ogImage: "2025/06/kong-gateway-api-ia.png"
   robots: "index, follow"
 ---
 
@@ -48,11 +45,11 @@ With increasing digitization, the risk of sensitive data leaks also increases. M
 
 ## **How Kong helps solve these challenges with gateway APIs.**
 
-A modern architecture demands control, scalability, and security. [**Kong Gateway**](/en/Kong-Gateway%3A-6-tips-to-improve-API-performance./) is an API Gateway solution that acts as an abstraction layer between internal systems and external users, centralizing API traffic securely and efficiently. In the context of the public sector, this translates to greater agility, transparency, and resource savings.
+A modern architecture demands control, scalability, and security. [**Kong Gateway**](/en/kong-gateway-6-dicas-para-melhorar-performance-da-api/) is an API Gateway solution that acts as an abstraction layer between internal systems and external users, centralizing API traffic securely and efficiently. In the context of the public sector, this translates to greater agility, transparency, and resource savings.
 
 ### **What is Kong Gateway and how does it work?**
 
-Kong is an open-source API Gateway capable of routing, authenticating, logging, and controlling requests to various services, whether legacy services, microservices, or external APIs. Its lightweight design and compatibility with modern architectures (such as [**Kubernetes**](/en/how-to-use-custom-metrics-in-kubernetes-horizontal-pod-autoscaler-hpa/) and microservices) make it ideal for complex and distributed environments, such as those in the public sector.
+Kong is an open-source API Gateway capable of routing, authenticating, logging, and controlling requests to various services, whether legacy services, microservices, or external APIs. Its lightweight design and compatibility with modern architectures (such as [**Kubernetes**](/en/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/) and microservices) make it ideal for complex and distributed environments, such as those in the public sector.
 
 Among its main functions, the following stand out: authentication control (OAuth2, JWT, mTLS), rate limiting, response caching, observability (logs and metrics), and plugins for security and performance.
 
@@ -68,7 +65,7 @@ Kong offers a range of native security plugins, essential for protecting sensiti
 
 ## **Which segments of the public sector benefit most from the use of AI and APIs?**
 
-AI technologies and APIs can benefit virtually all [**segments of public administration.**](/en/Solving-public-sector-pain-points-with-Liferay-DXP/) However, some sectors have the potential for more immediate and measurable impact.
+AI technologies and APIs can benefit virtually all [**segments of public administration.**](/en/solucionando-dores-do-setor-publico-com-liferay-dxp/) However, some sectors have the potential for more immediate and measurable impact.
 
 ### **Public health**
 
@@ -86,7 +83,7 @@ Data integration between police, courts, and prisons is critical. APIs enable th
 
 APIs allow for cross-referencing income data, CPF (Brazilian taxpayer ID), work permit, and other records. This contributes to the automatic identification of fraud, faster granting of benefits, and the use of AI for predictive analysis of social demand.
 
-[![](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Case TJRJ BANNER INTERNO](../../../assets/img/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## **How to build modern architecture with Kong in the public sector**
 
@@ -130,4 +127,4 @@ With 25 years of experience in highly complex projects, Vertigo Tecnologia is a 
 
 Our specialized team supports government agencies in building modern, scalable architectures that comply with legislation such as the LGPD (Brazilian General Data Protection Law). Using market-leading technologies like Kong Gateway, we help create resilient digital ecosystems ready to receive Artificial Intelligence solutions.
 
-If your company is looking to evolve its digital infrastructure with security, intelligence, and governance, [**talk to Vertigo Tecnologia**](/en/us/) and discover how to transform the delivery of public services through intelligent APIs and cutting-edge architecture.
+If your company is looking to evolve its digital infrastructure with security, intelligence, and governance, [**talk to Vertigo Tecnologia**](/en/contato/) and discover how to transform the delivery of public services through intelligent APIs and cutting-edge architecture.

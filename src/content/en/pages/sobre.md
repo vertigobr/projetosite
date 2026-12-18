@@ -1,50 +1,45 @@
 ---
 title: "Why work at Vertigo?"
-slug: "sobre"
+url: "/en/sobre/"
+lang: "en"
 date: "2025-11-18T20:10:19"
 modified: "2026-01-19T23:13:03"
 status: "publish"
 author: "admin"
 excerpt: "Grow, make an impact, and build a career at the speed of transformation. You are supported as a person and challenged as a professional. Complex problems that accelerate your learning. Intelligent, collaborative, and autonomous people by your side. Learning, experimenting, and evolving are part of everyday life. The Vertigo Driven mindset is about accepting that […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 70
-originalUrl: "https://vertigo.com.br/sobre/"
-contentSource: "live-html"
-lang: "en"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+eyebrow: "CAREERS"
+heading: "Why work at Vertigo?"
+heroImage: "site/bg/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Vertigo - Careers"
   description: "A Driven mindset means accepting that transformation is part of the game. Grow, make an impact, and build a career at the speed of transformation."
   canonical: "https://vertigo.com.br/en/sobre/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
-###### CAREERS
-
-# Why work at Vertigo?
-
 Grow, make an impact, and build a career at the speed of transformation.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11.svg)
+![](../../../assets/img/2026/02/www.flaticon.com-11.svg)
 
 ### A culture that cares and challenges.
 
 You are supported as a person and challenged as a professional.
 
-![](/wp-content/uploads/2026/02/b.svg)
+![](../../../assets/img/2026/02/b.svg)
 
 ### Projects that will elevate your career.
 
 Complex problems that accelerate your learning.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-1.svg)
+![](../../../assets/img/2026/02/www.flaticon.com-11-1.svg)
 
 ### High-level teams
 
 Intelligent, collaborative, and autonomous people by your side.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-2.svg)
+![](../../../assets/img/2026/02/www.flaticon.com-11-2.svg)
 
 ### Environment of continuous growth
 
@@ -64,7 +59,7 @@ We are prepared to evolve continuously, make conscious decisions, and transform 
 
 Here, attitude matters more than intention. And culture only makes sense if it takes us forward and to the right place.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-3.svg)
+![](../../../assets/img/2026/02/www.flaticon.com-11-3.svg)
 
 ### Leadership
 
@@ -76,7 +71,7 @@ We act with critical thinking and strategic vision. We question, propose, and ta
 
 • Anticipate needs: identify opportunities and act before being asked.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-4.svg)
+![](../../../assets/img/2026/02/www.flaticon.com-11-4.svg)
 
 ### Collaboration
 
@@ -88,7 +83,7 @@ We build together, with respect, exchange, and genuine engagement. Collaboration
 
 • Seek alignment, build consensus, and make decisions based on what is best for the team.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-6.svg)
+![](../../../assets/img/2026/02/www.flaticon.com-11-6.svg)
 
 ### Efficiency
 
@@ -100,7 +95,7 @@ Being efficient means knowing how to prioritize, using AI and data purposefully,
 
 • Using AI, automation, and digital tools to scale results, not tasks.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-5.svg)
+![](../../../assets/img/2026/02/www.flaticon.com-11-5.svg)
 
 ### ATHLETIC
 
@@ -112,7 +107,7 @@ Making mistakes is part of the process, and correcting them quickly is too. That
 
 • Taking responsibility for one's own development, seeking to learn and putting it into practice continuously.
 
-# Our Benefits
+## Our Benefits
 
 ### Continuing Training
 

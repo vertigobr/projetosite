@@ -1,6 +1,7 @@
 ---
 title: "O que é Plataforma Digital e quais suas funcionalidades?"
-slug: "plataforma-digital-portal-intranet-mobile"
+url: "/plataforma-digital-portal-intranet-mobile/"
+lang: "pt"
 date: "2018-04-19T07:24:47"
 modified: "2018-04-19T07:24:47"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Caso você não saiba o que é plataforma digital, esteja certo que você as utiliza para quase tudo na sua vida. Conceitualmente, as plataformas digitais são um modelo de negócio que permite conexão entre produtores e consumidores, para que eles se conectem a esse ambiente e interajam entre si, buscando criar algum valor de troca. […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["amp", "ibm", "integracao-com-portal", "intranet", "liferay", "mobile", "oracle", "plataforma-digital", "portal"]
-featuredImage: "/wp-content/uploads/2018/04/O-que-e-Plataforma-Digital.png"
-wpId: 1591
-originalUrl: "https://vertigo.com.br/plataforma-digital-portal-intranet-mobile/"
-contentSource: "rest"
+featuredImage: "2018/04/O-que-e-Plataforma-Digital.png"
 seo:
   title: "O que é Plataforma Digital e quais suas funcionalidades?"
   description: "Existem diversas plataformas digitais, muitas ferramentas e conceitos sendo cunhados sobre o assunto, certo? Nesse post, nós vamos explicar a nossa visão sobre o que é uma Plataforma Digital."
   canonical: "https://vertigo.com.br/plataforma-digital-portal-intranet-mobile/"
-  ogImage: "/wp-content/uploads/2018/04/O-que-e-Plataforma-Digital.png"
+  ogImage: "2018/04/O-que-e-Plataforma-Digital.png"
   robots: "index, follow"
 ---
 
@@ -44,7 +42,7 @@ De acordo com a **Liferay** – empresa da qual somos [Platinum Partner –](/v
 
 <iframe allowfullscreen="allowfullscreen" frameborder="0" height="315" src="https://www.youtube.com/embed/OjCmuzw_h5Y" width="560"></iframe>
 
-Mas o que você pode esperar ao utilizar uma ferramenta que possua o posicionamento de lhe ajudar na entrega de **experiências digitais**? O que você pode fazer utilizando um software como **[Liferay](/liferay/)** **DXP**? Vamos responder essa pergunta falando sobre três soluções que esse tipo de tecnologia entrega. Vamos aprender sobre Portais, Intranets e Mobile Apps!
+Mas o que você pode esperar ao utilizar uma ferramenta que possua o posicionamento de lhe ajudar na entrega de **experiências digitais**? O que você pode fazer utilizando um software como **[Liferay](/tag/liferay/)** **DXP**? Vamos responder essa pergunta falando sobre três soluções que esse tipo de tecnologia entrega. Vamos aprender sobre Portais, Intranets e Mobile Apps!
 
 ## **Portais**
 
@@ -84,7 +82,7 @@ Uma intranet corporativa apresenta vários benefícios:
 
 ## **Mobile Apps**
 
-![](/wp-content/uploads/2018/04/mobile-apps-768x577-1.jpg)
+
 
 O uso de dispositivos móveis para acesso a conteúdos online é cada vez maior. Por isso, é essencial ter atenção especial a maneira como as **plataformas de experiências digitais** se comportam nesses *devices*. Não existe a melhor forma para criar ou iniciar a sua estratégia móvel. O que há é a maneira que mais se adapta às suas necessidades, de acordo com os escopo da sua empresa, prazo e valor possível para o investimento e manutenção.
 
@@ -98,4 +96,4 @@ Passamos por importantes itens e esperamos que nessa parte do texto você tenha 
 
 Estamos sempre trazendo novos conteúdos sobre plataformas digitais. Se você acha que este conteúdo te ajudou, você precisa ver o que compartilhamos com você abaixo. Um super material que vai te apresentar **Quatro estratégias para você transformar a experiência do seu cliente.**Clique na imagem abaixo e aproveite!
 
-[![](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente)
+[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](../../assets/img/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente)

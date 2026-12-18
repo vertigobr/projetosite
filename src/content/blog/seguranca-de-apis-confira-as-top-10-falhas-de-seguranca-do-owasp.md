@@ -1,6 +1,7 @@
 ---
 title: "Segurança de APIs: confira as top 10 falhas de segurança do OWASP"
-slug: "seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp"
+url: "/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
+lang: "pt"
 date: "2022-11-22T16:13:02"
 modified: "2022-11-22T16:13:02"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A sigla OWASP significa Open Web Application Security Project e representa uma organização internacional sem fins lucrativos, que tem suas operações focadas no desenvolvimento de práticas dedicadas à segurança de aplicações web. A organização é conhecida por disponibilizar o Top 10 do OWASP, que lista as 10 maiores preocupações de segurança para aplicações web. Vale […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 161515
-originalUrl: "https://vertigo.com.br/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
-contentSource: "rest"
+featuredImage: "2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Segurança de APIs: confira as top 10 falhas de segurança do OWASP  - Vertigo"
   description: "Segurança das APIs. Confira as top 10 falhas de segurança do OWASP. Acesse agora e leia mais em nosso blog."
   canonical: "https://vertigo.com.br/seguranca-de-apis-confira-as-top-10-falhas-de-seguranca-do-owasp/"
-  ogImage: "/wp-content/uploads/2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/11/Seguranca_para_APIs_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -80,7 +78,7 @@ Essa categoria representa o cenário em que os membros da comunidade de seguran�
 
 ## Tenha as melhores práticas de implementação de APIs com a Vertigo Tecnologia
 
-A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parcerias/kong/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
+A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parceiros/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
 
 Ter as melhores práticas de segurança para a sua empresa é fundamental para sobreviver a uma rotina constante de vulnerabilidades que tendem a trazer prejuízos a sua operação.
 

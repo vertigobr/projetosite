@@ -1,6 +1,7 @@
 ---
 title: "Migração para nuvem AWS: principais dicas para o sucesso"
-slug: "migracao-para-nuvem-aws-principais-dicas-para-o-sucesso"
+url: "/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
+lang: "pt"
 date: "2023-08-30T17:30:38"
 modified: "2026-02-02T20:40:52"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Realizar a migração para uma infraestrutura em nuvem é sempre um desafio para os gerentes de infraestrutura, seja quando falamos de AWS ou quando nos referimos a outra solução. Dessa forma, é importante compreender os passos necessários para que todo o processo seja conduzido de forma estruturada e entregue o resultado satisfatório. Mesmo que a […]"
 categories: ["aws", "nuvem", "transformacao-cloud-native"]
 tags: ["aws", "cloud-computing"]
-featuredImage: "/wp-content/uploads/2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
-wpId: 162442
-originalUrl: "https://vertigo.com.br/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
-contentSource: "rest"
+featuredImage: "2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
 seo:
   title: "Migração para nuvem AWS: principais dicas para o sucesso - Vertigo"
   description: "Veja como migrar para nuvem AWS e consiga melhores resultados dentro do seu projeto. Leia mais informações em nosso blog."
   canonical: "https://vertigo.com.br/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso/"
-  ogImage: "/wp-content/uploads/2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
+  ogImage: "2026/02/migracao-para-nuvem-aws-principais-dicas-para-o-sucesso.png"
   robots: "index, follow"
 ---
 
@@ -54,7 +52,7 @@ Enquanto estiver no processo de migração, é essencial monitorar o desempenho 
 
 ## Como saber meu grau de maturidade em nuvem?
 
-A Vertigo Tecnologia disponibiliza o [Cloud Native Assessment](/cloud-native-assessment/), que indica o grau de maturidade em que a sua empresa se encontra e também por onde ela deve iniciar a sua estratégia de implementação.
+A Vertigo Tecnologia disponibiliza o Cloud Native Assessment, que indica o grau de maturidade em que a sua empresa se encontra e também por onde ela deve iniciar a sua estratégia de implementação.
 
 Através desse rápido teste, os gestores de TI serão capazes de ter uma noção básica do grau de maturidade em nuvem da empresa e saber como dar os primeiros passos para uma modernização.
 
@@ -86,7 +84,7 @@ Antes de embarcar na transição total, é aconselhável efetuar testes prelimin
 
 Além disso, é crucial considerar a exploração de recursos suplementares, como a diretriz orientadora fornecida pela [AWS](/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) e a assistência dos parceiros especializados em migração da AWS. Estes recursos podem fornecer orientações e melhores práticas direcionadas para a avaliação da infraestrutura atual.
 
-[![Ebook Privacidade Nuvem AWS](/wp-content/uploads/2023/08/Banner_Ebook_Privacidade_Nuvem_AWS.jpg)](https://materiais.vertigo.com.br/ebook-como-manter-a-privacidade-dos-dados-na-nuvem-com-aws)
+[![Ebook Privacidade Nuvem AWS](../../assets/img/2023/08/Banner_Ebook_Privacidade_Nuvem_AWS.jpg)](https://materiais.vertigo.com.br/ebook-como-manter-a-privacidade-dos-dados-na-nuvem-com-aws)
 
 ## Migração mal planejada para a nuvem AWS: quais são os riscos?
 

@@ -1,6 +1,7 @@
 ---
 title: "Connectivity Benchmarks Report 2019"
-slug: "relatorio-de-benchmarks-mulesoft"
+url: "/en/relatorio-de-benchmarks-mulesoft/"
+lang: "en"
 date: "2019-06-07T14:37:44"
 modified: "2019-06-07T14:37:44"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "The connectivity benchmarks report – released by MuleSoft – included the participation of leading technology countries. The benchmark report aims to answer questions such as: \"What are the main challenges facing IT organizations?\", \"What is the current status of digital transformation initiatives?\", and \"What is the role of IT in terms of evolution in this […]"
 categories: ["novidades-na-ti"]
 tags: ["api-lifecycle", "api-led-connectivity", "apis", "gartner", "mulesoft", "relatorio-benchmark"]
-featuredImage: "/wp-content/uploads/2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
-wpId: 4394
-originalUrl: "https://vertigo.com.br/relatorio-de-benchmarks-mulesoft/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
 seo:
   title: "Check out the MuleSoft 2019 Connectivity Benchmarks Report."
   description: "Discover the connectivity benchmark report by MuleSoft. The global research was based on leading technology countries."
   canonical: "https://vertigo.com.br/en/relatorio-de-benchmarks-mulesoft/"
-  ogImage: "/wp-content/uploads/2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
+  ogImage: "2019/06/Relatorio-de-Benchmarks-de-Conectividade-2019-a-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
 **The connectivity benchmarks report – released by MuleSoft – included the participation of leading technology countries.**   
 
-The benchmark report aims to answer questions such as: "What are the main challenges facing IT organizations?", "What is the current status of digital transformation initiatives?", and "What is the role of IT in terms of evolution in this new, customer-centric era?" [MuleSoft](/en/mulesoft/) , provider of the leading platform for creating application networks, the Anypoint Platform, announced the conclusions of its 2019 Connectivity Benchmarks Report on the current state of IT.
+The benchmark report aims to answer questions such as: "What are the main challenges facing IT organizations?", "What is the current status of digital transformation initiatives?", and "What is the role of IT in terms of evolution in this new, customer-centric era?" [MuleSoft](/en/tag/mulesoft/) , provider of the leading platform for creating application networks, the Anypoint Platform, announced the conclusions of its 2019 Connectivity Benchmarks Report on the current state of IT.
 
 ## **The research structure that originated the benchmarks report**
 
@@ -103,6 +100,6 @@ To learn more about how organizations are driving digital transformation, downlo
 
 ## **About MuleSoft**
 
-MuleSoft is recognized by Gartner as a **leader in the Magic Quadrant** for **Enterprise Integration Platform as a Service** ( [iPaaS](/en/What-is-IPAAS/) ) and **Full Lifecycle API Management** . Vertigo is the company with the most successful implementation cases of the tool in Brazil. Combine the best of both worlds and join the group of companies that have managed to make their IT fluid and escape dangerous information silos.
+MuleSoft is recognized by Gartner as a **leader in the Magic Quadrant** for **Enterprise Integration Platform as a Service** ( [iPaaS](/en/o-que-e-ipaas/) ) and **Full Lifecycle API Management** . Vertigo is the company with the most successful implementation cases of the tool in Brazil. Combine the best of both worlds and join the group of companies that have managed to make their IT fluid and escape dangerous information silos.
 
 Fill out the form below and request a demo from one of our specialists!

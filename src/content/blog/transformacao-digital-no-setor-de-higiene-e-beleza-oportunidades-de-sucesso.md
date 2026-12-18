@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor de higiene e beleza: oportunidades de sucesso"
-slug: "transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso"
+url: "/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/"
+lang: "pt"
 date: "2021-11-19T14:17:26"
 modified: "2021-11-19T14:17:26"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "O processo de Transformação Digital para o setor de higiene e beleza ganhou ainda mais tração nos últimos meses, com alta de 20,04% no faturamento em agosto de 2021 registrados no e-commerce brasileiro. Se considerarmos o acumulado do ano, o aumento é ainda mais expressivo, totalizando 26,97%. Os produtos de saúde e higiene ganharam força […]"
 categories: ["case", "transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
+featuredImage: "2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
 featuredImageAlt: "TD Digital saúde e beleza"
-wpId: 157798
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital no setor de higiene e beleza: oportunidades de sucesso - Vertigo"
   description: "Veja como a Transformação Digital no setor de higiene e beleza teve seu mercado aquecido mediante a pandemia. Leia mais!"
   canonical: "https://vertigo.com.br/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/"
-  ogImage: "/wp-content/uploads/2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
+  ogImage: "2021/11/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso.png"
   robots: "index, follow"
 ---
 
@@ -45,7 +43,7 @@ O aumento exponencial de vendas via e-commerce, de acordo com pesquisas globais,
 
 No cenário nacional, houve o levantamento da Associação Brasileira de Comércio Eletrônico (ABComm) que indicou o aumento [do consumo via e-commerce](https://g1.globo.com/economia/noticia/2021/02/26/com-pandemia-comercio-eletronico-tem-salto-em-2020-e-dobra-participacao-no-varejo-brasileiro.ghtml) em decorrência da quarentena e a tendência seguiu por meses à frente. A área de saúde e farmácia aumentou o seu consumo em 6,3%.
 
-Nesse ponto, a adoção de tecnologias como [serviços de mensageria e chatbots](/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/), são fortes aliados para fazer a ponte entre a empresa e seus clientes. Através de integrações de APIs, presentes nas [soluções da Takeblip](/parcerias/take-blip/), ideias para quem utiliza comércio eletrônico.
+Nesse ponto, a adoção de tecnologias como [serviços de mensageria e chatbots](/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/), são fortes aliados para fazer a ponte entre a empresa e seus clientes. Através de integrações de APIs, presentes nas [soluções da Takeblip](/parceiros/), ideias para quem utiliza comércio eletrônico.
 
 ## Empresas de higiene e beleza estão mais conectadas com soluções digitais
 

@@ -1,6 +1,7 @@
 ---
 title: "Kong Inc e o Setor de Seguros: O Papel das APIs na Modernização e Escalabilidade"
-slug: "kong-inc-e-o-setor-de-seguros-o-papel-das-apis"
+url: "/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/"
+lang: "pt"
 date: "2025-04-10T16:45:18"
 modified: "2026-02-02T20:40:16"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O setor de seguros vive um momento de reinvenção. Pressionado por novas demandas do consumidor digital e por entrantes mais ágeis, o mercado enfrenta o desafio de modernizar processos, integrar sistemas e entregar experiências conectadas. Esse movimento de transformação digital, embora inevitável, encontra barreiras estruturais típicas de organizações consolidadas, como o uso de sistemas legados, […]"
 categories: ["kong", "setor-publico"]
 tags: ["kong", "setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
-wpId: 165898
-originalUrl: "https://vertigo.com.br/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/"
-contentSource: "rest"
+featuredImage: "2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
 seo:
   title: "Kong Inc e o Setor de Seguros: O Papel das APIs"
   description: "Veja como a utilização do Kong API no setor de seguros, pode ajudar a sua empresa a a ganhar escalabilidade e se modernizar."
   canonical: "https://vertigo.com.br/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/"
-  ogImage: "/wp-content/uploads/2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
+  ogImage: "2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
   robots: "index, follow"
 ---
 
@@ -85,7 +83,7 @@ Além da expertise técnica, a Vertigo entende as demandas específicas do setor
 
 A transformação digital no setor de seguros não é mais uma iniciativa isolada, mas uma exigência estrutural para competitividade, eficiência e inovação. Nesse processo, as APIs se consolidam como elementos centrais para conectar sistemas, canais, parceiros e clientes de forma segura, escalável e estratégica.
 
-A Kong Inc se destaca como uma das plataformas mais robustas do mercado, combinando performance, segurança, visibilidade e flexibilidade. Seu ecossistema modular permite que [**seguradoras**](/landing-seguradoras/) avancem na modernização de maneira controlada, integrando o legado com o novo sem rupturas.
+A Kong Inc se destaca como uma das plataformas mais robustas do mercado, combinando performance, segurança, visibilidade e flexibilidade. Seu ecossistema modular permite que **seguradoras** avancem na modernização de maneira controlada, integrando o legado com o novo sem rupturas.
 
 Mais do que uma escolha tecnológica, adotar a Kong representa uma decisão estratégica de longo prazo, que posiciona a seguradora para inovar, crescer e atender a um mercado cada vez mais dinâmico e exigente.
 

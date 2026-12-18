@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP – 10 reasons to use it in your company"
-slug: "liferaydxp-10-motivos-para-utilizar"
+url: "/en/liferaydxp-10-motivos-para-utilizar/"
+lang: "en"
 date: "2024-09-16T12:56:48"
 modified: "2024-09-16T12:56:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Digital transformation is increasingly present in companies' growth and innovation strategies, and for this, having a robust and flexible platform is essential. Considering this context, Liferay DXP (Digital Experience Platform) is a solution widely adopted by global companies to optimize customer experience, integrate systems, and streamline processes. In this blog, we'll explore 10 reasons why […]"
 categories: ["liferay"]
 tags: ["dxp", "liferay"]
-featuredImage: "/wp-content/uploads/2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
-wpId: 164323
-originalUrl: "https://vertigo.com.br/liferaydxp-10-motivos-para-utilizar/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
 seo:
   title: "Liferay DXP - 10 reasons to use it in your company - Vertigo"
   description: "Does your company want to reduce costs and optimize results? Check out 10 reasons to use Liferay DXP and modernize your portal and customer service!"
   canonical: "https://vertigo.com.br/en/liferaydxp-10-motivos-para-utilizar/"
-  ogImage: "/wp-content/uploads/2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
+  ogImage: "2024/09/Liferay-DXP_10-motivos-para-usar.jpg"
   robots: "index, follow"
 ---
 
@@ -27,13 +24,13 @@ In this blog, we'll explore 10 reasons why Liferay DXP is the right choice for y
 
 ## 1\. Liferay DXP – A Complete and Integrated Platform
 
-Liferay [**DXP**](/en/Liferay-DXP-SEO/) is a complete digital platform that offers a variety of functionalities in a unified solution. Built with open source technology, it provides CMS (Content Management System), DAM (Digital Asset Management), forms, workflows, personalization, segmentation, and much more.
+Liferay [**DXP**](/en/liferay-dxp-seo/) is a complete digital platform that offers a variety of functionalities in a unified solution. Built with open source technology, it provides CMS (Content Management System), DAM (Digital Asset Management), forms, workflows, personalization, segmentation, and much more.
 
 This allows your company to centralize the management of different areas, increasing efficiency and ensuring a cohesive experience for your users, all on a secure and reliable platform.
 
 ## 2\. Headless APIs and Omnichannel Support
 
-With [**Liferay DXP**](/en/liferay-dxp-7-4-all-about-the-digital-experience-platform/) , your company can deliver consistent and engaging experiences across all channels and devices, thanks to headless APIs.
+With [**Liferay DXP**](/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/) , your company can deliver consistent and engaging experiences across all channels and devices, thanks to headless APIs.
 
 This gives front-end developers the flexibility needed to work independently of back-end limitations, ensuring a seamless and immersive customer experience, whether on a website, mobile app, wearable, kiosk, or any other IoT device.
 
@@ -45,15 +42,15 @@ This not only improves efficiency, but also ensures that all of your company's d
 
 ## 4\. Intelligent Integration and Interoperability
 
-The ability to integrate systems is crucial for digital transformation, and Liferay DXP facilitates this with its robust [**APIs**](/en/Kong-Gateway%3A-6-tips-to-improve-API-performance./) , web services, and messaging services.
+The ability to integrate systems is crucial for digital transformation, and Liferay DXP facilitates this with its robust [**APIs**](/en/kong-gateway-6-dicas-para-melhorar-performance-da-api/) , web services, and messaging services.
 
 With it, you can unify all your systems and data on a single platform, easily connecting third-party software and legacy technologies without having to worry about incompatibilities.
 
-[![Vertigo Technology Success Story: Multinational Gas Company](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Vertigo Technology Success Story: Multinational Gas Company](../../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## 5\. Advanced Personalization and Segmentation
 
-In highly competitive times, offering a personalized experience is fundamental to acquiring and retaining customers. [**Liferay DXP**](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/) allows you to create personalized experiences for different user segments, using advanced segmentation tools. This helps increase customer acquisition, improve conversion and retention, and open up new sales opportunities.
+In highly competitive times, offering a personalized experience is fundamental to acquiring and retaining customers. [**Liferay DXP**](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/) allows you to create personalized experiences for different user segments, using advanced segmentation tools. This helps increase customer acquisition, improve conversion and retention, and open up new sales opportunities.
 
 ## 6\. Low-Code Tools for Application Development
 
@@ -69,7 +66,7 @@ Liferay DXP is highly versatile, allowing its application in different scenarios
 
 Liferay DXP is not just a platform for portals and content. It also offers advanced e-commerce capabilities, allowing your company to run multiple B2B, B2C, or D2C online stores on a single platform. Furthermore, its focus on experience-based e-commerce ensures that your customers' buying journey is rich and personalized, increasing the chances of conversion and retention.
 
-[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](../../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## 9\. Forms, Workflows, and Collaboration
 
@@ -93,4 +90,4 @@ Liferay DXP is the ideal platform for companies seeking to drive their digital t
 
 Vertigo Tecnologia, with over 20 years of experience, is a pioneer in Latin America and the second company in the world to obtain the Liferay DXP Cloud Specialized Partner seal. This certification reinforces Vertigo's expertise in carrying out mature and efficient digital transformations, helping large companies in the public and private sectors to stand out globally.
 
-If your company is ready to embark on this journey with Liferay DXP, Vertigo Tecnologia is the ideal partner. Contact our [**sales team**](/en/us/) to learn how we can support your company in adopting this powerful platform and boosting your business.
+If your company is ready to embark on this journey with Liferay DXP, Vertigo Tecnologia is the ideal partner. Contact our [**sales team**](/en/contato/) to learn how we can support your company in adopting this powerful platform and boosting your business.

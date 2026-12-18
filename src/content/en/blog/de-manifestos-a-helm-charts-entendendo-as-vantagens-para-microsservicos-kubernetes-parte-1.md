@@ -1,6 +1,7 @@
 ---
 title: "From Manifestos to Helm Charts: Understanding the Advantages of Kubernetes Microservices (part 1)"
-slug: "de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1"
+url: "/en/de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1/"
+lang: "en"
 date: "2023-05-17T09:11:40"
 modified: "2023-05-17T09:11:40"
 status: "publish"
@@ -8,40 +9,36 @@ author: "admin"
 excerpt: "In this article, we will explore the concept of Helm Charts, demonstrating how they can simplify and improve the deployment and management of Kubernetes microservices compared to traditional manifests. We will discuss the importance of Helm and Helm Charts, as well as the common problems that Helm Charts solve in the context of Kubernetes microservices […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
-wpId: 162059
-originalUrl: "https://vertigo.com.br/de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
 seo:
   title: "From Manifestos to Helm Charts: Understanding the Advantages of Kubernetes Microservices (part 1) - Vertigo"
   description: "Explore the concept of Helm Charts and how they can simplify and improve the deployment and management of Kubernetes microservices."
   canonical: "https://vertigo.com.br/en/de-manifestos-a-helm-charts-entendendo-as-vantagens-para-microsservicos-kubernetes-parte-1/"
-  ogImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
+  ogImage: "2023/05/BLOG_IMAGEM_DESTAQUE-2.png"
   robots: "index, follow"
 ---
 
 In this article, we will explore the concept of Helm Charts, demonstrating how they can simplify and improve the deployment and management of Kubernetes microservices compared to traditional manifests.
 
-We will discuss the importance of Helm and Helm Charts, as well as the common problems that Helm Charts solve in the context of Kubernetes [microservices .](/en/The-importance-of-container-security-and-microservices-for-insurance-companies./)
+We will discuss the importance of Helm and Helm Charts, as well as the common problems that Helm Charts solve in the context of Kubernetes [microservices .](/en/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/)
 
 This text is the first in a series that divides the topic into 3 parts.
 
 ## Introduction to Kubernetes and microservices
 
-![](/wp-content/uploads/2023/05/Kubernetes_1.jpg)
+
 
 Microservices are an architectural approach that divides an application into smaller, independent components, each with specific and well-defined responsibilities. These components can be developed, deployed, and scaled independently, improving the agility and resilience of the application. Kubernetes is an open-source container orchestration platform that simplifies the management, deployment, and scalability of microservices-based applications.
 
 ## Overview of Helm and Helm Charts
 
-![](/wp-content/uploads/2023/05/Helm.jpg)
+
 
 Helm is a package manager for Kubernetes that simplifies the deployment and management of applications in a Kubernetes cluster. It introduces the concept of Helm Charts, which are pre-configured and packaged Kubernetes resource packages.
 
 A Helm Chart defines a complete application, including all its components and settings.
 
-![](/wp-content/uploads/2023/05/Helm2.jpg)
+
 
 Helm charts are important because they simplify the deployment and updating of applications, allowing developers and operators to manage complex applications with greater efficiency and reliability.
 
@@ -109,12 +106,12 @@ In the next part of this series, we'll cover how to create, test, and share Helm
 
 ## How can I use Kubernetes in my company?
 
-Vertigo is recognized as an innovative company that helps leaders transform their businesses. For this reason, it was selected as the first authorized partner of [Mirantis in Brazil](/en/Kubernetes-solutions-with-Mirantis/) , a company specializing in Kubernetes solutions, which reinforces its position as a benchmark in container orchestration solutions.
+Vertigo is recognized as an innovative company that helps leaders transform their businesses. For this reason, it was selected as the first authorized partner of [Mirantis in Brazil](/en/solucoes-kubernetes-com-a-mirantis/) , a company specializing in Kubernetes solutions, which reinforces its position as a benchmark in container orchestration solutions.
 
-If your company is looking for Kubernetes solutions to accelerate the deployment of a [DevOps strategy](/en/Platform-engineering-and-its-relationship-with-DevOps%3A-learn-how-to-implement-it./) and thus embrace Digital Transformation, you will find all the necessary support in our portfolio.
+If your company is looking for Kubernetes solutions to accelerate the deployment of a [DevOps strategy](/en/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/) and thus embrace Digital Transformation, you will find all the necessary support in our portfolio.
 
 Speak with our team of experts, get your questions answered, and have access to the best solutions to boost your company's projects.
 
 *This article was written by our DevOps Analyst, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-1.png)
+

@@ -1,6 +1,7 @@
 ---
 title: "GitOps: da automação à integração contínua"
-slug: "gitops-da-automacao-a-integracao-continua"
+url: "/gitops-da-automacao-a-integracao-continua/"
+lang: "pt"
 date: "2021-08-18T11:41:46"
 modified: "2021-08-18T11:41:46"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Definida como uma abordagem para gerenciamento de infraestrutura e aplicações que reúne as melhores práticas de desenvolvimento de software e as aplica aos sistemas e TI, o GitOps cresce, diariamente, sua popularidade entre os desenvolvedores. Através dessa prática é possível gerenciar as configurações da sua aplicação através do Git, sistema open source para controle de […]"
 categories: ["devops", "kubernetes"]
 tags: ["devops", "gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
-wpId: 157142
-originalUrl: "https://vertigo.com.br/gitops-da-automacao-a-integracao-continua/"
-contentSource: "rest"
+featuredImage: "2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
 seo:
   title: "GitOps: da automação à integração contínua - Vertigo"
   description: "GitOps: veja como surgiu essa abordagem para gerenciamento de infraestrutura e aplicações que também é um modelo operacional para Kubernetes."
   canonical: "https://vertigo.com.br/gitops-da-automacao-a-integracao-continua/"
-  ogImage: "/wp-content/uploads/2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
+  ogImage: "2021/08/BLOG_ImgDestaque_GitOps_17-08-21.png"
   robots: "index, follow"
 ---
 
@@ -60,7 +58,7 @@ Então, durante uma das reuniões de equipe, Alexis Richardson, CEO da Weavework
 
 ## GitOps – A adoção em massa do mercado
 
-Era questão de tempo, a simplicidade da abordagem GitOps logo caiu nas graças das grandes empresas que oferecem serviços cloud como a [AWS](/parcerias/aws/), Azure e Google Cloud.
+Era questão de tempo, a simplicidade da abordagem GitOps logo caiu nas graças das grandes empresas que oferecem serviços cloud como a [AWS](/parceiros/), Azure e Google Cloud.
 
 O GitOps é um termo familiar para as equipes de desenvolvimento de software, em empresas de todos os portes. O fato dele simplificar as operações em Kubernetes e containers garante bastante confiança para as organizações que desejam implantar o código do repositório Git em um cluster Kubernetes.
 

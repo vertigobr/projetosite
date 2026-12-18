@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia releases report on transparency and equal pay between men and women."
-slug: "vertigo-tecnologia-divulga-relatorio-de-transparencia-e-igualdade-salarial-entre-homens-e-mulheres"
+url: "/en/vertigo-tecnologia-divulga-relatorio-de-transparencia-e-igualdade-salarial-entre-homens-e-mulheres/"
+lang: "en"
 date: "2025-09-30T06:49:27"
 modified: "2025-09-30T06:49:27"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "In accordance with Law 14.611, of July 3, 2023 , Vertigo Tecnologia makes public the Transparency and Salary Equity Report between Women and Men , referring to the second half of 2025. This issue is fundamental for society and for organizations seeking to align values ​​of respect, diversity, and social responsibility. For Vertigo, equal pay […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2024/04/igualdade-salarial-entre-homens-x-mulheres.jpg"
+featuredImage: "2024/04/igualdade-salarial-entre-homens-x-mulheres.jpg"
 featuredImageAlt: "Relatorio salarial"
-wpId: 166204
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-divulga-relatorio-de-transparencia-e-igualdade-salarial-entre-homens-e-mulheres/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo Tecnologia releases report on transparency and equal pay between men and women - Vertigo"
   description: "In accordance with Law 14.611, of July 3, 2023, Vertigo Tecnologia makes public the Transparency and Salary Equity Report between Women and Men."
   canonical: "https://vertigo.com.br/en/vertigo-tecnologia-divulga-relatorio-de-transparencia-e-igualdade-salarial-entre-homens-e-mulheres/"
-  ogImage: "/wp-content/uploads/2024/04/igualdade-salarial-entre-homens-x-mulheres.jpg"
+  ogImage: "2024/04/igualdade-salarial-entre-homens-x-mulheres.jpg"
   robots: "index, follow"
 ---
 
@@ -46,4 +43,4 @@ These practices are part of Vertigo's strategy to build a fair, inclusive, and i
 
 The publication of this report is another step in reinforcing our commitment to transparency. We believe this path is essential to consolidating Vertigo as a leading player in the technology sector, not only for the innovation we deliver, but also for the values ​​we practice every day.
 
-Check out the [**Transparency and Equal Pay Report for Women and Men – 2nd semester of 2025**](/wp-content/uploads/2025/10/Vertigo_RelatorioIgualdadeSalarial_2025_2.pdf) , available on the Emprega Brasil Portal, with official data from eSocial and RAIS.
+Check out the [**Transparency and Equal Pay Report for Women and Men – 2nd semester of 2025**](/files/2025/10/Vertigo_RelatorioIgualdadeSalarial_2025_2.pdf) , available on the Emprega Brasil Portal, with official data from eSocial and RAIS.

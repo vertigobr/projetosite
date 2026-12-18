@@ -1,6 +1,7 @@
 ---
 title: "Mobile first: 5 things you need to know"
-slug: "mobile-first-5-coisas"
+url: "/en/mobile-first-5-coisas/"
+lang: "en"
 date: "2018-11-14T15:35:54"
 modified: "2026-02-02T20:41:04"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Mobile first is becoming the watchword when designing companies' communication channels. Investing in a mobile first strategy has become an increasingly common practice. And it's no wonder: smartphones are by far the most frequently used devices in Brazil. In this sense, it is essential for companies' marketing and IT teams to understand the best practices […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["apps", "estrategia-mobile", "mobile-first", "mobile-strategy", "plataformas", "smartphone", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/mobile-first-5-coisas.png"
-wpId: 3149
-originalUrl: "https://vertigo.com.br/mobile-first-5-coisas/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/mobile-first-5-coisas.png"
 seo:
   title: "Mobile first: 5 things you need to know - Vertigo"
   description: "Mobile-first is becoming the watchword when designing companies' communication channels. Investing in a mobile-first strategy has become an increasingly common practice. And it's no wonder: smartphones are by far the most frequently used devices in Brazil."
   canonical: "https://vertigo.com.br/en/mobile-first-5-coisas/"
-  ogImage: "/wp-content/uploads/2026/02/mobile-first-5-coisas.png"
+  ogImage: "2026/02/mobile-first-5-coisas.png"
   robots: "index, follow"
 ---
 
@@ -33,17 +30,17 @@ There was a time when having a mobile-first strategy was limited to having a res
 
 According to a study published by the statistical research company Statista, Brazil leads the ranking for average time spent per person browsing on mobile phones.
 
-![](/wp-content/uploads/2018/11/horas-no-celular-768x547-1.jpg)
+
 
 ###### [Click here to see the Statista research.](https://www.statista.com/chart/9539/smartphone-addiction-tightens-its-global-grip/)
 
 Another study, this time published by Deloitte, shows that smartphones are by far the most frequently used devices by Brazilians, followed by desktops, notebooks, and smartwatches.
 
-![](/wp-content/uploads/2018/11/frequencia-de-uso-texto.png)
+
 
 According to this study, from 2017 to 2018, access to smartphones, tablets, and smartwatches in Brazil continued to grow.
 
-![](/wp-content/uploads/2018/11/acessos-recentes-texto.png)
+
 
 ###### [Click here to see the full study by Deloitte Brazil.](http://images.e-mail.deloittecomunicacao.com.br/Web/DeloitteToucheTohmatsuAuditoresIndepende/%7B72ce37ea-28e5-4756-9669-5e63800f0d31%7D_Global-Mobile-Consumer-Survey-2018-Deloitte-Brasil.pdf?utm_campaign=GMCS-download-OK&utm_medium=email&utm_source=Eloqua)
 
@@ -146,7 +143,7 @@ The adoption of apps may be driven by a different business objective than a webs
 - To be a channel for lead acquisition;
 - Activate the brand;
 
-![](/wp-content/uploads/2018/11/conceito-notas-chaves_1325-45-e1542213498235.jpg)
+![](../../../assets/img/2018/11/conceito-notas-chaves_1325-45-e1542213498235.jpg)
 
 ## **5 - Think about monitoring and quality.**
 
@@ -154,7 +151,7 @@ In general, applications need to be monitored and constantly updated to ensure t
 
 When discussing monitoring, it's important to keep in mind that, in addition to tracking failures, a quick response is needed to resolve the problem. Therefore, the ideal solution for those who use applications and value quality delivery is to invest in an application performance monitoring (APM or Application Performance Management) solution. This type of tool allows for real-time system monitoring, enabling the identification of problems in 94% less time.
 
-Furthermore, having a continuous delivery pipeline, with the adoption of [DevOps](/en/What-is-DevOps/) , ensures greater efficiency in performing updates and maintenance on your application. The world's most innovative companies, such as Google, Facebook, and Netflix, adopt DevOps to perform production deployments constantly and imperceptibly to the user.
+Furthermore, having a continuous delivery pipeline, with the adoption of [DevOps](/en/o-que-e-devops/) , ensures greater efficiency in performing updates and maintenance on your application. The world's most innovative companies, such as Google, Facebook, and Netflix, adopt DevOps to perform production deployments constantly and imperceptibly to the user.
 
 In addition to this, it's important to keep in mind that "first impressions don't get second chances." In other words, the company needs to make a good first impression so that its applications continue to be accessed and well-rated by its audience.
 
@@ -166,4 +163,4 @@ To achieve this, a digital experience platform makes it possible to create a per
 
 To learn more about what a digital experience platform is, continue reading with the enriching ebook we've made available:
 
-[![](/wp-content/uploads/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)
+[![As Tres Principais Estrategias Para Experiencias Consistentes Do Cliente CTA](../../../assets/img/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)

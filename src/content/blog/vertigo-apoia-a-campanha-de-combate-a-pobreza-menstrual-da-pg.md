@@ -1,21 +1,19 @@
 ---
 title: "Vertigo apoia a campanha de combate à pobreza menstrual da P&G"
-slug: "vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg"
+url: "/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg/"
+lang: "pt"
 date: "2022-04-12T15:01:15"
 modified: "2026-02-02T20:43:59"
 status: "publish"
 author: "admin"
 excerpt: "Você já ouviu falar sobre pobreza menstrual? Hoje a Vertigo Tecnologia reserva um espaço especial, dentro dos nossos assuntos sobre tecnologia para tratar sobre esse tema super importante. Trata-se da campanha “Menina Ajuda Menina”, voltada para ações que ajudam mulheres e meninas em situações de vulnerabilidade em diversas regiões do Brasil a terem absorventes para […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
-wpId: 160441
-originalUrl: "https://vertigo.com.br/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg/"
-contentSource: "rest"
+featuredImage: "2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
 seo:
   title: "Vertigo apoia a campanha de combate à pobreza menstrual da P&G - Vertigo"
   description: "A Vertigo Tecnologia apoiou a campanha de combate à pobreza menstrual da P&G e Aways! Confira mais detalhes sobre a campanha no blog."
   canonical: "https://vertigo.com.br/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
+  ogImage: "2026/02/vertigo-apoia-a-campanha-de-combate-a-pobreza-menstrual-da-pg.png"
   robots: "index, follow"
 ---
 
@@ -74,7 +72,7 @@ Além disso, 200 mil absorventes também foram doados ao Instituto Educadoras do
 
 Diversas instituições como a Cruz Vermelha, Casa José Coltro entre outras, foram beneficiadas por ações sociais de combate à pobreza menstrual. Essas as informações estão presentes através de um infográfico na página Menina Ajuda Menina, conforme  abaixo:
 
-![Linha do tempo aways](/wp-content/uploads/2022/04/linha-do-tempo-aways.jpg)
+![Linha do tempo aways](../../assets/img/2022/04/linha-do-tempo-aways.jpg)
 
 ## Deseja ajudar na campanha de combate a pobreza menstrual através de projetos sociais? Veja como!
 

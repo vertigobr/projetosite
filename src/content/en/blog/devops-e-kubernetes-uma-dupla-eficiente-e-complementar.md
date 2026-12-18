@@ -1,6 +1,7 @@
 ---
 title: "DevOps and Kubernetes: an efficient and complementary duo."
-slug: "devops-e-kubernetes-uma-dupla-eficiente-e-complementar"
+url: "/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/"
+lang: "en"
 date: "2021-09-10T13:50:02"
 modified: "2021-09-10T13:50:02"
 status: "publish"
@@ -8,30 +9,26 @@ author: "admin"
 excerpt: "In the pursuit of efficiency and productivity, more and more companies are adopting DevOps in their operations. Part of this result is achieved through the use of containers, and for this, Kubernetes is the fundamental tool in orchestrating these environments. Therefore, in this article we will explore the relationships between DevOps in the corporate world, […]"
 categories: ["cloud-native", "devops", "kubernetes"]
 tags: ["cloud-native", "devops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque-10-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque-10-09-21.png"
 featuredImageAlt: "DevOps e Kubernetes"
-wpId: 157230
-originalUrl: "https://vertigo.com.br/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "DevOps and Kubernetes: an efficient and complementary duo."
   description: "See how Kubernetes and DevOps can work together to deliver better results for your business. Read more on our blog."
   canonical: "https://vertigo.com.br/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque-10-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque-10-09-21.png"
   robots: "index, follow"
 ---
 
 In the pursuit of efficiency and productivity, more and more companies are adopting DevOps in their operations. Part of this result is achieved through the use of containers, and for this, Kubernetes is the fundamental tool in orchestrating these environments.
 
-Therefore, in this article we will explore the relationships between DevOps in the corporate world, agile culture, the role of containers in [CI/CD pipelines](/en/What-is-a-CD-ROM-pipeline-Understand-it./) , and the integration of Kubernetes into the DevOps pipeline.
+Therefore, in this article we will explore the relationships between DevOps in the corporate world, agile culture, the role of containers in [CI/CD pipelines](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) , and the integration of Kubernetes into the DevOps pipeline.
 
 We will take an analytical look at how these solutions are structured and from there understand how they can work together, bringing satisfactory results to your company.
 
 **Read too**
 
-- [Kubernetes gains even more strength with the arrival of 5G.](/en/Kubernetes-gains-even-more-strength-with-5g./)
-- [Discover the difference between DevOps, DevSecOps, and NetOps.](/en/Discover-the-difference-between-DevOps--DevSecOps--and-NetOps./)
+- [Kubernetes gains even more strength with the arrival of 5G.](/en/kubernetes-ganha-mais-forca-ainda-com-o-5g/)
+- [Discover the difference between DevOps, DevSecOps, and NetOps.](/en/descubra-a-diferenca-entre-devops-devsecops-netops/)
 
 ## Implementing DevOps goes beyond cultural change.
 
@@ -49,7 +46,7 @@ But what happens when teams become restricted by their tools and DevOps starts b
 
 ## Kubernetes is ideal for migrating your DevOps infrastructure to the cloud.
 
-Kubernetes is a great ally to help transition infrastructure to public clouds, such as [AWS, and is present in Vertigo solutions](/en/partnerships/aws/).
+Kubernetes is a great ally to help transition infrastructure to public clouds, such as [AWS, and is present in Vertigo solutions](/en/parceiros/).
 
 When a pipeline is implemented, it can streamline your company's processes; however, many of these processes can be patched together using a variety of independent tools. To integrate these tools, containerization is a very efficient solution.
 
@@ -71,8 +68,8 @@ Using containers and microservices accelerates development and allows for small-
 
 **Read more**
 
-- [Discover your company's DevOps maturity index.](/en/DevOps-maturity-index/)
-- [GitOps: From Automation to Continuous Integration](/en/Gitops-from-automation-to-continuous-integration/)
+- Discover your company's DevOps maturity index.
+- [GitOps: From Automation to Continuous Integration](/en/gitops-da-automacao-a-integracao-continua/)
 
 ## Vertigo has solutions to build your infrastructure on demand.
 
@@ -80,6 +77,6 @@ Choosing the ideal partner to carry out the Digital Transformation process in yo
 
 We've already seen that implementing DevOps correctly is of paramount importance. Furthermore, Kubernetes provides a self-service catalog functionality, allowing for the creation of on-demand infrastructure.
 
-Here at Vertigo, we work with qualified partners like [Weaveworks](/en/partnerships/weaveworks/) to manage Kubernetes clusters. We are also experts in cloud services, providing access to [AWS](https://aws.amazon.com/pt/) resources exposed through open services and API standards.
+Here at Vertigo, we work with qualified partners like [Weaveworks](/en/parceiros/) to manage Kubernetes clusters. We are also experts in cloud services, providing access to [AWS](https://aws.amazon.com/pt/) resources exposed through open services and API standards.
 
 Does your company already use Kubernetes and is part of a DevOps culture? Get in touch with our team, we'd be happy to help.

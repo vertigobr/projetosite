@@ -1,6 +1,7 @@
 ---
 title: "Tráfego Online: Robôs de Busca & Métricas Digitais"
-slug: "trafego-online-robos-de-busca-metricas-digitais"
+url: "/trafego-online-robos-de-busca-metricas-digitais/"
+lang: "pt"
 date: "2016-06-08T07:29:34"
 modified: "2016-06-08T07:29:34"
 status: "publish"
@@ -8,21 +9,18 @@ author: "admin"
 excerpt: "Existem usuários da rede que são robôs (bots) alguns de busca (Tipo Google) e outros não, são ferramentas digitais que executam tarefas sem a interferência humana! E mais: são diferentes tipos de bots. E o mais surpreendente, eles já são a maioria de usuários no tráfego online. Como isso acontece? Por que isso acontece? Como […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "gestao-de-performance", "monitorar-aplicacao"]
-featuredImage: "/wp-content/uploads/2016/06/bots.png"
-wpId: 904
-originalUrl: "https://vertigo.com.br/trafego-online-robos-de-busca-metricas-digitais/"
-contentSource: "rest"
+featuredImage: "2016/06/bots.png"
 seo:
   title: "Você sabia que mais da metade do tráfego on-line é gerado por robôs?"
   description: "É possível separar as visitas humanas daquelas feitas por robôs? Essas são algumas perguntas esclareceremos no artigo de hoje"
   canonical: "https://vertigo.com.br/trafego-online-robos-de-busca-metricas-digitais/"
-  ogImage: "/wp-content/uploads/2016/06/bots.png"
+  ogImage: "2016/06/bots.png"
   robots: "index, follow"
 ---
 
 Existem usuários da rede que são robôs (bots) alguns de busca (Tipo Google) e outros não, são ferramentas digitais que executam tarefas sem a interferência humana! E mais: são diferentes tipos de bots. E o mais surpreendente, eles já são a maioria de usuários no tráfego online. Como isso acontece? Por que isso acontece? Como isso afeta as visitas ao site de sua empresa? É possível separar as visitas humanas daquelas feitas por robôs? Essas são algumas perguntas esclareceremos no artigo de hoje. Continue a leitura!
 
-![](/wp-content/uploads/2016/06/voce-sabia-que-mais-da-metade-do-trafego-online-e-gerado-por-robos19217.jpg)
+
 
 ## Quais são os percentuais de tráfego on-line?
 
@@ -33,7 +31,7 @@ Antes de qualquer coisa é bom saber que existem vários tipos de bots: robôs d
 
 ## Por que os bots são a maioria?
 
-Alguns fatos simples explicam porque os bots são a maioria no tráfego. O primeiro deles é que aumentou muito o uso de motores de busca por parte de usuários humanos. Isso é bastante previsível em uma era na qual as [informações são vitais](http://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/). A importância da informação também faz os hackers programarem mais bots maliciosos para tentar roubar e utilizar mais dados que geram benefícios no mundo real. E isso também aumenta o número de robôs navegando por aí.
+Alguns fatos simples explicam porque os bots são a maioria no tráfego. O primeiro deles é que aumentou muito o uso de motores de busca por parte de usuários humanos. Isso é bastante previsível em uma era na qual as [informações são vitais](/o-governo-os-cidadaos-e-os-dados/). A importância da informação também faz os hackers programarem mais bots maliciosos para tentar roubar e utilizar mais dados que geram benefícios no mundo real. E isso também aumenta o número de robôs navegando por aí.
 O segundo fato é que os robôs não têm necessidades biológicas humanas, como as de comer e de dormir. Assim, podem ficar navegando na internet vinte e quatro horas por dia ininterruptamente. Então, eles ficam nesse período de tempo pulando de computador para computador. Alguns fazendo boas ações. Outros, nem tanto.
 
 ## Quais as formas de medir o real tráfego?

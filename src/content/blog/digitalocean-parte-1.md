@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 na DigitalOcean – Parte I"
-slug: "digitalocean-parte-1"
+url: "/digitalocean-parte-1/"
+lang: "pt"
 date: "2018-11-28T16:42:51"
 modified: "2026-02-02T20:38:23"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Eu tenho profunda admiração pela DigitalOcean, sempre minha primeira escolha para bootstrapping de qualquer coisa, ou mesmo quando quero ensinar assuntos relacionados a computação em nuvem.  Enquanto todos os provedores de nuvem impõem coletivamente um imenso “confusopólio” (um oligopólio baseado na impossibilidade de simples comparação de custos por clientes regulares), a DigitalOcean continua fiel a […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/digitalocean-parte-1.png"
-wpId: 3279
-originalUrl: "https://vertigo.com.br/digitalocean-parte-1/"
-contentSource: "rest"
+featuredImage: "2026/02/digitalocean-parte-1.png"
 seo:
   title: "Docker Enterprise 2.1 na DigitalOcean - Parte I - Vertigo"
   description: "Eu tenho profunda admiração pela DigitalOcean, sempre minha primeira escolha para bootstrapping de qualquer coisa, ou mesmo quando quero ensinar assuntos relacionados a computação em nuvem. Continue lendo este artigo."
   canonical: "https://vertigo.com.br/digitalocean-parte-1/"
-  ogImage: "/wp-content/uploads/2026/02/digitalocean-parte-1.png"
+  ogImage: "2026/02/digitalocean-parte-1.png"
   robots: "index, follow"
 ---
 
@@ -284,7 +282,7 @@ ansible-playbook install-swarm.yml
 
 Os nós “do-worker1” e “do-worker2” serão adicionados rapidamente, mas o UCP leva um pouco mais de tempo para ajustar de forma apropriada:
 
-![](/wp-content/uploads/2018/11/Digital-Ocean-18.png)
+
 
 ## **Step 6: Mude de orquestrador da forma que desejar**
 
@@ -292,11 +290,11 @@ O orquestrador default para novos nós é o Swarm Mode. Isto pode ser mudado nas
 
 No “Shared Resources/Nodes/[do-worker2]/Edit Node”, por exemplo, você pode trocar seu orquestrador “Swarm” para “Kubernetes”:
 
-![](/wp-content/uploads/2018/11/Digital-Ocean-19.png)
+![](../../assets/img/2018/11/Digital-Ocean-19.png)
 
 O nó será quase que imediatamente habilitado para workloads de kubernetes:
 
-![](/wp-content/uploads/2018/11/Digital-Ocean-20.png)
+
 
 ## **Step 7: Use o Client Bundle**
 
@@ -336,4 +334,4 @@ Divirta-se!
 
 Baixe agora mesmo este incrível material!
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

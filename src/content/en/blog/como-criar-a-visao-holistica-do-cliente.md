@@ -1,6 +1,7 @@
 ---
 title: "How to create a unified customer view?"
-slug: "como-criar-a-visao-holistica-do-cliente"
+url: "/en/como-criar-a-visao-holistica-do-cliente/"
+lang: "en"
 date: "2015-09-03T07:50:16"
 modified: "2026-02-02T20:36:58"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "We live in a fast paced world where more and more information is requested, and we are forced to know our customers even better. That's why we need data on everything, but data doesn't always generate information. How do we transform data into information? In this post, we'll talk about creating a single customer view […]"
 categories: ["mundo-das-apis"]
 tags: ["cloud", "integracao", "mulesoft", "vertigo-tecnologia", "visao-unica-do-cliente", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
-wpId: 96
-originalUrl: "https://vertigo.com.br/como-criar-a-visao-holistica-do-cliente/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
 seo:
   title: "How to create a holistic view of the customer?"
   description: "Creating a holistic view of your customer journey can be a huge challenge, but this can be solved if the right IT architecture is used."
   canonical: "https://vertigo.com.br/en/como-criar-a-visao-holistica-do-cliente/"
-  ogImage: "/wp-content/uploads/2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
+  ogImage: "2026/02/como-criar-a-visao-holistica-do-cliente.jpg"
   robots: "index, follow"
 ---
 
@@ -35,9 +32,9 @@ Below you can access a video where Larry Dreves, founder and CEO of Janrain, tal
 
                         
 
-There are several solutions on the market ( [Mulesoft](/en/partnerships/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [WSO2](/en/partnerships/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [Oracle](/en/partnerships/oracle?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , IBM, SAP, Tibco, Red Hat, and others) that help integrate data and legacy company systems. Remember that the difficulty lies in bringing together the pieces of information from the marketing, finance, trade, IT, R&D departments, and so on. This information integration can be done via API and in the cloud, and some of the tools mentioned above were created to meet this objective!
+There are several solutions on the market ( [Mulesoft](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [WSO2](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , [Oracle](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) , IBM, SAP, Tibco, Red Hat, and others) that help integrate data and legacy company systems. Remember that the difficulty lies in bringing together the pieces of information from the marketing, finance, trade, IT, R&D departments, and so on. This information integration can be done via API and in the cloud, and some of the tools mentioned above were created to meet this objective!
 
-In the case of Janrain, they use the [Mulesoft (](/en/partnerships/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente)[Anypoint Platform](/en/partnerships/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) As a central element in this goal of integrating diverse data to create a single view of the customer! We will address two perspectives here: Business and IT.
+In the case of Janrain, they use the [Mulesoft (](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente)[Anypoint Platform](/en/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=VisaoHolisticaCliente) As a central element in this goal of integrating diverse data to create a single view of the customer! We will address two perspectives here: Business and IT.
 *Business:* He managed to gather the client's key information, defined which information would be most important, and started with that, but there is a roadmap for evolution, where new information will be part of this data integration.
 *YOU:* By using this tool, they were able to drastically reduce the time it takes to create new connectors, expand the developer community, and encourage the reuse of existing services.
 
@@ -47,7 +44,7 @@ Watch the video, it's interesting and you'll learn about:
 - Examples of connection and systems
 - Integration phases, requirements, fundamentals, limitations, and implementation.
 
-Are you designing a unified customer vision project and need help from a specialist? Contact us at [Vertigo Technology](/en/contact?utm_source=Blog&utm_medium=Post&utm_campaign=LiferayOuWordpress)We can help you choose the best solution!
+Are you designing a unified customer vision project and need help from a specialist? Contact us at [Vertigo Technology](/en/contato/?utm_source=Blog&utm_medium=Post&utm_campaign=LiferayOuWordpress)We can help you choose the best solution!
 Did you enjoy our tips on how to start a holistic customer vision strategy? Subscribe to our newsletter and receive more content directly in your email!
 
 *Text translated and inspired by:* [*blog.Mulesoft*](http://blogs.mulesoft.com/biz/saas/create-better-business-strategies-with-real-time-customer-intelligence/)

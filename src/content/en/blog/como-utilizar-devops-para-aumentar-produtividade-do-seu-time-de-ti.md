@@ -1,6 +1,7 @@
 ---
 title: "How to use DevOps to increase your IT team's productivity."
-slug: "como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti"
+url: "/en/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
+lang: "en"
 date: "2018-08-01T14:22:48"
 modified: "2026-02-02T20:37:26"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "To expedite the delivery of tasks that arise among Information Technology professionals. This is one of the main objectives of DevOps . The practice aims to optimize the work of software developers and operations and infrastructure professionals. This is how, with development and infrastructure professionals working towards common goals, results are achieved for each project […]"
 categories: ["blog", "devops"]
 tags: ["como-devops-pode-me-ajudar", "devops", "pratica-devops"]
-featuredImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
-wpId: 2607
-originalUrl: "https://vertigo.com.br/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
 seo:
   title: "How can you use DevOps to increase the productivity of your IT team?"
   description: "To expedite the delivery of tasks that arise between Information Technology professionals. This is one of the main objectives of DevOps. The practice aims to optimize the work of software developers and operations and infrastructure professionals. Learn more about it!"
   canonical: "https://vertigo.com.br/en/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
-  ogImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
+  ogImage: "2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
   robots: "index, follow"
 ---
 
@@ -27,7 +24,7 @@ This is how, with development and infrastructure professionals working towards c
 
 In this article, you'll learn how to use **DevOps** to increase your IT team's productivity. Check it out and enjoy reading!
 
-[Learn here what DevOps is in detail.](/en/What-is-DevOps/)
+[Learn here what DevOps is in detail.](/en/o-que-e-devops/)
 
 ## **DevOps enables more frequent production deployments and reduces errors.**
 
@@ -87,6 +84,5 @@ Furthermore, with **DevOps** , companies need to invest in knowledge and updates
 
 Stay up-to-date with our blog articles and subscribe to our newsletter. Just scroll to the bottom of this page. Feel free to comment below and on our social media. We have some material for you! **By clicking on the image below, you can check out the potential of Docker EE and see a great case study from the insurance company MetLife.** Enjoy!
 
-[![](/wp-content/uploads/2019/01/Reduza-custos-de-TI-CTA.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee)
 
 Until later!

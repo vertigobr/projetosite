@@ -1,6 +1,7 @@
 ---
 title: "Setor de Utilities: Transformação Digital através da Inteligência Artificial"
-slug: "setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial"
+url: "/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/"
+lang: "pt"
 date: "2021-12-14T15:21:34"
 modified: "2026-02-02T20:43:02"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Utilizar a inteligência artificial integrada a chatbots para promover uma comunicação mais eficiente é uma das novas tendências de mercado, ainda mais quando falamos do setor de utilities, considerando como a pandemia transformou o modelo de negócio para muitas empresas do segmento. Segundo um levantamento realizado pela Gartner, 85% das empresas irão aumentar ou manter […]"
 categories: ["chatbot", "inteligencia-artificial"]
 tags: ["chatbot", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
-wpId: 157874
-originalUrl: "https://vertigo.com.br/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/"
-contentSource: "rest"
+featuredImage: "2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
 seo:
   title: "Setor de Utilities: Transformação Digital através da Inteligência Artificial - Vertigo"
   description: "Veja como a Inteligência Artificial ajuda o setor de utilities a melhorar serviços para os seus clientes. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/"
-  ogImage: "/wp-content/uploads/2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
+  ogImage: "2026/02/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial.png"
   robots: "index, follow"
 ---
 

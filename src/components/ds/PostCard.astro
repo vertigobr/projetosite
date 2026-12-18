@@ -1,0 +1,32 @@
+---
+// Card de post (o DS não tem um): imagem, categorias, título e resumo, sobre o Card do DS.
+import Icon from "./Icon.astro";
+import Img from "./Img.astro";
+import { categoryNames, entryLang, pathOf, type PostEntry } from "../../lib/routes";
+import { ui } from "../../lib/i18n";
+interface Props { post: PostEntry }
+const { post } = Astro.props;
+const href = pathOf(post);
+const lang = entryLang(post);
+const t = ui(lang);
+const cats = categoryNames(post.data.categories, { lang }).join(", ");
+const excerpt = (post.data.excerpt ?? "").replace(/\s*\[…\]$/, "…");
+---
+<article class="post vtg-card vtg-card--interactive">
+  {post.data.featuredImage ? <Img class="thumb" src={post.data.featuredImage} alt={post.data.featuredImageAlt ?? ""} width={400} height={245} /> : <span class="thumb ph" aria-hidden="true" />}
+  <div class="body">
+    {cats && <p class="t-eyebrow">{cats}</p>}
+    <h2 class="t-h4"><a class="stretch" href={href}>{post.data.title}</a></h2>
+    {excerpt && <p class="excerpt">{excerpt}</p>}
+    <span class="more">{t.learnMore} <Icon name="arrow_forward" size={18} /></span>
+  </div>
+</article>
+<style>
+  .post { position: relative; overflow: hidden; height: 100%; }
+  .post :global(.thumb), .thumb { width: 100%; aspect-ratio: 400 / 245; object-fit: cover; display: block; background: var(--surface-subtle); }
+  .body { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); flex: 1; }
+  .stretch { color: var(--text-strong); text-decoration: none; }
+  .stretch::after { content: ""; position: absolute; inset: 0; }
+  .excerpt { font: var(--text-type-body-sm); color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .more { margin-top: auto; display: inline-flex; align-items: center; gap: var(--space-1); font: var(--text-type-body-sm); font-weight: var(--fw-medium); color: var(--text-accent); }
+</style>

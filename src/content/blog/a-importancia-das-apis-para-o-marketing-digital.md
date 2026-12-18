@@ -1,6 +1,7 @@
 ---
 title: "A importância das APIs para o Marketing Digital"
-slug: "a-importancia-das-apis-para-o-marketing-digital"
+url: "/a-importancia-das-apis-para-o-marketing-digital/"
+lang: "pt"
 date: "2015-12-08T07:42:28"
 modified: "2026-02-02T20:35:37"
 status: "publish"
@@ -8,21 +9,18 @@ author: "admin"
 excerpt: "API no Marketing Digital Quem convive com o mundo do desenvolvimento de software e novas soluções tecnológicas provavelmente sabe o que é API. Esse tipo de código faz com que sistemas diferentes troquem informações, permitindo a um deles que use o outro como base para o seu funcionamento. Com essa simples possibilidade, uma API abre […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "marketing-digital", "monetizacao", "publicidade-digital"]
-featuredImage: "/wp-content/uploads/2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
-wpId: 1579
-originalUrl: "https://vertigo.com.br/a-importancia-das-apis-para-o-marketing-digital/"
-contentSource: "rest"
+featuredImage: "2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
 seo:
   title: "A importância das APIs para o Marketing Digital"
   description: "API no Marketing Digital: O Marketing Digital está sendo fortemente impactado pela Economia das APIs, entre no link e saiba como!"
   canonical: "https://vertigo.com.br/a-importancia-das-apis-para-o-marketing-digital/"
-  ogImage: "/wp-content/uploads/2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
+  ogImage: "2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
   robots: "index, follow"
 ---
 
 API no Marketing Digital
 
-Quem convive com o mundo do desenvolvimento de software e novas soluções tecnológicas provavelmente sabe [o que é API](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/). Esse tipo de código faz com que sistemas diferentes troquem informações, permitindo a um deles que use o outro como base para o seu funcionamento. Com essa simples possibilidade, uma **API** abre novas oportunidades para negócios. Não é necessário ser um desenvolvedor para aproveitar esse mercado: especialistas em **marketing digital** já sabem que é possível aproveitar essa solução na **publicidade.**
+Quem convive com o mundo do desenvolvimento de software e novas soluções tecnológicas provavelmente sabe [o que é API](/o-que-e-api-entenda-de-uma-maneira-simples/). Esse tipo de código faz com que sistemas diferentes troquem informações, permitindo a um deles que use o outro como base para o seu funcionamento. Com essa simples possibilidade, uma **API** abre novas oportunidades para negócios. Não é necessário ser um desenvolvedor para aproveitar esse mercado: especialistas em **marketing digital** já sabem que é possível aproveitar essa solução na **publicidade.**
 
 Com a mudança do foco publicitário e o uso cada vez mais comum de **ads** dentro de redes sociais e aplicativos, saber como usar uma API para favorecer o seu negócio e sair na frente é essencial. Nesse post vamos mostrar como essa tecnologia e a publicidade estão relacionadas e porque isso é importante. Acompanhe!
 
@@ -57,4 +55,4 @@ Dessa forma, é possível identificar o nicho dos visitantes de um blog e as emp
 
 Experimente ferramentas que possam unir a publicidade e APIs, teste diferentes soluções voltadas a ads, e continue analisando os resultados para conseguir alcançar o sucesso da sua campanha.
 
-E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital), além da parceria oficial com a WSO2 aqui no Brasil, a Vertigo possui know-how na plataforma da Mulesoft, o que nos dá longa experiência em projetos dessa natureza.
+E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital), além da parceria oficial com a WSO2 aqui no Brasil, a Vertigo possui know-how na plataforma da Mulesoft, o que nos dá longa experiência em projetos dessa natureza.

@@ -1,6 +1,7 @@
 ---
 title: "Messaging APIs: powerful allies for your omnichannel strategy."
-slug: "apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel"
+url: "/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
+lang: "en"
 date: "2021-11-17T15:37:09"
 modified: "2021-11-17T15:37:09"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Have you heard about messaging APIs and their power to promote an efficient omnichannel journey? We know that one of the pillars of success for any business lies in the communication between client and company. After all, a lot of noise can occur when the user has to go through several communication channels, providing the […]"
 categories: ["mensageria", "take-blip"]
 tags: ["mensageria", "omnichannel", "take-blip"]
-featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
+featuredImage: "2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
 featuredImageAlt: "APIs de Mensageria"
-wpId: 157794
-originalUrl: "https://vertigo.com.br/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Messaging APIs: powerful allies for your omnichannel strategy - Vertigo"
   description: "Using messaging APIs is a great step towards implementing omnichannel strategies in your company. Read our blog to understand why."
   canonical: "https://vertigo.com.br/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
-  ogImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
+  ogImage: "2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +31,7 @@ We prepared this article to show how the integration between messaging APIs are 
 
 **Read more**
 
-- [New partnership: Vertigo is now a Take Blip Partner!](/en/Vertigo%27s-new-partnership-is-now-Take-Blip-Partner./)
+- [New partnership: Vertigo is now a Take Blip Partner!](/en/nova-parceria-vertigo-agora-e-take-blip-partner/)
 
 ## Integrations with messaging APIs: the first step towards good customer service.
 
@@ -44,7 +41,7 @@ By adopting API integrations, implemented through the partnership between Vertig
 
 Implementing messaging services across various channels such as websites, chat, Messenger, WhatsApp, Telegram, and many others will ensure a continuous flow between the company's various departments, as well as expedite the solutions that customers need.
 
-[During the Digital Transformation](/en/The-role-of-APIs-in-the-digital-transformation-process-of-society./) process , implementing an Omnichannel solution is the best way to integrate customer communication across different channels.
+[During the Digital Transformation](/en/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/) process , implementing an Omnichannel solution is the best way to integrate customer communication across different channels.
 
 ## Messaging services optimize customer service.
 
@@ -61,7 +58,7 @@ In summary:
 
 ## Advantages of an omnichannel strategy combined with messaging.
 
-[Omnichannel](/en/initiating-its-omnichannel-strategy/) is a strategy that uses a company's different communication channels in an integrated way, that is, through the simultaneous and integrated use of different communication channels.
+Omnichannel is a strategy that uses a company's different communication channels in an integrated way, that is, through the simultaneous and integrated use of different communication channels.
 
 In this way, it's possible to strengthen the relationship with the customer, whether online or offline. For example, if you are in a physical store, it's possible to access your data through an app via an API and synchronize your information. After that, you can choose between taking the product in person or receiving it at home later.
 
@@ -85,7 +82,7 @@ The goal is to ensure your customer faces no barriers between making a purchase,
 
 ## Vertigo helps implement omnichannel in your company.
 
-As we previously reported, [Vertigo Tecnologia is now a Take Blip Partner](/en/partnerships/take-blip/) and incorporates messaging API integration into its portfolio to centralize customer service and provide scalability.
+As we previously reported, [Vertigo Tecnologia is now a Take Blip Partner](/en/parceiros/) and incorporates messaging API integration into its portfolio to centralize customer service and provide scalability.
 
 Messaging services offer versatility across various sectors, ranging from insurance companies to e-commerce giants, providing an incredible customer experience through chatbots optimized to handle customer service.
 
@@ -97,4 +94,4 @@ Get in touch with our sales team; we'll be happy to assist you in closing impact
 
 **Read also**
 
-- [Kubernetes solutions with Mirantis](/en/Kubernetes-solutions-with-Mirantis/)
+- [Kubernetes solutions with Mirantis](/en/solucoes-kubernetes-com-a-mirantis/)

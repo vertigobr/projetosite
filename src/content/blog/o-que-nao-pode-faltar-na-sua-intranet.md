@@ -1,6 +1,7 @@
 ---
 title: "O que não pode faltar na sua intranet?"
-slug: "o-que-nao-pode-faltar-na-sua-intranet"
+url: "/o-que-nao-pode-faltar-na-sua-intranet/"
+lang: "pt"
 date: "2015-11-05T07:54:58"
 modified: "2026-02-02T20:42:13"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A Intranet deve apresentar algumas funcionalidades para fornecer o máximo de aproveitamento possível, justificando seu investimento. Essas aplicações trarão benefícios para a produtividade da empresa e, por isso, são importantes. Neste post você vai descobrir o que não pode faltar na sua intranet! Intranet como gerenciador de conteúdo Os gerenciadores de Conteúdo são plataformas que permitem […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "liferay", "plataforma-digital", "plataforma-digital-mobile-friendly"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
-wpId: 279
-originalUrl: "https://vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/"
-contentSource: "rest"
+featuredImage: "2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
 seo:
   title: "Veja aqui o que não pode faltar na intranet da sua empresa?"
   description: "Intranet apresenta algumas funcionalidades para fornecer o máximo de aproveitamento possível. Essas aplicações trarão benefícios para a produtividade da empresa, e por isso são importantes. Neste post você vai descobrir o que não pode faltar na sua intranet!"
   canonical: "https://vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
+  ogImage: "2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
   robots: "index, follow"
 ---
 
@@ -32,7 +30,7 @@ Os gerenciadores de Conteúdo são plataformas que permitem a publicação de co
 
 A Intranet pode ter um gerenciador de conteúdo próprio e, além disso, permitir a integração com CMS externos. Divulgações de projetos, boletins e novidades do mercado são algumas das possibilidades de utilização do CMS da Intranet.
 
-![](/wp-content/uploads/2015/11/highlight-apps.png)
+
 
 ## Ferramenta de Busca
 
@@ -73,7 +71,7 @@ Com um sistema de hierarquia de permissões, os gerentes, por exemplo, poderão 
 A presença de todos esses itens na **Intranet** garantirá boa participação dos funcionários e proporcionará maior integração e utilização do Portal. Ter uma Intranet é um investimento que se faz cada vez mais necessário para quem quer ter informações atualizadas, centralizadas e em um único lugar.
 O seu aprendizado não precisa terminar por aqui. Por esse motivo, te oferecemos um super material para você expandir seus conhecimentos sobre experiências digitais. **No nosso Ebook você aprende 4 estratégias-chave** que promovem Transformação na Experiência do Cliente.  **Para baixar, basta clicar na imagem abaixo.**
 
-[![](/wp-content/uploads/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Quatro Estretegias para Transformar](../../assets/img/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até mais!
 

@@ -1,6 +1,7 @@
 ---
 title: "The importance of container security and microservices for insurance companies."
-slug: "a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras"
+url: "/en/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
+lang: "en"
 date: "2020-11-19T13:33:20"
 modified: "2020-11-19T13:33:20"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "The responsibility for system security is increasingly falling on product teams and their DevSecOps engineers, as they possess a broad view of system architecture and the pipelines used to deploy containers and microservices. This trend should be taken into account, as a good DevSecOps strategy makes the delivery, operation, and monitoring of applications orders of […]"
 categories: ["microsservicos"]
 tags: ["api", "cloud", "devops", "devsecops", "hashicorp", "microsservicos", "seguradoras", "seguros", "vault"]
-featuredImage: "/wp-content/uploads/2020/11/seguranca-conteiner-microsservicos.png"
-wpId: 5351
-originalUrl: "https://vertigo.com.br/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/11/seguranca-conteiner-microsservicos.png"
 seo:
   title: "The importance of container security and microservices for insurance companies - Vertigo"
   description: "A great solution for promoting security in your containers and microservices is Vault, a Hashicorp tool used in projects by Vertigo."
   canonical: "https://vertigo.com.br/en/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
-  ogImage: "/wp-content/uploads/2020/11/seguranca-conteiner-microsservicos.png"
+  ogImage: "2020/11/seguranca-conteiner-microsservicos.png"
   robots: "index, follow"
 ---
 
-The responsibility for system security is increasingly falling on product teams and their DevSecOps engineers, as they possess a broad view of system architecture and the pipelines used to deploy containers and microservices. This trend should be taken into account, as a good [DevSecOps](/en/Devsecops-and-its-main-performance-indicators./) strategy makes the delivery, operation, and monitoring of applications orders of magnitude more secure and effective than in traditional IT management.
+The responsibility for system security is increasingly falling on product teams and their DevSecOps engineers, as they possess a broad view of system architecture and the pipelines used to deploy containers and microservices. This trend should be taken into account, as a good [DevSecOps](/en/devsecops-e-seus-principais-indicadores-de-desempenho/) strategy makes the delivery, operation, and monitoring of applications orders of magnitude more secure and effective than in traditional IT management.
 
 While these new technologies, processes, and culture have enriched our possibilities for innovation and business growth, one of their main virtues is reconciling speed, quality, and security in software development practices. Containers, for example, drastically reduce the attack surface compared to VMs, although they also potentially bring some new risks. A major challenge is staying ahead in cybersecurity, since cyberattacks never stop.
 
@@ -76,8 +73,8 @@ They vary according to the type and severity of the event and how it is handled,
 
 ## Working with containers and microservices
 
-There is evidence that many data breaches in large companies result from misunderstandings inherent in traditional IT management: operational silos and SLAs that disregard the value chain result in notoriously dysfunctional (and, unfortunately, virtually ubiquitous) approaches to system and data security. Resource provisioning and configuration are often done through extremely slow, manual processes completely disconnected from the reality of those who will use them, just as security is commonly treated more as a perimeter issue than a matter pertinent to the applications themselves. In organizations [*cloud-native*](/en/Transform-your-corporate-IT-into-an-innovation-enabler-with-cloud-native-technology./) (where the practice [DevOps](/en/What-is-DevOps/) (It is widespread) the security configuration policies for services and systems are materialized in artifacts and tools used in automations. The culture [DevOps](/en/What-is-DevOps/) It enables continuous improvement models that not only promote safer configurations but also ensure that microservice runtime environments can be routinely discarded and redeployed in a short time.
-The evolution from monolithic applications to [microservices](/en/How-to-ensure-your-microservices-are-functioning-correctly./) This means there are many more small, individual pieces of software running in the environment. And that's the essence of the security problem: by having all these new components, each one can present an attack surface within your architecture. In other words, there's a constant need to validate that they are not compromised and that there are no unknown and hostile microservices in your environment.
+There is evidence that many data breaches in large companies result from misunderstandings inherent in traditional IT management: operational silos and SLAs that disregard the value chain result in notoriously dysfunctional (and, unfortunately, virtually ubiquitous) approaches to system and data security. Resource provisioning and configuration are often done through extremely slow, manual processes completely disconnected from the reality of those who will use them, just as security is commonly treated more as a perimeter issue than a matter pertinent to the applications themselves. In organizations [*cloud-native*](/en/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/) (where the practice [DevOps](/en/o-que-e-devops/) (It is widespread) the security configuration policies for services and systems are materialized in artifacts and tools used in automations. The culture [DevOps](/en/o-que-e-devops/) It enables continuous improvement models that not only promote safer configurations but also ensure that microservice runtime environments can be routinely discarded and redeployed in a short time.
+The evolution from monolithic applications to microservices This means there are many more small, individual pieces of software running in the environment. And that's the essence of the security problem: by having all these new components, each one can present an attack surface within your architecture. In other words, there's a constant need to validate that they are not compromised and that there are no unknown and hostile microservices in your environment.
 One solution is to build a platform that creates an identity for each microservice as it moves through the CI/CD pipeline. This ensures that it exits with a cryptographically embedded identity linked to its memory. Then, when there is a *deploy* In the context of microservices, it is used to create automatic security around them.
 When identity and authentication management is delegated to a platform, it becomes much easier to control, understand, build, secure, configure, monitor, and trust your microservices. Trust in the microservices platform is a fundamental aspect of DevSecOps, no longer merely a matter of perimeter security.
 This helps protect microservices against failures and exploits, ensuring they only communicate with other approved and identified microservices. The practice acts as an automated security layer that is added seamlessly through DevSecOps best practices directly from CI/CD.
@@ -131,9 +128,8 @@ Multiple private clouds and data centers without a clear network perimeter:
 
 There is strict control over access to encryption secrets and keys through authentication with trusted identity sources. The solution also allows for granular authorization of which users and applications are permitted to access secrets and keys.
 **Managing secrets:** It stores, accesses, and distributes dynamic secrets, such as tokens, passwords, certificates, and encryption keys, in a centralized manner.
-**Data protection:** They keep application data secure with centralized key management and [APIs.](/en/How-to-make-a-successful-API/)
+**Data protection:** They keep application data secure with centralized key management and APIs.
 
-[![](/wp-content/uploads/2020/11/1534364757-vault-black-back.png)](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
 
 ## Hashicorp Vault Principles
 
@@ -148,10 +144,10 @@ Constant security checks are necessary for automatic discovery and application m
 Furthermore, if microservices are protected by application configuration management tools, changes and exceptions to the configuration policy will be sent for evaluation and handling.
 When these changes are discovered, the tools further examine the container log to compare the configuration image to the last state and record the changes, which can then be shared among all the different Development and Operations teams for correction.
 To accelerate the delivery of new technologies, increase end-to-end security levels, and reduce the cost of IT operations, choose the ideal platform for DevOps deployment. 
-Rely on Vertigo's expertise to help you adopt a safe containerization conveyor system. [Talk to our experts](/en/us/).
+Rely on Vertigo's expertise to help you adopt a safe containerization conveyor system. [Talk to our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

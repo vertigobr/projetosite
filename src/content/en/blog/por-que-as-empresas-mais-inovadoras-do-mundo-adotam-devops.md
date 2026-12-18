@@ -1,6 +1,7 @@
 ---
 title: "Why are the world's most innovative companies adopting DevOps?"
-slug: "por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops"
+url: "/en/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
+lang: "en"
 date: "2018-09-13T13:56:48"
 modified: "2018-09-13T13:56:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "It's noteworthy that adopting DevOps helps both companies and IT professionals with their results and a rewarding development experience. In fact, exponentially growing digital companies are \"champions\" of DevOps. Adobe has taken the initiative in structuring cloud products. Amazon saved approximately 40% by creating its Amazon Web Services and increasing the scalability of its services. […]"
 categories: ["blog", "devops"]
 tags: ["beneficios-de-devops", "devops", "empresas-que-adotam-devops", "motivos-para-adotar-devops"]
-featuredImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL.png"
-wpId: 2922
-originalUrl: "https://vertigo.com.br/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2018/09/DEVOPS-CONCEITUAL.png"
 seo:
   title: "Why do the most innovative companies adopt DevOps? Find out here!"
   description: "It's remarkable how adopting DevOps helps both companies and IT professionals achieve better results, and the development experience is rewarding. In fact, exponentially growing digital companies are \"champions\" of DevOps. Check out our article and understand why they're so successful!"
   canonical: "https://vertigo.com.br/en/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
-  ogImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL.png"
+  ogImage: "2018/09/DEVOPS-CONCEITUAL.png"
   robots: "index, follow"
 ---
 
@@ -49,7 +46,7 @@ Companies born with a digital mindset have been able to create new provisioning 
 
 *We call this new set of agile practices, culture, tools, and processes DevOps.*
 
-[If you still don't know what DevOps is, click here to learn more about it.](/en/What-is-DevOps/)
+[If you still don't know what DevOps is, click here to learn more about it.](/en/o-que-e-devops/)
 
 ### **Looking to the future**
 
@@ -105,7 +102,7 @@ Time is money, and nobody throws money away. Therefore, valuing the time it take
 
 Having an action plan and maintaining an organized approach is paramount in any field, and IT is no exception. However, implementing DevOps practices – combined with essential technologies such as cloud computing, containers, and ***serverless*** models – makes corporate IT much more resilient.
 
-[Here you'll understand everything about Serverless.](/en/Learn-about-serverless-BAAS-FAAS-and-container./)
+[Here you'll understand everything about Serverless.](/en/conheca-serverless-baas-faas-e-conteiner/)
 
 Good choices ensure the ability to anticipate and solve problems, with a great capacity to react and apply appropriate solutions.
 
@@ -125,4 +122,4 @@ Your learning about DevOps doesn't have to end here! Check out our eBook about D
 
 **Click on the image below to access the material. Happy reading!**
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](../../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

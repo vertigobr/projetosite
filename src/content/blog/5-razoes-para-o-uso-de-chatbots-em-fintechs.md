@@ -1,6 +1,7 @@
 ---
 title: "5 razões para o uso de chatbots em Fintechs"
-slug: "5-razoes-para-o-uso-de-chatbots-em-fintechs"
+url: "/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
+lang: "pt"
 date: "2023-03-17T13:09:48"
 modified: "2023-03-17T13:09:48"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A adoção de chatbots no setor financeiro, especialmente nas fintechs, é uma tendência entre empresas que buscam aprimorar a qualidade do atendimento e a experiência do usuário. Mas as vantagens não param por aí. O uso de inteligência artificial (IA) junto com chatbots é um diferencial competitivo para fintechs, uma vez que o algoritmo consegue […]"
 categories: ["apis", "chatbot", "take-blip"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 161722
-originalUrl: "https://vertigo.com.br/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
-contentSource: "rest"
+featuredImage: "2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "5 razões para o uso de chatbots em Fintechs - Vertigo"
   description: "Veja como os chatbots podem ajudar as fintechs a obterem melhores resultados. Acesse agora mesmo e saiba mais detalhes."
   canonical: "https://vertigo.com.br/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
-  ogImage: "/wp-content/uploads/2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -24,7 +22,7 @@ A adoção de chatbots no setor financeiro, especialmente nas fintechs, é uma t
 
 O uso de inteligência artificial (IA) junto com chatbots é um diferencial competitivo para fintechs, uma vez que o algoritmo consegue identificar constantemente novas variáveis e padrões, a partir do histórico de conversas durante as interações com os usuários, aprimorando sua capacidade de fornecer respostas precisas e relevantes.
 
-Já podemos ver grandes empresas adotando essa prática, como por exemplo a [Take Blip](/parcerias/take-blip/), parceira da Vertigo Tecnologia em soluções de interfaces conversacionais.
+Já podemos ver grandes empresas adotando essa prática, como por exemplo a [Take Blip](/parceiros/), parceira da Vertigo Tecnologia em soluções de interfaces conversacionais.
 
 Preparamos esse artigo para mostrar como o setor financeiro e as fintechs podem se beneficiar do uso de chatbots integrados com inteligência artificial e assim, potencializar o seu modelo de negócios. Boa leitura!
 
@@ -68,7 +66,7 @@ A parceira da Vertigo Tecnologia, já utiliza a tecnologia GPT-3 em seu chatbot,
 
 Dessa forma, fintechs e outras instituições financeiras podem integrar um chatbot com tecnologia de inteligência artificial, dentro da sua operação.
 
-A [Vertigo Tecnologia tem equipes especialistas](/parcerias/take-blip/) na implementação desse tipo de solução com chatbots, proporcionando assim sugestões de respostas precisas e ágeis, que têm como base o histórico da conversa entre cliente e agente, gerando assim um fluxo de atendimento satisfatório, agregando assim a melhor relação com o cliente.
+A [Vertigo Tecnologia tem equipes especialistas](/parceiros/) na implementação desse tipo de solução com chatbots, proporcionando assim sugestões de respostas precisas e ágeis, que têm como base o histórico da conversa entre cliente e agente, gerando assim um fluxo de atendimento satisfatório, agregando assim a melhor relação com o cliente.
 
 ## A importância dos chatbots para Fintechs
 
@@ -80,6 +78,6 @@ Desta forma, a adoção de chatbots agrega benefícios para as empresas do setor
 
 A Vertigo Tecnologia atua há mais de 2 décadas no mercado de tecnologias e tem profissionais especialistas na implementação de chatbots.
 
-Através da [parceria com a Take Blip](/parcerias/take-blip/), nosso time de técnicos realiza toda a implementação de forma rápida e segura, além de oferecer pacotes de sustentação de acordo com as necessidades de cada negócio.
+Através da [parceria com a Take Blip](/parceiros/), nosso time de técnicos realiza toda a implementação de forma rápida e segura, além de oferecer pacotes de sustentação de acordo com as necessidades de cada negócio.
 
 Fale com o nosso time comercial, estamos preparados para te ajudar.

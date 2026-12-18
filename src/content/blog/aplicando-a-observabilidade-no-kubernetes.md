@@ -1,6 +1,7 @@
 ---
 title: "Aplicando a observabilidade no Kubernetes"
-slug: "aplicando-a-observabilidade-no-kubernetes"
+url: "/aplicando-a-observabilidade-no-kubernetes/"
+lang: "pt"
 date: "2021-09-23T13:29:01"
 modified: "2026-02-02T20:36:08"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Muitos profissionais de tecnologia precisam analisar o cenário e possibilidades ao implementar a observabilidade em seus projetos, assim como seu grau de dificuldade. No momento em que é necessário monitorar e gerenciar um cluster Kubernetes, mesmo um profissional de TI experiente pode esbarrar na complexidade do processo. O Kubernetes é um sistema eficiente, mas não […]"
 categories: ["containers", "kubernetes", "observabilidade"]
 tags: ["kubernetes", "observabilidade"]
-featuredImage: "/wp-content/uploads/2026/02/aplicando-a-observabilidade-no-kubernetes.png"
-wpId: 157307
-originalUrl: "https://vertigo.com.br/aplicando-a-observabilidade-no-kubernetes/"
-contentSource: "rest"
+featuredImage: "2026/02/aplicando-a-observabilidade-no-kubernetes.png"
 seo:
   title: "Aplicando a observabilidade no Kubernetes - Vertigo"
   description: "Saiba como aplicar a observabilidade no Kubernetes e automatizar o monitoramento em tempo real da sua aplicação. Acesse o blog e confira!"
   canonical: "https://vertigo.com.br/aplicando-a-observabilidade-no-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/aplicando-a-observabilidade-no-kubernetes.png"
+  ogImage: "2026/02/aplicando-a-observabilidade-no-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -67,7 +65,7 @@ Através dela, é possível identificar problemas que mostram como os serviços 
 
 A Vertigo atua há mais de 20 anos como parceira estratégica de grandes empresas e compreende a importância da observabilidade no processo de construção de projetos em modelo de negócio de sucesso.
 
-Implemente o Kubernetes para orquestração de containers dos seus projetos através das soluções da [Docker](/parcerias/docker/) e da [Weaveworks](/parcerias/weaveworks/), nossos parceiros no processo de transformação digital para grandes empresas.
+Implemente o Kubernetes para orquestração de containers dos seus projetos através das soluções da [Docker](/parceiros/) e da [Weaveworks](/parceiros/), nossos parceiros no processo de transformação digital para grandes empresas.
 
 Entre em contato com o nosso time comercial, teremos o prazer em te ajudar.
 

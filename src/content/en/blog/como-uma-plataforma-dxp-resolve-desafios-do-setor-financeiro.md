@@ -1,6 +1,7 @@
 ---
 title: "How a DXP Platform Transforms Investment Portals and Solves Key Challenges in the Financial Sector"
-slug: "como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro"
+url: "/en/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/"
+lang: "en"
 date: "2025-08-11T11:28:00"
 modified: "2025-08-11T11:28:00"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The financial sector is undergoing a period of accelerated transformation. The digitalization of services has gone from being a differentiator to a basic requirement for competitiveness. In this scenario, companies offering investment portals face increasing pressure to deliver personalized, secure, and high performance digital experiences. The shift in investor behavior is one of the main […]"
 categories: ["liferay", "plataformas-de-integracao", "setor-financeiro"]
 tags: ["dxp", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/08/portais-dxp-para-setor-financeiro.png"
+featuredImage: "2025/08/portais-dxp-para-setor-financeiro.png"
 featuredImageAlt: "Plataforma DXP para setor financeiro e o suporte da Vertigo Tecnologia"
-wpId: 166146
-originalUrl: "https://vertigo.com.br/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How a DXP Platform Solves Challenges in the Financial Sector"
   description: "Discover how a DXP Platform can transform investment portals and improve the investor experience. Read more."
   canonical: "https://vertigo.com.br/en/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2025/08/portais-dxp-para-setor-financeiro.png"
+  ogImage: "2025/08/portais-dxp-para-setor-financeiro.png"
   robots: "index, follow"
 ---
 
@@ -26,9 +23,9 @@ The financial sector is undergoing a period of accelerated transformation. The d
 
 The shift in investor behavior is one of the main drivers of this transformation. The modern user expects quick access to information, autonomy to carry out transactions, and relevant content to support their decisions, all within an intuitive and reliable interface.
 
-In this context, the [**DXP**](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/) (Digital Experience Platform) emerges as a strategic solution to meet these demands in a structured and scalable way. More than just a technology, it is an ecosystem capable of integrating data, systems, and experiences, offering a cohesive digital journey adapted to each user profile.
+In this context, the [**DXP**](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/) (Digital Experience Platform) emerges as a strategic solution to meet these demands in a structured and scalable way. More than just a technology, it is an ecosystem capable of integrating data, systems, and experiences, offering a cohesive digital journey adapted to each user profile.
 
-Vertigo Tecnologia is a leader in delivering DXP solutions for the financial sector. With a consultative approach and a focus on each client's specific needs, the company works from the initial diagnosis to the continuous evolution of the portal. Established market platforms, such as [**Liferay DXP**](/en/Solving-public-sector-pain-points-with-Liferay-DXP/) , are examples of robust solutions that can be used within this strategy, but the key differentiator lies in how Vertigo designs and implements each project to generate real results.
+Vertigo Tecnologia is a leader in delivering DXP solutions for the financial sector. With a consultative approach and a focus on each client's specific needs, the company works from the initial diagnosis to the continuous evolution of the portal. Established market platforms, such as [**Liferay DXP**](/en/solucionando-dores-do-setor-publico-com-liferay-dxp/) , are examples of robust solutions that can be used within this strategy, but the key differentiator lies in how Vertigo designs and implements each project to generate real results.
 
 ## **Key challenges faced by companies offering investment portals.**
 
@@ -52,7 +49,7 @@ The financial sector is among the most targeted by cyberattacks. Furthermore, co
 
 ## **How does the DXP Platform solve these challenges?**
 
-A DXP platform offers a suite of features that go far [**beyond a traditional CMS**](/en/liferay-dxp-in-the-insurance-sector/) . It integrates content management, personalization, automation, security, and data analytics tools, creating a solid foundation for building rich and efficient digital experiences.
+A DXP platform offers a suite of features that go far **beyond a traditional CMS** . It integrates content management, personalization, automation, security, and data analytics tools, creating a solid foundation for building rich and efficient digital experiences.
 
 ### **Personalizing the investor journey**
 
@@ -90,7 +87,7 @@ The financial market is dynamic, and demands change rapidly. Vertigo offers proa
 
 In a scenario where digital experience is crucial for customer loyalty and growth, having a strategically implemented DXP platform is essential. Vertigo Tecnologia combines technical expertise, business acumen, and a commitment to results to deliver secure, scalable, and personalized investment portals.
 
-If your company is looking to raise the standard of experience offered to investors, contact [**Vertigo**](/en/us/) and discover how to transform your portal into a true competitive advantage.
+If your company is looking to raise the standard of experience offered to investors, contact [**Vertigo**](/en/contato/) and discover how to transform your portal into a true competitive advantage.
 
 ## **FAQ – DXP Platform for Investment Portals**
 

@@ -1,0 +1,42 @@
+---
+// Card do DS: superfície, borda sutil, raio 12, sombra sm. Com `href` o card inteiro é um link.
+// variant="stat": rótulo, valor e variação. `accent` desenha 4px à esquerda na cor do token (ex.: "chart-1").
+interface Props {
+  title?: string; eyebrow?: string; href?: string; variant?: "default" | "stat";
+  label?: string; value?: string | number; delta?: string; deltaText?: string; deltaTone?: "positive" | "negative" | "neutral";
+  accent?: string; padding?: number; headingLevel?: 2 | 3 | 4; class?: string;
+}
+const { title, eyebrow, href, variant = "default", label, value, delta, deltaText, deltaTone = "neutral", accent, padding = 24, headingLevel = 3, class: cls } = Astro.props;
+const Tag = href ? "a" : "div";
+const H = `h${headingLevel}` as "h2" | "h3" | "h4";
+const style = `padding:${padding}px;${accent ? `--vtg-card-accent:var(--${accent});` : ""}`;
+---
+<Tag class:list={["vtg-card", "card", { "vtg-card--interactive": !!href, "vtg-card--accent": !!accent }, cls]} href={href} style={style}>
+  {variant === "stat" ? (
+    <>
+      {label && <span class="stat-label">{label}</span>}
+      {value !== undefined && <span class="stat-value">{value}</span>}
+      {(delta || deltaText) && <span class="stat-delta">{delta && <b class={`delta-${deltaTone}`}>{delta}</b>}{delta && deltaText ? " " : ""}{deltaText}</span>}
+      <slot />
+    </>
+  ) : (
+    <>
+      {eyebrow && <span class="t-eyebrow">{eyebrow}</span>}
+      {title && <H class="card-title">{title}</H>}
+      <div class="card-body"><slot /></div>
+      <slot name="footer" />
+    </>
+  )}
+</Tag>
+<style>
+  .card { gap: var(--space-3); text-decoration: none; color: var(--text-body); }
+  .card:hover { color: var(--text-body); }
+  .card-title { font: var(--text-type-h4); color: var(--text-strong); }
+  .card-body { font: var(--text-type-body); }
+  .card-body:empty { display: none; }
+  .stat-label { font: var(--text-type-caption); color: var(--text-muted); }
+  .stat-value { font: var(--text-type-h2); letter-spacing: -0.01em; color: var(--text-strong); }
+  .stat-delta { font: var(--text-type-body-sm); }
+  .stat-delta b { font-weight: var(--fw-medium); }
+  .delta-positive { color: var(--success-text); } .delta-negative { color: var(--error-text); }
+</style>

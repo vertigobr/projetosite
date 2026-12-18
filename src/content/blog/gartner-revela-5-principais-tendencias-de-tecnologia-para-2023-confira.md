@@ -1,6 +1,7 @@
 ---
 title: "Gartner revela 5 principais tendências de tecnologia para 2023. Confira!"
-slug: "gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira"
+url: "/gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira/"
+lang: "pt"
 date: "2022-10-19T15:58:51"
 modified: "2022-10-19T15:58:51"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A Gartner, empresa especializada em consultorias de tecnologias, mapeou as principais tendências de tecnologia para 2023. Organizações que desejam largar na frente da concorrência e ficarem alinhadas com as melhores soluções do mercado, precisam manter-se atualizadas sobre as principais novidades para o setor. Podemos destacar que a computação em nuvem segue como uma forte tendência […]"
 categories: ["aws", "cloud-native", "devops", "inteligencia-artificial", "novidades-na-ti", "nuvem", "transformacao-cloud-native"]
 tags: ["cloud", "cloud-computing", "cloud-native", "devops", "gartner", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 160875
-originalUrl: "https://vertigo.com.br/gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira/"
-contentSource: "rest"
+featuredImage: "2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "Gartner revela 5 principais tendências de tecnologia para 2023. Confira! - Vertigo"
   description: "Vejas as principais tendências de tecnologia para 2023, segundo a Gartner. Prepare a sua empresa para se destacar no mercado."
   canonical: "https://vertigo.com.br/gartner-revela-5-principais-tendencias-de-tecnologia-para-2023-confira/"
-  ogImage: "/wp-content/uploads/2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/10/Tendencias_de_tecnologia_para_2023_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -30,7 +28,7 @@ Boa leitura.
 
 Quando se fala em tendências de tecnologia, é bom saber que as empresas buscam se posicionar no mercado e ter um diferencial, considerando esse fator, é importante observar o que especialistas no assunto recomendam.
 
-[Soluções em nuvem](/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) seguem como um pilar dentro da estratégia de inovação para empresas. Migrar sua infraestrutura para a nuvem é um processo que requer [parceiros especializados](/solucoes/cloud_native/) na implementação.
+[Soluções em nuvem](/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) seguem como um pilar dentro da estratégia de inovação para empresas. Migrar sua infraestrutura para a nuvem é um processo que requer [parceiros especializados](/solucoes/) na implementação.
 
 Confira a seguir algumas das tendências indicadas pela Gartner e veja como é possível beneficiar a sua empresa.
 
@@ -68,7 +66,7 @@ Individualmente, essas tendências são projetadas para proporcionar novas oport
 
 ## Empresas seguirão aplicando a observabilidade
 
-De acordo com o estudo realizado pela Gartner, até 2026, aproximadamente 70% das organizações que aplicaram a [observabilidade](/project/resiliencia-observabilidade/) com sucesso terão mais agilidade na tomada de decisões.
+De acordo com o estudo realizado pela Gartner, até 2026, aproximadamente 70% das organizações que aplicaram a [observabilidade](/materiais/) com sucesso terão mais agilidade na tomada de decisões.
 
 O método de monitoramento utilizado na TI tradicional contém diversos entraves que dificultam o crescimento das empresas.
 

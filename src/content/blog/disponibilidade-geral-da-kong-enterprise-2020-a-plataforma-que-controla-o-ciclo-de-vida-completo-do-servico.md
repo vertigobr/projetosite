@@ -1,21 +1,19 @@
 ---
 title: "Disponibilidade geral da Kong Enterprise 2020 – A plataforma que controla o ciclo de vida completo do serviço"
-slug: "disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico"
+url: "/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
+lang: "pt"
 date: "2020-07-01T17:52:18"
 modified: "2020-07-01T17:52:18"
 status: "publish"
 author: "admin"
 excerpt: "Foi anunciada a disponibilidade geral da versão mais recente da Kong Enterprise 2020. No Kong Summit do ano passado, os idealizadores dessa solução expressaram a sua visão da plataforma de controle de serviços como uma ferramenta que serve como um inteligente fornecedor de informações para a empresa. Agora, foi anunciado que eles levaram a visão […]"
 categories: ["kong", "plataformas-de-integracao"]
-featuredImage: "/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
-wpId: 4820
-originalUrl: "https://vertigo.com.br/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
-contentSource: "rest"
+featuredImage: "2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
 seo:
   title: "Disponibilidade geral da Kong Enterprise 2020 - A plataforma que controla o ciclo de vida completo do serviço - Vertigo"
   description: "Foi anunciada a disponibilidade geral da versão mais recente da Kong Enterprise 2020. No Kong Summit do ano passado, os idealizadores dessa solução expressaram a sua visão da plataforma de controle de serviços como uma ferramenta que serve como um inteligente fornecedor de informações para a empresa. Agora, foi anunciado que eles levaram a visão [&hellip;]"
   canonical: "https://vertigo.com.br/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
-  ogImage: "/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
+  ogImage: "2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
   robots: "index, follow"
 ---
 
@@ -62,7 +60,7 @@ Com a KE 2020, foi aprimorada também o Kong Immunity, fornecendo uma interface 
 ## Colaboração e integração aprimoradas com as equipes do Kong
 
 O Kong Teams fornece recursos aprimorados de colaboração e segurança, bem como integração para permitir que os usuários da KE escalem facilmente as suas implantações em toda a organização. Com o Kong Teams, os usuários da KE podem segmentar usuários facilmente em grupos de trabalho, implementar políticas em ambientes inteiros e integrar rapidamente novos usuários, garantindo a conformidade. 
-O controle de acesso com base em funções e os espaços de trabalho permitem que os usuários atribuam privilégios administrativos e concedam ou limitem facilmente privilégios de acesso a consumidores individuais, equipes inteiras, empresas parceiras e ambientes na plataforma Kong. [Saiba mais sobre Kong.](/kong/)
+O controle de acesso com base em funções e os espaços de trabalho permitem que os usuários atribuam privilégios administrativos e concedam ou limitem facilmente privilégios de acesso a consumidores individuais, equipes inteiras, empresas parceiras e ambientes na plataforma Kong. [Saiba mais sobre Kong.](/tag/kong/)
 
 ## Principais atualizações no Kong Manager e no Kong Developer Portal
 

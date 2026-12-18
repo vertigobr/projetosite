@@ -1,6 +1,7 @@
 ---
 title: "Integração de APIs: criando conectividade no setor industrial"
-slug: "integracao-de-apis-criando-conectividade-no-setor-industrial"
+url: "/integracao-de-apis-criando-conectividade-no-setor-industrial/"
+lang: "pt"
 date: "2022-05-25T11:14:06"
 modified: "2022-05-25T11:14:06"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "A integração de APIs para o setor industrial é um movimento que está em crescimento, ganha cada vez mais força e cria raízes sólidas, sendo uma grande tendência para os próximos anos. Desde a Revolução Industrial que teve início na Inglaterra em pleno século XVIII, o setor se apresenta como forte catalisador de tendências que […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+featuredImage: "2022/05/criando-conectividade-no-setor-industrial.png"
 featuredImageAlt: "criando conectividade no setor industrial"
-wpId: 160520
-originalUrl: "https://vertigo.com.br/integracao-de-apis-criando-conectividade-no-setor-industrial/"
-contentSource: "rest"
 seo:
   title: "Integração de APIs: criando conectividade no setor industrial - Vertigo"
   description: "Veja como a conectividade entre APIs está cada vez mais presente no cotidiano do setor industrial. Leia mais em nosso blog!"
   canonical: "https://vertigo.com.br/integracao-de-apis-criando-conectividade-no-setor-industrial/"
-  ogImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+  ogImage: "2022/05/criando-conectividade-no-setor-industrial.png"
   robots: "index, follow"
 ---
 
@@ -69,7 +67,7 @@ Desta forma, é possível também gerar relatórios de cada execução para sere
 
 ## Integração de APIs para Indústria 4.0, fale com a Vertigo Tecnologia
 
-A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parcerias/kong/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
+A Vertigo é especialista em integração de APIs e tem como parceria a [Kong Inc](/parceiros/), eleita líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
 
 O setor da indústria é um dos mais receptivos à novas tecnologias, com isso a integração de APIs é um caminho cada vez mais procurado por grandes corporações que buscam otimizar seus processos e entregar melhores resultados.
 

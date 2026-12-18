@@ -1,6 +1,7 @@
 ---
 title: "Por que é preciso aperfeiçoar a segurança da tecnologia?"
-slug: "por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia"
+url: "/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
+lang: "pt"
 date: "2021-05-06T11:29:00"
 modified: "2021-05-06T11:29:00"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O ambiente multicloud tornou ainda mais complexo o gerenciamento humano. A Transformação Digital teve forte aceleração no último ano devido à pandemia de COVID-19, aumentando a adoção de tecnologias cloud native. Esse movimento mostra que é necessária uma atenção especial à segurança da tecnologia. Afinal, o nível de complexidade de DevOps tem algumas desvantagens. As […]"
 categories: ["devops"]
 tags: ["devops", "devsecops", "multicloud", "seguranca-da-tecnologia", "transformacao-digital", "vault"]
-featuredImage: "/wp-content/uploads/2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
-wpId: 5522
-originalUrl: "https://vertigo.com.br/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
-contentSource: "rest"
+featuredImage: "2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
 seo:
   title: "Por que é preciso aperfeiçoar a segurança da tecnologia? - Vertigo"
   description: "Uma ótima solução para promover melhorias na segurança da tecnologia na sua TI é o Vault, ferramenta da Hashicorp utilizada em projetos pela Vertigo."
   canonical: "https://vertigo.com.br/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
-  ogImage: "/wp-content/uploads/2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
+  ogImage: "2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -121,6 +119,6 @@ Gostou do nosso conteúdo? **Quer saber mais sobre como a Vault pode ajudar a ap
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

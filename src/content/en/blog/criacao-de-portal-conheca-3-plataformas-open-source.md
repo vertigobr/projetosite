@@ -1,6 +1,7 @@
 ---
 title: "Creating a portal? Discover 3 Open Source platforms."
-slug: "criacao-de-portal-conheca-3-plataformas-open-source"
+url: "/en/criacao-de-portal-conheca-3-plataformas-open-source/"
+lang: "en"
 date: "2015-10-29T07:30:47"
 modified: "2026-02-02T20:37:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "You've certainly heard of various solutions for publishing and managing web content, including free platforms for creating websites and online portals, right? But, generally, those looking for this type of solution don't know the technical details necessary to make the most informed choice. That's what we'll try to summarize in this article, so you can […]"
 categories: ["plataformas-digitais"]
 tags: ["drupal", "joomla", "liferay", "portal"]
-featuredImage: "/wp-content/uploads/2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
-wpId: 154172
-originalUrl: "https://vertigo.com.br/criacao-de-portal-conheca-3-plataformas-open-source/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
 seo:
   title: "Portal Creation: Discover 3 Open Source Platforms"
   description: "Are you creating a corporate portal? We compare 3 open-source tools used for creating portals and websites. Click to learn the difference between them."
   canonical: "https://vertigo.com.br/en/criacao-de-portal-conheca-3-plataformas-open-source/"
-  ogImage: "/wp-content/uploads/2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
+  ogImage: "2026/02/criacao-de-portal-conheca-3-plataformas-open-source.png"
   robots: "index, follow"
 ---
 
@@ -44,7 +41,7 @@ Liferay is unique in that it positions itself as a **Portal Tool and not as a CM
 Liferay offers its numerous features. [native functionalities](http://www.liferay.com/pt/products/liferay-portal/features/portal?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=3FerramentasOpenSource)[s](http://www.liferay.com/pt/products/liferay-portal/features/portal?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=3FerramentasOpenSource) through [portlets](https://en.wikipedia.org/wiki/Portlet)These are separate, ready-made functional components that, together, make up the portal's overall solutions. If they don't fully meet business needs, there's a community of developers, official partners, and clients who develop new ones. *portlets*, *plugins* and functionalities for the platform. Liferay created the [Liferay Marketplace](http://www.liferay.com/pt/marketplace?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=3FerramentasOpenSource) to promote the creation and sharing of new features. The result is a high-quality end product that meets the demands of all types of businesses.
 Liferay has native support for major databases (Microsoft, IBM, Oracle, and others) and operating systems. This opens up the possibility of publishing portals in multiple languages ​​and multiple sites, managing users based on rules and groups, drag-and-drop applications, and framework support. *workflow.* These are just some of the characteristics that make it... **Liferay** The best choice when it comes to creating corporate portals.
 
-[We are a Liferay Platinum Partner. Learn more here.](/en/Vertigo-Liferay-Platinum/)
+[We are a Liferay Platinum Partner. Learn more here.](/en/vertigo-liferay-platinum/)
 
 ## **Conclusion**
 
@@ -53,6 +50,5 @@ The best platform for your needs is the one that best aligns with your business 
 Feel free to comment on the content presented in the box below. If you want to stay up-to-date with our blog, subscribe to our newsletter and personalize your content with us! By clicking on the image below, you will start receiving our blog's news in your email. All according to your subject preferences.
 
  
-[![](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo)
 
 * * *

@@ -1,6 +1,7 @@
 ---
 title: "Infraestrutura de TI na nuvem: por que devo automatizar?"
-slug: "infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar"
+url: "/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
+lang: "pt"
 date: "2022-05-05T14:28:38"
 modified: "2026-02-02T20:39:54"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Sua empresa tem uma infraestrutura na nuvem automatizada? É bastante comum em algumas corporações existirem equipes de TI focadas na manutenção de aplicações que poderiam ser facilmente automatizadas em uma estrutura na nuvem. Dessa forma, a sobrecarga sobre os profissionais permitiria a utilização de seus esforços para outras frentes mais importantes. É necessário desenvolver uma […]"
 categories: ["hashicorp", "infraestrutura"]
 tags: ["hashicorp", "infraestrutura-como-codigo", "terraform"]
-featuredImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
-wpId: 160502
-originalUrl: "https://vertigo.com.br/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
-contentSource: "rest"
+featuredImage: "2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
 seo:
   title: "Infraestrutura de TI na nuvem: por que devo automatizar? - Vertigo"
   description: "Você sabe porque deve automatizar sua infraestrutura de TI como um código? Veja as vantagens para a sua empresa. Leia mais."
   canonical: "https://vertigo.com.br/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
-  ogImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
+  ogImage: "2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
   robots: "index, follow"
 ---
 
@@ -28,7 +26,7 @@ Dessa forma, a sobrecarga sobre os profissionais permitiria a utilização de se
 
 Essa é apenas uma das situações que podem levar uma empresa a automatizar a sua infraestrutura de TI.
 
-Existem soluções como o [Terraform da HashiCorp](/parcerias/hashicorp/) que são poderosas aliadas para quem deseja replicar seu modelo de infraestrutura em nuvem para diversos locais e de forma automatizada.
+Existem soluções como o [Terraform da HashiCorp](/parceiros/) que são poderosas aliadas para quem deseja replicar seu modelo de infraestrutura em nuvem para diversos locais e de forma automatizada.
 
 Saiba mais sobre o tema conferindo o artigo que preparamos. Boa leitura!
 

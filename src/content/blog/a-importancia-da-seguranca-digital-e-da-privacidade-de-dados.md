@@ -1,6 +1,7 @@
 ---
 title: "A importância da segurança digital e da privacidade de dados"
-slug: "a-importancia-da-seguranca-digital-e-da-privacidade-de-dados"
+url: "/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
+lang: "pt"
 date: "2022-01-28T13:52:27"
 modified: "2022-01-28T13:52:27"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Você já pensou na importância da estratégia de segurança digital e privacidade de dados para o seu projeto? O mundo está cada vez mais conectado e globalizado, o acesso a internet está cada vez mais difundido e as muitas pessoas têm a impressão de que a privacidade se tornou algo impossível, difícil de ser alcançado. […]"
 categories: ["devsecops", "hashicorp", "transformacao-digital"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+featuredImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
 featuredImageAlt: "A importância da segurança e privacidade de dados."
-wpId: 157927
-originalUrl: "https://vertigo.com.br/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
-contentSource: "rest"
 seo:
   title: "A importância da segurança digital e da privacidade de dados -"
   description: "Você sabe a importância da segurança digital e proteção de dados para a sua empresa? Veja como se proteger. Leia mais em nosso blog!"
   canonical: "https://vertigo.com.br/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
-  ogImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+  ogImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
   robots: "index, follow"
 ---
 
@@ -68,7 +66,7 @@ Mas por onde começar? Veja.
 
 ## Hashicorp Vault: privacidade de dados e proteção para o seu projeto
 
-É possível implementar soluções de segurança digital de forma inteligente e através de empresas consolidadas no mercado. A Vertigo Tecnologia tem dentro do seu portfólio de serviços e produtos o [Vault da Hashicorp](/parcerias/hashicorp/), solução voltada para segurança e gerenciamento de dados confidenciais.
+É possível implementar soluções de segurança digital de forma inteligente e através de empresas consolidadas no mercado. A Vertigo Tecnologia tem dentro do seu portfólio de serviços e produtos o [Vault da Hashicorp](/parceiros/), solução voltada para segurança e gerenciamento de dados confidenciais.
 
 **Conheça algumas vantagens e funcionalidade do Hashicorp Vault:**
 
@@ -102,7 +100,7 @@ Desse modo, a solução permite que as organizações simplifiquem o gerenciamen
 
 ## A Vertigo Tecnologia é especialista em estratégias de segurança digital
 
-Implementar a segurança digital para a sua empresa é um passo importante e deve ser dado com bastante cuidado, por isso, escolher o implementador com capacidade técnica e que seja parceiro oficial das soluções [Hashicorp](/parcerias/hashicorp/) é fundamental.
+Implementar a segurança digital para a sua empresa é um passo importante e deve ser dado com bastante cuidado, por isso, escolher o implementador com capacidade técnica e que seja parceiro oficial das soluções [Hashicorp](/parceiros/) é fundamental.
 
 A Vertigo Tecnologia atua há mais de 20 anos no mercado de tecnologias, sendo o braço direito na construção de sólidas estratégias de proteção de dados através das suas soluções.
 

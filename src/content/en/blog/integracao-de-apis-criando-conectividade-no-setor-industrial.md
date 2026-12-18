@@ -1,6 +1,7 @@
 ---
 title: "API Integration: Creating Connectivity in the Industrial Sector"
-slug: "integracao-de-apis-criando-conectividade-no-setor-industrial"
+url: "/en/integracao-de-apis-criando-conectividade-no-setor-industrial/"
+lang: "en"
 date: "2022-05-25T11:14:06"
 modified: "2022-05-25T11:14:06"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "API integration for the industrial sector is a growing movement, gaining increasing momentum and establishing itself firmly, representing a major trend for the coming years. Since the Industrial Revolution, which began in England in the 18th century, the sector has emerged as a strong catalyst for trends affecting society and the economic system, being the […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+featuredImage: "2022/05/criando-conectividade-no-setor-industrial.png"
 featuredImageAlt: "criando conectividade no setor industrial"
-wpId: 160520
-originalUrl: "https://vertigo.com.br/integracao-de-apis-criando-conectividade-no-setor-industrial/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "API Integration: Creating Connectivity in the Industrial Sector - Vertigo"
   description: "See how API connectivity is becoming increasingly present in the daily operations of the industrial sector. Read more on our blog!"
   canonical: "https://vertigo.com.br/en/integracao-de-apis-criando-conectividade-no-setor-industrial/"
-  ogImage: "/wp-content/uploads/2022/05/criando-conectividade-no-setor-industrial.png"
+  ogImage: "2022/05/criando-conectividade-no-setor-industrial.png"
   robots: "index, follow"
 ---
 
@@ -32,7 +29,7 @@ With the arrival of Industry 4.0, technology has become a key player in the indu
 
 Integration through APIs fits perfectly within the current state of the industry, as it generates opportunities for new businesses and also provides greater security and effectiveness for services.
 
-We prepared this special article for Industry Day, which is celebrated annually on May 25th in Brazil. In it, we will discuss how [API integration](/en/The-role-of-APIs-in-the-digital-transformation-process-of-society./) helps to boost and expand the sector.
+We prepared this special article for Industry Day, which is celebrated annually on May 25th in Brazil. In it, we will discuss how [API integration](/en/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/) helps to boost and expand the sector.
 
 Good reading.
 
@@ -50,7 +47,7 @@ Industry 4.0 emerged with the goal of overcoming challenges and integrating sect
 
 ## Industrial sector: advantages of API integration
 
-**Enhance your security:** integrating with APIs is a safe practice when done correctly and with the right partners. Using [API integration](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./) provides options that filter certain types of information, allowing only some of them to be accessed externally, thus reducing the chances of leaks of confidential information.
+**Enhance your security:** integrating with APIs is a safe practice when done correctly and with the right partners. Using [API integration](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/) provides options that filter certain types of information, allowing only some of them to be accessed externally, thus reducing the chances of leaks of confidential information.
 
 **Data volume management:** integrating APIs ensures that only the data necessary for project completion and operation is in circulation. This allows systems to operate faster, processing only what is required for proper functioning.
 
@@ -70,8 +67,8 @@ In this way, it is also possible to generate reports for each task performed, wh
 
 ## API integration for Industry 4.0, talk to Vertigo Tecnologia.
 
-Vertigo specializes in API integration and partners with [Kong Inc.](/en/partnerships/kong/) , which has been named a leader in Gartner's Magic Quadrant for API management for two consecutive years.
+Vertigo specializes in API integration and partners with [Kong Inc.](/en/parceiros/) , which has been named a leader in Gartner's Magic Quadrant for API management for two consecutive years.
 
 The industrial sector is one of the most receptive to new technologies, and as a result, API integration is an increasingly sought-after path for large corporations looking to optimize their processes and deliver better results.
 
-Speak with [our experts](/en/us/) ; we have a prepared and knowledgeable team in the industrial sector, ready to guide you and present the best solutions on the market.
+Speak with [our experts](/en/contato/) ; we have a prepared and knowledgeable team in the industrial sector, ready to guide you and present the best solutions on the market.

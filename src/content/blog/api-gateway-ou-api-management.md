@@ -1,6 +1,7 @@
 ---
 title: "API Gateway ou API Manager? Saiba quem é quem"
-slug: "api-gateway-ou-api-management"
+url: "/api-gateway-ou-api-management/"
+lang: "pt"
 date: "2018-03-05T16:00:33"
 modified: "2026-02-02T20:35:56"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "As APIs revolucionam o mundo da integração de sistemas e são grandes protagonistas da nossa era de Transformação Digital. Elas são as intérpretes responsáveis por proporcionar o diálogo entre diferentes tipos de plataformas tecnológicas. Se você acompanha nosso blog com frequência, já sabe o potencial dessa tecnologia. O que é API: Entenda de uma maneira […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-gateway", "api-management", "api-manager", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/api-gateway-ou-api-management.png"
-wpId: 1586
-originalUrl: "https://vertigo.com.br/api-gateway-ou-api-management/"
-contentSource: "rest"
+featuredImage: "2026/02/api-gateway-ou-api-management.png"
 seo:
   title: "API Gateway ou API Manager - Saiba aqui a diferença"
   description: "Você sabia que as APIs podem ter diferentes tipos e funcionalidades? Saiba que elas possuem e o entendimento quanto a isso faz total diferença. Tudo isso com segurança e eficiência, podendo potencializar diversos tipos de negócios. Descubra aqui o que é API Manager e API Gateway!"
   canonical: "https://vertigo.com.br/api-gateway-ou-api-management/"
-  ogImage: "/wp-content/uploads/2026/02/api-gateway-ou-api-management.png"
+  ogImage: "2026/02/api-gateway-ou-api-management.png"
   robots: "index, follow"
 ---
 
@@ -54,7 +52,7 @@ Mas antes, inscreva-se no nosso blog para receber mais conteúdos como este.
 
 A tradução para o português da palavra “Gateway” é Portão. A nomenclatura não é por acaso, já que este produto de API opera de forma semelhante. Essa Interface de Programação de Aplicação serve para filtrar os tipos de solicitação que vão acontecer com a API.
 
-Essa tecnologia já é adotada por diversas companhias no mundo, e são disponibilizadas por diversas empresas, como é o caso da [Mulesoft API](/mulesoft/). Veja algumas funções de **API Gateway**:
+Essa tecnologia já é adotada por diversas companhias no mundo, e são disponibilizadas por diversas empresas, como é o caso da [Mulesoft API](/tag/mulesoft/). Veja algumas funções de **API Gateway**:
 
 - *Ponto único de acesso à todas as APIs*, se colocando entre suas APIs e seus respectivos usuários.
 - *Filtragem de dados na entrada*, podendo redirecionar o chamado à API para o local correto, baseado nos mais diferentes parâmetros de entrada, e, até mesmo, ignorar a requisição caso seja desejado, sem levar tráfego à sua API. É o sentinela do seu portão.
@@ -65,7 +63,7 @@ Essas funções presentes no **API Gateway** permitem as mais diversas vantagens
 
 Além disso, a combinação das outras funções do gateway citadas nos tópicos acima, permite que todo esse tratamento seja realizado fora da sua API, reduzindo a complexidade da mesma. Isso proporciona a redução de custos em mantê-las no ar, abrindo portas para o desenvolvimento de ainda mais **APIs**.
 
-Para reduzir ainda mais o custo de expor diversas APIs no ar é comum que API Gateways unifiquem o acesso a APIs internas, quer sejam oriundas de sistemas legados ou de micro-serviços mais dinâmicos. Para implementar micro-serviços recomendamos a utilização do Docker, sobre o qual você pode saber mais no artigo [Por que você precisa adotar Docker agora mesmo.](http://blog.vertigo.com.br/por-que-voce-precisa-adotar-docker-agora-mesmo/)
+Para reduzir ainda mais o custo de expor diversas APIs no ar é comum que API Gateways unifiquem o acesso a APIs internas, quer sejam oriundas de sistemas legados ou de micro-serviços mais dinâmicos. Para implementar micro-serviços recomendamos a utilização do Docker, sobre o qual você pode saber mais no artigo [Por que você precisa adotar Docker agora mesmo.](/por-que-voce-precisa-adotar-docker-agora-mesmo/)
 
 ## **E o que é um API Manager?**
 
@@ -94,6 +92,6 @@ Temos muitos conteúdos em nossa página que são excelentes para compreender o 
 
 Fique à vontade para comentar sobre os conteúdos na caixa abaixo. Já que você chegou até aqui, **temos um super presente para você!** Avance nos seus conhecimentos sobre API com nosso paper: Como as APIs podem modernizar seus legados. **Clique na imagem abaixo para baixar!**
 
-[![](/wp-content/uploads/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Como usar APIs para modernizar seus sistemas legados CTA 1](../../assets/img/2019/01/Como-usar-APIs-para-modernizar-seus-sistemas-legados-CTA-1.png)](https://materiais.vertigo.com.br/paper-como-apis-podem-moderinizar-seus-sistemas-legados?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---

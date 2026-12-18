@@ -1,6 +1,7 @@
 ---
 title: "Digital Accessibility: A Quick Guide to Best Practices"
-slug: "acessibilidade-digital-melhores-praticas"
+url: "/en/acessibilidade-digital-melhores-praticas/"
+lang: "en"
 date: "2021-09-02T15:21:34"
 modified: "2021-09-02T15:21:34"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "According to a report produced by We Are Social and Hootsuite in January 2021, there are currently 4,66 billion internet users worldwide. Since the global population is around 7,8 billion people, we can say that more than half of the world's population is connected to the internet. This means that the internet is at the […]"
 categories: ["a-vertigo", "acessibilidade"]
 tags: ["acessibilidade", "liferay", "liferay-dxp"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
 featuredImageAlt: "Acessibilidade Digital"
-wpId: 157190
-originalUrl: "https://vertigo.com.br/acessibilidade-digital-melhores-praticas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Accessibility: A quick guide to best practices."
   description: "Digital Accessibility: See how Liferay DXP can make your company more inclusive. Read the blog to learn more."
   canonical: "https://vertigo.com.br/en/acessibilidade-digital-melhores-praticas/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_Acessibilidade_02-09-21.png"
   robots: "index, follow"
 ---
 
@@ -134,7 +131,7 @@ Want to know how to design your website in the best possible way while adhering 
 
 ## **Vertigo and Liferay implement digital accessibility in Brazil.** 
 
-Vertigo partners with public and private institutions in the challenge of offering users a personalized digital experience based on best accessibility practices. To this end, its portfolio includes the Liferay DXP solution from strategic partner Liferay, a leader in Gartner's Magic Quadrant for Digital Products. Vertigo is also [Liferay's only Platinum Partner](/en/Vertigo-Liferay-Platinum/) in Latin America, indicating a high level of quality in our client implementations. We have been operating in the technology market for over 20 years, following inclusive practices that are so necessary.
+Vertigo partners with public and private institutions in the challenge of offering users a personalized digital experience based on best accessibility practices. To this end, its portfolio includes the Liferay DXP solution from strategic partner Liferay, a leader in Gartner's Magic Quadrant for Digital Products. Vertigo is also [Liferay's only Platinum Partner](/en/vertigo-liferay-platinum/) in Latin America, indicating a high level of quality in our client implementations. We have been operating in the technology market for over 20 years, following inclusive practices that are so necessary.
 
 ## How can Liferay DXP help in building an accessible portal?
 

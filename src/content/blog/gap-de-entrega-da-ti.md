@@ -1,6 +1,7 @@
 ---
 title: "Gap de entrega da TI: os desafios para eliminá-lo"
-slug: "gap-de-entrega-da-ti"
+url: "/gap-de-entrega-da-ti/"
+lang: "pt"
 date: "2019-06-18T13:43:25"
 modified: "2019-06-18T13:43:25"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O gap de entrega da TI afeta todos os setores de uma empresa e impacta diretamente nos resultados de curto e longo prazo. Por isso, cada vez mais empresas compreendem que precisam reformular seus processos internos e investir em melhores práticas para reduzir o gap tecnológico de forma ágil e garantindo a segurança da informação. […]"
 categories: ["plataformas-de-integracao"]
 tags: ["4a-revolucao-industrial", "api-led-connectivity", "gap-de-entrega-da-ti", "mulesoft"]
-featuredImage: "/wp-content/uploads/2019/06/gap-de-entrega-da-TI.jpg"
-wpId: 4419
-originalUrl: "https://vertigo.com.br/gap-de-entrega-da-ti/"
-contentSource: "rest"
+featuredImage: "2019/06/gap-de-entrega-da-TI.jpg"
 seo:
   title: "Gap de entrega da TI: saiba o que é e descubra como eliminá-lo"
   description: "O gap de entrega da TI afeta todos os setores de uma empresa e impacta diretamente os resultados no curto e longo prazo. Por isso, a maioria das empresas já perceberam que precisam combater este gap de forma ágil."
   canonical: "https://vertigo.com.br/gap-de-entrega-da-ti/"
-  ogImage: "/wp-content/uploads/2019/06/gap-de-entrega-da-TI.jpg"
+  ogImage: "2019/06/gap-de-entrega-da-TI.jpg"
   robots: "index, follow"
 ---
 
@@ -51,14 +49,14 @@ Como terão certeza de que o gap de entrega da TI será o menor possível?
 Como irão permitir que sua equipe de TI desenvolva uma infraestrutura inovadora e realmente ágil?
 
 Uma das soluções está em uma visão única de arquitetura corporativa: a **rede de aplicativos**.
-![](/wp-content/uploads/2019/06/Rede-de-aplicativos-MuleSoft-768x768-1.png)
+![](../../assets/img/2019/06/Rede-de-aplicativos-MuleSoft-768x768-1.png)
 Para a MuleSoft, uma rede de aplicativos surge a partir da abordagem de integração corporativa, chamada API-led connectivity. Em conjunto com as abordagens da estrutura organizacional e à entrega de aplicativos –  o Center for Enablement (uma espécie de centro de habilitação).
 
 Ao longo da série de artigos que preparamos, você terá acesso a cases e dicas valiosas sobre os conceitos de API-led connectivity atrelado ao conceito de Center for Enablement. Estas duas tecnologias, quando aliadas, criam possibilidades poderosas de mudanças nas organizações e reduzem significativamente o gap de entrega da TI.
 
 ## Afinal, o que é o gap de entrega da TI?
 
-![](/wp-content/uploads/2019/06/grafico-de-entrega-da-TI-768x689-1.jpeg)
+![](../../assets/img/2019/06/grafico-de-entrega-da-TI-768x689-1.jpeg)
 
 O gráfico acima, mostra uma pesquisa feita em 2017 pela MuleSoft com 900 líderes de TI.
 O resultado surpreendente mostra uma clara divisão entre os tomadores de decisão. Apenas 50% deles conseguiram cumprir todas as demandas de projetos dos últimos 12 meses!
@@ -71,7 +69,7 @@ Não é nada difícil entender o porquê. As empresas precisam se movimentar par
 
 E porque há tantas forças e a TI tem apenas uma quantidade finita de recursos, o que normalmente acontece é um gap entre o que a TI precisa fazer e o que ela pode fazer.
 
-![](/wp-content/uploads/2019/06/entrega-da-ti-figura-1-768x425-1.png)
+![](../../assets/img/2019/06/entrega-da-ti-figura-1-768x425-1.png)
 Com cada nova pressão digital chegando e com a TI permanecendo incapaz de agregar mais recursos ou capacidade especializada, a diferença está aumentando veloz e exponencialmente.
 
 Além disso, sob pressão, a área de TI geralmente adota atalhos e cria débitos técnicos, mesmo quando a complexidade aumenta, o que agrava o problema.
@@ -109,4 +107,4 @@ A criação de um novo modelo operacional para que a TI consiga dar conta de ent
 No próximo artigo, vamos esmiuçar o novo modelo operacional de TI.
 Enquanto isso, conte para gente como está a TI da sua empresa?
 Identificou algum desses desafios na sua equipe e ficou com dúvidas sobre o que fazer para resolver?
-Preencha o formulário abaixo, converse com nossos especialistas em [MuleSoft](/mulesoft/), que é a ferramenta mais capacidade do mercado para eliminar o gap de entrega da TI.
+Preencha o formulário abaixo, converse com nossos especialistas em [MuleSoft](/tag/mulesoft/), que é a ferramenta mais capacidade do mercado para eliminar o gap de entrega da TI.

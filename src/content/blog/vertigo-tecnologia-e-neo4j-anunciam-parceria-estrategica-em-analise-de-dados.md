@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia e Neo4j anunciam parceria estratégica em análise de dados"
-slug: "vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados"
+url: "/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/"
+lang: "pt"
 date: "2023-11-16T09:48:09"
 modified: "2026-02-02T20:44:32"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Vertigo Tecnologia e a Neo4j firmam parceria que vai oferecer ao mercado soluções de análise de dados orientados a grafos para desenvolvimento de aplicações em alto desempenho Rio de Janeiro, setembro de 2023 A Vertigo Tecnologia, consultoria brasileira de Transformação Digital com mais de 2 décadas de atuação, firmou parceria estratégica com a Neo4j, empresa […]"
 categories: ["nao-categorizado"]
 tags: ["grafos", "neo4j", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
-wpId: 163200
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/"
-contentSource: "rest"
+featuredImage: "2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
 seo:
   title: "Vertigo Tecnologia e Neo4j anunciam parceria estratégica em análise de dados - Vertigo"
   description: "Vertigo Tecnologia e a Neo4j anunciam parceria estratégica em análise de dados. Confira como a sua empresa terá melhores resultados desde já."
   canonical: "https://vertigo.com.br/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
+  ogImage: "2026/02/vertigo-tecnologia-e-neo4j-anunciam-parceria-estrategica-em-analise-de-dados.png"
   robots: "index, follow"
 ---
 
@@ -38,7 +36,7 @@ Sendo assim, a parceria entre as empresas visa oferecer ao mercado a eficiência
 
 *“A parceria com a Vertigo proporcionará a empresas de diversos segmentos o acesso a processamento em tempo real das transações com Inteligência Artificial e Machine Learning, além de  visualização de dados de forma intuitiva, habilitando-as a desenvolver soluções antifraude, supply chain, visão 360 do cliente e muito mais a partir da compreensão dos dados conectados e de seu contexto.”*, comenta **André Serpa, Vice-presidente América Latina Neo4j**.
 
-O trabalho em conjunto entre a [Vertigo e a Neo4j](/parcerias/neo4j/) representa um passo importante para empresas que buscam uma vantagem competitiva através da análise profunda de vínculo de seus dados e do desenvolvimento de aplicações de alto desempenho.
+O trabalho em conjunto entre a [Vertigo e a Neo4j](/parceiros/) representa um passo importante para empresas que buscam uma vantagem competitiva através da análise profunda de vínculo de seus dados e do desenvolvimento de aplicações de alto desempenho.
 
 ### Sobre a Vertigo Tecnologia
 

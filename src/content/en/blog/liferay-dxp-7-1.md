@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP 7.1 – What was good just got even better!"
-slug: "liferay-dxp-7-1"
+url: "/en/liferay-dxp-7-1/"
+lang: "en"
 date: "2018-08-27T13:42:50"
 modified: "2026-02-02T20:40:38"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "The Liferay DXP platform is known worldwide for its wide range of capabilities. Numerous companies, such as Airbus, Sky, Avianca, Embrapa, Gol, and other global giants, use this technology to create incredible experiences for their customers. If you don't know much about DXP, it's best to review this content before continuing to read. Liferay has […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay-dxp-7-1", "plataforma-de-experiencia-digital", "plataforma-dxp"]
-featuredImage: "/wp-content/uploads/2026/02/liferay-dxp-7-1.png"
-wpId: 2853
-originalUrl: "https://vertigo.com.br/liferay-dxp-7-1/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/liferay-dxp-7-1.png"
 seo:
   title: "Liferay DXP 7.1 - What was good just got even better!"
   description: "The Liferay DXP platform is known worldwide for its wide range of capabilities. Numerous companies, such as Airbus, Sky, Avianca, Embrapa, Gol, and other global giants, use this technology to create incredible experiences for their customers. Learn more in our comprehensive content!"
   canonical: "https://vertigo.com.br/en/liferay-dxp-7-1/"
-  ogImage: "/wp-content/uploads/2026/02/liferay-dxp-7-1.png"
+  ogImage: "2026/02/liferay-dxp-7-1.png"
   robots: "index, follow"
 ---
 
 The Liferay DXP platform is known worldwide for its wide range of capabilities. Numerous companies, such as Airbus, Sky, Avianca, Embrapa, Gol, and other global giants, use this technology to create incredible experiences for their customers.
 
-[If you don't know much about DXP, it's best to review this content before continuing to read.](/en/mobile-intranet-portal-digital-platform/)
+[If you don't know much about DXP, it's best to review this content before continuing to read.](/en/plataforma-digital-portal-intranet-mobile/)
 
 Liferay has decided to take another step. Liferay DXP version 7.1 is a product that provides a range of fantastic solutions for creating incredible digital experiences. Our text will discuss the highlights of this amazing platform.
 
@@ -35,7 +32,7 @@ Liferay Digital Experience Platform version 7.1 is even better. It can be the id
 
 This new version has been greatly improved by offering tailored solutions. Furthermore, it is compatible with third-party software and has complete integration through APIs and Web Services, which facilitates integration with legacy systems.
 
-[Customer experience has never been taken more seriously. Learn how to measure it here!](/en/How-to-measure-and-analyze-customer-experience./)
+[Customer experience has never been taken more seriously. Learn how to measure it here!](/en/como-mensurar-analisar-customer-experience/)
 
 The entire customer journey takes place on a single digital platform. This is achieved with stability, flexibility, scalability, and security, all within a high-level platform.
 
@@ -45,7 +42,7 @@ Below are some of the potential features of this tool in more detail:
 
 Liferay DXP 7.1 is an increasingly flexible and reliable platform, with excellent integration capabilities with backend systems – a key differentiator for horizontal portals. Backend APIs enable connections to digital assets, caching, comments, databases, document management, geolocation, access policies, message busing, permissions, recycle bin, task scheduler, dynamic scripts, contextual search, and workflow.
 
-[Liferay is a leader in Gartner's DXP quadrant – Find out why.](/en/Why-Liferay-is-a-leader-in-Gartner%27s-Digital-Experience-Platforms-quadrant/)
+[Liferay is a leader in Gartner's DXP quadrant – Find out why.](/en/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/)
 
 The setup process is quick, making tasks that are typically time-consuming, such as changing a page layout, much simpler within an intuitive and responsive interface.
 
@@ -107,4 +104,4 @@ You've already seen the advantages and features, but you may still have some que
 
 Here at Vertigo Tecnologia, we have excellent experiences implementing Liferay. You can see some of them on our blog, such as the Carioca Digital project. Only software as robust as Liferay could handle that challenge and others, as shown in the material we offer you below. **By clicking on the image, you will have access to material that will boost your company's marketing.**
 
-[![](/wp-content/uploads/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Quatro Estrategias para a Transformar a Experiencia do Seu Cliente CTA 1](../../../assets/img/2018/08/Quatro-Estrategias-para-a-Transformar-a-Experiencia-do-Seu-Cliente-CTA-1.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

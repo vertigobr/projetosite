@@ -1,6 +1,7 @@
 ---
 title: "Increase your company's productivity by using the Intranet correctly!"
-slug: "aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta"
+url: "/en/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/"
+lang: "en"
 date: "2016-06-15T07:36:32"
 modified: "2026-02-02T20:36:12"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Productivity in the workplace This is one of the main challenges for modern companies, especially for knowledge workers. We are experiencing an endless explosion of information, so what is actually important and should be prioritized? For example, latest official data from Google They mention 1,2 trillion searches per year, which is more than eight times […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "intranet-corporativa", "liferay", "liferay-portal", "plataforma-digital", "portal"]
-featuredImage: "/wp-content/uploads/2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
-wpId: 906
-originalUrl: "https://vertigo.com.br/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
 seo:
   title: "Increase your company's productivity by using the Intranet correctly!"
   description: "We are experiencing an endless explosion of information, so what is actually important and should be prioritized within your intranet?"
   canonical: "https://vertigo.com.br/en/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/"
-  ogImage: "/wp-content/uploads/2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
+  ogImage: "2026/02/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +31,7 @@ One of the **social intranet** It significantly reduces the number of work-relat
 
 The information explosion also invades the corporate world (finding the right template, the right policy, the right people, the right data, the right form, etc.). On average, at least 19% of work time is spent searching for internal information. And that document, is it in its final version? Is there another document after “V6\_Final\_FINAL\_06/16” or is this really the last version?
 An intranet typically provides a single point of entry for company information, often including a **knowledge base** and facilitating the search through various search engines and information classification.
-There are several tools that can help you in this process: Oracle, [Liferay](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/)Microsoft, IBM, [Fluig](https://blog.vertigo.com.br/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/),
+There are several tools that can help you in this process: Oracle, [Liferay](/en/liferay-lider-em-portais-horizontais-pelo-sexto-ano/)Microsoft, IBM, [Fluig](/en/4-maneiras-de-organizar-as-informacoes-da-sua-empresa/),
 
 ## **Simplify administrative processes.**
 

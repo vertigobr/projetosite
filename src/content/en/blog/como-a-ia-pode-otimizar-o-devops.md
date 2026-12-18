@@ -1,6 +1,7 @@
 ---
 title: "How AI can optimize DevOps in enterprises."
-slug: "como-a-ia-pode-otimizar-o-devops"
+url: "/en/como-a-ia-pode-otimizar-o-devops/"
+lang: "en"
 date: "2024-02-28T10:55:35"
 modified: "2024-02-28T10:55:35"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "DevOps is a methodology that aims to integrate a company's development and operations teams, with the goal of delivering software quickly and efficiently. However, this integration can be challenging, as it involves coordinating various tools and processes. Given this scenario, Artificial Intelligence (AI) is emerging to optimize processes. With technological advancements, some artificial intelligence systems, […]"
 categories: ["devops", "ia"]
 tags: ["devops", "ia", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
+featuredImage: "2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
 featuredImageAlt: "como a ia pode otimizar devops nas empresas"
-wpId: 163314
-originalUrl: "https://vertigo.com.br/como-a-ia-pode-otimizar-o-devops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How AI can optimize DevOps in enterprises - Vertigo"
   description: "See how AI can optimize DevOps through intelligent use within repetitive actions, increasing productivity and security."
   canonical: "https://vertigo.com.br/en/como-a-ia-pode-otimizar-o-devops/"
-  ogImage: "/wp-content/uploads/2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
+  ogImage: "2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
   robots: "index, follow"
 ---
 
@@ -54,7 +51,7 @@ In summary, AI can be a great ally in the DevOps process, allowing development t
 
 ## DevOps with AI: Improving Continuous Integration and Continuous Delivery
 
-The adoption of artificial intelligence in DevOps has brought many benefits to companies, especially regarding the improvement of [continuous integration and continuous delivery (CI/CD)](/en/What-is-a-CD-ROM-pipeline-Understand-it./) . With AI, it is possible to optimize pipelines and predict failures, ensuring greater efficiency and quality in the software development and delivery process.
+The adoption of artificial intelligence in DevOps has brought many benefits to companies, especially regarding the improvement of [continuous integration and continuous delivery (CI/CD)](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) . With AI, it is possible to optimize pipelines and predict failures, ensuring greater efficiency and quality in the software development and delivery process.
 
 ### Pipeline Optimization
 
@@ -72,7 +69,7 @@ In summary, adopting AI in DevOps can bring many benefits to improving continuou
 
 ## Infrastructure Management with AI in DevOps
 
-[Infrastructure](/en/Cloud-IT-infrastructure%3A-why-should-I-automate-it/) management is one of the areas that benefits most from the application of AI in DevOps. AI can help automate repetitive tasks and monitor infrastructure in real time to identify problems before they affect users.
+[Infrastructure](/en/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/) management is one of the areas that benefits most from the application of AI in DevOps. AI can help automate repetitive tasks and monitor infrastructure in real time to identify problems before they affect users.
 
 ### Configuration Automation
 
@@ -124,4 +121,4 @@ We understand the importance of process automation for companies, as this practi
 
 Therefore, implementing solutions that utilize agile methodologies and encourage integration between teams is necessary for those who wish to achieve the best results.
 
-Speak with [our team of experts](/en/us/) ; we are ready to assist you and be your right-hand partner in the digital transformation process.
+Speak with [our team of experts](/en/contato/) ; we are ready to assist you and be your right-hand partner in the digital transformation process.

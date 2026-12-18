@@ -1,6 +1,7 @@
 ---
 title: "The features of the Liferay DXP Digital Experience Platform!"
-slug: "funcionalidades-liferay-dxp"
+url: "/en/funcionalidades-liferay-dxp/"
+lang: "en"
 date: "2018-05-02T15:19:09"
 modified: "2026-02-02T20:39:31"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Liferay's Digital Experience Platform for building portals, intranets, and mobile apps continues to revolutionize operations for numerous companies in Brazil and worldwide, enabling business growth in countless segments. We at Vertigo Tecnologia have already closely followed these potentialities with the Carioca Digital utilities portal. Liferay DXP has many functional features that redefine the meaning of […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-portal", "plataforma-de-experiencia-digital"]
-featuredImage: "/wp-content/uploads/2026/02/funcionalidades-liferay-dxp.png"
-wpId: 2422
-originalUrl: "https://vertigo.com.br/funcionalidades-liferay-dxp/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/funcionalidades-liferay-dxp.png"
 seo:
   title: "The features of the Liferay DXP Digital Experience Platform!"
   description: "Liferay's Digital Experience Platform for building portals, intranets, and mobile apps continues to revolutionize operations for numerous companies in Brazil and around the world, enabling business growth in countless segments."
   canonical: "https://vertigo.com.br/en/funcionalidades-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2026/02/funcionalidades-liferay-dxp.png"
+  ogImage: "2026/02/funcionalidades-liferay-dxp.png"
   robots: "index, follow"
 ---
 
-**Liferay's Digital Experience Platform** for building portals, intranets, and mobile apps continues to revolutionize operations for numerous companies in Brazil and worldwide, enabling business growth in countless segments. We at **Vertigo Tecnologia** have already closely followed these potentialities with the [Carioca Digital utilities portal](/en/Vertigo--a-liferay-from-Rio-de-Janeiro--digital./).
+**Liferay's Digital Experience Platform** for building portals, intranets, and mobile apps continues to revolutionize operations for numerous companies in Brazil and worldwide, enabling business growth in countless segments. We at **Vertigo Tecnologia** have already closely followed these potentialities with the [Carioca Digital utilities portal](/en/vertigo-a-liferay-carioca-digital/).
 
 Liferay **DXP** has many functional features that redefine the meaning of the word "customer experience." If you were already familiar with the tool, know that what was already good has become even better. As we at the **Vertigo Tecnologia blog** want to keep you updated on everything, we've highlighted some key points of the new version. Check them out below!
 
@@ -55,7 +52,7 @@ Liferay **DXP** offers the ability to automatically convert any portlet into a S
 
 Data traffic in a request decreased from 1.300 KB to 67.9 KB. The number of *requests* dropped from 42 to 11. The SPA will be applied to all portlets *out of the box* . Just for your information, **Liferay DXP** uses AngularJS, which provides features for building SPAs.
 
-![](/wp-content/uploads/2018/05/liferay-dxp-construcao-1-1024x764-1.jpg)
+![](../../../assets/img/2018/05/liferay-dxp-construcao-1-1024x764-1.jpg)
 
 ### **New Forms**
 
@@ -103,12 +100,11 @@ One cool thing about this version is that **Liferay DXP** allows the user to cha
 
 Anyone familiar with the **Liferay digital platform** knows it's fascinating, and it's just gotten even better! The upgrades are truly remarkable.
 
-Does your company already have an app, portal, or intranet on Liferay, but you're not yet taking advantage of Liferay DXP? We can help! [We were recently recognized as a Liferay Platinum Service Partner](/en/Vertigo-Liferay-Platinum/?utm_source=funcionalidades-liferaydxp&utm_medium=blogpost&utm_campaign=plataformas_digitais&utm_term=plataformas_digitais&utm_content=blogpost) . Our expertise is guaranteed!
+Does your company already have an app, portal, or intranet on Liferay, but you're not yet taking advantage of Liferay DXP? We can help! [We were recently recognized as a Liferay Platinum Service Partner](/en/vertigo-liferay-platinum/?utm_source=funcionalidades-liferaydxp&utm_medium=blogpost&utm_campaign=plataformas_digitais&utm_term=plataformas_digitais&utm_content=blogpost) . Our expertise is guaranteed!
 
 By clicking on the image below, you can access our material with 36 questions that will help you choose a digital platform!
 
-[![](/wp-content/uploads/2018/05/plataforma-digital-768x644-1.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Would you like a more technical perspective on your digital platform needs? Perhaps speaking with one of our specialists would be beneficial. Click the button below to schedule a consultation with one of our experts.
 
-[![](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us/)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/contato/)

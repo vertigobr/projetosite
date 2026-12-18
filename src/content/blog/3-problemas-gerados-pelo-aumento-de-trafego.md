@@ -1,6 +1,7 @@
 ---
 title: "3 problemas gerados pelo aumento do volume de tráfego"
-slug: "3-problemas-gerados-pelo-aumento-de-trafego"
+url: "/3-problemas-gerados-pelo-aumento-de-trafego/"
+lang: "pt"
 date: "2016-12-14T07:10:48"
 modified: "2016-12-14T07:10:48"
 status: "publish"
@@ -8,14 +9,11 @@ author: "admin"
 excerpt: "O que ocorre quando já um aumento do volume de tráfego no site ou aplicação? Nós aspiramos o crescimento exponencial e se possível em um curto espaço de tempo! No entanto, o quão preparado você está caso a sua aplicação viralize e se seus sistemas de pedidos, sites, equipes de vendas recebam a carga de […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "gestao-de-performance", "gestao-de-performance-digital", "monitar-aplicacao", "monitoramento-das-aplicacoes"]
-wpId: 1301
-originalUrl: "https://vertigo.com.br/3-problemas-gerados-pelo-aumento-de-trafego/"
-contentSource: "rest"
 seo:
   title: "3 problemas gerados pelo aumento do volume de tráfego"
   description: "O que ocorre quando já um aumento do volume de tráfego no site ou aplicação? Leia o nosso blog e entenda! Assine a newsletter."
   canonical: "https://vertigo.com.br/3-problemas-gerados-pelo-aumento-de-trafego/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -37,7 +35,7 @@ Esse é apenas um exemplo do que uma campanha de e-mail pode fazer no volume de 
 
 ## 2. Ineficiência das campanhas de marketing
 
-Se um usuário clica em um anúncio em uma rede social ou vai atras de um produto/serviço online e é direcionado para um site que está apresentando falhas ou lentidão, ele certamente o abandonará! É esse o nosso comportamento diário, é isso que nós fazemos todos os dias, é claro que dependendo da nossa necessidade vamos ter mais ou menos paciência para esperar aquela aplicação responder. Importante é saber o que é [ser rápido o suficiente no mundo digital](/rapido-suficiente-mundo-digital). Isso porque os usuários de internet, estão mais exigentes em relação ao desempenho de sites e aplicações devido ao fato de suas rotinas estarem mais agitadas. Já que eles não têm muito tempo sobrando para ficar esperando um aplicativo lento carregar.
+Se um usuário clica em um anúncio em uma rede social ou vai atras de um produto/serviço online e é direcionado para um site que está apresentando falhas ou lentidão, ele certamente o abandonará! É esse o nosso comportamento diário, é isso que nós fazemos todos os dias, é claro que dependendo da nossa necessidade vamos ter mais ou menos paciência para esperar aquela aplicação responder. Importante é saber o que é ser rápido o suficiente no mundo digital. Isso porque os usuários de internet, estão mais exigentes em relação ao desempenho de sites e aplicações devido ao fato de suas rotinas estarem mais agitadas. Já que eles não têm muito tempo sobrando para ficar esperando um aplicativo lento carregar.
 
 ## 3.Perda de recursos financeiros
 
@@ -55,6 +53,6 @@ Ter um alto volume de acessos significa que você não vai conseguir prever o co
 
 ## Conclusão
 
-Como você pôde perceber, o aumento do volume de tráfego pode gerar uma série de problemas, se a empresa não estiver devidamente preparada. Para evitá-los os gestores devem fazer com que os times de TI e marketing atuem de forma conjunta. Além disso, os problemas tendem a ser minimizados se eles adotarem um sistema de gestão de performance digital, como o [Dynatrace](/dynatrace), que alerte sobre os picos de tráfego, faça um teste de carga no site, dê rastreabilidade aos sistemas conectados e auxilie na preparação do site ou aplicação para as campanhas de marketing.
+Como você pôde perceber, o aumento do volume de tráfego pode gerar uma série de problemas, se a empresa não estiver devidamente preparada. Para evitá-los os gestores devem fazer com que os times de TI e marketing atuem de forma conjunta. Além disso, os problemas tendem a ser minimizados se eles adotarem um sistema de gestão de performance digital, como o [Dynatrace](/tag/dynatrace/), que alerte sobre os picos de tráfego, faça um teste de carga no site, dê rastreabilidade aos sistemas conectados e auxilie na preparação do site ou aplicação para as campanhas de marketing.
 
 ### E sua empresa, o que está fazendo para driblar os problemas gerados pelo aumento do volume de tráfego? Conte para a gente nos comentários!

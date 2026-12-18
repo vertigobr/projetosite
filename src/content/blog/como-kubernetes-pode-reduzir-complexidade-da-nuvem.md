@@ -1,6 +1,7 @@
 ---
 title: "Como Kubernetes pode reduzir a complexidade da nuvem"
-slug: "como-kubernetes-pode-reduzir-complexidade-da-nuvem"
+url: "/como-kubernetes-pode-reduzir-complexidade-da-nuvem/"
+lang: "pt"
 date: "2021-01-22T14:58:23"
 modified: "2021-01-22T14:58:23"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Graças a contribuições da comunidade de código aberto, o uso do Kubernetes floresceu. Tamanha é sua popularidade que alguns profissionais afirmam que toda empresa deveria utilizá-lo. Mas, qual é o apelo do Kubernetes e por que ele se tornou tão popular? O Kubernetes tem amplos recursos, o que agrega poder e complexidade. Isso pode ser […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "kubernetes", "multicloud", "nuvem", "seguranca", "ti-moderna", "transformacao-cloud-native", "vault"]
-featuredImage: "/wp-content/uploads/2021/01/kubernetes.png"
-wpId: 5463
-originalUrl: "https://vertigo.com.br/como-kubernetes-pode-reduzir-complexidade-da-nuvem/"
-contentSource: "rest"
+featuredImage: "2021/01/kubernetes.png"
 seo:
   title: "Como Kubernetes pode reduzir a complexidade da nuvem - Vertigo"
   description: "O Kubernetes tem amplos recursos, o que agrega poder e complexidade. Isso pode ser opressor e um verdadeiro entrave para quem está começando a utilizá-lo."
   canonical: "https://vertigo.com.br/como-kubernetes-pode-reduzir-complexidade-da-nuvem/"
-  ogImage: "/wp-content/uploads/2021/01/kubernetes.png"
+  ogImage: "2021/01/kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -42,7 +40,7 @@ Apesar destes questionamentos, as vantagens do Kubernetes são múltiplas, inclu
 ## Desafios do monitoramento multicloud
 
 Embora muitas empresas tenham migrado para a nuvem por causa de sua visibilidade aprimorada, monitorar multicloud pode ser um desafio, afinal a adaptação de ferramentas específicas torna o gerenciamento da infraestrutura mais complexo do que o necessário.
-No entanto, os provedores estão ajudando a resolver esses problemas. Por exemplo, o [**Docker Enterprise**](/docker/) moderniza suas aplicações e facilita a migração para a nuvem. Além disso, promove a aceleração da entrega de novas tecnologias, aumenta os níveis de segurança ponta a ponta e reduz o custo da operação de TI com a plataforma ideal para a implantação de DevOps.
+No entanto, os provedores estão ajudando a resolver esses problemas. Por exemplo, o [**Docker Enterprise**](/tag/docker/) moderniza suas aplicações e facilita a migração para a nuvem. Além disso, promove a aceleração da entrega de novas tecnologias, aumenta os níveis de segurança ponta a ponta e reduz o custo da operação de TI com a plataforma ideal para a implantação de DevOps.
 Com a implementação desta solução, sua organização terá adotado medidas adicionais para aumentar a segurança ao utilizar ferramentas para medir e analisar dados de várias nuvens, além de uma equipe disponível que responderá rapidamente às ameaças.
 
 ## Aceleração do seu negócio
@@ -76,13 +74,13 @@ Todos os principais provedores de nuvem oferecem suporte ao Kubernetes. Centenas
 ## Conclusão
 
 O uso de Kubernetes está crescendo e suas vantagens são claras. As organizações podem se beneficiar da integração entre segurança e um gerenciamento facilitado de multicloud, ao mesmo tempo, em que preparam seus negócios para o futuro. Isso, junto com outros benefícios que incluem automação, produtividade e escalonamento aprimorados.
-Se você está pensando em usar Kubernetes, encare este artigo como um sinal para começar! Como o principal parceiro Mirantis no Brasil, empresa proprietária da Docker Enterprise, nós da Vertigo Tecnologia estamos totalmente aptos para oferecer e implantar a verdadeira [transformação cloud native](/solucoes/cloud_native/) e a melhor gestão de Kubernetes para a sua empresa.
+Se você está pensando em usar Kubernetes, encare este artigo como um sinal para começar! Como o principal parceiro Mirantis no Brasil, empresa proprietária da Docker Enterprise, nós da Vertigo Tecnologia estamos totalmente aptos para oferecer e implantar a verdadeira [transformação cloud native](/solucoes/) e a melhor gestão de Kubernetes para a sua empresa.
 Conte com a nossa expertise, em parceria com a Docker, para ajudá-lo a adotar uma esteira de conteinerização Kubernetes. [Fale com nossos especialistas](/contato/) e transforme a sua TI ao reduzir a complexidade da sua nuvem!
 
 ##
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

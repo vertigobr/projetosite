@@ -1,6 +1,7 @@
 ---
 title: "Por que o setor financeiro ainda depende de planilhas e o que isso custa para o seu negócio"
-slug: "por-que-o-setor-financeiro-ainda-depende-de-planilhas"
+url: "/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
+lang: "pt"
 date: "2026-04-10T10:00:00"
 modified: "2026-04-09T17:10:08"
 status: "publish"
@@ -8,16 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "A planilha nasceu como solução. Décadas depois, tornou-se um dos principais freios à eficiência operacional de bancos, fintechs, cooperativas de crédito e demais instituições do setor financeiro brasileiro. Mas este artigo não é sobre o problema. É sobre o que vem depois dele, como instituições que decidiram superar essa dependência operam com mais agilidade, menos […]"
 categories: ["apis", "ia"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
+featuredImage: "2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
 featuredImageAlt: "Setor Financeiro"
-wpId: 169656
-originalUrl: "https://vertigo.com.br/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
-contentSource: "rest"
 seo:
   title: "Por que o setor financeiro ainda depende de planilhas e o que isso custa para o seu negócio - Vertigo"
   description: "Descubra por que a dependência de planilhas custa caro ao setor financeiro e como a modernização com APIs e automação transforma a realidade."
   canonical: "https://vertigo.com.br/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
-  ogImage: "/wp-content/uploads/2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
+  ogImage: "2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
   robots: "index, follow"
 ---
 

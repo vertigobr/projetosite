@@ -1,6 +1,7 @@
 ---
 title: "Segurança Digital com a Neo4j: Protegendo um Banco de Dados em Grafos"
-slug: "seguranca-digital-neo4j-banco-de-dados-em-grafos"
+url: "/seguranca-digital-neo4j-banco-de-dados-em-grafos/"
+lang: "pt"
 date: "2024-03-27T12:07:31"
 modified: "2024-03-27T12:07:31"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Quando falamos sobre banco de dados em grafos, nos referimos a uma tecnologia que tem se tornado cada vez mais popular entre empresas que buscam organizar e analisar grandes volumes de dados de forma eficiente. No entanto, com a crescente preocupação envolvendo a segurança digital, é importante garantir que seus dados estejam protegidos. Para isso, […]"
 categories: ["banco-de-dados", "devsecops", "neo4j"]
 tags: ["banco-de-dados-em-grafos", "devsecops", "neo4j"]
-featuredImage: "/wp-content/uploads/2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
+featuredImage: "2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
 featuredImageAlt: "Segurança Digital com a Neo4j: Protegendo um Banco de Dados em Grafos"
-wpId: 163367
-originalUrl: "https://vertigo.com.br/seguranca-digital-neo4j-banco-de-dados-em-grafos/"
-contentSource: "rest"
 seo:
   title: "Segurança Digital com a Neo4j: Protegendo um Banco de Dados em Grafos - Vertigo"
   description: "Neo4j e Vertigo Tecnologia, saiba como implementar as melhores práticas de banco de dados em grafos seguros. Leia mais!"
   canonical: "https://vertigo.com.br/seguranca-digital-neo4j-banco-de-dados-em-grafos/"
-  ogImage: "/wp-content/uploads/2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
+  ogImage: "2024/03/Seguranca-Digital-com-a-Neo4j-Protegendo-um-Banco-de-Dados-em-Grafos.png"
   robots: "index, follow"
 ---
 

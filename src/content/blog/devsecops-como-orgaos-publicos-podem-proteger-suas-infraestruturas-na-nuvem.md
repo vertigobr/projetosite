@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: Como órgãos públicos podem proteger suas infraestruturas na nuvem?"
-slug: "devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem"
+url: "/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
+lang: "pt"
 date: "2022-09-28T15:19:01"
 modified: "2026-02-02T20:38:04"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Será que o setor público tem adotado as melhores práticas de DevSecOps? Ataques à infraestrutura das instituições públicas têm sido mais frequentes, e a proximidade das eleições potencializou o crescimento de ataques DDoS. Segundo o relatório Global Threat Hunting System, da NSFocus o cenário atual demonstra que cerca de 225 mil sites como agências governamentais […]"
 categories: ["aws", "devsecops", "hashicorp"]
 tags: ["aws", "cloud-native", "devsecops", "hashicorp", "nuvem"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
-wpId: 160866
-originalUrl: "https://vertigo.com.br/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
-contentSource: "rest"
+featuredImage: "2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
 seo:
   title: "DevSecOps: Como órgãos públicos podem proteger suas infraestruturas na nuvem? - Vertigo"
   description: "DevSecOps: veja com as instituições públicas podem proteger a sua infraestrutura em nuvem. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
+  ogImage: "2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
   robots: "index, follow"
 ---
 
@@ -42,9 +40,9 @@ Grandes empresas estão migrando sua infraestrutura local para a nuvem, o setor 
 
 Além da redução de custos, o setor público tem a possibilidade de otimizar a sua infraestrutura e investir em segurança digital.
 
-Soluções como a [AWS (Amazon Web Services)](/parcerias/aws/), geram maior escalabilidade para suportar as suas demandas, além de proporcionar um ambiente seguro e estável.
+Soluções como a [AWS (Amazon Web Services)](/parceiros/), geram maior escalabilidade para suportar as suas demandas, além de proporcionar um ambiente seguro e estável.
 
-Além disso, é possível implementar estratégias DevSecOps com soluções da [HashiCorp](/parcerias/hashicorp/):
+Além disso, é possível implementar estratégias DevSecOps com soluções da [HashiCorp](/parceiros/):
 
 **API-driven:** a automação e o uso de CI/CD são habilitados através do uso de APIs enquanto é preparada a política para codificação, proteção e controle do acesso a segredos.
 

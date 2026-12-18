@@ -1,0 +1,9 @@
+---
+import BlogIndex from "../../../../components/BlogIndex.astro";
+import { blogPagePaths, bothLangs } from "../../../../lib/paths";
+
+// /blog/page/2/ em diante (a página 1 é /blog/)
+export const getStaticPaths = bothLangs(blogPagePaths);
+const { posts, current, last } = Astro.props;
+---
+<BlogIndex posts={posts} current={current} last={last} />

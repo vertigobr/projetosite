@@ -1,6 +1,7 @@
 ---
 title: "The evolution of APIs: the journey from RPC to SOAP and XML."
-slug: "a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml"
+url: "/en/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
+lang: "en"
 date: "2022-11-18T16:44:01"
 modified: "2022-11-18T16:44:01"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Does your company use APIs? Today's technological reality makes us dependent on interconnected applications, which can be massive and highly complex, but are also often built from reusable building blocks. We call each of these building blocks an Application Programming Interface, also known by the term \"API\". We interact with APIs every day, and sometimes […]"
 categories: ["apis"]
 tags: ["apis"]
-featuredImage: "/wp-content/uploads/2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "A história das APIs."
-wpId: 161504
-originalUrl: "https://vertigo.com.br/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The evolution of APIs: the journey from RPC to SOAP and XML - Vertigo"
   description: "Learn the history of APIs and how they are vital for improving the application integration process. Read more on our blog."
   canonical: "https://vertigo.com.br/en/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
-  ogImage: "/wp-content/uploads/2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ Does your company use APIs? Today's technological reality makes us dependent on 
 
 We call each of these building blocks an Application Programming Interface, also known by the term "API".
 
-We interact with [APIs](/en/APIs-in-the-financial-sector%3A-see-5-reasons-to-use-them./) every day, and sometimes we don't even realize it. When we order food through iFood, take an Uber, or browse Netflix, we're using APIs. We use an API when we show our phone's camera on Instagram or log into an application via Google or Facebook. However, APIs are the result of the natural evolution of how computer software is written. Understanding what APIs are and how they came about is fundamental to your ability to thrive as a software architect, application developer, or IT decision-maker.
+We interact with [APIs](/en/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/) every day, and sometimes we don't even realize it. When we order food through iFood, take an Uber, or browse Netflix, we're using APIs. We use an API when we show our phone's camera on Instagram or log into an application via Google or Facebook. However, APIs are the result of the natural evolution of how computer software is written. Understanding what APIs are and how they came about is fundamental to your ability to thrive as a software architect, application developer, or IT decision-maker.
 
 We prepared this article based on a translation of much of the content from the [ebook](https://konghq.com/resources/e-book/apis-rpc-soap-xml) produced by our partner, Kong. Learn more about the history of APIs and their evolution.
 
@@ -38,7 +35,7 @@ An API is software that allows a computer program to communicate with another ap
 
 ## How APIs work
 
-An [API](/en/API-integration-creating-connectivity-in-the-industrial-sector/) connects an application that makes the call (the client) and an application that is called (the service).
+An [API](/en/integracao-de-apis-criando-conectividade-no-setor-industrial/) connects an application that makes the call (the client) and an application that is called (the service).
 
 The "service" can be a web server, a database server, middleware, or even a monolithic application written in COBOL. As far as the client is concerned, it only needs to know how to communicate with the API (endpoint URI, protocol, required parameters, etc.) without worrying about the underlying implementation of the service.
 
@@ -180,4 +177,4 @@ For example, if you want to publish a legacy application as a web service, but t
 
 ## How do I implement APIs in my company? Talk to Vertigo.
 
-Vertigo Tecnologia specializes in implementing solutions involving API integration technology, thus generating growth opportunities for your company. Talk to our [team of experts](/en/us/) and learn about our solutions geared towards the API market.
+Vertigo Tecnologia specializes in implementing solutions involving API integration technology, thus generating growth opportunities for your company. Talk to our [team of experts](/en/contato/) and learn about our solutions geared towards the API market.

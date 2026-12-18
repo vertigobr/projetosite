@@ -1,6 +1,7 @@
 ---
 title: "ChatOps: Optimizing DevOps via Chatbots"
-slug: "chatops-otimizando-o-devops-via-chatbots"
+url: "/en/chatops-otimizando-o-devops-via-chatbots/"
+lang: "en"
 date: "2021-12-16T12:34:23"
 modified: "2021-12-16T12:34:23"
 status: "publish"
@@ -8,23 +9,19 @@ author: "admin"
 excerpt: "Have you ever heard of the term ChatOps? We know that DevOps culture is integrated into the daily lives of companies that have adopted Digital Transformation as a goal to boost their businesses; however, sometimes actions are needed to improve team results and productivity. Agile methodology is perfectly compatible with more specific automations, allowing, for […]"
 categories: ["chatbot", "devops"]
 tags: ["chatbot", "devops"]
-featuredImage: "/wp-content/uploads/2021/12/chatops-otimizando-o-devops-via-chatbots.png"
+featuredImage: "2021/12/chatops-otimizando-o-devops-via-chatbots.png"
 featuredImageAlt: "ChatOps e a integração de ferramentas"
-wpId: 157889
-originalUrl: "https://vertigo.com.br/chatops-otimizando-o-devops-via-chatbots/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "ChatOps: Optimizing DevOps via Chatbots - Vertigo"
   description: "Have you heard of ChatOps? Learn how to optimize DevOps processes using chatbots. Read more on our blog."
   canonical: "https://vertigo.com.br/en/chatops-otimizando-o-devops-via-chatbots/"
-  ogImage: "/wp-content/uploads/2021/12/chatops-otimizando-o-devops-via-chatbots.png"
+  ogImage: "2021/12/chatops-otimizando-o-devops-via-chatbots.png"
   robots: "index, follow"
 ---
 
-Have you ever heard of the term ChatOps? We know that [DevOps culture](/en/Is-your-company-prepared-to-implement-DevOps/) is integrated into the daily lives of companies that have adopted Digital Transformation as a goal to boost their businesses; however, sometimes actions are needed to improve team results and productivity.
+Have you ever heard of the term ChatOps? We know that DevOps culture is integrated into the daily lives of companies that have adopted Digital Transformation as a goal to boost their businesses; however, sometimes actions are needed to improve team results and productivity.
 
-Agile methodology is perfectly compatible with more specific automations, allowing, for example, the integration between DevOps and [chatbots](/en/What-is-needed-to-implement-a-chatbot-Check-it-out%21/) , also known as ChatOps.
+Agile methodology is perfectly compatible with more specific automations, allowing, for example, the integration between DevOps and [chatbots](/en/o-que-e-necessario-para-implementar-um-chatbot-confira/) , also known as ChatOps.
 
 Depending on the complexity of the applications, there is a steep learning curve when configuring environments, which increases the chance of errors and impacts delivery deadlines.
 
@@ -36,8 +33,8 @@ Good reading.
 
 **Read more**
 
-- [Digital transformation in the insurance sector and the use of chatbots.](/en/Digital-transformation-in-the-insurance-sector-and-the-use-of-chatbots./)
-- [Utilities Sector: Digital Transformation through Artificial Intelligence](/en/utilities-sector-digital-transformation-through-artificial-intelligence/)
+- [Digital transformation in the insurance sector and the use of chatbots.](/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/)
+- [Utilities Sector: Digital Transformation through Artificial Intelligence](/en/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/)
 
 ## Creating smart alerts
 
@@ -71,7 +68,7 @@ Here are three ways to leverage bots to improve your DevOps implementation:
 
 ## Is your company ready to implement ChatOps? Be part of the Digital Transformation with Vertigo.
 
-Vertigo continues to forge successful partnerships and is now [a Take Blip Partner](/en/Vertigo%27s-new-partnership-is-now-Take-Blip-Partner./) ! With over 20 years in the market, Vertigo Tecnologia continues to implement Digital Transformation in companies in the public and private sectors.
+Vertigo continues to forge successful partnerships and is now [a Take Blip Partner](/en/nova-parceria-vertigo-agora-e-take-blip-partner/) ! With over 20 years in the market, Vertigo Tecnologia continues to implement Digital Transformation in companies in the public and private sectors.
 
 Great leaders have already incorporated DevOps culture into their projects, but to achieve success it is necessary to have the ideal partner who is active in the technology market.
 
@@ -85,5 +82,5 @@ Shall we take the next step?
 
 **Read too**
 
-- [How can chatbots optimize your sales?](/en/How-chatbots-can-optimize-your-sales./)
-- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./)
+- [How can chatbots optimize your sales?](/en/como-chatbots-podem-otimizar-suas-vendas/)
+- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/)

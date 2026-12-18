@@ -1,6 +1,7 @@
 ---
 title: "AWS in Brazil – Cloud solution optimizes infrastructure and expands mobility."
-slug: "aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade"
+url: "/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/"
+lang: "en"
 date: "2022-08-17T15:59:52"
 modified: "2026-02-02T20:36:18"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Digital transformation continues to accelerate within companies, and the use of cloud technologies and solutions like AWS is gaining increasing traction, becoming synonymous with agility and enhanced application security. In the pursuit of optimized results, with agility, cost reduction, and an efficient security policy, technology leaders and managers are transforming the core business of companies […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["aws", "cloud-computing", "cloud-native", "nuvem"]
-featuredImage: "/wp-content/uploads/2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
-wpId: 160777
-originalUrl: "https://vertigo.com.br/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
 seo:
   title: "AWS in Brazil - Cloud solution optimizes infrastructure and expands mobility - Vertigo"
   description: "Adopting a cloud solution can help your company achieve better results. See how AWS offers new business opportunities."
   canonical: "https://vertigo.com.br/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/"
-  ogImage: "/wp-content/uploads/2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
+  ogImage: "2026/02/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade.png"
   robots: "index, follow"
 ---
 
@@ -31,7 +28,7 @@ The key differentiator is using the cloud as a competitive advantage to have a m
 
 Another important factor was the maturation process of 5G, which further expands the possibilities for new business opportunities, since through the Internet of Things (IoT) it is possible to invest in vehicle automation, new techniques for the medical field, the financial sector, and data analysis.
 
-See how [AWS](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) can help in the process of migrating your infrastructure to the cloud and how companies can benefit from taking this important step in digital transformation.
+See how [AWS](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) can help in the process of migrating your infrastructure to the cloud and how companies can benefit from taking this important step in digital transformation.
 
 ## The financial sector is expanding its scope of action through the AWS cloud.
 
@@ -57,7 +54,7 @@ Therefore, companies that invest in digital transformation with AWS can make the
 
 ### 2 – Reduce costs with your infrastructure
 
-By implementing a cloud infrastructure, it's possible to outsource server maintenance, thus having a skilled team like that of [Vertigo Tecnologia](/en/us/) , a specialist in AWS solutions.
+By implementing a cloud infrastructure, it's possible to outsource server maintenance, thus having a skilled team like that of [Vertigo Tecnologia](/en/contato/) , a specialist in AWS solutions.
 
 Furthermore, the cost of a cloud infrastructure is lower than maintaining an on-premises environment, saving not only money but also reducing the need for physical space that usually needs to be adapted.
 
@@ -65,7 +62,7 @@ Furthermore, the cost of a cloud infrastructure is lower than maintaining an on-
 
 By hosting on AWS servers, those responsible for company security can define the frequency of backups and have them performed automatically.
 
-In addition to the [security](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) of files in the cloud, another important factor is the elimination of physical damage to the database infrastructure. It's common to see cases of fires, floods, or physical damage to local servers, but by having a server in the cloud and with backups configured, companies ensure the preservation of their information.
+In addition to the [security](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) of files in the cloud, another important factor is the elimination of physical damage to the database infrastructure. It's common to see cases of fires, floods, or physical damage to local servers, but by having a server in the cloud and with backups configured, companies ensure the preservation of their information.
 
 ## How can I hire AWS for my company? Talk to Vertigo Tecnologia.
 
@@ -73,4 +70,4 @@ Vertigo Tecnologia understands that large companies need to know more about thei
 
 With over 20 years of experience in the technology market, Vertigo specializes in AWS solutions to optimize results and help innovative leaders in the digital transformation process.
 
-Speak to [our sales team](/en/us/) ; we're ready to help your company migrate to the cloud.
+Speak to [our sales team](/en/contato/) ; we're ready to help your company migrate to the cloud.

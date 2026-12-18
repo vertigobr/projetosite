@@ -1,0 +1,21 @@
+---
+// Trilha Blog > categoria sobre o hero escuro.
+import { href, type Lang } from "../../lib/i18n";
+interface Props { lang: Lang; trail?: { label: string; href: string }[]; current: string }
+const { lang, trail = [], current } = Astro.props;
+const items = [{ label: "Blog", href: href(lang, "/blog/") }, ...trail];
+---
+<nav class="crumbs" aria-label={lang === "en" ? "Breadcrumb" : "Trilha de navegação"}>
+  <ol>
+    {items.map((i) => <li><a href={i.href}>{i.label}</a></li>)}
+    <li aria-current="page">{current}</li>
+  </ol>
+</nav>
+<style>
+  ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); font: var(--text-type-body-sm); color: var(--vtg-grey); }
+  li + li::before { content: "/"; margin-right: var(--space-2); color: var(--vtg-grey); }
+  a { color: var(--text-on-dark); text-decoration: none; display: inline-flex; align-items: center; min-height: 24px; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: var(--radius-sm); }
+  li[aria-current] { color: var(--neutral-0); }
+</style>

@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes ganha mais força ainda com a chegada do 5G"
-slug: "kubernetes-ganha-mais-forca-ainda-com-o-5g"
+url: "/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
+lang: "pt"
 date: "2021-09-08T14:44:17"
 modified: "2021-09-08T14:44:17"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "No momento em que as empresas estão buscando uma infraestrutura de dados cada vez mais estratégica e trabalhando com aplicativos em ambientes distribuídos, o Kubernetes vem ganhando força e destaque entre as lideranças de TI. O orquestrador de  containers realiza o escalonamento e gerenciamento de aplicações, na medida que a demanda por soluções orquestradas ganha […]"
 categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
 featuredImageAlt: "Kubernetes e o 5G"
-wpId: 157223
-originalUrl: "https://vertigo.com.br/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
-contentSource: "rest"
 seo:
   title: "Kubernetes ganha mais força ainda com a chegada do 5G -"
   description: "Veja como o Kubernetes e o 5G se complementam. Grandes empresas de Telecomunicações já adotaram. Confira o blog!"
   canonical: "https://vertigo.com.br/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
   robots: "index, follow"
 ---
 
@@ -93,8 +91,8 @@ Assim, as empresas de telefonia estão optando pelo Kubernetes e os seus recurso
 
 Alinhar a sua empresa às boas práticas de mercado e utilizar orquestração de containers é uma parte relevante no processo de transformação digital do seu negócio.
 
-A utilização de Kubernetes está diretamente ligada à [cultura DevOps](/indice-de-maturidade-devops/), um caminho que está cada vez mais pavimentado dentro do mercado global.
+A utilização de Kubernetes está diretamente ligada à cultura DevOps, um caminho que está cada vez mais pavimentado dentro do mercado global.
 
-A Vertigo é parceira estratégica da [Weaveworks](/parcerias/weaveworks/), uma empresa especializada no processo de orquestração de aplicações, operando e gerenciando [Kubernetes com GitOps](/como-gitops-oferece-alta-velocidade-para-kubernetes/).
+A Vertigo é parceira estratégica da [Weaveworks](/parceiros/), uma empresa especializada no processo de orquestração de aplicações, operando e gerenciando [Kubernetes com GitOps](/como-gitops-oferece-alta-velocidade-para-kubernetes/).
 
 Quer se preparar para o futuro? Ele já começou, então entre em contato com o nosso time de especialistas!

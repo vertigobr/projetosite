@@ -1,0 +1,124 @@
+---
+// /_ds/ — catálogo de todos os componentes, para verificação visual. Não indexável.
+// O Astro ignora arquivos que começam com "_" em src/pages, por isso a rota vem de um parâmetro.
+import Layout from "../layouts/Layout.astro";
+import Section from "../components/ds/Section.astro";
+import PageHero from "../components/ds/PageHero.astro";
+import Button from "../components/ds/Button.astro";
+import Badge from "../components/ds/Badge.astro";
+import Card from "../components/ds/Card.astro";
+import Input from "../components/ds/Input.astro";
+import Icon from "../components/ds/Icon.astro";
+import Logo from "../components/ds/Logo.astro";
+import Wing from "../components/ds/Wing.astro";
+import BrandBackground from "../components/ds/BrandBackground.astro";
+import Alert from "../components/ds/Alert.astro";
+import Table from "../components/ds/Table.astro";
+import Tabs from "../components/ds/Tabs.astro";
+import Dialog from "../components/ds/Dialog.astro";
+import Carousel from "../components/ds/Carousel.astro";
+import Pagination from "../components/ds/Pagination.astro";
+import { getCollection } from "astro:content";
+import PostCard from "../components/ds/PostCard.astro";
+
+// Só existe em dev, ou no build com SITE_DS=1: o catálogo interno não vai para produção.
+export const getStaticPaths = () => (import.meta.env.DEV || process.env.SITE_DS === "1" ? [{ params: { dsroute: "_ds" } }] : []);
+const posts = (await getCollection("blog")).slice(0, 3);
+const tones = ["blue", "navy", "grey", "success", "warning", "error"] as const;
+---
+<Layout title="Catálogo do Design System" seo={{ robots: "noindex, nofollow", title: "Catálogo do Design System - Vertigo" }}>
+  <PageHero eyebrow="Design System" title="Catálogo de componentes" lead="Cada componente do DS portado para Astro e os que o site compõe com os tokens." />
+
+  <Section title="Marca" eyebrow="Logo, asa e fundo" id="marca">
+    <div class="row">
+      <div class="swatch"><Logo variant="color" height={36} /></div>
+      <div class="swatch dark"><Logo variant="color-dark" height={36} /></div>
+      <div class="swatch"><Logo variant="dark" height={36} /></div>
+      <div class="swatch dark"><Logo variant="light" height={36} /></div>
+    </div>
+    <div class="row" style="margin-top: var(--space-6)">
+      <div class="frame tone"><Wing variant="tone" class="w" /><span class="t-eyebrow">Asa, tom</span></div>
+      <div class="frame"><BrandBackground uid="cat"><Wing variant="outline" class="w2" /></BrandBackground></div>
+    </div>
+  </Section>
+
+  <Section title="Botões e ícones" id="botoes">
+    <div class="row">
+      <Button>Primário</Button><Button variant="secondary">Secundário</Button><Button variant="ghost">Ghost</Button><Button variant="destructive">Destrutivo</Button><Button disabled>Desabilitado</Button>
+    </div>
+    <div class="row" style="margin-top: var(--space-4)">
+      <Button size="sm">Pequeno</Button><Button size="md">Médio</Button>
+      <Button size="lg" href="/contato/">Grande com link<Icon slot="right" name="arrow_forward" size={20} /></Button>
+    </div>
+    <div class="row" style="margin-top: var(--space-4)">
+      {["hub", "neurology", "cloud_sync", "shield_lock", "support_agent", "search"].map((n) => <Icon name={n} size={32} />)}
+      {["hub", "neurology"].map((n) => <Icon name={n} size={32} fill />)}
+    </div>
+  </Section>
+
+  <Section tone="subtle" title="Selos e alertas" id="feedback">
+    <div class="row">
+      {tones.map((t) => <Badge tone={t}>{t}</Badge>)}
+      {tones.map((t) => <Badge tone={t} variant="solid">{t}</Badge>)}
+      <Badge dot>Com ponto</Badge>
+    </div>
+    <div class="stack">
+      <Alert tone="info" title="Informação">Mensagem de contexto, sem urgência.</Alert>
+      <Alert tone="success" title="Sucesso">A ação foi concluída.</Alert>
+      <Alert tone="warning" title="Atenção">Revise antes de continuar.</Alert>
+      <Alert tone="error" title="Erro">Não foi possível concluir.</Alert>
+    </div>
+  </Section>
+
+  <Section tone="subtle" title="Cards" id="cards">
+    <div class="grid">
+      <div class="span-4"><Card eyebrow="Eyebrow" title="Card padrão">Corpo do card em texto corrido.</Card></div>
+      <div class="span-4"><Card href="/blog/" title="Card interativo">O card inteiro é um link e sobe 2px no hover.</Card></div>
+      <div class="span-4"><Card variant="stat" label="Rótulo" value="98%" delta="+4 p.p." deltaTone="positive" deltaText="no ano" accent="chart-1" /></div>
+    </div>
+    <h3 class="t-h4" style="margin: var(--space-8) 0 var(--space-4)">Card de post (composto)</h3>
+    <div class="grid">{posts.map((p) => <div class="span-4"><PostCard post={p as any} /></div>)}</div>
+  </Section>
+
+  <Section title="Formulário" id="forms">
+    <div class="grid">
+      <div class="span-6 stack">
+        <Input name="nome" label="Nome" placeholder="Como podemos te chamar?" />
+        <Input name="email" type="email" label="E-mail corporativo" helperText="Usamos só para responder." />
+        <Input name="erro" label="Com erro" error="Campo obrigatório" />
+        <Input name="off" label="Desabilitado" disabled value="Somente leitura" />
+      </div>
+    </div>
+  </Section>
+
+  <Section tone="subtle" title="Tabela, abas e diálogo" id="dados">
+    <Table columns={[{ key: "n", header: "Solução", strong: true }, { key: "t", header: "Tier" }, { key: "v", header: "Valor", align: "right" }]} data={[{ n: "API & Integration", t: "Tech", v: "1.240" }, { n: "Go to Cloud", t: "Strategy", v: "980" }]} />
+    <div style="margin-top: var(--space-8)">
+      <Tabs ariaLabel="Exemplo de abas" tabs={[{ id: "a", label: "Visão geral" }, { id: "b", label: "Detalhes" }]}>
+        <p slot="a">Painel da primeira aba.</p>
+        <p slot="b">Painel da segunda aba, navegável com as setas.</p>
+      </Tabs>
+    </div>
+    <div style="margin-top: var(--space-8)">
+      <Button variant="secondary" data-dialog-open="cat-dialog">Abrir diálogo</Button>
+      <Dialog id="cat-dialog" title="Diálogo"><p>Sobre o &lt;dialog&gt; nativo: prende o foco e fecha com Esc.</p></Dialog>
+    </div>
+  </Section>
+
+  <Section title="Carrossel e paginação (compostos)" id="compostos">
+    <Carousel label="Exemplo" perView={3}>
+      {[1, 2, 3, 4, 5, 6].map((n) => <Card title={`Slide ${n}`}>Conteúdo do slide.</Card>)}
+    </Carousel>
+    <Pagination current={5} last={40} base="/blog/" />
+  </Section>
+</Layout>
+<style>
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+  .stack { display: flex; flex-direction: column; gap: var(--space-4); margin-top: var(--space-6); }
+  .swatch { padding: var(--space-6); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-page); }
+  .swatch.dark { background: var(--surface-inverse); }
+  .frame { position: relative; overflow: hidden; width: 320px; height: 180px; border-radius: var(--radius-lg); }
+  .frame.tone { background: var(--gradient-brand-deep); padding: var(--space-4); }
+  .frame :global(.w) { position: absolute; left: 53%; top: -24%; height: 160%; }
+  .frame :global(.w2) { position: absolute; left: 61%; top: -7%; height: 120%; }
+</style>

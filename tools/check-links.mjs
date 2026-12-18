@@ -24,11 +24,12 @@ for (const file of files) {
 }
 const groups = {};
 for (const url of missing.keys()) {
-  const key = url.startsWith("/wp-content/") ? "asset /wp-content (falhou no dump)" : /^\/(category|tag|author)\//.test(url) ? `arquivo /${url.split("/")[1]}/` : !url.split(/[?#]/)[0].endsWith("/") && !/\.\w+$/.test(url.split(/[?#]/)[0]) ? "sem barra final" : "outros";
+  const key = url.startsWith("/wp-content/") ? "asset antigo /wp-content" : /^\/(category|tag|author)\//.test(url) ? `arquivo /${url.split("/")[1]}/` : !url.split(/[?#]/)[0].endsWith("/") && !/\.\w+$/.test(url.split(/[?#]/)[0]) ? "sem barra final" : "outros";
   (groups[key] ??= []).push(url);
 }
 console.log(`${files.length} páginas, ${missing.size} URLs internas quebradas`);
 for (const [k, urls] of Object.entries(groups)) {
   console.log(`\n${k}: ${urls.length}`);
-  urls.slice(0, 8).forEach((u) => console.log(`  ${u}  (${[...missing.get(u)].slice(0, 2).join(", ")}${missing.get(u).size > 2 ? ", …" : ""})`));
+  urls.slice(0, process.argv.includes("--all") ? Infinity : 8).forEach((u) => console.log(`  ${u}  (${[...missing.get(u)].slice(0, 2).join(", ")}${missing.get(u).size > 2 ? ", …" : ""})`));
 }
+if (missing.size > 0) process.exitCode = 1;

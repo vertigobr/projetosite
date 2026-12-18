@@ -1,6 +1,7 @@
 ---
 title: "Por que as empresas mais inovadoras do mundo adotam DevOps?"
-slug: "por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops"
+url: "/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
+lang: "pt"
 date: "2018-09-13T13:56:48"
 modified: "2018-09-13T13:56:48"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "É notável que a adoção de DevOps auxilia tanto empresas, quanto profissionais de TI com seus resultados e uma experiência de desenvolvimento compensadora. De fato, as empresas digitais de crescimento exponencial são “campeãs” de DevOps. A Adobe a empreendeu na estruturação de produtos em nuvem. A Amazon economizou cerca de 40% ao criar seu Amazon […]"
 categories: ["blog", "devops"]
 tags: ["beneficios-de-devops", "devops", "empresas-que-adotam-devops", "motivos-para-adotar-devops"]
-featuredImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL.png"
-wpId: 2922
-originalUrl: "https://vertigo.com.br/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
-contentSource: "rest"
+featuredImage: "2018/09/DEVOPS-CONCEITUAL.png"
 seo:
   title: "Por que as empresas mais inovadoras adotam DevOps? Saiba aqui!"
   description: "É notável que a adoção de DevOps auxilia tanto empresas, quanto profissionais de TI com seus resultados e a experiência de desenvolvimento é compensadora. De fato, as empresas digitais de crescimento exponencial são \"campeãs\" de DevOps. Veja nosso artigo e entenda o motivo desse sucesso!"
   canonical: "https://vertigo.com.br/por-que-as-empresas-mais-inovadoras-do-mundo-adotam-devops/"
-  ogImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL.png"
+  ogImage: "2018/09/DEVOPS-CONCEITUAL.png"
   robots: "index, follow"
 ---
 
@@ -124,4 +122,4 @@ O seu aprendizado sobre DevOps não precisa acabar por aqui! Veja nosso Ebook qu
 
 **Clique na imagem abaixo para ter acesso ao material. Boa leitura!**
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

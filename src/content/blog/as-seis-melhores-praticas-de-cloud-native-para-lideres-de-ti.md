@@ -1,6 +1,7 @@
 ---
 title: "As seis melhores práticas de cloud native para líderes de TI"
-slug: "as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti"
+url: "/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
+lang: "pt"
 date: "2021-03-31T10:43:08"
 modified: "2021-03-31T10:43:08"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "À medida que adotam novas tecnologias de nuvem, muitas empresas começam a acumular diversos desafios. Principalmente porque há divergências entre líderes e desenvolvedores sobre quais são – ou deveriam ser – as prioridades para migrações cloud native. Existem diversas práticas que os desenvolvedores desejam que os líderes de TI entendam e apliquem para enfrentar os […]"
 categories: ["transformacao-cloud-native"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "devops", "microsservicos", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/03/cloud-native-1200x675-1.jpg"
-wpId: 5505
-originalUrl: "https://vertigo.com.br/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
-contentSource: "rest"
+featuredImage: "2021/03/cloud-native-1200x675-1.jpg"
 seo:
   title: "As seis melhores práticas de cloud native para líderes de TI - Vertigo"
   description: "Principalmente porque há divergências entre líderes e desenvolvedores sobre quais são - ou deveriam ser - as prioridades para migrações cloud native"
   canonical: "https://vertigo.com.br/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
-  ogImage: "/wp-content/uploads/2021/03/cloud-native-1200x675-1.jpg"
+  ogImage: "2021/03/cloud-native-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -68,6 +66,6 @@ Gostou do nosso conteúdo? [Fale com um dos nossos especialistas](/contato/) par
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

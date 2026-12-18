@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP no setor de seguros, como a plataforma resolve os desafios mais críticos"
-slug: "liferay-dxp-no-setor-de-seguros"
+url: "/liferay-dxp-no-setor-de-seguros/"
+lang: "pt"
 date: "2025-05-12T15:36:57"
 modified: "2025-05-12T15:36:57"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "A transformação digital deixou de ser uma tendência para se tornar um imperativo no setor de seguros. Com a pressão por inovação, maior exigência regulatória e o avanço de insurtechs, seguradoras tradicionais enfrentam um cenário desafiador. Neste contexto, o Liferay DXP surge como uma plataforma robusta e flexível, capaz de resolver dores críticas da operação, […]"
 categories: ["liferay"]
 tags: ["liferay", "seguradoras", "setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
+featuredImage: "2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
 featuredImageAlt: "Liferay DXP problemas seguradoras"
-wpId: 166066
-originalUrl: "https://vertigo.com.br/liferay-dxp-no-setor-de-seguros/"
-contentSource: "rest"
 seo:
   title: "Liferay DXP no setor de seguros, como resolver principais desafios"
   description: "Liferay DXP no setor de seguros, veja como a plataforma gera eficiência, inovação e economia com o apoio da Vertigo Tecnologia."
   canonical: "https://vertigo.com.br/liferay-dxp-no-setor-de-seguros/"
-  ogImage: "/wp-content/uploads/2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
+  ogImage: "2025/05/Liferay-DXP-Setor-de-Seguros.jpg"
   robots: "index, follow"
 ---
 
@@ -109,7 +107,7 @@ A Vertigo conduziu a migração de mais de 40 sistemas e reestruturou portais co
 
 Com a digitalização de processos antes impressos, a instituição economizou R$ 2,7 milhões em dois anos. O case comprova a escalabilidade e o retorno concreto da plataforma.
 
-[![Case de sucesso Vertigo Tecnologia instituição pública rj](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Case de sucesso Vertigo Tecnologia instituição pública rj](../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## **Vertigo Tecnologia, a escolha certa para transformar sua seguradora com Liferay DXP**
 

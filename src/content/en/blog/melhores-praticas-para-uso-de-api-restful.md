@@ -1,6 +1,7 @@
 ---
 title: "Best practices for using RESTful APIs"
-slug: "melhores-praticas-para-uso-de-api-restful"
+url: "/en/melhores-praticas-para-uso-de-api-restful/"
+lang: "en"
 date: "2021-02-17T11:45:01"
 modified: "2021-02-17T11:45:01"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Representational State Transfer REST is a software architecture model used in the development of online services known as RESTful Web Services. In terms of RESTful API Specifically, the API is merely the surface layer of the underlying service: what end users see and interact with, the front end that transmits the entered data to the […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "api-rest", "api-restful", "apis", "estrategia-soa", "kong", "rest", "soa"]
-featuredImage: "/wp-content/uploads/2021/02/869683e77646455c99958694fc1b6d78_original.png"
-wpId: 5478
-originalUrl: "https://vertigo.com.br/melhores-praticas-para-uso-de-api-restful/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/02/869683e77646455c99958694fc1b6d78_original.png"
 seo:
   title: "Best practices for using RESTful APIs - Vertigo"
   description: "A RESTful API is the intermediary layer between these resources and the end user, which can be accessed through web browsers."
   canonical: "https://vertigo.com.br/en/melhores-praticas-para-uso-de-api-restful/"
-  ogImage: "/wp-content/uploads/2021/02/869683e77646455c99958694fc1b6d78_original.png"
+  ogImage: "2021/02/869683e77646455c99958694fc1b6d78_original.png"
   robots: "index, follow"
 ---
 
-*Representational State Transfer* REST is a software architecture model used in the development of online services known as RESTful Web Services. In terms of [RESTful API](/en/grpc-or-rest--which-one-to-use/) Specifically, the API is merely the surface layer of the underlying service: what end users see and interact with, the front end that transmits the entered data to the programming code that constitutes the essence of the service.
+*Representational State Transfer* REST is a software architecture model used in the development of online services known as RESTful Web Services. In terms of [RESTful API](/en/grpc-ou-rest-qual-utilizar/) Specifically, the API is merely the surface layer of the underlying service: what end users see and interact with, the front end that transmits the entered data to the programming code that constitutes the essence of the service.
 REST helps in this process because it transmits very little data to complete the request, making it much more user-friendly and bandwidth-intensive than its predecessors, such as SOAP.
 For web services, and especially customer-facing online services, the RESTful API is a simplified way – based on HTTP usage patterns and other standard protocols – to transfer data quickly and efficiently.
 Because of this, it quickly became the industry's preferred method, allowing users to interact with web services while supporting many everyday online transactions.
@@ -32,7 +29,7 @@ A RESTful API is the intermediary layer between these resources and the end user
 
 The REST model establishes a generic resource interface that is achieved by restricting the interface between components to ensure seamless access to resources accessible via HTTP and others located on an FTP server, for example.
 This restriction is a deliberate limitation on access to various services through a single proxy. Other architectures, if necessary, can be used as parallel processes, such as an online architecture that handles email traffic separately and distinctly from web traffic.
-O [API gateway](/en/Why-API-Gateway-and-Service-Mesh-are-complementary-patterns./) Kong's API, used by Vertigo in API integration and management projects, can run with any RESTful API, using plugins to add new services and extend its functionality.
+O [API gateway](/en/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/) Kong's API, used by Vertigo in API integration and management projects, can run with any RESTful API, using plugins to add new services and extend its functionality.
 As cloud-native deployments continue to increase, REST enables the development of web services that communicate seamlessly with the cloud and are used by major online brands, including Google, Amazon, and social networks like Twitter.
 
 ## What are the specifications?
@@ -45,7 +42,7 @@ Accessing cached data can eliminate the need for transmission between the client
 
 ### Client-server architecture
 
-Concepts like [Service-Oriented Architecture (SOA)](/en/API-strategy-is-not-a-SOA-strategy./)Microservices and web services divide the monolithic application code into smaller, more manageable services that can be developed and updated independently of each other.
+Concepts like [Service-Oriented Architecture (SOA)](/en/estrategia-de-api-nao-e-estrategia-de-soa/)Microservices and web services divide the monolithic application code into smaller, more manageable services that can be developed and updated independently of each other.
 Client-server architecture applies the same principles to the flow of data in use. There is recognition that the processes *client side* and the *server-side* They can be quite different and independent of each other. 
 By developing different client-side interfaces, web services can support access from different platforms and operating systems, improving portability while allowing teams to develop each part individually.
 
@@ -125,6 +122,6 @@ Digital transformation involves much more than just technological changes. To th
 APIs are fundamental to this winning strategy. By producing and managing APIs as digital products and supporting an ecosystem, companies can unpack and bundle their business capabilities in a way that will dynamically meet the needs of the ever-evolving digital economy.
 Built on an open-source foundation, Kong Enterprise is a complete and extensible microservices and API management platform that manages their entire lifecycle. 
 We are official partners of Kong Inc. in Brazil, and our clients have access to a world-class platform for managing and delivering microservices and APIs. Combined with our existing products and solutions, we are prepared to deliver even more value and agility to the market.
-To learn more about RESTful APIs and how they can help your business, [talk to our experts](/en/us/)We'll be happy to help you.
+To learn more about RESTful APIs and how they can help your business, [talk to our experts](/en/contato/)We'll be happy to help you.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.

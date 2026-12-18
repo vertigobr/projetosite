@@ -1,6 +1,7 @@
 ---
 title: "Mulesoft On-Premise or Cloudhub – Which is the best scenario for your operation?"
-slug: "mulesoft-on-premise-ou-cloudhub"
+url: "/en/mulesoft-on-premise-ou-cloudhub/"
+lang: "en"
 date: "2018-08-21T14:23:57"
 modified: "2026-02-02T20:41:19"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "MuleSoft's Enterprise Service Bus (ESB) is offered in three main forms: Mule ESB Enterprise Edition (commercial, on premise version) , Cloudhub (commercial PaaS version) , and Mule ESB Community Edition (open source, on premise version) . These are three very interesting options, each with its own differences and better suited to different types of environments […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "cloudhub", "mulesoft", "mulesoft-cloudhub", "mulesoft-on-premise", "mulesoft-runtime", "review-mule-cloudhub", "review-mule-on-premise"]
-featuredImage: "/wp-content/uploads/2026/02/mulesoft-on-premise-ou-cloudhub.png"
-wpId: 2375
-originalUrl: "https://vertigo.com.br/mulesoft-on-premise-ou-cloudhub/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/mulesoft-on-premise-ou-cloudhub.png"
 seo:
   title: "Mulesoft On-Premise or Cloudhub - Find out which scenario is best."
   description: "You probably already know, or have heard, about the quality of Mulesoft products. But what's the best scenario for your system integration needs? In our content, you'll find information that can help you find the best solution for your type of business. Come along!"
   canonical: "https://vertigo.com.br/en/mulesoft-on-premise-ou-cloudhub/"
-  ogImage: "/wp-content/uploads/2026/02/mulesoft-on-premise-ou-cloudhub.png"
+  ogImage: "2026/02/mulesoft-on-premise-ou-cloudhub.png"
   robots: "index, follow"
 ---
 
 MuleSoft's Enterprise Service Bus (ESB) is offered in three main forms: **Mule ESB Enterprise Edition (commercial, on-premise version)** , **Cloudhub (commercial PaaS version)** , and **Mule ESB Community Edition (open source, on-premise version)** . These are three very interesting options, each with its own differences and better suited to different types of environments and businesses.
 
-[This is an article about APIs, if you don't already have much knowledge about the subject.](/en/What-is-API-Understand-it-in-a-simple-way./)
+[This is an article about APIs, if you don't already have much knowledge about the subject.](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 The purpose of this post is to provide a comparative analysis of Cloudhub and Mule ESB EE On-Premise. Both products have pros and cons. As you read this article, try to consider how the functionalities of each version would fit into your business model. Each has distinct characteristics that should be considered during your organization's decision-making process.
 
@@ -81,7 +78,7 @@ Nothing in life is 100% guaranteed, not even Cloudhub. While it's a very reliabl
 
 Best practices and a release management policy should be implemented within your team, regardless of which implementation you choose. DevOps practices are highly recommended at this stage .
 
-> [Don't know what DevOps is? Check out our great content on the subject by clicking here.](/en/What-is-DevOps/)
+> [Don't know what DevOps is? Check out our great content on the subject by clicking here.](/en/o-que-e-devops/)
 
 Cloudhub simplifies some aspects of the deployment process; however, bad practices and poorly executed deployments can cause many headaches.
 
@@ -95,10 +92,9 @@ We are nearing the end of this content. We hope it has helped in your learning p
 
 Did you find this text interesting? If you enjoyed this content about **Mulesoft** , you'll also love our material on the **5 best Salesforce integration patterns** . To access it, simply click on the image below.
 
-[![](/wp-content/uploads/2018/08/PAPER-BLOG-300x169-1.png)](https://materiais.vertigo.com.br/paper-mulesoft-os-5-melhores-padroes-de-integracao-com-salesforce?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 We at Vertigo Tecnologia are Mulesoft specialists. Companies like Ipiranga Petróleo, ABInbev, and B2W have already experienced the power of Mulesoft integrations with us. Do you have problems with system integrations or would you like to boost your business by enabling communication between different environments? Schedule a contact with us by clicking the icon below. Our specialists will certainly have a solution for your needs.
 
-[![](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us/)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/contato/)
 
 Until later!

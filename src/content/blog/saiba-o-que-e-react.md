@@ -1,6 +1,7 @@
 ---
 title: "React: saiba o que é e porque você gostaria de utilizá-lo"
-slug: "saiba-o-que-e-react"
+url: "/saiba-o-que-e-react/"
+lang: "pt"
 date: "2019-05-31T15:27:20"
 modified: "2019-05-31T15:27:20"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Como bem sabemos, para um profissional de tecnologia, seja programador ou desenvolvedor, é importante estar sempre de olho na experiência do usuário, e no desempenho da sua aplicação, diante das interações do usuário. Justamente devido à preocupação das empresas em oferecer experiências suaves e agradáveis aos usuários em seus sites, a demanda por profissionais na […]"
 categories: ["devops"]
 tags: ["desenvolvedor", "developer", "development", "devops", "open-source", "programador", "react"]
-featuredImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-1.jpg"
-wpId: 4384
-originalUrl: "https://vertigo.com.br/saiba-o-que-e-react/"
-contentSource: "rest"
+featuredImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-1.jpg"
 seo:
   title: "Descubra o que é o React e saiba porque você gostaria de utilizá-lo"
   description: "Algumas pessoas ainda não conhecem os benefícios do React. Por isso, vamos apresentar o que é o React e dar alguns motivos que farão você querer usar agora mesmo!"
   canonical: "https://vertigo.com.br/saiba-o-que-e-react/"
-  ogImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-1.jpg"
+  ogImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -28,7 +26,7 @@ Há quem diga que o React é um framework (como um template usado por desenvolve
 
 Em 2012, o Instagram foi comprado pelo Facebook, e desde então, a biblioteca ficou bastante popular entre os desenvolvedores. No ano seguinte, a biblioteca foi aberta para o formato open source, e então ela se popularizou ainda mais! Numa pesquisa feita em 2018 pelo StackOverflow, a biblioteca ficou em 3º lugar entre as mais citadas pelos devs.
 
-![](/wp-content/uploads/2019/05/React-Stackoverflow_Survey.png)
+![](../../assets/img/2019/05/React-Stackoverflow_Survey.png)
 Para trabalhar com React, o principal conhecimento que você precisará desenvolver é sobre Java e Javascript, por motivos de ambos utilizarem funções, o que também é amplamente utilizado em React.
 
 ## Veja a seguir algumas características do React:

@@ -1,22 +1,19 @@
 ---
 title: "Kong Enterprise General Availability 2020 – The platform that controls the complete service lifecycle."
-slug: "disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico"
+url: "/en/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
+lang: "en"
 date: "2020-07-01T17:52:18"
 modified: "2020-07-01T17:52:18"
 status: "publish"
 author: "admin"
 excerpt: "The general availability of the latest version of Kong Enterprise 2020 has been announced. At last year's Kong Summit, the creators of this solution expressed their vision for the service control platform as a tool that serves as an intelligent information provider for the enterprise . Now, it has been announced that they have taken […]"
 categories: ["kong", "plataformas-de-integracao"]
-featuredImage: "/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
-wpId: 4820
-originalUrl: "https://vertigo.com.br/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
 seo:
   title: "General availability of Kong Enterprise 2020 - The platform that controls the complete service lifecycle - Vertigo"
   description: "The general availability of the latest version of Kong Enterprise 2020 has been announced. At last year's Kong Summit, the creators of this solution expressed their vision for the service control platform as a tool that serves as an intelligent information provider for the enterprise. Now, it has been announced that they have taken that vision further […]"
   canonical: "https://vertigo.com.br/en/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/"
-  ogImage: "/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
+  ogImage: "2020/07/Vertigo-Post-Blog-Kong_Capa-copia-3.png"
   robots: "index, follow"
 ---
 
@@ -38,7 +35,7 @@ KE 2020 expands the commitment to giving developers the freedom to build in the 
 
 ## How works
 
-### ![](/wp-content/uploads/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-2.png)
+### ![](../../../assets/img/2020/07/Vertigo-Post-Blog-Kong_Capa-copia-2.png)
 
 Keep reading to get a preview of some of the exciting new features in this release. We'll detail how these features can help you go beyond simple API management to intelligently control the entire service lifecycle.
 
@@ -63,12 +60,12 @@ With KE 2020, Kong Immunity was also enhanced, providing a dedicated user interf
 ## Enhanced collaboration and integration with Kong teams.
 
 Kong Teams provides enhanced collaboration and security capabilities, as well as integration, to allow KE users to easily scale their deployments across the organization. With Kong Teams, KE users can easily segment users into workgroups, implement policies across entire environments, and quickly onboard new users while ensuring compliance. 
-Role-based access control and workspaces allow users to assign administrative privileges and easily grant or limit access privileges to individual consumers, entire teams, partner companies, and environments on the Kong platform. [Learn more about Kong.](/en/kong/)
+Role-based access control and workspaces allow users to assign administrative privileges and easily grant or limit access privileges to individual consumers, entire teams, partner companies, and environments on the Kong platform. [Learn more about Kong.](/en/tag/kong/)
 
 ## Major updates to Kong Manager and Kong Developer Portal
 
 KE 2020 introduces significant improvements to Kong Manager and the Developer Portal to deliver a significantly updated user experience. Both products provide simplified permissions and simpler management workflows, as well as greater flexibility to facilitate maximum utilization. The latest version of the Developer Portal makes customization even easier and reduces integration friction to provide an optimal developer experience, both internally and externally. 
 
-To learn more about how this tool can help with your company's digital transformation, [speak to one of our experts](/en/us/).
+To learn more about how this tool can help with your company's digital transformation, [speak to one of our experts](/en/contato/).
 
 ## Fill out the form below to speak with our experts!

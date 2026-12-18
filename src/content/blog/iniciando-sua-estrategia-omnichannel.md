@@ -1,6 +1,7 @@
 ---
 title: "Iniciando sua estratégia omnichannel"
-slug: "iniciando-sua-estrategia-omnichannel"
+url: "/iniciando-sua-estrategia-omnichannel/"
+lang: "pt"
 date: "2016-01-28T07:32:41"
 modified: "2016-01-28T07:32:41"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Novas tecnologias mudaram a forma como pessoas acessam informações e iniciam a sua estratégia omnichannel: buscas no Google, em qualquer lugar, através de um smartphone; redes sociais que facilitam recomendações entre amigos; aplicativos diferentes que se comunicam através de parcerias. Esses são exemplos das possibilidades que o mundo atual nos oferece, essas novidades também mudaram […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "integracao", "integracao-de-sistemas", "mulesoft", "omnichannel", "wso2"]
-featuredImage: "/wp-content/uploads/2016/01/Omni_Channel_Blog_Graphic.png"
-wpId: 1585
-originalUrl: "https://vertigo.com.br/iniciando-sua-estrategia-omnichannel/"
-contentSource: "rest"
+featuredImage: "2016/01/Omni_Channel_Blog_Graphic.png"
 seo:
   title: "Iniciando sua estratégia omnichannel"
   description: "Estratégia omnichannel: clientes buscam produtos em e-commerces e fazem compras em lojas físicas. Isso é omnichannel."
   canonical: "https://vertigo.com.br/iniciando-sua-estrategia-omnichannel/"
-  ogImage: "/wp-content/uploads/2016/01/Omni_Channel_Blog_Graphic.png"
+  ogImage: "2016/01/Omni_Channel_Blog_Graphic.png"
   robots: "index, follow"
 ---
 
@@ -64,7 +62,7 @@ Esses passos são importantes para que a sua marca consiga manter a identificaç
 
 Uma API funciona como uma ponte: ela é feita para conseguir fazer com que um sistema ou canal se comunique com outro, e é graças a ela que temos integração de redes sociais com aplicativos no *smartphone*, lojas virtuais dentro de marketplaces, sistema de estoque de diferentes tipos de comércio integrados, além da própria existência da Internet das Coisas e soluções na nuvem. Da mesma forma que uma API pode conectar todos esses sistemas, ela também pode ajudar a integrar os diferentes canais do seu Negócio.
 
-Plataformas de API management, como a da [Mulesoft](/parcerias/mulesoft), [WSO2](/parcerias/wso2), Oracle e outras buscam facilitar a gestão de APIs para deixar sua implantação mais simples. Essas ferramenta ajudam a captar a informações do seu público, que estão em diferentes Bancos de Dados e ERPs, para ajudar a entregar uma visão mais completa de quem é aquela pessoa através do que ela consome dentro do seu Negócio. A idéia é que a criação do seu Omnichannel e o processo de integração sejam mais rápidos e eficientes, e plataformas de API management conseguem alcançar esse objetivos trabalhando com aplicativos mobile, soluções na nuvem, controle de segurança, enquanto aproveitam a oferta de Big Data para ajudá-lo a analisar estratégias. 
+Plataformas de API management, como a da [Mulesoft](/parceiros/), [WSO2](/parceiros/), Oracle e outras buscam facilitar a gestão de APIs para deixar sua implantação mais simples. Essas ferramenta ajudam a captar a informações do seu público, que estão em diferentes Bancos de Dados e ERPs, para ajudar a entregar uma visão mais completa de quem é aquela pessoa através do que ela consome dentro do seu Negócio. A idéia é que a criação do seu Omnichannel e o processo de integração sejam mais rápidos e eficientes, e plataformas de API management conseguem alcançar esse objetivos trabalhando com aplicativos mobile, soluções na nuvem, controle de segurança, enquanto aproveitam a oferta de Big Data para ajudá-lo a analisar estratégias. 
 
 Aproveite essas informações na hora de definir a sua estratégia omnichannel e atinja melhores resultados. Considere diferentes plataformas de API management para o seu negócio, buscando a que se encaixa melhor com as suas necessidades e que pode ajudar o seu negócio a crescer.
 

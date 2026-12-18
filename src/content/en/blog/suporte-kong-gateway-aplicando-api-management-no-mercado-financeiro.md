@@ -1,6 +1,7 @@
 ---
 title: "Kong Gateway Support: Applying API Management in the Financial Market"
-slug: "suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro"
+url: "/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/"
+lang: "en"
 date: "2025-03-07T14:18:50"
 modified: "2026-02-02T20:43:17"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Digital transformation in the financial sector demands robust solutions to ensure security, scalability, and high availability in API management. Banks, fintechs, and other institutions face challenges such as increased regulation, the need to offer seamless digital experiences, and the growing demand for integrations with new technologies, including Artificial Intelligence and Open Banking. Kong Gateway, part […]"
 categories: ["apis", "kong"]
 tags: ["api", "api-management", "kong", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
-wpId: 165817
-originalUrl: "https://vertigo.com.br/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
 seo:
   title: "Kong Gateway Support: API Management in the Financial Market"
   description: "Vertito Tecnologia specializes in Kong Gateway support for the financial market. See how your company can benefit."
   canonical: "https://vertigo.com.br/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
+  ogImage: "2026/02/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro.png"
   robots: "index, follow"
 ---
 
@@ -38,11 +35,11 @@ Security is a priority in the [**financial sector**](https://materiais.vertigo.c
 - Rate limiting and monitoring: prevention against DDoS attacks and other cyber threats.
 - Detailed audits and logs: complete transparency for compliance with regulatory bodies.
 
-With Vertigo Tecnologia, banks and fintechs can implement these security practices efficiently, ensuring that their [**APIs are protected**](/en/zero-trust-security-in-a-devsecops-strategy/) against fraud and data leaks.
+With Vertigo Tecnologia, banks and fintechs can implement these security practices efficiently, ensuring that their [**APIs are protected**](/en/seguranca-zero-trust-em-uma-estrategia-devsecops/) against fraud and data leaks.
 
 ## **Fast and Flexible Integrations: Open Banking and Beyond Banking**
 
-The concept of Open Banking requires financial institutions to make [**open APIs**](/en/Public-vs.-private-APIs-in-the-financial-sector%3A-which-is-the-best-choice/) available for integration with third parties, ensuring greater innovation and competitiveness. The Kong API facilitates this process, allowing banks and fintechs to expose and consume APIs securely, with control and traceability.
+The concept of Open Banking requires financial institutions to make [**open APIs**](/en/apis-publicas-vs-privadas-no-setor-financeiro-qual-e-a-melhor-escolha/) available for integration with third parties, ensuring greater innovation and competitiveness. The Kong API facilitates this process, allowing banks and fintechs to expose and consume APIs securely, with control and traceability.
 
 ### **Key benefits of the Kong API for Open Banking**
 
@@ -54,7 +51,7 @@ Beyond Open Banking, Beyond Banking is gaining ground, expanding integrations to
 
 ## **Cost Reduction and Operational Efficiency**
 
-Adopting [**Kong Gateway**](/en/kong-dominate-apis-with-api-gateway-giant/) allows you to optimize your IT infrastructure, reducing the need for manual maintenance and costs associated with legacy architectures.
+Adopting [**Kong Gateway**](/en/kong-domine-apis-com-o-gigante-do-api-gateway/) allows you to optimize your IT infrastructure, reducing the need for manual maintenance and costs associated with legacy architectures.
 
 ### **How does Kong Gateway reduce costs in the financial sector?**
 
@@ -94,4 +91,4 @@ Modernizing the financial sector requires adopting advanced API Management solut
 
 Vertigo Tecnologia is a leader in implementing the Kong API for banks, fintechs, and other financial institutions, ensuring that their APIs are efficient, secure, and future-proof.
 
-If your company needs to modernize its API management and accelerate its digital transformation, contact [**Vertigo Tecnologia**](/en/us/) and discover how Kong Gateway can transform your business.
+If your company needs to modernize its API management and accelerate its digital transformation, contact [**Vertigo Tecnologia**](/en/contato/) and discover how Kong Gateway can transform your business.

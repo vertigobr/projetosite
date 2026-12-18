@@ -1,6 +1,7 @@
 ---
 title: "Terraform Cloud: Por que usar?"
-slug: "terraform-cloud-por-que-usar"
+url: "/terraform-cloud-por-que-usar/"
+lang: "pt"
 date: "2023-06-01T17:22:36"
 modified: "2023-06-01T17:22:36"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Quando falamos sobre Terraform, nos referimos a uma ferramenta de software livre capaz de gerar uma “infraestrutura como código” (IaC), solução essa criada pela HashiCorp. A Vertigo Tecnologia já implementou o Terraform em clientes internacionais como no case de sucesso da Privacy Dynamics, uma startup americana especializada em proteção de dados, que foi capaz de […]"
 categories: ["cloud-native", "hashicorp", "nao-categorizado"]
 tags: ["cloud", "terraform"]
-featuredImage: "/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "Terraform Cloud"
-wpId: 162124
-originalUrl: "https://vertigo.com.br/terraform-cloud-por-que-usar/"
-contentSource: "rest"
 seo:
   title: "Terraform Cloud: Por que usar? - Vertigo"
   description: "Veja porque utilizar o Terraform Cloud e saiba quais vantagens a sua empresa terá após a atualização do serviço. Leia mais!"
   canonical: "https://vertigo.com.br/terraform-cloud-por-que-usar/"
-  ogImage: "/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -33,7 +31,7 @@ Sendo assim, o Terraform permite provisionar facilmente a infraestrutura em data
 
 Recentemente, a HashiCorp implementou uma lista de atualizações no Terraform Cloud, com funcionalidades que contemplam até mesmo um plano gratuito, veja mais detalhes neste artigo.
 
-Empresas que considerem implementar uma solução que utilize um ambiente de nuvem híbrida ou multi-cloud, terão bastante interesse em conhecer e experimentar o Terraform, presente no [portfólio de soluções](/parcerias/hashicorp/) da Vertigo Tecnologia.
+Empresas que considerem implementar uma solução que utilize um ambiente de nuvem híbrida ou multi-cloud, terão bastante interesse em conhecer e experimentar o Terraform, presente no [portfólio de soluções](/parceiros/) da Vertigo Tecnologia.
 
 ## Vantagens de automatizar sua infraestrutura com Terraform
 

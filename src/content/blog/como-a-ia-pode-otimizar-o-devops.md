@@ -1,6 +1,7 @@
 ---
 title: "Como a IA pode otimizar o DevOps nas empresas"
-slug: "como-a-ia-pode-otimizar-o-devops"
+url: "/como-a-ia-pode-otimizar-o-devops/"
+lang: "pt"
 date: "2024-02-28T10:55:35"
 modified: "2024-02-28T10:55:35"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "O DevOps é uma metodologia que tem como objetivo integrar as equipes de desenvolvimento e operações de uma empresa, visando a entrega de um software de forma rápida e eficiente. No entanto, essa integração pode ser desafiadora, pois envolve a coordenação de diversas ferramentas e processos. Diante desse cenário, a Inteligência Artificial (IA) chega para […]"
 categories: ["devops", "ia"]
 tags: ["devops", "ia", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
+featuredImage: "2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
 featuredImageAlt: "como a ia pode otimizar devops nas empresas"
-wpId: 163314
-originalUrl: "https://vertigo.com.br/como-a-ia-pode-otimizar-o-devops/"
-contentSource: "rest"
 seo:
   title: "Como a IA pode otimizar o DevOps nas empresas - Vertigo"
   description: "Veja como a IA pode otimizar o DevOps através da utilização inteligente dentro de ações repetitivas, aumentando a produtividade e segurança."
   canonical: "https://vertigo.com.br/como-a-ia-pode-otimizar-o-devops/"
-  ogImage: "/wp-content/uploads/2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
+  ogImage: "2024/02/como-a-ia-pode-otimizar-devops-nas-empresas.jpg"
   robots: "index, follow"
 ---
 

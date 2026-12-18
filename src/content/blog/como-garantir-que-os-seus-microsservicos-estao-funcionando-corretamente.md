@@ -1,6 +1,7 @@
 ---
 title: "Como garantir que os seus microsserviços estão funcionando corretamente?"
-slug: "como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente"
+url: "/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
+lang: "pt"
 date: "2020-10-13T12:10:52"
 modified: "2020-10-13T12:10:52"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Parece que todo mundo está falando e adotando estrutura de microsserviços atualmente. Com isso, as arquiteturas monolíticas estão, lentamente, ficando para trás. Afinal, profissionais de TI percebem, cada vez mais, a necessidade de modernizar seus sistemas legados, bem como seus processos de trabalho. Estruturas monolíticas não suportam aplicações cloud native, possuem experiências lentas e inconsistentes […]"
 categories: ["microsservicos"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "conteineres-docker", "microsservicos", "observabilidade"]
-featuredImage: "/wp-content/uploads/2020/10/blog-8.png"
-wpId: 5190
-originalUrl: "https://vertigo.com.br/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
-contentSource: "rest"
+featuredImage: "2020/10/blog-8.png"
 seo:
   title: "Como garantir que os seus microsserviços estão funcionando corretamente? - Vertigo"
   description: "Mas como saber se a sua arquitetura de microsserviços está sendo executada com êxito? Separamos 5 etapas para saber se seus microsserviços estão funcionando"
   canonical: "https://vertigo.com.br/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
-  ogImage: "/wp-content/uploads/2020/10/blog-8.png"
+  ogImage: "2020/10/blog-8.png"
   robots: "index, follow"
 ---
 
@@ -70,6 +68,6 @@ As mudanças organizacionais e culturais podem ser, em parte, consideradas como 
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

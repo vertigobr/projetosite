@@ -2,52 +2,50 @@ import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 
-// O dump grava `slug` no frontmatter; o glob loader usaria isso como id
-// (index.md viraria "home"). Usamos o nome do arquivo e roteamos por originalUrl.
+// O id da entrada é o nome do arquivo; a rota vem de `url` (caminho público completo, com /en/ nos textos em inglês).
 const idFromFile = ({ entry }: { entry: string }) => entry.replace(/\.md$/, "");
 
 const seo = z
-  .object({
+  .strictObject({
     title: z.string(),
     description: z.string(),
     canonical: z.string(),
     ogImage: z.string(),
     robots: z.string(),
   })
-  .partial()
-  .optional();
+  .partial();
 
-// Tudo opcional e "loose": o dump ainda está rodando e pode adicionar campos.
+const publicPath = z.string().regex(/^\/(.*\/)?$/, "url começa e termina com /");
+
 const base = {
   title: z.string(),
-  slug: z.string().optional(),
-  date: z.coerce.date().optional(),
-  modified: z.coerce.date().optional(),
-  status: z.string().optional(),
+  url: publicPath,
+  lang: z.enum(["pt", "en"]),
+  date: z.coerce.date(),
+  modified: z.coerce.date(),
+  status: z.enum(["publish", "draft"]).default("publish"),
   author: z.string().optional(),
   excerpt: z.string().optional(),
   featuredImage: z.string().optional(),
   featuredImageAlt: z.string().optional(),
-  wpId: z.number().optional(),
-  originalUrl: z.string().optional(),
-  contentSource: z.string().optional(),
-  forms: z.array(z.any()).optional(),
-  seo,
+  seo: seo.default({}),
 };
 
 const pages = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/pages", generateId: idFromFile }),
-  schema: z.looseObject({
+  schema: z.strictObject({
     ...base,
-    template: z.string().optional(),
-    parent: z.number().optional(),
-    menuOrder: z.number().optional(),
+    eyebrow: z.string().optional(),
+    heading: z.string().optional(),
+    formTitle: z.string().optional(),
+    heroImage: z.string().optional(),
+    hubspotForm: z.string().optional(),
   }),
 });
 
 const blog = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/blog", generateId: idFromFile }),
-  schema: z.looseObject({
+  schema: z.strictObject({
     ...base,
     categories: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
@@ -56,7 +54,7 @@ const blog = defineCollection({
 
 const cases = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/cases", generateId: idFromFile }),
-  schema: z.looseObject({
+  schema: z.strictObject({
     ...base,
     caseCategories: z.array(z.string()).default([]),
     externalUrl: z.string().optional(),

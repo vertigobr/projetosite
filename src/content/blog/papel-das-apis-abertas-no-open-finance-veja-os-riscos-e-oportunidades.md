@@ -1,6 +1,7 @@
 ---
 title: "Papel das APIs abertas no Open Finance: veja os riscos e oportunidades"
-slug: "papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades"
+url: "/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/"
+lang: "pt"
 date: "2025-05-21T09:59:08"
 modified: "2026-02-02T20:42:29"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "No cenário de transformação digital do setor financeiro, poucos conceitos ganharam tanta relevância nos últimos anos quanto o Open Finance. Essa abordagem, que permite o compartilhamento de dados e serviços entre instituições financeiras por meio de APIs, está redesenhando o relacionamento entre bancos, fintechs e consumidores. No centro dessa revolução, estão as APIs abertas, que […]"
 categories: ["apis", "setor-financeiro"]
 tags: ["apis", "open-finance"]
-featuredImage: "/wp-content/uploads/2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
-wpId: 166074
-originalUrl: "https://vertigo.com.br/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/"
-contentSource: "rest"
+featuredImage: "2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
 seo:
   title: "Papel das APIs abertas no Open Finance: veja os riscos e oportunidades - Vertigo"
   description: "Veja como as APIs Abertas têm impacto no Open Finance. Saiba sobre riscos e oportunidades no setor financeiro."
   canonical: "https://vertigo.com.br/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/"
-  ogImage: "/wp-content/uploads/2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
+  ogImage: "2026/02/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades.jpg"
   robots: "index, follow"
 ---
 

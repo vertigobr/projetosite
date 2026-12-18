@@ -1,6 +1,7 @@
 ---
 title: "O que é Smart City?"
-slug: "o-que-e-smart-city"
+url: "/o-que-e-smart-city/"
+lang: "pt"
 date: "2016-02-16T07:24:16"
 modified: "2026-02-02T20:42:05"
 status: "publish"
@@ -8,21 +9,18 @@ author: "admin"
 excerpt: "Você já ouviu falar no conceito de Smart City? A ideia envolve sustentabilidade, energia, gerenciamento do lixo, melhorias no trânsito, integração entre sistemas públicos, oferta de serviços civis e etc. Basicamente, o conceito de “cidade inteligente” é permitir a evolução do uso dos recursos disponíveis, interpretando dados e fazendo com que esses dados se transformem em […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "cidadao", "cidade", "cidade-inteligente", "gestor-publico", "infovia-digital", "liferay", "smart-citizen", "smart-city"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-smart-city.png"
-wpId: 449
-originalUrl: "https://vertigo.com.br/o-que-e-smart-city/"
-contentSource: "rest"
+featuredImage: "2026/02/o-que-e-smart-city.png"
 seo:
   title: "O que é Smart City? A sua vida pode ficar mais fácil"
   description: "A ideia de Smart City é oferecer mais bem-estar e qualidade de vida aos cidadãos por meio da tecnologia e das vantagens que ela proporciona. Nós discutimos bastante sobre o conceito em nosso conteúdo. Confira tudo aqui!"
   canonical: "https://vertigo.com.br/o-que-e-smart-city/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-smart-city.png"
+  ogImage: "2026/02/o-que-e-smart-city.png"
   robots: "index, follow"
 ---
 
 Você já ouviu falar no conceito de**S*mart City***? A ideia envolve sustentabilidade, energia, gerenciamento do lixo, melhorias no trânsito, integração entre sistemas públicos, oferta de serviços civis e etc. Basicamente, o conceito de “cidade inteligente” é permitir a evolução do uso dos recursos disponíveis, interpretando dados e fazendo com que esses dados se transformem em informações úteis para quem está naquela cidade. Muitas cidades no mundo já estão seguindo esse conceito. No Brasil também temos iniciativas dessa natureza. O Rio de Janeiro, por exemplo, possui destaque com o projeto [Carioca Digital](http://carioca.rio.rj.gov.br/), implantado pela Prefeitura em parceria conosco.
 
-![](/wp-content/uploads/2016/02/shutterstock_196087262-Converted.jpg)
+![](../../assets/img/2016/02/shutterstock_196087262-Converted.jpg)
 
 ## Smart City: Entenda mais sobre o conceito
 

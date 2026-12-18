@@ -1,6 +1,7 @@
 ---
 title: "As melhores práticas de segurança para o uso de API"
-slug: "as-melhores-praticas-de-seguranca-para-o-uso-de-api"
+url: "/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
+lang: "pt"
 date: "2020-11-30T17:51:27"
 modified: "2020-11-30T17:51:27"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Com as organizações iniciando a transformação digital, o primeiro passo  para projetar e executar suas iniciativas costuma ser a adoção da abordagem de API. Isso junto com as práticas Ágeis e de DevOps são o cerne da transformação. As APIs fornecem uma demarcação clara para implementação e condução de DevOps, o que traz agilidade aos […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "apis", "devops", "devsecops", "https", "kong", "seguranca", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/11/seguranca-aplicacoes.png"
-wpId: 5377
-originalUrl: "https://vertigo.com.br/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
-contentSource: "rest"
+featuredImage: "2020/11/seguranca-aplicacoes.png"
 seo:
   title: "As melhores práticas de segurança para o uso de API - Vertigo"
   description: "Se não houver atenção nessas práticas, a agilidade do DevOps pode resultar em APIs ocultas, fora do alcance da TI corporativa."
   canonical: "https://vertigo.com.br/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
-  ogImage: "/wp-content/uploads/2020/11/seguranca-aplicacoes.png"
+  ogImage: "2020/11/seguranca-aplicacoes.png"
   robots: "index, follow"
 ---
 
@@ -91,7 +89,7 @@ Utilizamos a ferramenta Kong Manager em alguns projetos aqui na Vertigo e consid
 Neste artigo aprendemos que, conforme as arquiteturas de software se tornam mais complexas, as organizações precisam de uma maneira mais fácil de gerenciar seus serviços. A Kong Manager ajuda na organização de equipes, ajuste de políticas e monitoramento do desempenho com apenas alguns cliques.
 Afinal, seus plugins empresariais permitem implementação instantânea de políticas criadas para escala global. Já sua Visual API Analytics monitora a saúde da plataforma e as transações da API de microsserviços que a atravessam.
 
-![](/wp-content/uploads/2020/11/testesteste.png)
+![](../../assets/img/2020/11/testesteste.png)
 
 Com esta ferramenta você tem a possibilidade de agrupar suas equipes, serviços, plugins, gerenciamento de consumidor e o que mais precisar, personalizado exatamente da maneira como deseja:
 
@@ -124,6 +122,6 @@ Para saber mais sobre integração de sistemas, gerenciamento e segurança de AP
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)‘
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)‘
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

@@ -1,6 +1,7 @@
 ---
 title: "5 pain points in the insurance industry: how specialized consulting generates efficiency and reduces costs."
-slug: "5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos"
+url: "/en/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
+lang: "en"
 date: "2026-02-02T15:33:00"
 modified: "2026-02-02T15:33:01"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The Brazilian insurance sector is undergoing a profound transformation. Despite billions of dollars invested in technology and a consistent growth trajectory, insurers still face persistent operational pain points that drain resources, limit agility, and compromise competitiveness in a market increasingly contested by insurtechs and digital players. These pain points are not merely isolated technological challenges. […]"
 categories: ["apis", "ia", "inteligencia-artificial"]
 tags: ["setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
+featuredImage: "2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
 featuredImageAlt: "5 dores setor de seguros. Consultoria especializada"
-wpId: 168967
-originalUrl: "https://vertigo.com.br/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 pain points in the insurance industry: how specialized consulting generates efficiency and reduces costs - Vertigo"
   description: "Discover the 5 main pain points in the insurance industry and how specialized consulting generates operational efficiency and reduces costs."
   canonical: "https://vertigo.com.br/en/5-dores-do-setor-de-seguros-consultoria-especializada-reduz-custos/"
-  ogImage: "/wp-content/uploads/2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
+  ogImage: "2026/02/5-dores-do-setor-de-seguros_consultoria-especializada.jpg"
   robots: "index, follow"
 ---
 
@@ -50,7 +47,7 @@ The lack of modern APIs and the inability to adopt microservices-based architect
 
 A consulting firm with in-depth industry knowledge does not propose a complete and immediate replacement of critical systems, which would be operationally unfeasible and financially risky. Instead, it works with progressive and pragmatic modernization strategies, creating layers of abstraction that allow legacy systems to coexist temporarily with modern architectures, ensuring operational continuity throughout the transition.
 
-Implementing **[robust APIs, intelligent gateways](/en/APIS-insurance-and-finance-sector-innovation-with-Vertigo-technology/)** , and microservices allows different systems to connect in a standardized and decoupled way. This enables faster integrations, reduces critical dependencies, and creates the flexibility needed to adopt new technologies without compromising operational stability. The result is an infrastructure that finally becomes a strategic asset capable of supporting innovation, and not a technical liability that limits growth.
+Implementing **robust APIs, intelligent gateways** , and microservices allows different systems to connect in a standardized and decoupled way. This enables faster integrations, reduces critical dependencies, and creates the flexibility needed to adopt new technologies without compromising operational stability. The result is an infrastructure that finally becomes a strategic asset capable of supporting innovation, and not a technical liability that limits growth.
 
 ### **Impact on efficiency and costs**
 
@@ -140,4 +137,4 @@ The reduction in the cost of enabling new partners can easily exceed 60%, since 
 
 ## **Do you want to understand how we can help your insurance company solve these pain points in a structured way and generate measurable results?**
 
-Contact **[our sales team](/en/us/)** and schedule a no-obligation consultation. We'll analyze your specific challenges and show you how our experience can accelerate your digital transformation safely and efficiently.
+Contact **[our sales team](/en/contato/)** and schedule a no-obligation consultation. We'll analyze your specific challenges and show you how our experience can accelerate your digital transformation safely and efficiently.

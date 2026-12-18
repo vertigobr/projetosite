@@ -1,6 +1,7 @@
 ---
 title: "Digital Security: Ministry of Economy launches guide on data privacy."
-slug: "seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados"
+url: "/en/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
+lang: "en"
 date: "2022-06-29T14:35:25"
 modified: "2026-02-02T20:42:54"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Data privacy is a recurring topic for any company concerned with the digital security of its organizational and customer data, and the public sector is no exception. Preserving data privacy is a constant challenge for organizations; after all, with the growing demand for new technologies, such as cloud migration, a number of precautions are necessary. […]"
 categories: ["devsecops", "seguranca-digital"]
 tags: ["devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
-wpId: 160594
-originalUrl: "https://vertigo.com.br/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
 seo:
   title: "Digital Security: Ministry of Economy launches guide on data privacy - Vertigo"
   description: "Digital Security: Ministry of Economy launches guide on data privacy. Read the article and learn more details!"
   canonical: "https://vertigo.com.br/en/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
-  ogImage: "/wp-content/uploads/2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
+  ogImage: "2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +24,7 @@ Preserving data privacy is a constant challenge for organizations; after all, wi
 
 The public sector is undoubtedly one of the segments that has suffered the most from technological lag in recent years, resulting in a shortfall in the adoption of best practices in digital security. However, this scenario is changing with the advancement of digital transformation in the sector.
 
-The Federal Government, through initiatives such as [Brasil Mais Digital (More Digital Brazil](/en/digital-transformation-in-the-public-sector/) ), has been implementing efforts to increase the digital maturity of public services offered by municipalities. Initiatives such as the implementation of Conecte SUS (Connect SUS), the Digital Work Card, and other functionalities and services are some examples of this movement.
+The Federal Government, through initiatives such as [Brasil Mais Digital (More Digital Brazil](/en/transformacao-digital-no-setor-publico/) ), has been implementing efforts to increase the digital maturity of public services offered by municipalities. Initiatives such as the implementation of Conecte SUS (Connect SUS), the Digital Work Card, and other functionalities and services are some examples of this movement.
 
 Furthermore, the Ministry of Economy recently announced the creation of a guidance document with best practices for data protection and privacy.
 
@@ -51,7 +48,7 @@ According to the Digital Government website, the PPSI (Program for the Preventio
 
 The constant hacker attacks on the systems of various Brazilian public bodies, such as the Superior Court of Justice, the Government Procurement Portal, the Ministry of Health, Conecte SUS, the Government of the Federal District, among others, expose the fragility of digital security within the public sector.
 
-These cases reinforce the need for modernization actions and [DevSecOps](/en/devsecops-ransomware-protection/) best practices on the part of the authorities, and for them to urgently recognize the importance of investing in information security.
+These cases reinforce the need for modernization actions and [DevSecOps](/en/devsecops-protecao-contra-ransomware/) best practices on the part of the authorities, and for them to urgently recognize the importance of investing in information security.
 
 As the digitization of public services continues to increase, the necessary measures for data protection must also keep pace with this demand.
 

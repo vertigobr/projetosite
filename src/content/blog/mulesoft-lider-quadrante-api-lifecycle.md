@@ -1,6 +1,7 @@
 ---
 title: "Mulesoft Líder pela terceira vez no quadrante de API Lifecycle do Gartner"
-slug: "mulesoft-lider-quadrante-api-lifecycle"
+url: "/mulesoft-lider-quadrante-api-lifecycle/"
+lang: "pt"
 date: "2018-06-06T14:15:24"
 modified: "2018-06-06T14:15:24"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Quem tem problemas de integração de sistemas – sejam elas com sistemas legados, ERPs e CRM – e já usou Mulesoft API Anypoint Platform, não se surpreende com a notícia de que a ferramenta é líder no quadrante de API Lifecycle do Gartner. Diversas empresas ao redor do planeta utilizam a tecnologia. Podemos citar a […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-lifecycle", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2018/06/IMAGEM-BLOG-1-1.png"
-wpId: 2234
-originalUrl: "https://vertigo.com.br/mulesoft-lider-quadrante-api-lifecycle/"
-contentSource: "rest"
+featuredImage: "2018/06/IMAGEM-BLOG-1-1.png"
 seo:
   title: "Mulesoft Líder pela terceira vez no quadrante de API Lifecycle do Gartner"
   description: "Quem tem problemas de integração de sistemas - sejam elas com sistemas legados, ERPs e CRM - e já usou Mulesoft API Anypoint Platform, não se surpreende com a notícia de que a ferramenta é líder no quadrante de API Lifecycle do Gartner. Diversas empresas ao redor do planeta utilizam a tecnologia."
   canonical: "https://vertigo.com.br/mulesoft-lider-quadrante-api-lifecycle/"
-  ogImage: "/wp-content/uploads/2018/06/IMAGEM-BLOG-1-1.png"
+  ogImage: "2018/06/IMAGEM-BLOG-1-1.png"
   robots: "index, follow"
 ---
 
@@ -38,7 +36,7 @@ Agora que você já sabe, deve estar se questionando a respeito de quais *highli
 
 ## **Em que a Mulesoft dá show?**
 
-![](/wp-content/uploads/2018/06/quadrante-full-lifecycle-768x768-1.png)
+
 
 O quadrante **Full API Lifecycle do Gartner** é um relatório que avalia o planejamento, projeto, implementação, teste, publicação, operação, consumo, manutenção, controle de versão e desativação de APIs.
 
@@ -74,10 +72,9 @@ Foram muitos benefícios que vimos da Anypoint Platform da Mulesoft. Mas vamos n
 
 Você vai ficar maravilhado com nosso material que contém **cinco tipos diferentes de integração entre Salesforce e Mulesoft.** Parece até que prevemos o futuro, não é mesmo? Para acessar, basta clicar na imagem abaixo.
 
-[![](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](https://goo.gl/nV3wQC)
 
 Você possui problemas de integração em sua empresa? Seus sistemas legados não conversam com seus ERPs ou CRM e isso está fritando seu circuito? Pressiona o botão abaixo e agende um contato com nossos especialistas! Com certeza teremos uma solução para você.
 
-[![](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/contato)
+[![CONTATO HIPERLINK](../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/contato)
 
 Até breve!

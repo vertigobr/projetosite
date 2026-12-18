@@ -1,6 +1,7 @@
 ---
 title: "Infraestrutura como código: vantagem competitiva no varejo"
-slug: "infraestrutura-como-codigo-vantagem-competitiva-no-varejo"
+url: "/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
+lang: "pt"
 date: "2020-11-06T14:34:14"
 modified: "2020-11-06T14:34:14"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Processo fundamental na implementação de novos projetos e durante as operações, o provisionamento garante que os servidores estejam preparados para cumprir sua função dentro do escopo da infraestrutura. As etapas do provisionamento de servidores geralmente incluem: Selecionar um ou mais servidores dentre os disponíveis; Instalar softwares como sistema operacional, aplicações e etc; Definir e configurar […]"
 categories: ["plataformas-digitais"]
 tags: ["api", "cloud-native", "devops", "infraestrutura-como-codigo", "plataformas", "plataformas-de-integracao-de-sistemas", "plataformas-digitais", "varejo"]
-featuredImage: "/wp-content/uploads/2020/11/infraestrutura-varejo-V3-1000x600-1.png"
-wpId: 5259
-originalUrl: "https://vertigo.com.br/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
-contentSource: "rest"
+featuredImage: "2020/11/infraestrutura-varejo-V3-1000x600-1.png"
 seo:
   title: "Infraestrutura como código: vantagem competitiva no varejo - Vertigo"
   description: "Uma das soluções, neste sentido, é Infrastructure as Code ou Infraestrutura como Código, uma abordagem holística para a automação da infraestrutura de TI."
   canonical: "https://vertigo.com.br/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
-  ogImage: "/wp-content/uploads/2020/11/infraestrutura-varejo-V3-1000x600-1.png"
+  ogImage: "2020/11/infraestrutura-varejo-V3-1000x600-1.png"
   robots: "index, follow"
 ---
 
@@ -104,6 +102,6 @@ A Vertigo possui equipe de consultores especializados em entregar a solução pe
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)
+![](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

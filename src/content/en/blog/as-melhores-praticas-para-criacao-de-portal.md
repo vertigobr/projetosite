@@ -1,6 +1,7 @@
 ---
 title: "Best practices for creating a portal"
-slug: "as-melhores-praticas-para-criacao-de-portal"
+url: "/en/as-melhores-praticas-para-criacao-de-portal/"
+lang: "en"
 date: "2016-01-12T07:30:35"
 modified: "2016-01-12T07:30:35"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "If you're already convinced that you'll adopt a Portal Platform to create or improve your customer's Digital Experience , now is the time to learn about the most important points in your planning so you can execute the project in the best possible way. Here at Vertigo , we heavily use Liferay as our Digital […]"
 categories: ["plataformas-digitais"]
 tags: ["digital-platform", "experiencia-digital", "liferay", "liferay-portal", "plataforma-digital"]
-featuredImage: "/wp-content/uploads/2016/01/portais-1.png"
-wpId: 1582
-originalUrl: "https://vertigo.com.br/as-melhores-praticas-para-criacao-de-portal/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2016/01/portais-1.png"
 seo:
   title: "Best practices for creating a Portal - Vertigo"
   description: "If you're already convinced that you'll adopt a Portal Platform to create or improve your customer's Digital Experience, now is the time to learn about the most important points in your planning so you can execute the project in the best possible way. Here at Vertigo, we heavily use Liferay, […]"
   canonical: "https://vertigo.com.br/en/as-melhores-praticas-para-criacao-de-portal/"
-  ogImage: "/wp-content/uploads/2016/01/portais-1.png"
+  ogImage: "2016/01/portais-1.png"
   robots: "index, follow"
 ---
 
-If you're already convinced that you'll adopt a **Portal** **Platform** to create or improve your customer's **Digital Experience , now is the time to learn about the most important points in your planning so you can execute the project in the best possible way. Here at** [Vertigo](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we heavily use [Liferay](https://blog.vertigo.com.br/liferay-como-ferramenta-de-portal/) as our **Digital Platform.**
+If you're already convinced that you'll adopt a **Portal** **Platform** to create or improve your customer's **Digital Experience , now is the time to learn about the most important points in your planning so you can execute the project in the best possible way. Here at** [Vertigo](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we heavily use [Liferay](/en/liferay-como-ferramenta-de-portal/) as our **Digital Platform.**
 
 Next, we will indicate some points that should be carefully observed so that you can successfully build your digital platform:
 
@@ -31,7 +28,7 @@ Portals often face the danger of promising too much and delivering too little. W
 
 On the other hand, a portal that starts with the efforts of a single department can grow to encompass a wider reach, and thus show other business units within the company the advantages of adopting that portal, but it is quite true that the original owners will hardly find anyone else willing to take on the responsibility.
 
-Both situations can be corrected by aligning the portal's strategies with the company's vision and business strategy, securing sponsorship from senior management. In most cases, it makes sense to define the portal as the foundation for the company's internet policy and strategy (including the website, extranet, and [intranet](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/) ).
+Both situations can be corrected by aligning the portal's strategies with the company's vision and business strategy, securing sponsorship from senior management. In most cases, it makes sense to define the portal as the foundation for the company's internet policy and strategy (including the website, extranet, and [intranet](/en/o-que-nao-pode-faltar-na-sua-intranet/) ).
 
 In summary: **What business objective will this portal serve?**
 
@@ -57,7 +54,7 @@ To avoid these situations, it is advisable to:
 
 ## 3\. Work with software you trust.
 
-Here at Vertigo, when it comes to creating a Portal Platform, we opt for Liferay ( [a leader in the Magic Quadrant for the sixth year](https://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) ), which is open-source software that offers benefits such as: low acquisition cost, access to the source code to customize the software, search tool, ERP integration, public and private pages, among others.
+Here at Vertigo, when it comes to creating a Portal Platform, we opt for Liferay ( [a leader in the Magic Quadrant for the sixth year](/en/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) ), which is open-source software that offers benefits such as: low acquisition cost, access to the source code to customize the software, search tool, ERP integration, public and private pages, among others.
 
 Clearly, finding a supplier that offers support, compensation, and ongoing development is key to achieving your Portal's objective.
 
@@ -67,7 +64,6 @@ Companies often make the mistake of taking a "big bang" approach to portal deplo
 
 Ideally, you should produce parts of it and submit them for user evaluation. This will ensure that they are receiving what they want/need.
 
-[![](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 5\. Think beyond the portal
 
@@ -77,6 +73,6 @@ E-commerce sites, for example, typically display products relevant to or related
 
 Integrating web initiatives with the company-wide portal strategy can yield benefits in maintenance, reduced infrastructure costs, ease of development, and a unified digital experience for all audiences interacting with your business.
 
-Are you looking to build a portal but want expert help to assess the best tool for you, what requirements you have, and what's a priority for your business? [Talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we can help you with this task. If you want, we can send you a document so you can mark how important each item is for building your portal!
+Are you looking to build a portal but want expert help to assess the best tool for you, what requirements you have, and what's a priority for your business? [Talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=Melhoras_Praticas_Portal) , we can help you with this task. If you want, we can send you a document so you can mark how important each item is for building your portal!
 
 **Did you like these tips? Receive our articles in your email; subscribe to the newsletter!**

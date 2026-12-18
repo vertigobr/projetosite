@@ -1,6 +1,7 @@
 ---
 title: "Marketing Digital + Tecnologia da Informação = Customer Experience"
-slug: "marketing-digital-tecnologia-da-informacao-customer-experience"
+url: "/marketing-digital-tecnologia-da-informacao-customer-experience/"
+lang: "pt"
 date: "2016-12-07T07:58:19"
 modified: "2016-12-07T07:58:19"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Marketing Digital e TI são poderosos aliados e juntos, podem atingir resultados incríveis. Você conhece aquele ditado que diz que a viagem a ser percorrida pode ser muito mais importante do que a chegada? A famosa experiência do cliente (CX ou Customer Experience), no ambiente digital,  está se tornando mais crucial do que a conversão. […]"
 categories: ["plataformas-digitais"]
 tags: ["customer-experience", "dynatrace", "experiencia-do-cliente", "gestao-de-performance", "gestao-de-performance-digital", "marketing", "omni-channel"]
-featuredImage: "/wp-content/uploads/2016/12/about_banner.png"
-wpId: 1279
-originalUrl: "https://vertigo.com.br/marketing-digital-tecnologia-da-informacao-customer-experience/"
-contentSource: "rest"
+featuredImage: "2016/12/about_banner.png"
 seo:
   title: "Marketing Digital + Tecnologia da Informação = Customer Experience"
   description: "Marketing Digital e TI são poderosos aliados e juntos, podem atingir resultados incríveis. Leia o nosso blog!"
   canonical: "https://vertigo.com.br/marketing-digital-tecnologia-da-informacao-customer-experience/"
-  ogImage: "/wp-content/uploads/2016/12/about_banner.png"
+  ogImage: "2016/12/about_banner.png"
   robots: "index, follow"
 ---
 
@@ -24,7 +22,7 @@ Marketing Digital e TI são poderosos aliados e juntos, podem atingir resultados
 
 Isso por que o que importa muito mais é a fidelização do cliente que, a cada dia, está mais exigente com relação à sua experiência de compra (CX). O consumidor que fecha uma compra hoje deve estar disposto a retornar para outra experiência com sua aplicação.
 
-Se a tecnologia falhar, apresentar lentidão no carregamento das aplicação [[Descubra o que é ser rápido o suficiente no mundo digital](/rapido-suficiente-mundo-digital)] e ele sair irritado do site/app, existe uma probabilidade alta dele não querer voltar a usar a asua aplicação.  Por isto, no artigo de hoje, explicaremos o que o pessoal de Marketing pode e deve aprender com o pessoal da TI. Acompanhe:
+Se a tecnologia falhar, apresentar lentidão no carregamento das aplicação [Descubra o que é ser rápido o suficiente no mundo digital] e ele sair irritado do site/app, existe uma probabilidade alta dele não querer voltar a usar a asua aplicação.  Por isto, no artigo de hoje, explicaremos o que o pessoal de Marketing pode e deve aprender com o pessoal da TI. Acompanhe:
 
 ## A parceria entre as áreas de Marketing, Vendas e TI
 
@@ -50,6 +48,6 @@ Três pontos são importantes nessa questão:
 
 É preciso lembrar, ainda, que essa experiência deve ser oferecida em todos os canais de venda, ou seja, por qualquer canal que o consumidor chegue, ele precisa ser bem recebido (lojas físicas ou meios virtuais, pelo computador do trabalho ou pelo celular na rua). Vivemos a era do [omni channel](/tag/omni-channel).
 
-Aqui na [Vertigo](/), nos trabalhamos com a [Dynatrace](/dynatrace)  para a ajudar a gerenciar a experiência digital dos clientes e aplicações. Existem outras ferramentas que fazem isso como as da Oracle, IBM, RedHat, mas após algumas análise, entendemos que [Dynatrace](/dynatrace) é a mais completa.
+Aqui na [Vertigo](/), nos trabalhamos com a [Dynatrace](/tag/dynatrace/)  para a ajudar a gerenciar a experiência digital dos clientes e aplicações. Existem outras ferramentas que fazem isso como as da Oracle, IBM, RedHat, mas após algumas análise, entendemos que [Dynatrace](/tag/dynatrace/) é a mais completa.
 
 Gostou do artigo de hoje? Notou que a sua área de Marketing Digital só tende ganhar ao se aproximar da área de TI? Se tiver alguma dúvida, deixe o seu comentário abaixo.

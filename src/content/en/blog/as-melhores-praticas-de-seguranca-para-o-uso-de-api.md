@@ -1,6 +1,7 @@
 ---
 title: "Best security practices for API usage."
-slug: "as-melhores-praticas-de-seguranca-para-o-uso-de-api"
+url: "/en/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
+lang: "en"
 date: "2020-11-30T17:51:27"
 modified: "2020-11-30T17:51:27"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "As organizations begin their digital transformation, the first step in designing and executing their initiatives is often the adoption of... API approachThis, along with Agile and DevOps practices, is at the heart of the transformation. APIs provide a clear framework for implementing and driving DevOps, which brings agility to software releases. However, it is necessary […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-management", "apis", "devops", "devsecops", "https", "kong", "seguranca", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/11/seguranca-aplicacoes.png"
-wpId: 5377
-originalUrl: "https://vertigo.com.br/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/11/seguranca-aplicacoes.png"
 seo:
   title: "Best security practices for using the Vertigo API."
   description: "If these practices are not carefully considered, the agility of DevOps can result in hidden APIs, beyond the reach of corporate IT."
   canonical: "https://vertigo.com.br/en/as-melhores-praticas-de-seguranca-para-o-uso-de-api/"
-  ogImage: "/wp-content/uploads/2020/11/seguranca-aplicacoes.png"
+  ogImage: "2020/11/seguranca-aplicacoes.png"
   robots: "index, follow"
 ---
 
-As organizations begin their digital transformation, the first step in designing and executing their initiatives is often the adoption of... [API approach](/en/How-to-make-a-successful-API/)This, along with Agile and DevOps practices, is at the heart of the transformation. APIs provide a clear framework for implementing and driving DevOps, which brings agility to software releases.
+As organizations begin their digital transformation, the first step in designing and executing their initiatives is often the adoption of... API approachThis, along with Agile and DevOps practices, is at the heart of the transformation. APIs provide a clear framework for implementing and driving DevOps, which brings agility to software releases.
 However, it is necessary to ensure that APIs are validated and the application is not slow. With the agile methodology, the challenge arises of keeping all stakeholders in sync. Therefore, to stay up-to-date, it is necessary to verify and apply security protections dynamically.
 If these practices are not carefully considered, the agility of DevOps can result in hidden APIs, beyond the reach of corporate IT. This creates an opening for cybercrime: according to Mark O'Neill, Vice President Analyst at [Gartner Research](https://www.gartner.com)The misuse of APIs will be the most frequent attack vector in 2022.
 In other words, even if all your API usage is internal, security issues can still arise. With that in mind, we've compiled a list of best practices for securing an API or web service. Keep reading our article to find out more!
@@ -84,7 +81,7 @@ If a consumer of your API accidentally exposes their key or if it is misinterpre
 
 ## Standardize authentication across your services.
 
-We've seen major players like Google, Microsoft, and Amazon standardize the authorization and authentication process for their APIs. Follow their example and consider a centralized way to do this, such as using an [API gateway](/en/API-gateway-or-API-management/) , for example, or a dedicated entry point to handle authentication requests.
+We've seen major players like Google, Microsoft, and Amazon standardize the authorization and authentication process for their APIs. Follow their example and consider a centralized way to do this, such as using an [API gateway](/en/api-gateway-ou-api-management/) , for example, or a dedicated entry point to handle authentication requests.
 
 ## Monitor your APIs with Kong Manager.
 
@@ -92,7 +89,7 @@ We use the Kong Manager tool in some projects here at Vertigo and consider it to
 In this article, we learned that as software architectures become more complex, organizations need an easier way to manage their services. Kong Manager helps with team organization, policy adjustments, and performance monitoring with just a few clicks.
 Ultimately, its enterprise plugins allow for the instant implementation of policies designed for global scale. Its Visual API Analytics monitors the health of the platform and the microservices API transactions that traverse it.
 
-![](/wp-content/uploads/2020/11/testesteste.png)
+![](../../../assets/img/2020/11/testesteste.png)
 
 With this tool you have the possibility to group your teams, services, plugins, customer management and whatever else you need, customized exactly the way you want:
 
@@ -121,10 +118,10 @@ If your API relies on third-party APIs, consider implementing a solution like Ko
 We are official partners of Kong and specialists in Kong Enterprise Edition (EE), working on implementation in large technological projects across various sectors such as industry, government, financial services, consumer goods, and more.
 Companies such as Icatu Seguros, Ipiranga, ABInBev, and the Public Prosecutor's Office of Rio de Janeiro have benefited from our systems integration and API management strategies.
 Count on us to design, create, and manage your digital projects, achieve more agile mobile applications, develop new business models, monetize your digital venture, connect your ecosystem, and lead your company to market success!
-To learn more about systems integration, API management and security, and how all of this can help your business, [talk to our experts](/en/us/)We'll be happy to help you.
+To learn more about systems integration, API management and security, and how all of this can help your business, [talk to our experts](/en/contato/)We'll be happy to help you.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)'
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)'
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

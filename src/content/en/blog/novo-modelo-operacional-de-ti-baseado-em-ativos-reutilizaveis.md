@@ -1,6 +1,7 @@
 ---
 title: "The new IT operating model based on reusable assets."
-slug: "novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis"
+url: "/en/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
+lang: "en"
 date: "2019-06-25T14:30:52"
 modified: "2019-06-25T14:30:52"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The new IT operating model employs an approach whereby Central IT drives the production of reusable assets. And more importantly, it enables the consumption of these assets by teams within business segments to deliver digital initiatives. This model addresses the principles of production and consumption, but what is truly new is what is being produced […]"
 categories: ["plataformas-de-integracao"]
 tags: ["ativos-reutilizaveis", "escala-de-inovacao", "franchising", "novo-modelo-operacional-de-ti"]
-featuredImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
-wpId: 4445
-originalUrl: "https://vertigo.com.br/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2019/06/Novo-modelo-operacional-de-TI.jpg"
 seo:
   title: "Discover the IT operating model based on franchising principles."
   description: "With the new IT operating model, reusable assets are created so that other departments have autonomy. This helps to reduce the IT delivery gap."
   canonical: "https://vertigo.com.br/en/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/"
-  ogImage: "/wp-content/uploads/2019/06/Novo-modelo-operacional-de-TI.jpg"
+  ogImage: "2019/06/Novo-modelo-operacional-de-TI.jpg"
   robots: "index, follow"
 ---
 
@@ -31,13 +28,13 @@ Before discussing the topic, we would like to emphasize that this article is par
 
 In case you missed it, the first article addressed the topic " **IT Delivery Gap: The Challenges to Eliminating It** ," where we discussed the challenges companies are facing and the technological changes they need to undertake to remain competitive through delivery optimization.
 
-[Missed this article? No problem, just click here to read the full article.](/en/IT-delivery-gap/)
+[Missed this article? No problem, just click here to read the full article.](/en/gap-de-entrega-da-ti/)
 
 Below we will discuss in more detail a proposed structural redesign of IT. To do this, we will shed light on the following question: how can we reassess the model used and how is this transformation possible?
 
 ## **THE FOUNDATIONS OF THE FRANCHISE MODEL**
 
-![](/wp-content/uploads/2019/06/1-768x512-1.jpg)
+![](../../../assets/img/2019/06/1-768x512-1.jpg)
 We'll draw a parallel with a world-renowned company – McDonald's. This business, in many respects, pioneered the franchise business model.
 
 Your parent company has essential assets such as recipes, retail layouts, and marketing offerings. These assets are packaged for reuse by your franchisees, who in turn execute the plans autonomously.
@@ -71,7 +68,7 @@ Stay with us to understand how all this works in practice.
 
 ### **How should the new IT operating model function within the organization?**
 
-![](/wp-content/uploads/2019/06/3a.jpg)
+![](../../../assets/img/2019/06/3a.jpg)
 The idea is that, following the model of a franchise business, central IT should foster innovation throughout the organization. 
 To do this, she must create **reusable assets** and to enable process autonomy, instead of working on and delivering entire projects independently.
 
@@ -110,7 +107,7 @@ Furthermore, developers need to be able to make them available in projects. This
 
 One of the best aspects of this new operating model is this: the assets most useful to the rest of the company will rise to the top thanks to the active feedback from the consumption model. 
 This will happen in conjunction with usage metrics to inform the production model. The most useful reusable assets become the basis for various project products, which can then be completed more quickly.
-![](/wp-content/uploads/2019/06/2-1-768x514-1.jpg)
+![](../../../assets/img/2019/06/2-1-768x514-1.jpg)
 **mike hamilton**, **MuleSoft IT Director**, explains how this works in practice:
 
 First, he showed us where his company started: *“We took the entire list of business process projects that needed automation and decided to break them down into parts, then group the pieces into common services.”*
@@ -126,7 +123,7 @@ This would save the MuleSoft team, and any other team that had access to it, fro
 In the next article, we will talk about... **A shift in approach to business systems integration.**Explaining what is needed for this process to happen quickly, reducing the risk of impact on ongoing business operations.
 
 MuleSoft is the choice of the world's most innovative companies. Because, with the integrations made possible by MuleSoft's Anypoint Platform, companies can optimize their demands and increase their productivity and scalability. 
-Vertigo's expertise on the platform [MuleSoft](/en/mulesoft/) This has made us the company with the most successful case studies of implementing the tool in Brazil.  
+Vertigo's expertise on the platform [MuleSoft](/en/tag/mulesoft/) This has made us the company with the most successful case studies of implementing the tool in Brazil.  
 
 Subscribe to our blog to keep up with our content and learn more about the benefits of MuleSoft.
 **By filling out the form below**You have the opportunity to speak with one of our qualified experts and even request a live demonstration of the tool.

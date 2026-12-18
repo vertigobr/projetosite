@@ -1,28 +1,23 @@
 ---
 title: "Exclusive content"
-slug: "blog"
+url: "/en/blog/"
+lang: "en"
 date: "2025-11-26T21:50:23"
 modified: "2026-02-20T01:19:39"
 status: "publish"
 author: "admin"
 excerpt: "Stay up to date with content about technology and trends in digital transformation for businesses. Financial institutions that use AI agents to make credit decisions gain speed in lending and continuous insight into portfolio quality. Instead of relying on a static, calculated score… LEARN MORE AI agents operate on legacy systems through an integration layer […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 166578
-originalUrl: "https://vertigo.com.br/blog/"
-contentSource: "live-html"
-lang: "en"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+eyebrow: "BLOG"
+heading: "Exclusive content"
+heroImage: "site/bg/portais-dxp-para-setor-financeiro.png"
 seo:
   title: "Vertigo - Blog"
   description: "On the Vertigo blog, you can stay up-to-date on content about technology and trends in digital transformation for businesses."
   canonical: "https://vertigo.com.br/en/blog/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### BLOG
-
-# Exclusive content
 
 Stay up-to-date with content about technology and trends in digital transformation for businesses.
 
@@ -32,9 +27,9 @@ Stay up-to-date with content about technology and trends in digital transformati
 
 Financial institutions that use AI agents to make credit decisions gain speed in lending and continuous insight into portfolio quality. Instead of relying on a static, calculated score…
 
-[LEARN MORE](/en/AI-agents-in-credit-analysis/)
+LEARN MORE
 
-[](/en/AI-agents-in-credit-analysis/)
+
 
 ## AI Agents, Artificial Intelligence
 
@@ -42,9 +37,9 @@ Financial institutions that use AI agents to make credit decisions gain speed in
 
 AI agents operate on legacy systems through an integration layer that exposes core functions as controlled services, without altering the underlying code…
 
-[LEARN MORE](/en/AI-agents--legacy-systems--MCP-servers/)
+LEARN MORE
 
-[](/en/AI-agents--legacy-systems--MCP-servers/)
+
 
 ## AI Agents, IA
 
@@ -52,9 +47,9 @@ AI agents operate on legacy systems through an integration layer that exposes co
 
 This article was written by Vinicius Siani, CTO and CHRO of Vertigo….
 
-[LEARN MORE](/en/AI-and-people-management--upskilling--reskilling/)
+LEARN MORE
 
-[](/en/AI-and-people-management--upskilling--reskilling/)
+
 
 ## AI Agents, financial sector
 
@@ -62,9 +57,9 @@ This article was written by Vinicius Siani, CTO and CHRO of Vertigo….
 
 Financial compliance has reached a point where scale and rigor need to advance together. AI agents offer the opportunity to transform regulatory monitoring into a continuous operation…
 
-[LEARN MORE](/en/AI-financial-compliance-agents/)
+LEARN MORE
 
-[](/en/AI-financial-compliance-agents/)
+
 
 ## AI Agents, Insurance Sector
 
@@ -72,9 +67,8 @@ Financial compliance has reached a point where scale and rigor need to advance t
 
 Customer service carries an expectation that has grown faster than most operations can keep up with: immediate, contextualized responses without repeating information, on any channel…
 
-[LEARN MORE](/en/Conversational-AI-in-insurance-companies%3A-chatbot-vs.-autonomous-agent/)
+[LEARN MORE](/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
-[](/en/Conversational-AI-in-insurance-companies%3A-chatbot-vs.-autonomous-agent/)
 
 ## Vertigo
 
@@ -82,9 +76,8 @@ Customer service carries an expectation that has grown faster than most operatio
 
 In accordance with the provisions of Law 14.611 of July 3, 2023, Vertigo publishes the Transparency and Pay Equity Report between Women and Men regarding…
 
-[LEARN MORE](/en/Transparency-report-on-equal-pay--2nd-semester-2026/)
+[LEARN MORE](/en/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
 
-[](/en/Transparency-report-on-equal-pay--2nd-semester-2026/)
 
 ## AI Agents, IA, Insurance Sector
 
@@ -92,9 +85,8 @@ In accordance with the provisions of Law 14.611 of July 3, 2023, Vertigo publish
 
 Open Insurance expands the volume and complexity of data that insurers, banks, and cooperatives need to exchange in a standardized and secure way. The more institutions that participate in the ecosystem, the greater…
 
-[LEARN MORE](/en/open-insurance-AI-agents-regulatory-data/)
+[LEARN MORE](/en/open-insurance-agentes-de-ia-dados-regulatorios/)
 
-[](/en/open-insurance-AI-agents-regulatory-data/)
 
 ## IA, Team Topologies
 
@@ -102,17 +94,15 @@ Open Insurance expands the volume and complexity of data that insurers, banks, a
 
 Redesigning squads and platforms solves the first bottleneck any large-scale company faces when investing in AI: coordination between teams no longer consumes the time that…
 
-[LEARN MORE](/en/Team-topologies-in-practice%3A-the-operating-model-that-supports-the-adoption-of-AI./)
+[LEARN MORE](/en/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/)
 
-[](/en/Team-topologies-in-practice%3A-the-operating-model-that-supports-the-adoption-of-AI./)
 
 # Team Topologies: The Forgotten Prerequisite for Scaling AI
 
 Investment in technology by Brazilian companies has grown consistently in recent years, driven by the race to adopt AI. Teams have gained access to code co-pilots, platforms, and more.
 
-[LEARN MORE](/en/Team-topologies%3A-the-forgotten-prerequisite-for-scaling-IA./)
+[LEARN MORE](/en/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)
 
-[](/en/Team-topologies%3A-the-forgotten-prerequisite-for-scaling-IA./)
 
 1
 

@@ -1,5 +1,6 @@
 // getStaticPaths compartilhados pelas rotas em português (raiz) e em inglês (/en/).
 import { CUSTOM_ROUTES, PER_PAGE, casesOf, categoryNames, isPublished, pagesOf, pathOf, postsOf, sortPosts, toParam } from "./routes";
+import { thumbUrl } from "./img";
 import type { Lang } from "./i18n";
 
 const strip = (lang: Lang, path: string) => (lang === "en" ? path.replace(/^\/en(?=\/)/, "") : path);
@@ -42,12 +43,28 @@ export async function casePaths(lang: Lang) {
 /** Índice estático da busca do blog. */
 export async function blogSearch(lang: Lang) {
   const posts = sortPosts(await postsOf(lang));
-  const index = posts.map((p) => ({
+  const index = await Promise.all(posts.map(async (p) => ({
     t: p.data.title,
     u: pathOf(p),
     e: (p.data.excerpt ?? "").slice(0, 220),
     c: categoryNames(p.data.categories, { lang }).join(", "),
-    i: p.data.featuredImage,
-  }));
+    i: p.data.featuredImage ? await thumbUrl(p.data.featuredImage) : undefined,
+  })));
   return new Response(JSON.stringify(index), { headers: { "Content-Type": "application/json" } });
 }
+
+/** Páginas fixas que existem nos dois idiomas: / (pt) e /en/ (en). O idioma segue vindo da URL (langOf). */
+export const langPaths = () => [{ params: { lang: undefined } }, { params: { lang: "en" } }];
+
+type WithParams = { params: Record<string, string | undefined> };
+/** Rotas com parâmetros próprios nos dois idiomas: pt na raiz (lang indefinido) e en em /en/. */
+export const bothLangs = <T extends WithParams>(paths: (lang: Lang) => T[] | Promise<T[]>) => async () => [
+  ...(await paths("pt")).map((r) => ({ ...r, params: { ...r.params, lang: undefined as string | undefined } })),
+  ...(await paths("en")).map((r) => ({ ...r, params: { ...r.params, lang: "en" as string | undefined } })),
+];
+
+/** Catch-all na raiz: o slug do inglês leva o prefixo en/. */
+export const contentAllPaths = async () => [
+  ...(await contentPaths("pt")),
+  ...(await contentPaths("en")).map((r) => ({ ...r, params: { slug: `en/${r.params.slug}` } })),
+];

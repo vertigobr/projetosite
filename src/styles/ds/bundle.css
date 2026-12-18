@@ -1,0 +1,82 @@
+/* @import do Google Fonts removido: a fonte é self-hosted em tokens.css. */
+/* ── styles.css ── */
+/* Vertigo Design System — global entry point. Consumers link this one file. Imports only. */
+/* ── fonts ── */
+/* Google Sans Flex — open-source (SIL OFL) successor of Product Sans, the brand book's typeface (§3.3).
+   Loaded from Google Fonts first (variable weight 300–900); if Google Fonts is unreachable the stack falls
+   to "Google Sans Flex Embedded", the same font shipped in fonts/ (declared by tokens.json). Italics are
+   synthesized. Never substitute Inter/DM Sans. */
+/* ── styles.css ── */
+
+/* ── tokens/colors.css ── */
+/* Vertigo — Color tokens. Core palette LOCKED (brand book §3.1). Tints/neutrals/semantics DRAFT. */
+:root{
+}
+/* ── styles.css ── */
+
+/* ── tokens/typography.css ── */
+/* Vertigo — Typography tokens. Google Sans Flex everywhere. Titles Medium/Bold, body Regular/Light. */
+:root{   /* @kind font */
+
+  /* Type scale (base 16px) — size / line-height / tracking */
+  --fs-display:56px;   --lh-display:60px;   --tr-display:-0.02em; /* @kind font */
+  --fs-h1:40px;        --lh-h1:46px;        --tr-h1:-0.01em; /* @kind font */
+  --fs-h2:32px;        --lh-h2:40px;        --tr-h2:-0.01em; /* @kind font */
+  --fs-h3:24px;        --lh-h3:32px;        --tr-h3:0; /* @kind font */
+  --fs-h4:20px;        --lh-h4:28px;        --tr-h4:0; /* @kind font */
+  --fs-body-lg:18px;   --lh-body-lg:28px;
+  --fs-body:16px;      --lh-body:24px;
+  --fs-body-sm:14px;   --lh-body-sm:20px;
+  --fs-caption:12px;   --lh-caption:16px;   --tr-caption:0.01em; /* @kind font */
+  --fs-overline:12px;  --lh-overline:16px;  --tr-overline:0.08em; /* @kind font */
+}
+/* ── styles.css ── */
+
+/* ── tokens/spacing.css ── */
+/* Vertigo — Spacing & layout tokens (draft, 4px base). */
+:root{
+}
+/* ── styles.css ── */
+
+/* ── tokens/radius-elevation.css ── */
+/* Vertigo — Radius, borders, elevation, motion (draft). Soft but controlled; cool-tinted shadows. */
+:root{ /* @kind other */
+}
+/* ── styles.css ── */
+
+/* ── tokens/fonts.css ── */
+
+/* ── tokens/colors.css ── */
+
+/* ── tokens/typography.css ── */
+
+/* ── tokens/spacing.css ── */
+
+/* ── tokens/radius-elevation.css ── */
+
+
+/* ── components: Card, Tabs, Dialog, CopyBlock ── */
+.vtg-card{display:flex;flex-direction:column;box-sizing:border-box;background:var(--surface-card);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);font-family:var(--font-sans);color:var(--text-body);text-align:left;transition:box-shadow var(--dur-standard) var(--ease-standard),transform var(--dur-standard) var(--ease-standard),background-color var(--dur-micro) var(--ease-standard),border-color var(--dur-micro) var(--ease-standard)}
+.vtg-card--accent{border-left:4px solid var(--vtg-card-accent)}
+.vtg-card--interactive{cursor:pointer}
+.vtg-card--interactive:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+[data-theme="dark"] .vtg-card--interactive:hover{transform:none;box-shadow:none;background:var(--surface-accent);border-color:var(--border-default)}
+[data-theme="dark"] .vtg-card--accent.vtg-card--interactive:hover{border-left-color:var(--vtg-card-accent)}
+.vtg-card--interactive:focus-visible{outline:3px solid var(--focus-ring);outline-offset:2px}
+.vtg-tabs{display:flex;gap:var(--space-6);border-bottom:1px solid var(--border-subtle);overflow-x:auto}
+.vtg-tab{all:unset;box-sizing:border-box;cursor:pointer;flex:none;font:var(--text-type-body-sm);font-weight:var(--fw-medium);color:var(--text-muted);padding:var(--space-3) 0;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color var(--dur-micro) var(--ease-standard)}
+.vtg-tab:hover{color:var(--text-strong)}
+.vtg-tab[aria-selected="true"]{color:var(--text-strong);border-bottom-color:var(--text-accent)}
+.vtg-tab:focus-visible{outline:3px solid var(--focus-ring);outline-offset:2px;border-radius:var(--radius-sm)}
+.vtg-tab:disabled{cursor:default;opacity:.5}
+.vtg-dialog{border:0;padding:var(--space-6);border-radius:var(--radius-lg);background:var(--surface-card);color:var(--text-body);box-shadow:var(--shadow-lg);font-family:var(--font-sans);max-height:calc(100vh - 64px)}
+.vtg-dialog::backdrop{background:rgba(16,24,32,0.6)}
+.vtg-icon-button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--space-1);height:32px;min-width:32px;padding:0 var(--space-1);border-radius:var(--radius-sm);color:var(--text-muted);transition:background-color var(--dur-micro) var(--ease-standard),color var(--dur-micro) var(--ease-standard)}
+.vtg-icon-button:hover{background:var(--surface-accent);color:var(--text-strong)}
+.vtg-icon-button:focus-visible{outline:3px solid var(--focus-ring);outline-offset:1px}
+.vtg-icon-button.is-done{color:var(--text-accent)}
+.vtg-copy{position:relative}
+.vtg-copy pre{margin:0;background:var(--surface-subtle);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:var(--space-4);padding-right:var(--space-12);font:var(--text-type-body-sm);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--text-body)}
+.vtg-copy .vtg-icon-button{position:absolute;top:var(--space-2);right:var(--space-2)}
+.vtg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion: reduce){.vtg-card,.vtg-tab,.vtg-icon-button{transition:none}.vtg-card--interactive:hover{transform:none}}

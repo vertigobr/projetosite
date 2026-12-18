@@ -1,6 +1,7 @@
 ---
 title: "What is DevOps?"
-slug: "o-que-e-devops"
+url: "/en/o-que-e-devops/"
+lang: "en"
 date: "2018-04-16T14:20:51"
 modified: "2018-04-16T14:20:51"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "\" What is DevOps ?\" is a more difficult question to answer than it seems at first glance. But it is possible to point out several objectives of DevOps practice: speed and quality in delivering value, extensive use of automation for building and testing, reduction of application downtime , elimination of friction between developers and […]"
 categories: ["blog", "devops"]
 tags: ["definicao-de-devops", "devops", "docker", "o-que-e-devops", "significado-de-devops", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/04/O-que-e-DevOps_-.png"
-wpId: 2071
-originalUrl: "https://vertigo.com.br/o-que-e-devops/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2018/04/O-que-e-DevOps_-.png"
 seo:
   title: "What is DevOps? It's time to understand this innovative concept!"
   description: "In our content, you'll learn the meaning of DevOps in a simple way. Furthermore, we'll give you an overview of how complicated the old way of producing technology was. Learn with us about the goals of the practice and the implementation steps. Dive into the DevOps universe with us!"
   canonical: "https://vertigo.com.br/en/o-que-e-devops/"
-  ogImage: "/wp-content/uploads/2018/04/O-que-e-DevOps_-.png"
+  ogImage: "2018/04/O-que-e-DevOps_-.png"
   robots: "index, follow"
 ---
 
@@ -45,7 +42,7 @@ Do you remember when we talked about the problematic waterfall development model
 
 **DevOps practices** have several guidelines: Some utilize tools that facilitate collaboration and continuous integration between Development and Infrastructure. We have created a diagram below that briefly illustrates the adoption of DevOps, but throughout our content we will explain interesting points to consider when adopting the practice. Check it out below.
 
-### **![](/wp-content/uploads/2018/04/MATURIDADE-DEVOPS-2-e1549546222599-1024x504-1.png)**
+### **![](../../../assets/img/2018/04/MATURIDADE-DEVOPS-2-e1549546222599-1024x504-1.png)**
 
 ### **Configuration Management/Provisioning**
 
@@ -57,7 +54,7 @@ Programs like Puppet Lab, SaltStack, and Ansible allow for monitoring the operat
 
 Orchestration also focuses on having an agile infrastructure that allows for changes and is scalable. Docker containers and their orchestrators help build, deliver, and run any application in any environment, regardless of where it is deployed. This results in agility, control and versioning, better team interaction, and a much more resilient environment.
 
-[Click here to learn more about Docker. We have great content on the subject.](/en/What-is-Docker/)
+[Click here to learn more about Docker. We have great content on the subject.](/en/o-que-e-docker/)
 
 Examples of tools include Docker and Kubernetes. These tools allow for cluster administration and scaling, facilitate infrastructure deployment, and make it easier to create "disposable" environments (which can be destroyed or created without side effects).
 
@@ -105,14 +102,14 @@ We are reaching the end of our content, hoping that it has been as beneficial fo
 
 On our blog we have other articles that touch on this subject. Below we'll suggest some interesting reading:
 
-[Modernizing applications: Why DevOps and Containers are for everyone.](/en/Modernizing-applications-because-DevOps-and-containers-are-for-everyone./?utm_source=post&utm_medium=post&utm_campaign=Oque_DevOps&utm_term=DevOps&utm_content=post)
+[Modernizing applications: Why DevOps and Containers are for everyone.](/en/modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos/?utm_source=post&utm_medium=post&utm_campaign=Oque_DevOps&utm_term=DevOps&utm_content=post)
 
-[Why you need to adopt Docker now.](/en/Why-you-need-to-adopt-Docker-right-now./?utm_source=post&utm_medium=post&utm_campaign=Oque_DevOps&utm_term=DevOps&utm_content=post)
+Why you need to adopt Docker now.
 
 * * *
 
 Stay up-to-date with our blog articles and subscribe to our newsletter. Just scroll to the bottom of this page. Feel free to comment below and on our social media. We have some material for you! **By clicking on the image below, you can check out the potential of Docker EE and see a great case study from the insurance company MetLife.** Enjoy!
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](../../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!

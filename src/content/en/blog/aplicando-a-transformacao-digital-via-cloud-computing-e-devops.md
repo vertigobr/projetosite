@@ -1,6 +1,7 @@
 ---
 title: "Applying Digital Transformation via Cloud Computing and DevOps"
-slug: "aplicando-a-transformacao-digital-via-cloud-computing-e-devops"
+url: "/en/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
+lang: "en"
 date: "2021-11-25T12:24:27"
 modified: "2021-11-25T12:24:27"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The combination of Cloud Computing and DevOps is already present in a large portion of IT projects. This trend continues to grow, as the advantages of adopting these solutions become increasingly clear and defined. Companies that implement Digital Transformation benefit their IT teams by increasing the speed of application development and meeting deadlines, thus addressing […]"
 categories: ["cloud-native", "devops"]
 tags: ["cloud", "cloud-native", "devops"]
-featuredImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+featuredImage: "2021/11/DevOps_Cloud.png"
 featuredImageAlt: "DevOps e Cloud Computing."
-wpId: 157820
-originalUrl: "https://vertigo.com.br/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Applying Digital Transformation via Cloud Computing and DevOps -"
   description: "See how Cloud Computing and DevOps work side-by-side to maximize the results of your business's Digital Transformation. Read on."
   canonical: "https://vertigo.com.br/en/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
-  ogImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+  ogImage: "2021/11/DevOps_Cloud.png"
   robots: "index, follow"
 ---
 
@@ -34,11 +31,11 @@ We also highlight the important role of DevOps amidst this key shift in how Clou
 
 **Read more**
 
-- [DevOps: Is your company ready to implement it?](/en/Is-your-company-prepared-to-implement-DevOps/)
+- DevOps: Is your company ready to implement it?
 
 ## The reality of computing has changed.
 
-Adopting [DevOps](/en/DevOps-and-Kubernetes%3A-an-efficient-and-complementary-duo./) allows for faster communication between development teams, enabling them to respond to customer needs more easily.
+Adopting [DevOps](/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/) allows for faster communication between development teams, enabling them to respond to customer needs more easily.
 
 The bottleneck that plagued both sectors for years can now be overcome through the adoption of best practices, which further increase the agility of processes and the analysis of delivery results.
 
@@ -78,7 +75,7 @@ Therefore, DevOps becomes much more powerful when applied alongside Cloud Comput
 
 ## Is your company ready for cloud computing?
 
-Does your company already have its own infrastructure to implement DevOps alongside Cloud Computing? Take the [cloud-native maturity test](/en/cloud-native-assessment/?_fs=c0277692-98ec-4cf1-aa78-6dcd13a14aba) and see what stage your company is at.
+Does your company already have its own infrastructure to implement DevOps alongside Cloud Computing? Take the cloud-native maturity test and see what stage your company is at.
 
 Implementing Digital Transformation through cloud solutions increases the productivity of development teams and simplifies their maintenance.
 
@@ -88,10 +85,10 @@ Great leaders have the opportunity to implement a new culture, practices, and to
 
 Vertigo Tecnologia has been known for innovating and helping leaders of large companies achieve success through Digital Transformation for over 20 years.
 
-To achieve cloud security, Hashicorp's [Vault solution](/en/partnerships/hashicorp/) enables the implementation of access and permission policies in your applications, as well as the creation of encrypted keys for data protection.
+To achieve cloud security, Hashicorp's [Vault solution](/en/parceiros/) enables the implementation of access and permission policies in your applications, as well as the creation of encrypted keys for data protection.
 
 Speak with our team of experts and start planning your company's future. We are ready to be the right-hand partner for companies that aspire to stand out in a competitive market.
 
 **Read also**
 
-- [Cloud Native – 6 major mistakes when migrating your infrastructure to the cloud](/en/Cloud-Native%3A-6-main-mistakes-when-migrating-your-infrastructure-to-the-cloud./)
+- [Cloud Native – 6 major mistakes when migrating your infrastructure to the cloud](/en/cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem/)

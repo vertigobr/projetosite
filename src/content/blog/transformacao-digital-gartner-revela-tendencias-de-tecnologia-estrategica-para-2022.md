@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital: Gartner revela tendências de tecnologia estratégica para 2022"
-slug: "transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022"
+url: "/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
+lang: "pt"
 date: "2022-01-11T14:39:24"
 modified: "2022-01-11T14:39:24"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "O ano de 2022 já chegou e com ele novas oportunidades de impulsionar a Transformação Digital do seu negócio. A Gartner, empresa especializada em consultorias de tecnologias, mapeou as principais tendências para o setor. Preparamos esse artigo com 12 tendências estratégicas que vão auxiliar os líderes de empresas a buscarem o crescimento, digitalização e eficiência […]"
 categories: ["transformacao-digital", "trends"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
+featuredImage: "2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
 featuredImageAlt: "Vejas as tendências de tecnologias mapeadas pela Gartner."
-wpId: 157906
-originalUrl: "https://vertigo.com.br/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
-contentSource: "rest"
 seo:
   title: "Transformação Digital: Gartner revela tendências de tecnologia estratégica para 2022 - Vertigo"
   description: "Veja as principais tendências de tecnologia para 2022, mapeadas pela Gartner. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
-  ogImage: "/wp-content/uploads/2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
+  ogImage: "2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
   robots: "index, follow"
 ---
 
@@ -68,7 +66,7 @@ As plataformas cloud native são tecnologias que permitem construir novas arquit
 
 As plataformas cloud native aprimoram a abordagem tradicional de migração de uma estrutura para a nuvem, que por muitas vezes resulta em um processo não eficiente e falha em aproveitar os benefícios da computação em nuvem e adiciona complexidade à manutenção.
 
-Você pode conhecer mais sobre soluções cloud native, através desse [link](/solucoes/cloud_native/).
+Você pode conhecer mais sobre soluções cloud native, através desse [link](/solucoes/).
 
 **5 – Aplicações compositivas (Composable Applications)**
 

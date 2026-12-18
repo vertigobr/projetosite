@@ -1,6 +1,7 @@
 ---
 title: "Material Liferay DXP – 7 Casos de Uso Comuns"
-slug: "material-liferay-dxp-7-casos-de-uso-comuns"
+url: "/material-liferay-dxp-7-casos-de-uso-comuns/"
+lang: "pt"
 date: "2024-09-23T11:17:15"
 modified: "2024-09-23T11:17:15"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Confira a seguir o material 7 Casos de Uso Comuns em Liferay DXP, disponibilizado pela Vertigo Tecnologia em parceria com a Liferay. Como as empresas usam DXPs? Por mais de uma década, vimos empresas aproveitarem os recursos e a flexibilidade do Liferay DXP para se transformarem em negócios verdadeiramente digitais. Embora as DXPs sejam reconhecidamente […]"
 categories: ["liferay"]
 tags: ["liferay", "liferay-dxp"]
-featuredImage: "/wp-content/uploads/2024/09/7-Casos-comuns-de-uso-liferay.jpg"
+featuredImage: "2024/09/7-Casos-comuns-de-uso-liferay.jpg"
 featuredImageAlt: "Liferay DXP, 7 casos para usar"
-wpId: 164402
-originalUrl: "https://vertigo.com.br/material-liferay-dxp-7-casos-de-uso-comuns/"
-contentSource: "rest"
 seo:
   title: "Material Liferay DXP - 7 Casos de Uso Comuns - Vertigo"
   description: "Veja o material que demonstra os 7 casos de uso mais comuns do Liferay DXP. Garanta um portal institucional moderno e seguro."
   canonical: "https://vertigo.com.br/material-liferay-dxp-7-casos-de-uso-comuns/"
-  ogImage: "/wp-content/uploads/2024/09/7-Casos-comuns-de-uso-liferay.jpg"
+  ogImage: "2024/09/7-Casos-comuns-de-uso-liferay.jpg"
   robots: "index, follow"
 ---
 
@@ -39,7 +37,7 @@ Com uma solução unificada para seus clientes:
 - Ofereça experiências personalizadas de acordo com o comportamento, funções e preferências do público.
 - Integre sistemas e serviços existentes para oferecer uma experiência simplificada ao cliente.
 
-[![Case de sucesso Vertigo Tecnologia Multinacional de gás](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Case de sucesso Vertigo Tecnologia Multinacional de gás](../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## **Tornando a experiência do cliente mais fácil**
 
@@ -122,7 +120,6 @@ Os parceiros de canal não precisam ser um personagem secundário negligenciado.
 - O suporte a grandes redes globais com funções granulares e permissões.
 - O incentivo à sua adoção, com experiências fáceis de autoatendimento.
 
-[![Case Vertigo Tecnologia - Banner Higiene Pessoal](/wp-content/uploads/2024/09/banner_case_higiene_pessoal.jpg)](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
 ## **Um parceiro para o sucesso**
 
@@ -147,13 +144,12 @@ As empresas precisam ser capazes de criar rapidamente as experiências personali
 
 A AGIA acredita que o seguro e os benefícios que oferecem a cada um de seus 30 milhões de clientes precisam ser personalizados para suas necessidades individuais. No entanto, essa filosofia não se estendeu às experiências digitais que a empresa proporcionava. Seus sistemas existentes eram incapazes de fornecer o mesmo nível de flexibilidade e personalização para as experiências digitais da empresa.
 
-Para superar esse desafio, a AGIA usou o [Liferay](/liferay-dxp-para-seguradoras/) para:
+Para superar esse desafio, a AGIA usou o Liferay para:
 
 - Reduzir os custos de manutenção e suporte com sites facilmente personalizáveis, mesmo para usuários corporativos.
 - Melhorar a usabilidade do site, tornando a experiência simples e otimizada.
 - Lançar mais de 300 sites em apenas 9 meses.
 
-[![vertigo tecnologia case instituição publica rj ](/wp-content/uploads/2024/09/Case_vertigo_instituicao_rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## **Portais de Campus**
 
@@ -185,7 +181,7 @@ Através de soluções de negócio e tecnologia, a empresa visa a causar um impa
 
 Para mais informações,  sobre os cases citados, baixe o material completo no banner abaixo.
 
-[![case de sucesso vertigo liferay](/wp-content/uploads/2024/09/banner_7_casos_comuns_liferay.jpg)](https://materiais.vertigo.com.br/ebook-7-casos-de-uso-comum-em-liferay)
+[![case de sucesso vertigo liferay](../../assets/img/2024/09/banner_7_casos_comuns_liferay.jpg)](https://materiais.vertigo.com.br/ebook-7-casos-de-uso-comum-em-liferay)
 
 ## **Como implementar Liferay DXP na minha empresa?**
 

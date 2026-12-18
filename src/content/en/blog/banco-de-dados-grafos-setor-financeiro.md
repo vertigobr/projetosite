@@ -1,6 +1,7 @@
 ---
 title: "Graph databases in the financial sector: how are they used?"
-slug: "banco-de-dados-grafos-setor-financeiro"
+url: "/en/banco-de-dados-grafos-setor-financeiro/"
+lang: "en"
 date: "2024-01-24T09:38:23"
 modified: "2026-02-02T20:36:22"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Do you know how graph databases are used in the financial sector? Within large institutions that play a crucial role in the global economy, managing transactions, investments, and monetary resources, having a solution that provides structure and security for operations is fundamental. Therefore, to optimize their operations and offer efficient services, financial institutions have extensively […]"
 categories: ["banco-de-dados"]
 tags: ["banco-de-dados-em-grafos", "grafos", "neo4j", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/02/banco-de-dados-grafos-setor-financeiro.png"
-wpId: 163284
-originalUrl: "https://vertigo.com.br/banco-de-dados-grafos-setor-financeiro/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/banco-de-dados-grafos-setor-financeiro.png"
 seo:
   title: "Graph databases in the financial sector: how are they used? - Vertigo"
   description: "Discover how graph databases are used in the financial sector and how they contribute to security."
   canonical: "https://vertigo.com.br/en/banco-de-dados-grafos-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/banco-de-dados-grafos-setor-financeiro.png"
+  ogImage: "2026/02/banco-de-dados-grafos-setor-financeiro.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +24,7 @@ Graph databases are fundamental tools that enable the storage, organization, and
 
 ## Databases in the financial sector: see which ones are used.
 
-**Graph databases:** when we talk about graph databases in the financial sector, the relationship between entities, such as customers, transactions, and assets, can be complex and highly interconnected. Therefore, [graph databases](/en/Graph-databases%3A-what-are-they-and-what-are-the-advantages-for-your-business/) are used to represent and analyze these relationships, facilitating fraud detection, risk management, and offering valuable insights into market behavior.
+**Graph databases:** when we talk about graph databases in the financial sector, the relationship between entities, such as customers, transactions, and assets, can be complex and highly interconnected. Therefore, graph databases are used to represent and analyze these relationships, facilitating fraud detection, risk management, and offering valuable insights into market behavior.
 
 **Relational databases:** the financial sector makes extensive use of relational database management systems. This is because they provide efficient organizational structures, such as tables and relations, allowing for the interconnection and analysis of complex data. These databases are essential for applications that demand referential integrity and consistency.
 
@@ -37,7 +34,7 @@ Graph databases are fundamental tools that enable the storage, organization, and
 
 ## Graph databases are useful for relating financial data; check it out.
 
-[Graph databases](/en/Graph-databases%3A-5-advantages-over-relational-databases./) are useful for identifying relationships between financial data due to several distinct characteristics:
+[Graph databases](/en/banco-de-dados-em-grafos-5-vantagens-sobre-o-relacional/) are useful for identifying relationships between financial data due to several distinct characteristics:
 
 **Modeling complex relationships:** graphs allow for the efficient representation and analysis of complex relationships between financial entities, transactions, and assets, which is important for identifying patterns and suspicious connections in financial transaction data.
 
@@ -55,4 +52,4 @@ Vertigo Tecnologia has been operating in the technology market for over 20 years
 
 In 2023, we established a new partnership with Neo4j, a well-established company known worldwide for its expertise in graph databases, generating significant analytical capabilities and improved management of stored data.
 
-Therefore, if you are considering using databases in the financial sector, Vertigo Tecnologia is the ideal partner to help you. Integrate your database securely and efficiently. Talk to our [sales team](/en/us/) ; we are ready to answer your questions.
+Therefore, if you are considering using databases in the financial sector, Vertigo Tecnologia is the ideal partner to help you. Integrate your database securely and efficiently. Talk to our [sales team](/en/contato/) ; we are ready to answer your questions.

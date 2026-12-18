@@ -1,6 +1,7 @@
 ---
 title: "Plataformas de Experiência Digital – Tudo o que você precisa saber sobre as DXPs"
-slug: "plataformas-de-experiencia-digital-dxps"
+url: "/plataformas-de-experiencia-digital-dxps/"
+lang: "pt"
 date: "2018-09-24T11:11:45"
 modified: "2018-09-24T11:11:45"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "As Plataformas de Experiência Digital (DXP Platform) são uma evolução das Plataformas de Portais e dos ainda tradicionais Sistemas de Gerenciamento de Conteúdo (CMS). São uma resposta tecnológica à crescente demanda por personalização na experiência do usuário e também por uma maior gestão ponta a ponta da jornada online do cliente. Toda vez que você acessa […]"
 categories: ["blog", "gestao-de-performance-digital", "plataformas-digitais"]
 tags: ["liferay-dxp-7-1", "plataforma-de-experiencia-digital", "plataforma-de-portal", "plataforma-dxp"]
-featuredImage: "/wp-content/uploads/2018/09/dxp2.png"
-wpId: 2976
-originalUrl: "https://vertigo.com.br/plataformas-de-experiencia-digital-dxps/"
-contentSource: "rest"
+featuredImage: "2018/09/dxp2.png"
 seo:
   title: "Você sabe o que são Plataformas de Experiência Digital (DXP Platform)?"
   description: "As Plataformas de Experiência Digital (DXP Platform), são uma evolução das Plataformas de Portais e dos ainda tradicionais Sistema de Gerenciamento de Conteúdo (CMS). Confira aqui tudo o que você precisa saber sobre Plataformas DXP e o que podem fazer pelo seu negócio."
   canonical: "https://vertigo.com.br/plataformas-de-experiencia-digital-dxps/"
-  ogImage: "/wp-content/uploads/2018/09/dxp2.png"
+  ogImage: "2018/09/dxp2.png"
   robots: "index, follow"
 ---
 
@@ -50,7 +48,7 @@ Já é esperado por parte do usuário que uma empresa possa apresentar soluçõe
 
 As DXPs (Digital Experience Platforms) têm na sua natureza a função de integrar todas as partes interessadas do negócio, proporcionando ao usuário uma experiência agradável e segura.
 
-A [Liferay](/liferay), empresa líder no quadrante mágico Gartner de DXP Platform, tem o lema *“Make the real digital transformation happen”*. Isto porque a utilização de uma plataforma DXP pode causar uma verdadeira transformação das operações de negócios da empresa. Uma plataforma DXP ajuda a colocar o cliente no centro da estratégia e ter uma visão muito mais completa do perfil do cliente, das suas expectativas e comportamentos.
+A [Liferay](/tag/liferay/), empresa líder no quadrante mágico Gartner de DXP Platform, tem o lema *“Make the real digital transformation happen”*. Isto porque a utilização de uma plataforma DXP pode causar uma verdadeira transformação das operações de negócios da empresa. Uma plataforma DXP ajuda a colocar o cliente no centro da estratégia e ter uma visão muito mais completa do perfil do cliente, das suas expectativas e comportamentos.
 
 Em uma apresentação chamada “More Than Meets the Eye: Partnering Strategies for Real Digital Transformation”, Forrester, a analista Liz Herbet diz que:
 

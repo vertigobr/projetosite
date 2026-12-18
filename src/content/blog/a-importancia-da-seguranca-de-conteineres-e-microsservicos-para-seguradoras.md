@@ -1,6 +1,7 @@
 ---
 title: "A importância da segurança de contêineres e microsserviços para seguradoras"
-slug: "a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras"
+url: "/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
+lang: "pt"
 date: "2020-11-19T13:33:20"
 modified: "2020-11-19T13:33:20"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A responsabilidade pela segurança dos sistemas está, cada vez mais, nas mãos dos times de produto e seus engenheiros de DevSecOps, pois possuem uma visão ampla da arquitetura dos sistemas e das esteiras usadas ​​para implantar contêineres e microsserviços. Essa tendência deve ser levada em conta, pois uma boa estratégia DevSecOps torna a entrega, operação […]"
 categories: ["microsservicos"]
 tags: ["api", "cloud", "devops", "devsecops", "hashicorp", "microsservicos", "seguradoras", "seguros", "vault"]
-featuredImage: "/wp-content/uploads/2020/11/seguranca-conteiner-microsservicos.png"
-wpId: 5351
-originalUrl: "https://vertigo.com.br/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
-contentSource: "rest"
+featuredImage: "2020/11/seguranca-conteiner-microsservicos.png"
 seo:
   title: "A importância da segurança de contêineres e microsserviços para seguradoras - Vertigo"
   description: "Uma ótima solução para promover a segurança em seus contêineres e microsserviços é o Vault, ferramenta da Hashicorp utilizada em projetos pela Vertigo."
   canonical: "https://vertigo.com.br/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/"
-  ogImage: "/wp-content/uploads/2020/11/seguranca-conteiner-microsservicos.png"
+  ogImage: "2020/11/seguranca-conteiner-microsservicos.png"
   robots: "index, follow"
 ---
 
@@ -134,7 +132,6 @@ Há controle rígido do acesso a segredos e chaves de criptografia por meio da a
 **Gestão de segredos:** armazena, acessa e distribui segredos dinâmicos, como tokens, senhas, certificados e chaves de criptografia, de maneira centralizada.
 **Proteção de dados:** mantêm seguros os dados das aplicações com gerenciamento centralizado de chaves e [APIs.](/como-fazer-api-uma-de-sucesso/)
 
-[![](/wp-content/uploads/2020/11/1534364757-vault-black-back.png)](https://www.datocms-assets.com/2885/1543956852-vault-v1-0-ui-opt.mp4)
 
 ## Princípios do Hashicorp Vault
 
@@ -152,6 +149,6 @@ Conte com expertise da Vertigo para ajudá-lo a adotar uma esteira de conteineri
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

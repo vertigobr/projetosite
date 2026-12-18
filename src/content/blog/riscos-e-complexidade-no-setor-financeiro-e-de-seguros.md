@@ -1,6 +1,7 @@
 ---
 title: "Riscos e complexidade no setor financeiro e de seguros: como transformar segurança em vantagem competitiva"
-slug: "riscos-e-complexidade-no-setor-financeiro-e-de-seguros"
+url: "/riscos-e-complexidade-no-setor-financeiro-e-de-seguros/"
+lang: "pt"
 date: "2025-09-03T14:37:52"
 modified: "2025-09-03T14:37:52"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "O setor financeiro e de seguros atravessa uma transformação decisiva. A chegada de regulamentações que estimulam abertura de dados, como Open Finance e Open Insurance, redefine a forma como as instituições interagem com clientes e parceiros. Esse movimento amplia a competição, fomenta novos modelos de negócios e fortalece a centralidade do cliente, mas também expõe […]"
 categories: ["devsecops", "platform-engineering", "seguranca-digital"]
 tags: ["api", "banco-de-dados-em-grafos", "setor-de-seguros", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
+featuredImage: "2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
 featuredImageAlt: "Setor financeiro e setor de seguros, oportunidades"
-wpId: 166172
-originalUrl: "https://vertigo.com.br/riscos-e-complexidade-no-setor-financeiro-e-de-seguros/"
-contentSource: "rest"
 seo:
   title: "Riscos e complexidade no setor financeiro e de seguros"
   description: "Segurança no setor financeiro e de seguros: saiba como a Vertigo Tecnologia usa grafos e governança para transformar desafios em crescimento."
   canonical: "https://vertigo.com.br/riscos-e-complexidade-no-setor-financeiro-e-de-seguros/"
-  ogImage: "/wp-content/uploads/2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
+  ogImage: "2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
   robots: "index, follow"
 ---
 

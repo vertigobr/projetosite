@@ -1,6 +1,7 @@
 ---
 title: "Principais considerações ao avaliar uma plataforma Kubernetes para sua empresa"
-slug: "principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa"
+url: "/principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa/"
+lang: "pt"
 date: "2021-03-24T11:24:23"
 modified: "2021-03-24T11:24:23"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O Kubernetes está revolucionando a forma como as organizações executam aplicações. Esse sistema de orquestração de contêineres traz velocidade, flexibilidade e confiabilidade para as equipes de desenvolvimento e operações. Pensando nisso, como selecionar as tecnologias certas para a sua empresa e quais recursos são realmente importantes para o negócio? Ao longo dos nossos anos de […]"
 categories: ["transformacao-cloud-native"]
 tags: ["gitops", "kubernetes", "openshift", "transformacao-cloud-native", "transformacao-digital", "weave-kubernetes", "weaveworks", "wpk"]
-featuredImage: "/wp-content/uploads/2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
-wpId: 5499
-originalUrl: "https://vertigo.com.br/principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa/"
-contentSource: "rest"
+featuredImage: "2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
 seo:
   title: "Principais considerações ao avaliar uma plataforma Kubernetes para sua empresa - Vertigo"
   description: "Ao longo dos nossos anos de mercado, trabalhamos com diversos clientes, em vários setores, para implementar suas plataformas Kubernetes."
   canonical: "https://vertigo.com.br/principais-consideracoes-ao-avaliar-uma-plataforma-kubernetes-para-sua-empresa/"
-  ogImage: "/wp-content/uploads/2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
+  ogImage: "2021/03/WhatsApp-Image-2021-03-24-at-10.56.20.jpeg"
   robots: "index, follow"
 ---
 
@@ -139,6 +137,6 @@ Tem dúvidas sobre o que você precisa para gerenciar seu Kubernetes de forma ot
 
 ## Saiba como realizar deploys frequentes com mais segurança e com menos sobrecarga com GitOps
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
+[![Kubernetes com GitOps](../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

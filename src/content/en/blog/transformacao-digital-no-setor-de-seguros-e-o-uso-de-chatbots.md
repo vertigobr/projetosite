@@ -1,6 +1,7 @@
 ---
 title: "Digital transformation in the insurance sector and the use of chatbots."
-slug: "transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots"
+url: "/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/"
+lang: "en"
 date: "2021-12-07T14:00:05"
 modified: "2021-12-07T14:00:05"
 status: "publish"
@@ -8,30 +9,26 @@ author: "admin"
 excerpt: "The digitization of the customer journey is a reality for implementing Digital Transformation in the insurance sector. According to a global report by KPMG, the pandemic was the driving force behind the digital transformation movement in this segment, which represents 6,5% of the entire GDP. Companies understood the importance of investing in the digital customer […]"
 categories: ["chatbot", "transformacao-digital"]
 tags: ["chatbot", "take-blip", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/12/chatbot_setor_de_seguros.png"
+featuredImage: "2021/12/chatbot_setor_de_seguros.png"
 featuredImageAlt: "Chatbot setor se seguros"
-wpId: 157860
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital transformation in the insurance sector and the use of chatbots."
   description: "Learn how to implement Digital Transformation in the insurance sector by integrating with chatbots. Read more!"
   canonical: "https://vertigo.com.br/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/"
-  ogImage: "/wp-content/uploads/2021/12/chatbot_setor_de_seguros.png"
+  ogImage: "2021/12/chatbot_setor_de_seguros.png"
   robots: "index, follow"
 ---
 
 The digitization of the customer journey is a reality for implementing Digital Transformation in the insurance sector. According to a global report by KPMG, the pandemic was the driving force behind the digital transformation movement in this segment, which represents 6,5% of the entire GDP. Companies understood the importance of investing in the digital customer experience, raising the level of trust, providing secure processes, and offering real-time and intuitive service.
 
-In this context, chatbots become powerful customer service tools for automating processes and lead generation. Promoting Digital Transformation in the insurance sector is a challenge that becomes much more tangible when [chatbot integrations](/en/How-chatbots-can-optimize-your-sales./) are implemented through partnerships with experienced implementers in the market.
+In this context, chatbots become powerful customer service tools for automating processes and lead generation. Promoting Digital Transformation in the insurance sector is a challenge that becomes much more tangible when [chatbot integrations](/en/como-chatbots-podem-otimizar-suas-vendas/) are implemented through partnerships with experienced implementers in the market.
 
 We prepared this article to show how the insurance sector can implement Digital Transformation through intelligent solutions and the help of integrations with chatbot APIs. Enjoy your reading!
 
 **Read more**
 
-- [Digital Transformation in the Hygiene and Beauty Sector: Opportunities for Success](/en/Digital-transformation-in-the-hygiene-and-beauty-sector%3A-opportunities-for-success./)
-- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./)
+- [Digital Transformation in the Hygiene and Beauty Sector: Opportunities for Success](/en/transformacao-digital-no-setor-de-higiene-e-beleza-oportunidades-de-sucesso/)
+- [Messaging APIs: powerful allies for your omnichannel strategy.](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/)
 
 ## Automation and chatbots are powerful solutions for implementing Digital Transformation in the insurance sector.
 
@@ -71,7 +68,7 @@ By analyzing customer preferences, chatbots, using machine learning, can recomme
 
 The insurance sector is a technologically friendly market, as it is a sector that is always using market trends and applying them to its daily operations.
 
-Recently, Vertigo Tecnologia partnered [with Take Blip](/en/Vertigo%27s-new-partnership-is-now-Take-Blip-Partner./) , a company specializing in messaging services. Furthermore, the insurance sector is a segment we are closely monitoring, having a broad portfolio that serves the industry with various solutions beyond just chatbots.
+Recently, Vertigo Tecnologia partnered [with Take Blip](/en/nova-parceria-vertigo-agora-e-take-blip-partner/) , a company specializing in messaging services. Furthermore, the insurance sector is a segment we are closely monitoring, having a broad portfolio that serves the industry with various solutions beyond just chatbots.
 
 In addition to solutions focused on integrating messaging APIs, we also have a special page dedicated to insurance companies.
 
@@ -81,4 +78,4 @@ Put your customer at the center of your strategy, talk to one of our consultants
 
 **Read also**
 
-- [DevOps: Is your company ready to implement it?](/en/Is-your-company-prepared-to-implement-DevOps/)
+- DevOps: Is your company ready to implement it?

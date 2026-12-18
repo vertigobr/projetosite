@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia agora é Platinum Service Partner da Liferay!"
-slug: "vertigo-liferay-platinum"
+url: "/vertigo-liferay-platinum/"
+lang: "pt"
 date: "2018-04-02T15:13:00"
 modified: "2026-02-02T20:44:05"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A Vertigo Tecnologia está mais uma vez provando que brasileiro também sabe liderar projetos de Transformação Digital com alta performance. Fomos a única empresa brasileira reconhecida com Platinum Partner. Esse é o mais alto título na hierarquia de parceiros da Liferay, ao lado das maiores consultorias de TI do mundo. “Somos o parceiro Liferay mais […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "plataformas-digitais"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-liferay-platinum.jpg"
-wpId: 2031
-originalUrl: "https://vertigo.com.br/vertigo-liferay-platinum/"
-contentSource: "rest"
+featuredImage: "2026/02/vertigo-liferay-platinum.jpg"
 seo:
   title: "Vertigo Tecnologia agora é Platinum Partner da Liferay"
   description: "A Vertigo Tecnologia provou que brasileiro também sabe liderar projetos de Transformação Digital. Vertigo Tecnologia agora é Platinum Partner da Liferay."
   canonical: "https://vertigo.com.br/vertigo-liferay-platinum/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-liferay-platinum.jpg"
+  ogImage: "2026/02/vertigo-liferay-platinum.jpg"
   robots: "index, follow"
 ---
 
@@ -36,7 +34,7 @@ Um bom exemplo da robustez da plataforma é o case mundialmente aclamado [Carioc
 
 Muitas empresas já entenderam que o mundo mudou e a forma com a qual o cliente se comunica e consome também mudou. Hoje em dia os consumidores estão hiperconectados, de modo que ter uma excelente estratégia multicanais, já se tornou fator crítico de sucesso para muitas empresas.
 
-Para muitos especialistas uma eficiente estratégia multicanal, alicerçado por uma [boa ferramenta DXP](/liferay/), aliado a uma boa arquitetura de integração de sistemas, são as bases para a chamada Transformação Digital.
+Para muitos especialistas uma eficiente estratégia multicanal, alicerçado por uma [boa ferramenta DXP](/tag/liferay/), aliado a uma boa arquitetura de integração de sistemas, são as bases para a chamada Transformação Digital.
 
 [Saiba mais sobre Transformação Digital.](http://materiais.vertigo.com.br/4-estrategias-transformacao-digital)
 

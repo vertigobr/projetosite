@@ -1,6 +1,7 @@
 ---
 title: "Como o DevOps pode ajudar na aceleração da transformação digital em meio a pandemia do coronavírus?"
-slug: "como-o-devops-pode-ajudar-na-aceleracao-da-transformacao-digital-em-meio-a-pandemia-do-coronavirus"
+url: "/como-o-devops-pode-ajudar-na-aceleracao-da-transformacao-digital-em-meio-a-pandemia-do-coronavirus/"
+lang: "pt"
 date: "2020-06-25T13:04:08"
 modified: "2020-06-25T13:04:08"
 status: "publish"
@@ -8,22 +9,19 @@ author: "admin"
 excerpt: "Por: Felipe Cortês Em meio a pandemia do coronavírus, as empresas estão passando por vários problemas, sendo a maioria deles no meio digital. Antes, o que era remediado, hoje custa caro: a transformação digital dentro das empresas já era fundamental e, agora, se torna obrigatório. Um dos pilares de se transformar empresas digitalmente é o […]"
 categories: ["devops", "transformacao-digital"]
 tags: ["adotar-devops", "devops", "docker", "mobile", "transformacao-digital", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/06/devops.png"
-wpId: 4861
-originalUrl: "https://vertigo.com.br/como-o-devops-pode-ajudar-na-aceleracao-da-transformacao-digital-em-meio-a-pandemia-do-coronavirus/"
-contentSource: "rest"
+featuredImage: "2020/06/devops.png"
 seo:
   title: "Como o DevOps pode ajudar na aceleração da transformação digital em meio a pandemia do coronavírus? - Vertigo"
   description: "Por: Felipe Cortês Em meio a pandemia do coronavírus, as empresas estão passando por vários problemas, sendo a maioria deles no meio digital. Antes, o que era remediado, hoje custa caro: a transformação digital dentro das empresas já era fundamental e, agora, se torna obrigatório. Um dos pilares de se transformar empresas digitalmente é o [&hellip;]"
   canonical: "https://vertigo.com.br/como-o-devops-pode-ajudar-na-aceleracao-da-transformacao-digital-em-meio-a-pandemia-do-coronavirus/"
-  ogImage: "/wp-content/uploads/2020/06/devops.png"
+  ogImage: "2020/06/devops.png"
   robots: "index, follow"
 ---
 
 *Por: Felipe Cortês*
-Em meio a pandemia do coronavírus, as empresas estão passando por vários problemas, sendo a maioria deles no meio digital. Antes, o que era remediado, hoje custa caro: a **transformação digital** dentro das empresas já era fundamental e, agora, se torna obrigatório. Um dos pilares de se transformar empresas digitalmente é o [**DevOps**](/devops/).
+Em meio a pandemia do coronavírus, as empresas estão passando por vários problemas, sendo a maioria deles no meio digital. Antes, o que era remediado, hoje custa caro: a **transformação digital** dentro das empresas já era fundamental e, agora, se torna obrigatório. Um dos pilares de se transformar empresas digitalmente é o [**DevOps**](/tag/devops/).
 
-O [DevOps](/devops/) desempenha um papel fundamental na transformação digital, causando impactos diretos no crescimento das empresas e na qualidade dos sistemas desenvolvidos. Alguns dos benefícios que o DevOps proporciona são:
+O [DevOps](/tag/devops/) desempenha um papel fundamental na transformação digital, causando impactos diretos no crescimento das empresas e na qualidade dos sistemas desenvolvidos. Alguns dos benefícios que o DevOps proporciona são:
 
 ### **1.Otimização de processos**
 
@@ -43,9 +41,9 @@ No DevOps, automatizar processos e metodologias leva à eliminação do retrabal
 
 Manter os colaboradores motivados é fundamental para o crescimento de uma empresa. O DevOps cria um ambiente propício para o desenvolvimento constante, *feedbacks*, e incentivo da colaboração, havendo, assim, uma integração dos grupos e mais facilidade na solução de problemas. 
 
-Com todos esses benefícios, você deve estar pensando: “Que ferramenta incrível!”. Bom, o [**DevOps**](/devops/) não é apenas uma ferramenta, tampouco um produto: é prioritariamente uma cultura. A cultura Devops traz todos os benefícios citados, mas para isso a adesão organizacional é fundamental.
+Com todos esses benefícios, você deve estar pensando: “Que ferramenta incrível!”. Bom, o [**DevOps**](/tag/devops/) não é apenas uma ferramenta, tampouco um produto: é prioritariamente uma cultura. A cultura Devops traz todos os benefícios citados, mas para isso a adesão organizacional é fundamental.
 
-[**Clique aqui**](/solucoes/cloud_native/) para saber mais sobre transformação digital na sua empresa através de Cloud Native e DevOps.
+[**Clique aqui**](/solucoes/) para saber mais sobre transformação digital na sua empresa através de Cloud Native e DevOps.
 
 ## Conclusão
 

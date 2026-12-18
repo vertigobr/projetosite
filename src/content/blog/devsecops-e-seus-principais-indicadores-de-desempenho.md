@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps e seus principais indicadores de desempenho"
-slug: "devsecops-e-seus-principais-indicadores-de-desempenho"
+url: "/devsecops-e-seus-principais-indicadores-de-desempenho/"
+lang: "pt"
 date: "2020-06-18T13:15:34"
 modified: "2020-06-18T13:15:34"
 status: "publish"
@@ -8,21 +9,18 @@ author: "admin"
 excerpt: "Seja a sua organização de médio ou grande porte, você precisa das métricas corretas para determinar a eficácia da sua segurança, desempenho e operação de uma forma geral. Isso não é menos verdade quando se trata de medir o sucesso da abordagem DevSecOps na sua empresa. O DevSecOps precisa ser liderado pelos membros da equipe […]"
 categories: ["devsecops"]
 tags: ["conteineres-docker", "devops", "devsecops", "monitorar-performance", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/06/devsecops.png"
-wpId: 4835
-originalUrl: "https://vertigo.com.br/devsecops-e-seus-principais-indicadores-de-desempenho/"
-contentSource: "rest"
+featuredImage: "2020/06/devsecops.png"
 seo:
   title: "DevSecOps e seus principais indicadores de desempenho - Vertigo"
   description: "Seja a sua organização de médio ou grande porte, você precisa das métricas corretas para determinar a eficácia da sua segurança, desempenho e operação de uma forma geral. Isso não é menos verdade quando se trata de medir o sucesso da abordagem DevSecOps na sua empresa. O DevSecOps precisa ser liderado pelos membros da equipe [&hellip;]"
   canonical: "https://vertigo.com.br/devsecops-e-seus-principais-indicadores-de-desempenho/"
-  ogImage: "/wp-content/uploads/2020/06/devsecops.png"
+  ogImage: "2020/06/devsecops.png"
   robots: "index, follow"
 ---
 
 Seja a sua organização de médio ou grande porte, você precisa das métricas corretas para determinar a eficácia da sua segurança, desempenho e operação de uma forma geral. Isso não é menos verdade quando se trata de medir o sucesso da abordagem **DevSecOps** na sua empresa.
 
-O [**DevSecOps**](/devsecops/) precisa ser liderado pelos membros da equipe de segurança, porque eles são os responsáveis ​​pela postura de segurança cibernética da companhia. Os encarregados por implementá-lo devem esperar uma curva de aprendizado, à medida que se conectam às equipes de [**DevOps**](/devops/), se familiarizam com conceitos como entrega contínua, ferramentas como [Docker](/docker/), e determinam a melhor maneira de implementar o DevSecOps em suas organizações.
+O [**DevSecOps**](/devsecops/) precisa ser liderado pelos membros da equipe de segurança, porque eles são os responsáveis ​​pela postura de segurança cibernética da companhia. Os encarregados por implementá-lo devem esperar uma curva de aprendizado, à medida que se conectam às equipes de [**DevOps**](/tag/devops/), se familiarizam com conceitos como entrega contínua, ferramentas como [Docker](/tag/docker/), e determinam a melhor maneira de implementar o DevSecOps em suas organizações.
 
 ## Integração e Automação são as chaves para o êxito do DevSecOps
 

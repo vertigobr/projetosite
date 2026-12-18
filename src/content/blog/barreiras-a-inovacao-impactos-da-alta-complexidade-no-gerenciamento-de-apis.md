@@ -1,6 +1,7 @@
 ---
 title: "Barreiras à inovação: impactos da alta complexidade no gerenciamento de APIs"
-slug: "barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis"
+url: "/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
+lang: "pt"
 date: "2023-03-14T13:59:53"
 modified: "2026-02-02T20:36:27"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O mercado de tecnologia tem se desenvolvido em ritmo acelerado nas últimas décadas. Inovações disruptivas surgem a todo momento, gerando novas oportunidades de negócios e transformando o modo como as empresas operam. No entanto, apesar de todo o avanço tecnológico, ainda existem barreiras que impedem que algumas empresas inovem e sejam competitivas. Essas barreiras podem […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
-wpId: 161709
-originalUrl: "https://vertigo.com.br/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
-contentSource: "rest"
+featuredImage: "2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
 seo:
   title: "Barreiras à inovação: impactos da alta complexidade no gerenciamento de APIs - Vertigo"
   description: "Neste artigo, vamos abordar os impactos da alta complexidade no gerenciamento de APIs e como isso pode afetar a inovação e a escalabilidade dos negócios."
   canonical: "https://vertigo.com.br/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
-  ogImage: "/wp-content/uploads/2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
+  ogImage: "2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
   robots: "index, follow"
 ---
 

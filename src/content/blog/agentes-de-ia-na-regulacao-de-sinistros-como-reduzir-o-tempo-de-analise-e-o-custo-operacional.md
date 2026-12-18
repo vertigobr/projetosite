@@ -1,6 +1,7 @@
 ---
 title: "Agentes de IA na regulação de sinistros: como reduzir o tempo de análise e o custo operacional por processo"
-slug: "agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional"
+url: "/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/"
+lang: "pt"
 date: "2026-07-06T13:02:55"
 modified: "2026-07-16T12:42:50"
 status: "publish"
@@ -8,16 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "O processo de regulação de sinistros é um dos maiores geradores de custo operacional no setor de seguros. Validações manuais, documentos dispersos e filas de aprovação tornam cada sinistro mais lento e mais caro do que deveria ser. Os agentes de IA mudam esse cenário ao atuar de forma integrada ao fluxo do sinistro, automatizando […]"
 categories: ["ia", "setor-de-seguros"]
 tags: ["ia", "seguradoras"]
-featuredImage: "/wp-content/uploads/2026/07/Agentes-de-IA-em-sinistros.png"
+featuredImage: "2026/07/Agentes-de-IA-em-sinistros.png"
 featuredImageAlt: "Agente de IA em sinistros"
-wpId: 169866
-originalUrl: "https://vertigo.com.br/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/"
-contentSource: "rest"
 seo:
   title: "Agentes de IA na regulação de sinistros: como reduzir o tempo de análise e o custo operacional por processo - Vertigo"
   description: "O processo de regulação de sinistros é um dos maiores geradores de custo operacional no setor de seguros. Validações manuais, documentos dispersos e filas de aprovação tornam cada sinistro mais lento e mais caro do que deveria ser. Os agentes de IA mudam esse cenário ao atuar de forma integrada ao fluxo do sinistro, automatizando [&hellip;]"
   canonical: "https://vertigo.com.br/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/"
-  ogImage: "/wp-content/uploads/2026/07/Agentes-de-IA-em-sinistros.png"
+  ogImage: "2026/07/Agentes-de-IA-em-sinistros.png"
   robots: "index, follow"
 ---
 

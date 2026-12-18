@@ -1,6 +1,7 @@
 ---
 title: "Symposium Liferay 2018 (#LSBR2018)"
-slug: "symposium-liferay-2018"
+url: "/en/symposium-liferay-2018/"
+lang: "en"
 date: "2018-10-29T17:19:24"
 modified: "2026-02-02T20:43:26"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "On October 18, 2018, the 5th edition of the Liferay Symposium Brazil took place at the Renaissance Hotel in São Paulo . The event brought together marketing and technology leaders from various companies to discuss the theme \"The Next Step for Digital Innovation,\" featuring lectures, case studies, and immersive experiences with Liferay's new products. With […]"
 categories: ["blog", "novidades-na-ti", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-dxp-7-1", "plataforma-digital"]
-featuredImage: "/wp-content/uploads/2026/02/symposium-liferay-2018.png"
-wpId: 3083
-originalUrl: "https://vertigo.com.br/symposium-liferay-2018/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/symposium-liferay-2018.png"
 seo:
   title: "Symposium Liferay 2018 (#LSBR2018) - Vertigo"
   description: "On October 18, 2018, the 5th edition of the Liferay Symposium Brazil took place at the Renaissance Hotel in São Paulo. The event brought together marketing and technology leaders from various companies to discuss the theme \"The Next Step for Digital Innovation,\" featuring lectures, case studies, and immersive experiences with new Liferay products."
   canonical: "https://vertigo.com.br/en/symposium-liferay-2018/"
-  ogImage: "/wp-content/uploads/2026/02/symposium-liferay-2018.png"
+  ogImage: "2026/02/symposium-liferay-2018.png"
   robots: "index, follow"
 ---
 

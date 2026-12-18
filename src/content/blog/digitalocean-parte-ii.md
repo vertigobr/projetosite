@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 na DigitalOcean – Parte II"
-slug: "digitalocean-parte-ii"
+url: "/digitalocean-parte-ii/"
+lang: "pt"
 date: "2018-11-29T16:59:13"
 modified: "2026-02-02T20:38:27"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Na primeira parte desta série nós aprendemos como fazer o setup do novo cluster do Docker Enterprise 2.1 na DigitalOcean com Terraform e Ansible. Se você ainda não leu a primeira parte, clique aqui. Neste Artigo nós vamos discutir como configurar o Docker Enterprise de forma que: Os volumes persistentes criem volumes no block storage […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/digitalocean-parte-ii.png"
-wpId: 3347
-originalUrl: "https://vertigo.com.br/digitalocean-parte-ii/"
-contentSource: "rest"
+featuredImage: "2026/02/digitalocean-parte-ii.png"
 seo:
   title: "Docker Enterprise 2.1 na DigitalOcean - Parte II - Vertigo"
   description: "Na primeira parte desta série nós aprendemos como fazer o setup do novo cluster do Docker Enterprise 2.1 na DigitalOcean com Terraform e Ansible. Continue lendo este artigo e aprenda mais sobre o assunto!"
   canonical: "https://vertigo.com.br/digitalocean-parte-ii/"
-  ogImage: "/wp-content/uploads/2026/02/digitalocean-parte-ii.png"
+  ogImage: "2026/02/digitalocean-parte-ii.png"
   robots: "index, follow"
 ---
 
@@ -101,7 +99,7 @@ Para testar o CSI, você tem que criar uma requisição de volume persistente (p
 
 Você pode checar a DigitalOcean para ver o novo volume do block storage criado:
 
-![](/wp-content/uploads/2018/11/digitalocean.png)
+
 
 ## **Step 3: Instale o  CCM**
 
@@ -149,7 +147,7 @@ helm install stable/nginx-ingress --name my-nginx --set rbac.create=true --names
 
 Este controlador de ingress deve ter ativado sozinho em um novo load balancer na DigitalOcean. Observe na DigitalOcean, na página “Networking/Load Balancers” para ver se existe algo parecido com isto:
 
-![](/wp-content/uploads/2018/11/digitalocean-1.png)
+![](../../assets/img/2018/11/digitalocean-1.png)
 
 Anote este endereço IP, você pode testar o load balancer agora, utilizando o curl para acessar o backend default e “healthz” endpoint:
 
@@ -170,7 +168,7 @@ Este seria um excelente momento para criar um subdomínio wildcard, sobre o dom�
 
 Agora você criará um novo registro “A” em seu domínio no console da DigitalOcean com o hostname (“\*.apps”) e o apontará para o endereço IP do load balancer.
 
-![](/wp-content/uploads/2018/11/digitalocean2.png)
+![](../../assets/img/2018/11/digitalocean2.png)
 
 Com este simples truque, qualquer recurso do ingress que declare o próprio hostname sobre este domínio “\*.apps.devops.mycompany.com” vai ser servido propriamente através do load balancer.
 
@@ -245,4 +243,3 @@ Vejo vocês na próxima!
 
 ### Que tal aprender também como integrar Docker com Java?
 
-[![](/wp-content/uploads/2018/11/Integracao-Docker-com-Java-CTA-1.png)](https://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

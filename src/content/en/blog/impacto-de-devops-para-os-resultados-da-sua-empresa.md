@@ -1,6 +1,7 @@
 ---
 title: "The impact of DevOps on your company's bottom line."
-slug: "impacto-de-devops-para-os-resultados-da-sua-empresa"
+url: "/en/impacto-de-devops-para-os-resultados-da-sua-empresa/"
+lang: "en"
 date: "2018-08-23T13:19:20"
 modified: "2026-02-02T20:39:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Many companies are searching for solutions for effective digital transformation that increase productivity without sacrificing time and resources. DevOps is a revolutionary alternative, designed for those who want to achieve concrete results in production, intelligently. For its best application, consulting is highly recommended, and for that, you can count on Vertigo Tecnologia. The concept of […]"
 categories: ["blog", "devops"]
 tags: ["devops", "mta-docker", "o-impacto-de-devops"]
-featuredImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
-wpId: 2830
-originalUrl: "https://vertigo.com.br/impacto-de-devops-para-os-resultados-da-sua-empresa/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
 seo:
   title: "The impact of DevOps on your company's bottom line - It's time to evolve!"
   description: "It is the practice of DevOps that will transform an ordinary company into a software company. And yes, every company is a software company (or should become one to survive). Our content, developed by our CTIO - André Fernandes - addresses this issue in an interesting way. Check it out here!"
   canonical: "https://vertigo.com.br/en/impacto-de-devops-para-os-resultados-da-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
+  ogImage: "2026/02/impacto-de-devops-para-os-resultados-da-sua-empresa.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +24,7 @@ Many companies are searching for solutions for effective digital transformation 
 
 The concept of DevOps has many facets and can be explained in different ways in various sources. Some explain DevOps as collaborative processes between development and IT operations. Well, since this means absolutely nothing, let's try to look at its history. *To understand the gains of DevOps, it's important to understand the chaos that preceded it*.
 
-[If you'd like to explore the concept in more depth, check out our content on What is DevOps!](/en/What-is-DevOps/)
+[If you'd like to explore the concept in more depth, check out our content on What is DevOps!](/en/o-que-e-devops/)
 
 In virtually all companies with a traditional IT structure, *sysadmins* (infrastructure/operations professionals) and developers not only form separate operational silos, but also strongly advocate diametrically opposed views on how IT should operate.
 
@@ -53,7 +50,7 @@ With this new approach, adopting DevOps means constantly seeking to automate rep
 
 This new mix of tools, culture, and processes grants teams great freedom to experiment with new technologies and platforms, while also enabling unified management of the entire production process. Containers, for example, have quickly become the ideal delivery model for public, private, or hybrid clouds, but are equally useful in building CI/CD pipelines and provisioning tools on workstations.
 
-[There's a lot of misinformation surrounding application containerization. Check out our content on the subject!](/en/Truths--myths--modernization-of-containerized-applications/)
+There's a lot of misinformation surrounding application containerization. Check out our content on the subject!
 
 ### Practice makes perfect!
 
@@ -73,7 +70,7 @@ This way, you save a lot on automation and delivery resources, and you reduce se
 
 For these reasons, adopting DevOps with container support is an obvious (or even essential) decision. And Vertigo is the only Docker Consulting Partner in Latin America; we're ready to help you.
 
-[Check out our page about Docker CE and EE! Learn all the benefits of this technology!](/en/docker/)
+[Check out our page about Docker CE and EE! Learn all the benefits of this technology!](/en/tag/docker/)
 
 ## How DevOps can leverage your results.
 
@@ -103,4 +100,3 @@ With Vertigo DevOps consulting, you not only gain assistance in the technologica
 
 #### Download our material about Docker and MetLife by clicking on the image below!
 
-[![](/wp-content/uploads/2018/08/MATERIAIS-Como-reduzir-custos-de-Ti-e-acelerar-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

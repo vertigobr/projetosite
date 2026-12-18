@@ -1,6 +1,7 @@
 ---
 title: "The 10 biggest pain points in the financial sector: how technology solves them all."
-slug: "10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve"
+url: "/en/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
+lang: "en"
 date: "2026-03-09T20:02:08"
 modified: "2026-03-09T20:02:09"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The financial sector occupies a paradoxical position in the Brazilian corporate landscape. On the one hand, it is among those that invest the most in technology, with significant budgets allocated to innovation, security, and digitalization. On the other hand, it still grapples with operational bottlenecks that have persisted for years, often decades, rooted in manual […]"
 categories: ["apis", "cloud-native", "ia", "inteligencia-artificial", "setor-financeiro"]
 tags: ["api", "cloud-native", "ia", "platform-engineering", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
+featuredImage: "2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
 featuredImageAlt: "Como resolver as 10 maiores dores do setor financeiro com tecnologia"
-wpId: 169617
-originalUrl: "https://vertigo.com.br/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The 10 biggest pain points in the financial sector: how technology solves them all - Vertigo"
   description: "Discover the 10 biggest pain points in the financial sector and see how technology solves each operational bottleneck in regulated environments."
   canonical: "https://vertigo.com.br/en/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
-  ogImage: "/wp-content/uploads/2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
+  ogImage: "2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
   robots: "index, follow"
 ---
 
@@ -56,7 +53,7 @@ In a sector as regulated as finance, knowing what happened, when it happened, an
 
 This gap creates serious vulnerabilities. From a regulatory standpoint, the absence of traceability can result in penalties, bans, and reputational damage that is difficult to reverse. From an operational standpoint, it hinders the identification of failures, delays internal investigations, and increases response time to incidents.
 
-Modern architectures based on managed APIs natively solve this problem. Platforms like **[Kong API Gateway](/en/A-more-efficient-public-sector-with-AI-and-APIs%3A-Kong-Gateway/)** log every call, every transaction, and every point of contact between systems, generating detailed logs that feed real-time observability dashboards. This visibility transforms governance from a reactive process into a continuous and proactive practice, aligned with the requirements of Open Finance and current regulations.
+Modern architectures based on managed APIs natively solve this problem. Platforms like **[Kong API Gateway](/en/setor-publico-mais-eficiente-com-ia-e-apis-kong-gateway/)** log every call, every transaction, and every point of contact between systems, generating detailed logs that feed real-time observability dashboards. This visibility transforms governance from a reactive process into a continuous and proactive practice, aligned with the requirements of Open Finance and current regulations.
 
 ### **4\. Lack of standardization between teams**
 
@@ -92,7 +89,7 @@ The combination of modern data architecture, well-governed APIs, and analytics t
 
 ### **8\. Exposure to compliance and LGPD risks**
 
-The regulatory environment of the Brazilian **[financial sector](/en/challenges-in-the-financial-sector%3A-how-Vertigo-technology-can-help./)** has never been more demanding. The combination of Central Bank guidelines, obligations imposed by the LGPD (Brazilian General Data Protection Law), and the new Open Finance rules has created a scenario in which compliance has ceased to be a one-off task and has become an ongoing responsibility. And for many institutions, the technological infrastructure simply hasn't kept pace.
+The regulatory environment of the Brazilian **[financial sector](/en/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/)** has never been more demanding. The combination of Central Bank guidelines, obligations imposed by the LGPD (Brazilian General Data Protection Law), and the new Open Finance rules has created a scenario in which compliance has ceased to be a one-off task and has become an ongoing responsibility. And for many institutions, the technological infrastructure simply hasn't kept pace.
 
 The risks are real and growing. Data leaks, lack of documented consent, failures in anonymizing sensitive information, and processes without audit trails are vulnerabilities that can result in significant fines, regulatory sanctions, and reputational damage that is difficult to recover. The **[LGPD itself, in its article 52, provides for penalties of up to 2%](https://www.jusbrasil.com.br/topicos/233051473/paragrafo-7-artigo-52-da-lei-n-13709-de-14-de-agosto-de-2018)** of the organization's gross revenue, limited to fifty million reais per infraction. In a sector where trust is the most valuable asset, this type of exposure has consequences that go far beyond the financial balance sheet.
 
@@ -134,7 +131,7 @@ Vertigo operates precisely at the intersection of technology and the regulated s
 
 Based on this diagnosis, the action unfolds across complementary fronts. Modernizing the architecture, with the adoption of microservices and decoupled APIs, ensures that new products and integrations can be developed with agility and independence. Implementing an API Management layer with centralized governance provides complete control over authentication, traceability, and regulatory compliance. And training internal teams ensures that the transformation is not limited to technology but is rooted in how the organization operates and makes decisions.
 
-Furthermore, another fundamental pillar of this approach is the use of **[Platform engineering](/en/Why-use-platform-engineering/)**By structuring an internal development platform, Vertigo enables technology teams to deliver software with autonomy, speed, and governance, without relying on manual configurations or fragile processes in each new cycle.
+Furthermore, another fundamental pillar of this approach is the use of **[Platform engineering](/en/porque-utilizar-uma-platform-engineering/)**By structuring an internal development platform, Vertigo enables technology teams to deliver software with autonomy, speed, and governance, without relying on manual configurations or fragile processes in each new cycle.
 
 Therefore, the key difference lies not only in the tools, but in the ability to connect each technical decision to business objectives, to reduce the risks inherent in any modernization process, and to deliver results that are evident both operationally and strategically.
 
@@ -142,4 +139,4 @@ Therefore, the key difference lies not only in the tools, but in the ability to 
 
 The pain points in the financial sector described in this article are real, recurring, and, in most cases, more costly than they appear at first glance. But none of them are inevitable. With the right combination of appropriate technology, well-planned architecture, and a partner with real-world experience in the sector, it's possible to transform each of these bottlenecks into a competitive advantage.
 
-The starting point is always the same: to understand precisely where the problem lies before proposing any solution. If any of the pain points presented here resonate with what you experience in your institution, the next step is simple: speak with a **[Vertigo specialist](/en/us)** and find out where to begin.
+The starting point is always the same: to understand precisely where the problem lies before proposing any solution. If any of the pain points presented here resonate with what you experience in your institution, the next step is simple: speak with a **[Vertigo specialist](/en/contato/)** and find out where to begin.

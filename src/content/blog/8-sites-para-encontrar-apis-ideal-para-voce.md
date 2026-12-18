@@ -1,6 +1,7 @@
 ---
 title: "8 sites para encontrar a API ideal para você"
-slug: "8-sites-para-encontrar-apis-ideal-para-voce"
+url: "/8-sites-para-encontrar-apis-ideal-para-voce/"
+lang: "pt"
 date: "2018-03-14T10:35:00"
 modified: "2026-02-02T20:35:32"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Elaboramos uma lista com 8 sites para te ajudar a encontrar APIs que executam diversos tipos de soluções na construção do seu projeto de TI. Além disso, também fizemos um review de cada site para te orientar. Se você já sabe o que é uma API, confira através deste conteúdo como um API Gateway e […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-for-that", "api-hound", "api-ideal", "apis-io", "azure-marketplace", "exicon", "google-apis-discovery-service", "programmableweb", "publicapis-com"]
-featuredImage: "/wp-content/uploads/2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
-wpId: 1577
-originalUrl: "https://vertigo.com.br/8-sites-para-encontrar-apis-ideal-para-voce/"
-contentSource: "rest"
+featuredImage: "2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
 seo:
   title: "8 sites incríveis para encontrar a API ideal para seu negócio"
   description: "Vamos destacar 8 sites que te ajudam a encontrar APIs de diversas empresas, servindo as mais variadas funcionalidades. Para você que já sabe o que é API, esse conteúdo é um prato cheio. Confira aqui!"
   canonical: "https://vertigo.com.br/8-sites-para-encontrar-apis-ideal-para-voce/"
-  ogImage: "/wp-content/uploads/2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
+  ogImage: "2026/02/8-sites-para-encontrar-apis-ideal-para-voce.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +32,7 @@ Ao acessar o site, o usuário tem acesso aos comunicados relacionados às Interf
 
 Ao acessar a página existe a possibilidade de aproveitar **o maior diretório de APIs do mundo**! Além disso, o site também cataloga mashups e ferramentas de desenvolvimento, para SDKs, frameworks, bibliotecas e amostras de código.
 
-[![](/wp-content/uploads/2018/03/PW.png)](http://www.programmableweb.com)
+[![PW](../../assets/img/2018/03/PW.png)](http://www.programmableweb.com)
 
 Eles também produzem conteúdo próprio sobre as APIs, publicando artigos sobre atualizações, tutoriais de código, comentários e etc. Através de dados internos e pesquisas de mercado, eles também fornecem conteúdo relevante sobre [a Economia das APIs](http://blog.vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/?_fs=c9fcaf60-1bbe-4917-9b91-b09869a8dc77). Vale a pena ter esse site entre os seus favoritos!
 
@@ -44,7 +42,7 @@ Os visitantes podem pesquisar e comparar as funcionalidades entre as diversas AP
 
 É possível incluir pequenas descrições e links para a documentação de quem as desenvolveu, se você quer criar a sua API e não tem nenhuma como referência, é bem possível que você encontre uma solução para iniciar o seu projeto.
 
-[![](/wp-content/uploads/2018/03/publicapis.com-API-discovery-nordic-apis-1024x634-1.png)](https://www.publicapis.com/)
+[![publicapis.com API discovery nordic apis](../../assets/img/2018/03/publicapis.com-API-discovery-nordic-apis-1024x634-1.png)](https://www.publicapis.com/)
 
 Os visitantes também podem sugerir novas interfaces de programação de aplicação para expandir o diretório.
 
@@ -54,13 +52,12 @@ Este site é mantido por 3Scale, API Evangelist, e API Tools. Eles utilizam a bu
 
 O site é referência no mundo da tecnologia e está listado como uma das principais fontes de busca confiáveis por especialistas. 
 
-[![](/wp-content/uploads/2018/03/apis.io-API-discovery-nordic-apis.png)](http://apis.io/)
+[![apis.io API discovery nordic apis](../../assets/img/2018/03/apis.io-API-discovery-nordic-apis.png)](http://apis.io/)
 
 ## **4:** [**Algorithmia**](https://algorithmia.com/algorithms)
 
 O site tem como destaque a possibilidade de matemáticos disponibilizarem seus algoritmos para o desenvolvimento de ferramentas inteligentes. As soluções de integração entre aplicativos através que utilizam machine learning  na área de áudio, vídeo e matemática são aproveitadas em outros projetos. Isso torna o site um excelente repositório de APIs.
 
-[![](/wp-content/uploads/2018/03/algorithmia.png)](https://algorithmia.com/algorithms)
 
 ## **5:** [**Product Hunt**](https://www.producthunt.com/#!/s/posts/api)
 
@@ -68,7 +65,7 @@ Através de uma comunidade colaborativa semelhante ao Reddit, diversas APIs são
 
 Para quem procura um ambiente informativo e com informações atualizadas, o site é uma excelente opção na busca por soluções inteligentes.
 
-[![](/wp-content/uploads/2018/03/producthunt.png)](https://www.producthunt.com/)
+[![producthunt](../../assets/img/2018/03/producthunt.png)](https://www.producthunt.com/)
 
 ## 6: [Google APIs Discovery Service](https://developers.google.com/discovery/)
 
@@ -76,7 +73,7 @@ Esse site reúne várias APIs do Google e retorna dados sobre elas através de u
 
 A experiência do usuário é aprimorada através de um vídeo explicativo durante o acesso. Vale a pena conhecer!
 
-[![](/wp-content/uploads/2018/03/google-apis-discovery.png)](https://developers.google.com/discovery/)
+[![google apis discovery](../../assets/img/2018/03/google-apis-discovery.png)](https://developers.google.com/discovery/)
 
 ## **7:** [**API Harmony**](https://apiharmony-open.mybluemix.net/public)
 
@@ -84,7 +81,6 @@ Navegue pelo diretórios de APIs da IBM e descubra soluções que atendem satisf
 
 O site é organizado em listas e destaca as APIs mais populares, além disso, tem o espaço para o debate entre desenvolvedores e projetos do GitHub.
 
-[![](/wp-content/uploads/2018/03/apiharmony.png)](https://apiharmony-open.mybluemix.net/public)
 
 **8:** [**Azure Marketplace**](https://docs.microsoft.com/pt-br/azure/?product=featured) **by Microsoft**
 
@@ -92,7 +88,7 @@ São APIs que giram em torno da Microsoft Azure, uma plataforma dedicada à exec
 
 É possível acessar a API para diversas soluções, inclusive Kubernetes do Azure. Se você é desenvolvedor, encontrará material de qualidade ao navegar pelo site.
 
-[![](/wp-content/uploads/2018/03/azure-microsoft-nordic-apis.png)](https://docs.microsoft.com/pt-br/azure/?product=featured)
+[![azure microsoft nordic apis](../../assets/img/2018/03/azure-microsoft-nordic-apis.png)](https://docs.microsoft.com/pt-br/azure/?product=featured)
 
 ## **Quero saber mais sobre API!**
 
@@ -102,6 +98,6 @@ As APIs estão cada vez mais presentes na nossa economia atual. A maneira como a
 
 Fique à vontade para comentar sobre os conteúdos na caixa abaixo. Caso queira ficar por dentro de nosso blog, assine nossa newsletter e personalize seu conteúdo conosco! **Clicando na imagem abaixo, você passa a receber em seu e-mail as novidades do nosso blog.** Tudo de acordo com sua preferência por assunto.
 
-[![](/wp-content/uploads/2018/03/CTAs-CONTEUDO-PERSONALIZADO.png)](http://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CTAs CONTEUDO PERSONALIZADO](../../assets/img/2018/03/CTAs-CONTEUDO-PERSONALIZADO.png)](http://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 *Texto inspirado em: Nordic APIs*

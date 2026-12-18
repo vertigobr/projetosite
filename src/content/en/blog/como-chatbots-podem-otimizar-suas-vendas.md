@@ -1,6 +1,7 @@
 ---
 title: "How can chatbots optimize your sales?"
-slug: "como-chatbots-podem-otimizar-suas-vendas"
+url: "/en/como-chatbots-podem-otimizar-suas-vendas/"
+lang: "en"
 date: "2021-12-02T14:48:06"
 modified: "2021-12-02T14:48:06"
 status: "publish"
@@ -8,29 +9,25 @@ author: "admin"
 excerpt: "Do you know the importance of chatbots for your sales strategy? Let's start with a basic principle in the business world: almost all sales begin with a conversation before proceeding to the final stages. This is when chatbots become powerful tools to help build your sales arguments. Integrating with messaging APIs is a practice that […]"
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["api", "chatbot", "mensageria", "take-blip"]
-featuredImage: "/wp-content/uploads/2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
+featuredImage: "2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
 featuredImageAlt: "Como chatbots podem alavancar vendas"
-wpId: 157843
-originalUrl: "https://vertigo.com.br/como-chatbots-podem-otimizar-suas-vendas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "How can chatbots optimize your sales? - Vertigo"
   description: "See how chatbots can optimize your company's sales. Visit our blog to read more content about technology."
   canonical: "https://vertigo.com.br/en/como-chatbots-podem-otimizar-suas-vendas/"
-  ogImage: "/wp-content/uploads/2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
+  ogImage: "2021/12/como-chatbots-podem-otimizar-suas-vendas.png"
   robots: "index, follow"
 ---
 
 Do you know the importance of chatbots for your sales strategy? Let's start with a basic principle in the business world: almost all sales begin with a conversation before proceeding to the final stages.
 
-This is when chatbots become powerful tools to help build your sales arguments. Integrating with [messaging APIs](/en/Messaging-APIs-are-great-allies-for-your-omnichannel-strategy./) is a practice that large companies have adopted in their daily operations and that promotes an excellent digital journey for customers.
+This is when chatbots become powerful tools to help build your sales arguments. Integrating with [messaging APIs](/en/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/) is a practice that large companies have adopted in their daily operations and that promotes an excellent digital journey for customers.
 
 We prepared this article to address the sales opportunities that chatbots can provide for your business, discussing the impact on sales, strategies, and explaining basic concepts for those who still don't understand what this type of service is all about, which is present in the Vertigo Tecnologia solutions portfolio in partnership with Take Blip. Enjoy your reading.
 
 **Read also**
 
-- [New partnership: Vertigo is now a Take Blip Partner!](/en/Vertigo%27s-new-partnership-is-now-Take-Blip-Partner./)
+- [New partnership: Vertigo is now a Take Blip Partner!](/en/nova-parceria-vertigo-agora-e-take-blip-partner/)
 
 ## What is a chatbot?
 
@@ -92,4 +89,4 @@ Does your company need to implement chatbots and messaging services? Contact our
 
 **Learn more**
 
-- [DevOps: Is your company ready to implement it?](/en/Is-your-company-prepared-to-implement-DevOps/)
+- DevOps: Is your company ready to implement it?

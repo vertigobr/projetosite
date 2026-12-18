@@ -1,28 +1,23 @@
 ---
 title: "Accelerate your business."
-slug: "solucoes"
+url: "/en/solucoes/"
+lang: "en"
 date: "2025-11-18T20:23:54"
 modified: "2026-09-23T19:36:39"
 status: "publish"
 author: "admin"
 excerpt: "Solutions that guide strategic decisions in technology, AI, and cloud computing. We help companies define direction, reduce risks, and align investments with what truly drives the business. • Architecture & Infrastructure: Strategic Diagnosis • Modernization Plan (Tech Radar + Cloud Fit) • Technological Evolution Roadmap • Technology Business Case Read more • AI Strategy and […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 83
-originalUrl: "https://vertigo.com.br/solucoes/"
-contentSource: "live-html"
-lang: "en"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+eyebrow: "Our Solutions"
+heading: "Accelerate your business."
+heroImage: "site/bg/Solucoes.jpg"
 seo:
   title: "Vertigo - Solutions"
   description: "Discover the solutions Vertigo offers to accelerate your business, using technology, AI, and cloud computing to modernize and automate operations."
   canonical: "https://vertigo.com.br/en/solucoes/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
-
-###### Our Solutions
-
-# Accelerate your business.
 
 ## Strategy Tier
 
@@ -54,7 +49,7 @@ Solutions that guide strategic decisions in technology, AI, and cloud computing.
 • Cloud Security
 • Assisted Operation with FinOps
 
-[Read more](/en/Strategy-tier-go-to-cloud/)
+[Read more](/en/strategy-tier-go-to-cloud/)
 
 ## Business Tier
 
@@ -73,7 +68,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Smart Recommendations (Next Best Action)
 • FinOps-Driven Platformization
 
-[Read more](/en/Business-tier-financial-services-insurance-companies/)
+[Read more](/en/business-tier-servicos-financeiros-seguradoras/)
 
 ### Government & Public Sector
 
@@ -84,7 +79,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Digital Modernization of the Public Sector
 • Legal Search AI in Natural Language
 
-[Read more](/en/business-tier-government-judiciary/)
+[Read more](/en/business-tier-governo-judiciario/)
 
 ### Business Digital Acceleration
 
@@ -143,4 +138,4 @@ Liferay AI Assistant
 • iPaaS & Systems Integration
 • Interoperability
 
-[Read more](/en/Tech-Tier-API-Integration/)
+[Read more](/en/tech-tier-api-integration/)

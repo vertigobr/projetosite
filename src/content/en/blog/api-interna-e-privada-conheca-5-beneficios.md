@@ -1,6 +1,7 @@
 ---
 title: "Internal and private API: discover 5 benefits!"
-slug: "api-interna-e-privada-conheca-5-beneficios"
+url: "/en/api-interna-e-privada-conheca-5-beneficios/"
+lang: "en"
 date: "2015-10-22T16:53:00"
 modified: "2015-10-22T16:53:00"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "API It's the hot topic right now, and many companies are benefiting from it, it's true, but some feel uncomfortable making services and data available via APIs to external partners or third party developers. One way to start evaluating the benefits of an API based business strategy is to begin using APIs internally. Companies like […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-interna", "api-management", "api-privada", "soa"]
-featuredImage: "/wp-content/uploads/2015/10/api-banner-e1445528325826.gif"
-wpId: 1573
-originalUrl: "https://vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2015/10/api-banner-e1445528325826.gif"
 seo:
   title: "Internal and private API: discover 5 benefits."
   description: "Private APIs can offer substantial efficiency and productivity benefits, ranging from 20% to 25% according to McKinsey Global. Click here to learn more!"
   canonical: "https://vertigo.com.br/en/api-interna-e-privada-conheca-5-beneficios/"
-  ogImage: "/wp-content/uploads/2015/10/api-banner-e1445528325826.gif"
+  ogImage: "2015/10/api-banner-e1445528325826.gif"
   robots: "index, follow"
 ---
 
-[API](https://blog.vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) It's the hot topic right now, and many companies are benefiting from it, it's true, but some feel uncomfortable making services and data available via APIs to external partners or third-party developers. One way to start evaluating the benefits of an API-based business strategy is to begin using APIs internally.
+[API](/en/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) It's the hot topic right now, and many companies are benefiting from it, it's true, but some feel uncomfortable making services and data available via APIs to external partners or third-party developers. One way to start evaluating the benefits of an API-based business strategy is to begin using APIs internally.
 Companies like Google, Facebook, Twitter, Netflix, and Decolar, whose APIs were largely responsible for their growth and success, are gaining more and more space in the corporate world (we must remember that these companies have both private and public APIs).
 With an eye on the advantages of using APIs, such as customization, optimization, and integration – aiming to leverage business – companies have begun investing in the use of internal APIs or Private APIs. This type of API allows integration between the organization's legacy systems, without the need for public exposure of its services or data.
 In this article, we'll explore 5 benefits of having an internal or private API:
@@ -52,6 +49,5 @@ This ease of exposing data allows the company to identify problems in a business
 ## Conclusion
 
 As you've noticed, there are numerous benefits to using an internal and private API. Considering the benefits mentioned earlier, private APIs may very well be the best way for some companies to begin their API strategies. API management tools and specialists can help identify the best path for integration and influence the design of a strategy that encourages commitment from the entire business operation. Several companies already adopt this concept; talk to a specialist to understand the best way to navigate and benefit from implementing an API strategy for your business.
-And you? Did you think of any benefits that weren't mentioned here? We'd love to hear your opinion. Leave your comment on the post and... [contact us!](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaInterna)
-[
-](/wp-content/uploads/2015/10/api-business.png)
+And you? Did you think of any benefits that weren't mentioned here? We'd love to hear your opinion. Leave your comment on the post and... [contact us!](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaInterna)
+

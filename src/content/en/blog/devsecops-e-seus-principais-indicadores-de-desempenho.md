@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps and its key performance indicators."
-slug: "devsecops-e-seus-principais-indicadores-de-desempenho"
+url: "/en/devsecops-e-seus-principais-indicadores-de-desempenho/"
+lang: "en"
 date: "2020-06-18T13:15:34"
 modified: "2020-06-18T13:15:34"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "Whether your organization is medium sized or large, you need the right metrics to determine the effectiveness of your security, performance, and overall operations. This is no less true when it comes to measuring the success of the DevSecOps approach in your company. DevSecOps needs to be led by members of the security team because […]"
 categories: ["devsecops"]
 tags: ["conteineres-docker", "devops", "devsecops", "monitorar-performance", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/06/devsecops.png"
-wpId: 4835
-originalUrl: "https://vertigo.com.br/devsecops-e-seus-principais-indicadores-de-desempenho/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/06/devsecops.png"
 seo:
   title: "DevSecOps and its key performance indicators - Vertigo"
   description: "Whether your organization is medium-sized or large, you need the right metrics to determine the effectiveness of your security, performance, and overall operations. This is no less true when it comes to measuring the success of the DevSecOps approach in your company. DevSecOps needs to be led by team members […]"
   canonical: "https://vertigo.com.br/en/devsecops-e-seus-principais-indicadores-de-desempenho/"
-  ogImage: "/wp-content/uploads/2020/06/devsecops.png"
+  ogImage: "2020/06/devsecops.png"
   robots: "index, follow"
 ---
 
 Whether your organization is medium-sized or large, you need the right metrics to determine the effectiveness of your security, performance, and overall operations. This is no less true when it comes to measuring the success of the **DevSecOps approach** in your company.
 
-DevSecOps needs to be led by members of the security team because they are responsible for [**the**](/en/devsecops/) company's cybersecurity posture. Those tasked with implementing it should expect a learning curve as they connect with [**DevOps**](/en/devops/) teams , familiarize themselves with concepts like continuous delivery, tools like [Docker](/en/docker/) , and determine the best way to implement DevSecOps in their organizations.
+DevSecOps needs to be led by members of the security team because they are responsible for [**the**](/en/devsecops/) company's cybersecurity posture. Those tasked with implementing it should expect a learning curve as they connect with [**DevOps**](/en/tag/devops/) teams , familiarize themselves with concepts like continuous delivery, tools like [Docker](/en/tag/docker/) , and determine the best way to implement DevSecOps in their organizations.
 
 ## Integration and automation are key to the success of DevSecOps.
 
@@ -41,9 +38,9 @@ To benefit objectively, in an integrated and efficient way, read below some key 
 7.  Promote security training for developers;
 8.  Maintain short and frequent development cycles;
 9.  Integrate security measures with minimal disruption to operations;
-10.  Integrate security scanners for [containers](/en/Docker-EE-tutorial/);
-11.  Keeping up-to-date with the evolution of DevOps culture, such as cloud, containers, and... [microservices](/en/the-advantages-of-microservices-architecture/);
-12.  Introduce [API Gateways](/en/API-gateway-or-API-management/) Secure in its reference architecture;
+10.  Integrate security scanners for containers;
+11.  Keeping up-to-date with the evolution of DevOps culture, such as cloud, containers, and... [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/);
+12.  Introduce [API Gateways](/en/api-gateway-ou-api-management/) Secure in its reference architecture;
 13.  Automate the tests;
 14.  Isolate containers running microservices from each other and from the network;
 
@@ -72,6 +69,6 @@ CIOs, software architects, and DevOps specialists who want to pursue a container
 Many companies find it difficult to begin implementing **DevSecOps** , whether due to cultural issues, lack of manpower, resources, or tools.
 
 Regardless of the reason, a good option is to seek qualified partners to support the implementation project.
-Vertigo has a team of specialized consultants who deliver a perfect solution for companies and businesses seeking the advantages of culture. **DevSecOps** in your projects. [Speak to one of our specialists!](/en/us)
+Vertigo has a team of specialized consultants who deliver a perfect solution for companies and businesses seeking the advantages of culture. **DevSecOps** in your projects. [Speak to one of our specialists!](/en/contato/)
 
 ### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.

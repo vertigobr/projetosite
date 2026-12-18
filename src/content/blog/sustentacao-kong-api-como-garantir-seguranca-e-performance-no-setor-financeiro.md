@@ -1,6 +1,7 @@
 ---
 title: "Sustentação Kong API: Como Garantir Segurança e Performance no Setor Financeiro"
-slug: "sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro"
+url: "/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/"
+lang: "pt"
 date: "2025-04-04T11:19:15"
 modified: "2026-02-02T20:43:22"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "No cenário dinâmico e altamente regulado do setor financeiro, a agilidade, segurança e escalabilidade no gerenciamento de APIs se tornaram fatores críticos para a inovação e a eficiência operacional. É nesse contexto que a sustentação Kong API emerge como um diferencial estratégico para instituições financeiras que buscam não apenas manter a competitividade, mas também liderar […]"
 categories: ["apis"]
 tags: ["api", "kong"]
-featuredImage: "/wp-content/uploads/2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
-wpId: 165852
-originalUrl: "https://vertigo.com.br/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/"
-contentSource: "rest"
+featuredImage: "2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
 seo:
   title: "Sustentação Kong API - A importância no setor financeiro"
   description: "Descubra por que a sustentação Kong API é essencial para bancos, fintechs e seguradoras. Mantenha sua operação estável, segura e pronta."
   canonical: "https://vertigo.com.br/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
+  ogImage: "2026/02/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro.jpg"
   robots: "index, follow"
 ---
 

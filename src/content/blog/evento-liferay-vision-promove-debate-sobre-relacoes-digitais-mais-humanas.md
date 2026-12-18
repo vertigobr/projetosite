@@ -1,21 +1,19 @@
 ---
 title: "Evento Liferay Vision promove debate sobre relações digitais mais humanas."
-slug: "evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas"
+url: "/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas/"
+lang: "pt"
 date: "2021-06-18T10:44:58"
 modified: "2026-02-02T20:39:08"
 status: "publish"
 author: "admin"
 excerpt: "A Vertigo patrocinou o evento digital Liferay Vision, promovido pela Liferay, entre os dias 15 e 16 de junho de 2021. O encontro, aberto ao público, reuniu influenciadores e profissionais do mercado que debateram sobre o tema de Experiências Digitais, mais conectadas e humanas. Foi a oportunidade perfeita para a troca de experiências e networking […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
-wpId: 155987
-originalUrl: "https://vertigo.com.br/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas/"
-contentSource: "rest"
+featuredImage: "2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
 seo:
   title: "Evento Liferay Vision promove debate sobre relações digitais mais humanas. - Vertigo"
   description: "A Vertigo patrocinou o Liferay Vision 2021, evento sobre transformação digital para grandes empresas. Confira já!"
   canonical: "https://vertigo.com.br/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas/"
-  ogImage: "/wp-content/uploads/2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
+  ogImage: "2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
   robots: "index, follow"
 ---
 
@@ -43,7 +41,7 @@ No total, o Liferay Vision 2021 teve mais de 4 horas de conteúdo ao vivo, trans
 
 Temos orgulho em patrocinar um evento sobre experiências digitais tão importante como o Liferay Vision. A Vertigo é Platinum Partner da Liferay e o 1º DXP Cloud Specialized Partner Latam e entende a importância do movimento de transformação digital para grandes empresas.
 
-O nosso time de especialistas está sempre apostos para apresentar as melhores soluções em Liferay, [DevOps](/indice-de-maturidade-devops/) e [Cloud Native](/solucoes/cloud_native/) para levar inovação às empresas do setor público e privado.
+O nosso time de especialistas está sempre apostos para apresentar as melhores soluções em Liferay, DevOps e [Cloud Native](/solucoes/) para levar inovação às empresas do setor público e privado.
 
 Estamos ansiosos para a próxima edição do Liferay Vision, um evento que nos inspirou e gerou oportunidade de networking.
 

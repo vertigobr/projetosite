@@ -1,6 +1,7 @@
 ---
 title: "Estratégia de API não é estratégia de SOA"
-slug: "estrategia-de-api-nao-e-estrategia-de-soa"
+url: "/estrategia-de-api-nao-e-estrategia-de-soa/"
+lang: "pt"
 date: "2016-03-24T10:31:47"
 modified: "2016-03-24T10:31:47"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "API e SOA são a mesma coisa? Nos últimos tempos, fóruns e redes sociais têm sido palco de inúmeras discussões acerca da convergência entre a SOA e API. Tudo isso está ligado, aparentemente, ao lançamento do Magic Quadrant for Application Services Governance, um relatório do Gartner, que definiu o termo “Governança de Serviços de Aplicação” […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "estrategia-api", "estrategia-soa", "mulesoft", "soa", "wso2"]
-featuredImage: "/wp-content/uploads/2016/03/enterprise-api-400.jpg"
-wpId: 1590
-originalUrl: "https://vertigo.com.br/estrategia-de-api-nao-e-estrategia-de-soa/"
-contentSource: "rest"
+featuredImage: "2016/03/enterprise-api-400.jpg"
 seo:
   title: "Estratégia de API não é estratégia de SOA"
   description: "SOA e API são conceitos diferentes, com objetivos diferentes. Nesse post, vamos explorar as principais diferenças entre esses conceitos."
   canonical: "https://vertigo.com.br/estrategia-de-api-nao-e-estrategia-de-soa/"
-  ogImage: "/wp-content/uploads/2016/03/enterprise-api-400.jpg"
+  ogImage: "2016/03/enterprise-api-400.jpg"
   robots: "index, follow"
 ---
 
@@ -29,7 +27,7 @@ Pensando em pacificarmos de vez esta questão, decidimos preparar esse post que 
 
 O SOA (Service Oriented Architecture ou, Arquitetura Orientada a Serviços) é uma metodologia que pode derivar em um estilo de arquitetura. Ao contrário do que muitos pensam, SOA não é um produto, solução ou tecnologia, e sim uma metodologia baseada em padrões para a criação de uma estrutura de softwares corporativos totalmente integrada, capaz de propor uma resposta rápida às mudanças dos negócios.
 Essa abordagem fornece os princípios e as orientações necessárias para transformar um aplicativo ou um conjunto de recursos de TI complexos e inflexíveis em recursos integrados e simplificados, que podem ser alterados para apoiar as metas da empresa ou outras iniciativas.
-Já a API (Application Programming Interface ou, no português, Interface de Programação de Aplicação) é um conjunto de padrões e instruções de programação que fornece acesso a uma parte da informação previamente estabelecida. Ao disponibilizar sua API para o público, uma empresa permite que outros desenvolvedores possam ter acesso mais fácil a seus produtos ou informações, e isso facilita a criação de outros aplicativos e até mesmo outros negócios a partir daqueles existentes (clique aqui e leia sobre como [Monetizar a sua API](http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/)).
+Já a API (Application Programming Interface ou, no português, Interface de Programação de Aplicação) é um conjunto de padrões e instruções de programação que fornece acesso a uma parte da informação previamente estabelecida. Ao disponibilizar sua API para o público, uma empresa permite que outros desenvolvedores possam ter acesso mais fácil a seus produtos ou informações, e isso facilita a criação de outros aplicativos e até mesmo outros negócios a partir daqueles existentes (clique aqui e leia sobre como [Monetizar a sua API](/estrategia-de-monetizacao-das-apis/)).
 
 ## **No que eles diferem?**
 
@@ -42,7 +40,7 @@ Assim, como em toda iniciativa SOA, as APIs internas precisam ser bem planejadas
 **SOA**
 SOA está tipicamente ligada ao gerenciamento de serviços das empresas. Este gerenciamento inclui desde o processo de concepção e implantação do serviço até a sua substituição por outro, ou seja, todo o ciclo de vida daquele serviço ou sistema.
 **API**
-Se analisarmos o mundo das API, veremos que ali contém, conceitualmente, aspectos do SOA, mas focado em necessidades específica. Importante ressaltar que apresenta componentes adicionais, tais como: o API Portal e API Gateway (clique aqui para saber mais sobre [API Gateway ou Manager).](http://blog.vertigo.com.br/api-gateway-ou-api-management/)
+Se analisarmos o mundo das API, veremos que ali contém, conceitualmente, aspectos do SOA, mas focado em necessidades específica. Importante ressaltar que apresenta componentes adicionais, tais como: o API Portal e API Gateway (clique aqui para saber mais sobre [API Gateway ou Manager).](/api-gateway-ou-api-management/)
 
 ## E você, está querendo criar alguma API interna, mas está querendo conversar com algum especialista?
 

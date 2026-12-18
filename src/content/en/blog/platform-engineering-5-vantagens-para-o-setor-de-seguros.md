@@ -1,6 +1,7 @@
 ---
 title: "Platform Engineering: 5 advantages for the insurance sector"
-slug: "platform-engineering-5-vantagens-para-o-setor-de-seguros"
+url: "/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/"
+lang: "en"
 date: "2025-01-07T12:23:07"
 modified: "2026-02-02T20:42:32"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In the insurance sector, the adoption of Platform Engineering is becoming a fundamental strategy for addressing operational and technological challenges, ensuring competitiveness in an increasingly dynamic market. When we focus our attention on insurance companies, we know that they deal daily with the complexity of legacy systems, the need to integrate large volumes of data, […]"
 categories: ["a-vertigo", "ia", "inteligencia-artificial", "platform-engineering"]
 tags: ["platform-engineering", "seguros", "setor-de-seguros", "veecode"]
-featuredImage: "/wp-content/uploads/2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
-wpId: 165642
-originalUrl: "https://vertigo.com.br/platform-engineering-5-vantagens-para-o-setor-de-seguros/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
 seo:
   title: "Platform Engineering: 5 advantages for the insurance sector - Vertigo"
   description: "Discover 5 advantages of Platform Engineering for the insurance industry and see how your company can benefit. Read more."
   canonical: "https://vertigo.com.br/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/"
-  ogImage: "/wp-content/uploads/2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
+  ogImage: "2026/02/platform-engineering-5-vantagens-para-o-setor-de-seguros.webp"
   robots: "index, follow"
 ---
 
@@ -31,13 +28,13 @@ Therefore, this article will explore the 5 main advantages of incorporating this
 
 ## What is Platform Engineering and how can it be useful?
 
-[**Platform Engineering**](/en/Platform-engineering-and-its-relationship-with-DevOps%3A-learn-how-to-implement-it./) is a strategic approach that seeks to create and manage standardized and highly scalable digital platforms to meet the needs of development and operations teams.
+[**Platform Engineering**](/en/platform-engineering-e-a-sua-relacao-com-o-devops-saiba-como-implementar/) is a strategic approach that seeks to create and manage standardized and highly scalable digital platforms to meet the needs of development and operations teams.
 
 Essentially, it's about designing a "platform as a product," built to simplify the work of technical teams by providing a robust and automated environment for creating, testing, and implementing solutions.
 
 Therefore, the central idea is to reduce the complexity faced by IT teams by integrating various tools, technologies, and workflows, allowing professionals to focus on developing business solutions instead of worrying about the underlying infrastructure.
 
-In the insurance sector, where technology needs to handle large volumes of data, complex integrations, and strict regulatory compliance, Platform Engineering becomes an indispensable ally. It combines practices such as [**DevOps**](/en/Process-automation-in-the-public-sector%3A-the-impact-of-DevOps-on-government-modernization./) , infrastructure automation, and software engineering best practices to provide a technological foundation that supports efficient and agile operations.
+In the insurance sector, where technology needs to handle large volumes of data, complex integrations, and strict regulatory compliance, Platform Engineering becomes an indispensable ally. It combines practices such as [**DevOps**](/en/automacao-de-processos-no-setor-publico-o-impacto-do-devops-na-modernizacao-de-governos/) , infrastructure automation, and software engineering best practices to provide a technological foundation that supports efficient and agile operations.
 
 This approach not only improves the productivity of IT teams, but also accelerates the time-to-market of new solutions, ensuring that insurers can respond quickly to the demands of a competitive market.
 
@@ -51,13 +48,12 @@ Developed to reduce the barriers to transitioning to the cloud, the platform sig
 
 By offering a self-service environment with pre-configured intelligent features aligned with DevOps best practices, the VeeCode Platform allows insurance companies to optimize their internal processes without compromising security, regulatory compliance, or service quality.
 
-Furthermore, the VeeCode Platform integrates easily with the ecosystem of tools and technologies already used by insurance companies, including open-source solutions such as [**Kong**](/en/Journey-to-the-cloud-with-Veecode-platform-and-Kong-Gateway/) , AWS, HashiCorp, and Kubernetes.
+Furthermore, the VeeCode Platform integrates easily with the ecosystem of tools and technologies already used by insurance companies, including open-source solutions such as [**Kong**](/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/) , AWS, HashiCorp, and Kubernetes.
 
 This integration ensures that insurers can implement an agile and resilient infrastructure, maintaining control over their development cycles and adapting quickly to market changes.
 
 In the insurance sector, where trust and efficiency are paramount, the VeeCode Platform positions itself as the ideal choice for companies seeking to modernize their operations, overcome technological challenges, and consistently deliver value to their clients.
 
-[![cloud journey veecode kong](/wp-content/uploads/2025/01/BANNER_-jornada-nuvem_VeeCode.png)](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway)
 
 ## Platform Engineering: 5 Reasons Why the Healthcare Insurance Sector Should Benefit
 
@@ -83,7 +79,7 @@ With this, steps such as validations, authorizations, and payments can be carrie
 
 Periods of high demand, such as pandemics or seasonal outbreaks, place enormous pressure on health insurance systems. The exponential increase in the volume of requests, such as authorizations, consultations, and reimbursements, can cause instability, delays, and even service interruptions.
 
-A solution based on Platform Engineering solves this problem by providing automated horizontal scalability, using modern technologies such as [**Kubernetes**](/en/Kubernetes-Ingress%3A-Check-out-the-best-usage-practices./) and cloud computing. This means that the infrastructure can dynamically adjust to handle the extra load, ensuring that systems remain operational and that customers are not affected, regardless of transaction volume.
+A solution based on Platform Engineering solves this problem by providing automated horizontal scalability, using modern technologies such as [**Kubernetes**](/en/kubernetes-ingress-confira-as-melhores-praticas-de-uso/) and cloud computing. This means that the infrastructure can dynamically adjust to handle the extra load, ensuring that systems remain operational and that customers are not affected, regardless of transaction volume.
 
 ### 4 – Ease of Implementing Technological Innovations
 
@@ -95,7 +91,7 @@ Therefore, this approach reduces development and integration time, ensuring that
 
 ### 5 – Reduction of Operational Costs and Technical Overload
 
-Maintaining legacy systems and [**managing**](/en/DevSecOps%3A-How-can-public-agencies-protect-their-cloud-infrastructure/) customized infrastructures requires significant investments, both financial and in terms of time and effort from IT teams. This situation is compounded by the need to hire highly qualified specialists to handle the technical complexity of outdated systems.
+Maintaining legacy systems and [**managing**](/en/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/) customized infrastructures requires significant investments, both financial and in terms of time and effort from IT teams. This situation is compounded by the need to hire highly qualified specialists to handle the technical complexity of outdated systems.
 
 With Platform Engineering, it's possible to automate routine tasks, standardize workflows, and implement practices like Infrastructure as Code (IaC), drastically reducing the need for manual intervention.
 
@@ -115,4 +111,4 @@ With robust support from tools like Kong Gateway and an APIOps-centric approach,
 
 Ready to take your organization to the next level?
 
-Contact [**Vertigo Tecnologia**](/en/us/) and discover how the VeeCode Platform can help your team deliver value quickly and efficiently. Your business transformation starts now – talk to us and explore all the possibilities!
+Contact [**Vertigo Tecnologia**](/en/contato/) and discover how the VeeCode Platform can help your team deliver value quickly and efficiently. Your business transformation starts now – talk to us and explore all the possibilities!

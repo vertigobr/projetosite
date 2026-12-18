@@ -1,6 +1,7 @@
 ---
 title: "Benefícios da nuvem híbrida para o setor financeiro"
-slug: "beneficios-da-nuvem-hibrida-para-o-setor-financeiro"
+url: "/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
+lang: "pt"
 date: "2021-02-11T13:23:30"
 modified: "2021-02-11T13:23:30"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O setor financeiro começou a sua Transformação Digital com muita cautela. Atualmente, quase todos os bancos usam a nuvem de alguma maneira, mas poucos estão explorando todo o potencial desta tecnologia. Para oferecer os benefícios das soluções de nuvem híbrida, é preciso equilibrar os requisitos comerciais imediatos com o fornecimento de uma infraestrutura empresarial consistente. […]"
 categories: ["transformacao-cloud-native"]
 tags: ["adotar-devops", "conteineres-docker", "devops", "docker", "multi-cloud", "multicloud", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/02/Nuvem-hibrida.png"
-wpId: 5474
-originalUrl: "https://vertigo.com.br/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
-contentSource: "rest"
+featuredImage: "2021/02/Nuvem-hibrida.png"
 seo:
   title: "Benefícios da nuvem híbrida para o setor financeiro - Vertigo"
   description: "A nuvem híbrida é a combinação de mais de uma nuvem pública ou privada. Com o uso de ferramentas e tecnologias, é possível executar o gerenciamento unificado, orquestração, integração e portabilidade das cargas de trabalho."
   canonical: "https://vertigo.com.br/beneficios-da-nuvem-hibrida-para-o-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2021/02/Nuvem-hibrida.png"
+  ogImage: "2021/02/Nuvem-hibrida.png"
   robots: "index, follow"
 ---
 
@@ -37,7 +35,7 @@ As empresas também podem aproveitar os recursos específicos das aplicações, 
 
 O setor bancário, principalmente quando falamos de bancos e instituições que oferecem soluções diversificadas, têm enfrentado dificuldades com a segmentação de sua carga de trabalho. A nuvem híbrida oferece uma orquestração comum que conecta tarefas em toda a empresa para criar fluxos de trabalho coesos, independentemente do ambiente de execução.
 Assim, elas podem oferecer uma melhor integração entre as unidades de negócios, conectando aplicações a fontes de dados críticas, resultando  em decisões unificadas e bem informadas.
-Uma solução como [**Docker Enterprise**](/docker/) proporciona a orquestração de contêineres necessária para os bancos que querem provisionar ou implantar servidores automaticamente, aumentar capacidade de armazenamento, criar máquinas virtuais e gerenciar redes em várias unidades de negócios e ambientes cloud.
+Uma solução como [**Docker Enterprise**](/tag/docker/) proporciona a orquestração de contêineres necessária para os bancos que querem provisionar ou implantar servidores automaticamente, aumentar capacidade de armazenamento, criar máquinas virtuais e gerenciar redes em várias unidades de negócios e ambientes cloud.
 
 ## Operações resilientes e seguras
 
@@ -65,6 +63,6 @@ Tenha aplicações totalmente portáveis entre nuvens públicas e privadas sem a
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

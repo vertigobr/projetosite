@@ -1,6 +1,7 @@
 ---
 title: "Entenda o que é uma API!"
-slug: "entenda-o-que-e-uma-api"
+url: "/entenda-o-que-e-uma-api/"
+lang: "pt"
 date: "2015-09-08T07:13:38"
 modified: "2026-02-02T20:38:49"
 status: "publish"
@@ -8,15 +9,11 @@ author: "admin"
 excerpt: "Você sabe o que é API? API (Application Program Interface) é uma interface que permite a comunicação entre dispositivos ou sistemas. Na era da internet das coisas, dos novos modelos de negócio e novas aplicações, as APIs tornaram-se ferramentas fundamentais para permitir que diferentes sistemas e “coisas” se comuniquem. É uma “ponte” que liga o sistema “A” […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "integracao", "integracao-de-sistemas", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/entenda-o-que-e-uma-api.png"
-wpId: 108
-originalUrl: "https://vertigo.com.br/entenda-o-que-e-uma-api/"
-contentSource: "rest"
+featuredImage: "2026/02/entenda-o-que-e-uma-api.png"
 seo:
   title: "Entenda o que é uma API! Aprenda com quem é especialista no assunto."
   description: "Quando você ouvir API, pense em uma ponte ligando 2 ou mais pontos, é uma interface que permite a comunicação entre dispositivos ou sistemas. Clique aqui para ver de forma resumida e objetiva o que é API. Veja também nossos outros artigos e saiba tudo o que você precisa saber sobre esta tecnologia."
-  canonical: "http://blog.vertigo.com.br/entenda-o-que-e-uma-api"
-  ogImage: "/wp-content/uploads/2026/02/entenda-o-que-e-uma-api.png"
+  ogImage: "2026/02/entenda-o-que-e-uma-api.png"
   robots: "index, follow"
 ---
 
@@ -35,7 +32,7 @@ Dessa forma, esse site já utiliza tudo o que precisa e que já está presente n
 
 ## Quais são os tipos de APIs?
 
-Você sabia que há uma diferença em saber o que é **API privada e pública**? Explicaremos de forma bem simples e rápida, sobre [APIs Públicas e Privadas](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber). Qualquer dispositivo (celular, PC, Carro, Totem, Site, Aplicativo) com conectividade com a Internet pode usar uma API. Isso, independentemente do sistema operacional ou da linguagem de programação. Isso facilita a construção de plataformas e permite a criação de novos modelos de negócios de forma muito mais rápidos do que antes.
+Você sabia que há uma diferença em saber o que é **API privada e pública**? Explicaremos de forma bem simples e rápida, sobre [APIs Públicas e Privadas](/api-publica-ou-privada-como-saber/). Qualquer dispositivo (celular, PC, Carro, Totem, Site, Aplicativo) com conectividade com a Internet pode usar uma API. Isso, independentemente do sistema operacional ou da linguagem de programação. Isso facilita a construção de plataformas e permite a criação de novos modelos de negócios de forma muito mais rápidos do que antes.
 As **APIs públicas** são geralmente livres ou mesmo estruturadas como um plano *freemium,* para que os desenvolvedores possam utilizar. Há também uma opção de compra para uso de um determinado limite de chamadas por mês. Estima-se que atualmente existam mais de 15.000 API públicas.
 Nem todas as APIs são abertas para o público ou mesmo para qualquer tipo de desenvolvedor utilizar. Muitas APIs são usadas apenas internamente, como o uso da Netflix de uma **API privada,**que alimenta todas as transmissões de vídeo internamente.
 A comercialização de novos negócios através do conceito de primeiro desenvolver as API começou a tomar forma. Isso também é excelente para se integrar com os **parceiros de negócio.**
@@ -44,7 +41,7 @@ A comercialização de novos negócios através do conceito de primeiro desenvol
 
 ## **Exemplos de APIs**
 
-Para quem está pensando em criar APIs, existem ferramentas de código aberto ([Mulesoft](/parcerias/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI), [WSO2](/parcerias/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI)) e proprietário (Oracle, IBM, SAP, Tibco, RedHat e outras) que auxiliam nessa tarefa. APIs podem ser públicas, pagas ou até de uso privado ou limitado. Isso vai depender do objetivo da empresa e que tipo de solução ela quer entregar. Listamos alguns exemplos famosos de APIs:
+Para quem está pensando em criar APIs, existem ferramentas de código aberto ([Mulesoft](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI), [WSO2](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EntendaAPI)) e proprietário (Oracle, IBM, SAP, Tibco, RedHat e outras) que auxiliam nessa tarefa. APIs podem ser públicas, pagas ou até de uso privado ou limitado. Isso vai depender do objetivo da empresa e que tipo de solução ela quer entregar. Listamos alguns exemplos famosos de APIs:
 
 ### **APIs famosas**
 

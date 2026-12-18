@@ -1,6 +1,7 @@
 ---
 title: "Vertigo Tecnologia celebrates its 22nd anniversary with an eye on the future."
-slug: "vertigo-tecnologia-aniversario-de-22-anos"
+url: "/en/vertigo-tecnologia-aniversario-de-22-anos/"
+lang: "en"
 date: "2021-07-27T14:27:30"
 modified: "2026-02-02T20:44:25"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Last Friday, July 23, 2021, Vertigo Tecnologia celebrated its 22nd anniversary during a lively online happy hour. On that same date in 1999, founder André Fernandes, now CPO (Chief Product Officer), realized his dream of entrepreneurship at a time when technology was not yet a strategic priority for organizations. Thus was born a consulting and […]"
 categories: ["a-vertigo"]
 tags: ["vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
-wpId: 156770
-originalUrl: "https://vertigo.com.br/vertigo-tecnologia-aniversario-de-22-anos/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
 seo:
   title: "Vertigo Technology celebrates its 22nd anniversary with an eye on the future - Vertigo"
   description: "Vertigo Tecnologia celebrates 22 years of history and success in the digital transformation market for large companies and innovative leaders."
   canonical: "https://vertigo.com.br/en/vertigo-tecnologia-aniversario-de-22-anos/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
+  ogImage: "2026/02/vertigo-tecnologia-aniversario-de-22-anos.png"
   robots: "index, follow"
 ---
 
@@ -31,7 +28,7 @@ Throughout its history, the company has accumulated stories of success and inspi
 
 One of the company's most striking characteristics is its constant investment in employee development. For Amanda Carvalho, an HR intern, Vertigo represents one of the largest and most powerful learning, development, and growth environments she has ever been a part of. For Daniela Barros, Agile Project Manager, the difference lies in the trust placed in people. "Vertigo represents the best vote of confidence I could have received," she revealed.
 
-![](/wp-content/uploads/2021/07/vertigo_aniversario.jpeg)
+
 
 ## Focus on the global market
 
@@ -41,7 +38,7 @@ With the exponential growth of recent years, the company's strategic objective i
 
 ## Digital Transformation at the heart of partnerships
 
-Throughout our journey, Vertigo Tecnologia has established strategic business [partnerships](/en/partnerships/) to accelerate the delivery of our solutions. Large companies such as Kong, Hashicorp, Docker, AWS, Weaveworks, and [Liferay](https://www.liferay.com/pt/) , which recognized us as the only Platinum Service Partner in Latin America, as well as Partner of the Year Latam 2019/2020, are high-value partners for our business.
+Throughout our journey, Vertigo Tecnologia has established strategic business [partnerships](/en/parceiros/) to accelerate the delivery of our solutions. Large companies such as Kong, Hashicorp, Docker, AWS, Weaveworks, and [Liferay](https://www.liferay.com/pt/) , which recognized us as the only Platinum Service Partner in Latin America, as well as Partner of the Year Latam 2019/2020, are high-value partners for our business.
 
 We will continue with our purpose of helping leaders transform the world and create intelligent businesses to build a better society through technology and its true purpose.
 
@@ -49,6 +46,6 @@ We thank all the partners who are with us or who have been part of this incredib
 
 ## Be a part of our history and embrace Digital Transformation.
 
-Vertigo has extensive market experience and has been working for over two decades helping large companies, investing in the potential of technology to improve people's lives, whether through the implementation of services or the promotion of knowledge using our [rich resources](/en/materials/).
+Vertigo has extensive market experience and has been working for over two decades helping large companies, investing in the potential of technology to improve people's lives, whether through the implementation of services or the promotion of knowledge using our [rich resources](/en/materiais/).
 
 Want to be part of our story and implement digital transformation in your company? Get in touch with our team of experts and we'll be happy to help you.

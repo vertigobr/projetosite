@@ -1,105 +1,72 @@
-# site-vertigo — tema Astro
+# site-vertigo
 
-Migração de vertigo.com.br (WordPress + Elementor) para [Astro](https://astro.build) 7.
-O conteúdo vem do dump em Markdown (`scripts/clone_site.py`); este README cobre o **tema**.
+Site institucional da Vertigo (vertigo.com.br): [Astro](https://astro.build) 7, saída 100% estática, no
+Vertigo Design System (DS). O Markdown do repositório é a fonte do conteúdo. Publica no **Cloudflare Pages**.
 
 ```bash
 npm install
-npm run dev            # http://localhost:4321
-npm run build          # gera dist/
-npm run check:routes   # confere que toda URL de data/url-map.json existe em dist/
-npm run extract        # regenera src/data/home.json e pages.json a partir de raw-html/
+npm run dev              # http://localhost:4321 (inclui o catálogo /_ds/)
+npm run build            # gera dist/ (ver "Build")
+npm run check:routes     # toda URL de data/url-map.json existe em dist/
+npm run check:links      # nenhum link/asset interno quebrado em dist/ (falha se houver)
+npm run check:tokens     # todo var(--x) usado nos estilos está definido nos tokens
 ```
 
-## Quem escreve onde
+Node 22 (`.node-version`). O CI (`.github/workflows/ci.yml`) roda build e os três checks a cada push e PR.
 
-| Caminho | Dono |
+## Publicação (Cloudflare Pages)
+
+- Build command `npm run build`, output `dist`, variável `NODE_VERSION=22` (ou o `.node-version`).
+- O build termina gerando `dist/_redirects` e `dist/_headers` (`tools/cloudflare.mjs`) e `dist/404.html`.
+- `_redirects`: as URLs antigas de imagem (`/wp-content/uploads/…` → versão otimizada em `/_astro/`, PDFs → `/files/`),
+  `/feed/` e `/author/*` → `/`. Limites do Pages: 2000 regras estáticas, 100 dinâmicas; o script falha se estourar.
+- `functions/index.js` (Pages Function, só para `/`): `/?p=ID` e `/?page_id=ID` → 301 para a URL do conteúdo
+  (`data/url-map.json`, campo `legacyId`). `_redirects` não casa query string, por isso é uma Function.
+- `_headers`: cache imutável em `/_astro/*` e cabeçalhos básicos de segurança.
+- `/robots.txt` e `sitemap-index.xml` (`@astrojs/sitemap`).
+- O catálogo `/_ds/` só entra no build com `SITE_DS=1`.
+
+## Conteúdo
+
+| Caminho | O que é |
 |---|---|
-| `src/content/**`, `public/wp-content/**`, `raw-html/`, `data/`, `scripts/` | dump (`clone_site.py`) |
-| `src/pages`, `src/layouts`, `src/components`, `src/styles`, `src/lib`, `src/data`, `public/theme/`, `tools/` | tema |
+| `src/content/{pages,blog,cases}` | Markdown em português; `src/content/en/…` o mesmo em inglês |
+| `src/content.config.ts` | Schemas (estritos): `url` (caminho público completo), `lang`, `status`, `seo`, `featuredImage`… |
+| `src/data/home.json`, `materiais-*.json`, `site.ts` | Dados da home, dos materiais e globais (menu, HubSpot, GTM) |
+| `data/url-map.json`, `categories.json`, `tags.json`, `case-categorias.json` | URLs que precisam existir e taxonomias |
 
-O tema só lê o que o dump produz, então os dois podem evoluir em paralelo.
+- A rota de cada conteúdo vem do campo `url`, não do nome do arquivo (`src/lib/routes.ts`). Entradas com `status` ≠ `publish` são ignoradas e duas entradas na mesma URL derrubam o build.
+- Português na raiz, inglês em `/en/…`. Uma rota só serve os dois (`src/pages/[...lang]/…`, helpers em `src/lib/paths.ts`); o idioma vem da URL (`src/lib/i18n.ts`).
+- `trailingSlash: "always"`, `build.format: "directory"`. Posts ficam na raiz (`/slug/`).
 
-## Rotas (URLs idênticas ao WordPress)
+## Imagens
 
-- As rotas saem de `originalUrl` no frontmatter, não do nome do arquivo (`src/lib/routes.ts`).
-  O glob loader usaria o `slug` do frontmatter como id (`index.md` viraria `home`), por isso
-  `src/content.config.ts` define `generateId` pelo nome do arquivo.
-- `src/pages/[...slug].astro` atende páginas e posts, que ficam na raiz (`/a-mulher-na-ti/`), e falha
-  o build se dois conteúdos caírem no mesmo caminho.
-- Páginas com template próprio (`CUSTOM_ROUTES`): `/`, `/blog/`, `/materiais/`, `/solucoes/`, `/contato/`, `/carreiras/`, `/ai-journey/`, `/parceiros/`.
-- `/blog/page/N/` para a paginação (no WP era AJAX, sem URL) e `/cases/<slug>/`.
-- Arquivos de taxonomia: `/category/<slug>/` e `/tag/<slug>/` (com `/page/N/`), gerados de `data/categories.json` e `data/tags.json` só para termos com posts publicados (`src/lib/taxonomy.ts`).
-- `trailingSlash: "always"`.
+Ficam em `src/assets/img/` e passam pelo `astro:assets` (WebP, srcset).
+- No Markdown: caminho relativo (`![alt](../../assets/img/2024/05/foo.png)`).
+- Frontmatter, JSON e páginas: a **chave** da imagem, o caminho relativo a `src/assets/img` (`2024/05/foo.png`).
+  `src/lib/img.ts` resolve a chave e falha o build se ela não existir; o componente `ds/Img.astro` renderiza.
+- `og:image` sai em JPEG 1200px. O Astro emite também os originais; `tools/prune-originals.mjs` (parte do `build`) apaga os que nenhum arquivo referencia.
 
-## Inglês (/en/)
+## Design system
 
-- Toda página existe também em `/en/` + o mesmo caminho (ex.: `/en/solucoes/`, `/en/a-mulher-na-ti/`).
-  As bandeiras no header (`public/theme/flags/`) levam ao mesmo caminho no outro idioma; o `<head>` tem `hreflang`.
-- O idioma sai da URL (`src/lib/i18n.ts`: `langOf`, `href`, `ui`). Textos fixos do tema ficam em `ui()`/nos
-  componentes; os da home em `src/lib/home.ts`; os dos materiais em `src/data/materiais-en.json`.
-- O conteúdo (páginas, posts, cases) em inglês fica em `src/content/en/`, copiado do GTranslate de
-  en.vertigo.com.br por `node tools/fetch_en.mjs` (`--force` refaz; aceita `pages`, `blog`, `cases`).
-- As rotas em `src/pages/en/` reaproveitam os templates em português; `src/lib/paths.ts` tem os
-  `getStaticPaths` por idioma.
-- Os formulários HubSpot continuam em português, exceto o do botão do WhatsApp, que em /en/ usa o formulário em inglês (`hubspot.forms.whatsappEn`).
+- Tokens em `src/styles/ds/tokens.css`, estilos do site em `src/styles/site.css`; só tokens, nunca valor de cor direto.
+- Componentes do DS em `src/components/ds/`, de blog em `components/blog/`, da home em `components/home/`. Ícones: `ds/Icon.astro` (Material Symbols Rounded). Logo e asa só dos SVGs do DS (`src/assets/ds/`).
+- A tagline "Digital Intelligence For Business" aparece sempre junto do logo (`<Logo tagline />`), nunca como texto solto.
+- `npm run dev` e `/_ds/` mostram o catálogo de componentes.
+- Origem, decisões e pedidos ao DS: `docs/PLANO-MIGRACAO-DS.md`.
 
-## Layouts
+## Verificação
 
-| Layout | Uso |
-|---|---|
-| `BaseLayout` | head/SEO (Yoast → `seo` do frontmatter), GTM `GTM-M7B49TS` (só em produção), header, footer, WhatsApp |
-| `PageLayout` | hero (imagem + chip + título) e Markdown. Se a página tiver formulário HubSpot, divide a tela com o painel escuro do formulário (páginas de Tier) |
-| `PostLayout` | hero com a imagem destacada, categorias e data; corpo, compartilhamento, sidebar (newsletter + últimos artigos) |
+- `node tools/verify-pages.mjs --base http://localhost:PORT --out <dir> /rota/ …`: Playwright em desktop e mobile, axe (contraste, alt, label, nome de link e botão), um `<h1>`, fonte carregada, overflow, requisições externas e capturas de tela.
+- `node tools/snapshot-dist.mjs <saida.json>` e `--diff <base.json>`: compara rotas, título, canonical, description, robots, h1 e volume de texto entre dois builds (`docs/baseline/` tem o da fase 0).
 
-O plugin `src/lib/remark-hero.mjs` tira do corpo o `###### EYEBROW` e o `# Título` iniciais (que no
-Elementor ficavam no hero) e um `# ...` final (título do formulário), expondo esses textos como
-`remarkPluginFrontmatter`.
+## Histórico
 
-## Dados extraídos do Elementor
+O site veio de um dump estático do WordPress/Elementor. Os scripts do dump, o HTML capturado, os plugins e o Elementor foram removidos na fase 4; o estado anterior está no commit `4bdbe5d` (tag `wp-archive-2026-12-17`).
 
-O Markdown perde tabs, carrosséis, contadores e imagens de fundo definidas no CSS. Por isso:
+## Pendências de conteúdo
 
-- `tools/extract_home.py` → `src/data/home.json`: toda a home (hero, números, tiers, logos,
-  depoimentos, AI Journey, VeeCode, diferenciais, carreiras).
-- `tools/extract_pages.py` → `src/data/pages.json`: imagem do hero e ID do formulário HubSpot de cada
-  página. As imagens de fundo vêm do CSS gerado pelo Elementor, que o dump **não** espelha; o script
-  as baixa para `public/theme/bg/`.
-
-## Materiais
-
-`/materiais/` e o carrossel da home usam `src/lib/materiais.ts`: os 10 cases publicados depois do dump
-(`src/data/materiais-novos.json`, imagens baixadas para `public/wp-content/uploads/2026/11/`) + a coleção `cases`.
-A página filtra por busca/categoria (checkbox) e pagina 6 por vez, como o JetEngine do original.
-
-## Design tokens
-
-Em `src/styles/global.css`, copiados do Elementor Kit (post-48): azul `#076CFE`, navy `#0C1557`,
-ink `#101820` nas seções escuras, cinza `#E0E0E0`, fonte **Google Sans** (woff2 em `public/theme/fonts/`).
-
-Os tamanhos de fonte seguem a escala do Kit nos mesmos breakpoints do Elementor (≤1024px e ≤767px), como
-variáveis `--fs-*` em `global.css` (ex.: `--fs-section` 45/56/36px, `--fs-display` 59/56/36px).
-
-## Animações
-
-Reproduzem os Motion Effects do original (`src/lib/motion.ts`, carregado no `BaseLayout`):
-
-- Entrada: `data-anim="fadeInUp|fadeInRight|fadeInLeft"` + `data-delay` (ms), 1,25s ao entrar na tela.
-  Em Markdown, `data-anim-children="seletor|animação|atraso;…"` aplica a filhos (páginas de Tier).
-- Contador: `data-count-to="25"` sobe de 0 em 2s (números da home e do AI Journey).
-- Carrosséis em loop infinito (`Carousel.astro`): logos (Clientes, Parceiros, Certificações) rolam sem parar
-  (`marquee`, 5s por logo); depoimentos avançam um card a cada 5s (`loop autoplay`). Pausam no hover/toque.
-- Flip box dos cards de materiais (`CaseCard`), botões "float" no hover e tremida do WhatsApp (10s).
-- Sem JS ou com `prefers-reduced-motion`, o conteúdo aparece sem animação.
-
-## Formulários (HubSpot, portal 48576194 / na1)
-
-`<HubSpotForm formId=… dark square lazy />`, com IDs em `src/data/site.ts`: newsletter (rodapé e sidebar
-dos posts), contato, solução (páginas de Tier) e WhatsApp. Os formulários carregam quando entram
-na tela.
-
-## Fora do escopo por enquanto
-
-- Versão EN (gtranslate, bandeiras no header) e banner de cookies (CookieYes).
-- Popup de inscrição do blog e filtros por categoria/tag (existe só a busca por texto).
-- `/sobre/` está publicada no WP com lorem ipsum de um tema de exemplo ("Printa").
+- `/sobre/` em português é texto de exemplo (lorem ipsum) e precisa de conteúdo real.
+- `/canal-de-denuncias/` e `/ouvidoria/` prometem um formulário que não existe; falta o ID do formulário HubSpot ou reescrever o texto.
+- Os formulários HubSpot continuam em português, exceto o do WhatsApp em `/en/`.
+- Texto alternativo de muitas imagens deriva do nome do arquivo.

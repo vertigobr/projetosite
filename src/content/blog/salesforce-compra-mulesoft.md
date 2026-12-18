@@ -1,6 +1,7 @@
 ---
 title: "Salesforce compra Mulesoft"
-slug: "salesforce-compra-mulesoft"
+url: "/salesforce-compra-mulesoft/"
+lang: "pt"
 date: "2018-03-21T13:48:41"
 modified: "2026-02-02T20:42:50"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A Salesforce – líder mundial no mercado de CRM SaaS –  anunciou nesta semana a aquisição da Mulesoft – plataforma líder de conectividade através das APIs – por uma bagatela de 6,5 bilhões de dólares. O acordo já foi aprovado por unanimidade pelos membros dos conselhos de ambas as empresas, e agora é só uma […]"
 categories: ["blog", "mundo-das-apis", "novidades-na-ti"]
 tags: ["mulesoft", "salesforce"]
-featuredImage: "/wp-content/uploads/2026/02/salesforce-compra-mulesoft.png"
-wpId: 1982
-originalUrl: "https://vertigo.com.br/salesforce-compra-mulesoft/"
-contentSource: "rest"
+featuredImage: "2026/02/salesforce-compra-mulesoft.png"
 seo:
   title: "Líder mundial em CRM Salesforce anuncia aquisição da Mulesoft"
   description: "A Salesforce anunciou nesta semana a aquisição da Mulesoft - plataforma líder de conectividade através das APIs - por uma bagatela de 6,5 bilhões de dólares. O acordo já foi aprovado por unanimidade pelos membros dos conselhos de ambas as empresas, e agora é só uma questão de tempo para que o negócio seja oficializado."
   canonical: "https://vertigo.com.br/salesforce-compra-mulesoft/"
-  ogImage: "/wp-content/uploads/2026/02/salesforce-compra-mulesoft.png"
+  ogImage: "2026/02/salesforce-compra-mulesoft.png"
   robots: "index, follow"
 ---
 

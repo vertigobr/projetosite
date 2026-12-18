@@ -1,0 +1,120 @@
+---
+// Cabeçalho do site: Navbar do DS (logo à esquerda, links e um CTA) + menu de soluções e troca de idioma.
+import Logo from "./Logo.astro";
+import Icon from "./Icon.astro";
+import Button from "./Button.astro";
+import { mainNav, site } from "../../data/site";
+import { href, langOf, pathIn, ui } from "../../lib/i18n";
+
+const current = Astro.url.pathname;
+const lang = langOf(Astro.url);
+const t = ui(lang);
+const nav = mainNav(lang);
+const home = href(lang, "/");
+const cta = href(lang, site.cta.href);
+const isActive = (h: string, hasChildren: boolean) => (h === home ? current === home : current.startsWith(h) || (hasChildren && /-tier-/.test(current)));
+// O catálogo /_ds/ não tem versão EN: o seletor leva à home do idioma.
+const switchPath = current.startsWith("/_ds/") ? "/" : current;
+const langs = [
+  { lang: "pt", label: "PT", name: t.langPt, href: pathIn("pt", switchPath), hreflang: "pt-BR" },
+  { lang: "en", label: "EN", name: t.langEn, href: pathIn("en", switchPath), hreflang: "en-US" },
+] as const;
+---
+<header class="site-header" data-header>
+  <div class="container bar">
+    <a class="logo" href={home} aria-label={`${site.name} — ${t.home}`}><Logo variant="color" height={30} alt={site.name} /></a>
+
+    <nav class="nav" id="main-nav" aria-label={t.mainMenu}>
+      <ul>
+        {nav.map((item) => {
+          const active = isActive(item.href, !!item.children);
+          return (
+            <li class:list={{ "has-sub": !!item.children }}>
+              <a href={item.href} class:list={{ active }} aria-current={active ? "page" : undefined}>
+                {item.label}{item.children && <Icon name="keyboard_arrow_down" size={18} />}
+              </a>
+              {item.children && (
+                <div class="mega">
+                  {item.children.map((group) => (
+                    <div>
+                      <span class="t-eyebrow group">{group.label}</span>
+                      <ul>{group.items.map((l) => <li><a href={l.href} aria-current={current === l.href ? "page" : undefined}>{l.label}</a></li>)}</ul>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+      <div class="langs" role="group" aria-label={t.langPt + " / " + t.langEn}>
+        {langs.map((l) => <a href={l.href} hreflang={l.hreflang} lang={l.lang} title={l.name} aria-label={l.name} aria-current={l.lang === lang ? "true" : undefined}>{l.label}</a>)}
+      </div>
+      <Button href={cta} size="sm" class="cta">{t.cta}</Button>
+    </nav>
+
+    <button class="burger vtg-icon-button" type="button" aria-controls="main-nav" aria-expanded="false" aria-label={t.menuOpen} data-burger data-open={t.menuOpen} data-close={t.menuClose}>
+      <Icon name="menu" size={24} class="i-open" /><Icon name="close" size={24} class="i-close" />
+    </button>
+  </div>
+</header>
+<script>
+  const header = document.querySelector<HTMLElement>("[data-header]")!;
+  const burger = header.querySelector<HTMLButtonElement>("[data-burger]")!;
+  burger.addEventListener("click", () => {
+    const open = header.classList.toggle("open");
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", (open ? burger.dataset.close : burger.dataset.open) ?? "");
+    document.body.style.overflow = open ? "hidden" : "";
+  });
+  header.querySelectorAll<HTMLAnchorElement>(".has-sub > a").forEach((a) =>
+    a.addEventListener("click", (e) => {
+      if (matchMedia("(max-width: 1023px)").matches) { e.preventDefault(); a.parentElement!.classList.toggle("sub-open"); }
+    }),
+  );
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && header.classList.contains("open")) burger.click(); });
+</script>
+<style>
+  .site-header { position: sticky; top: 0; z-index: 50; background: var(--surface-page); border-bottom: 1px solid var(--border-subtle); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-8); height: 64px; }
+  .logo { display: inline-flex; }
+  .nav { display: flex; align-items: center; gap: var(--space-6); }
+  .nav ul { display: flex; align-items: center; gap: var(--space-6); list-style: none; margin: 0; padding: 0; }
+  .nav a { font-size: var(--fs-body-sm); font-weight: var(--fw-regular); color: var(--text-body); text-decoration: none; display: inline-flex; align-items: center; gap: var(--space-1); }
+  .nav a:hover, .nav a.active { color: var(--text-accent); }
+  .nav a.active { font-weight: var(--fw-medium); }
+  .nav :global(a.cta.cta) { color: var(--neutral-0); }
+  .nav > ul > li { position: relative; display: flex; align-items: center; height: 64px; }
+  .langs { display: flex; gap: var(--space-1); }
+  .langs a { padding: var(--space-1) var(--space-2); border-radius: var(--radius-sm); font-size: var(--fs-caption); font-weight: var(--fw-medium); letter-spacing: var(--tr-overline); color: var(--text-muted); }
+  .langs a[aria-current] { background: var(--blue-50); color: var(--blue-700); }
+
+  .mega {
+    position: absolute; top: 100%; left: 50%; transform: translate(-50%, 4px); display: grid; grid-template-columns: repeat(3, minmax(220px, 1fr)); gap: var(--space-8);
+    width: max-content; padding: var(--space-6) var(--space-8); background: var(--surface-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);
+    opacity: 0; visibility: hidden; transition: opacity var(--dur-standard) var(--ease-standard), transform var(--dur-standard) var(--ease-standard);
+  }
+  .has-sub:hover .mega, .has-sub:focus-within .mega { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+  .mega ul { flex-direction: column; align-items: flex-start; gap: var(--space-3); margin-top: var(--space-3); }
+  .group { display: block; padding-bottom: var(--space-3); border-bottom: 1px solid var(--border-subtle); }
+
+  .burger { display: none; }
+  .burger :global(.i-close) { display: none; }
+  @media (max-width: 1023px) {
+    .burger { display: inline-flex; }
+    .nav {
+      position: fixed; inset: 64px 0 0 0; flex-direction: column; align-items: stretch; gap: var(--space-4); overflow-y: auto; display: none;
+      padding: var(--space-4) var(--container-pad-mobile) var(--space-8); background: var(--surface-page);
+    }
+    .site-header.open .nav { display: flex; }
+    .site-header.open .burger :global(.i-open) { display: none; }
+    .site-header.open .burger :global(.i-close) { display: inline-flex; }
+    .nav ul { flex-direction: column; align-items: stretch; gap: 0; }
+    .nav > ul > li { flex-direction: column; align-items: stretch; height: auto; border-bottom: 1px solid var(--border-subtle); }
+    .nav > ul > li > a { padding: var(--space-4) 0; justify-content: space-between; font-size: var(--fs-body); }
+    .mega { position: static; transform: none; opacity: 1; visibility: visible; display: none; width: auto; border: 0; box-shadow: none; padding: 0 0 var(--space-4) var(--space-3); grid-template-columns: 1fr; gap: var(--space-4); }
+    .has-sub.sub-open .mega { display: grid; }
+    .nav :global(.cta) { align-self: flex-start; }
+  }
+  @media (prefers-reduced-motion: reduce) { .mega { transition: none; } }
+</style>

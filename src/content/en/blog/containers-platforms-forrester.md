@@ -1,6 +1,7 @@
 ---
 title: "Forrester highlights Docker as a Leader in the New Wave: Enterprise Container Platform report."
-slug: "containers-platforms-forrester"
+url: "/en/containers-platforms-forrester/"
+lang: "en"
 date: "2018-10-31T15:45:58"
 modified: "2026-02-02T20:37:43"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "Forrester recently published the report Forrester New Wave™: Enterprise Container Platform Software Suites, Q4 2018. The report presents the leading vendors of so called Enterprise Container Platforms (ECP) . Eight of the most significant vendors in the category were identified – Docker , IBM, Mesosphere, Pivotal, Platform9, Rancher Labs, Red Hat, and SUSE. Docker was […]"
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["container", "container-plataform", "plataforma-de-containers"]
-featuredImage: "/wp-content/uploads/2026/02/containers-platforms-forrester.png"
-wpId: 3099
-originalUrl: "https://vertigo.com.br/containers-platforms-forrester/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/containers-platforms-forrester.png"
 seo:
   title: "Forrester highlights Docker as a Leader in the New Wave: Enterprise Container Platform - Vertigo report."
   description: "As the adoption of container technologies continues to advance and mature, companies now recognize the importance of an enterprise container platform. Container technology goes beyond simply providing a runtime for applications."
   canonical: "https://vertigo.com.br/en/containers-platforms-forrester/"
-  ogImage: "/wp-content/uploads/2026/02/containers-platforms-forrester.png"
+  ogImage: "2026/02/containers-platforms-forrester.png"
   robots: "index, follow"
 ---
 
 Forrester recently published the report **Forrester New Wave™: Enterprise Container Platform Software Suites, Q4 2018.** The report presents the leading vendors of so-called **Enterprise Container Platforms (ECP)**.
 
-Eight of the most significant vendors in the category were identified – [Docker](/en/docker/) , IBM, Mesosphere, Pivotal, Platform9, Rancher Labs, Red Hat, and SUSE. Docker was ranked as a *Leader*.
+Eight of the most significant vendors in the category were identified – [Docker](/en/tag/docker/) , IBM, Mesosphere, Pivotal, Platform9, Rancher Labs, Red Hat, and SUSE. Docker was ranked as a *Leader*.
 
 This report details each vendor's performance against 10 criteria and where they compare to one another. Enterprise architects can use this review to select the right partner for their **enterprise container platform needs.**
 

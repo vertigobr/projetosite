@@ -1,6 +1,7 @@
 ---
 title: "5 ações para aumentar a colaboração na sua empresa"
-slug: "5-acoes-para-aumentar-a-colaboracao-na-sua-empresa"
+url: "/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/"
+lang: "pt"
 date: "2015-12-01T10:30:28"
 modified: "2026-02-02T20:35:14"
 status: "publish"
@@ -8,19 +9,16 @@ author: "admin"
 excerpt: "O objetivo desse post é mostrar a importância que a colaboração tem dentro das empresas. Importante lembrar que essa colaboração pode acontecer via eventos, portais, aplicativos móveis, mural e por ai vai. É bom ressaltar que uma plataforma de Portal (saiba mais sobre Portal) com certeza pode ajudar bastante nesse processo de colaboração. Vamos falar […]"
 categories: ["plataformas-digitais"]
 tags: ["colaboracao-liferay", "ferramenta-colaborativa", "fluig"]
-featuredImage: "/wp-content/uploads/2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
-wpId: 1578
-originalUrl: "https://vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/"
-contentSource: "rest"
+featuredImage: "2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
 seo:
   title: "5 ações para aumentar a colaboração empresarial"
   description: "colaboração na sua empresa: Veja 5 dias para aumentar essa colaboração! Leia o nosso blog e fique por dentro."
   canonical: "https://vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
+  ogImage: "2026/02/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa-2.jpg"
   robots: "index, follow"
 ---
 
-O objetivo desse post é mostrar a importância que a colaboração tem dentro das empresas. Importante lembrar que essa colaboração pode acontecer via eventos, portais, aplicativos móveis, mural e por ai vai. É bom ressaltar que uma plataforma de Portal ([saiba mais sobre Portal](http://blog.vertigo.com.br/portal-e-cms-qual-a-diferenca/)) com certeza pode ajudar bastante nesse processo de colaboração.
+O objetivo desse post é mostrar a importância que a colaboração tem dentro das empresas. Importante lembrar que essa colaboração pode acontecer via eventos, portais, aplicativos móveis, mural e por ai vai. É bom ressaltar que uma plataforma de Portal ([saiba mais sobre Portal](/portal-e-cms-qual-a-diferenca/)) com certeza pode ajudar bastante nesse processo de colaboração.
 Vamos falar sobre 5 iniciativas para aumentar a colaboração dentro da sua empresa.
 
 ## 1. Envie perguntas para sua equipe
@@ -35,7 +33,6 @@ Sempre que alguém de qualquer equipe, envia um relatório, responde a uma das p
 
 Use esse canal para comunicar coisas boas que estão acontecendo dentro da empresa (bons resultados financeiros, novos clientes, projetos entregues na data, feedback positivo do clientes e por ai vai), use a sua Intranet para isso, post uma mensagem na sua Intranet, compartilhe os bons resultados. Aproveite para fazer isso pessoalmente também.
 
-[![](/wp-content/uploads/2015/12/Add-heading-1.png)](https://blog.vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## 4. Lance projetos e iniciativas
 
@@ -45,4 +42,4 @@ Esta não é uma atividade diária, obviamente. Sempre que necessário utilize e
 
 Use sua Intranet para saber mais sobre quem trabalha com você! Conecte o Linkedin com outras plataformas da empresa, sim isso é possível ou então crie um local onde as pessoas possam falar sobre os seus projetos. Ao fazer isso, você saberá quais são o funcionários que já trabalharam com determinada tecnologia ou projeto. Isso poderá te ajudar bastante em decisões futuras.
 A lista acima não pretende ser exaustiva, na verdade é uma lista muito pessoal. É bem provável que algumas funcionalidades não tenham sido pontuadas.  E você? Você usa colaboração social na sua empresa? Qual ferramenta você utiliza, comente aqui!
-Aproveite para assinar a nossa newsletter e [entre em contato](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5_a%C3%A7%C3%B5es_Colabora%C3%A7%C3%A3o_Empresa) conosco para tirar suas dúvidas!
+Aproveite para assinar a nossa newsletter e [entre em contato](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5_a%C3%A7%C3%B5es_Colabora%C3%A7%C3%A3o_Empresa) conosco para tirar suas dúvidas!

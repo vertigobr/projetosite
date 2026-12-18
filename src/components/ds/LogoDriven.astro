@@ -1,0 +1,11 @@
+---
+// Lockup "Vertigo Driven" do DS. Uso interno: cultura, employer branding, kick-offs. Nunca em material para cliente.
+import color from "../../assets/ds/logo/vertigo-driven-color.svg";
+import colorDark from "../../assets/ds/logo/vertigo-driven-color-dark.svg";
+import dark from "../../assets/ds/logo/vertigo-driven-dark.svg";
+import light from "../../assets/ds/logo/vertigo-driven-light.svg";
+interface Props { variant?: "color" | "color-dark" | "dark" | "light"; height?: number; alt?: string }
+const { variant = "color", height = 40, alt = "Vertigo Driven" } = Astro.props;
+const img = { color, "color-dark": colorDark, dark, light }[variant];
+---
+<img src={img.src} alt={alt} height={height} width={Math.round((height * img.width) / img.height)} style={`height:${height}px;width:auto;display:block`} />

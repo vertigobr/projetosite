@@ -1,6 +1,7 @@
 ---
 title: "O que você precisa saber sobre Saas?"
-slug: "o-que-voce-precisa-saber-sobre-saas"
+url: "/o-que-voce-precisa-saber-sobre-saas/"
+lang: "pt"
 date: "2019-02-19T00:00:40"
 modified: "2019-02-19T00:00:40"
 status: "publish"
@@ -8,15 +9,11 @@ author: "admin"
 excerpt: "O SaaS (Software as a Service) faz parte da rotina de muitas empresas e só tende a crescer cada vez mais -impulsionado pela crescente demanda do mercado. Podemos dizer que o modelo SaaS teve papel importante na revolução do modelo de consumo dos usuários. Cada vez mais as pessoas buscam soluções pay per use (pagar […]"
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["cloud", "novidades", "saas", "vertigo"]
-featuredImage: "/wp-content/uploads/2019/02/SaaS.png"
-wpId: 93
-originalUrl: "https://vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/"
-contentSource: "rest"
+featuredImage: "2019/02/SaaS.png"
 seo:
   title: "Tudo o que você precisa saber sobre SaaS - Software as a Service"
   description: "O SaaS (Software as a Service) faz parte da rotina de muitas empresas e só tende a crescer cada vez mais - impulsionado pela crescente demanda do mercado. Neste conteúdo, vamos abordar o que é SaaS e quais os reais benefícios que este modelo trouxe, tanto para o mundo corporativo, quanto para os usuários."
-  canonical: "http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas"
-  ogImage: "/wp-content/uploads/2019/02/SaaS.png"
+  ogImage: "2019/02/SaaS.png"
   robots: "index, follow"
 ---
 
@@ -46,7 +43,7 @@ O conceito de Software como Serviço surgiu no início dos anos 2000, como uma g
 O mercado de CRM passou de uma grande implantação on premise e complexa para um serviço baseado em nuvem, em um ritmo inesperadamente rápido. No final da década, as ofertas emergentes de SaaS existiam para quase todos os tipos de aplicações, com novos concorrentes surgindo a cada dia.
 
 Hoje, a tríade SaaS, PaaS e IaaS faz parte da realidade da Ti corporativa e é um mercado efervescente, ainda cheio de oportunidades.
-![](/wp-content/uploads/2019/02/what-is-saas.png)
+![](../../assets/img/2019/02/what-is-saas.png)
 
 ## Exemplos de SaaS
 
@@ -90,6 +87,6 @@ Neste sentido, nada melhor do que planejar cuidadosamente o processo de transfor
 
 ## Quer saber mais sobre SaaS?
 
-A Vertigo possui um time especializado e disposto a lhe ajudar a entender melhor como funciona o modelo de Software as a service e como sua utilização em conjunto com ferramentas de integração de sistemas, como o Anypoint Platform da [MuleSoft](/mulesoft/), pode alavancar seu negócio.
+A Vertigo possui um time especializado e disposto a lhe ajudar a entender melhor como funciona o modelo de Software as a service e como sua utilização em conjunto com ferramentas de integração de sistemas, como o Anypoint Platform da [MuleSoft](/tag/mulesoft/), pode alavancar seu negócio.
 
 Preencha nosso formulário e envie suas dúvidas!

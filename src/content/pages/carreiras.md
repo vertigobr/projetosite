@@ -1,48 +1,44 @@
 ---
 title: "Carreiras"
-slug: "carreiras"
+url: "/carreiras/"
+lang: "pt"
 date: "2026-02-12T18:58:48"
 modified: "2026-09-23T19:46:12"
 status: "publish"
 author: "admin"
 excerpt: "CARREIRAS Por que trabalhar na Vertigo? Cresça, gere impacto e construa uma carreira na velocidade da transformação Cultura que cuida e desafia Você é apoiado como pessoa e provocado como profissional. Projetos que elevam sua carreira Problemas complexos que aceleram seu aprendizado. Equipes de alto nível Pessoas inteligentes, colaborativas e autônomas ao seu lado. Ambiente […]"
-template: "elementor_header_footer"
-wpId: 169349
-originalUrl: "https://vertigo.com.br/carreiras/"
-contentSource: "live-html"
+eyebrow: "CARREIRAS"
+heading: "Por que trabalhar na Vertigo?"
+heroImage: "site/bg/vertigo-carreiras-hero-img.jpeg"
 seo:
   title: "Vertigo - Carreiras"
   description: "Mentalidade Driven é assumir que a transformação faz parte do jogo. Cresça, gere impacto e construa uma carreira na velocidade da transformação."
   canonical: "https://vertigo.com.br/carreiras/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
-###### CARREIRAS
-
-# Por que trabalhar na Vertigo?
-
 Cresça, gere impacto e construa uma carreira na velocidade da transformação
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11.svg)
+![](../../assets/img/2026/02/www.flaticon.com-11.svg)
 
 ### Cultura que cuida e desafia
 
 Você é apoiado como pessoa e provocado como profissional.
 
-![](/wp-content/uploads/2026/02/b.svg)
+![](../../assets/img/2026/02/b.svg)
 
 ### Projetos que elevam sua carreira
 
 Problemas complexos que aceleram seu aprendizado.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-1.svg)
+![](../../assets/img/2026/02/www.flaticon.com-11-1.svg)
 
 ### Equipes de alto nível
 
 Pessoas inteligentes, colaborativas e autônomas ao seu lado.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-2.svg)
+![](../../assets/img/2026/02/www.flaticon.com-11-2.svg)
 
 ### Ambiente de crescimento contínuo
 
@@ -63,7 +59,7 @@ Somos preparados para evoluir continuamente, tomar decisões conscientes e trans
 Aqui, atitude vale mais que intenção.
 E cultura só faz sentido se nos levar para frente e para o lugar certo.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-3.svg)
+![](../../assets/img/2026/02/www.flaticon.com-11-3.svg)
 
 ### Protagonismo
 
@@ -76,7 +72,7 @@ Questionamos, propomos e assumimos responsabilidade por criar novos caminhos e e
 
 • Se antecipar às necessidades: identificar oportunidades e agir antes de ser solicitado.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-4.svg)
+![](../../assets/img/2026/02/www.flaticon.com-11-4.svg)
 
 ### Colaboração
 
@@ -88,7 +84,7 @@ Construímos juntos, com respeito, troca e envolvimento real. Colaborar é somar
 
 • Buscar alinhamento, construir consensos e tomar decisões com base no melhor para o time.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-6.svg)
+![](../../assets/img/2026/02/www.flaticon.com-11-6.svg)
 
 ### Eficiência
 
@@ -100,7 +96,7 @@ Ser eficiente é saber priorizar, usar IA e dados com propósito e transformar i
 
 • Usar IA, automação e ferramentas digitais para escalar resultados não tarefas.
 
-![](/wp-content/uploads/2026/02/www.flaticon.com-11-5.svg)
+![](../../assets/img/2026/02/www.flaticon.com-11-5.svg)
 
 ### Evolução
 

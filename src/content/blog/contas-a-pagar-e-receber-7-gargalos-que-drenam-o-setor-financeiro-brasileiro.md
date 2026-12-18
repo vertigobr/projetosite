@@ -1,6 +1,7 @@
 ---
 title: "Contas a pagar e contas a receber: 7 gargalos que drenam o setor financeiro brasileiro"
-slug: "contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro"
+url: "/contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro/"
+lang: "pt"
 date: "2026-03-24T15:45:13"
 modified: "2026-03-24T15:45:15"
 status: "publish"
@@ -8,16 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "A gestão de AP/AR, sigla em inglês para Accounts Payable e Accounts Receivable, que corresponde às operações de contas a pagar e contas a receber, está no centro das operações financeiras de bancos, fintechs, cooperativas de crédito e demais instituições do setor. Trata-se do fluxo responsável por controlar entradas e saídas, honrar compromissos com fornecedores […]"
 categories: ["apis", "setor-financeiro"]
 tags: ["setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
+featuredImage: "2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
 featuredImageAlt: "7 gargalos setor financeiro brasileiro"
-wpId: 169632
-originalUrl: "https://vertigo.com.br/contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro/"
-contentSource: "rest"
 seo:
   title: "Contas a pagar e contas a receber: 7 gargalos que drenam o setor financeiro brasileiro - Vertigo"
   description: "Contas a pagar e receber travam o setor financeiro. Veja os 7 gargalos do AP/AR que comprometem eficiência, compliance e escalabilidade."
   canonical: "https://vertigo.com.br/contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro/"
-  ogImage: "/wp-content/uploads/2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
+  ogImage: "2026/03/7-gargalos-que-drenam-o-setor-financeiro-brasileiro.jpg"
   robots: "index, follow"
 ---
 

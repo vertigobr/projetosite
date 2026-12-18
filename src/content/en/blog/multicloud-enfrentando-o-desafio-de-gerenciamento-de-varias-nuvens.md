@@ -1,6 +1,7 @@
 ---
 title: "Multicloud: facing the challenge of managing multiple clouds"
-slug: "multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens"
+url: "/en/multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens/"
+lang: "en"
 date: "2020-10-27T18:26:31"
 modified: "2020-10-27T18:26:31"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "According to a survey by Forrester Research , more than eight out of ten companies already run cloud solutions. However, even the leading cloud providers can experience failures and impact thousands of customers. And, to reduce the risks of downtime, nothing is better than being able to rely on multicloud, that is, an approach involving […]"
 categories: ["transformacao-cloud-native"]
 tags: ["arquitetura-de-microsservicos", "cloud", "cloud-native", "conteiner", "microsservicos", "multi-cloud"]
-featuredImage: "/wp-content/uploads/2020/10/blog-4-1.png"
-wpId: 5221
-originalUrl: "https://vertigo.com.br/multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/10/blog-4-1.png"
 seo:
   title: "Multicloud: Facing the challenge of managing multiple clouds - Vertigo"
   description: "As the name suggests, multicloud is an approach comprised of more than one service and cloud provider, whether public or private."
   canonical: "https://vertigo.com.br/en/multicloud-enfrentando-o-desafio-de-gerenciamento-de-varias-nuvens/"
-  ogImage: "/wp-content/uploads/2020/10/blog-4-1.png"
+  ogImage: "2020/10/blog-4-1.png"
   robots: "index, follow"
 ---
 
@@ -69,15 +66,15 @@ While a multicloud strategy offers significant advantages, it also has some weak
 Each management system has its own set of APIs, and as a result, management becomes a challenge from several perspectives: tasks, business processes, and security. They waste human resources, are unable to move workloads to the best platform, and sometimes pay more for their services than they should. 
 So how can an organization reap the benefits that multicloud offers without being burdened by its limitations? The answer: by adopting a platform with support based on... [microservices](https://konghq.com/ebooks/microservices-multi-cloud) and containers. This is the way to facilitate the deployment of a multicloud environment and take advantage of all its benefits.
 
-Microservices-based software development creates single-function modules with well-defined interfaces and operations. In a [microservices](/en/the-advantages-of-microservices-architecture/) and [container](/en/Truths--myths--modernization-of-containerized-applications/) architecture , each component is continuously developed and maintained separately. In simplified terms, the application becomes the sum of its components.
+Microservices-based software development creates single-function modules with well-defined interfaces and operations. In a [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/) and container architecture , each component is continuously developed and maintained separately. In simplified terms, the application becomes the sum of its components.
 
 Due to containers' ability to package and isolate applications with their entire runtime environment, users can migrate containerized applications between clouds while maintaining all functionality intact. This gives companies the freedom to choose cloud providers based on universal standards such as uptime, storage space, and cost, without worrying about whether or not their workload will be supported due to proprietary restrictions, thus avoiding the dreaded "cloud lock-in".
 
 In other words, by implementing a management solution built with microservices, companies will find it easier to obtain the benefits that multicloud offers, without being hampered by its limitations. 
-Did you like this content? Want to understand more about multicloud, microservices, containers, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/us/).
+Did you like this content? Want to understand more about multicloud, microservices, containers, and how these technologies can help in the digital development of your business? [Talk to our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

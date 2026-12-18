@@ -1,6 +1,7 @@
 ---
 title: "Challenges in the financial sector: how Vertigo Tecnologia can help."
-slug: "desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar"
+url: "/en/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/"
+lang: "en"
 date: "2025-07-22T14:58:26"
 modified: "2025-07-22T14:58:26"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The financial sector faces a constant paradox: while leading investments in technological innovation, it still confronts serious internal bottlenecks inherited from decades of legacy systems, operational bureaucracies, and regulatory requirements. While customers demand fluid, fast, and secure digital experiences, the infrastructure behind financial services often hinders evolution. Having a partner specializing in fraud detection is […]"
 categories: ["setor-financeiro"]
 tags: ["api", "devsecops"]
-featuredImage: "/wp-content/uploads/2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
+featuredImage: "2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
 featuredImageAlt: "Setor financeiro como a vertigo tecnologia pode ajudar"
-wpId: 166139
-originalUrl: "https://vertigo.com.br/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Challenges in the financial sector: how Vertigo Tecnologia can help - Vertigo"
   description: "Learn how Vertigo Tecnologia can help your financial sector company overcome key technological challenges."
   canonical: "https://vertigo.com.br/en/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/"
-  ogImage: "/wp-content/uploads/2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
+  ogImage: "2025/07/Desafios-do-setor-financeiro-como-a-Vertigo-Tecnologia-pode-ajudar.jpg"
   robots: "index, follow"
 ---
 
@@ -50,7 +47,7 @@ Payment dates, Black Friday, promotional campaigns, new product launches: the fi
 
 ### **Efficient APIs to guarantee performance.**
 
-APIs are the backbone of digital performance. Front-end applications, mobile channels, partner integrations, and internal transactions all depend on fast and well-structured APIs. Using an [**API Management platform like Kong API Gateway**](/en/Kong-Gateway-support-applying-API-management-in-the-financial-market./) allows you to organize, secure, and optimize these flows, ensuring adequate response times even under heavy load.
+APIs are the backbone of digital performance. Front-end applications, mobile channels, partner integrations, and internal transactions all depend on fast and well-structured APIs. Using an [**API Management platform like Kong API Gateway**](/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/) allows you to organize, secure, and optimize these flows, ensuring adequate response times even under heavy load.
 
 ## **The challenge of integration and interoperability in the financial sector.**
 
@@ -62,7 +59,7 @@ Each new integration adds a point of vulnerability and increases operational com
 
 ### **The role of API Management platforms**
 
-Platforms like Kong API Gateway help centralize control over all of an organization's APIs. With them, it's possible to securely expose [**internal APIs**](/en/The-role-of-open-APIs-in-open-finance%3A-see-the-risks-and-opportunities./) , control access, apply security policies, generate metrics, and ensure the traceability of each request, all with scalability and high performance. This is where the importance of having a Kong API consultancy specialized in the financial sector comes in.
+Platforms like Kong API Gateway help centralize control over all of an organization's APIs. With them, it's possible to securely expose [**internal APIs**](/en/papel-das-apis-abertas-no-open-finance-veja-os-riscos-e-oportunidades/) , control access, apply security policies, generate metrics, and ensure the traceability of each request, all with scalability and high performance. This is where the importance of having a Kong API consultancy specialized in the financial sector comes in.
 
 ## **Safety, compliance, and reliability in regulated environments.**
 
@@ -104,7 +101,6 @@ APIs are not just data conduits: they organize, format, and expose the right dat
 
 Given so many challenges, having the right partner makes all the difference. A Kong API consultancy with experience in the financial sector, such as Vertigo Tecnologia, can accelerate the modernization process, reduce risks, and avoid common technical pitfalls in this type of environment.
 
-[![Financial sector case study](/wp-content/uploads/2025/07/Case_bancario_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 ### **Why choose a consulting firm with experience in API Management?**
 
@@ -136,6 +132,6 @@ Vertigo's specialized consulting services cover everything from diagnosing legac
 
 The technological challenges faced by the financial sector are not trivial, but they are not insurmountable either. With a modern approach, based on well-managed APIs, scalable integration, and a focus on security and performance, it is possible to transform bottlenecks into a competitive advantage.
 
-Having [**Kong API consulting services from Vertigo Tecnologia**](/en/partnerships/kong/) means accelerating this process with security, planning, and a high level of technical expertise. It's time to leave the pain points behind and move forward with an architecture prepared for the future.
+Having [**Kong API consulting services from Vertigo Tecnologia**](/en/parceiros/) means accelerating this process with security, planning, and a high level of technical expertise. It's time to leave the pain points behind and move forward with an architecture prepared for the future.
 
-[**Speak with the Vertigo team**](/en/us/) and discover how to modernize your operation with security, intelligence, and performance. The innovation journey begins with the right partner by your side.
+[**Speak with the Vertigo team**](/en/contato/) and discover how to modernize your operation with security, intelligence, and performance. The innovation journey begins with the right partner by your side.

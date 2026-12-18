@@ -1,6 +1,7 @@
 ---
 title: "What are the secrets to DevOps success?"
-slug: "os-segredos-do-sucesso-de-devops"
+url: "/en/os-segredos-do-sucesso-de-devops/"
+lang: "en"
 date: "2018-08-13T17:21:33"
 modified: "2018-08-13T17:21:33"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The adoption of DevOps is accelerating significant transformations in the IT field. These changes are bringing success to technology professionals and companies. With DevOps, we achieve higher frequency and quality in software deliveries, simpler and more agile processes ( people over process ), and modernization of the company without necessarily requiring large initial investments. Furthermore, […]"
 categories: ["blog", "devops"]
 tags: ["devops", "pratica-devops", "segredos-do-sucesso-devops"]
-featuredImage: "/wp-content/uploads/2018/08/o-que-e-devops-2.png"
-wpId: 2710
-originalUrl: "https://vertigo.com.br/os-segredos-do-sucesso-de-devops/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2018/08/o-que-e-devops-2.png"
 seo:
   title: "Discover the secrets to DevOps success here."
   description: "The adoption of DevOps is accelerating significant transformations in the IT field. These changes are bringing success to technology professionals and companies. In our text, we discuss essential points about this practice. Click here to find out what they are!"
   canonical: "https://vertigo.com.br/en/os-segredos-do-sucesso-de-devops/"
-  ogImage: "/wp-content/uploads/2018/08/o-que-e-devops-2.png"
+  ogImage: "2018/08/o-que-e-devops-2.png"
   robots: "index, follow"
 ---
 
@@ -31,7 +28,7 @@ These are some of the advantages of implementing DevOps culture, tools, and proc
 
 Let's start with a brief explanation of what DevOps is and what changes it brings to IT.
 
-[You can find a more complete explanation of the subject here.](/en/What-is-DevOps/)
+[You can find a more complete explanation of the subject here.](/en/o-que-e-devops/)
 
 Traditionally, software engineering and IT infrastructure professionals belonged to distinct worlds (separate operational silos and diametrically opposed cultures). As a result, the routine of software delivery was a task surrounded by bureaucratic procedures based on obsolete risk management models. Consequently, there were recurring errors and rework, as well as delays and excessive deadlines, which were the norm in IT.
 
@@ -49,7 +46,7 @@ Adopting DevOps is a long journey – believing there's a "magic box" of DevOps 
 
 To achieve good results with DevOps, it's necessary to be aware of potential obstacles. Check out the most common and harmful obstacles for your IT company below.
 
-[Are Docker containers secure? We discuss this topic in the content at this link.](/en/Truths--myths--modernization-of-containerized-applications/)
+Are Docker containers secure? We discuss this topic in the content at this link.
 
 ### **1: Erroneous automation**
 
@@ -87,6 +84,6 @@ Planning the steps for adopting these practices is important, as is understandin
 
 Have you heard of Docker? It's one of the most innovative tools available today. Don't believe it? Then take a look at the ebook below and see excellent facts about the technology and a great case study from the insurance company MetLife.
 
-[![](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](../../../assets/img/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 We hope you enjoyed this content. See you later!

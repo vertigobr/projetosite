@@ -1,6 +1,7 @@
 ---
 title: "API Economy: How to use IT strategically"
-slug: "api-economy-como-usar-ti-de-forma-estrategica"
+url: "/en/api-economy-como-usar-ti-de-forma-estrategica/"
+lang: "en"
 date: "2016-06-01T08:24:35"
 modified: "2016-06-01T08:24:35"
 status: "publish"
@@ -8,15 +9,11 @@ author: "admin"
 excerpt: "You surely know the importance of Information Technology for your company. But have you ever stopped to think about whether your IT team is being used strategically? Often, companies believe that IT should focus solely on internal business activities and in a focused way, when in fact, they should also focus on what is external […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-manager", "mulesoft"]
-wpId: 902
-originalUrl: "https://vertigo.com.br/api-economy-como-usar-ti-de-forma-estrategica/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "API Economy: how to use IT strategically"
   description: "The world's largest companies leverage Information Technology to stay on top. How do you leverage your IT to help you reach the top?"
   canonical: "https://vertigo.com.br/en/api-economy-como-usar-ti-de-forma-estrategica/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ You surely know the importance of Information Technology for your company. But h
 
 The concept of the *API Economy* is simple and shouldn't be limited to the IT department. In fact, it relates to the entire company's business. Thus, API can mean new partnerships, business models, new sales channels, new communication channels, and so on.
 
-[If you still don't know what an API is, check out our content and understand it in a simple way.](/en/What-is-API-Understand-it-in-a-simple-way./)
+[If you still don't know what an API is, check out our content and understand it in a simple way.](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
 Every data transaction between two or more companies aims to generate benefits for the parties involved. The idea is to provide, consume, integrate, and add value to data (in some cases, also products and services) through application **programming interfaces** that create economic value, that is:
 
@@ -52,15 +49,15 @@ APIs not only improve how companies exchange information, but also offer greater
 
 Of course, an API strategy isn't a binary decision (to use yes or no). There's the concept of **public and private APIs** , but when should you use one over the other?
 
-[Learn more about public or private APIs.](https://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
+[Learn more about public or private APIs.](/en/api-publica-ou-privada-como-saber/)
 
-There are **free APIs** (Google has some, although it charges in certain circumstances), some with a fixed fee, or others with revenue sharing from that API ( [How to monetize an API](/en/API-monetization-strategy) ). There is no right or wrong, nor more or less modern. What exists are certain information and services that you want your partners to have access to. But other information, you want to keep only for yourself.
+There are **free APIs** (Google has some, although it charges in certain circumstances), some with a fixed fee, or others with revenue sharing from that API ( [How to monetize an API](/en/estrategia-de-monetizacao-das-apis/) ). There is no right or wrong, nor more or less modern. What exists are certain information and services that you want your partners to have access to. But other information, you want to keep only for yourself.
 
 In short, your organization needs to discuss the various elements of an API strategy, and then you need a set of governance mechanisms to implement it. In other words, bring your IT department closer and talk about new business models and how IT can help you in this process.
 
 ## **Hardware**
 
-To help execute this process, there's nothing better than having tools that assist you in implementing and controlling this new business model you're creating. Here at Vertigo, to implement it for our clients, we use [Mulesoft](/en/partnerships/mulesoft) , a tool used by companies such as Ipiranga, ABInbev, eBay, Coca-Cola, and others. We implemented this solution at Ipiranga and ABInbev.
+To help execute this process, there's nothing better than having tools that assist you in implementing and controlling this new business model you're creating. Here at Vertigo, to implement it for our clients, we use [Mulesoft](/en/parceiros/) , a tool used by companies such as Ipiranga, ABInbev, eBay, Coca-Cola, and others. We implemented this solution at Ipiranga and ABInbev.
 
 In addition to the tool itself, it's always good to have the internal team exchanging information with another company or business area that has already done this type of work before. This exchange of information helps in the following ways:
 
@@ -85,6 +82,6 @@ As a result, you should look for the following benefits:
 
 It's time to advance your knowledge of APIs. We're going to provide you with a fantastic resource that's directly related to the content you just read. **By clicking on the image below, you'll have access to the eBook: The IT Revolution in Retail.** Enjoy your reading!
 
-[![](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
+[![A Revolucao da TI no Varejo CTA](../../../assets/img/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
 
 Until later!

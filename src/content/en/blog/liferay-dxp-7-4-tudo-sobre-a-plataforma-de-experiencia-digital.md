@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP 7.4: Everything about the digital experience platform"
-slug: "liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital"
+url: "/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
+lang: "en"
 date: "2023-08-08T11:21:01"
 modified: "2023-08-08T11:21:01"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Adopting digital experience platforms offers numerous benefits to end users, in addition to having a direct impact on business results. Therefore, we have prepared a publication highlighting the new features and improvements of Liferay DXP 7.4, a digital platform that facilitates the creation and management of content within your company's portal, as well as optimizing […]"
 categories: ["liferay"]
 tags: ["liferay"]
-featuredImage: "/wp-content/uploads/2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
+featuredImage: "2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
 featuredImageAlt: "Liferay DXP"
-wpId: 162410
-originalUrl: "https://vertigo.com.br/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Liferay DXP 7.4: Everything about the digital experience platform - Vertigo"
   description: "See the latest news about Liferay DXP 7.4 and learn how to create the best experience for your customers. Read more."
   canonical: "https://vertigo.com.br/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
-  ogImage: "/wp-content/uploads/2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
+  ogImage: "2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ Adopting digital experience platforms offers numerous benefits to end users, in 
 
 With the advancement of technology, the use of cloud-hosted platforms continues to grow. As a result, companies are increasingly focused on offering personalized and engaging experiences to their users. Therefore, within this context, Liferay DXP 7.4 stands out, providing new and improved features for technical and business users to work more intelligently and quickly in creating digital platforms.
 
-[Liferay's digital platform](/en/Liferay-DXP-SEO/) offers a variety of features to optimize digital experiences based on data-driven insights. It's worth highlighting that the digital platform includes A/B testing on any clickable element, detailed metrics in the content and performance dashboard, as well as display page templates in asset libraries and more intuitive navigation menus.
+[Liferay's digital platform](/en/liferay-dxp-seo/) offers a variety of features to optimize digital experiences based on data-driven insights. It's worth highlighting that the digital platform includes A/B testing on any clickable element, detailed metrics in the content and performance dashboard, as well as display page templates in asset libraries and more intuitive navigation menus.
 
 Furthermore, for B2B purchasing experiences, there are features that facilitate the creation of seamless experiences, such as price adjustments and discounts based on specific order conditions.
 
@@ -91,7 +88,7 @@ The Vertigo Tecnologia team has experience implementing Liferay DXP, so much so 
 
 Check out one of our most famous case studies with a public institution in Rio de Janeiro below.
 
-[![](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
+[![Case TJRJ BANNER INTERNO](../../../assets/img/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## How do I implement Liferay DXP in my company?
 
@@ -99,4 +96,4 @@ Vertigo Tecnologia is a pioneering company in Latin America and the second in th
 
 With over 20 years of market experience, we have successfully helped companies in the public and private sectors to excel on the global stage.
 
-If you are looking for the best solution for your company, contact our [sales team](/en/us/) . We will be happy to help you!
+If you are looking for the best solution for your company, contact our [sales team](/en/contato/) . We will be happy to help you!

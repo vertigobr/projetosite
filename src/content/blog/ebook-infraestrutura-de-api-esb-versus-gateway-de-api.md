@@ -1,6 +1,7 @@
 ---
 title: "eBook – Infraestrutura de API: ESB versus Gateway de API"
-slug: "ebook-infraestrutura-de-api-esb-versus-gateway-de-api"
+url: "/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
+lang: "pt"
 date: "2024-10-04T12:13:03"
 modified: "2026-02-02T20:38:45"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Introdução Para empresas modernas, proporcionar experiências agradáveis baseadas na obsessão do cliente tornou-se uma atividade comum. Um relatório da pesquisa da Forrester, de junho de 2021, mostra empresas com obsessão pelo cliente relatando um crescimento de receita 2,5 vezes maior e uma retenção de clientes 2,2 vezes melhor. O Gartner prevê que, nos próximos dois […]"
 categories: ["nao-categorizado"]
 tags: ["api", "esb", "ia", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
-wpId: 165113
-originalUrl: "https://vertigo.com.br/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
-contentSource: "rest"
+featuredImage: "2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
 seo:
   title: "eBook - Infraestrutura de API: ESB versus Gateway de API - Vertigo"
   description: "Saiba tudo sobre Gateway de API versus ESB. Confira o eBook e saiba como a sua empresa pode se beneficiar."
   canonical: "https://vertigo.com.br/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
-  ogImage: "/wp-content/uploads/2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
+  ogImage: "2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
   robots: "index, follow"
 ---
 
@@ -64,7 +62,7 @@ A conectividade sempre foi importante. No entanto, no passado, o foco estava na 
 
 Em um ambiente centralizado, o ESB tornou-se uma parte significativa, já que possibilita uma arquitetura empresarial monolítica. Para atender a necessidade de conectar grandes aplicações e bancos de dados locais, o ESB foi muito importante. Vejamos como ele realizou essa tarefa.
 
-[![ESB x gateway de api](/wp-content/uploads/2024/10/Ebook-Infraestrutura-de-API-ESB-versus-Gateway-de-API_BANNER_INTERNO.png)](/project/infraestrutura-de-api-esb-versus-gateway-de-api/)
+[![ESB x gateway de api](../../assets/img/2024/10/Ebook-Infraestrutura-de-API-ESB-versus-Gateway-de-API_BANNER_INTERNO.png)](/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/)
 
 ## **O Barramento de Serviço Corporativo (ESB)**
 
@@ -140,7 +138,6 @@ Finalmente, o movimento em direção aos microsserviços está fundamentalmente 
 
 Com uma compreensão dos ESBs e das mudanças que estão ocorrendo na empresa moderna, é hora de olhar para um novo modelo de integração: o gateway de API.
 
-[![Governança de IA](/wp-content/uploads/2024/10/Integracao-de-APIs-com-IA_-Playbook-para-uma-Governanca-Responsavel.png)](https://materiais.vertigo.com.br/ebook-integracao-de-apis-com-ia-playbook-para-uma-governanca-responsavel)
 
 ## **O gateway de API**
 
@@ -219,7 +216,7 @@ Em contraste com a natureza centralizada e altamente acoplada dos ESBs, os gatew
 
 Os gateways de API são uma boa opção para os negócios modernos focados em evoluir mais rapidamente e permitir inovação. Vamos entender por que a cultura organizacional é importante para isso.
 
-[![API X Service Mesh](/wp-content/uploads/2024/10/Infografico_Diferenciando-API-Gateway-de-Service-Mesh_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/infografico-diferenciando-gateway-de-api-e-service-mesh)
+[![API X Service Mesh](../../assets/img/2024/10/Infografico_Diferenciando-API-Gateway-de-Service-Mesh_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/infografico-diferenciando-gateway-de-api-e-service-mesh)
 
 ### **Por que a cultura certa é tão importante para a empresa moderna?**
 
@@ -265,7 +262,7 @@ Um gateway de API permite que as equipes de desenvolvimento tenham mais foco, au
 
 Por fim, ao evitar a centralização da lógica de negócios, os gateways de API permitem que essa lógica seja distribuída mais perto dos serviços que a requerem. Isso, novamente, aumenta a independência da equipe.
 
-[![5 perguntas para gateway de api](/wp-content/uploads/2024/10/5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-API.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
+[![5 perguntas para gateway de api](../../assets/img/2024/10/5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-API.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
 
 ### **Juntando tudo**
 

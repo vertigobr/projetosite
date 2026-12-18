@@ -1,6 +1,7 @@
 ---
 title: "Infrastructure as code: a competitive advantage in retail."
-slug: "infraestrutura-como-codigo-vantagem-competitiva-no-varejo"
+url: "/en/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
+lang: "en"
 date: "2020-11-06T14:34:14"
 modified: "2020-11-06T14:34:14"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "A fundamental process in the implementation of new projects and during operations, provisioning ensures that servers are prepared to fulfill their function within the scope of the infrastructure. The steps involved in server provisioning typically include: Select one or more servers from those available; Installing software such as operating systems, applications, etc. Define and configure […]"
 categories: ["plataformas-digitais"]
 tags: ["api", "cloud-native", "devops", "infraestrutura-como-codigo", "plataformas", "plataformas-de-integracao-de-sistemas", "plataformas-digitais", "varejo"]
-featuredImage: "/wp-content/uploads/2020/11/infraestrutura-varejo-V3-1000x600-1.png"
-wpId: 5259
-originalUrl: "https://vertigo.com.br/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/11/infraestrutura-varejo-V3-1000x600-1.png"
 seo:
   title: "Infrastructure as code: a competitive advantage in retail - Vertigo"
   description: "One solution in this regard is Infrastructure as Code, a holistic approach to IT infrastructure automation."
   canonical: "https://vertigo.com.br/en/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/"
-  ogImage: "/wp-content/uploads/2020/11/infraestrutura-varejo-V3-1000x600-1.png"
+  ogImage: "2020/11/infraestrutura-varejo-V3-1000x600-1.png"
   robots: "index, follow"
 ---
 
@@ -29,7 +26,7 @@ The steps involved in server provisioning typically include:
 - Installing software such as operating systems, applications, etc.
 - Define and configure your resources.
 
-It's hard work that, although it can be made easier, usually requires many hours from the managers and IT technicians involved. Imagine a situation where your [e-commerce](/en/e-commerce-sales%3A-is-your-website-prepared-for-peak-traffic/) The company is experiencing excellent sales volume, but needs more capacity to continue operating well during a known peak in traffic. Slow speeds and downtime, in this scenario, mean dissatisfied customers, fewer sales, and reduced profitability. With the consumer at the center of digital transformations, this situation only worsens.
+It's hard work that, although it can be made easier, usually requires many hours from the managers and IT technicians involved. Imagine a situation where your [e-commerce](/en/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/) The company is experiencing excellent sales volume, but needs more capacity to continue operating well during a known peak in traffic. Slow speeds and downtime, in this scenario, mean dissatisfied customers, fewer sales, and reduced profitability. With the consumer at the center of digital transformations, this situation only worsens.
 It is necessary to make automated provisioning a fundamental and as efficient a part of the process as possible. When demand grows, the company must keep up in a scalable way, being able to implement adjustments quickly.
 In other words, automation is essential for retail companies to achieve IT optimization and Digital Transformation in practice. Modern and dynamic IT environments need to be able to scale quickly. A common starting point for the operational model... *cloud-native* It allows the operations team to shift their focus from provisioning servers based on homogeneous infrastructure sets to workflows that enable on-demand changes across a variety of clouds and service providers.
 In a country where e-commerce is projected to grow ever more rapidly, it's natural that retailers need not only to be present in an online and multichannel environment, but also to integrate the solutions offered to best serve the offline market. This brings advantages for both the customer and the business.
@@ -40,8 +37,8 @@ One of the solutions, in this regard, is *Infrastructure as Code (IAC)* Infrastr
 Getting to know IaC
 
 The main goal of a shared service for infrastructure provisioning is to enable the delivery of reproducible infrastructure as code, providing DevOps teams with a way to plan and provision resources within CI/CD workflows using familiar tools.
-Infrastructure as Code is an implementation and automation methodology that allows teams to use tools to create, modify, and manage infrastructure in a secure and repeatable way, without losing control, security, quality, and availability. It can be used for physical, virtual, or other resources. [*cloud-native*.](/en/Discover-the-6-pillars-for-building-cloud-native-applications./)
-Organizations undergoing Digital Transformation end up putting more pressure on their software application delivery and support teams. The digital experience is the primary interface between customers and businesses in [B2B and B2C companies](/en/the-value-of-APIs-for-retail/). 
+Infrastructure as Code is an implementation and automation methodology that allows teams to use tools to create, modify, and manage infrastructure in a secure and repeatable way, without losing control, security, quality, and availability. It can be used for physical, virtual, or other resources. [*cloud-native*.](/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/)
+Organizations undergoing Digital Transformation end up putting more pressure on their software application delivery and support teams. The digital experience is the primary interface between customers and businesses in [B2B and B2C companies](/en/o-valor-das-apis-para-o-varejo/). 
 Modern digital interactions are designed responsively and built in the cloud to provide rich and personalized experiences. This prioritization pattern forces a shift in the software delivery model and is felt most acutely by IT.
 For self-service IT, decoupling the creation process from the provisioning process greatly reduces the time required for any application to go live, since developers no longer need to wait for approval, as they can use a pre-approved template.
 This methodology can be used in an extremely strategic way within a technological resource planning process. In short, the approach *IAC* It is nothing more than delivering an agile infrastructure using simple and objective coding, without the need for numerous steps and processes to prepare an environment, without losing control, security, quality, and availability.
@@ -111,11 +108,11 @@ Conclusion
 Predicting the future can be a complicated task, but we already know that some features are being improved for the future of automation. Certainly, there will be increasing autonomy and, therefore, more intelligence integrated into these systems, which could expand to encompass more parts of the software.
 Imagine the possibility of a security risk being detected, reported, corrected, tested, and deployed, all automatically. Your system could self-recover, collect relevant information to uncover potential attacks, and notify the right professionals, all without you having to deal with it. *downtime*.
 Therefore, it is necessary to step out of your comfort zone, change your concepts about IT management, and learn how to work with Infrastructure as Code. With *IAC* It's possible to eliminate repetitive and manual processes that consume your team's time. This allows them to be more productive, reduces errors, improves collaboration, and frees up more time to invest in more meaningful and complex tasks.
-Vertigo has a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/us/).
+Vertigo has a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/contato/).
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)
+![](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**
 

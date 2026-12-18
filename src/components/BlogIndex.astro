@@ -1,9 +1,14 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import PageHero from "./PageHero.astro";
-import PostCard from "./PostCard.astro";
-import Pagination from "./Pagination.astro";
-import { metaOf, pageAt, type PostEntry } from "../lib/routes";
+// Índice do blog (/blog/ e /blog/page/N/): hero, categorias, busca, grade e paginação.
+// Sem destaque do post mais recente: 9 posts por página fecham a grade 3x3 e um destaque deixaria uma linha incompleta.
+import Layout from "../layouts/Layout.astro";
+import PageHero from "./ds/PageHero.astro";
+import Section from "./ds/Section.astro";
+import Pagination from "./ds/Pagination.astro";
+import BlogGrid from "./blog/BlogGrid.astro";
+import BlogSearch from "./blog/BlogSearch.astro";
+import BlogCategoryNav from "./blog/BlogCategoryNav.astro";
+import { pageAt, type PostEntry } from "../lib/routes";
 import { href, langOf, ui } from "../lib/i18n";
 
 interface Props { posts: PostEntry[]; current: number; last: number }
@@ -12,72 +17,21 @@ const lang = langOf(Astro.url);
 const t = ui(lang);
 const page = await pageAt("/blog/", lang);
 const seo = current === 1 ? page?.data.seo : { ...page?.data.seo, title: t.blogPageTitle(current), canonical: undefined };
+const meta = current > 1 ? (lang === "en" ? `Page ${current} of ${last}` : `Página ${current} de ${last}`) : undefined;
 ---
-<BaseLayout title="Blog" seo={seo}>
-  <PageHero eyebrow="Blog" title={t.blogTitle} image={metaOf("/blog/").heroImage} />
-  <section class="section list">
-    <div class="container">
-      <div class="intro">
-        <p>{t.blogIntro}</p>
-        <form class="search" role="search" data-search data-index={href(lang, "/blog/busca.json")}>
-          <label class="sr-only" for="q">{t.searchBlog}</label>
-          <input id="q" name="q" type="search" placeholder={t.search} autocomplete="off" />
-        </form>
-      </div>
-      <div class="grid" data-grid>
-        {posts.map((post) => <PostCard post={post} />)}
-      </div>
-      <p class="empty" data-empty hidden>{t.noPosts}</p>
-      <div data-pager><Pagination current={current} last={last} base={href(lang, "/blog/")} /></div>
+<Layout title="Blog" seo={seo}>
+  <PageHero eyebrow="Blog" title={t.blogTitle} lead={t.blogIntro} meta={meta} />
+  <Section>
+    <div class="tools">
+      <div><BlogSearch lang={lang} /></div>
+      <BlogCategoryNav lang={lang} />
     </div>
-  </section>
-</BaseLayout>
-
-<script>
-  // Busca client-side sobre /blog/busca.json (título + resumo + categorias)
-  type Hit = { t: string; u: string; e: string; c: string; i?: string };
-  const form = document.querySelector<HTMLFormElement>("[data-search]")!;
-  const input = form.querySelector("input")!;
-  const grid = document.querySelector<HTMLElement>("[data-grid]")!;
-  const pager = document.querySelector<HTMLElement>("[data-pager]")!;
-  const empty = document.querySelector<HTMLElement>("[data-empty]")!;
-  const original = grid.innerHTML;
-  let index: Hit[] | undefined;
-  const norm = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
-  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
-  const card = (h: Hit) => `<article class="card-lite"><a href="${h.u}">${h.i ? `<img src="${esc(h.i)}" alt="" loading="lazy">` : ""}<span>${esc(h.c)}</span><strong>${esc(h.t)}</strong></a></article>`;
-
-  const run = async () => {
-    const q = norm(input.value.trim());
-    if (!q) { grid.innerHTML = original; pager.hidden = false; empty.hidden = true; return; }
-    index ??= await fetch(form.dataset.index!).then((r) => r.json());
-    const terms = q.split(/\s+/);
-    const hits = index!.filter((h) => { const hay = norm(`${h.t} ${h.e} ${h.c}`); return terms.every((t) => hay.includes(t)); }).slice(0, 30);
-    grid.innerHTML = hits.map(card).join("");
-    pager.hidden = true;
-    empty.hidden = hits.length > 0;
-  };
-  let t: number;
-  input.addEventListener("input", () => { clearTimeout(t); t = window.setTimeout(run, 200); });
-  form.addEventListener("submit", (e) => { e.preventDefault(); run(); });
-</script>
-
+    <div data-list>
+      <BlogGrid posts={posts} />
+      <Pagination current={current} last={last} base={href(lang, "/blog/")} />
+    </div>
+  </Section>
+</Layout>
 <style>
-  .list { padding-top: 64px; }
-  .intro { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; margin: 0 0 40px; }
-  .intro p { max-width: 573px; margin: 0; font-size: 17px; font-weight: 500; line-height: 24px; color: var(--vt-text); }
-  .search { flex: 0 1 473px; }
-  .search input { width: 100%; height: 42px; padding: 8px 12px; border: 1px solid #f2f2f2; border-radius: 5px; background: #e0e0e0; color: var(--vt-text); font: 400 14px var(--vt-font); }
-  .search input::placeholder { color: #555; }
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
-  .empty { text-align: center; color: var(--vt-muted); }
-  .grid :global(.card-lite a) { display: flex; flex-direction: column; gap: 10px; background: var(--vt-surface); color: var(--vt-black); height: 100%; padding-bottom: 24px; }
-  .grid :global(.card-lite img) { aspect-ratio: 400 / 245; object-fit: cover; width: 100%; }
-  .grid :global(.card-lite span) { padding: 0 24px; font-size: 14px; color: var(--vt-text); }
-  .grid :global(.card-lite strong) { padding: 0 24px; font-weight: 400; font-size: 20px; line-height: 1.25; }
-  @media (max-width: 1024px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
-  .grid :global(.card-lite a) { background: #f5f5f5; }
-  .grid :global(.card-lite img) { border-top-left-radius: 30px; }
-  @media (max-width: 767px) { .intro { flex-direction: column; gap: 20px; } .search { flex-basis: auto; width: 100%; } }
-  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  .tools { display: flex; flex-direction: column; gap: var(--space-6); margin-bottom: var(--space-8); }
 </style>

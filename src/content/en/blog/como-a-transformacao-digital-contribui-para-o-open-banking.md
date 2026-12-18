@@ -1,6 +1,7 @@
 ---
 title: "How digital transformation contributes to open banking."
-slug: "como-a-transformacao-digital-contribui-para-o-open-banking"
+url: "/en/como-a-transformacao-digital-contribui-para-o-open-banking/"
+lang: "en"
 date: "2020-08-14T16:52:08"
 modified: "2020-08-14T16:52:08"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The days when financial institutions viewed the concept of open banking with suspicion are gone. Now, instead of being seen as a threat to business, it is viewed as a fundamental and irreversible process for offering faster, more flexible, and more economical ways to meet the growing demands of increasingly discerning customers. Consumers are demanding […]"
 categories: ["devops", "devsecops"]
 tags: ["devops", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/08/blog-5.png"
-wpId: 5104
-originalUrl: "https://vertigo.com.br/como-a-transformacao-digital-contribui-para-o-open-banking/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/08/blog-5.png"
 seo:
   title: "How digital transformation contributes to open banking - Vertigo"
   description: "Open banking represents a radical shift in the mindset of traditional banks, driven by digital transformation and DevOps culture."
   canonical: "https://vertigo.com.br/en/como-a-transformacao-digital-contribui-para-o-open-banking/"
-  ogImage: "/wp-content/uploads/2020/08/blog-5.png"
+  ogImage: "2020/08/blog-5.png"
   robots: "index, follow"
 ---
 
@@ -48,7 +45,7 @@ It's time to rethink the banking sector in relation to new open, intelligent, an
 
 Open banking suggests to traditional banks that it's time to innovate so they can absorb the benefits offered by opening their APIs and the data they've always held. It's also time to offer consumers more competitive options and deals within a rapidly growing market with the arrival of new companies. Otherwise, banks as we know them today will cease to exist. 
 
-However, for it to function perfectly and be able to aggregate different functions, the [integration of legacy systems and a good API strategy](/en/systems-integration-and-API-management/) is fundamental. After all, this is what will allow the financial institution to maintain integration with third-party companies and applications that, in turn, offer specific services integrated with the institution.
+However, for it to function perfectly and be able to aggregate different functions, the [integration of legacy systems and a good API strategy](/en/tech-tier-api-integration/) is fundamental. After all, this is what will allow the financial institution to maintain integration with third-party companies and applications that, in turn, offer specific services integrated with the institution.
 
 ## **Open banking and API security** 
 
@@ -68,10 +65,10 @@ Furthermore, banks and financial institutions have already realized that the evo
 
 It's time for organizations to adopt a mature and secure software development process that goes beyond simply checking and fixing security flaws. And for that, nothing is more effective than using a [DevSecOps](/en/devsecops/) culture focused on intelligent authentication technology to help protect and simplify the potential risks associated with application platforms, both consumer-facing and internal company security platforms. In this way, your company will be able to deliver IT solutions with the agility needed to meet increasingly urgent demands.
 
-When it comes to security, various tools are in demand in the market, as it's necessary to protect, store, and rigorously control access to tokens, passwords, certificates, API keys, other secrets, and confidential data in dynamic cloud environments. To learn more about these tools, [talk to our experts.](/en/us/)
+When it comes to security, various tools are in demand in the market, as it's necessary to protect, store, and rigorously control access to tokens, passwords, certificates, API keys, other secrets, and confidential data in dynamic cloud environments. To learn more about these tools, [talk to our experts.](/en/contato/)
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

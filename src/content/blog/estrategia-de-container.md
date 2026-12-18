@@ -1,6 +1,7 @@
 ---
 title: "Como montar uma estratégia de container bem-sucedida"
-slug: "estrategia-de-container"
+url: "/estrategia-de-container/"
+lang: "pt"
 date: "2018-10-22T18:05:44"
 modified: "2026-02-02T20:38:53"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Conteinerização de aplicações é uma tendência que vem crescendo a passos largos conforme se consolidam os métodos ágeis de construção de software, DevOps e microsserviços em containers. Porém, muitos times de TI têm dúvidas sobre como implantar uma estratégia de container bem-sucedida. Por isto, preparamos este artigo que tem a finalidade de compartilhar as melhores […]"
 categories: ["blog", "devops"]
 tags: ["conteiner", "conteineres-docker", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
-wpId: 3057
-originalUrl: "https://vertigo.com.br/estrategia-de-container/"
-contentSource: "rest"
+featuredImage: "2026/02/estrategia-de-container.png"
 seo:
   title: "Como montar uma estratégia de container bem-sucedida - Vertigo"
   description: "Conteinerização de aplicações vem crescendo a passos largos conforme se consolidam os métodos ágeis de construção de software, DevOps e microserviços em containers. Porém, muitos times de TI tem dúvidas sobre como implantar uma estratégia de contêiner bem-sucedida. Conheça as melhores práticas aqui."
   canonical: "https://vertigo.com.br/estrategia-de-container/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
+  ogImage: "2026/02/estrategia-de-container.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +32,7 @@ A tendência é abrangente ao redor do mundo: até 2020 mais de 50% das empresas
 
 O Gartner também sinaliza que equipes de infraestrutura e operações (I&O) estão sob pressão para oferecer aplicativos com mais rapidez. Isso porque empresas perceberam que a criação de produtos e serviços de software se traduz em aumento da participação de mercado. 
 
-A utilização de containers é o caminho para a organização e a modernização do legado de aplicativos, e para permitir que se criem novos apps nativos da cloud, que são escaláveis e ágeis. Os frameworks de container, como [Docker](/docker), fornecem uma maneira padronizada de empacotar os aplicativos – incluindo código, tempo de execução e bibliotecas – e executá-los durante todo o ciclo de vida do desenvolvimento de software.
+A utilização de containers é o caminho para a organização e a modernização do legado de aplicativos, e para permitir que se criem novos apps nativos da cloud, que são escaláveis e ágeis. Os frameworks de container, como [Docker](/tag/docker/), fornecem uma maneira padronizada de empacotar os aplicativos – incluindo código, tempo de execução e bibliotecas – e executá-los durante todo o ciclo de vida do desenvolvimento de software.
 
 O **ecossistema dos containers** é maduro, garantindo uma redução considerável de custos no desenvolvimento e produção do projeto, bem como reduzindo o tempo de entrega e aumentando a eficiência com escalabilidade e alta disponibilidade.
 
@@ -60,7 +58,7 @@ Uma vez que os containers são transitórios, os dados devem ser desassociados d
 
 - ### **Orquestração de Container:**
 
-As ferramentas para gerenciamento de container são os “cérebros” de um sistema distribuído, tomando decisões sobre a descoberta de componentes da infraestrutura de um serviço, equilibrando as cargas de trabalho com recursos desse mesmo ambiente, fornecendo ou não infraestruturas, clusterizando serviços, failover automático. Você poderá se aprofundar melhor sobre orquestração [lendo nossos artigos específicos sobre esse assunto](/docker-kubernetes-mesos/).
+As ferramentas para gerenciamento de container são os “cérebros” de um sistema distribuído, tomando decisões sobre a descoberta de componentes da infraestrutura de um serviço, equilibrando as cargas de trabalho com recursos desse mesmo ambiente, fornecendo ou não infraestruturas, clusterizando serviços, failover automático. Você poderá se aprofundar melhor sobre orquestração [lendo nossos artigos específicos sobre esse assunto](/docker-kubernetes-mesos-orquestracao-de-containers/).
 
 - ### **Gerenciamento de ciclo de vida do container:**
 
@@ -76,7 +74,6 @@ E aí, gostou destas dicas?
 
 Se sim, não deixe de conferir o ebook abaixo com as principais dúvidas que os líderes de TI tem sobre Docker!
 
-[![](/wp-content/uploads/2018/10/O-que-os-lideres-de-TI-querem-saber-sobre-Docker-CTA-1.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---
 

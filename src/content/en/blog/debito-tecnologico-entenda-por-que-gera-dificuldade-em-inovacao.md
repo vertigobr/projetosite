@@ -1,6 +1,7 @@
 ---
 title: "Technology Debt: Understand why it hinders innovation."
-slug: "debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao"
+url: "/en/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
+lang: "en"
 date: "2022-09-20T15:57:23"
 modified: "2022-09-20T15:57:23"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Technological debt is still very much felt today in companies of all sizes, such as banks, start ups, and even so called \"born cloud\" companies, that is, those that were born in an environment conducive to digital innovation. This technological debt brings several disadvantages to companies, leaving them with a significant deficit when it comes […]"
 categories: ["cloud-native"]
 tags: ["nuvem"]
-featuredImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
-wpId: 160844
-originalUrl: "https://vertigo.com.br/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2022/09/Debito_Tecnologico.png"
 seo:
   title: "Technology Debt: Understand why it hinders innovation - Vertigo"
   description: "Technology Debt - Learn why companies struggle with innovation and the creation of new products. Read more on our blog."
   canonical: "https://vertigo.com.br/en/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-  ogImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
+  ogImage: "2022/09/Debito_Tecnologico.png"
   robots: "index, follow"
 ---
 
@@ -71,7 +68,7 @@ Technology debt prevents companies from completing their digital transformation.
 
 ## Zero Trust Security: the security everyone should have.
 
-Zero [Trust Security](/en/projects/The-importance-of-zero-trust-security-when-migrating-to-microservices./) is a network security model. Using it, no person or device inside or outside an organization's network will receive access to connect to IT systems or services until they are authenticated and continuously verified.
+Zero [Trust Security](/en/materiais/) is a network security model. Using it, no person or device inside or outside an organization's network will receive access to connect to IT systems or services until they are authenticated and continuously verified.
 
 The Zero Trust model is based on five basic principles:
 

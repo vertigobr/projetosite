@@ -1,6 +1,7 @@
 ---
 title: "Public, private, and partner APIs: what's the difference?"
-slug: "apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca"
+url: "/en/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca/"
+lang: "en"
 date: "2015-09-19T07:24:51"
 modified: "2015-09-19T07:24:51"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Operating systems, browsers, mobile applications, and websites. All these programs work in some way with APIs , making it possible to develop tools on top of existing platforms without having to build secondary functionalities from scratch. It is thanks to them that we can see business locations on Google Maps, log in to different websites […]"
 categories: ["mundo-das-apis"]
 tags: ["api-entre-parceiros", "api-interna", "api-management", "api-privada", "api-publica", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2015/09/apis-publicas-privadas.png"
-wpId: 283
-originalUrl: "https://vertigo.com.br/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2015/09/apis-publicas-privadas.png"
 seo:
   title: "Public, private, and partner APIs: what's the difference?"
   description: "Understanding the different benefits and limitations that each API model offers is paramount to success. Learn about these differences, click here!"
   canonical: "https://vertigo.com.br/en/apis-publicas-privadas-e-entre-parceiros-qual-a-diferenca/"
-  ogImage: "/wp-content/uploads/2015/09/apis-publicas-privadas.png"
+  ogImage: "2015/09/apis-publicas-privadas.png"
   robots: "index, follow"
 ---
 
-Operating systems, browsers, mobile applications, and websites. All these programs work in some way with [APIs](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) , making it possible to develop tools on top of existing platforms without having to build secondary functionalities from scratch. It is thanks to them that we can see business locations on Google Maps, log in to different websites using a Facebook account, or even search for a ZIP code on the postal service website.
+Operating systems, browsers, mobile applications, and websites. All these programs work in some way with [APIs](/en/o-que-e-api-entenda-de-uma-maneira-simples/) , making it possible to develop tools on top of existing platforms without having to build secondary functionalities from scratch. It is thanks to them that we can see business locations on Google Maps, log in to different websites using a Facebook account, or even search for a ZIP code on the postal service website.
 
 The business world has started paying more attention to this idea, and to develop quality solutions it's also necessary to understand that there are different types within the API universe. The most common are: public API, private API, and partner API.
 
@@ -74,6 +71,6 @@ Some key benefits of a private API include:
 
 ### Each model has its advantages.
 
-All these API formats have their strategic and practical advantages when applied. It's important to analyze the main needs of your business to choose the model – or models – that offer the best solutions. Take the opportunity to continue reading about the subject and see [Internal or Private APIs: Discover 5 Benefits!](https://blog.vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/) If you are designing a business model based on APIs or if you need help choosing which model to start with, [talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro) ; we can help you develop the best strategy!
+All these API formats have their strategic and practical advantages when applied. It's important to analyze the main needs of your business to choose the model – or models – that offer the best solutions. Take the opportunity to continue reading about the subject and see [Internal or Private APIs: Discover 5 Benefits!](/en/api-interna-e-privada-conheca-5-beneficios/) If you are designing a business model based on APIs or if you need help choosing which model to start with, [talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaPublicaParceiro) ; we can help you develop the best strategy!
 
 **Did you like the post? Subscribe to our newsletter and** **follow the blog** **by email, no spam, of course!**

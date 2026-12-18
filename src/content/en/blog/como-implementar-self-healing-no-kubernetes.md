@@ -1,6 +1,7 @@
 ---
 title: "How to implement Self-Healing in Kubernetes"
-slug: "como-implementar-self-healing-no-kubernetes"
+url: "/en/como-implementar-self-healing-no-kubernetes/"
+lang: "en"
 date: "2023-06-01T16:07:50"
 modified: "2026-02-02T20:37:05"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "During a long 25 year journey in the development industry, ranging from systems programming to team leadership, I observed that some events never ceased to be recurring and harmful to the entire software production chain. If you've been in this market for a while, you've probably noticed that systems fail frequently. From simple office software […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/como-implementar-self-healing-no-kubernetes.png"
-wpId: 162106
-originalUrl: "https://vertigo.com.br/como-implementar-self-healing-no-kubernetes/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/como-implementar-self-healing-no-kubernetes.png"
 seo:
   title: "How to implement Self-Healing in Kubernetes - Vertigo"
   description: "Learn how to implement Self-Healing in Kubernetes and gain the ability to self-restore your pods. Read more on our blog."
   canonical: "https://vertigo.com.br/en/como-implementar-self-healing-no-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/como-implementar-self-healing-no-kubernetes.png"
+  ogImage: "2026/02/como-implementar-self-healing-no-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -29,7 +26,7 @@ Accepting and understanding that systems can fail, and that this will eventually
 
 To keep the article focused, we will concentrate on systems that run on servers, such as those responsible for banking operations, purchasing products or services, among others.
 
-About 20 years ago, I used to oversee the deployment of systems on Windows NT servers and even mainframes. Over the decades, we have had powerful tools at our disposal, such as stable and easy-to-use Linux servers, containers, and orchestrators (like [Kubernetes](/en/how-to-use-custom-metrics-in-kubernetes-horizontal-pod-autoscaler-hpa/) ).
+About 20 years ago, I used to oversee the deployment of systems on Windows NT servers and even mainframes. Over the decades, we have had powerful tools at our disposal, such as stable and easy-to-use Linux servers, containers, and orchestrators (like [Kubernetes](/en/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/) ).
 
 However, it is not uncommon to find IT teams still adopting behaviors similar to those of the distant past, such as: **observing and containing damage**.
 
@@ -57,7 +54,7 @@ We have already accepted that it is not possible to have total control over the 
 
 So what do you think about teaching these applications to recognize when they are not feeling well and to request assistance, just like an injured player in a football match asks to be substituted? Or empowering them to protect themselves from potential harm and even take care of themselves, administering their own medication, before their **condition worsens**?
 
-Believe me, **this is entirely feasible , and I'm about to share with you this strategy for keeping** **Vertigo** 's client applications always available without the cost of an on-call team, simply by using [Kubernetes](/en/Implementing-microservices-with-Kubernetes%3A-creating--testing--and-sharing-Helm-charts---Part-2/).
+Believe me, **this is entirely feasible , and I'm about to share with you this strategy for keeping** **Vertigo** 's client applications always available without the cost of an on-call team, simply by using [Kubernetes](/en/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/).
 
 **Self-healing** is the ability of an environment to automatically correct and prevent failures, ensuring the availability and reliability of its applications.
 
@@ -87,7 +84,7 @@ The entire Kubernetes environment where an application runs needs to receive con
 
 **2 – Notify the orchestrator if the application is ready to receive requests** – all business dependencies and available processing capacity must be operational.
 
-![Kubernetes](/wp-content/uploads/2023/06/notificando_kubernetes.png)
+
 
 **To implement this solution, we will use a simulation of three applications:**
 
@@ -121,7 +118,7 @@ apiVersion: apps/v1 kind: Deployment metadata: name: api-internet-deployment lab
 
 After installing the 3 applications with the configurations mentioned in this article, we will begin to perform tests and observe their behavior.
 
-![](/wp-content/uploads/2023/06/kubernetes2.png)
+
 
 **1 – Remove the persistence-service** application from our environment, simulating that it is unavailable. This is possible using this command:
 
@@ -129,7 +126,7 @@ $ kubectl scale deploy servico-de-persistencia-deployment --replicas=0
 
 2 – Now note that in a few seconds the **api-internet application** will request a reset from Kubernetes, increasing the number of restarts recorded:
 
-![](/wp-content/uploads/2023/06/kubernetes3.png)
+![](../../../assets/img/2023/06/kubernetes3.png)
 
 3 – Reapply the **persistence service** , making it available again. This can be done using this command:
 
@@ -137,7 +134,7 @@ $ kubectl scale deploy servico-de-persistencia-deployment --replicas=1
 
 4 – Note that the **api-internet** application has now started informing Kubernetes that it is healthy and has stopped requesting replacements, after 2 requests.
 
-![](/wp-content/uploads/2023/06/kubernetes4.png)
+
 
 **5 – Remove the business-service** application from our environment, simulating that it is available. This is possible using this command:
 
@@ -145,7 +142,7 @@ $ kubectl scale deploy servico-de-negocio-deployment --replicas=0
 
 6 – Now observe that in a few seconds the **api-internet** application will close its network **traffic** , preventing new requests, but it will not request replacement because it is healthy; it simply cannot fulfill the business request.
 
-![](/wp-content/uploads/2023/06/kubernetes5.png)
+
 
 7 – Reactivate the **business-service** application , making it available again. This can be done using this command:
 
@@ -153,7 +150,7 @@ $ kubectl scale deploy servico-de-negocio-deployment --replicas=1
 
 8 – Now observe that in a few seconds the **api-internet** application will open its network traffic, allowing new requests:
 
-![](/wp-content/uploads/2023/06/kubernetes6.png)
+
 
 The solution I presented is guaranteed to improve and increase the resilience of your environment, allowing you and your team to leave behind the traditional model of **observing** and **containing damage**.
 
@@ -165,10 +162,10 @@ The maturity of this process can be enhanced when it is possible to rely on the 
 
 For over two decades, Vertigo has been operating in the market, providing revolutionary solutions and contributing to the improvement of companies' results in different sectors.
 
-Within our portfolio of collaborations, [Mirantis Kubernetes](/en/partnerships/Mirantis/) offers container-based solutions that can reduce costs and improve team efficiency.
+Within our portfolio of collaborations, [Mirantis Kubernetes](/en/parceiros/) offers container-based solutions that can reduce costs and improve team efficiency.
 
 Get in touch with our team of specialized professionals, clarify your doubts, and gain access to the most effective solutions to boost your company's projects.
 
 *This article is authored by our DevOps Practice Leader, Carlos Aiello.*
 
-![](/wp-content/uploads/2023/06/Assinaturas-site_Aielo.png)
+![](../../../assets/img/2023/06/Assinaturas-site_Aielo.png)

@@ -1,6 +1,7 @@
 ---
 title: "O que é DevOps?"
-slug: "o-que-e-devops"
+url: "/o-que-e-devops/"
+lang: "pt"
 date: "2018-04-16T14:20:51"
 modified: "2018-04-16T14:20:51"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "“O que é DevOps” é uma pergunta mais difícil de se responder do que parece à primeira vista. Mas é possível apontar vários objetivos da prática de DevOps: velocidade e qualidade na entrega de valor, uso extensivo de automação para construção e testes, redução dos períodos em que as aplicações ficam fora do ar (downtimes), […]"
 categories: ["blog", "devops"]
 tags: ["definicao-de-devops", "devops", "docker", "o-que-e-devops", "significado-de-devops", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/04/O-que-e-DevOps_-.png"
-wpId: 2071
-originalUrl: "https://vertigo.com.br/o-que-e-devops/"
-contentSource: "rest"
+featuredImage: "2018/04/O-que-e-DevOps_-.png"
 seo:
   title: "O que é DevOps? Chegou a hora de entender esse conceito inovador!"
   description: "Em nosso conteúdo você aprende o significado de DevOps de uma maneira simples. Além disso, damos a você um panorama de como era complicada a antiga maneira de produzir tecnologia. Saiba conosco sobre os objetivos da prática e sobre as etapas de implementação. Mergulhe no universo DevOps conosco!"
   canonical: "https://vertigo.com.br/o-que-e-devops/"
-  ogImage: "/wp-content/uploads/2018/04/O-que-e-DevOps_-.png"
+  ogImage: "2018/04/O-que-e-DevOps_-.png"
   robots: "index, follow"
 ---
 
@@ -112,6 +110,6 @@ Em nosso blog temos outros artigos que permeiam o assunto. Vamos indicar abaixo 
 
 Fique por dentro dos artigos do nosso blog e assine nossa newsletter. Para isso, basta você rolar essa página até embaixo. Fique a vontade também para comentar abaixo e em nossas redes sociais. Temos um material para você! **Clicando na imagem abaixo você confere as potencialidades do Docker EE e ainda vê um super case da seguradora MetLife.** Bom proveito!
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até mais!

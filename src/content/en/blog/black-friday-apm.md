@@ -1,6 +1,7 @@
 ---
 title: "Black Friday: the importance of monitoring"
-slug: "black-friday-apm"
+url: "/en/black-friday-apm/"
+lang: "en"
 date: "2018-11-23T11:22:15"
 modified: "2026-02-02T20:36:35"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Some holidays are so important to retail that they put the company's entire IT operation to the test. Among them, Black Friday represents one of the most important dates of the year, leaving many IT teams in \"war mode\" to ensure the availability and operation of all systems. This scenario is even more challenging and […]"
 categories: ["blog", "gestao-de-performance-digital"]
 tags: ["apm", "black-friday", "dynatrace", "e-commerce", "monitoramento-de-performance", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/black-friday-apm.png"
-wpId: 3248
-originalUrl: "https://vertigo.com.br/black-friday-apm/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/black-friday-apm.png"
 seo:
   title: "Black Friday: The Importance of Monitoring - Vertigo"
   description: "Some holidays are so important to retail that they put the entire company's IT operation to the test. Among them, Black Friday represents one of the most important dates of the year, leaving many IT teams in 'war mode' to ensure the availability of all systems."
   canonical: "https://vertigo.com.br/en/black-friday-apm/"
-  ogImage: "/wp-content/uploads/2026/02/black-friday-apm.png"
+  ogImage: "2026/02/black-friday-apm.png"
   robots: "index, follow"
 ---
 
@@ -39,7 +36,7 @@ It's not enough for a company's online environments to be prepared to handle the
 
 In this sense, companies that have already migrated their systems to the cloud and are already working with containers have a huge competitive advantage.
 
-[Click here to read the article "How to build a successful container strategy](/en/container-strategy/) ".
+Click here to read the article "How to build a successful container strategy ".
 
 ## The Cloud as a competitive advantage for online retail
 
@@ -91,7 +88,7 @@ Customer loyalty when shopping online is often tied to price and experience. If 
 
 The success of an online promotion depends, among other factors, on the alignment of the marketing team with the IT team. Adopting an application performance monitoring solution promotes a true revolution in corporate IT. In addition to mitigating campaign risks, it generates valuable metrics for promoting continuous improvement of virtual environments.
 
-Vertigo specializes in helping companies realize all the benefits of the fastest-growing APM solution on the market. **Dynatrace** [is](/en/dynatrace/) a leader in Gartner's Magic Quadrant and is used by the world's most digital companies. With Vertigo and Dynatrace, problems are detected in 94% less time.
+Vertigo specializes in helping companies realize all the benefits of the fastest-growing APM solution on the market. **Dynatrace** [is](/en/tag/dynatrace/) a leader in Gartner's Magic Quadrant and is used by the world's most digital companies. With Vertigo and Dynatrace, problems are detected in 94% less time.
 
 ## **Would you like a live demo of Dynatrace?**
 

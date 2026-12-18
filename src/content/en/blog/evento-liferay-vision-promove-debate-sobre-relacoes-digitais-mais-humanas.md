@@ -1,22 +1,19 @@
 ---
 title: "Liferay Vision event promotes discussion on more human digital relationships."
-slug: "evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas"
+url: "/en/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas/"
+lang: "en"
 date: "2021-06-18T10:44:58"
 modified: "2026-02-02T20:39:08"
 status: "publish"
 author: "admin"
 excerpt: "Vertigo sponsored the Liferay Vision digital event, promoted by Liferay, between June 15th and 16th, 2021. The event, open to the public, brought together influencers and industry professionals who discussed the theme of more connected and human Digital Experiences. It was the perfect opportunity for exchanging experiences and networking through virtual booths and individual meetings […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
-wpId: 155987
-originalUrl: "https://vertigo.com.br/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
 seo:
   title: "Liferay Vision event promotes discussion on more human digital relationships. - Vertigo"
   description: "Vertigo sponsored Liferay Vision 2021, an event about digital transformation for large companies. Check it out now!"
   canonical: "https://vertigo.com.br/en/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas/"
-  ogImage: "/wp-content/uploads/2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
+  ogImage: "2026/02/evento-liferay-vision-promove-debate-sobre-relacoes-digitais-mais-humanas.jpeg"
   robots: "index, follow"
 ---
 
@@ -44,7 +41,7 @@ In total, Liferay Vision 2021 featured over 4 hours of live content, streamed ac
 
 We are proud to sponsor such an important event about digital experiences as Liferay Vision. Vertigo is a Liferay Platinum Partner and the first DXP Cloud Specialized Partner in Latin America, and understands the importance of the digital transformation movement for large companies.
 
-Our team of experts is always ready to present the best solutions in Liferay, [DevOps](/en/DevOps-maturity-index/) , and [Cloud Native](/en/solutions/cloud_native/) to bring innovation to companies in the public and private sectors.
+Our team of experts is always ready to present the best solutions in Liferay, DevOps , and [Cloud Native](/en/solucoes/) to bring innovation to companies in the public and private sectors.
 
 We are looking forward to the next edition of Liferay Vision, an event that inspired us and provided us with networking opportunities.
 

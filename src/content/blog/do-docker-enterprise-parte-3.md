@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 na DigitalOcean – Parte III"
-slug: "do-docker-enterprise-parte-3"
+url: "/do-docker-enterprise-parte-3/"
+lang: "pt"
 date: "2018-11-29T17:49:08"
 modified: "2026-02-02T20:38:30"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Na primeira parte desta série, nós vimos como fazer um setup do novo cluster Docker Enterprise 2.1 na DigitalOcean com o Terraform e Ansible. Na segunda parte, nós configuramos o Docker Enterprise para provisionar automaticamente blocos de volumes e load balancers na DigitalOcean. Neste artigo, iremos discutir algumas maneiras de resolver os endpoints HTTPS e certificados. […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/do-docker-enterprise-parte-3.png"
-wpId: 3369
-originalUrl: "https://vertigo.com.br/do-docker-enterprise-parte-3/"
-contentSource: "rest"
+featuredImage: "2026/02/do-docker-enterprise-parte-3.png"
 seo:
   title: "Docker Enterprise 2.1 na DigitalOcean – Parte III - Vertigo"
   description: "Finalizando a trilogia de artigos sobre Docker Enterprise 2.1 na DigitalOcean, iremos discutir neste artigo sobre algumas maneiras de resolver os endpoints HTTPS e certificados. Vale a pena conferir, o conteúdo está bastante rico!"
   canonical: "https://vertigo.com.br/do-docker-enterprise-parte-3/"
-  ogImage: "/wp-content/uploads/2026/02/do-docker-enterprise-parte-3.png"
+  ogImage: "2026/02/do-docker-enterprise-parte-3.png"
   robots: "index, follow"
 ---
 
@@ -73,7 +71,7 @@ Press Enter to Continue
 
 Não pressione <Enter> ainda! Agora você precisa editar o seu domínio na DigitalOcean (“Networking/Domains/<your domain>”), selecione “TXT” e crie uma nova entrada de nome “**\_acme-challenge.apps**” com o valor informado no Certbot:
 
-![](/wp-content/uploads/2018/11/docker-enterprise.png)
+![](../../assets/img/2018/11/docker-enterprise.png)
 
 Depois que esse registro TXT for criado manualmente, você poderá inserir o nome do domínio. A saída será algo como isto:
 
@@ -136,7 +134,7 @@ doctl compute certificate create \
 
 Se o doctl não estiver disponível, você pode carregar o certificado manualmente. Na DigitalOcean procure por “Account/Security/Certificates”, clique em “Add certificate” e depois clique em “Custom”:
 
-![](/wp-content/uploads/2018/11/docker-enterprise-2.png)
+![](../../assets/img/2018/11/docker-enterprise-2.png)
 
 Isto é um pouco chato, mas você terá que copiar e colar o conteúdo dos arquivos de certificados em “letsencrypt/live/apps.devops.mycompany.com”:
 
@@ -145,7 +143,7 @@ Isto é um pouco chato, mas você terá que copiar e colar o conteúdo dos arqui
 - Private Key: cole o conteúdo do arquivo “privkey.pem”
 - Certificate chain: cole o conteúdo do arquivo ”fullchain.pem”
 
-![](/wp-content/uploads/2018/11/docker-enterprise-3.png)
+
 
 **Salve este certificado!**
 
@@ -155,7 +153,7 @@ Agora vamos usar isto no load balancer que já possuímos.
 
 Abaixo “Manage/Networking/Load balancers/ <your load balancer>/Settings” mude a atual regra de encaminhamento para a porta 443 para que ela resolva endpoints HTTPS com o certificado que nós fornecemos. Também o encaminhamento para a porta 443 precisa ser o mesmo da porta 80 (32919 na imagem abaixo, certamente outra coisa no seu caso).
 
-![](/wp-content/uploads/2018/11/docker-enterprise-4.png)
+
 
 Salve as mudanças e teste elas com dois comandos curl que devem ter resultados similares:
 
@@ -325,7 +323,7 @@ helm install stable/nginx-ingress \
 
 Depois de algum tempo, o load balancer da DigitalOcean estará on-line e configurado corretamente com a passagem HTTPS:
 
-![](/wp-content/uploads/2018/11/docker-enterprise-5.png)
+![](../../assets/img/2018/11/docker-enterprise-5.png)
 
 Mais uma vez, o endereço IP externo do load balancer pode mudar, neste caso você terá que fazer um update da entrada do DNS no seu domínio “\*apps”.
 
@@ -350,7 +348,7 @@ curl -LH "Host: cafe.apps.devops.mycompany.com" <load-balancer-ip>
 
 Uma vez que fazemos o deploy com as configurações e anotações apropriadas, o controlador ingress e o resultado do load balancer devem durar pra sempre. Todos os outros recursos podem ir e vir (pod, Services e deployments).
 
-Esta série de artigos demonstra de forma fácil e transparente como o Docker Enterprise pode funcionar na cloud da DigitalOcean. Kubernetes não precisa ser um pesadelo, nem você deveria desistir do [Swarm mode](/docker-kubernetes-mesos/) apenas porque todos estão pulando da ponte.
+Esta série de artigos demonstra de forma fácil e transparente como o Docker Enterprise pode funcionar na cloud da DigitalOcean. Kubernetes não precisa ser um pesadelo, nem você deveria desistir do [Swarm mode](/docker-kubernetes-mesos-orquestracao-de-containers/) apenas porque todos estão pulando da ponte.
 
 Divirta-se com o Docker Enterprise na DigitalOcean!
 

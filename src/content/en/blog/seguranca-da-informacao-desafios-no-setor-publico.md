@@ -1,6 +1,7 @@
 ---
 title: "Information security: challenges in the public sector"
-slug: "seguranca-da-informacao-desafios-no-setor-publico"
+url: "/en/seguranca-da-informacao-desafios-no-setor-publico/"
+lang: "en"
 date: "2021-03-01T15:53:27"
 modified: "2021-03-01T15:53:27"
 status: "publish"
@@ -8,23 +9,19 @@ author: "admin"
 excerpt: "The hacker attacks carried out in late 2020 on computer systems of various Brazilian public bodies, such as the Superior Court of Justice, the Ministry of Health, and the Government of the Federal District, reveal the state of IT in the public sector and indicate that information security needs to be at the heart of […]"
 categories: ["devsecops"]
 tags: ["adotar-devops", "devops", "devsecops", "seguranca-da-informacao", "vault"]
-featuredImage: "/wp-content/uploads/2021/03/setor_publico_V2.png"
-wpId: 5485
-originalUrl: "https://vertigo.com.br/seguranca-da-informacao-desafios-no-setor-publico/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/03/setor_publico_V2.png"
 seo:
   title: "Information security: challenges in the public sector - Vertigo"
   description: "In this article, we will explore the reality of information security in the public sector and its main current challenges. Enjoy your reading!"
   canonical: "https://vertigo.com.br/en/seguranca-da-informacao-desafios-no-setor-publico/"
-  ogImage: "/wp-content/uploads/2021/03/setor_publico_V2.png"
+  ogImage: "2021/03/setor_publico_V2.png"
   robots: "index, follow"
 ---
 
 The hacker attacks carried out in late 2020 on computer systems of various Brazilian public bodies, such as the Superior Court of Justice, the Ministry of Health, and the Government of the Federal District, reveal the state of IT in the public sector and indicate that information security needs to be at the heart of every software system launched by the government.
 These events demonstrate the urgent need for authorities to recognize the importance of investing in information security. After all, most public agencies lack the technical staff to develop these standards and manage solutions in case of attacks.
 The digitalization of public services increases the risk of attacks, and therefore it is necessary to pay attention not only to the number of deliveries, but also to the quality and security of the services offered.
-O [DevSecOps](/en/How-can-Devsecops-culture-help-in-the-process-of-adapting-to-the-LGPD-%28Brazilian-General-Data-Protection-Law%29/) It incorporates security activities into the software development lifecycle. This approach helps develop teams that seamlessly integrate security and compliance functions into their regular workflows, inserting the necessary steps into the CI/CD continuous integration and delivery pipeline.
+O [DevSecOps](/en/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/) It incorporates security activities into the software development lifecycle. This approach helps develop teams that seamlessly integrate security and compliance functions into their regular workflows, inserting the necessary steps into the CI/CD continuous integration and delivery pipeline.
 In this article, we will explore the reality of information security in the public sector and its main current challenges. Enjoy your reading!
 
 ## Collaboration and reliable channels
@@ -34,13 +31,13 @@ Consistent communication between teams helps build and reinforce trust in the pi
 
 ## Automated pipelines reduce errors.
 
-O [DevSecOps enables organizations to automate processes.](/en/3-ways-to-overcome-cloud-bottlenecks-with-DevSecOps/)This minimizes failures caused by human error. Public agencies deliver higher-performing and higher-quality applications by incorporating automated security controls and tests into their pipelines.
+O [DevSecOps enables organizations to automate processes.](/en/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/)This minimizes failures caused by human error. Public agencies deliver higher-performing and higher-quality applications by incorporating automated security controls and tests into their pipelines.
 They also avoid bottlenecks and provide resources more quickly by automating tasks and processes. *gates* validation processes that don't really require a professional in *loop*.
 
 ## Secure and faster delivery
 
 In many organizations, security is still seen as an obstacle to software delivery, a blocker that is both laborious and unavoidable. However, security can, in practice, promote speed.
-DevSecOps, when executed correctly, [accelerates software delivery](/en/Devsecops-and-its-main-performance-indicators./) Because security checks are completed and defects are continuously corrected throughout the software development lifecycle.
+DevSecOps, when executed correctly, [accelerates software delivery](/en/devsecops-e-seus-principais-indicadores-de-desempenho/) Because security checks are completed and defects are continuously corrected throughout the software development lifecycle.
 This is great news for developers (their creations go live sooner), for security teams (they can more easily authorize the system because they know it was developed in accordance with organizational policy), and for operations teams (they inherit a system that is worthy of running on their infrastructure).
 
 ## Continuous insight and real-time compliance
@@ -81,10 +78,10 @@ In the future, it will be possible to allow users to migrate to new, demonstrabl
 
 Implementing DevSecOps is a simple yet elegant way to promote continuous security and reduce vulnerabilities released into the production environment.
 Public sector organizations benefit greatly from reducing errors and gaining confidence that relevant security checks have been performed.
-Did you enjoy our content? Would you like to learn more about how DevSecOps culture and Vault can help your organization meet increasingly urgent demands without compromising data security? [Talk to one of our experts!](/en/us/) We will be happy to assist you.
+Did you enjoy our content? Would you like to learn more about how DevSecOps culture and Vault can help your organization meet increasingly urgent demands without compromising data security? [Talk to one of our experts!](/en/contato/) We will be happy to assist you.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

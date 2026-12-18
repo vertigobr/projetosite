@@ -1,21 +1,19 @@
 ---
 title: "DevOps vs. ITIL 4 vs. SRE: Acabe com suas dúvidas!"
-slug: "devops-vs-itil4-vs-sre-acabe-com-suas-duvidas"
+url: "/devops-vs-itil4-vs-sre-acabe-com-suas-duvidas/"
+lang: "pt"
 date: "2020-04-17T11:47:49"
 modified: "2020-04-17T11:47:49"
 status: "publish"
 author: "admin"
 excerpt: "Qual dessas abordagens utilizar na era da transformação digital? Não se trata da questão sobre qual delas é a melhor. Neste artigo, vamos comparar e contrastar as abordagens e os benefícios de cada uma dessas metodologias. Com a recente introdução do ITIL 4 e a crescente popularidade da Engenharia de Confiabilidade dos Sites, do inglês […]"
 categories: ["devops"]
-featuredImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
-wpId: 4599
-originalUrl: "https://vertigo.com.br/devops-vs-itil4-vs-sre-acabe-com-suas-duvidas/"
-contentSource: "rest"
+featuredImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
 seo:
   title: "DevOps vs. ITIL 4 vs. SRE: Acabe com suas dúvidas! - Vertigo"
   description: "Devops vs Itil 4 vs SER. Tire as suas dúvidas e leia o artigo completo aqui em nosso Blog. Inscreva-se na newsletter!"
   canonical: "https://vertigo.com.br/devops-vs-itil4-vs-sre-acabe-com-suas-duvidas/"
-  ogImage: "/wp-content/uploads/2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
+  ogImage: "2020/04/Vertigo-Post-Blog-Fb-Ig-Stories-Lk-DevOps-x-Itil_Blog-Lk.png"
   robots: "index, follow"
 ---
 
@@ -39,7 +37,7 @@ O ITIL 4 é a evolução da estrutura de gerenciamento de serviços da Axelos. E
 
 Todos os membros da organização de TI estão envolvidos, trabalhando juntos para facilitar a criação de valor por meio de serviços ativados por TI. Os principais componentes da estrutura da ITIL 4 estão envolvidos na cadeia de valor do serviço, que visa agregar valor sob demanda ou oportunidade por meio desses princípios orientadores, que envolvem questões como governança e práticas de melhoria contínua. Neste caso, as partes interessadas (os clientes) estão recebendo um serviço ou produto habilitado para TI por demanda ou oportunidade.
 
-![ITIL 4 - SVS](/wp-content/uploads/2020/04/ITIL4_SVS.png)
+![ITIL 4 - SVS](../../assets/img/2020/04/ITIL4_SVS.png)
 Um exemplo seria: “vendedores que passam mais tempo interagindo com os clientes” (partes interessadas e oportunidade); facilitada por “um serviço de acesso remoto que permite acesso confiável aos sistemas de vendas corporativos a partir dos laptops dos vendedores” (serviço habilitado pela TI). Ou seja, o foco está nas funcionalidades de serviço e nos requisitos não funcionais de disponibilidade, desempenho, segurança e capacidade de manutenção.
 
 A ITIL 4 enfatiza a qualidade e a consistência do serviço e visa melhorar a satisfação das partes interessadas, assegurando o valor da perspectiva das partes interessadas. Seus princípios orientadores são apoiar as organizações a agregar valor às demandas de seus stakeholders, independentemente de serem clientes internos ou externos. Há 34 práticas que fazem parte do ciclo de vida do serviço.
@@ -62,7 +60,7 @@ O DevOps integra várias equipes e processos no desenvolvimento e na entrega de 
 
 Uma semelhança importante é que todos os três abordam o tópico principal do gerenciamento de mudanças. Mas enquanto o ITIL 4 é voltado para governança de gerenciamento de mudanças, o SRE usa o conceito de “orçamento de erro”, que permite que as mudanças sejam feitas pela equipe do SRE até que o orçamento seja “gasto”. As equipes do DevOps, por outro lado, estão gerenciando continuamente mudanças que geralmente são de natureza gradual.
 
-![Gerenciamento de Mudanças](/wp-content/uploads/2020/04/gerenciamento-de-mudancas.png)
+![Gerenciamento de Mudanças](../../assets/img/2020/04/gerenciamento-de-mudancas.png)
 
 Como você pode ver, todas as três metodologias incentivam a colaboração entre as diferentes partes interessadas na TI e com os negócios e/ou proprietários de produtos. Além disso, todas elas são suportadas por um vasto conjunto de ferramentas de automação. Algumas delas afirmam se concentrar no DevOps, e outras automatizam os principais processos. O cenário da ferramenta de automação é complexo, e muda continuamente devido a novos participantes, tecnologias (IA, etc.), fusões e aquisições. As integrações são possíveis, mas também podem ser desafiadoras. Cada metodologia também se concentra na experimentação e no aprendizado contínuo.
 

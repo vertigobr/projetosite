@@ -1,6 +1,7 @@
 ---
 title: "Como uma Plataforma DXP Transforma Portais de Investimento e Resolve os Principais Desafios do Setor Financeiro"
-slug: "como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro"
+url: "/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/"
+lang: "pt"
 date: "2025-08-11T11:28:00"
 modified: "2025-08-11T11:28:00"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "O setor financeiro vive um momento de transformação acelerada. A digitalização de serviços deixou de ser um diferencial para se tornar requisito básico de competitividade. Nesse cenário, empresas que oferecem portais de investimento enfrentam uma pressão cada vez maior para entregar experiências digitais personalizadas, seguras e de alta performance. A mudança no comportamento do investidor […]"
 categories: ["liferay", "plataformas-de-integracao", "setor-financeiro"]
 tags: ["dxp", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/08/portais-dxp-para-setor-financeiro.png"
+featuredImage: "2025/08/portais-dxp-para-setor-financeiro.png"
 featuredImageAlt: "Plataforma DXP para setor financeiro e o suporte da Vertigo Tecnologia"
-wpId: 166146
-originalUrl: "https://vertigo.com.br/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/"
-contentSource: "rest"
 seo:
   title: "Como uma Plataforma DXP Resolve Desafios do Setor Financeiro"
   description: "Descubra como uma Plataforma DXP pode transformar portais de investimento, melhorar a experiência do investidor. Leia mais."
   canonical: "https://vertigo.com.br/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2025/08/portais-dxp-para-setor-financeiro.png"
+  ogImage: "2025/08/portais-dxp-para-setor-financeiro.png"
   robots: "index, follow"
 ---
 

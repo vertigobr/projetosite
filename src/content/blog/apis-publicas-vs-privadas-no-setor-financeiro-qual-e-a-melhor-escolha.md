@@ -1,6 +1,7 @@
 ---
 title: "APIs públicas vs. privadas no setor financeiro: Qual é a melhor escolha?"
-slug: "apis-publicas-vs-privadas-no-setor-financeiro-qual-e-a-melhor-escolha"
+url: "/apis-publicas-vs-privadas-no-setor-financeiro-qual-e-a-melhor-escolha/"
+lang: "pt"
 date: "2025-02-25T11:51:57"
 modified: "2025-02-25T11:51:57"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "No cenário dinâmico e em constante evolução do setor financeiro, a integração e a comunicação eficiente entre sistemas tornaram-se elementos essenciais para a transformação digital. Instituições financeiras, fintechs e desenvolvedores buscam incessantemente soluções que não apenas otimizem processos, mas também elevem a experiência do cliente e garantam a máxima segurança em cada transação. Nesse contexto, […]"
 categories: ["apis", "setor-financeiro"]
 tags: ["api", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/02/APIs-publicas-privadas-no-setor-financeiro-Qual-e-a-melhor-escolha.jpg"
+featuredImage: "2025/02/APIs-publicas-privadas-no-setor-financeiro-Qual-e-a-melhor-escolha.jpg"
 featuredImageAlt: "APIs públicas ou privadas, qual usar no setor financeiro?"
-wpId: 165793
-originalUrl: "https://vertigo.com.br/apis-publicas-vs-privadas-no-setor-financeiro-qual-e-a-melhor-escolha/"
-contentSource: "rest"
 seo:
   title: "APIs públicas vs. privadas no setor financeiro. Qual escolher?"
   description: "APIs públicas ou privadas? Veja as melhores opções para a sua empresa do setor financeiro e como elas podem ajudar seu negócio. Leia mais!"
   canonical: "https://vertigo.com.br/apis-publicas-vs-privadas-no-setor-financeiro-qual-e-a-melhor-escolha/"
-  ogImage: "/wp-content/uploads/2025/02/APIs-publicas-privadas-no-setor-financeiro-Qual-e-a-melhor-escolha.jpg"
+  ogImage: "2025/02/APIs-publicas-privadas-no-setor-financeiro-Qual-e-a-melhor-escolha.jpg"
   robots: "index, follow"
 ---
 

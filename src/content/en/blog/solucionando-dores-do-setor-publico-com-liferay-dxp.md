@@ -1,6 +1,7 @@
 ---
 title: "Solving Public Sector Pain Points with Liferay DXP"
-slug: "solucionando-dores-do-setor-publico-com-liferay-dxp"
+url: "/en/solucionando-dores-do-setor-publico-com-liferay-dxp/"
+lang: "en"
 date: "2025-03-07T12:12:14"
 modified: "2025-03-07T12:12:14"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Digital transformation has become a priority for the public sector, and platforms like Liferay DXP are gaining increasing prominence in this scenario. With the growing demand for more accessible, efficient, and secure digital services, governments and institutions face the challenge of modernizing their technological infrastructures without compromising security and user experience. In this way, digital […]"
 categories: ["liferay"]
 tags: ["liferay", "setor-publico"]
-featuredImage: "/wp-content/uploads/2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
+featuredImage: "2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
 featuredImageAlt: "Solucionando dores do Setor Público com Liferay DXP"
-wpId: 165813
-originalUrl: "https://vertigo.com.br/solucionando-dores-do-setor-publico-com-liferay-dxp/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Solving Public Sector Pain Points with Liferay DXP - Vertigo"
   description: "See how to solve public sector pain points with Liferay DXP. Read more on our website and see how to reduce costs."
   canonical: "https://vertigo.com.br/en/solucionando-dores-do-setor-publico-com-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
+  ogImage: "2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +31,7 @@ Institutional portals are the gateway to digital public services. Citizens and p
 
 Modernizing institutional portals is essential to ensure efficient and accessible service, as well as providing a secure and reliable environment for data storage and processing.
 
-Liferay [**DXP enables the creation of**](/en/4-steps-to-modernize-public-sector-portals-with-Liferay-DXP/) modern, adaptable, and customized institutional portals, ensuring:
+Liferay [**DXP enables the creation of**](/en/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/) modern, adaptable, and customized institutional portals, ensuring:
 
 - **Unified experience**Citizens can access different services in a single digital environment, reducing the need to navigate through multiple platforms.
 - **Accessibility and usability**Intuitive and responsive interfaces ensure that anyone, regardless of the device used, has easy access to services.
@@ -45,7 +42,7 @@ With these capabilities, the platform becomes an essential component in the mode
 
 ## **How can Liferay DXP solve the pain points of the public sector?**
 
-The public sector [**faces**](/en/Digital-transformation-in-the-public-sector%3A-digital-processes-will-be-mandatory./) complex challenges in modernizing its digital services. Issues such as legacy systems, information security, integration between different platforms, and the need for customization are some of the main barriers faced by government agencies. Liferay DXP acts as a solution to these challenges, bringing advanced and flexible technology to meet the sector's demands.
+The public sector [**faces**](/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/) complex challenges in modernizing its digital services. Issues such as legacy systems, information security, integration between different platforms, and the need for customization are some of the main barriers faced by government agencies. Liferay DXP acts as a solution to these challenges, bringing advanced and flexible technology to meet the sector's demands.
 
 ### **1\. Integration with legacy systems**
 
@@ -105,4 +102,4 @@ Vertigo Tecnologia has expertise in implementing Liferay DXP, offering specializ
 
 With a strategic approach and cutting-edge technology, the digitalization of the public sector becomes an accessible and sustainable reality, providing benefits for both the administration and citizens.
 
-Looking to reduce costs and modernize your public institution? [**Talk to the Vertigo Tecnologia team**](/en/us/) ; our sales team is ready to help you.
+Looking to reduce costs and modernize your public institution? [**Talk to the Vertigo Tecnologia team**](/en/contato/) ; our sales team is ready to help you.

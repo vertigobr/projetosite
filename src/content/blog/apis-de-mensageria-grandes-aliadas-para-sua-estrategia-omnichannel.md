@@ -1,6 +1,7 @@
 ---
 title: "APIs de Mensageria: grandes aliadas para sua estratégia omnichannel"
-slug: "apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel"
+url: "/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
+lang: "pt"
 date: "2021-11-17T15:37:09"
 modified: "2021-11-17T15:37:09"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Você já ouviu falar das APIs de mensageria e o seu poder para promover uma jornada omnichannel eficiente? Sabemos que um dos pilares de sucesso para qualquer negócio está na comunicação entre cliente e empresa. Afinal, muitos ruídos podem ocorrer, quando o usuário precisa passar por diversos canais de comunicação, fornecendo as mesmas informações de […]"
 categories: ["mensageria", "take-blip"]
 tags: ["mensageria", "omnichannel", "take-blip"]
-featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
+featuredImage: "2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
 featuredImageAlt: "APIs de Mensageria"
-wpId: 157794
-originalUrl: "https://vertigo.com.br/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
-contentSource: "rest"
 seo:
   title: "APIs de Mensageria: grandes aliadas para sua estratégia omnichannel - Vertigo"
   description: "Utilizar APIs de mensageria é um grande passo para aplicar estratégias omnichannel na sua empresa. Leia nosso blog e entenda."
   canonical: "https://vertigo.com.br/apis-de-mensageria-grandes-aliadas-para-sua-estrategia-omnichannel/"
-  ogImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
+  ogImage: "2021/11/BLOG_ImgDestaque_APIsMensageria_17-11-21.png"
   robots: "index, follow"
 ---
 
@@ -84,7 +82,7 @@ O objetivo é fazer com que o seu cliente não tenha barreiras entre ele e a sua
 
 ## A Vertigo ajuda a implantar o omnichannel na sua empresa
 
-Conforme já noticiamos, a [Vertigo Tecnologia agora é Take Blip Partner](/parcerias/take-blip/) e incorpora em seu portfólio a integração de APIs de mensageria para centralizar atendimentos e proporcionar escalabilidade.
+Conforme já noticiamos, a [Vertigo Tecnologia agora é Take Blip Partner](/parceiros/) e incorpora em seu portfólio a integração de APIs de mensageria para centralizar atendimentos e proporcionar escalabilidade.
 
 Serviços de mensageria carregam consigo a versatilidade para diversos segmentos, que vão desde empresas do ramo de seguros até gigantes do e-commerce, promovendo uma incrível jornada ao público através de chatbots otimizados para conduzir o atendimento.
 

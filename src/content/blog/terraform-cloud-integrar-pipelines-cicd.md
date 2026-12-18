@@ -1,6 +1,7 @@
 ---
 title: "Terraform Cloud: como integrar com pipelines de CI/CD"
-slug: "terraform-cloud-integrar-pipelines-cicd"
+url: "/terraform-cloud-integrar-pipelines-cicd/"
+lang: "pt"
 date: "2023-07-11T09:26:12"
 modified: "2023-07-11T09:26:12"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Realizar a integração do Terraform Cloud com pipelines de CI/CD (integração contínua e entrega contínua) pode trazer diversos benefícios para a sua empresa, como a automação do processo de provisionamento de infraestrutura, padronizando o processo de deploy, gerando maior segurança e controle sobre as mudanças na infraestrutura. Através da integração com pipelines de CI/CD, as […]"
 categories: ["cloud-native", "hashicorp", "terraform"]
 tags: ["cloud-computing", "cloud-native", "hashicorp", "terraform"]
-featuredImage: "/wp-content/uploads/2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
+featuredImage: "2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
 featuredImageAlt: "Terraform Cloud pipelines"
-wpId: 162352
-originalUrl: "https://vertigo.com.br/terraform-cloud-integrar-pipelines-cicd/"
-contentSource: "rest"
 seo:
   title: "Terraform Cloud: como integrar com pipelines de CI/CD - Vertigo"
   description: "Veja como integrar pipelines de CI/CD com Terraform Cloud. Ganhe escalabilidade e otimize a entrega dos times. Leia mais."
   canonical: "https://vertigo.com.br/terraform-cloud-integrar-pipelines-cicd/"
-  ogImage: "/wp-content/uploads/2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
+  ogImage: "2023/07/BLOG_IMAGEM_DESTAQUE-1.png"
   robots: "index, follow"
 ---
 
@@ -49,7 +47,7 @@ A solução da HashiCorp ode ser executada através de automação, e existem di
 
 Outra abordagem é utilizar o diretório de cache de plugins do Terraform para armazenar as versões dos provedores de nuvem. Se suportado pela ferramenta de CI/CD, o cache compartilhado pode reduzir significativamente a carga operacional, pois todos os ambientes de tempo de execução do pipeline podem usá-lo para obter as versões do provedor necessárias.
 
-A [HashiCorp](/parcerias/hashicorp/) disponibiliza modelos de [pipeline](https://www.terraform.io/use-cases/integrate-with-existing-workflows) para o Terraform Cloud e o Terraform Enterprise, que vêm com uma ferramenta de linha de comando para configurar e executar um fluxo de trabalho do Terraform Cloud dentro de um pipeline de CI/CD.
+A [HashiCorp](/parceiros/) disponibiliza modelos de [pipeline](https://www.terraform.io/use-cases/integrate-with-existing-workflows) para o Terraform Cloud e o Terraform Enterprise, que vêm com uma ferramenta de linha de comando para configurar e executar um fluxo de trabalho do Terraform Cloud dentro de um pipeline de CI/CD.
 
 Esses modelos de pipeline fornecem exemplos prescritivos para outras plataformas de CI/CD sobre como integrar o Terraform.
 

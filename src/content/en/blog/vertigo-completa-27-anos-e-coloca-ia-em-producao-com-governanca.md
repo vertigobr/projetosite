@@ -1,6 +1,7 @@
 ---
 title: "Vertigo turns 27 and puts AI into production with governance."
-slug: "vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca"
+url: "/en/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/"
+lang: "en"
 date: "2026-07-23T12:33:54"
 modified: "2026-07-24T12:35:12"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The technology market is experiencing a paradox. Artificial intelligence has never been discussed so much, yet it has never been so difficult to distinguish those who truly put AI into production from those who merely test the rhetoric. The question leadership should be asking is no longer \"shall we use AI?\". It's about who is […]"
 categories: ["a-vertigo", "agentes-de-ia", "ia"]
 tags: ["ia", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/07/vertigo-27-anos.png"
+featuredImage: "2026/07/vertigo-27-anos.png"
 featuredImageAlt: "Vertigo celebra 27 anos"
-wpId: 169909
-originalUrl: "https://vertigo.com.br/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo turns 27 and puts AI into production with governance - Vertigo"
   description: "Vertigo celebrates its 27th anniversary and consolidates AI in production with governance, integration, and measurable business results."
   canonical: "https://vertigo.com.br/en/vertigo-completa-27-anos-e-coloca-ia-em-producao-com-governanca/"
-  ogImage: "/wp-content/uploads/2026/07/vertigo-27-anos.png"
+  ogImage: "2026/07/vertigo-27-anos.png"
   robots: "index, follow"
 ---
 

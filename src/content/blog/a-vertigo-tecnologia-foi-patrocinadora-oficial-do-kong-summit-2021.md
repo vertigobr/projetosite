@@ -1,6 +1,7 @@
 ---
 title: "A Vertigo Tecnologia foi patrocinadora oficial do Kong Summit 2021"
-slug: "a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021"
+url: "/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021/"
+lang: "pt"
 date: "2021-09-30T12:07:33"
 modified: "2026-02-02T20:35:47"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Durante os dias 28 e 29 de setembro aconteceu o Kong Summit 2021. O evento digital, patrocinado pela Vertigo Tecnologia, reuniu profissionais de tecnologia de diversas empresas globais e promoveu o debate sobre as ferramentas necessárias para envolver as organizações no processo de transformação digital, apresentando as inovações que estão aquecendo o mercado mundial. Profissionais […]"
 categories: ["a-vertigo", "cloud-native", "devops", "kong"]
 tags: ["cloud-native", "devops", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
-wpId: 157316
-originalUrl: "https://vertigo.com.br/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021/"
-contentSource: "rest"
+featuredImage: "2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
 seo:
   title: "A Vertigo Tecnologia foi patrocinadora oficial do Kong Summit 2021 -"
   description: "Kong Summit 2021: A Vertigo Tecnologia foi patrocinadora oficial do que abordou diversas soluções cloud native para grandes empresas. Leia!"
   canonical: "https://vertigo.com.br/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021/"
-  ogImage: "/wp-content/uploads/2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
+  ogImage: "2026/02/a-vertigo-tecnologia-foi-patrocinadora-oficial-do-kong-summit-2021.png"
   robots: "index, follow"
 ---
 
@@ -42,6 +40,6 @@ O nosso time de especialistas está sempre preparado para apresentar as melhores
 
 A Vertigo tem em seu portfólio de serviços as soluções da Kong, que fornecem segurança e governança rápida para APIs e microsserviços e uma estruturação de soluções móveis seguras e escaláveis. Nossa equipe está preparada para implementar soluções  que irão otimizar as necessidades atuais de modernização das aplicações através de automação e governança inteligentes.
 
-Quer saber mais sobre as [soluções da Kong](/parcerias/kong/)? Somos especialistas e parceiros oficiais para realizar a implementação das tecnologias, otimizando suas aplicações.
+Quer saber mais sobre as [soluções da Kong](/parceiros/)? Somos especialistas e parceiros oficiais para realizar a implementação das tecnologias, otimizando suas aplicações.
 
 Fale com o nosso time, teremos prazer em te atender.

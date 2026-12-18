@@ -1,6 +1,7 @@
 ---
 title: "Docker EE Tutorial – Learn the step-by-step process to start testing today!"
-slug: "tutorial-docker-ee"
+url: "/en/tutorial-docker-ee/"
+lang: "en"
 date: "2018-09-19T13:46:01"
 modified: "2026-02-02T20:43:41"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Are you interested in using Docker EE but don't know where to start? This article is for you! Here you'll find a step by step guide to exploring this incredible tool, used by the world's most innovative companies. First, it's important to remember that Docker has two versions: Community and Enterprise. The versions differ from […]"
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2026/02/tutorial-docker-ee.png"
-wpId: 2932
-originalUrl: "https://vertigo.com.br/tutorial-docker-ee/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/tutorial-docker-ee.png"
 seo:
   title: "Docker EE Tutorial – Learn the step-by-step process to start testing today - Vertigo"
   description: "Are you interested in using Docker EE but don't know where to start? This article is for you! Here you'll find a step-by-step guide to exploring this incredible tool, used by the world's most innovative companies. Join us on this journey and learn how to get started with Docker today."
   canonical: "https://vertigo.com.br/en/tutorial-docker-ee/"
-  ogImage: "/wp-content/uploads/2026/02/tutorial-docker-ee.png"
+  ogImage: "2026/02/tutorial-docker-ee.png"
   robots: "index, follow"
 ---
 
@@ -35,7 +32,7 @@ To move forward, let's review some concepts together!  
 
 ## **What is Docker?**
 
-Docker is a technology that has finally enabled the isolation of program processes, which we now call "Apps." Docker runs and manages applications within wrappers called containers. It goes far beyond the paradigm of Machine Virtualization. [Here](/en/What-is-application-containerization/) , [here](/en/docker-kubernetes-mesos/) , and [here](/en/What-is-Docker/) you can see other posts of ours that explain at a high level how Docker works to leverage the entire Development-Testing-Production cycle of systems.
+Docker is a technology that has finally enabled the isolation of program processes, which we now call "Apps." Docker runs and manages applications within wrappers called containers. It goes far beyond the paradigm of Machine Virtualization. Here , [here](/en/docker-kubernetes-mesos-orquestracao-de-containers/) , and [here](/en/o-que-e-docker/) you can see other posts of ours that explain at a high level how Docker works to leverage the entire Development-Testing-Production cycle of systems.
 
 System projects, now containerized, execute their code with all the necessary requirements (libraries, engines, or literally whatever it needs) to run, assembled in a "package" called an Image. This generated Image, therefore, remains the same at all levels: from development to production. This eliminates the various problems that "unexpectedly arise" when publishing to staging and production environments.
 
@@ -81,31 +78,31 @@ Introducing the UCP – Universal Control Plane:
 
 Dashboard View: Here it's easy to manage thousands of machines, clusters, containers, and more.
 
-![](/wp-content/uploads/2018/09/1.png)
+![](../../../assets/img/2018/09/1.png)
 
 Security Image Analysis Control: Docker EE analyzes the images in the repositories to check if they are free from known or dangerously exposed vulnerabilities.
 
-![](/wp-content/uploads/2018/09/2.png)
+
 
 Volume Control: Connect your containers to volumes wherever you want: locally, on a network, or in the cloud.
 
-![](/wp-content/uploads/2018/09/3.png)
 
-![](/wp-content/uploads/2018/09/4.png)
+
+![](../../../assets/img/2018/09/4.png)
 
 Network Control: Transparently manage how your containers communicate with each other and with the world.
 
-![](/wp-content/uploads/2018/09/5.png)
+![](../../../assets/img/2018/09/5.png)
 
 User/Rules Control: Define access for your team, whether it's composed of millennial DevOps engineers or infrastructure experts.
 
-![](/wp-content/uploads/2018/09/6.png)
+
 
 Image Registry: Build your image library and have easy access for use.
 
-![](/wp-content/uploads/2018/09/7-1024x515-1.png)
 
-![](/wp-content/uploads/2018/09/9-1024x577-2.png)
+
+
 
 But hold on! Now you've seen it all and can even start a conversation about Docker EE, but we're not finished yet.
 
@@ -117,87 +114,87 @@ We'll teach you how to create a Docker account to use the Enterprise Edition for
 
 **Click “Start 1 Month Trial”**
 
-![](/wp-content/uploads/2018/09/9-1024x577-1.png)
+
 
 **Click on “Create Account” to create your registration.**
 
-![](/wp-content/uploads/2018/09/10-1024x578-1.png)
+
 
 Choose a login, email, and password.
 
-![](/wp-content/uploads/2018/09/11-1024x577-1.png)
+![](../../../assets/img/2018/09/11-1024x577-1.png)
 
 **Fill out the form and click “Start your evaluation!”**
 
-![](/wp-content/uploads/2018/09/12-1024x577-1.png)
+
 
 **When you reach the Docker EE license screen, you have three options: manually implement it in Linux, use a pre-made MS Azure template, or use an Amazon Web Services template.**
 
-![](/wp-content/uploads/2018/09/13-1024x580-1.png)
+![](../../../assets/img/2018/09/13-1024x580-1.png)
 
 **Let's go with Azure because we're offering R$670 in credits for your first signup. Open the link in "these instructions".**
 
-![](/wp-content/uploads/2018/09/14-1024x577-1.png)
+![](../../../assets/img/2018/09/14-1024x577-1.png)
 
 **Click the “EE Basic” button.**
 
-![](/wp-content/uploads/2018/09/15-1024x579-1.png)
+
 
 Use your Azure account and sign in. If you don't already have an Azure account, go to this link : [https://azure.microsoft.com/pt-br/free/](https://azure.microsoft.com/pt-br/free/)
 
-![](/wp-content/uploads/2018/09/16-1024x579-1.png)
+
 
 Okay, now that your account is created, we move on to "GET IT NOW," which opens a pop-up window asking for some information to build the machines needed for the environment.
 
-![](/wp-content/uploads/2018/09/17-1024x579-1.png)
+
 
 Click “Continue” and you will see Azure completing the process.
 
-![](/wp-content/uploads/2018/09/18-1024x579-1.png)
+![](../../../assets/img/2018/09/18-1024x579-1.png)
 
 One more confirmation, click "Create," almost there, don't give up 😉.
 
-![](/wp-content/uploads/2018/09/19-1024x581-1.png)
+
 
 **Start for free.**
 
-![](/wp-content/uploads/2018/09/20-1024x579-1.png)
+![](../../../assets/img/2018/09/20-1024x579-1.png)
 
 On this screen, create a name, copy and paste the App ID that appears in your Azure profile, and the "SSH Public Key" from your personal machine, ensuring that only you can access the shell environment.
 
-![](/wp-content/uploads/2018/09/21-1024x581-1.png)
+
 
 Previous screen already filled.
 
-![](/wp-content/uploads/2018/09/22-1024x580-1.png)
+
 
 Completing and executing the final validation.
 
-![](/wp-content/uploads/2018/09/23-1024x573-1.png)
+
 
 Okay, here we have the list of resources (machines, networks, Azure volumes).
 
-![](/wp-content/uploads/2018/09/24-1024x579-1.png)
+![](../../../assets/img/2018/09/24-1024x579-1.png)
 
 In the notifications you will see “Deployment in progress…”
 
-![](/wp-content/uploads/2018/09/25-1024x576-1.png)
+
 
 The list of resources is growing as the Docker EE template machines are added.
 
-![](/wp-content/uploads/2018/09/26-1024x580-1.png)
+
 
 Once you go up, you'll have an entry address:
 
-![](/wp-content/uploads/2018/09/27-1024x576-1.png)
+
 
 Upload the license we generated when you requested a 1-month trial:
 
-![](/wp-content/uploads/2018/09/28-1024x575-1.png)
+
 
 ## **Welcome to Docker EE!**
 
-![](/wp-content/uploads/2018/09/30-1024x580-1.png)
+
 
 ### **Conclusion**
 
@@ -209,7 +206,6 @@ When you start tinkering, questions will arise. That's more than normal!
 
 **Also check out:**
 
-[![](/wp-content/uploads/2018/11/Integracao-Docker-com-Java-CTA-1.png)](https://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 **To the next!**
 

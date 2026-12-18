@@ -1,6 +1,7 @@
 ---
 title: "Gartner revela principais tendências de tecnologia para 2024"
-slug: "gartner-principais-tendencias-tecnologia-2024"
+url: "/gartner-principais-tendencias-tecnologia-2024/"
+lang: "pt"
 date: "2023-12-28T12:44:05"
 modified: "2026-02-02T20:39:35"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Recentemente, a Gartner Inc, analisou e definiu as principais tecnologias para 2024 dentro do cenário corporativo. Quando falamos de um cenário em que a velocidade da evolução tecnológica define a competitividade, a inteligência artificial (IA) emerge como uma força impulsionadora para o crescimento e a segurança organizacional. Nesta era de inovação constante, as empresas têm […]"
 categories: ["cloud-native", "ia"]
 tags: ["cloud", "ia"]
-featuredImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
-wpId: 163270
-originalUrl: "https://vertigo.com.br/gartner-principais-tendencias-tecnologia-2024/"
-contentSource: "rest"
+featuredImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
 seo:
   title: "Gartner revela principais tendências de tecnologia para 2024 - Vertigo"
   description: "Gartner revela as principais tendências de tecnologia para 2024. Confira quais são as indicadas e destaque a sua empresa!"
   canonical: "https://vertigo.com.br/gartner-principais-tendencias-tecnologia-2024/"
-  ogImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
+  ogImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
   robots: "index, follow"
 ---
 
@@ -92,7 +90,7 @@ Prevê-se que, até 2028, a ascensão dos clientes-máquina resultará na obsole
 
 ## A Vertigo Tecnologia segue a tendência das principais tecnologias para 2024
 
-Além de ser especialista em soluções cloud, a Vertigo Tecnologia tem como parceira a [Veecode Platform](/parcerias/veecode-platform/), solução de engenharia de plataforma que tem uma equipe especializada capaz de mapear minuciosamente as necessidades específicas da sua empresa.
+Além de ser especialista em soluções cloud, a Vertigo Tecnologia tem como parceira a [Veecode Platform](/parceiros/), solução de engenharia de plataforma que tem uma equipe especializada capaz de mapear minuciosamente as necessidades específicas da sua empresa.
 
 Nosso compromisso é oferecer a melhor abordagem para aplicar essa ferramenta de forma personalizada, alinhando-a perfeitamente à realidade do seu negócio.
 

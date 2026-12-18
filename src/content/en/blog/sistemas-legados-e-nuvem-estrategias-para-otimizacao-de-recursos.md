@@ -1,22 +1,19 @@
 ---
 title: "Legacy Systems and Cloud: Strategies for Resource Optimization"
-slug: "sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos"
+url: "/en/sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos/"
+lang: "en"
 date: "2023-08-11T13:10:14"
 modified: "2023-08-11T13:10:14"
 status: "publish"
 author: "admin"
 excerpt: "Many companies find themselves trapped in legacy systems, either due to a lack of alternatives that meet their needs or a fear of migrating to new solutions and facing potential instability. However, even older systems can be revitalized and updated to meet current challenges. Although they weren't born in the cloud, companies should take advantage […]"
 categories: ["nao-categorizado"]
-featuredImage: "/wp-content/uploads/2023/08/BLOG_MIGRACAO_NUVEM_2.png"
-wpId: 162427
-originalUrl: "https://vertigo.com.br/sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2023/08/BLOG_MIGRACAO_NUVEM_2.png"
 seo:
   title: "Legacy Systems and Cloud: Strategies for Resource Optimization - Vertigo"
   description: "Legacy systems and the cloud. Discover strategies for optimizing resources in your company. Read more on our blog."
   canonical: "https://vertigo.com.br/en/sistemas-legados-e-nuvem-estrategias-para-otimizacao-de-recursos/"
-  ogImage: "/wp-content/uploads/2023/08/BLOG_MIGRACAO_NUVEM_2.png"
+  ogImage: "2023/08/BLOG_MIGRACAO_NUVEM_2.png"
   robots: "index, follow"
 ---
 
@@ -104,4 +101,4 @@ But the journey toward modernization doesn't necessarily have to be a marathon. 
 
 At Vertigo, we not only embrace cloud migration, but we also lead it masterfully. Our experience is the foundation of your success, and our passion for digital transformation is the fuel that accelerates your journey. Join us and discover how your operations can be transformed, how legacy systems can be easily resolved, and how the cloud can be a lever for innovation!
 
-Click [here](/en/us/) to contact our experts and schedule a consultation.
+Click [here](/en/contato/) to contact our experts and schedule a consultation.

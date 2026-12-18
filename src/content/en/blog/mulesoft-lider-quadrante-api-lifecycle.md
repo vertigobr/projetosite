@@ -1,6 +1,7 @@
 ---
 title: "Mulesoft is a leader for the third time in Gartner's API Lifecycle quadrant."
-slug: "mulesoft-lider-quadrante-api-lifecycle"
+url: "/en/mulesoft-lider-quadrante-api-lifecycle/"
+lang: "en"
 date: "2018-06-06T14:15:24"
 modified: "2018-06-06T14:15:24"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Anyone who has problems integrating systems – whether with legacy systems, ERPs, or CRMs – and has used Mulesoft API Anypoint Platform , will not be surprised by the news that the tool is a leader in Gartner's API Lifecycle quadrant. Numerous companies around the world use the technology. We can mention Ralph Lauren, Spotify, […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-lifecycle", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2018/06/IMAGEM-BLOG-1-1.png"
-wpId: 2234
-originalUrl: "https://vertigo.com.br/mulesoft-lider-quadrante-api-lifecycle/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2018/06/IMAGEM-BLOG-1-1.png"
 seo:
   title: "Mulesoft is a leader for the third time in Gartner's API Lifecycle quadrant."
   description: "Anyone who has problems integrating systems – whether with legacy systems, ERPs, or CRMs – and has used Mulesoft API Anypoint Platform, will not be surprised by the news that the tool is a leader in Gartner's API Lifecycle quadrant. Numerous companies around the world use the technology."
   canonical: "https://vertigo.com.br/en/mulesoft-lider-quadrante-api-lifecycle/"
-  ogImage: "/wp-content/uploads/2018/06/IMAGEM-BLOG-1-1.png"
+  ogImage: "2018/06/IMAGEM-BLOG-1-1.png"
   robots: "index, follow"
 ---
 
@@ -39,7 +36,7 @@ Now that you know, you must be wondering what *highlights* gave Mulesoft Anypoin
 
 ## **What does Mulesoft excel at?**
 
-![](/wp-content/uploads/2018/06/quadrante-full-lifecycle-768x768-1.png)
+
 
 **Gartner's Full API Lifecycle** Quadrant is a report that assesses the planning, design, implementation, testing, publication, operation, consumption, maintenance, version control, and decommissioning of APIs.
 
@@ -69,16 +66,15 @@ Their growth strategy has won them clients worldwide across various sectors, fro
 
 Many companies are undergoing a significant process of **Digital Transformation** . According to IFS World – a consulting firm specializing in software – 90% of companies have allocated budgets and a strong desire to invest in Digital Transformation. If your company is one of those that wants to remain competitive, it's quite possible that your company is experiencing system integration problems.
 
-> [Understand once and for all what Digital Transformation is here.](/en/Digital-transformation%3A-are-you-ready/)
+> [Understand once and for all what Digital Transformation is here.](/en/transformacao-digital-voce-esta-pronto/)
 
 We've seen many benefits from Mulesoft's Anypoint Platform. But let's delve deeper and offer you a fantastic gift!
 
 You'll be amazed by our material containing **five different types of integration between Salesforce and Mulesoft.** It almost seems like we're predicting the future, doesn't it? To access it, simply click on the image below.
 
-[![](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](https://goo.gl/nV3wQC)
 
 Are you experiencing integration issues in your company? Are your legacy systems not communicating with your ERPs or CRMs, causing operational problems? Click the button below to schedule a consultation with our specialists ! We're sure to have a solution for you.
 
-[![](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/us)
+[![CONTATO HIPERLINK](../../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/en/contato/)
 
 See you later!

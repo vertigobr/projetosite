@@ -1,6 +1,7 @@
 ---
 title: "Modernizando aplicações: Porque DevOps e Containers são para todos"
-slug: "modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos"
+url: "/modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos/"
+lang: "pt"
 date: "2017-11-29T12:34:31"
 modified: "2017-11-29T12:34:31"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Empresas tradicionais conceberam sua TI corporativa baseada em processos, sistemas e produtos legados, criados em uma época pré-nuvem. Embora tais empresas ocupem posições de destaque em seus mercados, elas competem, hoje em dia, com empresas já nascidas na nuvem (como as de modelo SaaS). Mas a adoção conjugada de DevOps e Containers vem para mudar […]"
 categories: ["blog", "devops"]
 tags: ["devops", "docker", "mta"]
-featuredImage: "/wp-content/uploads/2017/11/Modernizando-aplicacoes-porque-DevOps-e-Containers-sao-para-todos.png"
-wpId: 1719
-originalUrl: "https://vertigo.com.br/modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos/"
-contentSource: "rest"
+featuredImage: "2017/11/Modernizando-aplicacoes-porque-DevOps-e-Containers-sao-para-todos.png"
 seo:
   title: "Modernizando aplicações: Porque DevOps e Containers são para todos"
   description: "Descubra como DevOps e Contêineres ajudam na modernização da TI de empresas não nascidas na nuvem. Abra possibilidades para criação de valor e inovação! Nosso conteúdo aborda temas essenciais sobre o assunto e ainda traz um super material com cases incríveis da Docker. Vem com a gente!"
   canonical: "https://vertigo.com.br/modernizando-aplicacoes-porque-devops-e-containers-sao-para-todos/"
-  ogImage: "/wp-content/uploads/2017/11/Modernizando-aplicacoes-porque-DevOps-e-Containers-sao-para-todos.png"
+  ogImage: "2017/11/Modernizando-aplicacoes-porque-DevOps-e-Containers-sao-para-todos.png"
   robots: "index, follow"
 ---
 
@@ -55,6 +53,6 @@ O principal valor do MTA é colocar todos os profissionais de nossos clientes na
 
 Esperamos que tenha gostado do artigo. Seu aprendizado não precisa terminar por aqui! Baixe o material abaixo e amplifique seus conhecimentos sobre Docker e contêineres. No nosso Ebook você descobre como foi a experiência de grandes empresas com a implementação de Docker. **Confira clicando na imagem abaixo! Boa leitura.**
 
-[![](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Cases Extraordinarios da Dockercon 2018 CTA](../../assets/img/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ---

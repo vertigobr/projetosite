@@ -1,6 +1,7 @@
 ---
 title: "Cloud IT infrastructure: why should I automate it?"
-slug: "infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar"
+url: "/en/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
+lang: "en"
 date: "2022-05-05T14:28:38"
 modified: "2026-02-02T20:39:54"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Does your company have an automated cloud infrastructure? It's quite common in some corporations to have IT teams focused on maintaining applications that could easily be automated in a cloud based structure. In this way, reducing the workload on professionals would allow them to focus their efforts on other, more important areas. It is necessary […]"
 categories: ["hashicorp", "infraestrutura"]
 tags: ["hashicorp", "infraestrutura-como-codigo", "terraform"]
-featuredImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
-wpId: 160502
-originalUrl: "https://vertigo.com.br/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
 seo:
   title: "Cloud IT infrastructure: why should I automate? - Vertigo"
   description: "Do you know why you should automate your IT infrastructure as code? See the advantages for your company. Read more."
   canonical: "https://vertigo.com.br/en/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar/"
-  ogImage: "/wp-content/uploads/2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
+  ogImage: "2026/02/infraestrutura-de-ti-na-nuvem-por-que-devo-automatizar.png"
   robots: "index, follow"
 ---
 
@@ -29,7 +26,7 @@ It is necessary to develop a clear evaluation strategy considering the context o
 
 This is just one of the situations that can lead a company to automate its IT infrastructure.
 
-There are solutions like [HashiCorp's Terraform](/en/partnerships/hashicorp/) that are powerful allies for those who want to replicate their cloud infrastructure model across multiple locations in an automated way.
+There are solutions like [HashiCorp's Terraform](/en/parceiros/) that are powerful allies for those who want to replicate their cloud infrastructure model across multiple locations in an automated way.
 
 Learn more about this topic by checking out the article we've prepared. Happy reading!
 
@@ -78,4 +75,4 @@ Large companies need synergy between their development and infrastructure teams,
 
 To work with cloud-native technologies and implement solutions like Terraform, think of IT as an innovative project prepared for challenges. Invest in skilled professionals to achieve success in your company's digital transformation process.
 
-[Speak with our sales team](/en/us/) , learn more about Terraform, and find out how your company can benefit from the advantages of implementing a cloud infrastructure.
+[Speak with our sales team](/en/contato/) , learn more about Terraform, and find out how your company can benefit from the advantages of implementing a cloud infrastructure.

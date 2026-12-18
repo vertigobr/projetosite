@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes: 6 key components of its architecture"
-slug: "kubernetes-6-principais-componentes-da-sua-arquitetura"
+url: "/en/kubernetes-6-principais-componentes-da-sua-arquitetura/"
+lang: "en"
 date: "2021-09-16T11:02:42"
 modified: "2026-02-02T20:40:21"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Kubernetes is an open source container orchestration system that is increasingly used in the technology market. Despite simplifying deployments, it has significant complexity due to the many parts of its architecture. Therefore, it is becoming almost mandatory practice for DevOps teams to have a good understanding of the different components of Kubernetes and how they […]"
 categories: ["kubernetes"]
 tags: ["docker", "kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
-wpId: 157267
-originalUrl: "https://vertigo.com.br/kubernetes-6-principais-componentes-da-sua-arquitetura/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
 seo:
   title: "Kubernetes: 6 key components of its architecture -"
   description: "Discover the 6 main components of the Kubernetes architecture. Visit the blog and stay up-to-date on the latest news in the world of technology."
   canonical: "https://vertigo.com.br/en/kubernetes-6-principais-componentes-da-sua-arquitetura/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
+  ogImage: "2026/02/kubernetes-6-principais-componentes-da-sua-arquitetura.png"
   robots: "index, follow"
 ---
 
@@ -29,14 +26,14 @@ In this article, we will explain the 6 main architectural components that make u
 
 **Read also**
 
-- [DevOps and Kubernetes: an efficient and complementary duo.](/en/DevOps-and-Kubernetes%3A-an-efficient-and-complementary-duo./)
-- [GitOps: From Automation to Continuous Integration](/en/Gitops-from-automation-to-continuous-integration/)
+- [DevOps and Kubernetes: an efficient and complementary duo.](/en/devops-e-kubernetes-uma-dupla-eficiente-e-complementar/)
+- [GitOps: From Automation to Continuous Integration](/en/gitops-da-automacao-a-integracao-continua/)
 
 <iframe title="YouTube video player" src="https://www.youtube.com/embed/juIEdQ4UjC4?si=AIwJbVmjY26g2S74" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
 ## Container: the foundation of Kubernetes 
 
-Containers are the building blocks in which application code is stored in the cloud or a private data center. Kubernetes was created precisely to effectively manage these building blocks. It can adapt to various solutions, such as those from [Liferay](/en/partnerships/Liferay/) and [Kong](/en/partnerships/kong/) , our business partners.
+Containers are the building blocks in which application code is stored in the cloud or a private data center. Kubernetes was created precisely to effectively manage these building blocks. It can adapt to various solutions, such as those from [Liferay](/en/parceiros/) and [Kong](/en/parceiros/) , our business partners.
 
 The container "packages" the application code at runtime and its libraries. The biggest advantage of applying containerization is making your application portable, as containers can be shared with other team members and the application can be run on different machines more easily.
 
@@ -64,7 +61,7 @@ The management environment monitors the processing nodes and pods contained with
 
 The control plane is where the cluster is managed. There are many components that make up the control plane; let's look at some of them.
 
-![Kubernetes Components](/wp-content/uploads/2021/09/components-of-kubernetes-scaled.jpg)
+
 
 **APIserver**
 
@@ -92,11 +89,11 @@ It is possible to have external storage volumes for Kubernetes, and these volume
 
 Now that you have a more detailed overview of the components of Kubernetes, you are able to understand more intimately how container orchestration can speed up the building of your application.
 
-Vertigo Tecnologia specializes in promoting digital transformation in the public and private sectors and has qualified professionals with in-depth knowledge of Kubernetes architecture. We are partners with [Weaveworks](/en/partnerships/weaveworks/) and Docker, specialists in application orchestration, operating and managing [Kubernetes with GitOps](/en/How-Gitops-offers-high-speed-for-Kubernetes/).
+Vertigo Tecnologia specializes in promoting digital transformation in the public and private sectors and has qualified professionals with in-depth knowledge of Kubernetes architecture. We are partners with [Weaveworks](/en/parceiros/) and Docker, specialists in application orchestration, operating and managing [Kubernetes with GitOps](/en/como-gitops-oferece-alta-velocidade-para-kubernetes/).
 
 Does your company already use Kubernetes and enjoy all the benefits of its application? If not, then contact our team, as we will be happy to help you.
 
 **Read more**
 
-- [Digital Transformation in the Utilities Sector](/en/Digital-transformation-in-the-utilities-sector/)
-- [What is a CI/CD pipeline? Understand it.](/en/What-is-a-CD-ROM-pipeline-Understand-it./)
+- [Digital Transformation in the Utilities Sector](/en/a-transformacao-digital-no-setor-de-utilities/)
+- [What is a CI/CD pipeline? Understand it.](/en/o-que-e-um-pipeline-de-ci-cd-entenda/)

@@ -1,6 +1,7 @@
 ---
 title: "Do you know what an API monetization strategy is?"
-slug: "estrategia-de-monetizacao-das-apis-2"
+url: "/en/estrategia-de-monetizacao-das-apis-2/"
+lang: "en"
 date: "2018-05-09T07:45:56"
 modified: "2026-02-02T20:38:56"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "In some programs and systems we use, there is a set of routines and standards that allows connection to other systems without direct user intervention. This happens because of APIs , which are used by companies that want their software to be associated with other types of services. Many organizations are generating money and expanding […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-netflix", "bmw-api", "mulesoft", "philips-api", "uol-api", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-monetizacao-das-apis-2.png"
-wpId: 2419
-originalUrl: "https://vertigo.com.br/estrategia-de-monetizacao-das-apis-2/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/estrategia-de-monetizacao-das-apis-2.png"
 seo:
   title: "Do you know what an API monetization strategy is?"
   description: "Many organizations are generating revenue and expanding their market power in this way. Giants like UOL, Google, Philips, Samsung, BMW, Mailchimp, and Serasa are seeing significant gains from API monetization strategies."
   canonical: "https://vertigo.com.br/en/estrategia-de-monetizacao-das-apis-2/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-monetizacao-das-apis-2.png"
+  ogImage: "2026/02/estrategia-de-monetizacao-das-apis-2.png"
   robots: "index, follow"
 ---
 
-In some programs and systems we use, there is a set of routines and standards that allows connection to other systems without direct user intervention. This happens because of [APIs](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) , which are used by companies that want their software to be associated with other types of services.
+In some programs and systems we use, there is a set of routines and standards that allows connection to other systems without direct user intervention. This happens because of [APIs](/en/o-que-e-api-entenda-de-uma-maneira-simples/) , which are used by companies that want their software to be associated with other types of services.
 
 Many organizations are generating money and expanding their market power in this way. Giants like UOL, [Google](https://developers.google.com/apis-explorer/#p/), Philips, Samsung, BMW, Mailchimp and Serasa are making significant gains with **API monetization strategies**.
 
@@ -45,7 +42,7 @@ API monetization can have distinct business logics. While some may generate reve
 
 ### Direct Revenue
 
-This format is one of the most commonly used for charging for API access. It is widely used by companies that offer their services via [SaaS (Software as a Service)](https://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/).
+This format is one of the most commonly used for charging for API access. It is widely used by companies that offer their services via [SaaS (Software as a Service)](/en/o-que-voce-precisa-saber-sobre-saas/).
 
 In this model, a value equivalent to the number of calls that can be made to your API is usually created. It's a direct relationship between volume and the amount to be paid, and this value can be fixed or variable. Some companies reduce the cost of the call or offer free access for a period of time. This way, the developer can test the **API**.
 
@@ -76,8 +73,8 @@ Keep two things clear in mind when adopting an API monetization strategy:
 
 Like any IT initiative, ensure your monetization strategy is directly aligned with your business objectives. If it's not aligned with your objectives, don't waste your time and focus on other actions.
 
-How about continuing to study this topic now? Discover below [how to increase your sales using APIs](https://blog.vertigo.com.br/aumente-suas-vendas-usando-api/)!
+How about continuing to study this topic now? Discover below [how to increase your sales using APIs](/en/aumente-suas-vendas-usando-api/)!
 
 Did you find this text interesting? Then click the blue button below and receive our content directly in your email, no spam, of course!
 
-[![](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/en/us/)
+[![NEWSLETTER HIPERLINK](../../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/en/contato/)

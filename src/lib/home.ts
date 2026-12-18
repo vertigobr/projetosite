@@ -1,4 +1,4 @@
-﻿// Dados da home por idioma. O portuguÃªs vem de src/data/home.json (extraÃ­do do Elementor);
+﻿// Dados da home por idioma. O portuguÃªs vem de src/data/home.json;
 // o inglÃªs reaproveita imagens/links e troca os textos pelos de en.vertigo.com.br.
 import pt from "../data/home.json";
 import { href, type Lang } from "./i18n";

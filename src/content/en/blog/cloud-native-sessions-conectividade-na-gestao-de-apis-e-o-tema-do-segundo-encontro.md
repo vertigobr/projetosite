@@ -1,6 +1,7 @@
 ---
 title: "Cloud Native Sessions: Connectivity in API Management is the theme of the second meeting."
-slug: "cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro"
+url: "/en/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/"
+lang: "en"
 date: "2022-05-09T15:35:50"
 modified: "2022-05-09T15:35:50"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Last Wednesday, May 04th, 2022, the second Cloud Native Sessions meeting took place, a free digital event organized by Vertigo Tecnologia. The digital meeting brought to the debate the importance of connectivity in API management and highlighted the benefits of this practice in large companies. The presentation featured Min Kyung Chung, Senior Customer Experience Manager […]"
 categories: ["apis", "devops"]
 tags: ["api", "devops", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2022/05/BLOG_ImgDestaque_06-05-22.png"
+featuredImage: "2022/05/BLOG_ImgDestaque_06-05-22.png"
 featuredImageAlt: "Cloud Native Sessions"
-wpId: 160507
-originalUrl: "https://vertigo.com.br/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud Native Sessions: Connectivity in API Management is the theme of the second meeting."
   description: "Learn how API management combined with DevOps culture can help your company stand out in the market."
   canonical: "https://vertigo.com.br/en/cloud-native-sessions-conectividade-na-gestao-de-apis-e-o-tema-do-segundo-encontro/"
-  ogImage: "/wp-content/uploads/2022/05/BLOG_ImgDestaque_06-05-22.png"
+  ogImage: "2022/05/BLOG_ImgDestaque_06-05-22.png"
   robots: "index, follow"
 ---
 
@@ -30,7 +27,7 @@ Also present and contributing to the prestige of the event were Bruno Badini and
 
 **Read also**
 
-- [Cloud Native Sessions day 1 – Cloud Native Journey](/en/The-first-edition-of-Cloud-Native-Sessions-is-a-success./)
+- [Cloud Native Sessions day 1 – Cloud Native Journey](/en/primeira-edicao-do-cloud-native-sessions-e-um-sucesso/)
 
 ## The benefits of APIOps were discussed at the event.
 
@@ -48,4 +45,4 @@ Does your company already manage APIs using DevOps practices? Vertigo Tecnologia
 
 We have been operating in the information technology market for over 20 years, implementing digital transformation and acting as a right-hand partner to companies in the public and private sectors.
 
-Speak to [our sales team](/en/partnerships/hashicorp/) ; we're ready to help your company stand out in the market with API integration solutions.
+Speak to [our sales team](/en/parceiros/) ; we're ready to help your company stand out in the market with API integration solutions.

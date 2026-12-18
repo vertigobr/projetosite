@@ -1,6 +1,7 @@
 ---
 title: "Dynatrace & Liferay: 10 dicas para obter o máximo resultado"
-slug: "dynatrace-liferay-gestao-performance-digital"
+url: "/dynatrace-liferay-gestao-performance-digital/"
+lang: "pt"
 date: "2016-11-09T07:26:58"
 modified: "2026-02-02T20:38:42"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "As palavras “transformação digital” podem significar muitas coisas, certo? E uma delas é a dificuldade em gerenciar as aplicações que surgem nesse cenário cada vez mais digital. Nesse post vamos falar sobre como gerenciar e monitorar as suas aplicações que estejam utilizando a plataforma Liferay. Vemos que muitas empresas estão querendo transformar e enriquecer suas […]"
 categories: ["gestao-de-performance-digital", "plataformas-digitais"]
 tags: ["dasboards", "dynatrace", "liferay", "liferay-7", "liferay-portal", "monitar-aplicacao", "monitoramento-das-aplicacoes", "monitorar-performance", "portal"]
-featuredImage: "/wp-content/uploads/2026/02/dynatrace-liferay-gestao-performance-digital.png"
-wpId: 1157
-originalUrl: "https://vertigo.com.br/dynatrace-liferay-gestao-performance-digital/"
-contentSource: "rest"
+featuredImage: "2026/02/dynatrace-liferay-gestao-performance-digital.png"
 seo:
   title: "Dynatrace & Liferay: 10 dicas para obter o máximo resultado"
   description: "Viemos aqui para compartilhar como você pode monitorar e saber a saúde das suas aplicações que estão em Liferay. Entre nesse post e conheça as 10 dicas!"
   canonical: "https://vertigo.com.br/dynatrace-liferay-gestao-performance-digital/"
-  ogImage: "/wp-content/uploads/2026/02/dynatrace-liferay-gestao-performance-digital.png"
+  ogImage: "2026/02/dynatrace-liferay-gestao-performance-digital.png"
   robots: "index, follow"
 ---
 
@@ -37,13 +35,13 @@ Começando pelo Overview Liferay, as equipes podem rapidamente determinar a natu
 
 Todos os widgets do Dashboard são interativos. Para mais informações você pode se aprofundar no contexto para determinar o que está causando o problema.
 
-![](/wp-content/uploads/2016/11/Liferay-Overview.png)
+![](../../assets/img/2016/11/Liferay-Overview.png)
 
 ## Dica 2: Entenda as suas Páginas e Portlet
 
 A maioria dos portlets usa o framework MVC Liferay. A identificação de páginas com uma transação de negócios não é apenas a chave para o fornecimento dos alertas no dashboard, mas uma chave para a compreensão do desempenho dos diferentes tipos de página dentro da sua plataforma Liferay. A maioria dos portlets podem ser identificados por qualquer tipo de resquest ou Resource Served.  Ao identificar e monitorar portlets por Portlet Phase, uma página Wiki lenta pode ser identificada como realmente uma ação Wiki lenta sendo Processada pela página. Isso restringe o âmbito de uma emissão, e imediatamente fornece as equipes um subconjunto sistemática de dados para analisar melhor causa raiz dessa lentidão.
 
-![](/wp-content/uploads/2016/11/Entenda-as-suas-Paginas-e-Portlet.png)
+![](../../assets/img/2016/11/Entenda-as-suas-Paginas-e-Portlet.png)
 
 ## **Dica 3: Entenda o seu CMS**
 
@@ -57,7 +55,7 @@ Isso ajuda a determinar se é por causa de um portlet específico na página ou
 
 Dynatrace traz essa clareza através da identificação e análise de páginas CMS . A Visão geral do CMS fornece detalhes sobre o desempenho, rendimento e erros, através de múltiplas dimensões. Ele ainda permite que você saiba se há algum problema de saúde no Host ou nos processos que podem estar contribuindo para tal lentidão.
 
-![](/wp-content/uploads/2016/11/Dica-3_Entenda-o-seu-CMS.png)
+![](../../assets/img/2016/11/Dica-3_Entenda-o-seu-CMS.png)
 
 ## Dica 4: O que tem no seu cache?
 
@@ -65,7 +63,7 @@ Liferay utiliza Ehcache para ajudar a fornecer uma experiência rápida ao usuá
 
 O painel Ehcache, com alertas de limite pré-definidos, foi projetado para fornecer uma visão do uso consciente do cache. Este painel monitora, especificamente, a Taxa de ocupação do Cache na memória e a In-Memory Hit monitora o percentual para os diferentes caches Ehcache. Se o desempenho da página estiver mais lento, é muito fácil determinar se a má configuração da Ehcache está contribuindo para esse problema. Após sintonizar os parâmetros de cache, você pode confirmar, no Dynatrace, se o caching está se comportando melhor, e se o desempenho melhorou ou não.
 
-![](/wp-content/uploads/2016/11/Dica-4_O-que-tem-no-seu-cache.png)
+
 
 ## Dica 5: Monitorar processos e hosts
 
@@ -78,11 +76,11 @@ Nem todo problema está relacionado ao código. Na verdade, muitos problemas sã
 
 Estas informações fornecem compreensão sobre quando se deve ajustar ou não, thread e memória.
 
-![](/wp-content/uploads/2016/11/Dica-5_-Monitorar-processos-e-hosts_1.png)
+
 
 O Dashboard do Sistema de Monitoramento do Liferay acrescenta contexto ao cenário de métricas de desempenho do host como CPU host, memória do host, disco I/O, e rede de I/O juntamente com o desempenho da página e carga de visita. Às vezes, um problema é tão simples como um disco cheio, pois a limpeza de log foi configurada incorretamente. Com um olho na página e na carga de visita, é simples determinar se o server/processo está simplesmente sobrecarregado com o tráfego, ou se há um problema maior como baixa carga.
 
-![](/wp-content/uploads/2016/11/Dica-5_Monitorar-processos-e-hosts_2.png)
+![](../../assets/img/2016/11/Dica-5_Monitorar-processos-e-hosts_2.png)
 
 ## Dica 6: Desempenho do banco de dado Liferay
 
@@ -94,7 +92,7 @@ Em quase todas as aplicações, o desempenho do banco de dados ainda se classifi
 
 O Dashboard de Desempenho de banco de dados Liferay tem um grande destaque sobre estes e outros problemas de banco de dados, incluindo o estado do banco de dados do host, o que é algo relevante e significativo.
 
-![](/wp-content/uploads/2016/11/Dica-6_Desempenho-do-banco-de-dado-Liferay.png)
+
 
 ## Dica 7: Corrija seus piores desempenhos
 
@@ -111,7 +109,7 @@ Os piores desempenhos Liferay fornecem uma visão das operações mais lentas. N
 
 A partir dessas listas, é possível facilmente priorizar onde gastar tempo fazendo melhorias para os sites existentes, certo?
 
-![](/wp-content/uploads/2016/11/Dica-7_Corrija-seus-piores-desempenhos.png)
+![](../../assets/img/2016/11/Dica-7_Corrija-seus-piores-desempenhos.png)
 
 ## Dica 8: Retorne sempre com uma resposta
 
@@ -123,7 +121,7 @@ A pesquisa facetada retorna documentos correspondentes à pesquisa de forma espe
 
 Quando você tem convidados, é sempre importante fornecer-lhes tanto uma recepção calorosa em sua casa quanto uma despedida afeiçoada. É por isso que é importante monitorar, as entradas e saídas das aplicações. Os visitantes logam em seu site e devem se sentir bem-vindos entrando e saindo do seu site. O Dashboard de visão geral “Entrada” e “Saida” aparecem semelhante as Páginas portlet, descritas na Dica 2. O Login pode ser identificado no Liferay de duas maneiras diferentes: Acesso de SSO e autenticação não-SSO, que monitora o desempenho da ação de entrada e saída. Há também dois sinal em vista de portlets para monitorar páginas com esse elemento. Entrada por visualização renderizada e entrada pela ação processada.
 
-![](/wp-content/uploads/2016/11/Dica-9_Faca-seu-visitante-ter-uma-boa-experiencia.png)
+![](../../assets/img/2016/11/Dica-9_Faca-seu-visitante-ter-uma-boa-experiencia.png)
 
 ## Dica 10: Arquivos JavaScript e CSS
 
@@ -131,7 +129,7 @@ O Fraco desempenho de páginas Web, geralmente é causada quando se ignora as me
 
 O Fastpack Dynatrace Liferay fornece dois dashboards Liferay que você pode usar para monitorar o desempenho do JS e CSS, a fim de garantir que a latência back-end não arruine uma boa experiência digital dos seus usuários. O dashboard de Server Side CSS e JavaScript Overview acompanha o desempenho desses elementos individuais do servidor web através de cargas. Client Side CSS & JavaScript rastreia essas mesmas operações por todo o caminho até o navegador dos usuários.
 
-![](/wp-content/uploads/2016/11/Dica-10_Arquivos-JavaScript-e-CSS.png)
+
 
 ## Conclusão
 

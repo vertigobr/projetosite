@@ -1,6 +1,7 @@
 ---
 title: "How can you ensure your microservices are functioning correctly?"
-slug: "como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente"
+url: "/en/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
+lang: "en"
 date: "2020-10-13T12:10:52"
 modified: "2020-10-13T12:10:52"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "It seems like everyone is talking about and adopting microservices architecture these days. As a result, monolithic architectures are slowly becoming obsolete. After all, IT professionals are increasingly realizing the need to modernize their legacy systems, as well as their work processes. Monolithic architectures do not support cloud native applications, offer slow and inconsistent experiences […]"
 categories: ["microsservicos"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "conteineres-docker", "microsservicos", "observabilidade"]
-featuredImage: "/wp-content/uploads/2020/10/blog-8.png"
-wpId: 5190
-originalUrl: "https://vertigo.com.br/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/10/blog-8.png"
 seo:
   title: "How to ensure your microservices are functioning correctly? - Vertigo"
   description: "But how do you know if your microservices architecture is running successfully? We've outlined 5 steps to determine if your microservices are working."
   canonical: "https://vertigo.com.br/en/como-garantir-que-os-seus-microsservicos-estao-funcionando-corretamente/"
-  ogImage: "/wp-content/uploads/2020/10/blog-8.png"
+  ogImage: "2020/10/blog-8.png"
   robots: "index, follow"
 ---
 
-It seems like everyone is talking about and adopting [microservices](/en/the-advantages-of-microservices-architecture/) architecture these days. As a result, monolithic architectures are slowly becoming obsolete. After all, IT professionals are increasingly realizing the need to modernize their legacy systems, as well as their work processes.
+It seems like everyone is talking about and adopting [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/) architecture these days. As a result, monolithic architectures are slowly becoming obsolete. After all, IT professionals are increasingly realizing the need to modernize their legacy systems, as well as their work processes.
 
 Monolithic architectures do not support cloud-native applications, offer slow and inconsistent experiences that cannot span multiple devices, and may exhibit prolonged general downtime due to failures at a specific point in the application. In other words, this type of architecture delivers an inefficient and unattractive workflow for the technical professionals involved. 
 
@@ -32,10 +29,10 @@ But how do you know if your microservices architecture is running successfully? 
 ### **
 1- Microservices Monitoring**
 
-Whether gradually transforming a monolithic application into microservices or building a new system from scratch, your team now has more services to monitor. Each of these likely uses multiple technologies or languages ​​and resides on a different machine or... [container](/en/Containers-vs.-Virtual-Machines/) different.
+Whether gradually transforming a monolithic application into microservices or building a new system from scratch, your team now has more services to monitor. Each of these likely uses multiple technologies or languages ​​and resides on a different machine or... [container](/en/containers-vs-maquinas-virtuais/) different.
 As a result, the system becomes highly fragmented, leading to a greater need for centralized monitoring. Where there was once a single monolithic process, there may now be dozens of processes in containers across different regions and in various clouds.
 This means that there is no longer just a single set of metrics that IT teams need to deal with; now professionals need to analyze hundreds of metrics and events.
-**How to solve:** DevOps monitoring needs to become a hierarchical model where a set of high-level system and business KPIs can be observed at all times. In other words, the solution here is... [observability](/en/Observability-in-the-process-of-new-business-evolution./).
+**How to solve:** DevOps monitoring needs to become a hierarchical model where a set of high-level system and business KPIs can be observed at all times. In other words, the solution here is... [observability](/en/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/).
 Teams should be able to analyze metrics, with minimal effort, to understand which microservices are causing the error and, from there, identify which containers are failing.
 
 ### **
@@ -73,10 +70,10 @@ Signing Off**
 
 As with most advancements in the IT industry, microservices take a familiar concept and invert it. They rethink how large-scale applications should be designed, built, and maintained. With them come many benefits, but also new challenges. When we look at these five main challenges together, we can see that they all stem from the same idea: the need for observability.
 If your organization intends to migrate to a microservices architecture, keep in mind that it will be necessary to implement changes not only in the applications, but also in the way your teams work.
-Organizational and cultural changes can, in part, be considered challenges because each team will have its own implementation pace and will be responsible for a unique service. These may not be typical concerns for developers, but they will be essential for the success of the microservices architecture. To better understand how to work with microservices architecture and how this technology can help in the digital development of your business, [talk to our experts](/en/us/).
+Organizational and cultural changes can, in part, be considered challenges because each team will have its own implementation pace and will be responsible for a unique service. These may not be typical concerns for developers, but they will be essential for the success of the microservices architecture. To better understand how to work with microservices architecture and how this technology can help in the digital development of your business, [talk to our experts](/en/contato/).
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

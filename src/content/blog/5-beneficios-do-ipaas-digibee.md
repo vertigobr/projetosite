@@ -1,6 +1,7 @@
 ---
 title: "5 Benefícios do iPaaS Digibee"
-slug: "5-beneficios-do-ipaas-digibee"
+url: "/5-beneficios-do-ipaas-digibee/"
+lang: "pt"
 date: "2024-03-22T12:52:24"
 modified: "2024-03-22T12:52:24"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Quando falamos sobre um iPaaS, nos referimos a uma plataforma de gerenciamento de identidade e acesso (IAM) que oferece às empresas uma solução completa para gerenciar o acesso dos usuários aos recursos da empresa. Com o iPaaS, as empresas podem controlar quem tem acesso a quais recursos, quando e como, o que é essencial em […]"
 categories: ["ipaas"]
 tags: ["cloud", "cloud-native", "digibee", "ipaas"]
-featuredImage: "/wp-content/uploads/2024/03/5-Beneficios-do-iPasS-Digibee.png"
+featuredImage: "2024/03/5-Beneficios-do-iPasS-Digibee.png"
 featuredImageAlt: "5 beneficios do IpasS Digibee"
-wpId: 163343
-originalUrl: "https://vertigo.com.br/5-beneficios-do-ipaas-digibee/"
-contentSource: "rest"
 seo:
   title: "5 Benefícios do iPaaS Digibee - Vertigo"
   description: "Simplifique sua integração de sistemas com o iPaaS Digibee. Explore uma solução de nuvem que oferece inovação acelerada e redução de custos."
   canonical: "https://vertigo.com.br/5-beneficios-do-ipaas-digibee/"
-  ogImage: "/wp-content/uploads/2024/03/5-Beneficios-do-iPasS-Digibee.png"
+  ogImage: "2024/03/5-Beneficios-do-iPasS-Digibee.png"
   robots: "index, follow"
 ---
 
@@ -25,7 +23,7 @@ Quando falamos sobre um iPaaS, nos referimos a uma plataforma de gerenciamento d
 
 Com o iPaaS, as empresas podem controlar quem tem acesso a quais recursos, quando e como, o que é essencial em um cenário onde a migração para nuvem é cada vez mais comum. A plataforma iPaaS é baseada em nuvem e oferece uma ampla gama de recursos de segurança, incluindo autenticação multifator, gerenciamento de senhas, gerenciamento de identidade, provisionamento de usuários e muito mais.
 
-Dessa forma, soluções como [**iPaaS da Digibee**](/parcerias/digibee/), são altamente escaláveis e podem ser facilmente integradas com outras soluções de segurança e gerenciamento de identidade, além de permitirem uma implementação mais rápida devido à abordagem low code. Preparemos esse artigo para demonstrar 5 benefícios do IpaaS da Digibee e demonstrar como ele pode ser útil para a sua empresa. Boa Leitura!
+Dessa forma, soluções como [**iPaaS da Digibee**](/parceiros/), são altamente escaláveis e podem ser facilmente integradas com outras soluções de segurança e gerenciamento de identidade, além de permitirem uma implementação mais rápida devido à abordagem low code. Preparemos esse artigo para demonstrar 5 benefícios do IpaaS da Digibee e demonstrar como ele pode ser útil para a sua empresa. Boa Leitura!
 
 ## O que é iPaaS Digibee?
 

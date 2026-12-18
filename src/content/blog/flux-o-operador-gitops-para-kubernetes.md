@@ -1,6 +1,7 @@
 ---
 title: "Flux, o operador GitOps para Kubernetes"
-slug: "flux-o-operador-gitops-para-kubernetes"
+url: "/flux-o-operador-gitops-para-kubernetes/"
+lang: "pt"
 date: "2021-10-14T14:45:15"
 modified: "2026-02-02T20:39:27"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Você já ouviu falar do operador de GitOps para Kubernetes, o Flux? As equipes de desenvolvimento que optarem pelo Kubernetes, podem utilizar o Flux como o operador GitOps. Essa é uma das formas mais eficientes para aplicar as práticas de implantação contínua de maneira segura. O Flux suporta implantações de aplicações baseadas em pull e […]"
 categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/flux-o-operador-gitops-para-kubernetes.png"
-wpId: 157423
-originalUrl: "https://vertigo.com.br/flux-o-operador-gitops-para-kubernetes/"
-contentSource: "rest"
+featuredImage: "2026/02/flux-o-operador-gitops-para-kubernetes.png"
 seo:
   title: "Flux, o operador GitOps para Kubernetes - Vertigo"
   description: "Conheça o Flux, o operador GitOps para Kubernetes. Saiba como configurar e utilizar. Acesse o nosso blog e leia mais."
   canonical: "https://vertigo.com.br/flux-o-operador-gitops-para-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/flux-o-operador-gitops-para-kubernetes.png"
+  ogImage: "2026/02/flux-o-operador-gitops-para-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -43,7 +41,7 @@ Ele é usado principalmente na comunidade Kubernetes, mas há esforços de outra
 
 Indo direto ao ponto, o Flux é o operador GitOps para Kubernetes.
 
-Originalmente desenvolvida pela [Weaveworks](/parcerias/weaveworks/), o Flux é uma ferramenta open source e que posteriormente foi absorvida pela Cloud Native Computing Foundation.
+Originalmente desenvolvida pela [Weaveworks](/parceiros/), o Flux é uma ferramenta open source e que posteriormente foi absorvida pela Cloud Native Computing Foundation.
 
 A sua execução é realizada no cluster que gerencia e a sua função é observar repositórios remotos que descrevem o estado do cluster, dessa forma, é feita a reconciliação das mudanças para a conversão de estado do cluster atual para o desejado.
 

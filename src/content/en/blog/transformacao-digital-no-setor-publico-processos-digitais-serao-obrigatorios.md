@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation in the Public Sector: 100% Digital Processes Will Be Mandatory"
-slug: "transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios"
+url: "/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
+lang: "en"
 date: "2021-10-07T11:28:14"
 modified: "2026-02-02T20:43:35"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Investment in innovation and digital transformation within the public sector continues to be a growing trend and has now also reached the legal field and its courts. Starting March 1, 2022, Brazilian courts will no longer be able to distribute cases in physical form. The new rule mandates that all cases be 100% digital. This […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
-wpId: 157334
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
 seo:
   title: "Digital Transformation in the Public Sector: 100% Digital Processes Will Be Mandatory"
   description: "Digital transformation in the public sector: digital processes will be mandatory, according to the CNJ! Read our article and find out!"
   canonical: "https://vertigo.com.br/en/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
-  ogImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
+  ogImage: "2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
   robots: "index, follow"
 ---
 
-Investment in innovation and [digital transformation](/en/digital-transformation-in-the-public-sector/) within the public sector continues to be a growing trend and has now also reached the legal field and its courts.
+Investment in innovation and [digital transformation](/en/transformacao-digital-no-setor-publico/) within the public sector continues to be a growing trend and has now also reached the legal field and its courts.
 
 Starting March 1, 2022, Brazilian courts will no longer be able to distribute cases in physical form. The new rule mandates that all cases be 100% digital. This initiative was spearheaded by the CNJ (National Council of Justice).
 
@@ -31,7 +28,7 @@ Check out the article we've prepared and understand how citizens will benefit.
 
 **Read more**
 
-- [Why do public institutions need Digital Transformation?](/en/Why-public-institutions-need-digital-transformation./)
+- [Why do public institutions need Digital Transformation?](/en/por-que-instituicoes-publicas-precisam-de-transformacao-digital/)
 
 ## The pandemic accelerated the Digital Transformation in the public sector.
 
@@ -41,7 +38,7 @@ The president of the National Council of Justice (CNJ) and the Supreme Federal C
 
 *"Measures deemed necessary due to health restrictions should be adopted permanently, either because they have proven effective or because they have brought cost-effectiveness and speed to the processes* . "
 
-[Digital transformation](/en/Digital-transformation-in-the-public-sector%3A-federal-government-announces-new-guidelines-for-public-procurement-management./) in the public sector emerges as a solution to a series of challenges faced by the Judiciary during the Covid-19 pandemic, delivering technological solutions as the only means to continue providing judicial services in the country.
+[Digital transformation](/en/transformacao-digital-no-setor-publico-governo-federal-anuncia-novas-diretrizes-para-gestao-de-compras-publicas/) in the public sector emerges as a solution to a series of challenges faced by the Judiciary during the Covid-19 pandemic, delivering technological solutions as the only means to continue providing judicial services in the country.
 
 ## CNJ sets deadline for implementation of digital processes.
 
@@ -69,7 +66,7 @@ Therefore, the processing of new cases through physical means will only be permi
 
 Vertigo partners with major institutions within the Judiciary and the public sector, such as the MPRJ and TJRJ, implementing intelligent solutions that have modernized complex systems with high access demands.
 
-In both institutions, long-term projects were developed, along with a skilled technical team. Through [Liferay DXP](/en/dxp--cms--or-portal%3A-which-is-the-best-tool-for-creating-impactful-digital-journeys/) , it was possible to create an impactful browsing experience for both employees and the public. The impact of these projects represented significant savings for public funds.
+In both institutions, long-term projects were developed, along with a skilled technical team. Through [Liferay DXP](/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/) , it was possible to create an impactful browsing experience for both employees and the public. The impact of these projects represented significant savings for public funds.
 
 Promoting Digital Transformation in the public or private sector goes beyond a simple technological solution; it also involves having a qualified team aligned with the best practices that govern the global market.
 

@@ -1,6 +1,7 @@
 ---
 title: "Risks and complexity in the financial and insurance sector: how to transform security into a competitive advantage."
-slug: "riscos-e-complexidade-no-setor-financeiro-e-de-seguros"
+url: "/en/riscos-e-complexidade-no-setor-financeiro-e-de-seguros/"
+lang: "en"
 date: "2025-09-03T14:37:52"
 modified: "2025-09-03T14:37:52"
 status: "publish"
@@ -8,23 +9,19 @@ author: "admin"
 excerpt: "The financial and insurance sector is undergoing a decisive transformation. The arrival of regulations that encourage open data, such as Open Finance and Open Insurance, redefines how institutions interact with clients and partners. This movement increases competition, fosters new business models, and strengthens customer centricity, but also exposes organizations to complex and challenging risks. Security […]"
 categories: ["devsecops", "platform-engineering", "seguranca-digital"]
 tags: ["api", "banco-de-dados-em-grafos", "setor-de-seguros", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
+featuredImage: "2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
 featuredImageAlt: "Setor financeiro e setor de seguros, oportunidades"
-wpId: 166172
-originalUrl: "https://vertigo.com.br/riscos-e-complexidade-no-setor-financeiro-e-de-seguros/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Risks and complexity in the financial and insurance sector"
   description: "Security in the financial and insurance sector: learn how Vertigo Tecnologia uses graphs and governance to transform challenges into growth."
   canonical: "https://vertigo.com.br/en/riscos-e-complexidade-no-setor-financeiro-e-de-seguros/"
-  ogImage: "/wp-content/uploads/2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
+  ogImage: "2025/09/Complexidade-no-setor-financeiro-e-de-seguros.jpg"
   robots: "index, follow"
 ---
 
 The financial and insurance sector is undergoing a decisive transformation. The arrival of regulations that encourage open data, such as Open Finance and Open Insurance, redefines how institutions interact with clients and partners. This movement increases competition, fosters new business models, and strengthens customer centricity, but also exposes organizations to complex and challenging risks.
 
-Security [**in the financial and insurance sectors**](/en/challenges-in-the-financial-sector%3A-how-Vertigo-technology-can-help./) is becoming more than a regulatory requirement: it is an essential factor in sustaining the trust of consumers and partners. Increasingly sophisticated fraud, interoperability risks, and compliance requirements with legislation such as the LGPD (Brazilian General Data Protection Law) add to the pressure for innovation. Responding to this scenario requires integrated solutions that combine technology, governance, and operational resilience.
+Security [**in the financial and insurance sectors**](/en/desafios-do-setor-financeiro-como-a-vertigo-tecnologia-pode-ajudar/) is becoming more than a regulatory requirement: it is an essential factor in sustaining the trust of consumers and partners. Increasingly sophisticated fraud, interoperability risks, and compliance requirements with legislation such as the LGPD (Brazilian General Data Protection Law) add to the pressure for innovation. Responding to this scenario requires integrated solutions that combine technology, governance, and operational resilience.
 
 In this context, Vertigo Tecnologia emerges as a strategic partner to transform risks into a competitive advantage. With experience in critical sectors and a portfolio that combines security, APIs, Platform Engineering, and graph databases, the company supports financial institutions and insurance companies in building a safer, more innovative, and scalable future.
 
@@ -34,7 +31,7 @@ In this context, Vertigo Tecnologia emerges as a strategic partner to transform 
 
 Technological evolution has brought benefits, but also new vulnerabilities. Fraud in the financial and insurance sectors has gone from being simple attempts at unauthorized access to becoming complex operations, structured across multiple channels and exploiting loopholes in digital integrations.
 
-These attacks utilize advanced social engineering techniques, exploitation of misconfigured APIs, and the use of automation to simulate legitimate behavior. The impact is not limited to financial losses: it compromises reputations, generates regulatory penalties, and undermines customer trust. In this scenario, [**fraud prevention**](/en/Kong-Gateway-support-applying-API-management-in-the-financial-market./) needs to evolve to stay ahead of fraudsters, identifying patterns in real time and correlating data from different sources.
+These attacks utilize advanced social engineering techniques, exploitation of misconfigured APIs, and the use of automation to simulate legitimate behavior. The impact is not limited to financial losses: it compromises reputations, generates regulatory penalties, and undermines customer trust. In this scenario, [**fraud prevention**](/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/) needs to evolve to stay ahead of fraudsters, identifying patterns in real time and correlating data from different sources.
 
 ### **Challenges of compliance and regulatory compliance**
 
@@ -46,7 +43,7 @@ In this context, security needs to be integrated into operations, not just as an
 
 Many financial institutions and insurance companies still operate with legacy systems, built over decades. These systems, while critical, were not always designed to support modern integrations, increasing the risks of failures and data exposure.
 
-Interoperability between legacy systems and [**digital platforms**](/en/How-a-DXP-platform-solves-challenges-in-the-financial-sector./) demands well-structured strategies, with centralized governance and continuous monitoring mechanisms. Without this, each integration becomes a point of vulnerability. To overcome this challenge, the sector needs flexible architectures capable of balancing innovation and operational stability.
+Interoperability between legacy systems and [**digital platforms**](/en/como-uma-plataforma-dxp-resolve-desafios-do-setor-financeiro/) demands well-structured strategies, with centralized governance and continuous monitoring mechanisms. Without this, each integration becomes a point of vulnerability. To overcome this challenge, the sector needs flexible architectures capable of balancing innovation and operational stability.
 
 ## **Security as a driver of innovation.**
 
@@ -64,7 +61,7 @@ With this approach, financial institutions and insurance companies can create a 
 
 ### **Neo4j and graph-based fraud prevention**
 
-Graph databases, [**such as Neo4j**](/en/Public-sector-data-governance-with-neo4j/) , offer an innovative approach to dealing with fraud. Instead of analyzing only isolated records, they allow mapping networks of relationships and identifying hidden connections that indicate suspicious behavior.
+Graph databases, [**such as Neo4j**](/en/governanca-de-dados-setor-publico-com-neo4j/) , offer an innovative approach to dealing with fraud. Instead of analyzing only isolated records, they allow mapping networks of relationships and identifying hidden connections that indicate suspicious behavior.
 
 For example, it's possible to correlate multiple accounts linked to the same device, transfer patterns between different institutions, and connections between seemingly unrelated insurance policies. This contextual view, which goes beyond tabular data, is crucial for detecting sophisticated fraud before it causes significant losses.
 
@@ -87,4 +84,4 @@ The financial and insurance sector faces a unique combination of regulatory pres
 
 Vertigo Tecnologia positions itself as a trusted partner to support banks, insurance companies, and fintechs in overcoming challenges and creating safer, more scalable, and customer-centric digital ecosystems. Combining identity management, continuous monitoring, and the power of graphs for fraud prevention, the company delivers solutions that transform risks into opportunities.
 
-Contact [**Vertigo Tecnologia**](/en/us/) and discover how to transform security risks into a competitive advantage in the financial and insurance sectors.
+Contact [**Vertigo Tecnologia**](/en/contato/) and discover how to transform security risks into a competitive advantage in the financial and insurance sectors.

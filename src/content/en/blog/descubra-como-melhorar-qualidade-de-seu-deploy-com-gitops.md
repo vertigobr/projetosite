@@ -1,6 +1,7 @@
 ---
 title: "Discover how to improve the quality of your deployment with GitOps."
-slug: "descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops"
+url: "/en/descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops/"
+lang: "en"
 date: "2021-04-26T11:54:36"
 modified: "2021-04-26T11:54:36"
 status: "publish"
@@ -8,21 +9,17 @@ author: "admin"
 excerpt: "A good deployment is mandatory for the success of a development team. As an IT professional, you're probably used to building features to make your customers' lives easier. However, these improvements don't add value to the business until they're available to the user. With the introduction of DevOpsDevelopers have become even more committed to automating […]"
 categories: ["transformacao-cloud-native"]
 tags: ["adotar-devops", "cloud-native", "deploy", "gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/04/deploy-com-gitops-1200x675-1.jpg"
-wpId: 5517
-originalUrl: "https://vertigo.com.br/descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/04/deploy-com-gitops-1200x675-1.jpg"
 seo:
   title: "Discover how to improve the quality of your deployment with GitOps - Vertigo."
   description: "For your IT to succeed, development teams need to perform a good deployment. Knowing this importance, learn how to improve its quality."
   canonical: "https://vertigo.com.br/en/descubra-como-melhorar-qualidade-de-seu-deploy-com-gitops/"
-  ogImage: "/wp-content/uploads/2021/04/deploy-com-gitops-1200x675-1.jpg"
+  ogImage: "2021/04/deploy-com-gitops-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
 **A good deployment is mandatory for the success of a development team.** As an IT professional, you're probably used to building features to make your customers' lives easier. However, these improvements don't add value to the business until they're available to the user.
-With the introduction of [DevOps](/en/Benefits-of-adopting-a-DevOps-culture-in-times-of-crisis./)Developers have become even more committed to automating the code, making them responsible for security.
+With the introduction of [DevOps](/en/beneficios-da-adocao-da-cultura-devops-em-tempos-de-crise/)Developers have become even more committed to automating the code, making them responsible for security.
 Knowing this importance, how do you classify the maturity level of your deployment and improve its quality? Keep reading our article and find out!
 
 ## How is deployment typically performed?
@@ -58,7 +55,7 @@ This can be useful when you have multiple machines, as it allows for incremental
 - **continuous delivery** It is the ability to access any version of the application at any time.
 - **Continuous deployment** It automatically deploys all code changes.
 
-At this point you already have a mature project with high code coverage and you believe that your test suites will identify problems during the process. [release](/en/The-main-steps-to-automate-software-release-management./) Pipeline. Each code change occurs without the need for validation.
+At this point you already have a mature project with high code coverage and you believe that your test suites will identify problems during the process. [release](/en/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/) Pipeline. Each code change occurs without the need for validation.
 A small change takes less than 30 minutes, maybe less than 10 to go into production. That's great! Just make sure to keep up the quality, and with that, you'll have passionate customers.
 
 ## How can I improve my deployment?
@@ -70,7 +67,7 @@ Even better if you have a widespread tracking system, where you can see all the 
 
 ### Alert
 
-In a monolithic architecture, you only need to verify the operation of one service. With [microservices](/en/the-advantages-of-microservices-architecture/) , there are dozens, even hundreds. Therefore, you need [observability](/en/Why-observability-and-the-future-of-systems-monitoring/) for visualization and alerting about the integrity of the application.
+In a monolithic architecture, you only need to verify the operation of one service. With [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/) , there are dozens, even hundreds. Therefore, you need [observability](/en/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/) for visualization and alerting about the integrity of the application.
 
 ### Automated testing
 
@@ -115,10 +112,10 @@ By incorporating Git as part of your cluster management strategy, you automatica
 
 Making your deployment smaller, more frequent, and faster reduces risk while simultaneously allowing development teams to deliver more efficiently.
 Automation also makes it more secure, allowing you to perform audits so you know who made which change and when.
-We can help you perform deployments more securely and with less overhead using GitOps! [Contact Us](/en/us/) to get a demonstration.
+We can help you perform deployments more securely and with less overhead using GitOps! [Contact Us](/en/contato/) to get a demonstration.
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
+[![Kubernetes com GitOps](../../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps – Everything you need to know for your digital security strategy."
-slug: "devsecops"
+url: "/en/devsecops/"
+lang: "en"
 date: "2018-09-26T14:12:24"
 modified: "2018-09-26T14:12:24"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Have you ever heard of the term DevSecOps? Nowadays, security has become a crucial and determining element for the success of any operation. In summary, DevOps aims to align development and operations teams, while DevSecOps adds the element of security to this equation. Therefore, when planning your Digital Transformation strategy, in addition to establishing a […]"
 categories: ["blog", "devops"]
 tags: ["devops", "devsecops", "docker"]
-featuredImage: "/wp-content/uploads/2018/09/BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2018/09/BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "DevSecOps: tudo sobre"
-wpId: 2992
-originalUrl: "https://vertigo.com.br/devsecops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Have you heard of the DevSecOps concept, the evolution of DevOps?"
   description: "For many experts, DevSecOps is an evolution of DevOps, as it brings the key factor of security to the method. Read more."
   canonical: "https://vertigo.com.br/en/devsecops/"
-  ogImage: "/wp-content/uploads/2018/09/BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2018/09/BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -40,7 +37,7 @@ In this article, updated in June 2023, we will explore the DevSecOps concept, an
 
 For some time, the role of security in companies was restricted to a specific team in the final stages of development. This didn't cause as many problems when development cycles lasted months or even years.
 
-However, with the [DevOps methodology](/en/What-is-DevOps/) and the spread of Agile methods, those days are over.
+However, with the [DevOps methodology](/en/o-que-e-devops/) and the spread of Agile methods, those days are over.
 
 The DevOps methodology is transforming the way applications are developed, effectively ensuring fast and continuous development cycles.
 
@@ -70,7 +67,6 @@ However, effective DevOps security requires more than just new tools. It relies 
 
 This new approach requires a new mindset, a cultural shift that must be embraced and integrated by all sectors of the company.
 
-[![](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## **Integration and automation are key to the success of DevSecOps.**
 
@@ -91,9 +87,9 @@ Below is a step-by-step guide to help you:
 7.  Promote security training for developers;
 8.  Maintain short and frequent development cycles;
 9.  Integrate security measures with minimal disruption to operations;
-10.  Integrate security scanners into containers ([See Docker EE link](/en/Docker-EE-tutorial/));
+10.  Integrate security scanners into containers (See Docker EE link);
 11.  Keeping up-to-date with the evolution of DevOps culture, such as containers and microservices;
-12.  Introduce secure API gateways ([see here](/en/API-gateway-or-API-management/));
+12.  Introduce secure API gateways ([see here](/en/api-gateway-ou-api-management/));
 13.  Automate input validation tests;
 14.  Isolate containers running microservices from each other and from the network.
 
@@ -101,11 +97,11 @@ Below is a step-by-step guide to help you:
 
 If you consider a simple mathematical operation, using DevOps + Automation as the factors in the addition, you will get the answer that DevSecOps delivers efficiently: **security.**
 
-![](/wp-content/uploads/2018/09/1-1.png)
+
 
 Organizations must step back and consider the entire development and operations environment.
 
-In other words, this includes the entire source control repository, container registries, the continuous integration and continuous deployment [(CI/CD)](/en/What-is-a-CD-ROM-pipeline-Understand-it./) pipeline , [API management](/en/API-gateway-or-API-management/) , release orchestration and automation, and [operational management and monitoring](/en/6-reasons-to-start-monitoring-your-application-performance/).
+In other words, this includes the entire source control repository, container registries, the continuous integration and continuous deployment [(CI/CD)](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) pipeline , [API management](/en/api-gateway-ou-api-management/) , release orchestration and automation, and [operational management and monitoring](/en/6-motivos-para-comecar-a-monitorar-a-performance-de-suas-aplicacoes/).
 
 New automation technologies have helped organizations adopt more agile development practices and have also played an important role in the progress of new security implementations.
 
@@ -125,7 +121,7 @@ Based on this, DevOps teams should automate security to protect the overall envi
 
 ## **How can I use DevSecOps in my company?**
 
-Many companies find it difficult to begin [implementing DevSecOps](/en/common-challenges/) , whether due to cultural issues, lack of manpower, resources, or tools.
+Many companies find it difficult to begin implementing DevSecOps , whether due to cultural issues, lack of manpower, resources, or tools.
 
 **Empower your team –** Companies that invest in improving their team have a crucial advantage for success when establishing an internal development program. Therefore, promoting security workshops and keeping team members updated on the latest trends are essential measures to increase the chances of success in implementing a DevSecOps strategy, as well as stimulating professional growth.
 
@@ -141,13 +137,13 @@ Ideally, the concept of DevSecOps should already be incorporated during the impl
 
 **Conduct regular audits** – Schedule security audits across the entire infrastructure that currently supports your software projects. Perform constant testing, simulate intrusions and scenarios that challenge your security team, in order to consider all possible failures. This will allow you to develop policies to prevent security breaches.
 
-Therefore, regardless of the reason, a good option for companies is to seek [qualified partners](/en/solutions/) to support the implementation project.
+Therefore, regardless of the reason, a good option for companies is to seek [qualified partners](/en/solucoes/) to support the implementation project.
 
-Vertigo has a [team of](/en/us/) specialized consultants who deliver a perfect solution for those starting out on the DevOps/DevSecOps path.
+Vertigo has a [team of](/en/contato/) specialized consultants who deliver a perfect solution for those starting out on the DevOps/DevSecOps path.
 
 Through the **DevOps Assessment,** we identified the gap in DevOps adoption considering Culture, Tools, and Processes, indicating a modernization path leveraged by the adoption of containers. All of this is based on *self-funding innovation, meaning* it's focused on achieving measurable ROI at each stage.
 
-Vertigo Tecnologia offers a free [DevOps maturity index test](/en/projects/Discover-your-DevOps-maturity-index./) so that IT managers can more clearly understand at what stage their company is.
+Vertigo Tecnologia offers a free [DevOps maturity index test](/en/materiais/) so that IT managers can more clearly understand at what stage their company is.
 
 ### **Conclusion**
 
@@ -159,9 +155,9 @@ DevSecOps is not related to the people who execute the project, but to the corpo
 
 ## How do I implement DevSecOps in my company?
 
-Vertigo Tecnologia has a team specializing in [DevSecOps](/en/zero-trust-security-in-a-devsecops-strategy/) ready to assist large companies, both in the public and private sectors, in taking their first steps into the world of digital security.
+Vertigo Tecnologia has a team specializing in [DevSecOps](/en/seguranca-zero-trust-em-uma-estrategia-devsecops/) ready to assist large companies, both in the public and private sectors, in taking their first steps into the world of digital security.
 
-Has your company already adopted the DevSecOps approach? Digital security plays a crucial role in preventing [API integration](/en/Veecode-platform/) failures . Therefore, it's important to always be aligned with best practices to avoid vulnerabilities in your applications.
+Has your company already adopted the DevSecOps approach? Digital security plays a crucial role in preventing [API integration](/en/veecode-platform/) failures . Therefore, it's important to always be aligned with best practices to avoid vulnerabilities in your applications.
 
 Contact our team to protect your data through practical solutions based on a modern and intelligent culture.
 

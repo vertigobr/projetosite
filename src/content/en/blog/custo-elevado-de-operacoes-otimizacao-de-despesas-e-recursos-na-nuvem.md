@@ -1,6 +1,7 @@
 ---
 title: "High Operating Costs: Optimizing Expenses and Resources in the Cloud"
-slug: "custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem"
+url: "/en/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
+lang: "en"
 date: "2023-08-11T13:04:58"
 modified: "2023-08-11T13:04:58"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Cloud computing plays a fundamental role in digital transformation, offering scalability, accessibility, security, and productivity for business processes. However, the costs associated with the cloud can be a challenge for companies. So how can these costs be managed in order to maintain the benefits and advantages of the cloud? As companies seek to optimize their […]"
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
-wpId: 162423
-originalUrl: "https://vertigo.com.br/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2023/08/BLOG_IMAGEM_custo.png"
 seo:
   title: "High Operating Costs: Optimizing Expenses and Resources in the Cloud - Vertigo"
   description: "High operating costs: Optimize expenses and resources in the cloud. See how to optimize. Read more on our blog."
   canonical: "https://vertigo.com.br/en/custo-elevado-de-operacoes-otimizacao-de-despesas-e-recursos-na-nuvem/"
-  ogImage: "/wp-content/uploads/2023/08/BLOG_IMAGEM_custo.png"
+  ogImage: "2023/08/BLOG_IMAGEM_custo.png"
   robots: "index, follow"
 ---
 
@@ -119,4 +116,4 @@ As an authority in cloud computing, Vertigo offers complete solutions for the tr
 
 Vertigo develops build and delivery pipelines, enabling continuous integration and delivery, and efficient deployment of your applications, services, and infrastructure. Reduce application maintenance expenses and efforts with Vertigo's expertise. Evolve your culture, processes, and tools while maintaining the legacy that underpins your business in compliance.
 
-Learn about our integration architecture and discover how we can enhance your cloud cost optimization strategy by clicking [here](/en/us/) to speak with a specialist.
+Learn about our integration architecture and discover how we can enhance your cloud cost optimization strategy by clicking [here](/en/contato/) to speak with a specialist.

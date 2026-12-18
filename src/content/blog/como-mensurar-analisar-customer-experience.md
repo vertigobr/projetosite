@@ -1,6 +1,7 @@
 ---
 title: "Como mensurar e analisar Customer Experience"
-slug: "como-mensurar-analisar-customer-experience"
+url: "/como-mensurar-analisar-customer-experience/"
+lang: "pt"
 date: "2018-05-28T15:29:19"
 modified: "2018-05-28T15:29:19"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Customer Experience é um termo que está no dia a dia dos líderes das principais empresas do mundo. É nessa tecla que batem muitos manuais de Transformação Digital no mundo. Clique aqui e saiba o que é Transformação Digital para a Vertigo Tecnologia Independentemente do setor, Customer Experiencies que atendem às necessidades do público-alvo e […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["customer-experience", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
-wpId: 2427
-originalUrl: "https://vertigo.com.br/como-mensurar-analisar-customer-experience/"
-contentSource: "rest"
+featuredImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
 seo:
   title: "Entenda como mensurar e analisar Customer Experience"
   description: "Customer Experience é um termo que está no dia a dia dos líderes das principais empresas do mundo. É nessa tecla que batem muitos manuais de Transformação Digital no mundo. Clique aqui e saiba mais sobre o assunto!"
   canonical: "https://vertigo.com.br/como-mensurar-analisar-customer-experience/"
-  ogImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
+  ogImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
@@ -32,7 +30,7 @@ Considerando essas fatos, confira abaixo alguns pontos ideais para você que que
 
 ## **Como seu customer enxerga a sua marca?**
 
-![](/wp-content/uploads/2018/05/441-768x480-1.jpg)
+![](../../assets/img/2018/05/441-768x480-1.jpg)
 
 O que está ruim? O que está funcionando bem? O que de novo pode ser criado? Essas são perguntas das quais empresas preocupadas com Customer Experience estão constantemente correndo atrás das respostas.
 
@@ -70,7 +68,7 @@ Net Promoter Score (NPS) é uma métrica que tem como objetivo medir a satisfaç
 
 Esperamos que ao final do nosso conteúdo você consiga responder à pergunta acima. Conforme falamos ao longo do nosso conteúdo, o consumidor está empoderado, e é imprescindível ter uma boa estratégia de relacionamento com o público. Uma das estratégias para melhorar Customer Experience são as Plataformas Digitais.
 
-Elas proporcionam o contato entre sua empresa e seus clientes. Recomendamos que você leia também [sobre o Liferay DXP](/liferay), no qual produzimos um [conteúdo falando de diversas funcionalidades](/funcionalidades-liferay-dxp/) que podem ajudar na sua estratégia empresarial.
+Elas proporcionam o contato entre sua empresa e seus clientes. Recomendamos que você leia também [sobre o Liferay DXP](/tag/liferay/), no qual produzimos um [conteúdo falando de diversas funcionalidades](/funcionalidades-liferay-dxp/) que podem ajudar na sua estratégia empresarial.
 
 Esperamos que tenha gostado do nosso conteúdo. Fique por dentro da tecnologia e [assine nossa newsletter](/contato/)!
 

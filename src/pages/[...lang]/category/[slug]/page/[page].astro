@@ -1,0 +1,8 @@
+---
+import TaxonomyIndex from "../../../../../components/TaxonomyIndex.astro";
+import { bothLangs } from "../../../../../lib/paths";
+import { taxonomyPaths } from "../../../../../lib/taxonomy";
+
+export const getStaticPaths = bothLangs((lang) => taxonomyPaths("category", { paged: true, lang }));
+---
+<TaxonomyIndex {...Astro.props} />

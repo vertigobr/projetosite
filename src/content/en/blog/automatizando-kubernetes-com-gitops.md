@@ -1,6 +1,7 @@
 ---
 title: "Automating Kubernetes with GitOps"
-slug: "automatizando-kubernetes-com-gitops"
+url: "/en/automatizando-kubernetes-com-gitops/"
+lang: "en"
 date: "2021-01-13T13:14:11"
 modified: "2021-01-13T13:14:11"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Companies that want to become faster, that need to perform deployments Frequent maintenance, increased security, and reduced overhead make GitOps a fast and secure method for development teams to maintain and update complex applications running on Kubernetes. Like Kubernetes and many other technologies cloud native they are almost fully declarativeInfrastructure definitions can be maintained with […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "devops", "gitops", "kubernetes", "observabilidade", "weave-kubernetes"]
-featuredImage: "/wp-content/uploads/2021/01/blog2.png"
-wpId: 5422
-originalUrl: "https://vertigo.com.br/automatizando-kubernetes-com-gitops/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/01/blog2.png"
 seo:
   title: "Automating Kubernetes with GitOps - Vertigo"
   description: "GitOps separates CI from CD, and this is one of the reasons why it's a safer method for deploying applications on Kubernetes."
   canonical: "https://vertigo.com.br/en/automatizando-kubernetes-com-gitops/"
-  ogImage: "/wp-content/uploads/2021/01/blog2.png"
+  ogImage: "2021/01/blog2.png"
   robots: "index, follow"
 ---
 
@@ -86,7 +83,7 @@ Once the declared state is maintained in Git, the next step is to automatically 
 
 With the state of your entire system maintained under version control, you can now employ software agents to inform you whenever reality does not match your expectations.
 The use of diff and sync tools also ensures that your entire system is truly self-healing, not only when nodes or pods fail – which are managed by Kubernetes – but in a broader sense, such as in the case of human error. In this case, the software agents act as a feedback and control loop for your operations.
- **![](/wp-content/uploads/2021/01/Prancheta-1@3x-768x543-1.png)**
+ **![](../../../assets/img/2021/01/Prancheta-1@3x-768x543-1.png)**
 
 ## How Kubernetes handles configuration updates 
 
@@ -117,7 +114,7 @@ Having everything in one place means your operations team can use the same workf
 Most organizations embarking on their journey to continuous delivery begin by automating a CI/CD pipeline. With this newly created pipeline, the development team will be enthusiastic and will start frantically writing and submitting code to Git.  
 In the following example, let's say there's a single microservice repository that assembles its code with its YAML deployment files. Just to recap, YAML files are what define or declare how the microservice runs on the cluster. When the developer pushes the code to Git, a continuous integration tool initiates unit tests that eventually create a Docker container image that is pushed to... *container registry*.  
 
-![](/wp-content/uploads/2021/01/Prancheta-2@3x-768x543-1.png)
+![](../../../assets/img/2021/01/Prancheta-2@3x-768x543-1.png)
 
 With this typical push-based CI/CD pipeline, Docker container images are deployed to the actual cluster using some custom bash script or through another method that communicates directly with the Kubernetes API.  
 
@@ -139,7 +136,7 @@ GitOps implements a Kubernetes controller that reads and synchronizes deployment
 - **It automates complex, error-prone tasks, such as having to manually update YAML manifests.** 
 
 With *operator pattern*An agent acts on behalf of the cluster. It monitors events related to changes in custom resources and then applies those changes based on a deployment policy. The agent is responsible for synchronizing what's in Git with what's running on the cluster, providing a simple way for your team to achieve continuous deployment.
-**![](/wp-content/uploads/2021/01/Prancheta-4@3x-768x543-1.png)**
+**![](../../../assets/img/2021/01/Prancheta-4@3x-768x543-1.png)**
 
 ## GitOps is a safer way to deploy changes. 
 
@@ -188,7 +185,7 @@ With a feedback control loop, you can easily answer the following questions:
 While git is the source of truth For the desired state of the system, Observability provides a *benchmarking* for the actual production state of the running system. GitOps leverages both to manage applications. 
 With GitOps, divergence and convergence are achieved using a set of "diff" and "sync" tools (kubediff, terradiff, and ansiblediff) that compare the intended state with the actual state. These tools *Diff* They are also used to alert developers when the deployment is out of sync. 
 A feedback loop with integrated diffs and observability looks something like this, where observability provides insights for developers and operators to make important decisions about deployments and the system:
- **![](/wp-content/uploads/2021/01/Prancheta-5@3x-768x543-1.png)**
+ **![](../../../assets/img/2021/01/Prancheta-5@3x-768x543-1.png)**
 Since upcoming services or updates can be observed in real time within the running cluster, it's possible to deploy with greater confidence and deliver higher-quality features. 
 Observability is the primary driver of the continuous delivery cycle for Kubernetes, as it describes the actual running state of the system at any given moment. The running system is observed to understand and control it.  
 After new features and fixes are merged into Git, the deployment pipeline is triggered, and when the image is ready to be released, it can be observed in real time on the running cluster. At this point, the developer can either return to the beginning of the pipeline based on this feedback or deploy and release the image to the production cluster. 
@@ -205,13 +202,13 @@ Here's a typical developer workflow for creating or updating a new feature:
 4.  O '*Deployment Automator*' monitors the *image registry*, detects a new image, retrieves that new image, and updates its YAML in the configuration repository;
 5.  O *Deployment Synchronizer*' detects that the cluster is outdated, extracts the changed manifests from the configuration repository, and deploys the new feature to production.
 
-![](/wp-content/uploads/2021/01/Prancheta-6@3x-768x543-1.png)
+![](../../../assets/img/2021/01/Prancheta-6@3x-768x543-1.png)
 
 ## Build a cloud-native platform with GitOps and Weave Kubernetes Platform.
 
 The Weave Kubernetes Platform reduces complexity through configuration management, automation, and operations tooling. With GitOps configuration management, teams can define a default Kubernetes installation and automate deployment. new nodes Following a predefined model, it also simplifies the installation of additional clusters, since Kubernetes is already pre-configured and all applications running on top of it are also predefined.
 
-![](/wp-content/uploads/2021/01/Prancheta-7@3x-1024x724-1.png)
+![](../../../assets/img/2021/01/Prancheta-7@3x-1024x724-1.png)
 
 ## GitOps configuration management automation
 
@@ -240,10 +237,10 @@ With all cluster configuration stored in Git and managed through GitOps, you can
 
 The team at Vertigo Tecnologia, an official Weaveworks professional services partner in Brazil, can help you navigate the vast landscape of cloud-native technologies, both open source and paid.
 Together, we can create a cloud-native reference architecture that adapts to your business needs. You can benefit from an already validated design model, or you can design, review, and select technology options with our help.  
-Do you have questions about what you need to create a cloud-native platform? [Contact us](/en/us/) Contact us to get a demo of the Weave Kubernetes Platform.
+Do you have questions about what you need to create a cloud-native platform? [Contact us](/en/contato/) Contact us to get a demo of the Weave Kubernetes Platform.
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_ga=2.241349446.537196717.1624752474-164335762.1618327266)
+[![Kubernetes com GitOps](../../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_ga=2.241349446.537196717.1624752474-164335762.1618327266)
 
 ### Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

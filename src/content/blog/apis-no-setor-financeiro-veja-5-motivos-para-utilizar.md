@@ -1,6 +1,7 @@
 ---
 title: "APIs no setor financeiro: veja 5 motivos para utilizar"
-slug: "apis-no-setor-financeiro-veja-5-motivos-para-utilizar"
+url: "/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/"
+lang: "pt"
 date: "2022-06-15T12:51:45"
 modified: "2022-06-15T12:51:45"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "O setor financeiro é conhecido por ser um grande vetor de soluções inteligentes e inovadoras no mercado, priorizando a experiência digital e segurança das informações dos clientes através de diversas APIs.  Dentre as últimas novidades, destacam-se os serviços como o Pix e o Open Finance, que aumentaram o leque de possibilidades de operações financeiras aos […]"
 categories: ["apis", "kong", "transformacao-digital"]
 tags: ["api", "kong", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2022/06/api_no_setor_financeiro.png"
+featuredImage: "2022/06/api_no_setor_financeiro.png"
 featuredImageAlt: "APIs no setor Financeiro"
-wpId: 160540
-originalUrl: "https://vertigo.com.br/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/"
-contentSource: "rest"
 seo:
   title: "APIs no setor financeiro: veja 5 motivos para utilizar - Vertigo"
   description: "Veja motivos para utilização de APIs no setor financeiro e saiba como elas podem ajudar a criar negócios de valor. Leia mais!"
   canonical: "https://vertigo.com.br/apis-no-setor-financeiro-veja-5-motivos-para-utilizar/"
-  ogImage: "/wp-content/uploads/2022/06/api_no_setor_financeiro.png"
+  ogImage: "2022/06/api_no_setor_financeiro.png"
   robots: "index, follow"
 ---
 
@@ -85,7 +83,7 @@ Através de canais de atendimento, como [chatbots](/chatbots-sua-empresa-ja-util
 
 Empresas do setor financeiro podem implementar novas soluções através da integração de APIs e abraçando a transformação digital.
 
-A Vertigo Tecnologia é parceira da [Kong](/parcerias/kong/), empresa líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
+A Vertigo Tecnologia é parceira da [Kong](/parceiros/), empresa líder do Quadrante Mágico do Gartner por dois anos consecutivos em gerenciamento de APIs.
 
 Através de equipes altamente capacitadas, a Vertigo atua há mais de 2 décadas levando a transformação digital para grandes empresas e também promovendo negócios de valor para clientes do setor público e privado, através da integração de APIs.
 

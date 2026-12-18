@@ -1,6 +1,7 @@
 ---
 title: "7 Passos para criar uma API confiável"
-slug: "7-passos-para-criar-uma-api-confiavel"
+url: "/7-passos-para-criar-uma-api-confiavel/"
+lang: "pt"
 date: "2016-06-03T07:34:35"
 modified: "2026-02-02T20:35:28"
 status: "publish"
@@ -8,21 +9,18 @@ author: "admin"
 excerpt: "A criação da API (Application Programming Interface) está se tornando cada vez mais importante para geração e escalabilidade de novos negócios. Ela é importante tanto para o pessoal de TI quanto para o pessoal de Business. Isto porque seja na sua vida profissional ou pessoal, você muito provavelmente consome algumas APIs por dia. E nesse cenário, […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade", "estavel", "mulesoft", "mundo-das-apis", "vertigo", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
-wpId: 1588
-originalUrl: "https://vertigo.com.br/7-passos-para-criar-uma-api-confiavel/"
-contentSource: "rest"
+featuredImage: "2026/02/7-passos-para-criar-uma-api-confiavel.png"
 seo:
   title: "7 Passos para criar uma API confiável | Vertigo Tecnologia"
   description: "Nesse post estamos 7 Passos para criar uma API confiável. Novos negócios que precisam de escalabilidade podem precisar de uma API também!"
   canonical: "https://vertigo.com.br/7-passos-para-criar-uma-api-confiavel/"
-  ogImage: "/wp-content/uploads/2026/02/7-passos-para-criar-uma-api-confiavel.png"
+  ogImage: "2026/02/7-passos-para-criar-uma-api-confiavel.png"
   robots: "index, follow"
 ---
 
-A criação da **API (Application Programming Interface)** está se tornando cada vez mais importante para geração e escalabilidade de novos negócios. Ela é importante tanto para o pessoal de TI quanto para o pessoal de Business. Isto porque seja na sua vida profissional ou pessoal, você muito provavelmente consome algumas APIs por dia. E nesse cenário, ter interfaces problemáticas, confusas ou pouco intuitivas (tanto da perspectiva de programação quanto gráfica) podem acabar prejudicando a experiência dessas pessoas e, consequentemente, prejudicando a usabilidade e escalabilidade desse tipo de serviço, sem falar na questão da reputação. No post de hoje vamos trazer 7 dicas de como montar uma API confiável e fazer um bom trabalho para seu cliente, aproveite para ler: [API pública ou privada, como escolher?](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
+A criação da **API (Application Programming Interface)** está se tornando cada vez mais importante para geração e escalabilidade de novos negócios. Ela é importante tanto para o pessoal de TI quanto para o pessoal de Business. Isto porque seja na sua vida profissional ou pessoal, você muito provavelmente consome algumas APIs por dia. E nesse cenário, ter interfaces problemáticas, confusas ou pouco intuitivas (tanto da perspectiva de programação quanto gráfica) podem acabar prejudicando a experiência dessas pessoas e, consequentemente, prejudicando a usabilidade e escalabilidade desse tipo de serviço, sem falar na questão da reputação. No post de hoje vamos trazer 7 dicas de como montar uma API confiável e fazer um bom trabalho para seu cliente, aproveite para ler: [API pública ou privada, como escolher?](/api-publica-ou-privada-como-saber/)
 
-![](/wp-content/uploads/2016/06/Open-APIs-v5.png)
+![](../../assets/img/2016/06/Open-APIs-v5.png)
 
 ## **1. Pesquise sobre seu target**
 
@@ -44,7 +42,7 @@ Outro ponto que deve ser observado é a inovação. Mais do mesmo geralmente ent
 ## **4. Testes externos**
 
 Como falado anteriormente, é preciso pesquisar o público alvo e saber suas necessidades. Tendo feito isso, no processo de desenvolvimento é preciso testar sua API antes de lançá-la, pois pode conter alguns erros que comprometerão a imagem da mesma.
-Uma boa forma de realizar esses testes é lançar uma versão beta, fomentando e monitorando feedbacks através de fóruns. Assim é possível corrigir os erros em pouco tempo e também criar elos e confiança com o público. Outra forma é contratando empresas que realizam testes A/B, de forma que profissionais especializados irão vasculhar todo o produto, procurando por problemas de usabilidade, bugs e falhas de segurança, a fim de melhorar a experiência antes de enviar para o usuário final. Aproveite para ler sobre [5 benefícios da Virtualização das APIs!](http://blog.vertigo.com.br/5-beneficios-da-virtualizacao-para-testar-sua-api/)
+Uma boa forma de realizar esses testes é lançar uma versão beta, fomentando e monitorando feedbacks através de fóruns. Assim é possível corrigir os erros em pouco tempo e também criar elos e confiança com o público. Outra forma é contratando empresas que realizam testes A/B, de forma que profissionais especializados irão vasculhar todo o produto, procurando por problemas de usabilidade, bugs e falhas de segurança, a fim de melhorar a experiência antes de enviar para o usuário final. Aproveite para ler sobre [5 benefícios da Virtualização das APIs!](/5-beneficios-da-virtualizacao-para-testar-sua-api/)
 
 ## **5. Documentação/Changelogs**
 
@@ -63,4 +61,4 @@ Interfaces lentas e/ou sujeitas a travadas ou crushes prejudicam demasiadamente 
 
 Seguindo as dicas acima, você terá um bom guia de como fazer uma API segura e estável.
 Sim, existem fatores que devem estar sempre sendo monitorados (velocidade, seguindo os princípios de boa nomenclatura etc.), mas há muitos outros que irão variar consideravelmente, principalmente em relação a concorrentes. Quando você começar a ter uma resposta clara dos passos que foram citados anteriormente, você começará a ter uma imagem de como a sua API deverá ser, qual benefício ela trará para quem a sua.
-Se você está querendo uma ajuda para começar a cria a sua API, veja [8 sites para encontrar a API ideal para você](http://blog.vertigo.com.br/8-sites-para-encontrar-apis-ideal-para-voce/) e entre em contato conosco, temos um time de especialista que pode te ajudar com certeza.
+Se você está querendo uma ajuda para começar a cria a sua API, veja [8 sites para encontrar a API ideal para você](/8-sites-para-encontrar-apis-ideal-para-voce/) e entre em contato conosco, temos um time de especialista que pode te ajudar com certeza.

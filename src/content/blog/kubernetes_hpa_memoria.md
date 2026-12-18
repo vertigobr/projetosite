@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes: Configurando o HPA com limites de CPU e memória"
-slug: "kubernetes_hpa_memoria"
+url: "/kubernetes_hpa_memoria/"
+lang: "pt"
 date: "2023-05-15T16:07:26"
 modified: "2026-02-02T20:40:34"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Fazer a gestão de recursos é um passo importante para que aplicações funcionem de forma adequada. Quando definimos limites de CPU e memórias dentro de uma aplicação que utilizam clusters Kubernetes, temos um ganho operacional, maior estabilidade e redução de custos. Veja a seguir a importância da gestão de recursos inteligente e os benefícios de […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes_hpa_memoria.png"
-wpId: 162048
-originalUrl: "https://vertigo.com.br/kubernetes_hpa_memoria/"
-contentSource: "rest"
+featuredImage: "2026/02/kubernetes_hpa_memoria.png"
 seo:
   title: "Kubernetes: Configurando o HPA com limites de CPU e memória - Vertigo"
   description: "Kubernetes: Veja como configurar o HPA com limites de memória e ter o melhor desempenho nas suas aplicações."
   canonical: "https://vertigo.com.br/kubernetes_hpa_memoria/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes_hpa_memoria.png"
+  ogImage: "2026/02/kubernetes_hpa_memoria.png"
   robots: "index, follow"
 ---
 
@@ -278,7 +276,7 @@ Recomendamos que você aplique esses princípios e técnicas em suas implantaç�
 
 ## Quer utilizar Kubernetes na sua empresa?
 
-A Vertigo, parceira estratégica de [grandes empresas](/parcerias/) há mais de duas décadas, entende a importância da observabilidade no processo de construção de projetos em modelos de negócio bem-sucedidos. Uma solução para orquestração de containers como o [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) pode oferecer inúmeras vantagens para sua empresa.
+A Vertigo, parceira estratégica de [grandes empresas](/parceiros/) há mais de duas décadas, entende a importância da observabilidade no processo de construção de projetos em modelos de negócio bem-sucedidos. Uma solução para orquestração de containers como o [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) pode oferecer inúmeras vantagens para sua empresa.
 
 Através da utilização de Kubernetes, é possível automatizar a implantação, o dimensionamento e a gestão de aplicações containerizadas, garantindo que seus aplicativos estejam sempre disponíveis e com alto desempenho. Ao utilizar soluções Kubernetes oferecidas por parceiros como Docker e Weaveworks, a Vertigo pode ajudar sua empresa a obter uma transformação digital de sucesso.
 
@@ -290,4 +288,4 @@ Também é altamente portátil, o que significa que você pode executar seus apl
 
 *Quem assina esse artigo é o nosso Analista DevOps, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-1.png)
+

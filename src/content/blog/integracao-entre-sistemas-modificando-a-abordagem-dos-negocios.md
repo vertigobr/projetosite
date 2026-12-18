@@ -1,6 +1,7 @@
 ---
 title: "Integração entre sistemas: modificando a abordagem dos negócios"
-slug: "integracao-entre-sistemas-modificando-a-abordagem-dos-negocios"
+url: "/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
+lang: "pt"
 date: "2019-07-02T13:47:57"
 modified: "2019-07-02T13:47:57"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A integração entre sistemas é um dos caminhos mais promissores que conduzem as equipes de TI a promover a verdadeira Transformação Digital. Contudo, mesmo as empresas que têm essa consciência, muitas vezes, apresentam um cenário de integração rudimentar ponto a ponto.  Em nosso último artigo, mostramos de que forma os princípios de franchising podem ser […]"
 categories: ["plataformas-de-integracao"]
 tags: ["api-led-connectivity", "apis", "codigo-espaguete", "integracao-entre-sistemas", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2019/07/integracao-entre-sistemas-.jpg"
-wpId: 4463
-originalUrl: "https://vertigo.com.br/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
-contentSource: "rest"
+featuredImage: "2019/07/integracao-entre-sistemas-.jpg"
 seo:
   title: "Descubra como a integração entre sistemas transforma os negócios"
   description: "Descubra como a integração entre sistemas pode ajudar a sua equipe a melhorar a produtividade em até 300%, através de entregas agéis e seguras."
   canonical: "https://vertigo.com.br/integracao-entre-sistemas-modificando-a-abordagem-dos-negocios/"
-  ogImage: "/wp-content/uploads/2019/07/integracao-entre-sistemas-.jpg"
+  ogImage: "2019/07/integracao-entre-sistemas-.jpg"
   robots: "index, follow"
 ---
 
@@ -25,7 +23,7 @@ A **integração entre sistemas** é um dos caminhos mais promissores que conduz
 Em nosso último artigo, mostramos de que forma os princípios de franchising podem ser aplicados no contexto de TI. Esta prática pode impulsionar sua estratégia para adoção de um novo modelo operacional mais eficiente. 
 Agora falaremos sobre um aspecto igualmente importante: de que forma estabelecer uma disciplina estratégica de integração de sistemas liderada por APIs? 
 
-[**Perdeu este artigo? Não tem problema! Clique aqui e confira na íntegra.**](/novo-modelo-operacional/)
+[**Perdeu este artigo? Não tem problema! Clique aqui e confira na íntegra.**](/novo-modelo-operacional-de-ti-baseado-em-ativos-reutilizaveis/)
 
 Muitas empresas percebem que as integrações ponto a ponto, necessárias para criar aplicações, tendem a se acumular ao longo do tempo. Isso cria uma dívida técnica, uma arquitetura frágil e gera uma incapacidade de responder rapidamente às necessidades de negócios em constante mudança.
 
@@ -36,7 +34,7 @@ Agora imagine que a empresa possua os dados dos seus clientes no **SAP** e no **
 
 Neste caso, a empresa poderia determinar que sua equipe de TI participasse e agregasse dados de clientes, conectando os dados de ambos os sistemas – através de código. Em seguida, os dados agregados do cliente seriam combinados com os dados colhidos no sistema de comércio eletrônico, para produzir o status do pedido e os dados do histórico do pedido – através de mais um código. Desta forma, essas duas fontes de dados estariam conectadas a um aplicativo WEB de API, podendo ser utilizadas através dele.  
 
-![](/wp-content/uploads/2019/07/WEB-APP-API-768x632-1.jpg)
+![](../../assets/img/2019/07/WEB-APP-API-768x632-1.jpg)
 
 ## **O nascimento do complicado “código espaguete”**
 
@@ -48,7 +46,7 @@ Deste modo, a equipe de TI agora tem a tarefa de criar um aplicativo para dispos
 Este retrabalho frequentemente é justificado pela pressão que os desenvolvedores sofrem para atender às inúmeras demandas de diversos setores, que costumam ter um fluxo de trabalho grande.
 
 Quando há consultores envolvidos, o problema se agrava, porque estes tendem a focar no curto prazo. Muitas vezes, desconsideram que o projeto precisa de um bom planejamento, pois mudanças durante o período de execução do projeto podem ser muito caras ou até mesmo impossíveis. Neste cenário de mudanças constantes, fica quase impossível manter a agilidade. É então que o padrão conhecido como “código de espaguete” toma a sua forma, conforme ilustrado na figura a seguir.
-![](/wp-content/uploads/2019/07/CODIGO-ESPAGUETE.jpg)
+![](../../assets/img/2019/07/CODIGO-ESPAGUETE.jpg)
 
 ## **Os impactos do “código espaguete”**
 
@@ -63,8 +61,8 @@ Por isso, uma boa forma de realizar esse processo é por meio de uma estratégia
 
 ## **A integração entre sistemas com API-led connectivity**
 
-![](/wp-content/uploads/2019/07/API-LED-CONNECTIVITY.jpg)
-A **conectividade liderada por APIs** é um termo utilizado pela [MuleSoft](/mulesoft/), que expressa o método de integração entre sistemas baseado na adoção de **APIs públicas e privadas** para conectar todos os sistemas de uma empresa.
+![](../../assets/img/2019/07/API-LED-CONNECTIVITY.jpg)
+A **conectividade liderada por APIs** é um termo utilizado pela [MuleSoft](/tag/mulesoft/), que expressa o método de integração entre sistemas baseado na adoção de **APIs públicas e privadas** para conectar todos os sistemas de uma empresa.
 [idea][Já fizemos um artigo aqui no blog sobre API-led connectivity. Clique aqui para conferir!](/integracao-de-sistemas/)[/idea]
 
 Nesta abordagem para conectividade as APIs são classificadas em três tipos:

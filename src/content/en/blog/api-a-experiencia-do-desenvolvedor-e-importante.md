@@ -1,6 +1,7 @@
 ---
 title: "API: Developer experience is very important!"
-slug: "api-a-experiencia-do-desenvolvedor-e-importante"
+url: "/en/api-a-experiencia-do-desenvolvedor-e-importante/"
+lang: "en"
 date: "2016-10-11T07:52:56"
 modified: "2016-10-11T07:52:56"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "How can you tell if an API is truly contributing to a developer's work? To answer this question, we've identified 7 points that should be carefully considered in order to verify the API's usability and, consequently, its success. First, let's look at user experience (UX) in general. UX considers the overall experience a person has […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade-da-api", "mulesoft", "nordic-api", "usabilidade", "wso2"]
-featuredImage: "/wp-content/uploads/2016/10/experiencia-desenvolvedor-1.png"
-wpId: 1123
-originalUrl: "https://vertigo.com.br/api-a-experiencia-do-desenvolvedor-e-importante/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2016/10/experiencia-desenvolvedor-1.png"
 seo:
   title: "API: Developer experience matters!"
   description: "Are you creating an API? Have you thought about the kind of experience you want developers to have when using your API?"
   canonical: "https://vertigo.com.br/en/api-a-experiencia-do-desenvolvedor-e-importante/"
-  ogImage: "/wp-content/uploads/2016/10/experiencia-desenvolvedor-1.png"
+  ogImage: "2016/10/experiencia-desenvolvedor-1.png"
   robots: "index, follow"
 ---
 
@@ -45,7 +42,7 @@ Navigation is another important consideration. Beyond intuitiveness, which helps
 
 ## 3\. API Usability Guide
 
-Many usability problems can be solved with a document **( [check out 4 tips for creating good documentation](/en/4-tips-to-increase-engagement-on-your-API) )** that serves as a guide for the user. Since it's a freely configurable protocol, if configured as such, it's important to provide a practical guide to answer questions and help the user utilize the API more efficiently. Focusing on documentation is also crucial.
+Many usability problems can be solved with a document **( [check out 4 tips for creating good documentation](/en/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/) )** that serves as a guide for the user. Since it's a freely configurable protocol, if configured as such, it's important to provide a practical guide to answer questions and help the user utilize the API more efficiently. Focusing on documentation is also crucial.
 
 ## 4\. Frequent testing
 
@@ -63,7 +60,7 @@ Many applications use terminology that is difficult for average users to underst
 
 The experience goes far beyond the first contact with the API. It's necessary to think about continuity. Generating experience is an important factor for all stages (contact, knowledge, structuring phase, navigation and usability testing, available resources, functionalities, etc.).
 
-Positive experiences generated at all stages of use increase the likelihood of [long-term success for the API](/en/The-relationship-between-application-performance-and-customer-loyalty.).
+Positive experiences generated at all stages of use increase the likelihood of [long-term success for the API](/en/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/).
 
 ## Conclusion
 
@@ -81,9 +78,9 @@ Anyone designing an API should focus on:
 - usability;
 - developer experience.
 
-Usability should be measured through an API audit and then by tracking user actions; in other words, we want to know what the developers are doing. Focus on the [API first, then the device](/en/First-the-API--then-the-device.) (take the opportunity to read the post), as this is a good way to concentrate on the main API functionalities without worrying about the front-end. And bring the developer who will use this API into this conversation.
+Usability should be measured through an API audit and then by tracking user actions; in other words, we want to know what the developers are doing. Focus on the [API first, then the device](/en/primeiro-a-api-e-depois-o-device/) (take the opportunity to read the post), as this is a good way to concentrate on the main API functionalities without worrying about the front-end. And bring the developer who will use this API into this conversation.
 
-By paying attention to all these factors, the developer can create an [analysis framework](/en/analytics-beyond-Google-Analytics) to monitor and measure **API** **usability** in partnership with users. Through the results and user feedback, it becomes easier to compile statistics highlighting the application's strengths and weaknesses.
+By paying attention to all these factors, the developer can create an [analysis framework](/en/analises-alem-do-google-analytics/) to monitor and measure **API** **usability** in partnership with users. Through the results and user feedback, it becomes easier to compile statistics highlighting the application's strengths and weaknesses.
 
 **And you, how do you measure the usability of your API? Tell us in the comments!**
 

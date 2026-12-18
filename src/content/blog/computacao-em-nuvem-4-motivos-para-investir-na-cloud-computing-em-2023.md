@@ -1,6 +1,7 @@
 ---
 title: "Computação em nuvem: 4 motivos para investir na cloud computing em 2023"
-slug: "computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023"
+url: "/computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023/"
+lang: "pt"
 date: "2022-10-26T14:45:12"
 modified: "2022-10-26T14:45:12"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Recentemente a computação em nuvem apareceu entre as principais tendências de tecnologia para 2023, segundo estudo realizado pela Gartner. Mas por que é tão importante investir em soluções de cloud computing em 2023? Existem alguns bons motivos que podemos destacar para as empresas que desejam otimizar resultados e ter mais segurança em suas infraestruturas. Quando […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["cloud-computing", "cloud-native", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/10/Computacao_em_nuvem.png"
+featuredImage: "2022/10/Computacao_em_nuvem.png"
 featuredImageAlt: "Computação em nuvem 2023"
-wpId: 161091
-originalUrl: "https://vertigo.com.br/computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023/"
-contentSource: "rest"
 seo:
   title: "Computação em nuvem: 4 motivos para investir na cloud computing em 2023 - Vertigo"
   description: "Computação em nuvem: veja os 4 principais motivos para implementar o cloud computing na sua empresa em 2023."
   canonical: "https://vertigo.com.br/computacao-em-nuvem-4-motivos-para-investir-na-cloud-computing-em-2023/"
-  ogImage: "/wp-content/uploads/2022/10/Computacao_em_nuvem.png"
+  ogImage: "2022/10/Computacao_em_nuvem.png"
   robots: "index, follow"
 ---
 
@@ -35,7 +33,7 @@ A busca por maior segurança e privacidade de dados segue como um tema de grande
 
 Diante de ataques constantes, os [investimentos](https://www.convergenciadigital.com.br/Cloud-Computing/Nuvem-vai-sustentar-alta-de-5%25-nos-gastos-com-TI-apesar-da-recessao-global-61768.html) em soluções de cloud computing estão cada vez maiores apesar da recessão mundial. Afinal, o que representaria a interrupção do serviços da sua empresa durante algumas horas, dias e semanas?
 
-Líderes e gestores de TI buscam [parceiros](/solucoes/cloud_native/) para potencializar a sua capacidade de entrega, mas sem abrir mão de boas práticas de segurança e também um melhor aproveitamento dos recursos técnicos e financeiros.
+Líderes e gestores de TI buscam [parceiros](/solucoes/) para potencializar a sua capacidade de entrega, mas sem abrir mão de boas práticas de segurança e também um melhor aproveitamento dos recursos técnicos e financeiros.
 
 Dessa forma, confira alguns motivos para a sua empresa adotar soluções de cloud computing em 2023.
 

@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: Common implementation challenges, how to overcome them?"
-slug: "devsecops-desafios-comuns"
+url: "/en/devsecops-desafios-comuns/"
+lang: "en"
 date: "2023-05-05T17:24:31"
 modified: "2026-02-02T20:38:09"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In recent years, DevSecOps has gained prominence as the corporate IT infrastructure model has evolved exponentially. The shift to cloud native platforms, data sharing and storage, and dynamic applications brings significant benefits to businesses. However, despite applications being developed within a DevOps culture and having scalability, they sometimes present problems related to security and compliance. […]"
 categories: ["devops", "devsecops"]
 tags: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-desafios-comuns.png"
-wpId: 162031
-originalUrl: "https://vertigo.com.br/devsecops-desafios-comuns/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/devsecops-desafios-comuns.png"
 seo:
   title: "DevSecOps: Common Implementation Challenges, How to Overcome Them? - Vertigo"
   description: "Discover the main challenges to implementing DevSecOps and learn how to overcome them to increase your company's security level."
   canonical: "https://vertigo.com.br/en/devsecops-desafios-comuns/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-desafios-comuns.png"
+  ogImage: "2026/02/devsecops-desafios-comuns.png"
   robots: "index, follow"
 ---
 
@@ -25,7 +22,7 @@ In recent years, DevSecOps has gained prominence as the corporate IT infrastruct
 
 However, despite applications being developed within a DevOps culture and having scalability, they sometimes present problems related to security and compliance. Within this scenario, the DevSecOps approach emerged, uniting development, operations, and security within the same package.
 
-However, despite the benefits that a [DevSecOps](/en/devsecops-5-steps-to-implement/) culture brings, many companies struggle to implement it.
+However, despite the benefits that a [DevSecOps](/en/devsecops-5-passos-para-implementar/) culture brings, many companies struggle to implement it.
 
 We prepared this article to highlight some common challenges in implementing DevSecOps and show how to overcome them.
 
@@ -35,7 +32,7 @@ Cybercriminals are always looking for new ways to spread malware and other forms
 
 The damage to the system and the company's reputation ends up becoming incalculable.
 
-Therefore, concern for security measures is as important as development and other processes. By combining [DevSecOps](/en/DevSecCops-in-API-Development%3A-4-Digital-Security-Tips-for-Your-Application/) and DevOps approaches, all developers and network administrators become concerned with security at all stages of application production and deployment.
+Therefore, concern for security measures is as important as development and other processes. By combining [DevSecOps](/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/) and DevOps approaches, all developers and network administrators become concerned with security at all stages of application production and deployment.
 
 ## What are the challenges in implementing DevSecOps?
 
@@ -51,7 +48,7 @@ IT companies sometimes face difficulties adopting DevSecOps; here are a few:
 
 ## What are the first steps to implementing DevSecOps?
 
-To ensure the successful implementation of a [DevSecOps](/en/devsecops-ransomware-protection/) strategy , it is essential to invest in your team's training. Conducting security workshops and keeping the team up-to-date on trends is fundamental to encouraging professional growth and increasing the chances of successfully adopting this methodology.
+To ensure the successful implementation of a [DevSecOps](/en/devsecops-protecao-contra-ransomware/) strategy , it is essential to invest in your team's training. Conducting security workshops and keeping the team up-to-date on trends is fundamental to encouraging professional growth and increasing the chances of successfully adopting this methodology.
 
 Furthermore, encouraging knowledge sharing is a smart practice that should be incorporated into the company culture.
 
@@ -71,7 +68,7 @@ Security is a fundamental element for any company that wants to develop robust, 
 
 Vertigo is a company specializing in the implementation of DevSecOps culture, with the best professionals in the market. With a service portfolio focused on security from the initial stage, Vertigo is the ideal choice for companies seeking integrated and continuous security solutions.
 
-One of the solutions offered by Vertigo is Vault, from [Hashicorp,](/en/partnerships/hashicorp/) which enables the implementation of a robust access and permissions policy, as well as the creation of encrypted keys for the protection of confidential data.
+One of the solutions offered by Vertigo is Vault, from [Hashicorp,](/en/parceiros/) which enables the implementation of a robust access and permissions policy, as well as the creation of encrypted keys for the protection of confidential data.
 
 Investing in continuous and integrated internal security is fundamental to ensuring short and frequent development and delivery cycles, resulting in better outcomes.
 

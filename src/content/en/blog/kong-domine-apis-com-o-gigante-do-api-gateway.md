@@ -1,6 +1,7 @@
 ---
 title: "Kong: Master APIs with the API Gateway Giant"
-slug: "kong-domine-apis-com-o-gigante-do-api-gateway"
+url: "/en/kong-domine-apis-com-o-gigante-do-api-gateway/"
+lang: "en"
 date: "2023-07-03T16:36:37"
 modified: "2026-02-02T20:40:10"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "When I first heard about Kong, I confess that my first reaction was to think of the character from the King Kong movies. Like most people, the association was immediate and sparked my curiosity about this powerful protagonist in the world of API Gateways. During this first contact with Kong, I was puzzled by the […]"
 categories: ["kong"]
 tags: ["kong"]
-featuredImage: "/wp-content/uploads/2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
-wpId: 162345
-originalUrl: "https://vertigo.com.br/kong-domine-apis-com-o-gigante-do-api-gateway/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
 seo:
   title: "Kong: Master APIs with the API Gateway Giant - Vertigo"
   description: "See how Kong can help your company manage its APIs efficiently, delivering better results. Read more."
   canonical: "https://vertigo.com.br/en/kong-domine-apis-com-o-gigante-do-api-gateway/"
-  ogImage: "/wp-content/uploads/2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
+  ogImage: "2026/02/kong-domine-apis-com-o-gigante-do-api-gateway.png"
   robots: "index, follow"
 ---
 
@@ -51,7 +48,7 @@ If you comply with the rules, the gatekeeper will authorize your entry and provi
 
 This is exactly what an [API Gateway](https://materiais.vertigo.com.br/ebook-esb-versus-gateway-de-api) does: check permissions and route requests to the corresponding internal services. This function can be compared to your visit to one of the condominium buildings in this example:
 
-![](/wp-content/uploads/2023/07/kong_vertigo_1.jpg)
+
 
 Now that we understand what an API Gateway is and its function within an organization's environment, let's understand Kong better.
 
@@ -89,8 +86,8 @@ If your company is looking for a powerful and efficient [API Gateway](https://ma
 
 Kong stands out for its high performance, ability to handle large volumes of traffic, and features such as authentication, authorization, caching, and load balancing. As Kong partners, we can offer technical support, consulting, and customization to meet your specific needs.
 
-Speak with our [sales team](/en/us/) and get your questions answered; see how to boost your API projects.
+Speak with our [sales team](/en/contato/) and get your questions answered; see how to boost your API projects.
 
 *This article is authored by our DevOps Practice Leader, Carlos Aiello.*
 
-![](/wp-content/uploads/2023/06/Assinaturas-site_Aielo.png)
+![](../../../assets/img/2023/06/Assinaturas-site_Aielo.png)

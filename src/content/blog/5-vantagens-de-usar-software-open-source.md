@@ -1,6 +1,7 @@
 ---
 title: "Saiba as 5 vantagens de usar software Open Source"
-slug: "5-vantagens-de-usar-software-open-source"
+url: "/5-vantagens-de-usar-software-open-source/"
+lang: "pt"
 date: "2015-08-27T07:30:42"
 modified: "2015-08-27T07:30:42"
 status: "publish"
@@ -8,15 +9,11 @@ author: "admin"
 excerpt: "Você sabe quais as vantagens de usar software open source? Conforme o mundo dos negócios e as organizações governamentais se curvam à filosofia do open source, começa a ficar claro que os benefícios de adotar esse conceito não se restringem apenas aos preços. Depois de ler o texto, provavelmente você se perguntará sobre o porquê […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["confiabilidade", "interoperabilidade", "open-source", "personalizacao", "suporte", "tco", "vertigo"]
-featuredImage: "/wp-content/uploads/2015/08/software-opensource.png"
-wpId: 166962
-originalUrl: "https://vertigo.com.br/5-vantagens-de-usar-software-open-source/"
-contentSource: "rest"
+featuredImage: "2015/08/software-opensource.png"
 seo:
   title: "5 vantagens de usar software open source | Blog da Vertigo"
   description: "Conheça 5 vantagens de usar o open source na sua vida profissional. Diversas empresas já utilizam esse tipo de solução, clique e saiba os motivos!"
-  canonical: "http://blog.vertigo.com.br/5-vantagens-de-usar-software-open-source"
-  ogImage: "/wp-content/uploads/2015/08/software-opensource.png"
+  ogImage: "2015/08/software-opensource.png"
   robots: "index, follow"
 ---
 
@@ -56,7 +53,7 @@ Na grande maioria dos casos, podemos afirmar que o Open Source **é mais barato 
 
 ## **Concluindo**
 
-Entendeu por qual motivo que as empresas estão aderindo cada vez mais às políticas de open source? Nós da [Vertigo Tecnologia](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) usamos bastante soluções open source!
+Entendeu por qual motivo que as empresas estão aderindo cada vez mais às políticas de open source? Nós da [Vertigo Tecnologia](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) usamos bastante soluções open source!
 
 Com nosso conteúdo você já pode dizer que possui um bom conhecimento sobre open source. É hora de avançar um pouco. O mundo mobile costuma utilizar muitos softwares desse tipo.
 

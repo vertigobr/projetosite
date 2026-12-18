@@ -1,6 +1,7 @@
 ---
 title: "Débito Tecnológico: entenda por que gera dificuldade em inovação"
-slug: "debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao"
+url: "/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
+lang: "pt"
 date: "2022-09-20T15:57:23"
 modified: "2022-09-20T15:57:23"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O débito tecnológico é, ainda hoje, muito percebido em empresas de diversos portes, como bancos, start-ups e, inclusive, por empresas ditas “born cloud”, ou seja, que já nasceram em um ambiente propício para a inovação digital. Esse débito tecnológico traz diversas desvantagens para as empresas, deixando-as com um grande déficit quando falamos de transformação digital. […]"
 categories: ["cloud-native"]
 tags: ["nuvem"]
-featuredImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
-wpId: 160844
-originalUrl: "https://vertigo.com.br/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-contentSource: "rest"
+featuredImage: "2022/09/Debito_Tecnologico.png"
 seo:
   title: "Débito Tecnológico: entenda por que gera dificuldade em inovação - Vertigo"
   description: "Débito Tecnológico - Saiba porque as empresas têm dificuldades de inovação e geração de novos produtos. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/debito-tecnologico-entenda-por-que-gera-dificuldade-em-inovacao/"
-  ogImage: "/wp-content/uploads/2022/09/Debito_Tecnologico.png"
+  ogImage: "2022/09/Debito_Tecnologico.png"
   robots: "index, follow"
 ---
 
@@ -70,7 +68,7 @@ O débito tecnológico faz com que as empresas não consigam completar a sua tra
 
 ## Zero Trust Security: a segurança que todos deviam ter
 
-A [Zero Trust Security](/project/a-importancia-da-seguranca-zero-trust-ao-mudar-para-microsservicos/) é um modelo de segurança de rede. Ao contar com ele, nenhuma pessoa ou dispositivo dentro ou fora da rede de uma organização irá receber acesso para se conectar aos sistemas ou serviços de TI até que seja autenticado e verificado continuamente.
+A [Zero Trust Security](/a-importancia-da-seguranca-de-conteineres-e-microsservicos-para-seguradoras/) é um modelo de segurança de rede. Ao contar com ele, nenhuma pessoa ou dispositivo dentro ou fora da rede de uma organização irá receber acesso para se conectar aos sistemas ou serviços de TI até que seja autenticado e verificado continuamente.
 
 O modelo Zero Trust baseia-se em cinco princípios básicos:
 

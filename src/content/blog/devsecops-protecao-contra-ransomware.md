@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: a chave de proteção contra ataques ransomware"
-slug: "devsecops-protecao-contra-ransomware"
+url: "/devsecops-protecao-contra-ransomware/"
+lang: "pt"
 date: "2021-08-26T15:52:28"
 modified: "2026-02-02T20:38:17"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A cultura DevSecOps tem se tornado uma grande aliada na proteção contra ataques cibernéticos e sequestro de dados, mais conhecido como ransomware. Essa prática criminosa tem afetado grandes empresas e vem chamando a atenção de gestores e profissionais da área de segurança da informação ao redor do mundo. Os recentes casos da Lojas Renner e […]"
 categories: ["devsecops"]
 tags: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
-wpId: 157176
-originalUrl: "https://vertigo.com.br/devsecops-protecao-contra-ransomware/"
-contentSource: "rest"
+featuredImage: "2026/02/devsecops-protecao-contra-ransomware.png"
 seo:
   title: "DevSecOps: a chave de proteção contra ataques ransomware - Vertigo"
   description: "Veja como a filosofia DevSecOps, presente nas soluções da Vertigo, pode salvar seus dados de ataques ransomware. Leia mais."
   canonical: "https://vertigo.com.br/devsecops-protecao-contra-ransomware/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
+  ogImage: "2026/02/devsecops-protecao-contra-ransomware.png"
   robots: "index, follow"
 ---
 
@@ -60,7 +58,7 @@ Como forma de aumentar a segurança e integridade das aplicações indica-se ins
 
 É muito comum funcionários de dentro da empresa serem os responsáveis por vazar informações sigilosas, como senha, tokens de API, trechos da aplicação em repositórios de código, arquivos de configuração ou registro.
 
-A Vertigo utiliza em seus projetos uma ótima solução para promover a segurança via containers e microsserviços através do Vault, ferramenta da [Hashicorp](/parcerias/hashicorp/). Através dessa solução, é possível proteger, armazenar e controlar rigidamente o acesso dos colaboradores aos tokens, senhas, certificados e chaves de criptografia para proteger segredos.
+A Vertigo utiliza em seus projetos uma ótima solução para promover a segurança via containers e microsserviços através do Vault, ferramenta da [Hashicorp](/parceiros/). Através dessa solução, é possível proteger, armazenar e controlar rigidamente o acesso dos colaboradores aos tokens, senhas, certificados e chaves de criptografia para proteger segredos.
 
 [**Pipeline CI/CD**](/o-que-e-um-pipeline-de-ci-cd-entenda/) **–** Ter uma cadeia das etapas de integração e entrega contínuas até que a versão final de um software seja disponibilizado é um componente crítico para proteger a sua empresa. Ao considerar a segurança dentro do pipeline, devemos nos concentrar em minimizar a superfície de ataques cibernéticos dentro da própria infraestrutura de desenvolvimento. Assim, garantimos que as verificações automatizadas e manuais ocorram conforme os vários estágios são executados.
 

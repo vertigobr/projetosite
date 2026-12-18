@@ -1,6 +1,7 @@
 ---
 title: "A evolução das APIs: a jornada de RPC a SOAP e XML"
-slug: "a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml"
+url: "/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
+lang: "pt"
 date: "2022-11-18T16:44:01"
 modified: "2022-11-18T16:44:01"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Sua empresa utiliza APIs? A realidade tecnológica dos dias atuais, nos tornam dependentes de aplicações interconectadas, que podem ser massivas e altamente complexas, mas também costumam ser construídas a partir de blocos de construção reutilizáveis. Chamamos cada um desses blocos de construção de Interface de Programação de Aplicações, também conhecido pelo termo “API”. Interagimos com […]"
 categories: ["apis"]
 tags: ["apis"]
-featuredImage: "/wp-content/uploads/2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "A história das APIs."
-wpId: 161504
-originalUrl: "https://vertigo.com.br/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
-contentSource: "rest"
 seo:
   title: "A evolução das APIs: a jornada de RPC a SOAP e XML - Vertigo"
   description: "Saiba a história das APIs e como elas são vitais para a melhoria do processo de integração das aplicações. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/a-evolucao-das-apis-a-jornada-de-rpc-a-soap-e-xml/"
-  ogImage: "/wp-content/uploads/2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/11/Historia_das_APIs_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 

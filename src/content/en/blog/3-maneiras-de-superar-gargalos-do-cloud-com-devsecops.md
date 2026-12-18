@@ -1,6 +1,7 @@
 ---
 title: "3 ways to overcome cloud bottlenecks with DevSecOps"
-slug: "3-maneiras-de-superar-gargalos-do-cloud-com-devsecops"
+url: "/en/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
+lang: "en"
 date: "2020-11-30T14:11:13"
 modified: "2020-11-30T14:11:13"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "You already know that DevSecOps means thinking about application infrastructure and security from the very beginning of the build, and also automating the creation and checking of certain security ports, preventing the DevOps workflow from declining. However, in parallel with the development of DevSecOps processes, the issue of cloud security ended up being left behind […]"
 categories: ["devsecops"]
 tags: ["automatizacao", "devops", "devsecops", "infraestrutura-como-codigo", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/11/blog-11.png"
-wpId: 5374
-originalUrl: "https://vertigo.com.br/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/11/blog-11.png"
 seo:
   title: "3 ways to overcome cloud bottlenecks with DevSecOps - Vertigo"
   description: "When you automate, deliver, and integrate DevSecOps into the developer workflow, you make cloud security accessible."
   canonical: "https://vertigo.com.br/en/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/"
-  ogImage: "/wp-content/uploads/2020/11/blog-11.png"
+  ogImage: "2020/11/blog-11.png"
   robots: "index, follow"
 ---
 
@@ -37,7 +34,7 @@ Given this scenario, finding the right tool to automate problem identification i
 ## 2\. Prevention is better than cure. 
 
 Many DevSecOps problems stem from a historically reactive security mindset, which aims to protect against external threats rather than prevent them internally. And this is absolutely true when we talk about cloud security.
-Now, with the emergence of [Infrastructure provisioning as code](/en/Infrastructure-as-code%3A-a-competitive-advantage-in-retail./)We can begin to shift this mindset toward a preventative approach that will not only put consistent protections in place, but also strengthen the infrastructure over time and save resources in the long run, as it prevents incorrect configurations from being deployed.
+Now, with the emergence of [Infrastructure provisioning as code](/en/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/)We can begin to shift this mindset toward a preventative approach that will not only put consistent protections in place, but also strengthen the infrastructure over time and save resources in the long run, as it prevents incorrect configurations from being deployed.
 However, to do this, policies need to be translated, applied, and delivered in code. In other words, governance automation needs to be translated into a common language, and security professionals and DevOps engineers need to be equipped with actionable solutions. 
 Applying policies at the code layer ensures that cloud security is performed consistently and allows it to scale across the environment over time, alleviating DevSecOps bottlenecks in the cloud.
 
@@ -50,10 +47,10 @@ The way you use this feedback will depend on the maturity of your cloud DevSecOp
 ## Conclusion
 
 When you automate, deliver, and integrate DevSecOps into the developer workflow, you make cloud security accessible to those who have the greatest impact on it, thus keeping your DevOps processes moving at full speed.
-Did you like it and want to know more about the subject? Count on us. Vertigo! We have a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/us/).
+Did you like it and want to know more about the subject? Count on us. Vertigo! We have a team of consultants specialized in delivering the perfect solution for companies and businesses seeking the advantages of DevSecOps culture in their projects. [contact](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/cloud-native-assessment/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -1,6 +1,7 @@
 ---
 title: "The importance of digital security and data privacy."
-slug: "a-importancia-da-seguranca-digital-e-da-privacidade-de-dados"
+url: "/en/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
+lang: "en"
 date: "2022-01-28T13:52:27"
 modified: "2022-01-28T13:52:27"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Have you considered the importance of a digital security and data privacy strategy for your project? The world is increasingly connected and globalized, internet access is becoming more widespread, and many people feel that privacy has become impossible, difficult to achieve. Brazil has suffered constant cyberattack attempts in recent months, and the numbers are quite […]"
 categories: ["devsecops", "hashicorp", "transformacao-digital"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+featuredImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
 featuredImageAlt: "A importância da segurança e privacidade de dados."
-wpId: 157927
-originalUrl: "https://vertigo.com.br/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The importance of digital security and data privacy."
   description: "Do you know the importance of digital security and data protection for your company? See how to protect yourself. Read more on our blog!"
   canonical: "https://vertigo.com.br/en/a-importancia-da-seguranca-digital-e-da-privacidade-de-dados/"
-  ogImage: "/wp-content/uploads/2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
+  ogImage: "2022/01/importancia_da_seguranca_digital_e_privacidade_de_dados.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ Have you considered the importance of a digital security and data privacy strate
 
 Brazil has suffered constant cyberattack attempts in recent months, and the numbers are quite worrying. In the first half of 2021 alone, there were more than 16,2 billion attempted virtual attacks, according to a survey by [Fortinet](https://www.fortinet.com/br/corporate/about-us/newsroom/press-releases/2021/brasil-sofre-mais-16-2-bilhoes-tentativas-ataques-ciberneticos-na-primeira-metade-2021).
 
-These alarming numbers serve as a warning and reinforce the need for companies to invest in [DevSecOps strategies](/en/devsecops-5-steps-to-implement/) as part of their digital security policy.
+These alarming numbers serve as a warning and reinforce the need for companies to invest in [DevSecOps strategies](/en/devsecops-5-passos-para-implementar/) as part of their digital security policy.
 
 Concern about data privacy is becoming increasingly relevant around the world, which led to the creation of International Data Privacy Day, celebrated on January 28th, with various technology companies carrying out informative actions on data protection methods, policies, and necessary precautions in network environments.
 
@@ -36,8 +33,8 @@ Good reading.
 
 **Read more**
 
-- [Discover the difference between DevOps, DevSecOps, and NetOps.](/en/Discover-the-difference-between-DevOps--DevSecOps--and-NetOps./)
-- [3 ways to overcome cloud bottlenecks with DevSecOps](/en/3-ways-to-overcome-cloud-bottlenecks-with-DevSecOps/)
+- [Discover the difference between DevOps, DevSecOps, and NetOps.](/en/descubra-a-diferenca-entre-devops-devsecops-netops/)
+- [3 ways to overcome cloud bottlenecks with DevSecOps](/en/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/)
 
 ## Large companies are vulnerable to hacker attacks.
 
@@ -63,13 +60,13 @@ The Brazilian company JBS was the victim of ransomware attacks and [paid a ranso
 
 Many of these attacks originate from flaws in companies' security policies, which need to define a clear digital security strategy and often encounter difficulties such as the inability to protect dynamic environments and face obstacles when reviewing software security methods.
 
-Companies seeking Digital Transformation and considering a good [DevSecOps](/en/devsecops-ransomware-protection/) strategy need [to break down monolithic systems](/en/the-advantages-of-microservices-architecture/) to accelerate innovation and eliminate the difficulty of dealing with containers. It's necessary to address the lack of visibility and the sharing of secrets between teams, implementing restrictions and access based on the employee's role.
+Companies seeking Digital Transformation and considering a good [DevSecOps](/en/devsecops-protecao-contra-ransomware/) strategy need [to break down monolithic systems](/en/as-vantagens-da-arquitetura-de-microsservicos/) to accelerate innovation and eliminate the difficulty of dealing with containers. It's necessary to address the lack of visibility and the sharing of secrets between teams, implementing restrictions and access based on the employee's role.
 
 But where to begin? See below.
 
 ## Hashicorp Vault: Data privacy and protection for your project.
 
-It is possible to implement digital security solutions intelligently and through established companies in the market. Vertigo Tecnologia has within its portfolio of services and products the [Hashicorp Vault](/en/partnerships/hashicorp/) , a solution focused on the security and management of confidential data.
+It is possible to implement digital security solutions intelligently and through established companies in the market. Vertigo Tecnologia has within its portfolio of services and products the [Hashicorp Vault](/en/parceiros/) , a solution focused on the security and management of confidential data.
 
 **Discover some of the advantages and features of Hashicorp Vault:**
 
@@ -103,7 +100,7 @@ In this way, the solution allows organizations to simplify the management of the
 
 ## Vertigo Tecnologia specializes in digital security strategies.
 
-Implementing digital security for your company is an important step and should be taken with great care; therefore, choosing an implementer with technical expertise and who is an official partner of [Hashicorp](/en/partnerships/hashicorp/) solutions is fundamental.
+Implementing digital security for your company is an important step and should be taken with great care; therefore, choosing an implementer with technical expertise and who is an official partner of [Hashicorp](/en/parceiros/) solutions is fundamental.
 
 Vertigo Tecnologia has been operating in the technology market for over 20 years, acting as a key partner in building robust data protection strategies through its solutions.
 
@@ -111,4 +108,4 @@ Want to protect your project data while ensuring security and efficiency? Talk t
 
 **Read also**
 
-- [How can DevSecOps culture help in the process of adapting to the LGPD (Brazilian General Data Protection Law)?](/en/How-can-Devsecops-culture-help-in-the-process-of-adapting-to-the-LGPD-%28Brazilian-General-Data-Protection-Law%29/)
+- [How can DevSecOps culture help in the process of adapting to the LGPD (Brazilian General Data Protection Law)?](/en/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/)

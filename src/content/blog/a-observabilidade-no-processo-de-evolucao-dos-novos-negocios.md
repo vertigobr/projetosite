@@ -1,6 +1,7 @@
 ---
 title: "A observabilidade no processo de evolução dos novos negócios"
-slug: "a-observabilidade-no-processo-de-evolucao-dos-novos-negocios"
+url: "/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/"
+lang: "pt"
 date: "2020-08-28T16:42:48"
 modified: "2020-08-28T16:42:48"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O crescimento acelerado das aplicações com arquiteturas de microsserviços e distribuição em nuvens exigiu que a observabilidade ganhasse destaque nos últimos anos, apesar de não se tratar de um conceito novo. Mais do que apenas se preocupar com a disponibilidade, a observabilidade diz respeito à exposição de dados e ao fácil acesso às informações. Algo […]"
 categories: ["observabilidade"]
 tags: ["monitorar-performance", "observabilidade", "ti-moderna", "ti-tradicional"]
-featuredImage: "/wp-content/uploads/2020/08/01-Observabilidade_blog.png"
-wpId: 5128
-originalUrl: "https://vertigo.com.br/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/"
-contentSource: "rest"
+featuredImage: "2020/08/01-Observabilidade_blog.png"
 seo:
   title: "A observabilidade no processo de evolução dos novos negócios - Vertigo"
   description: "A observabilidade é um conceito importante para quem trabalha na área de infraestrutura de TI, mas sobretudo para os times que entregam releases de software"
   canonical: "https://vertigo.com.br/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/"
-  ogImage: "/wp-content/uploads/2020/08/01-Observabilidade_blog.png"
+  ogImage: "2020/08/01-Observabilidade_blog.png"
   robots: "index, follow"
 ---
 
@@ -56,7 +54,7 @@ A monitoração de uma TI tradicional se apoia tipicamente sobre três pilares:�
 2. **Métricas:** são valores medidos periodicamente que mostram um total ou percentual de falha de funcionalidades da sua aplicação ou servidores. Com a construção de séries temporais deste tipo aprende-se sobre o comportamento e saúde dos sistemas.
 3. **Tracing:** são uma forma de acompanhar todo o fluxo de execução de um sistema distribuído. Cada trace possui uma identificação e uma marcação de tempo. Quando bem implantada, uma estratégia de tracing distribuído, traz à tona uma visão das dependências e comportamento de um sistema em tempo de execução, além de revelar o quanto o cadastro de ICs no CMDB está defasado.
 
-![](/wp-content/uploads/2020/08/Sem-titulo-768x468-1.png)
+![](../../assets/img/2020/08/Sem-titulo-768x468-1.png)
 
 Porém, esses dados são coletados e analisados de forma completamente desconexa e com ferramentas separadas. A TI tradicional abdica de todo o contexto do evento e relega “ao leitor” a missão, praticamente impossível, de recompor as circunstâncias a partir destes dados.
 
@@ -71,7 +69,7 @@ No mais, encontramos alguns problemas com relação a esses elementos, como por 
 
 Porém, quando falamos de observabilidade, é desejável que todos esses dados coletados sejam analisados dentro do contexto dos eventos, pois logs, métricas e traces, apesar de serem componentes essenciais, perdem quase todo seu valor quando dissociados. Assim, é fundamental perseguir modelos e soluções que preservem este valor e não apenas a capacidade de armazenagem de uma quantidade bruta de dados.
 
-![](/wp-content/uploads/2020/08/qq-768x369-1.png)
+![](../../assets/img/2020/08/qq-768x369-1.png)
 
 ## O caminho para a evolução dos negócios
 
@@ -85,6 +83,6 @@ Gostou do nosso conteúdo? Quer saber mais sobre observabilidade e como ela pode
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

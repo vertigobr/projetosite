@@ -1,6 +1,7 @@
 ---
 title: "Como utilizar DevOps para aumentar a produtividade do seu time de TI"
-slug: "como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti"
+url: "/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
+lang: "pt"
 date: "2018-08-01T14:22:48"
 modified: "2026-02-02T20:37:26"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Dar agilidade nas entregas das demandas que ocorrem entre os profissionais da Tecnologia da Informação. Esse é um dos principais objetivos do DevOps. A prática vem para otimizar o trabalho de desenvolvedores de software e profissionais de operação e infra. É assim, com profissionais de desenvolvimento e infraestrutura trabalhando com objetivos em comum, que os […]"
 categories: ["blog", "devops"]
 tags: ["como-devops-pode-me-ajudar", "devops", "pratica-devops"]
-featuredImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
-wpId: 2607
-originalUrl: "https://vertigo.com.br/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
-contentSource: "rest"
+featuredImage: "2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
 seo:
   title: "Como utilizar DevOps para aumentar a produtividade do seu time de TI?"
   description: "Dar agilidade nas entregas das demandas que ocorrem entre os profissionais da Tecnologia da Informação. Esse é um dos principais objetivos do DevOps. A prática vem para otimizar o trabalho de desenvolvedores de software e profissionais de operação e infra. Veja mais sobre o assunto!"
   canonical: "https://vertigo.com.br/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti/"
-  ogImage: "/wp-content/uploads/2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
+  ogImage: "2026/02/como-utilizar-devops-para-aumentar-produtividade-do-seu-time-de-ti.jpg"
   robots: "index, follow"
 ---
 
@@ -86,6 +84,5 @@ Além disso, com **DevOps** é necessário que as empresas invistam em conhecime
 
 Fique por dentro dos artigos do nosso blog e assine nossa newsletter. Para isso, basta você rolar essa página até embaixo. Fique a vontade também para comentar abaixo e em nossas redes sociais. Temos um material para você! **Clicando na imagem abaixo você confere as potencialidades do Docker EE e ainda vê um super case da seguradora MetLife.** Boa proveito!
 
-[![](/wp-content/uploads/2019/01/Reduza-custos-de-TI-CTA.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee)
 
 Até mais!

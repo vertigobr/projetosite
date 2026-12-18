@@ -1,6 +1,7 @@
 ---
 title: "Banking Workflows and Platform Engineering: Efficiency and Scalability in the Financial Sector"
-slug: "workflows-bancarios-e-platform-engineering-no-setor-financeiro"
+url: "/en/workflows-bancarios-e-platform-engineering-no-setor-financeiro/"
+lang: "en"
 date: "2025-01-29T09:50:55"
 modified: "2026-02-02T20:44:40"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "As banks face pressure for greater efficiency, service personalization, and regulatory compliance, banking workflows are emerging as central elements for successful operations. These structured flows not only connect systems, people, and processes, but also ensure that each step is executed consistently, securely, and in compliance with regulations. In this context, Platform Engineering stands out as […]"
 categories: ["platform-engineering"]
 tags: ["platform-engineering", "setor-financeiro", "veecode"]
-featuredImage: "/wp-content/uploads/2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
-wpId: 165685
-originalUrl: "https://vertigo.com.br/workflows-bancarios-e-platform-engineering-no-setor-financeiro/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
 seo:
   title: "Banking Workflows and Platform Engineering in the Financial Sector"
   description: "Understand how platform engineering can optimize banking workflows within the financial sector. Read our article and learn more!"
   canonical: "https://vertigo.com.br/en/workflows-bancarios-e-platform-engineering-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
+  ogImage: "2026/02/workflows-bancarios-e-platform-engineering-no-setor-financeiro.webp"
   robots: "index, follow"
 ---
 
@@ -41,11 +38,11 @@ These workflows ensure that tasks are performed efficiently, safely, and in comp
 
 A common example is opening a bank account, which includes steps such as submitting documents, identity verification, credit analysis, and approval. Another relevant example is loan processing, which involves application, data validation, risk assessment, and disbursement of funds.
 
-Despite being essential, many banking workflows still face challenges, such as reliance on legacy systems, manual processes, and a lack of flexibility. This is where [**Platform Engineering**](/en/Journey-to-the-cloud-with-Veecode-platform-and-Kong-Gateway/) comes in.
+Despite being essential, many banking workflows still face challenges, such as reliance on legacy systems, manual processes, and a lack of flexibility. This is where [**Platform Engineering**](/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/) comes in.
 
 ## What is Platform Engineering and what is its role in banking workflows?
 
-Platform Engineering refers to the construction and management of internal technological platforms that integrate different systems and provide a standardized foundation for automating and optimizing banking workflows. These platforms create a scalable, efficient, and secure environment, essential for handling the volume and complexity of modern [**financial operations**](/en/financial-sector-graph-database/).
+Platform Engineering refers to the construction and management of internal technological platforms that integrate different systems and provide a standardized foundation for automating and optimizing banking workflows. These platforms create a scalable, efficient, and secure environment, essential for handling the volume and complexity of modern [**financial operations**](/en/banco-de-dados-grafos-setor-financeiro/).
 
 #### **How does Platform Engineering Impact Banking Workflows?**
 
@@ -55,7 +52,7 @@ Furthermore, Platform Engineering ensures regulatory compliance by integrating p
 
 ## How do Banking Workflows and Platform Engineering work together?
 
-Integrating banking workflows with [**Platform Engineering**](/en/Platform-engineering%3A-5-advantages-for-the-insurance-sector./) transforms how banks and financial institutions operate. Process automation is one of the main benefits, as it allows for the digitization of repetitive tasks and increases efficiency. Furthermore, connectivity between legacy and modern systems facilitates integration and improves process flow.
+Integrating banking workflows with [**Platform Engineering**](/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/) transforms how banks and financial institutions operate. Process automation is one of the main benefits, as it allows for the digitization of repetitive tasks and increases efficiency. Furthermore, connectivity between legacy and modern systems facilitates integration and improves process flow.
 
 Optimized workflows on robust platforms also allow for greater operational scalability, handling transaction peaks without compromising quality. Another advantage is the improved customer experience, with faster and more personalized processes.
 
@@ -119,7 +116,7 @@ Ensure that processes and platforms meet data protection and compliance requirem
 
 ## VeeCode Platform: Modernizing Banking Workflows with Platform Engineering
 
-VeeCode [**Platform is a Platform Engineering solution**](/en/Veecode-platform/) designed to simplify and optimize operations in regulated and complex sectors, such as finance. Similar to the insurance industry, banks face challenges related to integrating legacy systems, regulatory compliance, and the need for agile innovation. In this context, VeeCode Platform stands out as an essential tool for modernizing banking workflows, promoting efficiency, scalability, and innovation.
+VeeCode [**Platform is a Platform Engineering solution**](/en/veecode-platform/) designed to simplify and optimize operations in regulated and complex sectors, such as finance. Similar to the insurance industry, banks face challenges related to integrating legacy systems, regulatory compliance, and the need for agile innovation. In this context, VeeCode Platform stands out as an essential tool for modernizing banking workflows, promoting efficiency, scalability, and innovation.
 
 With a robust infrastructure and pre-configured intelligent features, the VeeCode Platform significantly reduces the workload of technical teams when integrating APIs and migrating legacy systems.
 
@@ -127,7 +124,7 @@ These features are essential for automating and optimizing banking workflows, su
 
 The platform offers a self-service environment, aligned with DevOps best practices, that allows financial institutions to quickly implement automations and new functionalities.
 
-Furthermore, its compatibility with [**Open Source solutions**](/en/solutions/) such as Kubernetes, AWS, and HashiCorp facilitates integration with technologies already used by banks, making banking workflows more agile and resilient.
+Furthermore, its compatibility with [**Open Source solutions**](/en/solucoes/) such as Kubernetes, AWS, and HashiCorp facilitates integration with technologies already used by banks, making banking workflows more agile and resilient.
 
 In the financial sector, where operational efficiency and trust are indispensable, the VeeCode Platform provides the necessary foundation to overcome technological barriers, offer innovative services, and ensure customer satisfaction in a highly competitive market.
 
@@ -143,4 +140,4 @@ If your financial institution is looking for a complete solution to transform AP
 
 With robust support from tools like Kong Gateway and an APIOps-centric approach, the VeeCode Platform ensures efficiency, security, and scalability, helping your team deliver value quickly and with excellence.
 
-Contact **[Vertigo Tecnologia](/en/us/)** and discover how the VeeCode Platform can accelerate innovation in your organization. The change starts now. Talk to us and explore all the possibilities!
+Contact **[Vertigo Tecnologia](/en/contato/)** and discover how the VeeCode Platform can accelerate innovation in your organization. The change starts now. Talk to us and explore all the possibilities!

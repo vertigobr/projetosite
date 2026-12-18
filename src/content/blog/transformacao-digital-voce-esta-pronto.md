@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital – Você está pronto?"
-slug: "transformacao-digital-voce-esta-pronto"
+url: "/transformacao-digital-voce-esta-pronto/"
+lang: "pt"
 date: "2018-04-24T13:21:35"
 modified: "2018-04-24T13:21:35"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Transformação Digital é um dos termos mais quentes do mundo corporativo, no momento. O vocábulo significa um movimento pelo qual empresas utilizam tecnologia para inovar,  reinventar seus modelos de negócio e crescer exponencialmente. Essa ação implica em mudanças estruturais, em termos de infraestrutura e software, mas também em profundas mudanças culturais. Não existe um Checklist […]"
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["devops", "integracao-de-sistemas", "plataformas-digitais", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/04/transformacao-digital-voce-esta-pronto.jpg"
-wpId: 2420
-originalUrl: "https://vertigo.com.br/transformacao-digital-voce-esta-pronto/"
-contentSource: "rest"
+featuredImage: "2018/04/transformacao-digital-voce-esta-pronto.jpg"
 seo:
   title: "Transformação Digital - Você está pronto para o presente?"
   description: "O conceito de Transformação Digital surge em um momento de super empoderamento do consumidor. Eu, você e possivelmente até sua avó, somos muito mais criteriosos no momento da compra de produtos e serviços. Nós pesquisamos e questionamos muito antes de decidir qual produto ou serviço vamos comprar."
   canonical: "https://vertigo.com.br/transformacao-digital-voce-esta-pronto/"
-  ogImage: "/wp-content/uploads/2018/04/transformacao-digital-voce-esta-pronto.jpg"
+  ogImage: "2018/04/transformacao-digital-voce-esta-pronto.jpg"
   robots: "index, follow"
 ---
 
@@ -32,7 +30,7 @@ O conceito de **Transformação Digital** surge em um momento de super empoderam
 
 A internet nos deu a rédea do processo de compra. O mundo está mudando muito rápido e os consumidores do futuro serão ainda mais exigentes do que os de hoje. Em breve, a geração dos nativos digitais – a chamada Geração Z – será a maioria da população economicamente ativa e esse grupo não diferencia a vida online e offline. Com essas considerações, surgiu o norte da Transformação Digital: **A experiência do usuário** (Customer Experience).
 
-![](/wp-content/uploads/2018/04/Plataforma-Digital-Portal-x-Intranet-x-Mobile-min-1024x683-1.jpg)
+![](../../assets/img/2018/04/Plataforma-Digital-Portal-x-Intranet-x-Mobile-min-1024x683-1.jpg)
 
 ### **Muito além do Customer Experience**
 
@@ -90,7 +88,7 @@ Ao planejar, é preciso estar atento a quais negócios e cenários de planejamen
 
 Nesse quesito as [**plataformas digitais**](/plataforma-digital-portal-intranet-mobile/) são as protagonistas. CIOs devem dar atenção redobrada à elas. Elas são uma das principais ferramentas para criar valor para os funcionários, clientes e parceiros.
 
-Elas precisam ter uma interface amigável e atrativa para os clientes. Criar um ambiente desse tipo não é simples, caso não se tenha [a ferramenta certa](/liferay/). Os CIOs devem criar uma equipe multidisciplinar, focada para fortalecer a estratégia de plataformas digitais e identificar táticas potenciais de monetização e impactos sobre o risco.
+Elas precisam ter uma interface amigável e atrativa para os clientes. Criar um ambiente desse tipo não é simples, caso não se tenha [a ferramenta certa](/tag/liferay/). Os CIOs devem criar uma equipe multidisciplinar, focada para fortalecer a estratégia de plataformas digitais e identificar táticas potenciais de monetização e impactos sobre o risco.
 
 ### **4 – Evolua a arquitetura de negócios**
 

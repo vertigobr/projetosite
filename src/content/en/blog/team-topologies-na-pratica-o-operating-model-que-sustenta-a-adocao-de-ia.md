@@ -1,6 +1,7 @@
 ---
 title: "Team Topologies in practice: the operating model that supports the adoption of AI."
-slug: "team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia"
+url: "/en/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/"
+lang: "en"
 date: "2026-08-25T12:52:22"
 modified: "2026-09-10T13:36:24"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Redesigning squads and platforms solves the first bottleneck any company at scale faces when investing in AI: coordination between teams no longer consumes time that should be spent on delivery. But clear boundaries and well defined interaction modes, on their own, still don't answer a question that arises as soon as Team Topologies is applied: […]"
 categories: ["ia", "team-topologies"]
 tags: ["ia", "team-topologies"]
-featuredImage: "/wp-content/uploads/2026/08/Team-Topologies-na-pratica.jpg"
+featuredImage: "2026/08/Team-Topologies-na-pratica.jpg"
 featuredImageAlt: "Team Topologies na prática: o operating model que sustenta a adoção de IA"
-wpId: 169926
-originalUrl: "https://vertigo.com.br/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Team Topologies in Practice: AI Operating Model | Vertigo"
   description: "Team Topologies redesigns squads. The Vertigo module transforms this redesign into an AI operating model that the company uses every day."
   canonical: "https://vertigo.com.br/en/team-topologies-na-pratica-o-operating-model-que-sustenta-a-adocao-de-ia/"
-  ogImage: "/wp-content/uploads/2026/08/Team-Topologies-na-pratica.jpg"
+  ogImage: "2026/08/Team-Topologies-na-pratica.jpg"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ Redesigning squads and platforms solves the first bottleneck any company at scal
 
 ## **From redesigning squads to AI operating models**
 
-Once the boundaries between squads, platforms, and enabling teams are defined, the next challenge shifts from structural to operational. The question changes from "who does what" to "how do AI decisions flow between these teams without recreating the same coordination bottleneck that **[Team Topologies](/en/Team-topologies%3A-the-forgotten-prerequisite-for-scaling-IA./)** just solved?"
+Once the boundaries between squads, platforms, and enabling teams are defined, the next challenge shifts from structural to operational. The question changes from "who does what" to "how do AI decisions flow between these teams without recreating the same coordination bottleneck that **[Team Topologies](/en/team-topologies-o-pre-requisito-esquecido-para-escalar-ia/)** just solved?"
 
 ### **Clearly defined team boundaries are not enough without a clear decision-making process regarding AI.**
 
@@ -62,7 +59,7 @@ The journey begins with the **[Vertigo AI Maturity Model (VAIM)](https://diagnos
 
 ### **How to take the next step with Vertigo**
 
-For leaders who have already completed team redesigns or are considering the Masterclass as an entry point, the next step is to understand how the operating model applies to the specific reality of their operation. Talk to our **[sales team](/en/us)** ; we're ready to answer your questions.
+For leaders who have already completed team redesigns or are considering the Masterclass as an entry point, the next step is to understand how the operating model applies to the specific reality of their operation. Talk to our **[sales team](/en/contato/)** ; we're ready to answer your questions.
 
 ## **FAQ**
 

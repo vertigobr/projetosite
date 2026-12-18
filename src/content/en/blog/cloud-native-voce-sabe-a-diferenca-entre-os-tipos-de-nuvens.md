@@ -1,6 +1,7 @@
 ---
 title: "Cloud Native: Do you know the difference between the types of clouds?"
-slug: "cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens"
+url: "/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
+lang: "en"
 date: "2022-01-13T15:42:20"
 modified: "2022-01-13T15:42:20"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Cloud Native solutions are becoming increasingly widespread in the technology market. Many applications benefit from cloud based infrastructure, making it nearly impossible to think about Digital Transformation without a dynamically allocated environment. We highlight, in a simple and objective way, 4 types of clouds, clearly demonstrating how each one differs, with their main characteristics and […]"
 categories: ["cloud-native"]
 tags: ["cloud-native"]
-featuredImage: "/wp-content/uploads/2022/01/cloud_native_4_tipos_de_nuvem.png"
+featuredImage: "2022/01/cloud_native_4_tipos_de_nuvem.png"
 featuredImageAlt: "4 tipos de nuvem"
-wpId: 157913
-originalUrl: "https://vertigo.com.br/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud Native: Do you know the difference between the types of clouds?"
   description: "Cloud Native: Are you familiar with the 4 types of cloud solutions and which one to apply? Access the blog and read the full article."
   canonical: "https://vertigo.com.br/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
-  ogImage: "/wp-content/uploads/2022/01/cloud_native_4_tipos_de_nuvem.png"
+  ogImage: "2022/01/cloud_native_4_tipos_de_nuvem.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +31,7 @@ Good reading.
 
 **Learn more**
 
-- [Boost your business: 5 tips for serving customers via chatbots](/en/Boost-your-business%3A-5-tips-for-serving-customers-via-chatbots/)
+- [Boost your business: 5 tips for serving customers via chatbots](/en/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/)
 
 ## See 4 types of cloud
 
@@ -98,8 +95,8 @@ Digital transformation and cloud-native structures are increasingly present in t
 
 We have been operating in the technology market for over 20 years, partnering with companies in the public and private sectors, implementing the best solutions and acting as a right-hand partner to leading companies in the IT segment.
 
-Looking to implement [cloud-native solutions](/en/solutions/cloud_native/) with greater security and reliability? Get in touch; our team of experts is ready to help your company achieve Digital Transformation.
+Looking to implement [cloud-native solutions](/en/solucoes/) with greater security and reliability? Get in touch; our team of experts is ready to help your company achieve Digital Transformation.
 
 **Read also**
 
-- [ChatOps: Optimizing DevOps via Chatbots](/en/Chatbots-optimizing-DevOps-via-chatbots/)
+- [ChatOps: Optimizing DevOps via Chatbots](/en/chatops-otimizando-o-devops-via-chatbots/)

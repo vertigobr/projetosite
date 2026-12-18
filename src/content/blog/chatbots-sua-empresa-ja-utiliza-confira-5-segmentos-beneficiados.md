@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados"
-slug: "chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados"
+url: "/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
+lang: "pt"
 date: "2022-03-17T11:45:53"
 modified: "2026-02-02T20:36:44"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Empresas com atendimento de qualidade costumam se destacar em meio a grande concorrência do mercado e os chatbots aparecem como um excelente recurso para automatizar tarefas repetitivas e melhorar o relacionamento com o seu público. Implementar a automação por meio de APIs de chatbots é um dos principais mecanismos de atendimento para realizar a automação […]"
 categories: ["chatbot"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
-wpId: 160205
-originalUrl: "https://vertigo.com.br/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
-contentSource: "rest"
+featuredImage: "2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
 seo:
   title: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados - Vertigo"
   description: "Chatbots: sua empresa já utiliza? Confira 5 segmentos beneficiados pela solução que utiliza IA em sua rotina. Leia mais."
   canonical: "https://vertigo.com.br/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados/"
-  ogImage: "/wp-content/uploads/2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
+  ogImage: "2026/02/chatbots-sua-empresa-ja-utiliza-confira-5-segmentos-beneficiados.jpeg"
   robots: "index, follow"
 ---
 
@@ -96,7 +94,7 @@ Agora o cidadão tem acesso a informações sobre orientações de saúde públi
 
 ## A Vertigo é especialista na solução em chatbots para diversos segmentos
 
-A Vertigo atua há mais de 20 anos implementando soluções inteligentes junto a empresas do setor público e privado. Nesse período, firmou grandes parcerias de sucesso, sendo uma delas a [Take Blip](/parcerias/take-blip/), especialistas em serviços de chatbots.
+A Vertigo atua há mais de 20 anos implementando soluções inteligentes junto a empresas do setor público e privado. Nesse período, firmou grandes parcerias de sucesso, sendo uma delas a [Take Blip](/parceiros/), especialistas em serviços de chatbots.
 
 A sua empresa deseja reduzir custos, otimizar processos e automatizar a comunicação com os clientes? A implementação de chatbots faz parte da estratégia de Transformação Digital para alavancar seus resultados.
 

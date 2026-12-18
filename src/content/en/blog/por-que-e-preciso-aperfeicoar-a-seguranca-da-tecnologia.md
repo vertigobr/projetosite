@@ -1,6 +1,7 @@
 ---
 title: "Why is it necessary to improve technology security?"
-slug: "por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia"
+url: "/en/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
+lang: "en"
 date: "2021-05-06T11:29:00"
 modified: "2021-05-06T11:29:00"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "The multicloud environment has made human management even more complex. Transformation The adoption of cloud native technologies accelerated sharply in the last year due to the COVID 19 pandemic. This movement shows that special attention needs to be paid to the security of the technology. Ultimately, the level of complexity of DevOps has some disadvantages. […]"
 categories: ["devops"]
 tags: ["devops", "devsecops", "multicloud", "seguranca-da-tecnologia", "transformacao-digital", "vault"]
-featuredImage: "/wp-content/uploads/2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
-wpId: 5522
-originalUrl: "https://vertigo.com.br/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
 seo:
   title: "Why is it necessary to improve technology security? - Vertigo"
   description: "A great solution for improving technology security in your IT is Vault, a Hashicorp tool used in projects by Vertigo."
   canonical: "https://vertigo.com.br/en/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/"
-  ogImage: "/wp-content/uploads/2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
+  ogImage: "2021/05/seguranca-da-tecnologia-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
-The multicloud environment has made human management even more complex. [Transformation](/en/Traditional-IT-can-be-an-enemy-of-digital-transformation./) The adoption of cloud-native technologies accelerated sharply in the last year due to the COVID-19 pandemic. This movement shows that special attention needs to be paid to the security of the technology.
+The multicloud environment has made human management even more complex. [Transformation](/en/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/) The adoption of cloud-native technologies accelerated sharply in the last year due to the COVID-19 pandemic. This movement shows that special attention needs to be paid to the security of the technology.
 Ultimately, the level of complexity of DevOps has some disadvantages. Integrations via APIs and web services are creating loopholes in firewalls. Intrusion detection systems are failing, and vulnerability scanners are missing real-time changes in production and pre-production environments.
 **These gaps demonstrate how multicloud renders the traditional security approach insufficient.** These models are no longer able to meet the needs of DevSecOps and C-Level teams, leaving the door open for dangerous loopholes.
 Companies that adopt DevOps understand that they need to integrate security into their work processes collaboratively. They recognize the need for change to empower their developers to find and fix security flaws earlier.
@@ -52,7 +49,7 @@ Scanning the pre-production environment is important for detecting vulnerabiliti
 - New vulnerabilities may be identified after deployment;
 - Cloud-native stacks can build or update containers in real time, creating configurations that differ from those in testing and pre-production.
 
-**What connects all these points is the lack of context. If vulnerability scanners can't capture all the changes in an environment,** [DevSecOps](/en/Discover-the-difference-between-DevOps--DevSecOps--and-NetOps./) teams won't have a complete understanding of their exposure and vulnerability.
+**What connects all these points is the lack of context. If vulnerability scanners can't capture all the changes in an environment,** [DevSecOps](/en/descubra-a-diferenca-entre-devops-devsecops-netops/) teams won't have a complete understanding of their exposure and vulnerability.
 
 ### Bottleneck between traditional security tools and DevOps.
 
@@ -110,10 +107,10 @@ A great solution for improving your IT security is... **Vault, a Hashicorp tool 
 - **Secure with any identity:** It allows the use of any trusted identity provider.
 
 By using this solution, Vertigo can support public clouds, private data centers, and a wide variety of endpoint applications.
-Did you like our content? **Want to learn more about how Vault can help improve security in your organization?** [Contact us](/en/us/) Talk to one of our specialists! We'll be happy to help you with your challenge.
+Did you like our content? **Want to learn more about how Vault can help improve security in your organization?** [Contact us](/en/contato/) Talk to one of our specialists! We'll be happy to help you with your challenge.
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

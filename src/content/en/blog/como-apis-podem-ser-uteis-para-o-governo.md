@@ -1,6 +1,7 @@
 ---
 title: "The Government and its APIs"
-slug: "como-apis-podem-ser-uteis-para-o-governo"
+url: "/en/como-apis-podem-ser-uteis-para-o-governo/"
+lang: "en"
 date: "2018-03-12T15:00:39"
 modified: "2026-02-02T20:36:55"
 status: "publish"
@@ -8,24 +9,20 @@ author: "admin"
 excerpt: "Connectivity is truly impressive and is becoming increasingly widespread throughout the world. Through it, we can buy, publish, comment, and perform so many other functions that facilitate our personal and professional routines, virtually. We do this from anywhere, whether from our computer or mobile devices. Government APIs give us access to some interesting data, as […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-e-governo", "api-federal", "api-governo-federal", "carioca-digital", "educacao", "transparencia"]
-featuredImage: "/wp-content/uploads/2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
-wpId: 567
-originalUrl: "https://vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo-1.png"
 seo:
   title: "The Government and its APIs - They are also useful for the public sector!"
   description: "With advancements in information technology within the private sector, we can highlight some government APIs that utilize interesting data that can aid in the strategic planning of society and businesses. Learn all about it here!"
   canonical: "https://vertigo.com.br/en/como-apis-podem-ser-uteis-para-o-governo/"
-  ogImage: "/wp-content/uploads/2026/02/como-apis-podem-ser-uteis-para-o-governo.png"
+  ogImage: "2026/02/como-apis-podem-ser-uteis-para-o-governo.png"
   robots: "index, follow"
 ---
 
 Connectivity is truly impressive and is becoming increasingly widespread throughout the world. Through it, we can buy, publish, comment, and perform so many other functions that facilitate our personal and professional routines, virtually. We do this from anywhere, whether from our computer or mobile devices. **Government APIs** give us access to some interesting data, as we will see examples throughout this content.
 
-["What is an API: Understand it in a simple way" Learn the concept once and for all](/en/What-is-API-Understand-it-in-a-simple-way./)
+["What is an API: Understand it in a simple way" Learn the concept once and for all](/en/o-que-e-api-entenda-de-uma-maneira-simples/)
 
-We've already talked about APIs on our blog, and if you've read it, you already know the concept behind this technology. APIs are responsible for interconnecting various websites and web services, as well as promoting the use of mobile *apps* . Increasingly, the private sector is adopting [APIs for B2C and B2B](/en/the-value-of-APIs-for-retail/).
+We've already talked about APIs on our blog, and if you've read it, you already know the concept behind this technology. APIs are responsible for interconnecting various websites and web services, as well as promoting the use of mobile *apps* . Increasingly, the private sector is adopting [APIs for B2C and B2B](/en/o-valor-das-apis-para-o-varejo/).
 
 *Subscribe to our blog to be notified when we publish content like this!*
 
@@ -75,12 +72,12 @@ Do you realize all the potential that an API can provide? They open up possibili
 
 How about learning more about this? Below we'll list some essential resources for understanding APIs. See below.
 
-- [Public or private API, how to tell?](/en/public-or-private-API---how-to-know)
-- [API Gateway or API Manager?](/en/API-gateway-or-API-management)
-- [The Value of APIs for Retail](/en/the-value-of-APIs-for-retail)
+- Public or private API, how to tell?
+- [API Gateway or API Manager?](/en/api-gateway-ou-api-management/)
+- [The Value of APIs for Retail](/en/o-valor-das-apis-para-o-varejo/)
 
 Feel free to comment on the content presented in the box below. How about learning even more? **Download our paper and see how an API Strategy can help create a 360-degree view of the customer and radically impact company results.**
 
-[![](/wp-content/uploads/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Criando uma Visao Unica CTA](../../../assets/img/2018/09/Criando-uma-Visao-Unica-CTA.png)](https://materiais.vertigo.com.br/ebook-criando-uma-visao-unica-do-cliente-usando-apis?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *

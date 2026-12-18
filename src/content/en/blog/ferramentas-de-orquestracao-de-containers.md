@@ -1,6 +1,7 @@
 ---
 title: "Container orchestration tools: how to choose?"
-slug: "ferramentas-de-orquestracao-de-containers"
+url: "/en/ferramentas-de-orquestracao-de-containers/"
+lang: "en"
 date: "2019-01-30T10:37:48"
 modified: "2019-01-30T10:37:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In this article, we will compare the features of the three most popular container orchestration tools: Docker, Kubernetes, and Openshift . To do this, we will address both the \"bright side\" and the \"dark side\" of these technologies that are competing inch by inch to stand out in the corporate market. Therefore, if you are […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["docker", "docker-ee", "docker-swarm", "ferramentas-de-orquestracao-de-containers", "kubernetes"]
-featuredImage: "/wp-content/uploads/2019/01/orquestracao_de_containers.png"
-wpId: 3800
-originalUrl: "https://vertigo.com.br/ferramentas-de-orquestracao-de-containers/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2019/01/orquestracao_de_containers.png"
 seo:
   title: "Do you know what container orchestration tools are?"
   description: "Want to know how to choose a container orchestration tool? In this article, we'll compare the features of the three most popular container orchestration tools: Docker, Kubernetes, and Openshift."
   canonical: "https://vertigo.com.br/en/ferramentas-de-orquestracao-de-containers/"
-  ogImage: "/wp-content/uploads/2019/01/orquestracao_de_containers.png"
+  ogImage: "2019/01/orquestracao_de_containers.png"
   robots: "index, follow"
 ---
 
@@ -38,17 +35,17 @@ Its main objectives are:
 - Managing the container lifecycle autonomously, uploading and distributing them according to our specifications or demands;
 - Manage volumes and network, which can be local or in the cloud provider of your choice.
 
-The popularity of this type of solution has grown in recent years, following the growth of application containerization practices, microservices, and the adoption of [DevOps](/en/devops).
+The popularity of this type of solution has grown in recent years, following the growth of application containerization practices, microservices, and the adoption of [DevOps](/en/tag/devops/).
 
-Still have questions about what [DevOps is](/en/What-is-DevOps) ? Check out our article and learn more.
+Still have questions about what [DevOps is](/en/o-que-e-devops/) ? Check out our article and learn more.
 
-At the end of 2017, a survey by the Cloud Native Computing Foundation sought to find out which container orchestration tools were most used by companies. Although [Kubernetes](/en/Docker--Kubernetes--Mesos--container-orchestration.) leads the ranking in usage, the survey revealed that companies often use more than one solution, as evidenced by the graph below:
+At the end of 2017, a survey by the Cloud Native Computing Foundation sought to find out which container orchestration tools were most used by companies. Although [Kubernetes](/en/docker-kubernetes-mesos-orquestracao-de-containers/) leads the ranking in usage, the survey revealed that companies often use more than one solution, as evidenced by the graph below:
 
-![](/wp-content/uploads/2019/01/grafico-ferramentas-de-orquestracao-768x512-1.png)
+![](../../../assets/img/2019/01/grafico-ferramentas-de-orquestracao-768x512-1.png)
 
 ## The importance of choosing a good container orchestration tool.
 
-[The adoption of Docker](/en/docker) containers in various companies has considerably increased the level of security and technological robustness requirements. Docker has proven perfect for creating system environments that meet different stages of development (testing, homologation, and production). Despite all this infrastructure, the question remained: could Docker manage the **production** environment?
+[The adoption of Docker](/en/tag/docker/) containers in various companies has considerably increased the level of security and technological robustness requirements. Docker has proven perfect for creating system environments that meet different stages of development (testing, homologation, and production). Despite all this infrastructure, the question remained: could Docker manage the **production** environment?
 
 Imagine the following situation:
 
@@ -64,7 +61,7 @@ Companies like Google, Red Hat, and Docker realized they needed to solve these p
 
 In this content, we will focus on the most important technologies: Kubernetes, OpenShift, Docker EE, and Swarm.
 
-[Read also: DevOps – The Benefits of a Continuous Delivery Pipeline](/en/benefits-of-having-a-continuous-delivery-conveyor-belt)
+Read also: DevOps – The Benefits of a Continuous Delivery Pipeline
 
 Subscribe to our blog to be notified when we publish more content like this.
 
@@ -74,7 +71,7 @@ This container orchestration tool is the most widely used by companies, as it wa
 
 It was developed by Google for use in its internal projects. In 2015, it was handed over to the Cloud Native Computing Foundation and is still maintained by the Kubernetes community today.
 
-![](/wp-content/uploads/2019/01/kubernetes-tela-container.jpg)
+![](../../../assets/img/2019/01/kubernetes-tela-container.jpg)
 
 ## The "bright" side of Kubernetes
 
@@ -98,7 +95,7 @@ This documentation is managed by the user community itself, so Kubernetes does n
 
 Another important point to consider is that with Kubernetes, it's necessary to generate many artifacts to achieve the same result as with Docker Swarm, for example.
 
-![](/wp-content/uploads/2019/01/ferramentas-de-orquestracao-de-containers-configuracoes-simples-x-complexas.png)
+![](../../../assets/img/2019/01/ferramentas-de-orquestracao-de-containers-configuracoes-simples-x-complexas.png)
 
 ## Openshift orchestration tool
 
@@ -126,7 +123,7 @@ Although OpenShift is a paid service that provides support, because it inherits 
 
 Therefore, just like Kubernetes, it also needs to generate many artifacts to achieve the same result as Docker Swarm.
 
-![](/wp-content/uploads/2019/01/tela-openshift-container.png)
+
 
 ## Docker orchestration tool (EE and Swarm)
 
@@ -134,7 +131,7 @@ Docker entered the container orchestration tools market targeting two different 
 
 Docker Swarm, being an open-source tool, competes on an "equal footing" with Kubernetes and OpenShift, sharing some similar limitations. However, it offers more user-friendly configurations, resulting in a shorter learning curve.
 
-[Docker Enterprise Edition](/en/Docker-EE-tutorial) , on the other hand, is a much more complete layer than other existing solutions. It is geared towards the enterprise solutions market and offers a subscription that provides the following features:
+Docker Enterprise Edition , on the other hand, is a much more complete layer than other existing solutions. It is geared towards the enterprise solutions market and offers a subscription that provides the following features:
 
 - Support service
 - Certified images
@@ -145,7 +142,7 @@ Docker Swarm, being an open-source tool, competes on an "equal footing" with Kub
 
 Docker EE is a Containers-as-a-Service (CaaS) platform that enables a secure, highly available software supply chain across different infrastructures, whether on-premises or in the cloud.
 
-![](/wp-content/uploads/2019/01/estrutura-Docker-EE.png)
+
 
 ## The bright side of Docker EE
 
@@ -153,7 +150,7 @@ Docker EE is a Containers-as-a-Service (CaaS) platform that enables a secure, hi
 
 **With the registration service** , you can deliver images that are properly tested, certified, and authorized. The registration service has integration connectors called web-hooks, which facilitate the setup of CI/CD (Continuous Integration and Continuous Publishing).
 
-![](/wp-content/uploads/2019/01/docker-registro-de-imagem.png)
+![](../../../assets/img/2019/01/docker-registro-de-imagem.png)
 
 **With the policies and governance service,** it is possible to control user access by predefining which containers they will have access to.
 
@@ -169,7 +166,7 @@ Docker UCP has its own authentication mechanisms that integrate with user contro
 
 In 2018, Docker EE made it possible to integrate Docker Swarm and Kubernetes. This avoids lock-in and gives Docker EE a competitive advantage over its competitors.
 
-![](/wp-content/uploads/2019/01/tela-docker-ee-container.png)
+
 
 ## The dark side of Docker EE
 

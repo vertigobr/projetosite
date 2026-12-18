@@ -1,6 +1,7 @@
 ---
 title: "DevOps: Sua empresa está preparada para implementar?"
-slug: "devops-sua-empresa-esta-preparada-para-implementar"
+url: "/devops-sua-empresa-esta-preparada-para-implementar/"
+lang: "pt"
 date: "2021-11-04T14:11:38"
 modified: "2021-11-04T14:11:38"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Não é novidade que o DevOps está cada vez mais incorporado no cotidiano das empresas. A adesão à metodologia entrou definitivamente na pauta das lideranças de TI de todo o mundo, e surgiu da necessidade de melhorias nas entregas do setor através da evolução da metodologia Agile. O DevOps visa a colaboração e integração entre […]"
 categories: ["a-vertigo", "devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque-04-11-21.png"
+featuredImage: "2021/11/BLOG_ImgDestaque-04-11-21.png"
 featuredImageAlt: "DevOps: sua empresa está preparada?"
-wpId: 157572
-originalUrl: "https://vertigo.com.br/devops-sua-empresa-esta-preparada-para-implementar/"
-contentSource: "rest"
 seo:
   title: "DevOps: Sua empresa está preparada para implementar? -"
   description: "DevOps: sua empresa está preparada para implementar? Conheça as vantagens ao aplicar essa metodologia. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/devops-sua-empresa-esta-preparada-para-implementar/"
-  ogImage: "/wp-content/uploads/2021/11/BLOG_ImgDestaque-04-11-21.png"
+  ogImage: "2021/11/BLOG_ImgDestaque-04-11-21.png"
   robots: "index, follow"
 ---
 
@@ -78,7 +76,7 @@ Para que tudo isso ocorra de forma correta, trazendo um real benefício e result
 
 Você tem essa resposta? Não se preocupe, aqui na Vertigo, temos a qualificação necessária para te orientar nesse processo, confira abaixo.
 
-## [Meça o índice de Maturidade DevOps da sua Empresa](/indice-de-maturidade-devops/)
+## Meça o índice de Maturidade DevOps da sua Empresa
 
 É importante entender em que estágio de maturidade a sua empresa se encontra, para implementar a verdadeira Transformação Digital através do DevOps.
 
@@ -92,7 +90,7 @@ Tratar com especialistas no assunto é primordial para implementar o DevOps na s
 
 Nosso time de profissionais conta com especialistas em metodologias ágeis, alinhados com as principais tendências de mercado e com a mente aberta para aprendizados constantes.
 
-Conheça nossas [soluções em DevOps](/solucoes/cloud_native/) Lighthouse, DevOps Adoption e DevOps Sustain entre outras frentes que serão o braço direito no processo de desenvolvimento de aplicações.
+Conheça nossas [soluções em DevOps](/solucoes/) Lighthouse, DevOps Adoption e DevOps Sustain entre outras frentes que serão o braço direito no processo de desenvolvimento de aplicações.
 
 Essa cultura, que faz parte do dia a dia da Vertigo, também é passada adiante para os nossos parceiros, o que reflete em uma capacitação por completo. Não mudamos apenas a parte tecnológica, que é sim importante, mas também passamos adiante o conhecimento necessário para que a cultura DevOps seja natural dentro da sua equipe.
 

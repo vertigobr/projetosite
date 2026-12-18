@@ -1,0 +1,27 @@
+---
+// Logo oficial do DS (SVG sem alteração). A versão vem da cor do fundo.
+// `tagline`: lockup com "Digital Intelligence For Business" (true: duas linhas; "stacked": três). A tagline só existe junto da logo,
+// então não há como pedi-la sozinha. O DS indica o lockup para primeiro contato, rodapé e co-branding; o cabeçalho usa a logo sem tagline.
+import color from "../../assets/ds/logo/vertigo-logo-color.svg";
+import colorDark from "../../assets/ds/logo/vertigo-logo-color-dark.svg";
+import dark from "../../assets/ds/logo/vertigo-logo-dark.svg";
+import light from "../../assets/ds/logo/vertigo-logo-light.svg";
+import tColor from "../../assets/ds/logo/vertigo-logo-color-tagline.svg";
+import tColorDark from "../../assets/ds/logo/vertigo-logo-color-tagline-dark.svg";
+import tDark from "../../assets/ds/logo/vertigo-logo-tagline-dark.svg";
+import tLight from "../../assets/ds/logo/vertigo-logo-tagline-light.svg";
+import sColor from "../../assets/ds/logo/vertigo-logo-tagline-stacked-color.svg";
+import sColorDark from "../../assets/ds/logo/vertigo-logo-tagline-stacked-color-dark.svg";
+import sDark from "../../assets/ds/logo/vertigo-logo-tagline-stacked-dark.svg";
+import sLight from "../../assets/ds/logo/vertigo-logo-tagline-stacked-light.svg";
+type Variant = "color" | "color-dark" | "dark" | "light";
+interface Props { variant?: Variant; tagline?: boolean | "stacked"; height?: number; alt?: string }
+const { variant = "color", tagline = false, height = 30, alt = "Vertigo" } = Astro.props;
+const sets = {
+  plain: { color, "color-dark": colorDark, dark, light },
+  tagline: { color: tColor, "color-dark": tColorDark, dark: tDark, light: tLight },
+  stacked: { color: sColor, "color-dark": sColorDark, dark: sDark, light: sLight },
+};
+const img = sets[tagline === "stacked" ? "stacked" : tagline ? "tagline" : "plain"][variant];
+---
+<img src={img.src} alt={alt} height={height} width={Math.round((height * img.width) / img.height)} style={`height:${height}px;width:auto;display:block`} />

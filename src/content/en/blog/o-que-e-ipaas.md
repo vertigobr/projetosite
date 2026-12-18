@@ -1,6 +1,7 @@
 ---
 title: "What is iPaaS? Everything you need to know."
-slug: "o-que-e-ipaas"
+url: "/en/o-que-e-ipaas/"
+lang: "en"
 date: "2019-01-17T14:35:43"
 modified: "2026-02-02T20:41:56"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "iPaaS is a cloud based systems integration solution considered the next generation integration technology. Despite this, many people still don't know what iPaaS is , what it actually does, and why this technology is gaining increasing prominence in major IT projects. In this content, we will delve deeper into this concept, explaining what iPaaS is, […]"
 categories: ["blog", "mundo-das-apis", "plataformas-digitais"]
 tags: ["api", "cloud", "ipaas", "mulesoft", "mulesoft-anypoint-platform", "mulesoft-on-premise"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-ipaas.png"
-wpId: 3648
-originalUrl: "https://vertigo.com.br/o-que-e-ipaas/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/o-que-e-ipaas.png"
 seo:
   title: "What is iPaaS? Learn about the cloud-based systems integration solution."
   description: "What is iPaaS? It stands for Integration Platform as a Service. It's a cloud-based systems integration solution considered the next-generation integration technology. Check out our full article."
   canonical: "https://vertigo.com.br/en/o-que-e-ipaas/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-ipaas.png"
+  ogImage: "2026/02/o-que-e-ipaas.png"
   robots: "index, follow"
 ---
 
@@ -29,7 +26,7 @@ In this content, we will delve deeper into this concept, explaining what iPaaS i
 
 **iPaaS (Integration Platform as a Service) is a cloud-based solution where users can develop integration flows that connect applications in the cloud, SaaS, or on-premise. They can then deploy these flows without needing to install locally or manage any hardware or software.**
 
-Gartner, [in](/en/mulesoft-leader-quadrant-api-lifecycle) its reference model for iPaaS, describes a series of important functions that provide a greater understanding of what an Integration Platform as a Service does. We can highlight the following topics:
+Gartner, [in](/en/mulesoft-lider-quadrante-api-lifecycle/) its reference model for iPaaS, describes a series of important functions that provide a greater understanding of what an Integration Platform as a Service does. We can highlight the following topics:
 
 - The solution should include tools and technologies that support the execution of integration flows;
 - It must support the development and lifecycle management of integrations;
@@ -55,7 +52,7 @@ This new set of integration problems requires a new platform to solve them . iPa
 
 ## How did iPaaS come about?
 
-No trend in the IT world has had a greater impact on businesses than the shift to cloud computing. Enterprise solutions like [Salesforce](/en/Salesforce-purchase-of-MuleSoft) , infrastructure platforms (such as Amazon EC2), and social media services (like Facebook and YouTube) are creating new needs for businesses and demanding adaptation from IT departments.
+No trend in the IT world has had a greater impact on businesses than the shift to cloud computing. Enterprise solutions like [Salesforce](/en/salesforce-compra-mulesoft/) , infrastructure platforms (such as Amazon EC2), and social media services (like Facebook and YouTube) are creating new needs for businesses and demanding adaptation from IT departments.
 
 Over time, technological innovations have demanded new software architectures. The 1970s saw the beginning of the online transaction processing model. The 1980s saw the rise of client/server models. In the 1990s, three-tier component computing gained traction, followed by SOA in the 2000s. In this context, the structure of business systems is once again undergoing a transformation.
 
@@ -89,17 +86,17 @@ To choose an iPaaS that truly meets a company's needs, many factors must be cons
 
 When selecting the best platform, an important point to consider is that the solution has a robust set of connectors for SaaS and cloud services, ensuring rapid updates as new cloud technologies emerge. Furthermore, an iPaaS needs to be prepared to integrate both on-premises and cloud solutions, providing a secure integration option with the company's infrastructure and legacy systems.
 
-![](/wp-content/uploads/2019/01/IpaaS-segundo-o-Gartner.png)
+![](../../../assets/img/2019/01/IpaaS-segundo-o-Gartner.png)
 
 Furthermore, an iPaaS should give developers the autonomy to build customized integration solutions that meet the specific needs of the SaaS world. In addition, it should allow for the creation of user-friendly and manageable integration flows.
 
 Other essential requirements concern solutions that are based on a robust "core integration engine" mechanism and are highly available, reliable, and secure. Powerful management tools are needed to understand application performance, monitor it, and provide auditing and alerts. In terms of capacity, the platform must allow for transparent expansion as demand grows.
 
-Finally, an integration platform must be future-proof and ready for an [API](/en/What-is-API-Understand-it-in-a-simple-way.) architecture . It's crucial that the solution allows for easy adaptation to the changing ecosystem and growth with business needs.
+Finally, an integration platform must be future-proof and ready for an [API](/en/o-que-e-api-entenda-de-uma-maneira-simples/) architecture . It's crucial that the solution allows for easy adaptation to the changing ecosystem and growth with business needs.
 
 ## Mulesoft Anypoint: the world's first iPaaS
 
-MuleSoft [Anypoint](/en/mulesoft) is the first iPaaS offering to meet all the requirements described above. It is a fully cloud-based solution, allowing customers to leverage the economics and elasticity of the cloud for their integration infrastructure. MuleSoft's Anypoint Platform™ is the only complete platform for SOA, SaaS integration, and APIs. Additional integration solutions, such as Mule ESB, Anypoint Studio, and API Manager, provide a true unified connectivity platform for developers to create application integrations.
+MuleSoft [Anypoint](/en/tag/mulesoft/) is the first iPaaS offering to meet all the requirements described above. It is a fully cloud-based solution, allowing customers to leverage the economics and elasticity of the cloud for their integration infrastructure. MuleSoft's Anypoint Platform™ is the only complete platform for SOA, SaaS integration, and APIs. Additional integration solutions, such as Mule ESB, Anypoint Studio, and API Manager, provide a true unified connectivity platform for developers to create application integrations.
 
 ## Integration with Mulesoft
 

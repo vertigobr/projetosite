@@ -1,6 +1,7 @@
 ---
 title: "Vertigo promove evento digital para Seguradoras em parceria com a Liferay"
-slug: "vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay"
+url: "/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay/"
+lang: "pt"
 date: "2021-10-21T14:51:43"
 modified: "2026-02-02T20:44:10"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "No dia 20/10/21, aconteceu a primeira edição do Liferay Insurance Day, um evento digital voltado para o segmento de seguros. O encontro, promovido pela Vertigo Tecnologia em parceria com a Liferay, debateu o poder dos portais de autoatendimento para as seguradoras, ajudando a melhorar a experiência do cliente e a enfrentar os desafios da transformação […]"
 categories: ["a-vertigo", "plataformas-digitais"]
 tags: ["plataformas-digitais", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
-wpId: 157456
-originalUrl: "https://vertigo.com.br/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay/"
-contentSource: "rest"
+featuredImage: "2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
 seo:
   title: "Vertigo promove evento digital para Seguradoras em parceria com a Liferay - Vertigo"
   description: "A Vertigo e a Liferay organizaram um evento digital para seguradoras. Leia mais sobre o Liferay Insurance Day em nosso blog."
   canonical: "https://vertigo.com.br/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
+  ogImage: "2026/02/vertigo-promove-evento-digital-para-seguradoras-em-parceira-com-a-liferay.png"
   robots: "index, follow"
 ---
 
@@ -30,7 +28,7 @@ Confira abaixo como foi esse evento tão importante na jornada da [Transformaç�
 
 **Leia mais**
 
-- [7 Casos de Uso Comuns em Liferay](/project/7-casos-de-uso-comuns-em-liferay/)
+- [7 Casos de Uso Comuns em Liferay](/material-liferay-dxp-7-casos-de-uso-comuns/)
 
 ## Palestrantes fazem raio-x do mercado e apresentam soluções para o segmento
 
@@ -42,7 +40,7 @@ O evento teve como palestrantes o **Gustavo Figueiredo, CTO da 88i Seguradora Di
 
 O palestrante também fez um paralelo entre startups que “já nasceram digitais”, comparando com empresas tradicionais do mercado que já atuam há décadas e precisam de uma estratégia diferente para mudar a sua atuação de negócios tradicionais e adaptá-la ao digital.
 
-Segundo Gustavo, tudo passa por um estágio de [maturidade digital](/project/indice-de-maturidade-devops/) dentro de cada empresa, mas o ponto principal é ter o usuário no centro de sua estratégia.
+Segundo Gustavo, tudo passa por um estágio de [maturidade digital](/materiais/) dentro de cada empresa, mas o ponto principal é ter o usuário no centro de sua estratégia.
 
 Na sequência, **Bárbara Silva** fez uma apresentação da DXP, a plataforma de experiência digital da Liferay, mostrando como a ferramenta pode apoiar seguradoras na criação de melhores experiências digitais para os usuários.
 

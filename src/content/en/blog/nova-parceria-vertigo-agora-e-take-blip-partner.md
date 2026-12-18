@@ -1,6 +1,7 @@
 ---
 title: "New partnership: Vertigo is now a Take Blip Partner!"
-slug: "nova-parceria-vertigo-agora-e-take-blip-partner"
+url: "/en/nova-parceria-vertigo-agora-e-take-blip-partner/"
+lang: "en"
 date: "2021-11-09T14:19:31"
 modified: "2026-02-02T20:41:31"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Vertigo Tecnologia is pleased to announce Take Blip as its new solutions partner for messaging services and conversational interfaces. Through this partnership, Vertigo positions itself as an expert in API integration with major instant messaging services such as WhatsApp, Google Business Messages, Apple Business Chat, Facebook Messenger, Google Assistant, and many more. Learn more about […]"
 categories: ["a-vertigo", "mensageria", "take-blip"]
 tags: ["mensageria", "take-blip", "transformacao-digital", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
-wpId: 157680
-originalUrl: "https://vertigo.com.br/nova-parceria-vertigo-agora-e-take-blip-partner/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
 seo:
   title: "New partnership: Vertigo is now a Take Blip Partner! - Vertigo"
   description: "Vertigo is now a Take Blip Partner. See how messaging services can help your business. Read more on our blog."
   canonical: "https://vertigo.com.br/en/nova-parceria-vertigo-agora-e-take-blip-partner/"
-  ogImage: "/wp-content/uploads/2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
+  ogImage: "2026/02/nova-parceria-vertigo-agora-e-take-blip-partner.png"
   robots: "index, follow"
 ---
 
-Vertigo Tecnologia is pleased to announce [Take Blip as its new](/en/partnerships/take-blip/) solutions partner for messaging services and conversational interfaces.
+Vertigo Tecnologia is pleased to announce [Take Blip as its new](/en/parceiros/) solutions partner for messaging services and conversational interfaces.
 
 Through this partnership, Vertigo positions itself as an expert in API integration with major instant messaging services such as WhatsApp, Google Business Messages, Apple Business Chat, Facebook Messenger, Google Assistant, and many more.
 
@@ -29,7 +26,7 @@ Learn more about the partnership and how to create conversations between compani
 
 **Read also**
 
-- [Kubernetes solutions with Mirantis](/en/Kubernetes-solutions-with-Mirantis/)
+- [Kubernetes solutions with Mirantis](/en/solucoes-kubernetes-com-a-mirantis/)
 
 ## What is Messaging?
 
@@ -43,7 +40,7 @@ For example, a major advantage of implementing integrations between messaging AP
 
 ## Digital Transformation through Integration of Messaging APIs
 
-Companies that are aligned with [Digital Transformation](/en/digital-transformation-strategy-post-pandemic/) certainly rely on a reliable messaging service as part of their daily work routine.
+Companies that are aligned with [Digital Transformation](/en/estrategia-transformacao-digital-pos-pandemia/) certainly rely on a reliable messaging service as part of their daily work routine.
 
 The solution is also a tool that helps the company fulfill its obligations, such as paying taxes required by regulatory bodies.
 
@@ -65,7 +62,7 @@ In an increasingly globalized world, having the tools to communicate with client
 
 ## Vertigo and Take Blip: the best solutions for all segments.
 
-Messaging services are versatile and cater to various segments; for example, if you work for an [insurance company](/en/landing-insurance-companies/) , you can perfectly handle your customer service through chatbots optimized to guide the interaction.
+Messaging services are versatile and cater to various segments; for example, if you work for an insurance company , you can perfectly handle your customer service through chatbots optimized to guide the interaction.
 
 Unique customer journeys are born from a one-of-a-kind experience, based on the mission of meeting customer needs in an agile, secure, and intuitive way.
 
@@ -77,10 +74,10 @@ Vertigo has been in the market for over twenty years with the mission of assisti
 
 We partner with innovative leaders who seek to build an agile operation capable of implementing new strategies, experimenting with business models, and creating new solutions through the adoption of digital technologies.
 
-Our work follows the [DevOps culture](/en/Is-your-company-prepared-to-implement-DevOps/) , always aligned with the best practices of agile methodologies, delivering the best Digital Transformation experience for our partners.
+Our work follows the DevOps culture , always aligned with the best practices of agile methodologies, delivering the best Digital Transformation experience for our partners.
 
 Looking to implement chatbots and messaging services? Contact our team of experts. Our team is ready to assist you and answer all your questions clearly and concisely.
 
 **Read also**
 
-- [DevOps: Is your company ready to implement it?](/en/Is-your-company-prepared-to-implement-DevOps/)
+- DevOps: Is your company ready to implement it?

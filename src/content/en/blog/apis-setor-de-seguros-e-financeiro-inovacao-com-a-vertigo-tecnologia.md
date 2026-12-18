@@ -1,6 +1,7 @@
 ---
 title: "APIs in the insurance and financial sectors: from governance challenges to innovation with Vertigo Tecnologia."
-slug: "apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia"
+url: "/en/apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia/"
+lang: "en"
 date: "2025-09-03T15:17:33"
 modified: "2025-09-03T15:17:33"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The insurance and financial sectors increasingly rely on systems integration to offer complete, secure, and customer centric digital services. This integration is only possible thanks to APIs, which act as connectors between institutions, platforms, and digital ecosystems. However, despite its central role, API management remains a significant pain point for banks, insurance companies, and fintechs. […]"
 categories: ["apis", "kong", "setor-financeiro"]
 tags: ["api", "kong", "setor-de-seguros", "setor-financeiro", "veecode"]
-featuredImage: "/wp-content/uploads/2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
+featuredImage: "2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
 featuredImageAlt: "APIs no setor de seguros e financeiro com a vertigo tecnologia"
-wpId: 166176
-originalUrl: "https://vertigo.com.br/apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "APIs in the insurance and financial sector: innovation with Vertigo Tecnologia"
   description: "Transform API management in the insurance and finance sectors with Vertigo Tecnologia's VeeCode API Manager, based on Kong and integrated with the VeeCode Platform."
   canonical: "https://vertigo.com.br/en/apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
+  ogImage: "2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ The insurance and financial sectors increasingly rely on systems integration to 
 
 However, despite its central role, API management remains a significant pain point for banks, insurance companies, and fintechs. High costs associated with proprietary gateways, lack of governance, low visibility into usage, and security risks are frequent challenges. In many cases, the absence of control over APIs transforms a strategic asset into a point of vulnerability.
 
-In this scenario, Vertigo Tecnologia stands out as a partner to help the insurance and financial sectors overcome these challenges. With its Kong-based [**VeeCode API Manager**](/en/Veecode-platform/) **offering ,** the company combines centralized governance, automation, and observability to transform APIs into a driver of innovation, security, and efficiency.
+In this scenario, Vertigo Tecnologia stands out as a partner to help the insurance and financial sectors overcome these challenges. With its Kong-based [**VeeCode API Manager**](/en/veecode-platform/) **offering ,** the company combines centralized governance, automation, and observability to transform APIs into a driver of innovation, security, and efficiency.
 
 ## **Key pain points in API management in the insurance and finance sectors.**
 
@@ -54,7 +51,7 @@ Without the right strategy, each new integration can become an additional risk, 
 
 When managed effectively, APIs cease to be merely technical integrations and become catalysts for innovation. They enable the creation of new products, agile partner integration, and the delivery of personalized customer experiences.
 
-In the [**insurance sector**](/en/liferay-dxp-in-the-insurance-sector/) , for example, APIs enable real-time quotes, policy customization, and integration with digital marketplaces. In financial institutions, APIs allow for instant payments, integrations with digital wallets, and new open banking models.
+In the **insurance sector** , for example, APIs enable real-time quotes, policy customization, and integration with digital marketplaces. In financial institutions, APIs allow for instant payments, integrations with digital wallets, and new open banking models.
 
 ### **Benefits of centralized and scalable governance**
 
@@ -70,7 +67,7 @@ These ecosystems strengthen relationships with customers and partners, ensuring 
 
 ## **Vertigo Tecnologia's answer: VeeCode API Manager with Kong**
 
-Vertigo Tecnologia offers the insurance and financial sectors VeeCode API Manager, a [**Kong-based**](/en/Kong-Inc.-and-the-insurance-sector%3A-the-role-of-APIs./) solution that combines the best of open source communities with governance, automation, and observability features.
+Vertigo Tecnologia offers the insurance and financial sectors VeeCode API Manager, a [**Kong-based**](/en/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/) solution that combines the best of open source communities with governance, automation, and observability features.
 
 With this solution, financial institutions and insurance companies can:
 
@@ -88,6 +85,6 @@ The VeeCode API Manager, combined with the VeeCode Platform, allows APIs to tran
 
 APIs are the backbone of digital transformation in the insurance and financial sectors. However, without governance, monitoring, and standardization, they cease to be drivers of growth and become sources of risk and inefficiency.
 
-Vertigo Tecnologia positions itself as a strategic partner to help institutions overcome these challenges. With the [**Kong-based VeeCode API Manager**](/en/projects/Veecode-platform-Kong-Gateway%3A-Optimize-your-journey-to-the-cloud./) , integrated into the VeeCode Platform, the company offers an approach that combines security, automation, and scalability, enabling banks, insurance companies, and fintechs to create more reliable and competitive digital ecosystems.
+Vertigo Tecnologia positions itself as a strategic partner to help institutions overcome these challenges. With the [**Kong-based VeeCode API Manager**](/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/) , integrated into the VeeCode Platform, the company offers an approach that combines security, automation, and scalability, enabling banks, insurance companies, and fintechs to create more reliable and competitive digital ecosystems.
 
-Get in [**touch with Vertigo Tecnologia**](/en/us/) and discover how to transform API management into a competitive advantage for your insurance and financial services institution.
+Get in [**touch with Vertigo Tecnologia**](/en/contato/) and discover how to transform API management into a competitive advantage for your insurance and financial services institution.

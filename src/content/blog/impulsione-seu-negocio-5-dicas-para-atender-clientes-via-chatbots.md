@@ -1,6 +1,7 @@
 ---
 title: "Impulsione seu negócio: 5 dicas para atender clientes via chatbots"
-slug: "impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots"
+url: "/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/"
+lang: "pt"
 date: "2021-12-21T14:58:19"
 modified: "2021-12-21T14:58:19"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Sua empresa já atende clientes via chatbots nas redes sociais? Promover um excelente atendimento ao cliente é fator determinante para que o seu negócio tenha chances de ser bem sucedido, isso vale tanto na interação física quanto online. O atual contexto pandêmico apenas consolidou uma tendência que já vinha crescendo no país: as vendas pela […]"
 categories: ["chatbot"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
+featuredImage: "2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
 featuredImageAlt: "Veja 5 dicas para atender seus clientes via chatbots."
-wpId: 157897
-originalUrl: "https://vertigo.com.br/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/"
-contentSource: "rest"
 seo:
   title: "Impulsione seu negócio: 5 dicas para atender clientes via chatbots -"
   description: "Veja 5 dicas para atender clientes via chatbots redes sociais e impulsione o seu negócio! Leia mais sobre o tema em nosso blog!"
   canonical: "https://vertigo.com.br/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/"
-  ogImage: "/wp-content/uploads/2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
+  ogImage: "2021/12/Impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots.png"
   robots: "index, follow"
 ---
 

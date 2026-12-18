@@ -3,31 +3,29 @@
 import { render } from "astro:content";
 import PageLayout from "../layouts/PageLayout.astro";
 import PostLayout from "../layouts/PostLayout.astro";
-import { metaOf, pathOf } from "../lib/routes";
-import { contentPaths } from "../lib/paths";
-import { stripLang } from "../lib/i18n";
+import { pathOf } from "../lib/routes";
+import { contentAllPaths } from "../lib/paths";
 
-export const getStaticPaths = () => contentPaths("pt");
+// Português na raiz e inglês sob /en/ (o slug do inglês leva o prefixo en/).
+export const getStaticPaths = contentAllPaths;
 
 const { entry } = Astro.props;
-const { Content, remarkPluginFrontmatter: fm } = await render(entry);
-const path = stripLang(pathOf(entry));
-const meta = metaOf(path);
-const motion = /^\/(strategy|business|tech)-tier-/.test(path) ? "tier"
-  : ["/canal-de-denuncias/", "/ouvidoria/"].includes(path) ? "left"
-  : undefined;
+const { Content, headings } = await render(entry);
+const isTier = /-tier-/.test(entry.data.url ?? "");
+const isDoc = /^\/(en\/)?(politica-de-privacidade|canal-de-denuncias|ouvidoria)\/$/.test(entry.data.url ?? "");
 ---
 {entry.collection.startsWith("blog") ? (
   <PostLayout post={entry}><Content /></PostLayout>
 ) : (
   <PageLayout
-    title={fm.heroTitle ?? entry.data.title}
-    eyebrow={fm.heroEyebrow}
-    heroImage={meta.heroImage ?? entry.data.featuredImage}
+    title={entry.data.heading ?? entry.data.title}
+    eyebrow={entry.data.eyebrow}
     seo={entry.data.seo}
-    formId={meta.hubspotForm}
-    formTitle={fm.formTitle}
-    motion={motion}
+    formId={entry.data.hubspotForm}
+    formTitle={entry.data.formTitle}
+    kind={isTier ? "tier" : isDoc ? "doc" : "page"}
+    path={entry.data.url}
+    headings={headings}
   >
     <Content />
   </PageLayout>

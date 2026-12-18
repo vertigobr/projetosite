@@ -1,6 +1,7 @@
 ---
 title: "Cloud computing: the 5 trends for businesses"
-slug: "computacao-em-nuvem-as-5-tendencias-para-empresas"
+url: "/en/computacao-em-nuvem-as-5-tendencias-para-empresas/"
+lang: "en"
 date: "2022-09-16T14:57:05"
 modified: "2022-09-16T14:57:05"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Adopting a cloud computing strategy requires an analysis of the best solutions available on the market, as well as a change in the business model. Migrating infrastructure to the cloud has brought numerous possibilities for companies. Beyond optimizing results, it has also generated a new way of working through hybrid models. With the increased use […]"
 categories: ["aws", "cloud-native", "nuvem"]
 tags: ["aws", "cloud-computing", "nuvem"]
-featuredImage: "/wp-content/uploads/2022/09/5_Tendencias_computacao_nuvem.png"
+featuredImage: "2022/09/5_Tendencias_computacao_nuvem.png"
 featuredImageAlt: "5 tendências computação em nuvem"
-wpId: 160836
-originalUrl: "https://vertigo.com.br/computacao-em-nuvem-as-5-tendencias-para-empresas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Cloud computing: the 5 trends for businesses - Vertigo"
   description: "Cloud Computing: Discover 5 trends for companies that want to optimize results and implement digital transformation."
   canonical: "https://vertigo.com.br/en/computacao-em-nuvem-as-5-tendencias-para-empresas/"
-  ogImage: "/wp-content/uploads/2022/09/5_Tendencias_computacao_nuvem.png"
+  ogImage: "2022/09/5_Tendencias_computacao_nuvem.png"
   robots: "index, follow"
 ---
 
@@ -40,7 +37,7 @@ When we talk about cloud infrastructure, we associate it with a business model t
 
 It's worth mentioning that the benefits of adopting a cloud infrastructure far outweigh the risks, thus justifying the investment in cloud-native solutions.
 
-Cloud solutions like [AWS](/en/AWS-in-Brazil%3A-Cloud-solution-optimizes-infrastructure-and-expands-mobility./) provide various ways for your company to enjoy the advantages of a cloud solution while simultaneously protecting itself from the risks inherent in taking the step towards digital transformation.
+Cloud solutions like [AWS](/en/aws-no-brasil-solucao-em-nuvem-otimiza-infraestrutura-e-expande-a-mobilidade/) provide various ways for your company to enjoy the advantages of a cloud solution while simultaneously protecting itself from the risks inherent in taking the step towards digital transformation.
 
 Check out 5 trends for implementing cloud solutions in your company.
 
@@ -74,7 +71,7 @@ The hybrid cloud is responsible for generating greater flexibility for companies
 
 By combining public or private clouds, it is possible to create unified management, orchestration, integration, and portability of workloads.
 
-[Solutions like AWS](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) provide greater flexibility for developing security policies by combining local and remote storage.
+[Solutions like AWS](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) provide greater flexibility for developing security policies by combining local and remote storage.
 
 ## 5 – Edge Computing
 
@@ -86,7 +83,7 @@ By using this cloud computing service, it is possible to reduce latency, thus ge
 
 ## Implement cloud solutions with Vertigo Tecnologia.
 
-Implementing cloud-native solutions for the public and private sectors remains a challenge for companies. Vertigo Tecnologia understands the importance of data security in a cloud environment and has experience in [large-scale projects](/en/materials/).
+Implementing cloud-native solutions for the public and private sectors remains a challenge for companies. Vertigo Tecnologia understands the importance of data security in a cloud environment and has experience in [large-scale projects](/en/materiais/).
 
 Migrate your infrastructure to the cloud using an AWS environment. Gain security and achieve better results for your business with Vertigo's team of professionals.
 

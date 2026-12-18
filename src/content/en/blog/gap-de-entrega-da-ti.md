@@ -1,6 +1,7 @@
 ---
 title: "IT Delivery Gap: The Challenges to Closing It"
-slug: "gap-de-entrega-da-ti"
+url: "/en/gap-de-entrega-da-ti/"
+lang: "en"
 date: "2019-06-18T13:43:25"
 modified: "2019-06-18T13:43:25"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The IT delivery gap affects all sectors of a company and directly impacts short and long term results. Therefore, more and more companies understand that they need to redesign their internal processes and invest in best practices to reduce the technology gap quickly and ensure information security. It is well known that in recent times […]"
 categories: ["plataformas-de-integracao"]
 tags: ["4a-revolucao-industrial", "api-led-connectivity", "gap-de-entrega-da-ti", "mulesoft"]
-featuredImage: "/wp-content/uploads/2019/06/gap-de-entrega-da-TI.jpg"
-wpId: 4419
-originalUrl: "https://vertigo.com.br/gap-de-entrega-da-ti/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2019/06/gap-de-entrega-da-TI.jpg"
 seo:
   title: "IT delivery gap: understand what it is and discover how to eliminate it."
   description: "The IT delivery gap affects all sectors of a company and directly impacts short- and long-term results. Therefore, most companies have already realized that they need to address this gap in an agile manner."
   canonical: "https://vertigo.com.br/en/gap-de-entrega-da-ti/"
-  ogImage: "/wp-content/uploads/2019/06/gap-de-entrega-da-TI.jpg"
+  ogImage: "2019/06/gap-de-entrega-da-TI.jpg"
   robots: "index, follow"
 ---
 
@@ -52,14 +49,14 @@ How can they ensure that the IT delivery gap will be as small as possible?
 How will you enable your IT team to develop an innovative and truly agile infrastructure?
 
 One of the solutions lies in a unified vision of enterprise architecture: the **network of applications**.
-![](/wp-content/uploads/2019/06/Rede-de-aplicativos-MuleSoft-768x768-1.png)
+![](../../../assets/img/2019/06/Rede-de-aplicativos-MuleSoft-768x768-1.png)
 For MuleSoft, an application network emerges from the enterprise integration approach, called API-led connectivity. This is combined with approaches to organizational structure and application delivery – the Center for Enablement.
 
 Throughout this series of articles, you will have access to valuable case studies and tips on the concepts of API-led connectivity coupled with the Center for Enablement concept. When combined, these two technologies create powerful opportunities for organizational change and significantly reduce the IT delivery gap.
 
 ## So, what exactly is the IT delivery gap?
 
-![](/wp-content/uploads/2019/06/grafico-de-entrega-da-TI-768x689-1.jpeg)
+![](../../../assets/img/2019/06/grafico-de-entrega-da-TI-768x689-1.jpeg)
 
 The chart above shows a survey conducted in 2017 by MuleSoft with 900 IT leaders.
 The surprising result reveals a clear divide among decision-makers. Only 50% of them managed to meet all project demands from the last 12 months!
@@ -68,11 +65,11 @@ For 60% of professionals who were unable to meet all the demands, the main reaso
 
 They also acknowledged that if the **Digital Transformation goals** were not met, revenues would be negatively impacted within six months or less. In this case, the biggest obstacle they identified in achieving these goals was the **limited time available**.
 
-It's not hard to understand why. Companies need to adapt to the endless transformations in strategy. The interactions forced by technological trends – such as cloud computing, mobile devices, and [SaaS](/en/What-you-need-to-know-about-SaaS/) – compel IT to take responsibility for implementing these responses.
+It's not hard to understand why. Companies need to adapt to the endless transformations in strategy. The interactions forced by technological trends – such as cloud computing, mobile devices, and [SaaS](/en/o-que-voce-precisa-saber-sobre-saas/) – compel IT to take responsibility for implementing these responses.
 
 Because there are so many forces at play and IT has only a finite amount of resources, what usually happens is a gap between what IT needs to do and what it can do.
 
-![](/wp-content/uploads/2019/06/entrega-da-ti-figura-1-768x425-1.png)
+![](../../../assets/img/2019/06/entrega-da-ti-figura-1-768x425-1.png)
 With each new digital pressure arriving and IT remaining unable to add more resources or specialized capacity, the gap is widening rapidly and exponentially.
 
 Furthermore, under pressure, the IT department often takes shortcuts and creates technical debt, even as complexity increases, which exacerbates the problem.
@@ -110,4 +107,4 @@ It is essential to rethink the role of IT in the company, from a sole project de
 In the next article, we will delve into the new IT operating model.
 Meanwhile, tell us how the IT department is doing at your company?
 Have you identified any of these challenges within your team and are unsure what to do to resolve them?
-Fill out the form below and talk to our experts about... [MuleSoft](/en/mulesoft/), which is the most capable tool on the market for eliminating the IT delivery gap.
+Fill out the form below and talk to our experts about... [MuleSoft](/en/tag/mulesoft/), which is the most capable tool on the market for eliminating the IT delivery gap.

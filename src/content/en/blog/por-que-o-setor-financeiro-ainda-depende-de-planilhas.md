@@ -1,6 +1,7 @@
 ---
 title: "Why the financial sector still relies on spreadsheets and what it costs your business."
-slug: "por-que-o-setor-financeiro-ainda-depende-de-planilhas"
+url: "/en/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
+lang: "en"
 date: "2026-04-10T10:00:00"
 modified: "2026-04-09T17:10:08"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Spreadsheets were born as a solution. Decades later, they have become one of the main obstacles to the operational efficiency of banks, fintechs, credit unions, and other institutions in the Brazilian financial sector. But this article is not about the problem. It's about what comes after it: how institutions that have decided to overcome this […]"
 categories: ["apis", "ia"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
+featuredImage: "2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
 featuredImageAlt: "Setor Financeiro"
-wpId: 169656
-originalUrl: "https://vertigo.com.br/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Why the financial sector still relies on spreadsheets and what it costs your business - Vertigo"
   description: "Discover why relying on spreadsheets is costly for the finance industry and how modernization with APIs and automation is transforming the reality."
   canonical: "https://vertigo.com.br/en/por-que-o-setor-financeiro-ainda-depende-de-planilhas/"
-  ogImage: "/wp-content/uploads/2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
+  ogImage: "2026/04/Por-que-o-setor-financeiro-ainda-depende-de-planilhas.jpg"
   robots: "index, follow"
 ---
 
@@ -44,11 +41,11 @@ The counterpoint to this situation is not an abrupt replacement of the entire in
 
 ### **Financial cycle automation with API integration.**
 
-Accounts payable and receivable (AP/AR) automation, when properly implemented, eliminates manual intervention in repetitive steps and connects systems that currently rely on spreadsheets as intermediaries. **[API Management](/en/Kong-Inc.-and-the-insurance-sector%3A-the-role-of-APIs./)** platforms orchestrate integrations between ERPs, banking systems, and internal modules with security, traceability, and centralized control. The result is an operation with automated workflows, reliable data, and scalability without a proportional increase in staff. Reconciliations that used to take days now take minutes. Manual entries cease to be a source of risk.
+Accounts payable and receivable (AP/AR) automation, when properly implemented, eliminates manual intervention in repetitive steps and connects systems that currently rely on spreadsheets as intermediaries. **[API Management](/en/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/)** platforms orchestrate integrations between ERPs, banking systems, and internal modules with security, traceability, and centralized control. The result is an operation with automated workflows, reliable data, and scalability without a proportional increase in staff. Reconciliations that used to take days now take minutes. Manual entries cease to be a source of risk.
 
 ### **Conformity as a consequence of architecture, not as an additional effort.**
 
-A modern architecture treats compliance as a native design requirement. Auditable logs, granular access control, centrally applied security policies, and consent processes integrated into operational flows. With this foundation, compliance with [**Open Finance**](/en/Accounts-payable-and-receivable%3A-7-bottlenecks-draining-the-Brazilian-financial-sector./) , the LGPD (Brazilian General Data Protection Law), and Central Bank regulations no longer requires parallel compliance projects but becomes a natural consequence of how the operation was designed. Each new regulatory cycle represents a controlled adaptation, not an emergency project.
+A modern architecture treats compliance as a native design requirement. Auditable logs, granular access control, centrally applied security policies, and consent processes integrated into operational flows. With this foundation, compliance with [**Open Finance**](/en/contas-a-pagar-e-receber-7-gargalos-que-drenam-o-setor-financeiro-brasileiro/) , the LGPD (Brazilian General Data Protection Law), and Central Bank regulations no longer requires parallel compliance projects but becomes a natural consequence of how the operation was designed. Each new regulatory cycle represents a controlled adaptation, not an emergency project.
 
 ### **Real-time visibility as a management advantage.**
 
@@ -60,4 +57,4 @@ Vertigo has been operating in the Brazilian financial sector for over 25 years, 
 
 With solutions in API & Integration, financial process automation, API Management, and Platform Engineering, Vertigo connects the current reality of each institution to the operational model it needs. The starting point is always the same: to understand precisely where the real bottlenecks are before proposing any solution.
 
-Speak with a **[Vertigo specialist](/en/us)** and discover where to begin the financial modernization of your institution.
+Speak with a **[Vertigo specialist](/en/contato/)** and discover where to begin the financial modernization of your institution.

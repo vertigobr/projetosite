@@ -1,6 +1,7 @@
 ---
 title: "API Governance: How to ensure management, high availability, and cost reduction for your services?"
-slug: "governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos"
+url: "/en/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/"
+lang: "en"
 date: "2023-03-16T09:41:51"
 modified: "2026-02-02T20:39:39"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In recent years, the use of APIs has become increasingly common in companies. They are an effective way to integrate different systems and enable communication between them. However, API governance is a significant challenge for many organizations, as it involves the practice of managing, monitoring, and controlling the use of APIs within a company. It […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
-wpId: 161718
-originalUrl: "https://vertigo.com.br/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
 seo:
   title: "API Governance: How to ensure management, high availability, and cost reduction for your services? - Vertigo"
   description: "API Governance: How to ensure management, high availability, and cost reduction for your services. Read more on our blog."
   canonical: "https://vertigo.com.br/en/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/"
-  ogImage: "/wp-content/uploads/2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
+  ogImage: "2026/02/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos.png"
   robots: "index, follow"
 ---
 
@@ -79,6 +76,6 @@ Vertigo has a team of certified Kong platform specialists qualified to work on o
 
 Vertigo also offers the VeeCode Platform solution, which implements Kong's API gateway, leveraging the tool's main functionalities and integrating them into a hub of services tailored for companies seeking solutions that meet their specific needs.
 
-If your company needs support in managing, developing, and other stages of API Governance, then contact [our team of experts](/en/us/).
+If your company needs support in managing, developing, and other stages of API Governance, then contact [our team of experts](/en/contato/).
 
 We're ready to help your business on its digital modernization journey!

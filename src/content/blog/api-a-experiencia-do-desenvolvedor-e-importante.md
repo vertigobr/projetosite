@@ -1,6 +1,7 @@
 ---
 title: "API: A experiência do desenvolvedor é muito importante!"
-slug: "api-a-experiencia-do-desenvolvedor-e-importante"
+url: "/api-a-experiencia-do-desenvolvedor-e-importante/"
+lang: "pt"
 date: "2016-10-11T07:52:56"
 modified: "2016-10-11T07:52:56"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Como saber se a API está realmente contribuindo para o trabalho do desenvolvedor? Para responder essa pergunta, levantamos 7 pontos que devem ser observados com atenção, a fim de, verificar a usabilidade da API e consequentemente o seu sucesso. Primeiro, vamos olhar para a experiência do usuário (UX) em geral. O UX considera a experiência geral […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "escalabilidade-da-api", "mulesoft", "nordic-api", "usabilidade", "wso2"]
-featuredImage: "/wp-content/uploads/2016/10/experiencia-desenvolvedor-1.png"
-wpId: 1123
-originalUrl: "https://vertigo.com.br/api-a-experiencia-do-desenvolvedor-e-importante/"
-contentSource: "rest"
+featuredImage: "2016/10/experiencia-desenvolvedor-1.png"
 seo:
   title: "API: A experiência do desenvolvedor é importante!"
   description: "Está criando uma API? Já pensou em qual experiência você quer que o desenvolvedor tenha ao usar a sua API"
   canonical: "https://vertigo.com.br/api-a-experiencia-do-desenvolvedor-e-importante/"
-  ogImage: "/wp-content/uploads/2016/10/experiencia-desenvolvedor-1.png"
+  ogImage: "2016/10/experiencia-desenvolvedor-1.png"
   robots: "index, follow"
 ---
 
@@ -44,7 +42,7 @@ A navegação é outro cuidado importante que deve ser tomado. Além da intuitiv
 
 ## 3. Guia de usabilidade da API
 
-Muitos problemas de usabilidade podem ser resolvidos com um documento **([confira 4 dicas para criar uma boa documentação](/4-dicas-para-aumentar-o-engajamento-na-sua-api))** que sirva de guia para o usuário. Por se tratar de um protocolo de livre configuração, se assim ela for programada, é importante disponibilizar um guia prático para solucionar dúvidas e ajudar o usuário a utilizar a API com maior eficiência. Focar na documentação também é um item importante.
+Muitos problemas de usabilidade podem ser resolvidos com um documento **([confira 4 dicas para criar uma boa documentação](/4-dicas-para-aumentar-o-engajamento-na-sua-api-2/))** que sirva de guia para o usuário. Por se tratar de um protocolo de livre configuração, se assim ela for programada, é importante disponibilizar um guia prático para solucionar dúvidas e ajudar o usuário a utilizar a API com maior eficiência. Focar na documentação também é um item importante.
 
 ## 4. Testes frequentes
 

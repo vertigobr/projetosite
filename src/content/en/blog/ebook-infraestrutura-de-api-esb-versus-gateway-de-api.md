@@ -1,6 +1,7 @@
 ---
 title: "eBook – API Infrastructure: ESB versus API Gateway"
-slug: "ebook-infraestrutura-de-api-esb-versus-gateway-de-api"
+url: "/en/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
+lang: "en"
 date: "2024-10-04T12:13:03"
 modified: "2026-02-02T20:38:45"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "For modern businesses, providing enjoyable experiences based on customer obsession has become commonplace. A Forrester research report from June 2021 shows customer obsessed companies reporting 2,5 times higher revenue growth and 2,2 times better customer retention. Gartner predicts that, in the next two years, self service digital channels, along with predictive analytics of customer behavior, […]"
 categories: ["nao-categorizado"]
 tags: ["api", "esb", "ia", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
-wpId: 165113
-originalUrl: "https://vertigo.com.br/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
 seo:
   title: "eBook - API Infrastructure: ESB versus API Gateway - Vertigo"
   description: "Learn all about API Gateways versus ESBs. Check out the eBook and find out how your company can benefit."
   canonical: "https://vertigo.com.br/en/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/"
-  ogImage: "/wp-content/uploads/2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
+  ogImage: "2026/02/ebook-infraestrutura-de-api-esb-versus-gateway-de-api.jpg"
   robots: "index, follow"
 ---
 
@@ -29,7 +26,7 @@ However, implementing systems that place the customer at the center requires lev
 
 However, times are changing. Organizations are moving towards decentralization, replacing monoliths with microservices and abandoning the idea of ​​having entire companies using multiple technologies in favor of a diversity of languages, platforms, and solutions.
 
-They are freeing up siloed data and modernizing legacy applications, and they are using [**APIs**](/en/Kong-Gateway%3A-6-tips-to-improve-API-performance./) in this process. Furthermore, organizations are migrating their services and applications to the cloud.
+They are freeing up siloed data and modernizing legacy applications, and they are using [**APIs**](/en/kong-gateway-6-dicas-para-melhorar-performance-da-api/) in this process. Furthermore, organizations are migrating their services and applications to the cloud.
 
 Amidst all of this, connectivity that provides more interconnected customer experiences is even more critical than before.
 
@@ -65,7 +62,7 @@ Connectivity has always been important. However, in the past, the focus was on o
 
 In a centralized environment, the ESB has become a significant component, as it enables a monolithic enterprise architecture. To meet the need to connect large applications and local databases, the ESB has been crucial. Let's see how it accomplished this task.
 
-[![ESB x API gateway](/wp-content/uploads/2024/10/Ebook-Infraestrutura-de-API-ESB-versus-Gateway-de-API_BANNER_INTERNO.png)](/en/projects/API-infrastructure-ESB-versus-API-gateway/)
+[![ESB x API gateway](../../../assets/img/2024/10/Ebook-Infraestrutura-de-API-ESB-versus-Gateway-de-API_BANNER_INTERNO.png)](/en/ebook-infraestrutura-de-api-esb-versus-gateway-de-api/)
 
 ## **The Enterprise Service Bus (ESB)**
 
@@ -141,7 +138,6 @@ Finally, the move towards microservices is fundamentally at odds with the tradit
 
 With an understanding of ESBs and the changes occurring in the modern enterprise, it's time to look at a new integration model: the API gateway.
 
-[![AI Governance](/wp-content/uploads/2024/10/Integracao-de-APIs-com-IA_-Playbook-para-uma-Governanca-Responsavel.png)](https://materiais.vertigo.com.br/ebook-integracao-de-apis-com-ia-playbook-para-uma-governanca-responsavel)
 
 ## **The API gateway**
 
@@ -163,7 +159,7 @@ With the advent of microservices-based architectures, the number of services to 
 
 ### **What is the function of an API gateway?**
 
-An [**API gateway**](/en/kong-dominate-apis-with-api-gateway-giant/) simplifies the task of connecting to any API. It handles secondary concerns such as authentication, logging, and monitoring. Furthermore, it can also manage orchestration to reduce round trips. Finally, an API gateway can provide the correct API to each client.
+An [**API gateway**](/en/kong-domine-apis-com-o-gigante-do-api-gateway/) simplifies the task of connecting to any API. It handles secondary concerns such as authentication, logging, and monitoring. Furthermore, it can also manage orchestration to reduce round trips. Finally, an API gateway can provide the correct API to each client.
 
 ### **What benefits does an API gateway offer?**
 
@@ -185,7 +181,7 @@ API gateways serve as a natural place to discover APIs. This accelerates the dev
 
 API gateways can also improve performance by reducing the number of requests and round trips required for a given API call. Through orchestration, multiple API calls on the backend can be aggregated into a single round trip from the client to the API gateway and back. This can improve the user experience.
 
-Through caching, [**API gateways**](/en/API-governance%3A-how-to-ensure-high-availability-and-cost-reduction-of-your-services./) can determine which requests can receive cached responses with recent data, thereby reducing unnecessary load on services.
+Through caching, [**API gateways**](/en/governanca-de-apis-como-garantir-gerenciamento-alta-disponibilidade-e-reducao-de-custos-dos-seus-servicos/) can determine which requests can receive cached responses with recent data, thereby reducing unnecessary load on services.
 
 #### **5) Registration, monitoring and analysis**
 
@@ -193,7 +189,7 @@ Due to its role as a customer service intermediary, the API gateway is well-posi
 
 #### **6) Consistency through plugins**
 
-An API gateway can handle providing more consistent governance, [**security, and observability**](/en/DevSecCops-in-API-Development%3A-4-Digital-Security-Tips-for-Your-Application/) practices , and address all other secondary concerns. This is most easily done through plugins and policies applied at the gateway level. The aspects that an API gateway manages include:
+An API gateway can handle providing more consistent governance, [**security, and observability**](/en/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/) practices , and address all other secondary concerns. This is most easily done through plugins and policies applied at the gateway level. The aspects that an API gateway manages include:
 
 - Authentication and authorization
 - Traffic control and shaping
@@ -208,7 +204,7 @@ When comparing API gateways with ESBs, the similarities are clear. Both solution
 
 The main advantage is that API gateways have a clear scope. ESBs were conceived as the ultimate solution for communication between all applications and services. As they grew in this role, additional features were added, allowing rules and business logic to be incorporated into the system. Thus, the ESB became very convenient; what began as a project to reduce system complexity evolved into a massively complex system of its own.
 
-On the other hand, API gateways play a more focused role. First, a gateway is not responsible for protocol transformation and negotiation. As [**API standards**](/en/How-to-reduce-high-computational-demand-with-API-gateways./) have matured, the API gateway can be leaner than an ESB, focusing specifically on secondary issues. Furthermore, the gateway is primarily focused on client-to-service communication, rather than all service-to-service communication.
+On the other hand, API gateways play a more focused role. First, a gateway is not responsible for protocol transformation and negotiation. As [**API standards**](/en/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api/) have matured, the API gateway can be leaner than an ESB, focusing specifically on secondary issues. Furthermore, the gateway is primarily focused on client-to-service communication, rather than all service-to-service communication.
 
 Once again, this focus allows it to remain lean and specialized.
 
@@ -220,7 +216,7 @@ In contrast to the centralized and highly coupled nature of ESBs, API gateways e
 
 API gateways are a good option for modern businesses focused on evolving faster and enabling innovation. Let's understand why organizational culture is important for this.
 
-[![API X Service Mesh](/wp-content/uploads/2024/10/Infografico_Diferenciando-API-Gateway-de-Service-Mesh_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/infografico-diferenciando-gateway-de-api-e-service-mesh)
+[![API X Service Mesh](../../../assets/img/2024/10/Infografico_Diferenciando-API-Gateway-de-Service-Mesh_BANNER_INTERNO.png)](https://materiais.vertigo.com.br/infografico-diferenciando-gateway-de-api-e-service-mesh)
 
 ### **Why is the right culture so important for the modern company?**
 
@@ -266,7 +262,7 @@ An API gateway allows development teams to focus more, increasing their independ
 
 Finally, by avoiding the centralization of business logic, API gateways allow this logic to be distributed closer to the services that require it. This, again, increases the team's independence.
 
-[![5 questions for an API gateway](/wp-content/uploads/2024/10/5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-API.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
+[![5 questions for an API gateway](../../../assets/img/2024/10/5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-API.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
 
 ### **Putting it all together**
 
@@ -302,4 +298,4 @@ However, in the medium term, API contracts will become more long-lasting, creati
 
 This ebook is a translation of the [**original ebook**](https://konghq.com/resources/e-book/esb-vs-api-gateway#ebookpdf) written by the Kong team.
 
-To access other Kong content and implement API integration within your company, [**contact**](/en/us/) the Vertigo Tecnologia technical team. We're ready to help!
+To access other Kong content and implement API integration within your company, [**contact**](/en/contato/) the Vertigo Tecnologia technical team. We're ready to help!

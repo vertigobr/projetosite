@@ -1,6 +1,7 @@
 ---
 title: "Liferay: A perspective on the company and its products."
-slug: "liferay-uma-perspectiva"
+url: "/en/liferay-uma-perspectiva/"
+lang: "en"
 date: "2018-12-12T18:20:52"
 modified: "2026-02-02T20:40:42"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "When choosing a digital experience platform, such as Liferay , for your company, several important factors should be considered. In many cases, for security reasons, managers like to learn more about the company responsible for the technology they intend to adopt. With that in mind, we wrote this article that tells a bit of the […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["liferay", "liferay-dxp", "liferay-dxp-7-1", "plataforma-de-experiencia-digital"]
-featuredImage: "/wp-content/uploads/2026/02/liferay-uma-perspectiva.png"
-wpId: 3540
-originalUrl: "https://vertigo.com.br/liferay-uma-perspectiva/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/liferay-uma-perspectiva.png"
 seo:
   title: "Liferay: A perspective on the company and its products - Vertigo"
   description: "When choosing a digital experience platform, such as Liferay, for your company, several important factors should be considered. In many cases, for security reasons, managers like to learn more about the company responsible for the technology they intend to adopt. Keep reading."
   canonical: "https://vertigo.com.br/en/liferay-uma-perspectiva/"
-  ogImage: "/wp-content/uploads/2026/02/liferay-uma-perspectiva.png"
+  ogImage: "2026/02/liferay-uma-perspectiva.png"
   robots: "index, follow"
 ---
 
-When choosing a digital experience platform, such as [Liferay](/en/Liferay/) , for your company, several important factors should be considered. In many cases, for security reasons, managers like to learn more about the company responsible for the technology they intend to adopt.
+When choosing a digital experience platform, such as [Liferay](/en/tag/liferay/) , for your company, several important factors should be considered. In many cases, for security reasons, managers like to learn more about the company responsible for the technology they intend to adopt.
 
 With that in mind, we wrote this article that tells a bit of the story and inspiring journey of Liferay, from its creation, as well as the evolution of its products to the current versions.
 
@@ -33,7 +30,7 @@ Liferay has established itself globally over nearly two decades. It's worth noti
 
 For seven years, it has remained in Gartner's Magic Quadrant for Digital Experience Platform, occupying the highest level of the classification methodology, that of Leader.
 
-![](/wp-content/uploads/2021/10/liferay-qmg.jpg)
+
 
 **Figure:** The Magic Quadrant, created by Gartner, is a graphical representation of the IT market over a certain period. For each criterion, it divides companies according to their segment and strength of operation.
 
@@ -43,17 +40,17 @@ The use of technology is becoming increasingly important in the market, and as a
 
 The Liferay DXP user panel has a predefined design and allows the user to reuse its elements without having to modify the source code, as shown in the image below.
 
-![](/wp-content/uploads/2018/12/liferay-3-1024x576-1.png)
+
 
 ## Liferay's timeline and its evolution.
 
 It all started in a church in the Diamond Bar neighborhood of California, where one of the partners who helped Bryan Cheung create the company was a volunteer. Since the church had a large, unused space during the week, they saw an opportunity to use the free space for consulting with their clients.
 
-![](/wp-content/uploads/2018/12/logo-liferay.png)
+
 
 In 2004, the company transformed into Liferay Inc., focused solely on **corporate portals** and created to meet the main demands that arose in relation to the Liferay Portal. The first branch was opened in Germany in 2006. Expansion continued to the Asian continent in 2007 with the opening of a branch in China. In 2009 it expanded again to India and currently has a presence on every continent.
 
-![](/wp-content/uploads/2018/12/liferay2.png)
+![](../../../assets/img/2018/12/liferay2.png)
 
 In 2007, **Liferay Portal** was named Technology of the Year by InfoWorld magazine, and Liferay subsequently partnered with ICEsoft Technologies, enabling Ajax support within Liferay Portal.
 

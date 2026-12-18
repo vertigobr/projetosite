@@ -1,6 +1,7 @@
 ---
 title: "Cloud migration: how to make your company a benchmark in innovation and efficiency."
-slug: "migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia"
+url: "/en/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
+lang: "en"
 date: "2023-08-11T12:57:58"
 modified: "2026-02-02T20:40:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In the Portuguese technology market, cloud migration has become a crucial topic for companies seeking efficiency, scalability, and reduced operating costs. The possibility of leveraging the benefits of the cloud, such as elasticity, agility, and ease of management, has attracted the attention of IT managers and leaders. However, even with the growing recognition of these […]"
 categories: ["cloud-native"]
 tags: ["cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
-wpId: 162419
-originalUrl: "https://vertigo.com.br/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
 seo:
   title: "Cloud migration: how to make your company a benchmark in innovation and efficiency - Vertigo"
   description: "Cloud migration: see how to make your company a benchmark in innovation and efficiency. Read more on our blog."
   canonical: "https://vertigo.com.br/en/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia/"
-  ogImage: "/wp-content/uploads/2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
+  ogImage: "2026/02/migracao-para-a-nuvem-como-tornar-a-sua-empresa-uma-referencia-em-inovacao-e-eficiencia.png"
   robots: "index, follow"
 ---
 
@@ -91,4 +88,4 @@ Our approach is customer-centric, focusing on understanding your company's chall
 
 Through strategic solutions, we provide a path to your sustainable success, driving growth and making your company a benchmark in innovation and efficiency.
 
-Count on Vertigo to be at the forefront of digital transformation, gaining a competitive advantage and exceptional results in the cloud. Talk to our experts by clicking [here](/en/us/) and embark on this innovative journey towards cloud excellence!
+Count on Vertigo to be at the forefront of digital transformation, gaining a competitive advantage and exceptional results in the cloud. Talk to our experts by clicking [here](/en/contato/) and embark on this innovative journey towards cloud excellence!

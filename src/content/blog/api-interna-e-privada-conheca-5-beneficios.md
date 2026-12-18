@@ -1,6 +1,7 @@
 ---
 title: "API interna e privada, conheça 5 benefícios!"
-slug: "api-interna-e-privada-conheca-5-beneficios"
+url: "/api-interna-e-privada-conheca-5-beneficios/"
+lang: "pt"
 date: "2015-10-22T16:53:00"
 modified: "2015-10-22T16:53:00"
 status: "publish"
@@ -8,19 +9,15 @@ author: "admin"
 excerpt: "API é o assunto do momento e muitas empresas estão se beneficiando, é verdade, mas uma parte apresenta um certo desconforto para disponibilizar os serviços e dados via APIs para parceiros externos ou para desenvolvedores de terceiros. Uma maneira de começar a avaliar os benefícios de uma estratégia de negócios via API é começar a […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-interna", "api-management", "api-privada", "soa"]
-featuredImage: "/wp-content/uploads/2015/10/api-banner-e1445528325826.gif"
-wpId: 1573
-originalUrl: "https://vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/"
-contentSource: "rest"
+featuredImage: "2015/10/api-banner-e1445528325826.gif"
 seo:
   title: "API interna e privada, conheça 5 benefícios"
   description: "APIs privadas podem oferecer benefícios substanciais em eficiência e produtividade, de 20 até 25% segundo a McKinsey Global. Clique aqui para saber mais!"
-  canonical: "http://blog.vertigo.com.br/api-interna-e-privada-conheca-5-beneficios/"
-  ogImage: "/wp-content/uploads/2015/10/api-banner-e1445528325826.gif"
+  ogImage: "2015/10/api-banner-e1445528325826.gif"
   robots: "index, follow"
 ---
 
-[API](http://blog.vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) é o assunto do momento e muitas empresas estão se beneficiando, é verdade, mas uma parte apresenta um certo desconforto para disponibilizar os serviços e dados via APIs para parceiros externos ou para desenvolvedores de terceiros. Uma maneira de começar a avaliar os benefícios de uma estratégia de negócios via API é começar a usar APIs internamente.
+[API](/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) é o assunto do momento e muitas empresas estão se beneficiando, é verdade, mas uma parte apresenta um certo desconforto para disponibilizar os serviços e dados via APIs para parceiros externos ou para desenvolvedores de terceiros. Uma maneira de começar a avaliar os benefícios de uma estratégia de negócios via API é começar a usar APIs internamente.
 Empresas como Google, Facebook e Twitter, Netflix, Decolar, cujas APIs foram grandes responsáveis por seu crescimento e sucesso, estão ganhado cada vez mais espaço no mundo corporativo (temos que lembrar que essas empresas possuem API Privadas e Pública).
 De olho nas vantagens da utilização de APIs, como customização, otimização e integração – visando a alavancagem de negócios – as empresas começaram a investir na utilização de  APIs internas ou API Privadas. Esse tipo de API permite a integração entre os sistemas legados da organização, sem a necessidade de uma exposição pública dos seus serviços ou dados
 Neste artigo, vamos explorar os 5 benefícios de ter uma API interna ou privada:
@@ -51,4 +48,4 @@ Essa facilidade em expor dados permite que a empresa  identifique onde há prob
 ## Conclusão
 
 Como você percebeu, são inúmeros os benefícios decorrentes da utilizada de uma API interna e privada. Tendo em conta os benefícios citados anteriormente, APIs privadas podem muito bem ser a melhor maneira para algumas empresas iniciarem suas estratégias de API. Ferramenta de gerenciamento de API e especialistas podem ajudar a identificar o melhor caminho para integração e influenciar na concepção de uma estratégia que incentiva o comprometimento de toda a operação de negócio. Diversas empresas já adotam esse conceito, converse com um especialista para entender a melhor forma de navegar e ganhar com a implementação de uma estratégia de API para o seu negócio.
-E você? Pensou em algum benefício que não foi mencionado aqui? Gostaríamos de saber sua opinião. Deixe seu comentário no post e [entre em contato conosco!](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaInterna)
+E você? Pensou em algum benefício que não foi mencionado aqui? Gostaríamos de saber sua opinião. Deixe seu comentário no post e [entre em contato conosco!](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIPrivadaInterna)

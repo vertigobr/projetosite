@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: 5 steps to implement"
-slug: "devsecops-5-passos-para-implementar"
+url: "/en/devsecops-5-passos-para-implementar/"
+lang: "en"
 date: "2021-11-11T14:28:31"
 modified: "2026-02-02T20:38:00"
 status: "publish"
@@ -8,32 +9,28 @@ author: "admin"
 excerpt: "At a time when the pandemic has forced large companies to rethink their business strategies, many are seeking to implement DevOps and DevSecOps culture as part of their Digital Transformation journey. In this process, concern for security is a crucial and decisive step for the success of the entire operation. It is at this stage […]"
 categories: ["devsecops"]
 tags: ["devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-5-passos-para-implementar.png"
-wpId: 157748
-originalUrl: "https://vertigo.com.br/devsecops-5-passos-para-implementar/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/devsecops-5-passos-para-implementar.png"
 seo:
   title: "DevSecOps: 5 Steps to Implement - Vertigo"
   description: "DevSecOps: See 5 steps to implement it simply and efficiently. Read the blog for more details."
   canonical: "https://vertigo.com.br/en/devsecops-5-passos-para-implementar/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-5-passos-para-implementar.png"
+  ogImage: "2026/02/devsecops-5-passos-para-implementar.png"
   robots: "index, follow"
 ---
 
 At a time when the pandemic has forced large companies to rethink their business strategies, many are seeking to implement DevOps and DevSecOps culture as part of their Digital Transformation journey.
 
-In this process, concern for security is a crucial and decisive step for the success of the entire operation. It is at this stage that we begin to [explore DevSecOps](/en/Discover-the-difference-between-DevOps--DevSecOps--and-NetOps./).
+In this process, concern for security is a crucial and decisive step for the success of the entire operation. It is at this stage that we begin to [explore DevSecOps](/en/descubra-a-diferenca-entre-devops-devsecops-netops/).
 
 In short, DevOps aligns development and operations teams, while DevSecOps adds the security component to this equation.
 
-Therefore, when planning your [Digital Transformation strategy](/en/digital-transformation-strategy-post-pandemic/) , in addition to a solid foundation in the DevOps methodology, it is essential to be concerned with the integrity of your company's data, that is, with the security factor.
+Therefore, when planning your [Digital Transformation strategy](/en/estrategia-transformacao-digital-pos-pandemia/) , in addition to a solid foundation in the DevOps methodology, it is essential to be concerned with the integrity of your company's data, that is, with the security factor.
 
 We've prepared this article with 5 steps to help you successfully implement the DevSecOps methodology. Happy reading!
 
 **Read also**
 
-- [DevSecOps: the key to protection against ransomware attacks](/en/devsecops-ransomware-protection/)
+- [DevSecOps: the key to protection against ransomware attacks](/en/devsecops-protecao-contra-ransomware/)
 
 ## What is DevSecOps?
 
@@ -99,10 +96,10 @@ Does your company need to develop solutions based on solid security pillars? Pla
 
 Vertigo has the best professionals for implementing a DevSecOps culture; see our service portfolio focused on your company's security from the initial stage.
 
-[Hashicorp's Vault solution](/en/partnerships/hashicorp/) enables the implementation of a robust access and permissions policy, as well as the creation of encrypted keys to protect confidential data. Invest in continuous and integrated internal security and have short, frequent development and delivery cycles to achieve better results.
+[Hashicorp's Vault solution](/en/parceiros/) enables the implementation of a robust access and permissions policy, as well as the creation of encrypted keys to protect confidential data. Invest in continuous and integrated internal security and have short, frequent development and delivery cycles to achieve better results.
 
 Get in touch with our team and implement security automation and data protection through our solutions. We'd be happy to help you become a more secure company and walk together on the path to Digital Transformation for innovative leaders!
 
 **Read more**
 
-- [3 ways to overcome cloud bottlenecks with DevSecOps](/en/3-ways-to-overcome-cloud-bottlenecks-with-DevSecOps/)
+- [3 ways to overcome cloud bottlenecks with DevSecOps](/en/3-maneiras-de-superar-gargalos-do-cloud-com-devsecops/)

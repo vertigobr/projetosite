@@ -1,6 +1,7 @@
 ---
 title: "Docker, Kubernetes e Mesos – Descubra quem é quem?"
-slug: "docker-kubernetes-mesos-orquestracao-de-containers"
+url: "/docker-kubernetes-mesos-orquestracao-de-containers/"
+lang: "pt"
 date: "2017-08-18T14:44:41"
 modified: "2026-02-02T20:38:38"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Nos deparamos com muitas perguntas quando o assunto é DevOps e Orquestração de Containers,  certo? Quando o assunto é colocar em prática os conceitos abordados pelo tema, entra em discussão o papel de cada ferramenta e qual é a melhor de todas. A verdade é que existem diversas ferramentas no mercado e, a cada momento, um […]"
 categories: ["devops"]
 tags: ["apache-mesos", "devops", "docker", "kubernetes", "marathon", "orquestracao-de-containers", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
-wpId: 1596
-originalUrl: "https://vertigo.com.br/docker-kubernetes-mesos-orquestracao-de-containers/"
-contentSource: "rest"
+featuredImage: "2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
 seo:
   title: "Containers | Docker, Kubernetes e Mesos - É hora de saber quem é quem"
   description: "Quais as diferenças entre os Orquestradores de Containers? Conheça os benefícios e diferenças entre o Docker, Kubernetes e Mesos. Veja qual é a melhor forma de utilização de cada um destes orquestradores e como podem ajudar na conteinerização de suas aplicações."
   canonical: "https://vertigo.com.br/docker-kubernetes-mesos-orquestracao-de-containers/"
-  ogImage: "/wp-content/uploads/2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
+  ogImage: "2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +25,7 @@ Confira neste artigo informações importantes que vão trazer informações út
 
 ## [Docker](http://docker.com)
 
-![](/wp-content/uploads/2017/08/docker02.png)
+![](../../assets/img/2017/08/docker02.png)
 
 A Docker Inc. começou como uma *startup de PaaS* (plataforma-como-serviço) e transformou-se em uma empresa chamada DotCloud. A equipe da DotCloud partiu do bem conhecido problema de desenvolvimento de aplicações que é: o gerenciamento de muitas aplicações e suas respectivas dependências, que sempre exigia um esforço significativo de manutenção e evolução.
 
@@ -66,7 +64,7 @@ Docker, que tem em seu núcleo o simples e open-source “docker file”, desenv
 
 ## Orquestrador [Kubernetes](https://kubernetes.io/)
 
-![](/wp-content/uploads/2017/08/Kubernetes2.png)
+
 
 O Google reconheceu o potencial da tecnologia Docker logo no início e procurou ofertar a orquestração de “contêiner como-a-serviço”(Contêiner as a service) na plataforma Google Cloud. O Google já tinha uma tremenda experiência com contêineres (No passado participaram da criação do Cgroups em Linux), e fizeram com que as tecnologias de contêineres existentes e as ferramentas de computação distribuídas como Borg fossem acopladas diretamente à sua infraestrutura. Dessa maneira a Google construiu o Kubernetes, do zero.
 Kubernetes foi lançado em 2015, com os seguintes objetivos e considerações:
@@ -83,7 +81,7 @@ Para o futuro existem múltiplas iniciativas com a intenção de expandir o esco
 
 ## Orquestrador [Apache Mesos](http://mesos.apache.org/)
 
-![](/wp-content/uploads/2017/08/mesos-logo.png)
+![](../../assets/img/2017/08/mesos-logo.png)
 Mesos começou como um projeto da Universidade de Berkeley para criar uma nova tecnologia. Isso incluía clusterizar, gerenciar e aplicar todas as lições aprendidas. Tudo isso com as tecnologias cloud e com as infraestruturas de computação distribuídas (Borg do Google e Tupperware do Facebook).
 Enquanto Borg e Tupperware tinham uma arquitetura monolítica e foram tecnologias proprietárias de código-fonte, fechadas e amarradas a infraestrutura física; o Mesos introduziu uma arquitetura modular, com uma abordagem de desenvolvimento de código aberto, pensada para ser completamente independente da infraestrutura. Mesos foi adotado pelo Twitter, Uber e muitas empresas de tecnologia para suportar a orientação a microsserviços, grande volume de dados, análise em tempo real e dimensionamento elástico.
 Como um Gerenciador de cluster, Mesos foi arquitetado para resolver os seguintes desafios:
@@ -106,7 +104,7 @@ Mesos não está dedicado a orquestrar contêiner. Para ele, não importa o que 
 
 ### Maraton on Mesos
 
-![](/wp-content/uploads/2017/08/Captura-de-Tela-2017-08-17-às-18.12.05.png)
+
 
 A empresa inventou a tecnologia atual de contêiner e em seguida construiu uma plataforma (segura e simples). Além de dar o suporte necessário com SLA ao mercado corporativo, promovendo economia, agilidade e performance. Kubernetes e Mesos sozinhos não oferecem CaaS.
 
@@ -117,8 +115,8 @@ Por fim, com o Docker EE temos a plenitude do CaaS, orquestração e gerenciamen
 ### Ciclo Evolutivo de container
 
 Acreditamos que sempre partirá da Docker para os demais, conforme na imagem abaixo:
-![](/wp-content/uploads/2017/08/Captura-de-Tela-2017-08-18-às-11.02.55.png)
+
 
 Chegamos ao final do nosso conteúdo. Esperamos de verdade que você tenha gostado. O seu aprendizado sobre as funcionalidades que os contêineres possuem não precisa parar por aqui. Por essa razão, oferecemos a você um super material.
 
-[![](/wp-content/uploads/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CTAs O que os lideres de TI querem saber sobre Docker](../../assets/img/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

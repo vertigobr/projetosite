@@ -1,6 +1,7 @@
 ---
 title: "Digital Security: 4 tips to increase protection in public institutions."
-slug: "seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos"
+url: "/en/seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos/"
+lang: "en"
 date: "2022-08-23T11:59:51"
 modified: "2022-08-23T11:59:51"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "With the increasing digitization of services provided by public bodies, there is also growing concern about the digital security of infrastructures. Recently, the city hall of Rio de Janeiro had its services stopped by hacker attacks on its servers, the case occurred last Monday (15). Because of this, some of its services such as Nota […]"
 categories: ["aws", "devsecops", "nuvem", "seguranca-digital", "setor-publico"]
 tags: ["aws", "devsecops", "nuvem", "setor-publico"]
-featuredImage: "/wp-content/uploads/2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
+featuredImage: "2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
 featuredImageAlt: "Segurança Digital para o setor público"
-wpId: 160796
-originalUrl: "https://vertigo.com.br/seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Security: 4 tips to increase protection in public institutions - Vertigo"
   description: "Here are 4 tips to increase digital security in public institutions, enhancing safety and optimizing services."
   canonical: "https://vertigo.com.br/en/seguranca-digital-4-dicas-para-aumentar-a-protecao-em-orgaos-publicos/"
-  ogImage: "/wp-content/uploads/2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
+  ogImage: "2022/08/BLOG_ImgDestaque_SOLUCOES_EM_NUVEM_23-08-22.png"
   robots: "index, follow"
 ---
 
@@ -60,7 +57,7 @@ Migrating your on-premise infrastructure to the cloud is a trend that large priv
 
 Therefore, cloud computing solutions should not be avoided, but rather investments should be made to make them more secure and provide greater safety and agility. In addition to cost reduction, the public sector will have the opportunity to invest in digital security.
 
-Through solutions with [AWS (Amazon Web Services)](/en/Cloud-computing%3A-5-reasons-to-use-AWS-in-your-company./) , companies can have a more scalable cloud infrastructure to support their demands.
+Through solutions with [AWS (Amazon Web Services)](/en/cloud-computing-5-motivos-para-utilizar-aws-na-sua-empresa/) , companies can have a more scalable cloud infrastructure to support their demands.
 
 ### 2 - Increase security through automatic backups
 
@@ -68,13 +65,13 @@ It's essential to have an automated backup routine within your cloud infrastruct
 
 By implementing AWS, you will have a platform that supports security standards and compliance certifications that stand out in the market.
 
-In this way, public institutions will be able to have a copy of their files and restore access to information in cases of [ransomware attacks](/en/devsecops-ransomware-protection/) or other actions that compromise the functioning of their operations.
+In this way, public institutions will be able to have a copy of their files and restore access to information in cases of [ransomware attacks](/en/devsecops-protecao-contra-ransomware/) or other actions that compromise the functioning of their operations.
 
 ### 3 – Train your employees to increase digital security.
 
 Many data breaches are caused by misuse of infrastructure, with the employees themselves being responsible for compromising the information.
 
-Through [DevSecOps practices](/en/devsecops-5-steps-to-implement/) , it's possible to provide training within teams and promote their development. No matter how good the solutions are, if the teams don't adopt the correct approach, the chances of data leaks increase significantly.
+Through [DevSecOps practices](/en/devsecops-5-passos-para-implementar/) , it's possible to provide training within teams and promote their development. No matter how good the solutions are, if the teams don't adopt the correct approach, the chances of data leaks increase significantly.
 
 Promote educational approaches, create alerts and lectures that teach each employee to take responsibility and understand the importance of their behavior in the workplace.
 

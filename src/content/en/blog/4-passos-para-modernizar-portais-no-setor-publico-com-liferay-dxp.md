@@ -1,6 +1,7 @@
 ---
 title: "4 Steps to Modernize Public Sector Portals with Liferay DXP"
-slug: "4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp"
+url: "/en/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
+lang: "en"
 date: "2024-11-14T15:25:16"
 modified: "2024-11-14T15:25:16"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Modernizing institutional portals in the public sector is a fundamental strategy for institutions to offer faster and more accessible services to citizens. Within this context, the Liferay DXP platform stands out as a complete solution to facilitate the digital transformation process, allowing the integration of legacy systems, strengthening security, and offering a better user experience. […]"
 categories: ["liferay"]
 tags: ["dxp", "liferay-dxp", "setor-publico"]
-featuredImage: "/wp-content/uploads/2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
-wpId: 165574
-originalUrl: "https://vertigo.com.br/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
 seo:
   title: "4 Steps to Modernize Public Sector Portals with Liferay DXP - Vertigo"
   description: "See how to modernize portals in public institutions with Liferay DXP and achieve better results. Learn more on our blog!"
   canonical: "https://vertigo.com.br/en/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
+  ogImage: "2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
   robots: "index, follow"
 ---
 
@@ -31,7 +28,7 @@ In this article, we present the essential practices for achieving effective mode
 
 In the public sector, most institutions still operate with legacy systems, which are old technologies developed to meet the demands of decades ago. These technologies limit flexibility and hinder the integration of new systems and resources, in addition to increasing operational costs due to complex maintenance. 
 
-Modernization, in this context, implies replacing or integrating these old systems into a modern and scalable platform. [**Liferay DXP**](/en/liferay-dxp-7-4-all-about-the-digital-experience-platform/) facilitates this integration process, enabling disparate systems to connect and exchange information in real time. This allows the institution to centralize data and processes, promoting more efficient management aligned with current needs.
+Modernization, in this context, implies replacing or integrating these old systems into a modern and scalable platform. [**Liferay DXP**](/en/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/) facilitates this integration process, enabling disparate systems to connect and exchange information in real time. This allows the institution to centralize data and processes, promoting more efficient management aligned with current needs.
 
 System integration not only improves operational efficiency but also provides greater flexibility for the public sector portal to adapt to new demands. Through this data centralization, Liferay DXP allows information to be accessed more quickly and accurately, offering a more consistent experience for citizens and employees. 
 
@@ -41,7 +38,7 @@ With a modern digital infrastructure, institutions can incorporate new technolog
 
 Liferay DXP stands out for its integration capabilities, allowing legacy systems to be connected through robust APIs that support different data types and formats. This centralized connection facilitates data transfer and simplifies information management, reducing the need for separate access points and streamlining the workflow of IT teams. 
 
-With [**APIs**](/en/5-questions-to-ask-your-API-gateway/) , public sector portals can consolidate different data sources, making navigation smoother for users and allowing crucial information to be accessed and updated reliably and efficiently.
+With [**APIs**](/en/5-perguntas-para-fazer-ao-seu-gateway-de-api/) , public sector portals can consolidate different data sources, making navigation smoother for users and allowing crucial information to be accessed and updated reliably and efficiently.
 
 ### Benefits of Interoperability in the Public Sector
 
@@ -49,15 +46,15 @@ Interoperability between systems ensures that information is always accessible a
 
 Compatibility with modern systems reduces the risk of failures and strengthens the security of the institutional portal, increasing the public sector's ability to react quickly to new needs and demands from citizens.
 
-[![Vertigo Technology Success Story: Multinational Gas Company](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Vertigo Technology Success Story: Multinational Gas Company](../../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## 2- Security and Compliance in Liferay DXP
 
 Information security is a priority in the public sector, especially due to the volume of sensitive and confidential data that these institutions handle daily. However, maintaining legacy systems can make protecting this information more difficult, as these systems often have vulnerabilities that do not comply with modern security standards. 
 
-Implementing a robust platform like [**Liferay DXP**](/en/Liferay-DXP-SEO/) allows institutions to ensure data security more efficiently through advanced access control and authentication tools. These measures ensure that only authorized users can access confidential information, reducing the risk of attacks and data breaches.
+Implementing a robust platform like [**Liferay DXP**](/en/liferay-dxp-seo/) allows institutions to ensure data security more efficiently through advanced access control and authentication tools. These measures ensure that only authorized users can access confidential information, reducing the risk of attacks and data breaches.
 
-In addition to its security features, Liferay DXP helps public sector institutions comply with regulations such as the [**General Data Protection Law (LGPD)**](/en/How-can-Devsecops-culture-help-in-the-process-of-adapting-to-the-LGPD-%28Brazilian-General-Data-Protection-Law%29/) , required for the protection of personal data. The platform allows for regular audits and continuous monitoring of activities, ensuring that the portal is always in compliance with current regulations.
+In addition to its security features, Liferay DXP helps public sector institutions comply with regulations such as the [**General Data Protection Law (LGPD)**](/en/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/) , required for the protection of personal data. The platform allows for regular audits and continuous monitoring of activities, ensuring that the portal is always in compliance with current regulations.
 
 With Liferay DXP, institutions can implement stronger security protocols and maintain constant vigilance over data access. This monitoring helps protect the integrity of information and strengthens citizen confidence in the security of public services.
 
@@ -95,7 +92,7 @@ Digital accessibility is a priority for the public sector, and Liferay DXP facil
 
 This optimization improves digital inclusion and expands access to services, reflecting the public sector's commitment to diversity and accessibility.
 
-[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Vertigo Tecnologia success story, a public institution in Rio de Janeiro.](../../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## 4 – Process Automation for Cost Reduction and Operational Efficiency
 

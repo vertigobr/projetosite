@@ -1,82 +1,102 @@
 [
   {
-    "id": "170112",
+    "id": "case-multinacional-gas-natural",
     "title": "Transformação Digital em Multinacional do Segmento de Gás Natural",
     "description": "A Vertigo modernizou portais de uma multinacional de gás natural com a Liferay, criando Plataformas de Experiência Digital inovadoras. Baixe o case grátis.",
-    "image": "/wp-content/uploads/2026/11/case_gas_natural.jpg",
+    "image": "2026/11/case_gas_natural.jpg",
     "href": "https://materiais.vertigo.com.br/case-multinacional-gas-natural",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170110",
+    "id": "case-chatbot-prefeitura-de-franca-estado-de-sao-paulo",
     "title": "Chatbot Automatiza 5 Mil Atendimentos Mensais Parceria Vertigo e Blip",
     "description": "Chatbot da Blip automatiza 5 mil atendimentos mensais na Secretaria de Saúde da Prefeitura de Franca, oferecendo acessibilidade e agilidade aos cidadãos.",
-    "image": "/wp-content/uploads/2026/11/case_saude_prefeitura_franca.jpg",
+    "image": "2026/11/case_saude_prefeitura_franca.jpg",
     "href": "https://materiais.vertigo.com.br/case-chatbot-prefeitura-de-franca-estado-de-sao-paulo",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170108",
+    "id": "case-multinacional-seguros",
     "title": "Transformação Digital em Multinacional de Seguros de Vida",
     "description": "Case gratuito, confira como a Vertigo otimizou processos entre as equipes da seguradora implementando um assessment para introduzir soluções cloud native.",
-    "image": "/wp-content/uploads/2026/11/case_multinacional_seguros.jpg",
+    "image": "2026/11/case_multinacional_seguros.jpg",
     "href": "https://materiais.vertigo.com.br/case-multinacional-seguros",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170106",
+    "id": "case-multinacional-tabagista",
     "title": "Transformação Digital em multinacional tabagista",
     "description": "Obtenha agora o case gratuitamente e entenda o processo de Transformação Digital realizado pela Vertigo em uma multinacional tabagista.",
-    "image": "/wp-content/uploads/2026/11/case_setor_tabagista.jpg",
+    "image": "2026/11/case_setor_tabagista.jpg",
     "href": "https://materiais.vertigo.com.br/case-multinacional-tabagista",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170104",
+    "id": "case-instituicao-financeira-nacional",
     "title": "Cultura DevOps em instituição financeira nacional",
     "description": "Obtenha o case gratuito e entenda como a Vertigo melhorou a eficiência dos serviços financeiros de uma instituição bancária, através da prática DevOps.",
-    "image": "/wp-content/uploads/2026/11/Cultura-Devops_INsituicao-Financeira.jpg",
+    "image": "2026/11/Cultura-Devops_INsituicao-Financeira.jpg",
     "href": "https://materiais.vertigo.com.br/case-instituicao-financeira-nacional",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170102",
+    "id": "case-multinacional-saude-higiene-pessoal",
     "title": "Transformação Digital em multinacional de saúde e higiene pessoal",
     "description": "Obtenha agora o case gratuitamente e entenda o processo de Transformação Digital em uma multinacional do ramo da saúde e higiene pessoal.",
-    "image": "/wp-content/uploads/2026/11/case_higiene_saude.jpg",
+    "image": "2026/11/case_higiene_saude.jpg",
     "href": "https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170100",
+    "id": "case-araguaia-chatbot",
     "title": "Como a Araguaia aumentou a geração de leads com o uso de chatbot",
     "description": "Obtenha o case gratuito e entenda como a Vertigo, em parceria com a Blip, aumentou a taxa de conversão de leads da Araguaia com a implementação de chatbot.",
-    "image": "/wp-content/uploads/2026/11/case_araguaia.jpg",
+    "image": "2026/11/case_araguaia.jpg",
     "href": "https://materiais.vertigo.com.br/case-araguaia-chatbot",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170098",
+    "id": "case-transformacao-digital-instituicao-publica-rj",
     "title": "Transformação Digital em Instituição Pública do Rio de Janeiro",
     "description": "Obtenha agora o case gratuitamente e entenda o processo de Transformação Digital em instituição pública do Rio de Janeiro.",
-    "image": "/wp-content/uploads/2026/11/case_transformacao_instituicao_rj.jpg",
+    "image": "2026/11/case_transformacao_instituicao_rj.jpg",
     "href": "https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170096",
+    "id": "case-transformacao-digital-orgao-publico-rj",
     "title": "Trasnformação Digital em órgão público do Rio de Janeiro",
     "description": "A Vertigo modernizou a presença digital de uma instituição pública no RJ, gerando uma economia de R$ 2,7 milhões com a Liferay DXP. Conheça o case.",
-    "image": "/wp-content/uploads/2026/11/instituicao-publica-do-RJ.jpg",
+    "image": "2026/11/instituicao-publica-do-RJ.jpg",
     "href": "https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   },
   {
-    "id": "170094",
+    "id": "case-transformacao-digital-multinacional-construcao",
     "title": "A Vertigo teve papel chave na integração de sistemas em multinacional do segmento de materiais de construção",
     "description": "Obtenha o case gratuitamente e confira como a Vertigo ajudou a multinacional de materiais de construção no desafio de gerar mais agilidade nos processos.",
-    "image": "/wp-content/uploads/2026/11/case_material-de-construcao.jpg",
+    "image": "2026/11/case_material-de-construcao.jpg",
     "href": "https://materiais.vertigo.com.br/case-transformacao-digital-multinacional-construcao",
-    "categories": ["cases"]
+    "categories": [
+      "cases"
+    ]
   }
 ]

@@ -1,6 +1,7 @@
 ---
 title: "Liferay named a leader in Gartner's Magic Quadrant for the 10th consecutive time."
-slug: "porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner"
+url: "/en/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
+lang: "en"
 date: "2020-03-06T11:58:33"
 modified: "2020-03-06T11:58:33"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The Liferay platform has been named a leader in Digital Experience Platforms for the tenth consecutive time in Gartner's Magic Quadrant, one of the world's most respected technology consulting and advisory firms. In its report, Gartner evaluated 14 digital experience platform providers based on the criteria of Completeness of Vision and Ability to Execute. These […]"
 categories: ["plataformas-digitais"]
 tags: ["digital-experience-platforms", "liferay-dxp", "plataformas-digitais"]
-featuredImage: "/wp-content/uploads/2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
-wpId: 2426
-originalUrl: "https://vertigo.com.br/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
 seo:
   title: "Liferay is a Leader in Gartner's DXP quadrant - Find out why here!"
   description: "Liferay's platform is used by companies around the world. NASA, the insurance company Allianz, and the telecom company Orange are examples. In Brazil, we have companies like Avianca and Banco Santander. The platform holds a notable position in Gartner's rankings. Our text describes the reasons for this. Check it out here!"
   canonical: "https://vertigo.com.br/en/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
-  ogImage: "/wp-content/uploads/2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
+  ogImage: "2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
   robots: "index, follow"
 ---
 
@@ -25,7 +22,7 @@ The Liferay platform has been named a leader in Digital Experience Platforms for
 
 In its report, Gartner evaluated 14 digital experience platform providers based on the criteria of Completeness of Vision and Ability to Execute.
 
-![](/wp-content/uploads/2015/10/Liferay-Post_Gartner.png)
+![](../../../assets/img/2015/10/Liferay-Post_Gartner.png)
 
 ### **What is Gartner's Magic Quadrant?**
 
@@ -45,8 +42,8 @@ Check out the full Digital Experience Platforms 2020 report.
 
 ## **Do you need Portal, Intranet, or Mobile App solutions?**
 
-The possibilities offered by digital experience platforms are endless. If you don't yet fully understand them, I recommend [our complete content on the subject](/en/mobile-intranet-portal-digital-platform/) . We had already attested to the quality of [Liferay DXP by discussing its features and upgrades](/en/Liferay-DXP-features/) , and now we see this recognition in the Gartner report.
+The possibilities offered by digital experience platforms are endless. If you don't yet fully understand them, I recommend [our complete content on the subject](/en/plataforma-digital-portal-intranet-mobile/) . We had already attested to the quality of [Liferay DXP by discussing its features and upgrades](/en/funcionalidades-liferay-dxp/) , and now we see this recognition in the Gartner report.
 
 Do you need to improve user engagement with your company? Perhaps it's time to invest in a platform that integrates you with your customer.
 
-[Talk to our consultants](/en/us/) ! They'll definitely come up with a solution for you!
+[Talk to our consultants](/en/contato/) ! They'll definitely come up with a solution for you!

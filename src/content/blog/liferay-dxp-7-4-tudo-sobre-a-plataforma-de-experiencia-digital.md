@@ -1,6 +1,7 @@
 ---
 title: "Liferay DXP 7.4: tudo sobre a plataforma de experiência digital"
-slug: "liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital"
+url: "/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
+lang: "pt"
 date: "2023-08-08T11:21:01"
 modified: "2023-08-08T11:21:01"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "A adoção de plataformas de experiências digitais oferece diversos benefícios aos usuários finais, além de promover um impacto direto nos resultados de negócios. Dessa forma, preparamos uma publicação com as novidades e melhorias do Liferay DXP 7.4, uma plataforma digital que facilita a criação e gestão de conteúdos dentro do portal da sua empresa, além […]"
 categories: ["liferay"]
 tags: ["liferay"]
-featuredImage: "/wp-content/uploads/2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
+featuredImage: "2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
 featuredImageAlt: "Liferay DXP"
-wpId: 162410
-originalUrl: "https://vertigo.com.br/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
-contentSource: "rest"
 seo:
   title: "Liferay DXP 7.4: tudo sobre a plataforma de experiência digital - Vertigo"
   description: "Veja as novidades sobre Liferay DXP 7.4 e saiba como gerar a melhor experiência para os seus clientes. Leia mais."
   canonical: "https://vertigo.com.br/liferay-dxp-7-4-tudo-sobre-a-plataforma-de-experiencia-digital/"
-  ogImage: "/wp-content/uploads/2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
+  ogImage: "2023/08/IMAGEM_DESTAQUE_LIFERAYDXP7.4-1.png"
   robots: "index, follow"
 ---
 
@@ -90,7 +88,7 @@ O time da Vertigo Tecnologia tem experiência na implementação de Liferay DXP,
 
 Confira abaixo um de nossos cases mais famosos junto à uma instituição pública do Rio de Janeiro.
 
-[![](/wp-content/uploads/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
+[![Case TJRJ BANNER INTERNO](../../assets/img/2023/08/Case_TJRJ_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 ## Como implementar Liferay DXP na minha empresa?
 

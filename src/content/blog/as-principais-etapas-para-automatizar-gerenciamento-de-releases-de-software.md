@@ -1,6 +1,7 @@
 ---
 title: "As principais etapas para automatizar o gerenciamento de releases de software"
-slug: "as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software"
+url: "/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
+lang: "pt"
 date: "2020-12-18T17:36:07"
 modified: "2020-12-18T17:36:07"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Desenvolvedores de software têm a difícil tarefa de tomar decisões sobre dados que, frequentemente, estão incompletos. Dependendo da organização, podem existir várias funções diferentes (como engenheiros de software, operadores de infraestrutura e, às vezes, autoridades legais na empresa) que participam da decisão de liberar ou não o release de um software, dificultando o processo. Essas […]"
 categories: ["desenvolvimento-de-software"]
 tags: ["cloud-native", "desenvolvimento-de-software", "produtos-digitais", "slo", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/12/gerenciamento-releases-software.png"
-wpId: 5406
-originalUrl: "https://vertigo.com.br/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
-contentSource: "rest"
+featuredImage: "2020/12/gerenciamento-releases-software.png"
 seo:
   title: "As principais etapas para automatizar o gerenciamento de releases de software - Vertigo"
   description: "Várias perguntas surgem quando o risco de um novo release de software é avaliado e há esforços para tornar esse processo mais transparente e mensurável."
   canonical: "https://vertigo.com.br/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
-  ogImage: "/wp-content/uploads/2020/12/gerenciamento-releases-software.png"
+  ogImage: "2020/12/gerenciamento-releases-software.png"
   robots: "index, follow"
 ---
 
@@ -92,6 +90,6 @@ Possuímos uma equipe de desenvolvimento ágil para produtos digitais customizad
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

@@ -1,6 +1,7 @@
 ---
 title: "Como MuleSoft Anypoint acelera a transformação digital?"
-slug: "mulesoft-tranformacao-digital"
+url: "/mulesoft-tranformacao-digital/"
+lang: "pt"
 date: "2019-03-28T15:22:28"
 modified: "2026-02-02T20:41:22"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O Anypoint Platform é considerado uma das ferramentas mais completas no que diz respeito à integração e APIs. Esta tecnologia possui tantas funcionalidades que é impossível abordá-las em um único post. Anteriormente, falamos sobre as qualidades técnicas da ferramenta com foco no aumento da produtividade das equipes de TI.    Clique aqui e confira o […]"
 categories: ["plataformas-de-integracao"]
 tags: ["apis", "gartner", "integracoes", "mulesoft", "mulesoft-anypoint-platform", "plataformas-de-integracao-de-sistemas"]
-featuredImage: "/wp-content/uploads/2026/02/mulesoft-tranformacao-digital.jpg"
-wpId: 4197
-originalUrl: "https://vertigo.com.br/mulesoft-tranformacao-digital/"
-contentSource: "rest"
+featuredImage: "2026/02/mulesoft-tranformacao-digital.jpg"
 seo:
   title: "Como MuleSoft Anypoint acelera a transformação digital?"
   description: "O Anypoint Platform é considerado, pelo Gartner, como uma das ferramentas mais completas no que diz respeito à integração e APIs."
   canonical: "https://vertigo.com.br/mulesoft-tranformacao-digital/"
-  ogImage: "/wp-content/uploads/2026/02/mulesoft-tranformacao-digital.jpg"
+  ogImage: "2026/02/mulesoft-tranformacao-digital.jpg"
   robots: "index, follow"
 ---
 
@@ -46,7 +44,7 @@ Ferramentas como o **Anypoint Platform** nascem da necessidade de atender as dem
 A forma como as equipes de TI trabalham mudou consideravelmente com o surgimento das APIs e o advento da nuvem. Hoje em dia, as empresas que possuem equipes de TI, que investem em conhecimento e estão antenadas nos lançamentos tecnológicos, provavelmente estarão um passo à frente no mercado.
 
 Os modelos de negócio gradativamente estão migrando para o modelo **omnichannel** e, por isso, necessitam de ferramentas que compreendam essas aplicações fragmentadas e diversificadas, de forma padronizada dentro de uma única plataforma.
-![](/wp-content/uploads/2019/03/anypoint-e-transformacao-digital.jpg)
+![](../../assets/img/2019/03/anypoint-e-transformacao-digital.jpg)
 
 ## **Os benefícios do Anypoint para o seu negócio**
 
@@ -64,7 +62,7 @@ Pensando nisso, destacaremos abaixo os quatro pilares que apoiam os benefícios 
 
 - Engajamento
 
-![](/wp-content/uploads/2019/03/2.jpg)
+
 
 ## **O Anypoint torna seu negócio mais ágil**
 
@@ -109,7 +107,7 @@ A MuleSoft construiu ao longo dos anos um refinado ecossistema de clientes, forn
 
 Para evitar os problemas com a nova ambientação, nada melhor do que ter o amparo de quem já conhece a ferramenta e está habilitado a dar suporte às empresas em processo de Transformação Digital.
 
-Por conta da nosso know-how na plataforma da [Mulesoft](/mulesoft/), nós somos a empresa com mais cases de sucesso de implementação da ferramenta no Brasil. Contamos com um time de especialistas prontos para sanar as dúvidas e auxiliar no processo de transição e implementação do software.
+Por conta da nosso know-how na plataforma da [Mulesoft](/tag/mulesoft/), nós somos a empresa com mais cases de sucesso de implementação da ferramenta no Brasil. Contamos com um time de especialistas prontos para sanar as dúvidas e auxiliar no processo de transição e implementação do software.
 
 ### **Quer uma demonstração ao vivo?**
 

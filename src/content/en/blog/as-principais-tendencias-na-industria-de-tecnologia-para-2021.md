@@ -1,6 +1,7 @@
 ---
 title: "The main trends in the technology industry for 2021."
-slug: "as-principais-tendencias-na-industria-de-tecnologia-para-2021"
+url: "/en/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
+lang: "en"
 date: "2021-02-23T17:16:23"
 modified: "2021-02-23T17:16:23"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In 2020, accelerating Digital Transformation emerged as a priority for many organizations. They were struggling with the impact of an unexpected pandemic and racing to adapt to a new reality. In order to boost business efficiency, IT must rethink its operating model to provide self service capabilities and enable innovation across the organization. As companies […]"
 categories: ["a-vertigo"]
 tags: ["arquitetura-de-microsservicos", "automacao", "digital-ready", "gitops", "kong", "microsservicos", "seguranca-de-api"]
-featuredImage: "/wp-content/uploads/2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
-wpId: 5481
-originalUrl: "https://vertigo.com.br/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
 seo:
   title: "Key trends in the technology industry for 2021 - Vertigo"
   description: "As companies begin to emerge from the shadows of this forced transition, what will the reality of technology be like in 2021? Check out the predictions for this year."
   canonical: "https://vertigo.com.br/en/as-principais-tendencias-na-industria-de-tecnologia-para-2021/"
-  ogImage: "/wp-content/uploads/2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
+  ogImage: "2021/02/b3ea89547dea4de196aca24b56c48590_original.png"
   robots: "index, follow"
 ---
 
@@ -29,7 +26,7 @@ As companies begin to emerge from the shadows of this forced transition, what wi
 
 Customers want consistent engagement with brands across their preferred channels, especially digital ones. Therefore, organizations need to invest in new online customer service methods.
 The pressure on IT leaders to deliver digital initiatives is increasing, with integration between departments and their systems being one of the biggest challenges. For example, a large number of professionals report that operational silos are creating obstacles for their organizations.
-Use a [API-based approach](/en/grpc-or-rest--which-one-to-use/) It quickly provides new digital experiences. With the API and Microservices Management platform from [**Kong**](/en/Vertigo-Kong-Partners/)As an official Vertigo partner for projects of this nature, it's possible to act quickly and better serve customers by leveraging connectivity. 
+Use a [API-based approach](/en/grpc-ou-rest-qual-utilizar/) It quickly provides new digital experiences. With the API and Microservices Management platform from **Kong**As an official Vertigo partner for projects of this nature, it's possible to act quickly and better serve customers by leveraging connectivity. 
 Easy and fast integration of various applications and information protocols, along with service customization, provides connected experiences and reduces project delivery times. Discover the benefits of the API approach:
 
 - **Agile Methodology:** Prepare your systems to exchange information at the speed your business and market require.
@@ -64,7 +61,7 @@ In this model, an intention is declared – a desired goal or end state – and 
 Security is a very important factor in generating customer loyalty, and is therefore one of the main technology investments an organization can make. After all, attacks on web applications are one of the leading causes of breaches.
 With more companies migrating to distributed architectures, technology teams need a scalable way to make security fail-safe while managing an increasing number of microservices and containers, which brings greater complexity.
 Companies should act as if every person and service (internal or external) could have malicious intent, and therefore implement security protocols to adequately protect their services, applications, and data. Failure to do so will result in more breaches, widespread disruptions, and inflated customer concerns. Prevention is better than cure.
-APIs, for example, can be a vulnerability for intrusions. We've already mentioned in another article that, according to Gartner, in 2022, [APIs will be the most frequent attack vector.](/en/best-security-practices-for-using-APIs/) for data breaches of corporate web applications.
+APIs, for example, can be a vulnerability for intrusions. We've already mentioned in another article that, according to Gartner, in 2022, [APIs will be the most frequent attack vector.](/en/as-melhores-praticas-de-seguranca-para-o-uso-de-api/) for data breaches of corporate web applications.
 When APIs lack adequate security, they can be used to expose data, their communication can be intercepted, and back-end servers can experience downtime due to DoS attacks.
 It's essential to implement best practices to keep your integrations and data under strict key protection. Here's how to ensure this security:
 
@@ -78,7 +75,7 @@ It's essential to implement best practices to keep your integrations and data un
 
 Microservices emerge as a fast way to build a new Customer Experience by exposing data and functionalities of a specific business entity. With this approach, organizations can quickly adapt to changing customer requests and demands, as well as offer services that create a competitive advantage.
 By bringing together various microservices to solve business needs, the much-desired generation of added value is created. However, an organization can only realize the benefits of a microservices architecture by eliminating the custom code and complexity that come from managing all the disparate services.
-Just as important as microservices is the [Service Mesh](/en/Why-API-Gateway-and-Service-Mesh-are-complementary-patterns./)A service mesh, or "service mesh," is an infrastructure layer embedded in an application that documents how services interact with each other. Its main goal is to make communication secure, fast, and reliable.
+Just as important as microservices is the [Service Mesh](/en/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/)A service mesh, or "service mesh," is an infrastructure layer embedded in an application that documents how services interact with each other. Its main goal is to make communication secure, fast, and reliable.
 Companies deploying microservices for production will, in some way, need this pattern to scale. Despite being a recent approach, Service Mesh is growing in organizations that use microservices, not for what it adds, but for the complexity it removes. 
 This approach allows technology teams to replace all unreliable and incompatible code within an organization, providing infrastructure freedom and cloud connectivity for those teams.
 Eventually, Service Mesh is expected to permeate every workload executed by a team, so the technology will become better and easier to use as it matures.
@@ -100,7 +97,7 @@ The customer expects representatives and customer service representatives to hav
 They need to repeat or explain their entire story again to different representatives at each appointment.
 
 Unlocking and unifying data is fundamental to fostering connected experiences and, consequently, growth. After all, Customer Experience is a primary factor in choosing/preferring a company.
-The reality is that most organizations today, across all sectors, are unable to provide truly connected experiences for their customers, partners, and employees. This is because providing them requires acquiring and analyzing vast amounts of data. Integrating and unifying this data is fundamental to creating a single view of the customer and achieving... [True Digital Transformation](/en/How-to-start-a-digital-transformation-without-repeating-the-mistakes-of-the-past./).
+The reality is that most organizations today, across all sectors, are unable to provide truly connected experiences for their customers, partners, and employees. This is because providing them requires acquiring and analyzing vast amounts of data. Integrating and unifying this data is fundamental to creating a single view of the customer and achieving... [True Digital Transformation](/en/como-iniciar-uma-transformacao-digital-sem-repetir-os-erros-do-passado/).
 As the number of systems and applications continues to grow exponentially, teams realize that the key to their organization's success is unlocking data, wherever it exists, in a way that helps them deliver value faster.
 Having big data and analytics tools is mandatory. Generating value requires accessible, high-quality, and real-time data.
 
@@ -108,7 +105,7 @@ Having big data and analytics tools is mandatory. Generating value requires acce
 
 The benefits of the Git workflow combine with those of CI/CD automation. This will drive the adoption of GitOps. Providers and technologies that support this approach will thrive, and those that do not will become less relevant.
 The guiding principle of GitOps is that Git is the "source of truth" for an organization's system, reflecting all changes made to applications and infrastructure. In other words, GitOps is the path to success in the cloud-native era.
-An example of a solution for GitOps is... [Weave Kubernetes Platform](/en/Improving-cloud-native-application-delivery-with-the-Weave-Kubernetes-platform./)  which reduces complexity through configuration management, automation, and operations tooling.
+An example of a solution for GitOps is... [Weave Kubernetes Platform](/en/melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform/)  which reduces complexity through configuration management, automation, and operations tooling.
 With GitOps configuration management, teams can define a default installation and automate the deployment of new nodes, following a predefined template.
 download our [White Paper “Automating Kubernetes with GitOps”](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=eac403cc-361f-43b8-a73d-de582316e1a1) Discover how GitOps helps companies become faster, more secure, and less overloaded!
 
@@ -117,10 +114,10 @@ download our [White Paper “Automating Kubernetes with GitOps”](https://mater
 Now, more than ever, it is important for organizations to begin their Digital Transformation so that they gain a broad view of their industry and become accelerators of growth and productivity in their respective areas.
 "For at least 15 years, solutions for integrating corporate systems have been various rehashes of the same thing: extremely expensive platforms that differ from each other only by their alphabet soup. From EAI to SOA, from ESB to API Gateway, from SOAP to REST, all these platforms share the same original flaw: they create yet another dysfunctional silo in IT because they centralize processes and subject tasks that should be routine and automated to the eternal nightmare of manual tickets."
 "The trend for 2021 is the spread in the corporate world of a decentralized approach to publishing and supporting APIs, inspired by DevSecOps practices, based on open source code and deployed at a very low cost by companies like Vertigo Tecnologia," says our CTIO, André Fernandes.
-Count on us to help you accelerate your business, overcome challenges, and transform your company into a market leader. [Talk to our experts!](/en/us/) 
+Count on us to help you accelerate your business, overcome challenges, and transform your company into a market leader. [Talk to our experts!](/en/contato/) 
 
 ### Assess the level of DevOps adoption and maturity in your company and understand its strengths, weaknesses, gaps, and opportunities for improvement.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/en/DevOps-maturity-index/)
+![Sem Titulo 1](../../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

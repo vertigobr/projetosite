@@ -1,6 +1,7 @@
 ---
 title: "5 Benefícios da virtualização para testar sua API"
-slug: "5-beneficios-da-virtualizacao-para-testar-sua-api"
+url: "/5-beneficios-da-virtualizacao-para-testar-sua-api/"
+lang: "pt"
 date: "2016-01-07T07:29:03"
 modified: "2016-01-07T07:29:03"
 status: "publish"
@@ -8,21 +9,18 @@ author: "admin"
 excerpt: "A virtualização das APIs A produção de uma nova API – seja ela pública ou privada – pede um certo cuidado na garantia de que ela consiga realizar sua função com eficiência. Dependendo do objetivo da empresa, uma API pode ser responsável por transações financeiras ou somente por exibir informações de um perfil de uma rede […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "mulesoft", "virtualizacao", "wso2"]
-featuredImage: "/wp-content/uploads/2016/01/BLOGPOST_Virtualizacao_API.png"
-wpId: 1581
-originalUrl: "https://vertigo.com.br/5-beneficios-da-virtualizacao-para-testar-sua-api/"
-contentSource: "rest"
+featuredImage: "2016/01/BLOGPOST_Virtualizacao_API.png"
 seo:
   title: "5 Benefícios da virtualização para testar sua API"
   description: "Nesse post você vai entender o que ele faz, e quais são as vantagens de utilizar a virtualização para testar uma API. Acompanhe:"
   canonical: "https://vertigo.com.br/5-beneficios-da-virtualizacao-para-testar-sua-api/"
-  ogImage: "/wp-content/uploads/2016/01/BLOGPOST_Virtualizacao_API.png"
+  ogImage: "2016/01/BLOGPOST_Virtualizacao_API.png"
   robots: "index, follow"
 ---
 
 ## A virtualização das APIs
 
-A produção de uma nova **API** – seja ela [pública ou privada](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber/) – pede um certo cuidado na garantia de que ela consiga realizar sua função com eficiência. Dependendo do objetivo da empresa, uma API pode ser responsável por transações financeiras ou somente por exibir informações de um perfil de uma rede social, mas no caso de erros o resultado pode ser catastrófico.
+A produção de uma nova **API** – seja ela [pública ou privada](/api-publica-ou-privada-como-saber/) – pede um certo cuidado na garantia de que ela consiga realizar sua função com eficiência. Dependendo do objetivo da empresa, uma API pode ser responsável por transações financeiras ou somente por exibir informações de um perfil de uma rede social, mas no caso de erros o resultado pode ser catastrófico.
 
 Alguns problemas simples que podem comprometer a segurança e o funcionamento de uma empresa conseguem ser facilmente prevenidos com um conselho simples: **teste sua API**. Mas para que isso seja feito você precisa primeiro implantá-la completamente, certo? 
 
@@ -73,4 +71,4 @@ Virtualização das API traz alguns benefícios, tais como:
 - Testar cenários do mundo real, sem o risco;
 - Eliminar a necessidade de desenvolvedores individuais para escrever e reescrever suas próprias simulações.
 
-Experimente essa solução e teste sua API com a virtualização, assim você consegue mais eficiência e economia, com mais segurança para seus sistemas. E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital)  temos uma longa experiência em projetos dessa natureza.
+Experimente essa solução e teste sua API com a virtualização, assim você consegue mais eficiência e economia, com mais segurança para seus sistemas. E você, está pensando em adotar alguma solução de API? Está estruturando algum projetando e quer ajuda de um especialista? [Converse conosco](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital)  temos uma longa experiência em projetos dessa natureza.

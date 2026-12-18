@@ -1,6 +1,7 @@
 ---
 title: "Check out the top 5 programming languages ​​for DevOps."
-slug: "5-linguagens-de-programacao-para-devops"
+url: "/en/5-linguagens-de-programacao-para-devops/"
+lang: "en"
 date: "2022-12-26T12:15:30"
 modified: "2022-12-26T12:15:30"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The origin of the word DevOps comes from the combination of the words \"development\" and \"operations,\" with the premise of implementing a collaborative work culture between different programming and operations areas of companies. As a fundamental part of implementing the DevOps culture, programming languages ​​function as important tools within the strategy. Therefore, selecting the ideal […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "top 5 linguagens de programação DevOps."
-wpId: 161626
-originalUrl: "https://vertigo.com.br/5-linguagens-de-programacao-para-devops/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Check out the top 5 programming languages ​​for DevOps - Vertigo"
   description: "Discover the top 5 programming languages ​​for DevOps and learn about the advantages of each. Read more on our blog."
   canonical: "https://vertigo.com.br/en/5-linguagens-de-programacao-para-devops/"
-  ogImage: "/wp-content/uploads/2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -72,6 +69,6 @@ Widely used within DevOps culture, C++ offers great flexibility because it utili
 
 Has your company already started adopting a DevOps culture? We understand the importance of automating processes, integrating teams, and facilitating the development process across departments.
 
-Therefore, it's important to have a team specialized in implementing DevOps within the company and that trains the teams. Take the DevOps [maturity index test](/en/DevOps-maturity-index/) and find out what stage your company is at.
+Therefore, it's important to have a team specialized in implementing DevOps within the company and that trains the teams. Take the DevOps maturity index test and find out what stage your company is at.
 
 Speak with our sales team and get your questions answered about the process of implementing a DevOps culture in your company.

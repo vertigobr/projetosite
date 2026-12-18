@@ -1,6 +1,7 @@
 ---
 title: "Containerization: 6 common security mistakes"
-slug: "containerizacao-6-erros-comuns-de-seguranca"
+url: "/en/containerizacao-6-erros-comuns-de-seguranca/"
+lang: "en"
 date: "2021-09-21T11:32:12"
 modified: "2021-09-21T11:32:12"
 status: "publish"
@@ -8,25 +9,21 @@ author: "admin"
 excerpt: "Many companies containerize their applications by transferring project data to cloud infrastructures . This process relies on containers that package the code so that applications can run during migration from one environment to another. Containerized frameworks, such as Docker solutions, make the process of distributing access permissions and recommended security policies for a given application […]"
 categories: ["containers", "devops", "dockeree", "kubernetes"]
 tags: ["devops", "docker", "kubernetes", "orquestracao-de-containers"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
 featuredImageAlt: "6 erros na containerização"
-wpId: 157299
-originalUrl: "https://vertigo.com.br/containerizacao-6-erros-comuns-de-seguranca/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Containerization: 6 common security mistakes - Vertigo"
   description: "Containerization: See the 6 most common security mistakes when adopting this strategy. Read our blog and stay up-to-date with the best content."
   canonical: "https://vertigo.com.br/en/containerizacao-6-erros-comuns-de-seguranca/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
   robots: "index, follow"
 ---
 
-Many companies containerize their applications by transferring project data to [cloud infrastructures](/en/Cloud-Native%3A-6-main-mistakes-when-migrating-your-infrastructure-to-the-cloud./) . This process relies on containers that package the code so that applications can run during migration from one environment to another.
+Many companies containerize their applications by transferring project data to [cloud infrastructures](/en/cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem/) . This process relies on containers that package the code so that applications can run during migration from one environment to another.
 
 Containerized frameworks, such as Docker solutions, make the process of distributing access permissions and recommended security policies for a given application easier, thus avoiding the need for users to implement the process manually and individually.
 
-[Containerization platforms](/en/container-orchestration-tools/) like Docker Swarm and Kubernetes, present in Vertigo solutions, have specific security mechanisms for implementing containers. This provides an easier-to-configure, more user-friendly, and secure environment for project development and containerization.
+[Containerization platforms](/en/ferramentas-de-orquestracao-de-containers/) like Docker Swarm and Kubernetes, present in Vertigo solutions, have specific security mechanisms for implementing containers. This provides an easier-to-configure, more user-friendly, and secure environment for project development and containerization.
 
 Without a doubt, implementing a container management strategy is one of the best DevOps practices that companies aligned with digital transformation can adopt, but this does not mean that containerization is a foolproof process, as it is susceptible to security flaws.
 
@@ -34,8 +31,8 @@ In this article, we'll show you the 6 most common mistakes some IT managers make
 
 **Read also**
 
-- [The importance of container management](/en/Containerization%3A-The-Importance-of-Container-Management/)
-- [Kubernetes: 6 key components of its architecture](/en/Kubernetes%3A-6-main-components-of-its-architecture./)
+- [The importance of container management](/en/containerizacao-a-importancia-do-gerenciamento-de-containers/)
+- [Kubernetes: 6 key components of its architecture](/en/kubernetes-6-principais-componentes-da-sua-arquitetura/)
 
 ## 1 – Focusing only on the container and forgetting about the runtime environment.
 
@@ -93,11 +90,11 @@ Before deploying a container, it's necessary to assess whether its image is from
 
 Vertigo partners with companies in the public and private sectors, acting as a right-hand partner to innovative leaders seeking to implement Digital Transformation and stand out in the competitive technology market.
 
-Through our partners [Docker](/en/partnerships/docker/) and [Weaveworks](/en/partnerships/weaveworks/) , the application containerization process can be implemented with maximum efficiency by skilled and experienced professionals in the [DevOps philosophy](/en/DevOps-maturity-index/).
+Through our partners [Docker](/en/parceiros/) and [Weaveworks](/en/parceiros/) , the application containerization process can be implemented with maximum efficiency by skilled and experienced professionals in the DevOps philosophy.
 
 Contact our sales team. We'd be happy to make your applications more secure and help your company stand out from the competition.
 
 **Read more**
 
-- [Why is it necessary to improve technology security?](/en/Why-is-it-necessary-to-improve-technology-security/)
-- [Kubernetes gains even more strength with the arrival of 5G.](/en/Kubernetes-gains-even-more-strength-with-5g./)
+- [Why is it necessary to improve technology security?](/en/por-que-e-preciso-aperfeicoar-a-seguranca-da-tecnologia/)
+- [Kubernetes gains even more strength with the arrival of 5G.](/en/kubernetes-ganha-mais-forca-ainda-com-o-5g/)

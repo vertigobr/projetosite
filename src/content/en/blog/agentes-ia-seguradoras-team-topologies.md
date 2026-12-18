@@ -1,6 +1,7 @@
 ---
 title: "AI agents in the insurance sector: how Team Topologies accelerates the delivery of intelligent automation."
-slug: "agentes-ia-seguradoras-team-topologies"
+url: "/en/agentes-ia-seguradoras-team-topologies/"
+lang: "en"
 date: "2026-01-07T17:51:27"
 modified: "2026-02-05T16:47:49"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The insurance sector is undergoing a period of accelerated transformation. The pressure for digitalization, coupled with growing customer expectations for instant answers and simplified processes, is forcing insurers to rethink their operations. In this scenario, AI agents emerge as a promising solution to automate analyses, accelerate decisions, and personalize experiences. However, simply adopting technology does […]"
 categories: ["ia", "inteligencia-artificial", "team-topologies"]
 tags: ["ia", "setor-de-seguros", "team-topologies"]
-featuredImage: "/wp-content/uploads/2026/01/IA_Team_Topologies.jpg"
+featuredImage: "2026/01/IA_Team_Topologies.jpg"
 featuredImageAlt: "IA com seguradoras e Team Topologies"
-wpId: 168777
-originalUrl: "https://vertigo.com.br/agentes-ia-seguradoras-team-topologies/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "AI agents in the insurance sector: Team Topologies"
   description: "AI agents in the insurance sector: how to structure teams with Team Topologies to scale automation, reduce costs, and accelerate innovation."
   canonical: "https://vertigo.com.br/en/agentes-ia-seguradoras-team-topologies/"
-  ogImage: "/wp-content/uploads/2026/01/IA_Team_Topologies.jpg"
+  ogImage: "2026/01/IA_Team_Topologies.jpg"
   robots: "index, follow"
 ---
 
@@ -36,7 +33,7 @@ Traditional insurance companies operate with isolated departments: IT manages te
 
 An agent who automates claims analysis, for example, needs to access data from various sources, connect to existing systems, apply artificial intelligence models, and present results in an auditable way. This requires close collaboration between data specialists, developers, compliance professionals, and business people. In structures with isolated departments, each step depends on approvals and alignments between areas, which increases delivery time and generates rework.
 
-It's not uncommon for **[insurance companies](/en/APIS-insurance-and-finance-sector-innovation-with-Vertigo-technology/)** to invest in advanced AI platforms, hire specialized talent, and implement sophisticated models, but fail to scale these solutions. The reason wasn't technical, but organizational. Without a shared technological foundation that offers standardized ways to access data and create new solutions, each new AI agent becomes a customized project built from scratch.
+It's not uncommon for **insurance companies** to invest in advanced AI platforms, hire specialized talent, and implement sophisticated models, but fail to scale these solutions. The reason wasn't technical, but organizational. Without a shared technological foundation that offers standardized ways to access data and create new solutions, each new AI agent becomes a customized project built from scratch.
 
 ## **Team Topologies applied to the insurance sector with AI.**
 
@@ -46,7 +43,7 @@ Team Topologies offers a clear model for structuring teams around specific deliv
 
 The Team Topologies framework proposes four types of teams, each with a specific role in the organization.
 
-Teams aligned with specific deliverables are those focused on generating direct value for the business. In the context of **[AI-powered insurance](/en/The-future-of-insurance%3A-AI-and-APIs-to-accelerate-claims-and-reduce-risks./) ,** each team can be responsible for a specific deliverable, such as claims automation, intelligent risk analysis, or customer service via conversational agents. These teams have the autonomy to make decisions about how to deliver their solutions.
+Teams aligned with specific deliverables are those focused on generating direct value for the business. In the context of **[AI-powered insurance](/en/o-futuro-dos-seguros-ia-e-apis-para-acelerar-sinistros-e-reduzir-riscos/) ,** each team can be responsible for a specific deliverable, such as claims automation, intelligent risk analysis, or customer service via conversational agents. These teams have the autonomy to make decisions about how to deliver their solutions.
 
 Platform teams build and maintain the shared technological foundation that serves product teams. In the case of AI agents, this includes standardized ways to access data, environments for training and deploying models to production, and monitoring tools. The goal is to make technical complexity invisible, offering ready-to-use services.
 
@@ -118,4 +115,4 @@ In highly regulated sectors like insurance, compliance needs to be part of the e
 
 The insurance sector is facing a historic opportunity to transform its operations with AI agents. However, technology alone does not guarantee results. Organizational structure, clarity of responsibilities, and the ability to collaborate between teams are just as important as algorithms and infrastructure.
 
-Team Topologies offers a clear path to scaling innovation with governance, reducing dependencies and accelerating deliveries. When insurance companies strategically structure their teams, focusing on value delivery and autonomy, AI agents cease to be isolated projects and become scalable capabilities that generate real competitive advantage. If your insurance company seeks to accelerate the adoption of AI agents with an organizational and technical structure that guarantees scale, security, and real results, talk to the Vertigo Tecnologia **[sales team and discover how to transform innovation into a competitive advantage.](/en/us/)**
+Team Topologies offers a clear path to scaling innovation with governance, reducing dependencies and accelerating deliveries. When insurance companies strategically structure their teams, focusing on value delivery and autonomy, AI agents cease to be isolated projects and become scalable capabilities that generate real competitive advantage. If your insurance company seeks to accelerate the adoption of AI agents with an organizational and technical structure that guarantees scale, security, and real results, talk to the Vertigo Tecnologia **[sales team and discover how to transform innovation into a competitive advantage.](/en/contato/)**

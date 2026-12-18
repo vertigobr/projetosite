@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes gains even more strength with the arrival of 5G."
-slug: "kubernetes-ganha-mais-forca-ainda-com-o-5g"
+url: "/en/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
+lang: "en"
 date: "2021-09-08T14:44:17"
 modified: "2021-09-08T14:44:17"
 status: "publish"
@@ -8,21 +9,17 @@ author: "admin"
 excerpt: "As companies increasingly seek strategic data infrastructure and work with applications in distributed environments, Kubernetes is gaining traction and prominence among IT leaders. This container orchestrator handles application scaling and management, as the demand for orchestrated solutions grows in the global market. With the spread of 5G technology, Kubernetes becomes the natural solution for handling […]"
 categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
 featuredImageAlt: "Kubernetes e o 5G"
-wpId: 157223
-originalUrl: "https://vertigo.com.br/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Kubernetes gains even more strength with the arrival of 5G."
   description: "See how Kubernetes and 5G complement each other. Major telecommunications companies have already adopted them. Check out the blog!"
   canonical: "https://vertigo.com.br/en/kubernetes-ganha-mais-forca-ainda-com-o-5g/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_Kubernetes5G_08-09-21.png"
   robots: "index, follow"
 ---
 
-As companies increasingly seek strategic data infrastructure and work with applications in distributed environments, [Kubernetes is gaining traction](/en/Why-has-Kubernetes-become-so-popular/) and prominence among IT leaders. This container orchestrator handles application scaling and management, as the demand for orchestrated solutions grows in the global market.
+As companies increasingly seek strategic data infrastructure and work with applications in distributed environments, [Kubernetes is gaining traction](/en/kubernetes-por-que-se-tornou-tao-popular/) and prominence among IT leaders. This container orchestrator handles application scaling and management, as the demand for orchestrated solutions grows in the global market.
 
 With the spread of 5G technology, Kubernetes becomes the natural solution for handling the containerization of core network functions, as well as for transferring data from various applications and services to a specific location.
 
@@ -30,8 +27,8 @@ In this article you will see how the open source orchestration system is perfect
 
 **Read also**
 
-- [Kubernetes – Why has it become so popular?](/en/Why-has-Kubernetes-become-so-popular/)
-- [How GitOps delivers high speed for Kubernetes](/en/How-Gitops-offers-high-speed-for-Kubernetes/)
+- [Kubernetes – Why has it become so popular?](/en/kubernetes-por-que-se-tornou-tao-popular/)
+- [How GitOps delivers high speed for Kubernetes](/en/como-gitops-oferece-alta-velocidade-para-kubernetes/)
 
 ## Understanding the complexities of 5G
 
@@ -69,7 +66,7 @@ Therefore, we can say that cloud-native applications run on container technology
 
 Kubernetes is gaining increasing traction as a solution for container orchestration. Nokia, for example, adopted Kubernetes back in 2018 and attributes much of its success in the 5G market to it.
 
-Kubernetes [is a system for](/en/Gitops-from-automation-to-continuous-integration/) container management orchestration, responsible for managing the containerized infrastructure that will be needed to support 5G networks and related services.
+Kubernetes [is a system for](/en/gitops-da-automacao-a-integracao-continua/) container management orchestration, responsible for managing the containerized infrastructure that will be needed to support 5G networks and related services.
 
 By allowing the separation of infrastructure and application layers, Kubernetes supports a system with fewer dependencies, which can easily support the implementation of features in application layers.
 
@@ -87,15 +84,15 @@ Therefore, telephone companies are opting for Kubernetes and its inherent flexib
 
 **Read more**
 
-- [Cloud Native – 6 major mistakes when migrating your infrastructure to the cloud](/en/Cloud-Native%3A-6-main-mistakes-when-migrating-your-infrastructure-to-the-cloud./)
-- [DevSecOps: the key to protection against ransomware attacks](/en/devsecops-ransomware-protection/)
+- [Cloud Native – 6 major mistakes when migrating your infrastructure to the cloud](/en/cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem/)
+- [DevSecOps: the key to protection against ransomware attacks](/en/devsecops-protecao-contra-ransomware/)
 
 ## Does your company already use Kubernetes?
 
 Aligning your company with best market practices and using container orchestration is a relevant part of your business's digital transformation process.
 
-The use of Kubernetes is directly linked to [DevOps culture](/en/DevOps-maturity-index/) , a path that is becoming increasingly established in the global market.
+The use of Kubernetes is directly linked to DevOps culture , a path that is becoming increasingly established in the global market.
 
-Vertigo is a strategic partner of [Weaveworks](/en/partnerships/weaveworks/) , a company specializing in application orchestration, operating and managing [Kubernetes with GitOps](/en/How-Gitops-offers-high-speed-for-Kubernetes/).
+Vertigo is a strategic partner of [Weaveworks](/en/parceiros/) , a company specializing in application orchestration, operating and managing [Kubernetes with GitOps](/en/como-gitops-oferece-alta-velocidade-para-kubernetes/).
 
 Want to prepare for the future? It's already begun, so get in touch with our team of experts!

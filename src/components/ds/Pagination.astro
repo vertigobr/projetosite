@@ -1,0 +1,28 @@
+---
+// Paginação (o DS não tem uma): "1 2 3 … 40 41 Próximo", 2 páginas em cada ponta e 2 em volta da atual.
+import { langOf, ui } from "../../lib/i18n";
+interface Props { current: number; last: number; base: string }
+const { current, last, base } = Astro.props;
+const t = ui(langOf(Astro.url));
+const href = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
+const show = (n: number) => n <= 2 || n > last - 2 || Math.abs(n - current) <= 2;
+const items: (number | "…")[] = [];
+for (let n = 1; n <= last; n++) {
+  if (show(n)) items.push(n);
+  else if (items.at(-1) !== "…") items.push("…");
+}
+---
+{last > 1 && (
+  <nav class="pager" aria-label={t.pagination}>
+    {current > 1 && <a class="step" href={href(current - 1)} rel="prev">{t.prev}</a>}
+    {items.map((it) => it === "…" ? <span class="gap" aria-hidden="true">…</span> : it === current ? <span class="num cur" aria-current="page">{it}</span> : <a class="num" href={href(it)}>{it}</a>)}
+    {current < last && <a class="step" href={href(current + 1)} rel="next">{t.next}</a>}
+  </nav>
+)}
+<style>
+  .pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-2); margin-top: var(--space-12); font: var(--text-type-body-sm); }
+  .num, .step { min-width: 40px; height: 40px; padding-inline: var(--space-3); display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); text-decoration: none; color: var(--text-body); }
+  .num:hover, .step:hover { background: var(--surface-accent); color: var(--text-accent); }
+  .cur { background: var(--vtg-blue); border-color: var(--vtg-blue); color: var(--neutral-0); font-weight: var(--fw-medium); }
+  .gap { color: var(--text-muted); }
+</style>

@@ -1,6 +1,7 @@
 ---
 title: "Motivos para a sua empresa não ter um data center próprio"
-slug: "motivos-para-sua-empresa-nao-ter-um-data-center-proprio"
+url: "/motivos-para-sua-empresa-nao-ter-um-data-center-proprio/"
+lang: "pt"
 date: "2018-05-16T14:06:31"
 modified: "2026-02-02T20:41:12"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Datas centers se consolidaram no passado como os melhores locais para armazenar informações e rodar sistemas. Os maiores bancos mundiais – mercado que preza muito pela segurança – possuem seus próprios espaços para comportar as máquinas que guardam suas informações."
 categories: ["blog", "devops"]
 tags: ["data-center", "docker", "docker-container"]
-featuredImage: "/wp-content/uploads/2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
-wpId: 2425
-originalUrl: "https://vertigo.com.br/motivos-para-sua-empresa-nao-ter-um-data-center-proprio/"
-contentSource: "rest"
+featuredImage: "2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
 seo:
   title: "Motivos para a sua empresa não ter um data center próprio - Vertigo"
   description: "Datas centers se consolidaram no passado como os melhores locais para armazenar informações e rodar sistemas. Os maiores bancos mundiais &#8211; mercado que preza muito pela segurança &#8211; possuem seus próprios espaços para comportar as máquinas que guardam suas informações."
   canonical: "https://vertigo.com.br/motivos-para-sua-empresa-nao-ter-um-data-center-proprio/"
-  ogImage: "/wp-content/uploads/2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
+  ogImage: "2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
   robots: "index, follow"
 ---
 

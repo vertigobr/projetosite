@@ -1,6 +1,7 @@
 ---
 title: "E-commerce sales: Is your website prepared for traffic spikes?"
-slug: "vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso"
+url: "/en/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
+lang: "en"
 date: "2016-06-22T07:42:21"
 modified: "2016-06-22T07:42:21"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "For many e commerce businesses, sales during special dates and promotions are crucial for annual revenue. Therefore, significant investments are made in digital media during these times. The best discounts and conditions are developed to attract more customers using sponsored link strategies, precisely to increase website traffic, in addition to other strategies. But will this […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["dynatrace", "liferay", "mulesoft", "performance-digital", "uem", "wso2"]
-featuredImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
-wpId: 910
-originalUrl: "https://vertigo.com.br/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
 seo:
   title: "E-commerce sales: Is your website prepared for traffic spikes? - Vertigo"
   description: "For many e-commerce businesses, sales on special dates and promotions are crucial for annual revenue. Is your website prepared for this?"
   canonical: "https://vertigo.com.br/en/vendas-no-e-commerce-seu-site-esta-preparado-para-picos-de-acesso/"
-  ogImage: "/wp-content/uploads/2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
+  ogImage: "2016/06/vendas-no-ecommerce-seu-site-esta-preparado-para-picos-de-acesso20083.jpg"
   robots: "index, follow"
 ---
 
@@ -40,5 +37,5 @@ Another reason for the IT team to participate in action planning is cost reducti
 
 ## **Conclusion**
 
-The success of an online promotion depends, among other factors, on the alignment of the marketing team with the IT team. Don't take unnecessary risks or leave the effectiveness of your website to chance. This planning guarantees the success of your sales project and the achievement of your campaign goals. If you want to understand more about how to increase collaboration and integration in your company, [click here](https://blog.vertigo.com.br/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/).
+The success of an online promotion depends, among other factors, on the alignment of the marketing team with the IT team. Don't take unnecessary risks or leave the effectiveness of your website to chance. This planning guarantees the success of your sales project and the achievement of your campaign goals. If you want to understand more about how to increase collaboration and integration in your company, [click here](/en/5-acoes-para-aumentar-a-colaboracao-na-sua-empresa/).
 Want to learn more about how an IT team can help increase your website's stability and your business results? Subscribe to our newsletter!

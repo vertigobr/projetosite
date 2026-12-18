@@ -1,6 +1,7 @@
 ---
 title: "The Government, the citizens and the data"
-slug: "o-governo-os-cidadaos-e-os-dados"
+url: "/en/o-governo-os-cidadaos-e-os-dados/"
+lang: "en"
 date: "2016-02-24T07:41:09"
 modified: "2016-02-24T07:41:09"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "The way the Public Administration handles the data it possesses, and how this data is presented to the public, has a significant impact not only on transparency but also on the quality of services provided to citizens and even to local businesses. This issue points to what we understand as... Smart CitiesWe have a post […]"
 categories: ["mundo-das-apis", "plataformas-digitais"]
 tags: ["carioca-digital", "cidades-inteligentes", "rio-de-janeiro", "smart-city"]
-featuredImage: "/wp-content/uploads/2016/02/smart-city-2.png"
-wpId: 1587
-originalUrl: "https://vertigo.com.br/o-governo-os-cidadaos-e-os-dados/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2016/02/smart-city-2.png"
 seo:
   title: "Government, data, and smart cities."
   description: "Many cities are discovering how to use data – through APIs – to their advantage, stimulating innovation in the provision of public services."
   canonical: "https://vertigo.com.br/en/o-governo-os-cidadaos-e-os-dados/"
-  ogImage: "/wp-content/uploads/2016/02/smart-city-2.png"
+  ogImage: "2016/02/smart-city-2.png"
   robots: "index, follow"
 ---
 
-The way the Public Administration handles the data it possesses, and how this data is presented to the public, has a significant impact not only on transparency but also on the quality of services provided to citizens and even to local businesses. This issue points to what we understand as... [Smart Cities](https://blog.vertigo.com.br/o-que-e-smart-city/)We have a post where we talk about [Smart Cities and what Rio de Janeiro is all about.](https://blog.vertigo.com.br/o-que-e-smart-city/) is doing things differently in that regard, [click here](https://blog.vertigo.com.br/o-que-e-smart-city/) to read.
+The way the Public Administration handles the data it possesses, and how this data is presented to the public, has a significant impact not only on transparency but also on the quality of services provided to citizens and even to local businesses. This issue points to what we understand as... [Smart Cities](/en/o-que-e-smart-city/)We have a post where we talk about [Smart Cities and what Rio de Janeiro is all about.](/en/o-que-e-smart-city/) is doing things differently in that regard, [click here](/en/o-que-e-smart-city/) to read.
 We can increasingly use technology to solve and prevent problems; there are several initiatives happening right now that are moving in this direction.
 Around the world, many cities are discovering how to use data – through APIs – to their advantage, stimulating innovation while providing public services. Some cases are particularly noteworthy, as we will see below.
 
@@ -60,5 +57,5 @@ The city of Rio has an [open data portal](http://data.rio//) containing diverse 
 
 What do all these cases have in common? They use already available data to provide valuable services to the population. And they all consist of excellent examples of how the proper handling and availability of data, particularly with the use of APIs and the integration of systems with other services, can generate value for a society and make a difference in the lives of citizens.
 APIs can and should be used by companies in various sectors. New businesses and services can emerge through this concept of making some of their information available for someone to consult at a given time; this is what all these initiatives are doing. Don't be afraid to make some of your information available.
-Take the opportunity to read about other examples of how APIs can be used by the Government in this post “[The Government and its APIs](https://blog.vertigo.com.br/como-apis-podem-ser-uteis-para-o-governo/)"We talked about exactly that."
-Register your email address to follow the Vertigo blog and don't forget to leave a comment on this post; let's exchange information. If you have a project you'd like to share, just... [Get in touch.](/en/contact)
+Take the opportunity to read about other examples of how APIs can be used by the Government in this post “[The Government and its APIs](/en/como-apis-podem-ser-uteis-para-o-governo/)"We talked about exactly that."
+Register your email address to follow the Vertigo blog and don't forget to leave a comment on this post; let's exchange information. If you have a project you'd like to share, just... [Get in touch.](/en/contato/)

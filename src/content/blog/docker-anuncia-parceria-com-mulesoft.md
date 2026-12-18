@@ -1,6 +1,7 @@
 ---
 title: "Docker anuncia parceria com a MuleSoft"
-slug: "docker-anuncia-parceria-com-mulesoft"
+url: "/docker-anuncia-parceria-com-mulesoft/"
+lang: "pt"
 date: "2018-11-21T11:41:45"
 modified: "2026-02-02T20:38:34"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Docker e MuleSoft juntas? Parece que vem coisa boa por aí! Recentemente a Docker anunciou uma parceria com a MuleSoft que promete potencializar o processo de transformação digital de seus clientes. Uma convergência de forças entre SaaS, IoT, Cloud e Mobile trouxe exigências sem precedentes para que empresas acelerem sua inovação e atendam as demandas […]"
 categories: ["blog", "devops", "novidades-na-ti"]
 tags: ["docker", "mulesoft", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/docker-anuncia-parceria-com-mulesoft.png"
-wpId: 3198
-originalUrl: "https://vertigo.com.br/docker-anuncia-parceria-com-mulesoft/"
-contentSource: "rest"
+featuredImage: "2026/02/docker-anuncia-parceria-com-mulesoft.png"
 seo:
   title: "Docker anuncia parceria com a MuleSoft - Vertigo"
   description: "Recentemente a Docker anunciou uma parceria com a MuleSoft que promete potencializar o processo de transformação digital de seus clientes. Leia aqui o resumo completo desta novidade."
   canonical: "https://vertigo.com.br/docker-anuncia-parceria-com-mulesoft/"
-  ogImage: "/wp-content/uploads/2026/02/docker-anuncia-parceria-com-mulesoft.png"
+  ogImage: "2026/02/docker-anuncia-parceria-com-mulesoft.png"
   robots: "index, follow"
 ---
 
@@ -24,7 +22,7 @@ Docker e MuleSoft juntas?
 
 Parece que vem coisa boa por aí!
 
-Recentemente a [Docker](/docker/) anunciou uma parceria com a [MuleSoft](/mulesoft/) que promete potencializar o processo de transformação digital de seus clientes.
+Recentemente a [Docker](/tag/docker/) anunciou uma parceria com a [MuleSoft](/tag/mulesoft/) que promete potencializar o processo de transformação digital de seus clientes.
 
 Uma convergência de forças entre SaaS, IoT, Cloud e Mobile trouxe exigências sem precedentes para que empresas acelerem sua inovação e atendam as demandas em constante mudança.
 
@@ -38,7 +36,7 @@ O MuleSoft oferece uma abordagem arquitetônica “top-down”, com projeto e im
 
 A abordagem do Docker é **“bottom-up”**, quando vista a partir da perspectiva da conteinerização de aplicações, tanto ao modernizar os aplicativos tradicionais quanto ao criar aplicativos novos.
 
-![](/wp-content/uploads/2018/11/DOCKER-imagem.png)
+
 
 O casamento dessas duas abordagens, combinado com plataforma, ferramentas e metodologia propostos, permite que ambas organizações ajudem sua empresa a se modernizar mais rápido do que nunca.
 
@@ -66,10 +64,10 @@ Isto permite que o **Anypoint Platform** forneça mais uma camada de segurança,
 
 3) Melhorar a segurança geral do aplicativo, a capacidade de gerenciamento e a observação usando o **Docker Enterprise** para gerenciar as cargas de trabalho do container e o MuleSoft Anypoint Platform para executar e gerenciar a rede do aplicativo.
 
-![](/wp-content/uploads/2018/11/DOCKER-imagem.png)
+
 Com essa parceria, a Docker e a MuleSoft prometem uma solução completa, ferramentas, metodologia e know-how, para executar uma abordagem multifacetada para promover uma transformação profunda no seu negócio.
 
-A [Vertigo](/) é a única parceira oficial da [Docker](/docker/) na América Latina e a empresa com mais cases de sucesso de implementação da plataforma Mulesoft no Brasil.
+A [Vertigo](/) é a única parceira oficial da [Docker](/tag/docker/) na América Latina e a empresa com mais cases de sucesso de implementação da plataforma Mulesoft no Brasil.
 
 Nós do blog da Vertigo continuaremos acompanhando as novidades dessa parceria e compartilhando com você.
 

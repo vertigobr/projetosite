@@ -1,28 +1,20 @@
 ---
-// Seção com título + carrossel de logos (Clientes, Parceiros, Certificações)
-import Carousel from "../Carousel.astro";
-interface Props { title: string; lead?: string; logos: { src: string; alt: string }[]; tone?: "dark" | "light"; cta?: { label: string; href: string }; logoHeight?: number }
-const { title, lead, logos, tone = "dark", cta, logoHeight = 80 } = Astro.props;
+// Título + faixa de logos em rolagem contínua (Clientes, Parceiros, Certificações).
+import Section from "../ds/Section.astro";
+import Carousel from "../ds/Carousel.astro";
+import Button from "../ds/Button.astro";
+import Img from "../ds/Img.astro";
+interface Props { title: string; lead?: string; logos: { src: string; alt: string }[]; tone?: "inverse" | "page"; cta?: { label: string; href: string }; logoHeight?: number }
+const { title, lead, logos, tone = "inverse", cta, logoHeight = 56 } = Astro.props;
 ---
-<section class:list={["section", tone === "dark" ? "section-dark" : "light"]}>
-  <div class="container">
-    <h2 class="t-section" data-anim="fadeInUp" data-delay="300">{title}</h2>
-    {lead && <p class="section-lead">{lead}</p>}
-    <Carousel label={title} tone={tone} perView={5} perViewTablet={4} perViewMobile={3} gap={100} gapTablet={66} gapMobile={15} marquee speed={5000}>
-      {logos.map((l) => (
-        <div class="logo" style={`--h:${logoHeight}px`}><img src={l.src} alt={l.alt.replace(/^vertigo-cliente-/, "").replace(/-/g, " ")} loading="lazy" /></div>
-      ))}
-    </Carousel>
-    {cta && <p class="cta"><a class="btn btn-primary" href={cta.href}>{cta.label}</a></p>}
-  </div>
-</section>
+<Section tone={tone} title={title} lead={lead}>
+  <Carousel label={title} perView={5} perViewTablet={4} perViewMobile={3} marquee speed={5000}>
+    {logos.map((l) => <div class="logo" style={`--h:${logoHeight}px`}><Img src={l.src} alt={l.alt.replace(/^vertigo-cliente-/, "").replace(/-/g, " ")} width={200} /></div>)}
+  </Carousel>
+  {cta && <p class="cta"><Button href={cta.href} variant="primary">{cta.label}</Button></p>}
+</Section>
 <style>
-  .section { padding: 88px 0 112px; }
-  .light { background: var(--vt-white); padding: 56px 0 72px; }
-  .section-lead { margin-bottom: 72px; }
-  .light .section-lead { font-size: var(--fs-text); font-weight: 400; margin-bottom: 32px; }
-  .logo { height: calc(var(--h) + 60px); display: grid; place-items: center; }
-  .logo img { max-height: var(--h); width: auto; max-width: 100%; object-fit: contain; }
-  .cta { text-align: center; margin: 40px 0 0; }
-  @media (max-width: 767px) { .section-lead { margin-bottom: 32px; } }
+  .logo { display: flex; align-items: center; justify-content: center; height: var(--h); min-width: 120px; }
+  .logo :global(img) { max-height: 100%; max-width: 100%; width: auto; object-fit: contain; }
+  .cta { margin: var(--space-12) 0 0; }
 </style>

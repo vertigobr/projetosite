@@ -1,6 +1,7 @@
 ---
 title: "Solucionando dores do Setor Público com Liferay DXP"
-slug: "solucionando-dores-do-setor-publico-com-liferay-dxp"
+url: "/solucionando-dores-do-setor-publico-com-liferay-dxp/"
+lang: "pt"
 date: "2025-03-07T12:12:14"
 modified: "2025-03-07T12:12:14"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "A transformação digital tornou-se uma prioridade para o setor público e plataformas como Liferay DXP ganham cada vez mais destaque nesse cenário. Com a crescente demanda por serviços digitais mais acessíveis, eficientes e seguros, governos e instituições enfrentam o desafio de modernizar suas infraestruturas tecnológicas sem comprometer a segurança e a experiência do usuário. Dessa […]"
 categories: ["liferay"]
 tags: ["liferay", "setor-publico"]
-featuredImage: "/wp-content/uploads/2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
+featuredImage: "2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
 featuredImageAlt: "Solucionando dores do Setor Público com Liferay DXP"
-wpId: 165813
-originalUrl: "https://vertigo.com.br/solucionando-dores-do-setor-publico-com-liferay-dxp/"
-contentSource: "rest"
 seo:
   title: "Solucionando dores do Setor Público com Liferay DXP - Vertigo"
   description: "Veja como solucionar dores do Setor Público com Liferay DXP. Leia mais em nosso site e veja como reduzir custos."
   canonical: "https://vertigo.com.br/solucionando-dores-do-setor-publico-com-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
+  ogImage: "2025/03/Blog_-Solucionando-dores-do-Setor-Publico-com-Liferay-DXP.png"
   robots: "index, follow"
 ---
 

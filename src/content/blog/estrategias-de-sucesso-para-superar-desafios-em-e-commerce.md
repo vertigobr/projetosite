@@ -1,6 +1,7 @@
 ---
 title: "Estratégias de sucesso para superar desafios em e-commerce"
-slug: "estrategias-de-sucesso-para-superar-desafios-em-e-commerce"
+url: "/estrategias-de-sucesso-para-superar-desafios-em-e-commerce/"
+lang: "pt"
 date: "2021-03-16T09:32:41"
 modified: "2021-03-16T09:32:41"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Em um mundo cada vez mais digital e acelerado é de se esperar que empresas enfrentem desafios ou obstáculos tecnológicos – principalmente em e-commerce. Por isso, é preciso testar estratégias para se certificar de que você não está cometendo erros comuns no seu negócio. Se você quer que o seu e-commerce seja bem-sucedido e suas […]"
 categories: ["plataformas-digitais"]
 tags: ["api", "devops", "e-commerce", "liferay", "mobile", "plataformas-digitais", "seo"]
-featuredImage: "/wp-content/uploads/2021/03/estrategia-ecommerce_v2.png"
-wpId: 5495
-originalUrl: "https://vertigo.com.br/estrategias-de-sucesso-para-superar-desafios-em-e-commerce/"
-contentSource: "rest"
+featuredImage: "2021/03/estrategia-ecommerce_v2.png"
 seo:
   title: "Estratégias de sucesso para superar desafios em e-commerce - Vertigo"
   description: "A escalabilidade é um grande problema no e-commerce por ser muito ignorada pelos proprietários do site no momento da escolha por uma plataforma específica."
   canonical: "https://vertigo.com.br/estrategias-de-sucesso-para-superar-desafios-em-e-commerce/"
-  ogImage: "/wp-content/uploads/2021/03/estrategia-ecommerce_v2.png"
+  ogImage: "2021/03/estrategia-ecommerce_v2.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +25,7 @@ Leia nosso artigo e descubra quais são as estratégias adequadas para superar o
 ## Site com performance otimizada
 
 Faça com que as páginas do seu site carreguem rapidamente, pois isso impacta a usabilidade e a indexação de procura. Um atraso de 100 milissegundos no tempo de carregamento de página de um site pode reduzir a taxa de conversão em 7%. Se a espera for de dois segundos, a taxa de rejeição pode aumentar em mais de 100%.
-O Google e outros buscadores consideram o tempo de carregamento de página como um fator de classificação para SERP. Portanto, escolha uma plataforma e-commerce de alta performance para enfrentar esse problema como o [**Liferay Commerce**](/liferay/), que é rápido e capaz de lidar com milhões de usuários simultâneos  durante períodos de tráfego elevados.
+O Google e outros buscadores consideram o tempo de carregamento de página como um fator de classificação para SERP. Portanto, escolha uma plataforma e-commerce de alta performance para enfrentar esse problema como o [**Liferay Commerce**](/tag/liferay/), que é rápido e capaz de lidar com milhões de usuários simultâneos  durante períodos de tráfego elevados.
 
 ## Plataforma integrada
 
@@ -76,6 +74,6 @@ Vamos ajudá-lo a superar os desafios do seu e-commerce, [entre em contato](/con
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

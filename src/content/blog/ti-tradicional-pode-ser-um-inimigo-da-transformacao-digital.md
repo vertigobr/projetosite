@@ -1,6 +1,7 @@
 ---
 title: "TI tradicional pode ser um inimigo da transformação digital"
-slug: "ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital"
+url: "/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
+lang: "pt"
 date: "2020-08-21T15:14:09"
 modified: "2020-08-21T15:14:09"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Por: Anne Durey e Vertigo Quais são os desafios práticos de transformar digitalmente uma empresa que já existe e que, diferentemente de uma startup, possui uma TI seguindo modelos tradicionais? André Fernandes, CTIO da Vertigo Tecnologia, falou sobre o assunto durante o LDXC Online Week, promovido pela Liferay e realizado em maio de 2020.  Fernandes […]"
 categories: ["transformacao-digital"]
 tags: ["devops", "liferay", "ti-tradicional", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/08/06-blog.png"
-wpId: 5115
-originalUrl: "https://vertigo.com.br/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
-contentSource: "rest"
+featuredImage: "2020/08/06-blog.png"
 seo:
   title: "TI tradicional pode ser um inimigo da transformação digital - Vertigo"
   description: "Uma das principais ferramentas para modernização da TI tradicional são as plataformas self-service que permitem provisionamento, construção"
   canonical: "https://vertigo.com.br/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/"
-  ogImage: "/wp-content/uploads/2020/08/06-blog.png"
+  ogImage: "2020/08/06-blog.png"
   robots: "index, follow"
 ---
 
@@ -67,6 +65,6 @@ Quer saber como inserir todos os benefícios e processos da TI moderna em seu ne
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

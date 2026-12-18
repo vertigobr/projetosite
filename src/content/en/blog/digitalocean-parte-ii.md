@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 on DigitalOcean – Part II"
-slug: "digitalocean-parte-ii"
+url: "/en/digitalocean-parte-ii/"
+lang: "en"
 date: "2018-11-29T16:59:13"
 modified: "2026-02-02T20:38:27"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "In the first part of this series, we learned how to set up a new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible. If you haven't read the first part yet, click here. In this article we will discuss how to configure Docker Enterprise so that: Persistent volumes create volumes in block storage […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/digitalocean-parte-ii.png"
-wpId: 3347
-originalUrl: "https://vertigo.com.br/digitalocean-parte-ii/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/digitalocean-parte-ii.png"
 seo:
   title: "Docker Enterprise 2.1 on DigitalOcean - Part II - Vertigo"
   description: "In the first part of this series, we learned how to set up a new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible. Keep reading this article to learn more about the topic!"
   canonical: "https://vertigo.com.br/en/digitalocean-parte-ii/"
-  ogImage: "/wp-content/uploads/2026/02/digitalocean-parte-ii.png"
+  ogImage: "2026/02/digitalocean-parte-ii.png"
   robots: "index, follow"
 ---
 
 In the first part of this series, we learned how to set up a new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible.
 
-[If you haven't read the first part yet, click here.](/en/Digital-Ocean-Part-1/)
+If you haven't read the first part yet, click here.
 
 In this article we will discuss how to configure Docker Enterprise so that:
 
@@ -85,7 +82,7 @@ To test CSI, you need to create a persistent volume claim. Luckily, we already h
 
 You can check DigitalOcean to see the new block storage volume that was created:
 
-![](/wp-content/uploads/2018/11/digitalocean.png)
+
 
 ## **Step 3: Install CCM**
 
@@ -113,7 +110,7 @@ helm install stable/nginx-ingress --name my-nginx --set rbac.create=true --names
 
 This ingress controller must have activated itself on a new load balancer in DigitalOcean. Check the DigitalOcean website, on the “Networking/Load Balancers” page, to see if there is anything similar to this:
 
-![](/wp-content/uploads/2018/11/digitalocean-1.png)
+![](../../../assets/img/2018/11/digitalocean-1.png)
 
 Note this IP address; you can test the load balancer now by using curl to access the default backend and the "healthz" endpoint:
 
@@ -130,7 +127,7 @@ This would be an excellent time to create a wildcard subdomain on top of the dom
 
 Now you will create a new “A” record in your domain in the DigitalOcean console with the hostname (“\*.apps”) and point it to the IP address of the load balancer.
 
-![](/wp-content/uploads/2018/11/digitalocean2.png)
+![](../../../assets/img/2018/11/digitalocean2.png)
 
 With this simple trick, any ingress resource that declares its own hostname over this domain “\*.apps.devops.mycompany.com” will be properly served through the load balancer.
 
@@ -188,4 +185,3 @@ See you next time!
 
 ### How about learning how to integrate Docker with Java as well?
 
-[![](/wp-content/uploads/2018/11/Integracao-Docker-com-Java-CTA-1.png)](https://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

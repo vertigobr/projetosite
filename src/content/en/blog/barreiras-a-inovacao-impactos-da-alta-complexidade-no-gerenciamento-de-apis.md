@@ -1,6 +1,7 @@
 ---
 title: "Barriers to innovation: impacts of high complexity on API management"
-slug: "barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis"
+url: "/en/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
+lang: "en"
 date: "2023-03-14T13:59:53"
 modified: "2026-02-02T20:36:27"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The technology market has developed at an accelerated pace in recent decades. Disruptive innovations emerge constantly, generating new business opportunities and transforming how companies operate. However, despite all the technological advancements, there are still barriers that prevent some companies from innovating and being competitive. These barriers can create a technological debt that takes years to […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
-wpId: 161709
-originalUrl: "https://vertigo.com.br/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
 seo:
   title: "Barriers to innovation: impacts of high complexity on API management - Vertigo"
   description: "In this article, we will discuss the impacts of high complexity in API management and how this can affect business innovation and scalability."
   canonical: "https://vertigo.com.br/en/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis/"
-  ogImage: "/wp-content/uploads/2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
+  ogImage: "2026/02/barreiras-a-inovacao-impactos-da-alta-complexidade-no-gerenciamento-de-apis.png"
   robots: "index, follow"
 ---
 
@@ -105,4 +102,4 @@ In short, it is crucial that companies understand the importance of API manageme
 
 Don't let the innovation barrier stop you from achieving your business goals! Rely on the right solutions to help you overcome it and advance on your journey of innovation and growth.
 
-If you want to improve governance and security in managing your APIs, talk to our [sales team.](/en/us/) We're ready to support your company!
+If you want to improve governance and security in managing your APIs, talk to our [sales team.](/en/contato/) We're ready to support your company!

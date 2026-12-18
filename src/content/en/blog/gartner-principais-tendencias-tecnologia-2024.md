@@ -1,6 +1,7 @@
 ---
 title: "Gartner reveals key technology trends for 2024."
-slug: "gartner-principais-tendencias-tecnologia-2024"
+url: "/en/gartner-principais-tendencias-tecnologia-2024/"
+lang: "en"
 date: "2023-12-28T12:44:05"
 modified: "2026-02-02T20:39:35"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Recently, Gartner Inc. analyzed and defined the key technologies for 2024 within the corporate landscape. When we talk about a scenario where the speed of technological evolution defines competitiveness, artificial intelligence (AI) emerges as a driving force for organizational growth and security. In this era of constant innovation, companies have the opportunity not only to […]"
 categories: ["cloud-native", "ia"]
 tags: ["cloud", "ia"]
-featuredImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
-wpId: 163270
-originalUrl: "https://vertigo.com.br/gartner-principais-tendencias-tecnologia-2024/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
 seo:
   title: "Gartner reveals key technology trends for 2024 - Vertigo"
   description: "Gartner reveals the top technology trends for 2024. Check out which ones are highlighted and make your company stand out!"
   canonical: "https://vertigo.com.br/en/gartner-principais-tendencias-tecnologia-2024/"
-  ogImage: "/wp-content/uploads/2026/02/gartner-principais-tendencias-tecnologia-2024.png"
+  ogImage: "2026/02/gartner-principais-tendencias-tecnologia-2024.png"
   robots: "index, follow"
 ---
 
@@ -51,7 +48,7 @@ By 2027, it is projected that 25% of information technology directors will have 
 
 ## platform engineering
 
-According to Gartner, [Platform Engineering](/en/Veecode-platform/) is a discipline dedicated to building and operating internal self-service platforms. Each platform is conceived as a distinct layer, developed and maintained by a specialized product team, with the purpose of meeting user needs through interfaces with tools and processes.
+According to Gartner, [Platform Engineering](/en/veecode-platform/) is a discipline dedicated to building and operating internal self-service platforms. Each platform is conceived as a distinct layer, developed and maintained by a specialized product team, with the purpose of meeting user needs through interfaces with tools and processes.
 
 By 2026, it is anticipated that 80% of software engineering organizations will establish platform teams, functioning as internal providers of reusable services, components, and tools. This approach aims to optimize application deployment, promoting operational efficiency and maximizing the value delivered to end users.
 
@@ -65,7 +62,7 @@ It is projected that by 2028, approximately 75% of enterprise software engineers
 
 According to Gartner, the approach consists of driving specific business outcomes for the sector by integrating core Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS) services into a comprehensive product offering with combinable capabilities.
 
-It is predicted that, by 2027, more than 50% of companies will adopt cloud-based industry platforms to drive their business initiatives. This increase represents a significant rise compared to the less than 15% recorded in 2023. The growing adoption of these integrated platforms highlights the importance of [cloud solutions](/en/Cloud-Computing%3A-5-Tips-to-Increase-Security-in-an-AWS-Environment/) for accelerating transformations and achieving operational efficiency in the business environment.
+It is predicted that, by 2027, more than 50% of companies will adopt cloud-based industry platforms to drive their business initiatives. This increase represents a significant rise compared to the less than 15% recorded in 2023. The growing adoption of these integrated platforms highlights the importance of [cloud solutions](/en/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/) for accelerating transformations and achieving operational efficiency in the business environment.
 
 ## Smart applications
 
@@ -77,7 +74,7 @@ It is predicted that by 2026, approximately 30% of new applications will incorpo
 
 Democratized Generative AI refers to the ability to create new, fluid content, such as images, speech, text, and more, and its widespread availability, which democratizes access to information and skills, emerging as one of the most important trends of this decade.
 
-Looking ahead to the future, by 2026, it is estimated that over 80% of companies will have incorporated [generative AI-](/en/new-Genai-stack-for-developers/) based application programming interfaces , in addition to having implemented generative AI-enabled models and/or applications in production environments. This increase is substantial compared to the less than 5% currently recorded, highlighting the rapid adoption and significant transformation driven by generative AI in enterprise environments.
+Looking ahead to the future, by 2026, it is estimated that over 80% of companies will have incorporated [generative AI-](/en/nova-genai-stack-para-desenvolvedores/) based application programming interfaces , in addition to having implemented generative AI-enabled models and/or applications in production environments. This increase is substantial compared to the less than 5% currently recorded, highlighting the rapid adoption and significant transformation driven by generative AI in enterprise environments.
 
 ## Increased connected workforce
 
@@ -93,8 +90,8 @@ It is predicted that, by 2028, the rise of machine-customers will result in the 
 
 ## Vertigo Tecnologia follows the trend of key technologies for 2024.
 
-In addition to being a specialist in cloud solutions, Vertigo Tecnologia partners with [Veecode Platform](/en/partnerships/Veecode-platform/) , a platform engineering solution with a specialized team capable of meticulously mapping the specific needs of your company.
+In addition to being a specialist in cloud solutions, Vertigo Tecnologia partners with [Veecode Platform](/en/parceiros/) , a platform engineering solution with a specialized team capable of meticulously mapping the specific needs of your company.
 
 Our commitment is to offer the best approach to applying this tool in a personalized way, perfectly aligning it with the reality of your business.
 
-If you're looking for greater security and ease in developing your APIs, contact our [sales team](/en/us/) . We're ready to support your company, providing solutions that drive growth and efficiency in your projects.
+If you're looking for greater security and ease in developing your APIs, contact our [sales team](/en/contato/) . We're ready to support your company, providing solutions that drive growth and efficiency in your projects.

@@ -1,6 +1,7 @@
 ---
 title: "Modernização de Aplicações com contêiner – Mitos e verdades"
-slug: "verdades-mitos-modernizacao-de-aplicacoes-com-conteiner"
+url: "/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner/"
+lang: "pt"
 date: "2018-07-02T18:24:14"
 modified: "2026-02-02T20:43:50"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "DevOps, contêineres e microsserviços estão tomando conta do campo de desenvolvimento, assim como softwares estão dominando o mundo. Mas, com o crescimento explosivo dessas tecnologias e metodologias para modernização de aplicações, está tornando cada vez mais difícil separar o que é verdade do que é falso. Este é o caso, principalmente, quando se fala de […]"
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "conteinerizacao", "docker", "modernizacao-de-aplicacoes"]
-featuredImage: "/wp-content/uploads/2026/02/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner.png"
-wpId: 2548
-originalUrl: "https://vertigo.com.br/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner/"
-contentSource: "rest"
+featuredImage: "2026/02/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner.png"
 seo:
   title: "Modernização de Aplicações com contêiner - Mitos e verdades"
   description: "O crescimento explosivo do uso de contêineres e de outras metodologias para modernização de aplicações está tornando cada vez mais difícil separar o que é verdade do que é falso. Em nosso conteúdo você vê todas as potencialidades dessa incrível tecnologia."
   canonical: "https://vertigo.com.br/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner/"
-  ogImage: "/wp-content/uploads/2026/02/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner.png"
+  ogImage: "2026/02/verdades-mitos-modernizacao-de-aplicacoes-com-conteiner.png"
   robots: "index, follow"
 ---
 
@@ -90,7 +88,7 @@ Uma plataforma de contêineres pode ajudar a alcançar esse objetivo, protegendo
 
 Quanto mais empresas adotam plataformas de contêineres, atingimos o consenso de que a tecnologia apresenta uma oportunidade única para reforçar a segurança em todo o ciclo de vida da aplicação. Isso permite a criação um modelo de governança forte.
 
-É por isso que  muitas empresas que trabalham com dados pessoais e sensíveis usam [Docker Enterprise Edition](/docker/) para construir um fluxo de trabalho de confiança progressiva para seu processo de desenvolvimento de aplicativos.
+É por isso que  muitas empresas que trabalham com dados pessoais e sensíveis usam [Docker Enterprise Edition](/tag/docker/) para construir um fluxo de trabalho de confiança progressiva para seu processo de desenvolvimento de aplicativos.
 
 Este foi um conteúdo traduzido e adaptado do [blog CSO](https://www.csoonline.com/article/3272830/containers/fact-vs-fiction-6-myths-about-container-security.html). Estamos sempre produzindo e trazendo conteúdos relevantes como esse para nossa página. Que tal você recebe-los diretamente em seu e-mail assim que forem lançados?
 

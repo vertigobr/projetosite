@@ -1,6 +1,7 @@
 ---
 title: "You need to adopt Docker right now, even if your IT department is a complete old lady from Taubaté."
-slug: "por-que-voce-precisa-adotar-docker-agora-mesmo"
+url: "/en/por-que-voce-precisa-adotar-docker-agora-mesmo/"
+lang: "en"
 date: "2015-12-15T07:17:34"
 modified: "2026-02-02T20:42:36"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The Old Lady of Taubaté is a classic character created by Veríssimo at the end of the military dictatorship (during the Figueiredo government). Although old, the Old Lady is timeless – she was the last person in Brazil who still believed in the government, and therefore was constantly monitored by the Presidential Palace. In her […]"
 categories: ["mundo-das-apis"]
 tags: ["container", "docker", "docker-container"]
-featuredImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
-wpId: 1580
-originalUrl: "https://vertigo.com.br/por-que-voce-precisa-adotar-docker-agora-mesmo/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
 seo:
   title: "You need to adopt Docker right now! Find out why here."
   description: "Docker is an amazing technology! In our article, you'll see the advantages of this tool that amplifies the software delivery capabilities of many companies around the world. Check it out here!"
   canonical: "https://vertigo.com.br/en/por-que-voce-precisa-adotar-docker-agora-mesmo/"
-  ogImage: "/wp-content/uploads/2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
+  ogImage: "2026/02/por-que-voce-precisa-adotar-docker-agora-mesmo.png"
   robots: "index, follow"
 ---
 
@@ -48,7 +45,7 @@ Since absolutely no one knows the real needs of the end-to-end delivery process,
 ## **DevOps and ITIL**
 
 No matter how many times you try until you succeed, your delivery processes will only be valuable when they support frequent deliveries. Preventing changes only guarantees that they will be held back, increasing the risk of each delivery. *How to ensure continuous deliveries are of high quality.* This is where efforts should be focused.
-[Check out our great content about DevOps and understand this practice right now!](/en/What-is-DevOps/)
+[Check out our great content about DevOps and understand this practice right now!](/en/o-que-e-devops/)
 To the dismay of those who make a living from consulting, ITIL has failed miserably in its mission to bring efficiency to corporate IT. The DevOps model is a natural reaction to this failure. The success of cloud delivery adoption (and its low cost) is largely due to the fact that its processes solemnly ignored the ITIL model. And of all the technologies available for a corporate IT department to begin a transition to the DevOps model, Docker is by far the most convenient, efficient, and inexpensive.
 
 ## **Here we have Docker.**
@@ -77,5 +74,4 @@ For the JEE world, *containers* They represent a safe escape route from the mon
 > ### **Next articles**
 
 In the following articles we will discuss adoption strategies for *containers* In corporate environments. Want to know a way to not miss anything we talk about Docker? Customize your content. We promise to deliver only topics of interest to you to your inbox. If you want this, just click on the image below.
-[![](/wp-content/uploads/2015/12/CTAs-CONTEUDO-PERSONALIZADO-300x180-1.png)](https://materiais.vertigo.com.br/personalizando-o-meu-conteudo?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 Until later!

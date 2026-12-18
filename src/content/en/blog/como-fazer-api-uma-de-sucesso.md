@@ -1,6 +1,7 @@
 ---
 title: "Successful API: Learn 7 fundamental steps to create yours."
-slug: "como-fazer-api-uma-de-sucesso"
+url: "/en/como-fazer-api-uma-de-sucesso/"
+lang: "en"
 date: "2019-05-22T15:18:07"
 modified: "2019-05-22T15:18:07"
 status: "publish"
@@ -8,25 +9,21 @@ author: "admin"
 excerpt: "Building a successful API has become the guiding principle for developers most aligned with our current times. We live in an era where data is one of the most valuable assets a company can possess. As a result, many companies have focused on finding new ways to facilitate and improve data exchange between internal applications. […]"
 categories: ["plataformas-de-integracao"]
 tags: ["anypoint", "api", "api-de-sucesso", "mulesoft", "mulesoft-anypoint-platform"]
-featuredImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
-wpId: 4365
-originalUrl: "https://vertigo.com.br/como-fazer-api-uma-de-sucesso/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
 seo:
   title: "Successful API: Learn seven tips to create yours."
   description: "Large companies have already realized that an API strategy is essential to keeping them competitive. Check out 7 tips for creating a successful API."
   canonical: "https://vertigo.com.br/en/como-fazer-api-uma-de-sucesso/"
-  ogImage: "/wp-content/uploads/2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
+  ogImage: "2019/05/Saiba-o-que-e-React-e-porque-voce-gostaria-de-utiliza-lo-1200x675-2.jpg"
   robots: "index, follow"
 ---
 
-Building a **successful** [**API**](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) has become the guiding principle for developers most aligned with our current times. We live in an era where data is one of the most valuable assets a company can possess.
+Building a **successful** [**API**](/en/o-que-e-api-entenda-de-uma-maneira-simples/) has become the guiding principle for developers most aligned with our current times. We live in an era where data is one of the most valuable assets a company can possess.
 
 As a result, many companies have focused on finding new ways to facilitate and improve data exchange between internal applications. Another measure adopted is opening up their data reserves to enter the platform economy.
 
 Many organizations have already realized that platform-based business models tend to enhance their growth strategy.
-We can say that APIs are at the heart of the new era unfolding before our eyes – the era of [**Transformation**](/en/real-digital-transformation/).
+We can say that APIs are at the heart of the new era unfolding before our eyes – the era of [**Transformation**](/en/transformacao-digital-real/).
 
 As **Successful APIs** These are solutions consumed by developers from various sectors, with different needs, and who are under constant pressure to grow and evolve their services as the company and the market mature.
 Given the interplay between consumer needs and market dynamics, it's clear that APIs can no longer be treated merely as technical artifacts. Instead, they must be treated with the same attention and planning as a \[missing word - likely "product" or "product code"\]. **first-class product**.
@@ -38,7 +35,7 @@ Below are 7 key steps to help you on your journey to creating a successful API:
 
 ## **Step 1: Understand the purpose of your API.**
 
-![](/wp-content/uploads/2019/05/objetivo-da-API-de-sucesso-1-768x432-1.jpg)
+![](../../../assets/img/2019/05/objetivo-da-API-de-sucesso-1-768x432-1.jpg)
 What problem does your API offering promise to solve? Having a results-oriented approach to API development can help you define better success metrics, create a sustainable and scalable development strategy, and facilitate faster stakeholder adoption. Some well-known use cases for APIs include:
 
 - Facilitate faster development and create an adaptable architecture by exposing all internal services via APIs – Amazon
@@ -62,7 +59,7 @@ For example, ride-hailing companies like Uber could integrate with the Yelp API 
 
 ## **Step 3: Align your team**
 
-![](/wp-content/uploads/2019/05/equipe-da-API-de-sucesso-1-768x432-1.jpg)
+![](../../../assets/img/2019/05/equipe-da-API-de-sucesso-1-768x432-1.jpg)
 A scalable and successful API program first needs a solid team behind it that is fully aware of the API's objectives and purpose. A great team starts with alignment.
 The belief that APIs are products, that they solve problems, and that there are customers who care about their quality, is a mindset that needs to be instilled by all teams. A culture of digital transformation involves full commitment to the power of APIs as the foundation of a successful platform.
 
@@ -78,7 +75,7 @@ In this sense, in addition to having a direct communication channel with API use
 
 The API lifecycle has several phases, ranging from design, creation, testing, and operation to monitoring and bug fixes. It's crucial to note that all these phases must be supported by a robust infrastructure of tools that align with your company's culture, methodologies, and practices.
 
-There are several tools on the market, such as [Anypoint Platform](/en/mulesoft/) , that help development teams design and build APIs in a collaborative and secure environment.
+There are several tools on the market, such as [Anypoint Platform](/en/tag/mulesoft/) , that help development teams design and build APIs in a collaborative and secure environment.
 
 ## **Step 5: Define the KPIs**
 
@@ -105,11 +102,11 @@ Obviously, there's no single way to create a marketing strategy; what you should
 
 ## **Creating a successful API in the Mulesoft Anypoint Platform**
 
-![](/wp-content/uploads/2019/05/Criar-API-de-sucesso-com-MuleSoft-1-768x432-1.jpg)
+![](../../../assets/img/2019/05/Criar-API-de-sucesso-com-MuleSoft-1-768x432-1.jpg)
 As we have seen, building a successful API requires placing the end consumer at the center of the API strategy.
 However, it is essential to have a tool like MuleSoft's Anypoint Platform, which, in addition to facilitating construction, allows you to manage the entire API lifecycle.
 
 In this sense, having a team of experts in Mulesoft implementation within companies is extremely necessary to take full advantage of all the benefits offered by the tool.
-Expertise on the platform [mulesoft](/en/mulesoft/) This has made us the company with the most successful case studies of implementing this tool in Brazil.
+Expertise on the platform [mulesoft](/en/tag/mulesoft/) This has made us the company with the most successful case studies of implementing this tool in Brazil.
 
 Want to know how we can help you too? Fill out the form below and request a live demo from one of our experts.

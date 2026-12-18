@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital de Palco ou Inovação Real?"
-slug: "transformacao-digital-real"
+url: "/transformacao-digital-real/"
+lang: "pt"
 date: "2019-05-07T17:52:18"
 modified: "2019-05-07T17:52:18"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Como se sabe, a tecnologia tem impulsionado mudanças profundas na sociedade e nos negócios. Nesse sentido, a Transformação Digital vem como uma grande aliada, implementando as mudanças necessárias para as empresas melhor se adaptarem à Era Digital. Para muitos especialistas, a Transformação Digital não é um fim, e sim um meio para garantir a sua […]"
 categories: ["devops", "gestao-de-performance-digital", "plataformas-de-integracao", "plataformas-digitais"]
 tags: ["4ps", "api", "apm", "cultura-de-inovacao", "devops", "dxp", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2019/05/transformacao-digital.jpg"
-wpId: 4348
-originalUrl: "https://vertigo.com.br/transformacao-digital-real/"
-contentSource: "rest"
+featuredImage: "2019/05/transformacao-digital.jpg"
 seo:
   title: "Como implementar na sua empresa a verdadeira transformação digital?"
   description: "Implementar a Transformação Digital da sua empresa é fundamental para se manter competitivo. Leia este artigo e descubra como fazer essa transição."
   canonical: "https://vertigo.com.br/transformacao-digital-real/"
-  ogImage: "/wp-content/uploads/2019/05/transformacao-digital.jpg"
+  ogImage: "2019/05/transformacao-digital.jpg"
   robots: "index, follow"
 ---
 
@@ -30,13 +28,13 @@ Aqui temos um ponto pacífico: o uso adequado da tecnologia é indispensável pa
 
 Como equilibrar esta balança? De um lado, esse profissional precisa tocar o negócio, de outro, precisa atender às demandas de transformação digital. A falta de equilíbrio faz com que nenhum dos seus objetivos atinja seu maior potencial. O negócio se verá limitado sem o auxílio da tecnologia e a transformação digital, desassociada de resultados práticos, não passa de uma mera transformação de palco. Só o equilíbrio dessas duas pontas é que possibilita alcançar a inovação real.
 
-![](/wp-content/uploads/2019/05/trade-off-imagem-768x432-1.jpg)
+
 
 ## TI Bimodal, como encontrar o equilíbrio?
 
 O desafio para esse profissional é grande, ele tem muita coisa a fazer: precisa aprender a dividir os seus esforços, o seu espaço cerebral, definir onde dedicar a sua energia, onde colocar os melhores talentos, onde investir. Como atender às duas demandas: ele não pode deixar o negócio parar e ao mesmo tempo, não pode deixar de reagir às demandas que o mercado está trazendo e impulsionando.
 
-![](/wp-content/uploads/2019/05/sala-de-guerra-imagem-768x432-1.jpg)
+![](../../assets/img/2019/05/sala-de-guerra-imagem-768x432-1.jpg)
 Uma cena comum, em companhias grandes, onde minutos de indisponibilidade podem gerar enormes prejuízos, são essas reuniões em sala de guerra. Esse é o momento em que os melhores profissionais da empresa são afastados das suas respectivas áreas de trabalho para se reunir e discutir sobre inovação, sobre novos canais de atendimento ou sobre como melhorar o aplicativo de atendimento, seja do internet banking ou de uma central de segurados. Enquanto isso, lá nos porões da companhia, estão os funcionários da empresa se batendo para conseguir realizar a emissão de um pedido ou de um boleto.
 
 Esse é um problema bastante comum: grandes executivos numa sala, não ouvem quem está na base. Ainda que as queixas sejam recorrentes, ninguém escuta. Inovação real vem de dentro para fora, os principais drivers de inovação estão dentro de casa. As pessoas que realmente conhecem os processos são as pessoas que fazem o negócio rodar, as pessoas que atendem aos clientes, e melhor conhecem as suas necessidades. Muitas vezes a companhia lança uma iniciativa de um chat board, de um assistente pessoal, ou de um robô com a promessa de resolver todos os problemas, mas na verdade eles não estão ouvindo o cliente e não estão ouvindo o colaborador, correndo o risco do seu investimento cair no vazio com o desalinhamento estratégico.
@@ -48,7 +46,7 @@ Então, mais importante até que as experiências digitais, é que estas se sust
 ## 5 pilares da transformação digital para alcançar a inovação real
 
 Para o alcance da inovação real, esses são alguns dos pontos chaves que devem ser levados em consideração pelas empresas:
-![](/wp-content/uploads/2019/05/cultura-de-inovacao-imagem-768x432-1.jpg)
+![](../../assets/img/2019/05/cultura-de-inovacao-imagem-768x432-1.jpg)
 
 ### 1 – Cultura de inovação
 
@@ -57,7 +55,7 @@ Peter Drucker celebremente disse: “a cultura devora a estratégia no café da 
 ### 2 – Digital Experiences Platforms (DXP)
 
 Mais fácil de tangenciar, estas são ferramentas através das quais é possível se trazer efetivamente o resultado prático para o negócio.
-![](/wp-content/uploads/2019/05/4ps-imagem-768x432-1.jpg)
+
 Para melhor compreendê-las, é preciso antes observar a mudança sofrida nos tradicionais 4 Ps do marketing, agora substituídos pelos 4 Es, que trazem os novos conceitos de experiência (experience), escambo (Exchange), em todo lugar (everywhere) e evangelização (evangelismo) para o mercado.
 
 #### E o que isso quer dizer?
@@ -70,7 +68,7 @@ APIs são um conjunto de rotinas e padrões de programação para acesso a um ap
 
 Por isso, para atendê-lo, é preciso ter estratégias de conectividade que permitam agilidade nas respostas das demandas do mercado. Observe por exemplo, a estratégias de API do Facebook, que possui uma infinidade de aplicativos interligados a ele através de API. Ter uma boa estratégia de API é capaz de garantir receita nova vinda de lugares inimagináveis, porém, na prática, esses são alguns dos problemas encontrados no cenário empresarial atual, e que devem ser evitados:
 
-![](/wp-content/uploads/2019/05/falta-de-integracao-imagem.png)
+
 
 ### 4 – DevOps
 

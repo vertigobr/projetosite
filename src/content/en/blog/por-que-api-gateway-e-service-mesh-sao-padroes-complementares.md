@@ -1,6 +1,7 @@
 ---
 title: "Why are API Gateway and Service Mesh complementary patterns?"
-slug: "por-que-api-gateway-e-service-mesh-sao-padroes-complementares"
+url: "/en/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
+lang: "en"
 date: "2020-12-14T15:42:24"
 modified: "2020-12-14T15:42:24"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "For many years, API Management (APIM), and the adoption of an API gateway, was the primary methodology used to implement APIs inside and outside the data center. However, these technologies have evolved significantly in the last decade. It's not just the runtime that connects, protects, and governs API traffic in the data plane of requests, […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-gateway", "api-management", "arquitetura-de-microsservicos", "microservices", "microsservicos", "service-mesh"]
-featuredImage: "/wp-content/uploads/2020/12/API-gateway.png"
-wpId: 5389
-originalUrl: "https://vertigo.com.br/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/12/API-gateway.png"
 seo:
   title: "Why are API Gateway and Service Mesh complementary patterns? - Vertigo"
   description: "The API gateway pattern performs an additional hop in the network that each request will have to go through to consume the underlying APIs."
   canonical: "https://vertigo.com.br/en/por-que-api-gateway-e-service-mesh-sao-padroes-complementares/"
-  ogImage: "/wp-content/uploads/2020/12/API-gateway.png"
+  ogImage: "2020/12/API-gateway.png"
   robots: "index, follow"
 ---
 
@@ -120,10 +117,10 @@ They simplify the architecture, reducing unnecessary concerns for developers and
 Built on an open-source foundation, Kong Enterprise is a complete and extensible API management platform that manages the entire service lifecycle, allowing clients such as GLOBO, Natura, iFood, and others to protect, connect, monetize, and orchestrate their APIs.
 
 Since we are official partners of Kong Inc. in Brazil, our clients have access to a platform. *world-class* for managing and delivering APIs and Service Mesh. Combined with Vertigo's products and services, we are prepared to deliver even more value and agility to the market.
-To implement and manage the best integration standard for your application, [contact our experts](/en/us/).
+To implement and manage the best integration standard for your application, [contact our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -1,6 +1,7 @@
 ---
 title: "Digital Security Strategy: 3 Most Common Mistakes That Compromise Data Security"
-slug: "estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados"
+url: "/en/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
+lang: "en"
 date: "2022-03-30T15:31:29"
 modified: "2026-02-02T20:39:00"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Implementing a digital security policy within a company requires taking the challenge seriously. The DevSecOps strategy is increasingly present in the planning and strategy for protecting sensitive data. Therefore, it is responsible for mitigating idle resources and identifying limitations within your infrastructure. The strategy increases data protection and keeps it out of the reach of […]"
 categories: ["devsecops"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
-wpId: 160364
-originalUrl: "https://vertigo.com.br/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
 seo:
   title: "Digital Security Strategy: 3 Most Common Mistakes That Compromise Data Security - Vertigo"
   description: "Digital Security: Discover the 3 most common mistakes found in large companies. Read the blog to learn more."
   canonical: "https://vertigo.com.br/en/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
+  ogImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +24,7 @@ The DevSecOps strategy is increasingly present in the planning and strategy for 
 
 The strategy increases data protection and keeps it out of the reach of criminals.
 
-In this sense, adopting [cloud-native solutions](/en/Cloud-native%3A-do-you-know-the-difference-between-the-types-of-clouds/) is the path to digital transformation, but security is essential. For example, databases need to be protected against scams and system vulnerabilities.
+In this sense, adopting [cloud-native solutions](/en/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/) is the path to digital transformation, but security is essential. For example, databases need to be protected against scams and system vulnerabilities.
 
 But how can we increase a company's data security and privacy?
 
@@ -55,13 +52,12 @@ In this [ebook](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsec
 
 DevSecOps professionals are responsible for implementing well-founded solutions and seek powerful tools to aid in this process.
 
-Discover the advantages of implementing [HashiCorp Vault](/en/partnerships/hashicorp/) , a feature of Vertigo Tecnologia's solutions.
+Discover the advantages of implementing [HashiCorp Vault](/en/parceiros/) , a feature of Vertigo Tecnologia's solutions.
 
 See how a company's security processes should be taken seriously and planned through a well-defined DevSecOps strategy.
 
-Protect your company's data from hackers and [ransomware attacks](/en/devsecops-ransomware-protection/) , strengthen security barriers to eliminate idle resources, and identify limitations in your infrastructure.
+Protect your company's data from hackers and [ransomware attacks](/en/devsecops-protecao-contra-ransomware/) , strengthen security barriers to eliminate idle resources, and identify limitations in your infrastructure.
 
-[![Ebook Digital Security DevSecOps](/wp-content/uploads/2022/03/Linkedin_Ad_Ebook-HashiCorp_30-03-22.png)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## It's worth remembering: data privacy is now the law.
 
@@ -87,4 +83,4 @@ Speak to our team of experts, because we're ready to help you!
 
 **Read also**
 
-- [DevOps Tools: 5 tips for you to use in 2022](/en/DevOps-tools%3A-5-tips-for-you-to-use-in-2022/)
+- [DevOps Tools: 5 tips for you to use in 2022](/en/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/)

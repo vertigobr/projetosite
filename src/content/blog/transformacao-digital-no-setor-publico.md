@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor público"
-slug: "transformacao-digital-no-setor-publico"
+url: "/transformacao-digital-no-setor-publico/"
+lang: "pt"
 date: "2021-06-24T16:51:25"
 modified: "2021-06-24T16:51:25"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Governo Federal intermediará projetos de TI junto à Cofiex. O processo de Transformação Digital no setor público ganha força através do Programa Brasil Mais Digital, iniciativa governamental de incentivo à inovação tecnológica dentro dos órgãos públicos. Uma prova disso é que em 20/04/2021, o BID (Banco Interamericano de Desenvolvimento) anunciou a liberação de até US […]"
 categories: ["blog", "transformacao-digital"]
 tags: ["devops", "transformacao-digital", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2021/06/Artboard_1.png"
-wpId: 156144
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico/"
-contentSource: "rest"
+featuredImage: "2021/06/Artboard_1.png"
 seo:
   title: "Transformação Digital no setor público - Vertigo"
   description: "Veja como a Vertigo Tecnologia atua na transformação digital de grandes empresas do setor público e o projeto Brasil Mais Digital."
   canonical: "https://vertigo.com.br/transformacao-digital-no-setor-publico/"
-  ogImage: "/wp-content/uploads/2021/06/Artboard_1.png"
+  ogImage: "2021/06/Artboard_1.png"
   robots: "index, follow"
 ---
 

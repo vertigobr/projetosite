@@ -1,6 +1,7 @@
 ---
 title: "Mobile first: 5 coisas que você precisa saber"
-slug: "mobile-first-5-coisas"
+url: "/mobile-first-5-coisas/"
+lang: "pt"
 date: "2018-11-14T15:35:54"
 modified: "2026-02-02T20:41:04"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Mobile first está se tornando palavra de ordem na hora de projetar os canais de comunicação das empresas. Investir em mobile first strategy tem sido uma prática cada vez mais recorrente. E não é para menos: os smartphones são, de longe, os dispositivos usados com mais frequência no Brasil. Neste sentido, é essencial os times […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["apps", "estrategia-mobile", "mobile-first", "mobile-strategy", "plataformas", "smartphone", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/mobile-first-5-coisas.png"
-wpId: 3149
-originalUrl: "https://vertigo.com.br/mobile-first-5-coisas/"
-contentSource: "rest"
+featuredImage: "2026/02/mobile-first-5-coisas.png"
 seo:
   title: "Mobile first: 5 coisas que você precisa saber - Vertigo"
   description: "Mobile first está se tornando palavra de ordem na hora de projetar os canais de comunicação das empresas. Investir em mobile first strategy tem sido uma prática cada vez mais recorrente. E não é para menos: os smartphones são, de longe, os dispositivos usados com mais frequência no Brasil."
   canonical: "https://vertigo.com.br/mobile-first-5-coisas/"
-  ogImage: "/wp-content/uploads/2026/02/mobile-first-5-coisas.png"
+  ogImage: "2026/02/mobile-first-5-coisas.png"
   robots: "index, follow"
 ---
 
@@ -32,17 +30,17 @@ Houve um tempo em que ter uma mobile first strategy se limitava a ter um site re
 
 Segundo um estudo publicado pela empresa de pesquisas estatísticas Statista, o Brasil lidera o ranking de tempo médio gasto por pessoa navegando no celular.
 
-![](/wp-content/uploads/2018/11/horas-no-celular-768x547-1.jpg)
+
 
 ###### [Clique aqui e confira a pesquisa da Statista](https://www.statista.com/chart/9539/smartphone-addiction-tightens-its-global-grip/)
 
 Outro estudo, desta vez publicado pela empresa Deloitte, demonstra que os smartphones são, de longe, os dispositivos utilizados com maior frequência pelos brasileiros, seguido por desktops, notebooks e smartwatches.
 
-![](/wp-content/uploads/2018/11/frequencia-de-uso-texto.png)
+
 
 Ainda segundo este estudo, de 2017 para 2018, o acesso aos smartphones, tablets e smartwatch no Brasil, continua crescendo.
 
-![](/wp-content/uploads/2018/11/acessos-recentes-texto.png)
+
 
 ###### [Clique aqui e confira o estudo completo da Delloite Brasil](http://images.e-mail.deloittecomunicacao.com.br/Web/DeloitteToucheTohmatsuAuditoresIndepende/%7B72ce37ea-28e5-4756-9669-5e63800f0d31%7D_Global-Mobile-Consumer-Survey-2018-Deloitte-Brasil.pdf?utm_campaign=GMCS-download-OK&utm_medium=email&utm_source=Eloqua)
 
@@ -145,7 +143,7 @@ A adoção de aplicativos pode estar pautada em um objetivo de negócio diferent
 - Ser um canal de aquisição de leads;
 - Ativar a marca;
 
-![](/wp-content/uploads/2018/11/conceito-notas-chaves_1325-45-e1542213498235.jpg)
+![](../../assets/img/2018/11/conceito-notas-chaves_1325-45-e1542213498235.jpg)
 
 ## **5 – Pensar em monitoramento e qualidade**
 
@@ -165,4 +163,4 @@ Para isto, uma plataforma de experiência digital possibilita criar uma experiê
 
 Para conhecer mais sobre o que é uma plataforma de experiência digital, continue sua leitura através do enriquecedor ebook que disponibilizamos:
 
-[![](/wp-content/uploads/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)
+[![As Tres Principais Estrategias Para Experiencias Consistentes Do Cliente CTA](../../assets/img/2018/11/As-Tres-Principais-Estrategias-Para-Experiencias-Consistentes-Do-Cliente-CTA.png)](http://As-Três-Principais-Estratégias-Para-Experiências-Consistentes-Do-Cliente-CTA)

@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: How can public agencies protect their cloud infrastructure?"
-slug: "devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem"
+url: "/en/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
+lang: "en"
 date: "2022-09-28T15:19:01"
 modified: "2026-02-02T20:38:04"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Has the public sector adopted DevSecOps best practices? Attacks on the infrastructure of public institutions have become more frequent, and the proximity of elections has boosted the growth of DDoS attacks. According to the Global Threat Hunting System report by NSFocus, the current scenario shows that approximately 225 websites, including government and news agencies, educational […]"
 categories: ["aws", "devsecops", "hashicorp"]
 tags: ["aws", "cloud-native", "devsecops", "hashicorp", "nuvem"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
-wpId: 160866
-originalUrl: "https://vertigo.com.br/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
 seo:
   title: "DevSecOps: How can public agencies protect their cloud infrastructure? - Vertigo"
   description: "DevSecOps: See how public institutions can protect their cloud infrastructure. Read more on our blog."
   canonical: "https://vertigo.com.br/en/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
+  ogImage: "2026/02/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +24,7 @@ According to the Global Threat Hunting System report by NSFocus, the current sce
 
 Several municipal websites, the Santa Catarina State Department of Education, and the Federal Government portal are some of the recent targets of cybercriminals who are directing DDoS attacks to disrupt and compromise the operation of services.
 
-Therefore, what is the role of DevSecOps in relation to [Digital Government](/en/digital-transformation-in-the-public-sector/) and other areas of activity in the digitization of public services?
+Therefore, what is the role of DevSecOps in relation to [Digital Government](/en/transformacao-digital-no-setor-publico/) and other areas of activity in the digitization of public services?
 
 ## Why is DevSecOps important for digital security?
 
@@ -43,9 +40,9 @@ Large companies are migrating their local infrastructure to the cloud, and the p
 
 In addition to cost reduction, the public sector has the opportunity to optimize its infrastructure and invest in digital security.
 
-Solutions like [AWS (Amazon Web Services)](/en/partnerships/aws/) provide greater scalability to support your demands, as well as a secure and stable environment.
+Solutions like [AWS (Amazon Web Services)](/en/parceiros/) provide greater scalability to support your demands, as well as a secure and stable environment.
 
-Furthermore, it is possible to implement DevSecOps strategies with [HashiCorp](/en/partnerships/hashicorp/) solutions :
+Furthermore, it is possible to implement DevSecOps strategies with [HashiCorp](/en/parceiros/) solutions :
 
 **API-driven:** Automation and the use of CI/CD are enabled through the use of APIs while preparing policies for encoding, protecting, and controlling access to secrets.
 
@@ -69,4 +66,4 @@ Your public institution needs to protect itself from criminal attacks, so planni
 
 Vertigo has the best professionals for implementing a DevSecOps culture, automating your application's security and protecting your project's confidential information.
 
-[Get in touch](/en/us/) with our team and manage and protect your data through our solutions. We'd be happy to help you become a more secure company and walk together on the path to Digital Transformation for innovative leaders!
+[Get in touch](/en/contato/) with our team and manage and protect your data through our solutions. We'd be happy to help you become a more secure company and walk together on the path to Digital Transformation for innovative leaders!

@@ -1,6 +1,7 @@
 ---
 title: "How to build a successful container strategy"
-slug: "estrategia-de-container"
+url: "/en/estrategia-de-container/"
+lang: "en"
 date: "2018-10-22T18:05:44"
 modified: "2026-02-02T20:38:53"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Application containerization is a growing trend as agile software development methods, DevOps, and containerized microservices become more established . However, many IT teams have questions about how to implement a successful container strategy. Therefore, we have prepared this article with the purpose of sharing best practices for a good application containerization strategy . Are you […]"
 categories: ["blog", "devops"]
 tags: ["conteiner", "conteineres-docker", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
-wpId: 3057
-originalUrl: "https://vertigo.com.br/estrategia-de-container/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/estrategia-de-container.png"
 seo:
   title: "How to build a successful container strategy - Vertigo"
   description: "Application containerization is growing rapidly as agile software development methods, DevOps, and containerized microservices become more established. However, many IT teams have questions about how to implement a successful container strategy. Learn about best practices here."
   canonical: "https://vertigo.com.br/en/estrategia-de-container/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-container.png"
+  ogImage: "2026/02/estrategia-de-container.png"
   robots: "index, follow"
 ---
 
@@ -35,7 +32,7 @@ The trend is widespread around the world: by 2020, more than 50% of global compa
 
 Gartner also indicates that infrastructure and operations (I&O) teams are under pressure to deliver applications more quickly. This is because companies have realized that creating software products and services translates into increased market share. 
 
-Using containers is the way to organize and modernize legacy applications, and to enable the creation of new cloud-native apps that are scalable and agile. Container frameworks, such as [Docker](/en/docker) , provide a standardized way to package applications – including code, runtime, and libraries – and run them throughout the software development lifecycle.
+Using containers is the way to organize and modernize legacy applications, and to enable the creation of new cloud-native apps that are scalable and agile. Container frameworks, such as [Docker](/en/tag/docker/) , provide a standardized way to package applications – including code, runtime, and libraries – and run them throughout the software development lifecycle.
 
 The **container ecosystem** is mature , guaranteeing a considerable reduction in project development and production costs, as well as reducing delivery time and increasing efficiency with scalability and high availability.
 
@@ -61,7 +58,7 @@ Since containers are transient, data must be disassociated from the container so
 
 - ### **Container Orchestration:**
 
-Container management tools are the "brains" of a distributed system, making decisions about discovering service infrastructure components, balancing workloads with resources from that same environment, providing or not providing infrastructure, clustering services, and automatic failover. You can learn more about orchestration [by reading our specific articles on this subject](/en/docker-kubernetes-mesos/).
+Container management tools are the "brains" of a distributed system, making decisions about discovering service infrastructure components, balancing workloads with resources from that same environment, providing or not providing infrastructure, clustering services, and automatic failover. You can learn more about orchestration [by reading our specific articles on this subject](/en/docker-kubernetes-mesos-orquestracao-de-containers/).
 
 - ### **Container lifecycle management:**
 
@@ -77,7 +74,6 @@ So, did you like these tips?
 
 If so, be sure to check out the ebook below with the main questions that IT leaders have about Docker!
 
-[![](/wp-content/uploads/2018/10/O-que-os-lideres-de-TI-querem-saber-sobre-Docker-CTA-1.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 * * *
 

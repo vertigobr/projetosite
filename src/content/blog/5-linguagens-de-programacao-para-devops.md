@@ -1,6 +1,7 @@
 ---
 title: "Confira as 5 principais linguagens de programação para DevOps"
-slug: "5-linguagens-de-programacao-para-devops"
+url: "/5-linguagens-de-programacao-para-devops/"
+lang: "pt"
 date: "2022-12-26T12:15:30"
 modified: "2022-12-26T12:15:30"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "A origem da palavra  DevOps vem da junção das palavras “development” e “operations”,  tendo a premissa de implementar a cultura de trabalho colaborativo entre diferentes áreas de programação e operações das empresas. Como parte fundamental dentro da implementação da cultura DevOps, as linguagens de programação funcionam como importantes ferramentas dentro da estratégia. Dessa forma, selecionar […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "top 5 linguagens de programação DevOps."
-wpId: 161626
-originalUrl: "https://vertigo.com.br/5-linguagens-de-programacao-para-devops/"
-contentSource: "rest"
 seo:
   title: "Confira as 5 principais linguagens de programação para DevOps - Vertigo"
   description: "Veja as 5 principais linguagens de programação para DevOps e saiba as vantagens de cada uma delas. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/5-linguagens-de-programacao-para-devops/"
-  ogImage: "/wp-content/uploads/2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2022/12/Top_5_linguagens_programacao_DevOps_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -71,6 +69,6 @@ Muito utilizada dentro da Cultura DevOps, o  C++ apresenta grande flexibilidade
 
 Sua empresa já deu início a adoção da cultura DevOps? Sabemos a importância de automatizar processos, integrar equipes e facilitar o processo de desenvolvimento entre os setores.
 
-Dessa forma, é importante ter um time especializado na implementação do DevOps dentro da empresa e que faça a capacitação dos times. Faça o [teste do índice de maturidade](/indice-de-maturidade-devops/) DevOps e saiba em que estágio a sua empresa se encontra.
+Dessa forma, é importante ter um time especializado na implementação do DevOps dentro da empresa e que faça a capacitação dos times. Faça o teste do índice de maturidade DevOps e saiba em que estágio a sua empresa se encontra.
 
 Fale com o nosso time comercial e tire suas dúvidas sobre o processo de implementação da cultura DevOps na sua empresa.

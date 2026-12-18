@@ -1,6 +1,7 @@
 ---
 title: "Gustavo Paiva assume como Diretor Financeiro e de Governança da Vertigo Tecnologia"
-slug: "gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia"
+url: "/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia/"
+lang: "pt"
 date: "2025-01-30T14:30:34"
 modified: "2026-02-02T20:39:45"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A Vertigo Tecnologia anuncia que, a partir de janeiro de 2025, Gustavo Paiva será o novo Diretor Financeiro e de Governança  da empresa. Com mais de 20 anos de experiência em diversas áreas, ele já atuava como Head Financeiro da Vertigo e agora assume a missão de fortalecer a governança corporativa e impulsionar o crescimento […]"
 categories: ["a-vertigo"]
 tags: ["vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
-wpId: 165730
-originalUrl: "https://vertigo.com.br/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia/"
-contentSource: "rest"
+featuredImage: "2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
 seo:
   title: "Gustavo Paiva assume como Diretor Financeiro e de Governança da Vertigo Tecnologia"
   description: "Vertigo Tecnologia anuncia seu novo Diretor Financeiro e de Governança. Confira!"
   canonical: "https://vertigo.com.br/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
+  ogImage: "2026/02/gustavo-paiva-assume-como-diretor-financeiro-e-de-governanca-da-vertigo-tecnologia.webp"
   robots: "index, follow"
 ---
 

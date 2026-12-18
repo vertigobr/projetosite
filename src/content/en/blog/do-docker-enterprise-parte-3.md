@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 on DigitalOcean – Part III"
-slug: "do-docker-enterprise-parte-3"
+url: "/en/do-docker-enterprise-parte-3/"
+lang: "en"
 date: "2018-11-29T17:49:08"
 modified: "2026-02-02T20:38:30"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "In the first part of this series , we saw how to set up the new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible. In the second part , we configured Docker Enterprise to automatically provision volume blocks and load balancers on DigitalOcean. In this article, we will discuss some ways to resolve […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/do-docker-enterprise-parte-3.png"
-wpId: 3369
-originalUrl: "https://vertigo.com.br/do-docker-enterprise-parte-3/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/do-docker-enterprise-parte-3.png"
 seo:
   title: "Docker Enterprise 2.1 on DigitalOcean – Part III - Vertigo"
   description: "Concluding the trilogy of articles on Docker Enterprise 2.1 on DigitalOcean, this article will discuss some ways to resolve HTTPS endpoints and certificates. It's worth checking out; the content is quite rich!"
   canonical: "https://vertigo.com.br/en/do-docker-enterprise-parte-3/"
-  ogImage: "/wp-content/uploads/2026/02/do-docker-enterprise-parte-3.png"
+  ogImage: "2026/02/do-docker-enterprise-parte-3.png"
   robots: "index, follow"
 ---
 
-[In the first part of this series](/en/Digital-Ocean-Part-1/) , we saw how to set up the new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible.
+In the first part of this series , we saw how to set up the new Docker Enterprise 2.1 cluster on DigitalOcean using Terraform and Ansible.
 
-[In the second part](/en/Digital-Ocean-Part-II/) , we configured Docker Enterprise to automatically provision volume blocks and load balancers on DigitalOcean.
+In the second part , we configured Docker Enterprise to automatically provision volume blocks and load balancers on DigitalOcean.
 
 In this article, we will discuss some ways to resolve HTTPS endpoints and certificates.
 
@@ -61,7 +58,7 @@ Before continuing, verify the record is deployed. - - - - - - - - - - - - - - - 
 
 Don't press <Enter> yet! Now you need to edit your domain on DigitalOcean (“Networking/Domains/<your domain>”), select “TXT” and create a new entry named “ **\_acme-challenge.apps** ” with the value provided in Certbot:
 
-![](/wp-content/uploads/2018/11/docker-enterprise.png)
+![](../../../assets/img/2018/11/docker-enterprise.png)
 
 After this TXT record is created manually, you can enter the domain name. The output will look something like this:
 
@@ -98,7 +95,7 @@ doctl compute certificate create \\ --private-key-path letsencrypt/live/apps.*de
 
 If the doctl is not available, you can upload the certificate manually. On DigitalOcean, search for “Account/Security/Certificates”, click on “Add certificate” and then click on “Custom”:
 
-![](/wp-content/uploads/2018/11/docker-enterprise-2.png)
+![](../../../assets/img/2018/11/docker-enterprise-2.png)
 
 This is a bit tedious, but you will have to copy and paste the contents of the certificate files into “letsencrypt/live/apps.devops.mycompany.com”:
 
@@ -107,7 +104,7 @@ This is a bit tedious, but you will have to copy and paste the contents of the c
 - Private Key: paste the contents of the “privkey.pem” file
 - Certificate chain: paste the contents of the "fullchain.pem" file
 
-![](/wp-content/uploads/2018/11/docker-enterprise-3.png)
+
 
 **Save this certificate!**
 
@@ -117,7 +114,7 @@ Now we're going to use this in the load balancer we already have.
 
 Below “Manage/Networking/Load balancers/ In the /Settings section, change the current forwarding rule for port 443 so that it resolves HTTPS endpoints with the certificate we provided. Also, the forwarding for port 443 needs to be the same as for port 80 (32919 in the image below, certainly something different in your case).
 
-![](/wp-content/uploads/2018/11/docker-enterprise-4.png)
+
 
 Save the changes and test them with two curl commands that should have similar results:
 
@@ -232,7 +229,7 @@ helm install stable/nginx-ingress \\ --name my-nginx \\ --set rbac.create=true \
 
 After some time, the DigitalOcean load balancer will be online and correctly configured with HTTPS passthrough.
 
-![](/wp-content/uploads/2018/11/docker-enterprise-5.png)
+![](../../../assets/img/2018/11/docker-enterprise-5.png)
 
 Again, the external IP address of the load balancer may change; in this case, you will need to update the DNS entry in your "\*apps" domain.
 
@@ -253,7 +250,7 @@ If the DNS resolution name continues to point to the previous DNS address, you c
 
 Once we deploy with the appropriate configurations and annotations, the ingress controller and the load balancer result should last forever. All other resources can come and go (pods, services, and deployments).
 
-This series of articles demonstrates in an easy and transparent way how Docker Enterprise can work in the DigitalOcean cloud. Kubernetes doesn't have to be a nightmare, nor should you give up on [Swarm mode](/en/docker-kubernetes-mesos/) just because everyone else is jumping off the bridge.
+This series of articles demonstrates in an easy and transparent way how Docker Enterprise can work in the DigitalOcean cloud. Kubernetes doesn't have to be a nightmare, nor should you give up on [Swarm mode](/en/docker-kubernetes-mesos-orquestracao-de-containers/) just because everyone else is jumping off the bridge.
 
 Have fun with Docker Enterprise on DigitalOcean!
 

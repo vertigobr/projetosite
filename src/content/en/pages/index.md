@@ -1,30 +1,26 @@
 ---
 title: "Fly your business"
-slug: "home"
+url: "/en/"
+lang: "en"
 date: "2025-11-18T20:02:18"
 modified: "2026-09-23T19:22:23"
 status: "publish"
 author: "admin"
 excerpt: "Over 25 years of Digital Intelligence to accelerate business transformation. Talk to a Consultant Agile. Digital. We are a technology consulting firm that integrates strategy, data, cloud, and artificial intelligence to accelerate business results. For over 25 years , we have supported executives who need to move their organizations forward without losing control, applying digital […]"
-featuredImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
-template: "elementor_header_footer"
-wpId: 65
-originalUrl: "https://vertigo.com.br/"
-contentSource: "live-html"
-lang: "en"
+featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+heading: "Fly your business"
+heroImage: "site/bg/vertigo-hero-home.jpg"
 seo:
   title: "Vertigo - Digital Intelligence For Business"
   description: "Over 25 years of Digital Intelligence, integrating strategy, data, cloud, and artificial intelligence to accelerate business results."
   canonical: "https://vertigo.com.br/en/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
-# Fly your business
-
 Over 25 years of Digital Intelligence to accelerate business transformation.
 
-[Talk to a Consultant](/us)
+Talk to a Consultant
 
 ## Intelligent.
 Agile.
@@ -54,27 +50,27 @@ projects delivered
 
 ## We are experts in
 
-![](/wp-content/uploads/2025/12/Estrategia-de-tecnologia-de-IA.svg)
+![](../../../assets/img/2025/12/Estrategia-de-tecnologia-de-IA.svg)
 
 ### Technology and AI Strategy
 
-![](/wp-content/uploads/2025/12/Modernizacao-e-Jornada-para-Cloud.svg)
+![](../../../assets/img/2025/12/Modernizacao-e-Jornada-para-Cloud.svg)
 
 ### Modernization and Journey to the Cloud
 
-![](/wp-content/uploads/2025/12/Aceleracao-Digital-de-Negocios.svg)
+![](../../../assets/img/2025/12/Aceleracao-Digital-de-Negocios.svg)
 
 ### Digital Business Acceleration
 
-![](/wp-content/uploads/2025/12/Solucoes-para-setores-Regulados.svg)
+![](../../../assets/img/2025/12/Solucoes-para-setores-Regulados.svg)
 
 ### Solutions for Regulated Sectors
 
-![](/wp-content/uploads/2025/12/Engenharia-de-Plataformas.svg)
+![](../../../assets/img/2025/12/Engenharia-de-Plataformas.svg)
 
 ### Platform Engineering
 
-![](/wp-content/uploads/2025/12/Dados-Integracao-e-IA.svg)
+![](../../../assets/img/2025/12/Dados-Integracao-e-IA.svg)
 
 ### Data, Integration, and Artificial Intelligence
 
@@ -110,7 +106,7 @@ Solutions that guide strategic decisions in technology, AI, and cloud computing.
 • Cloud Security
 • Assisted Operation with FinOps
 
-[Read more](/en/Strategy-tier-go-to-cloud/)
+[Read more](/en/strategy-tier-go-to-cloud/)
 
 Solutions that accelerate business, modernize operations, and support sectors that need efficiency, compliance, and integrated digital experiences.
 
@@ -127,7 +123,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Smart Recommendations (Next Best Action)
 • FinOps-Driven Platformization
 
-[Read more](/en/Business-tier-financial-services-insurance-companies/)
+[Read more](/en/business-tier-servicos-financeiros-seguradoras/)
 
 ### Government & Public Sector
 
@@ -138,7 +134,7 @@ Solutions that accelerate business, modernize operations, and support sectors th
 • Digital Modernization of the Public Sector
 • Legal Search AI in Natural Language
 
-[Read more](/en/business-tier-government-judiciary/)
+[Read more](/en/business-tier-governo-judiciario/)
 
 ### Business Digital Acceleration
 
@@ -195,127 +191,127 @@ Liferay AI Assistant
 • iPaaS & Systems Integration
 • Interoperability
 
-[Read more](/en/Tech-Tier-API-Integration/)
+[Read more](/en/tech-tier-api-integration/)
 
 # Clients
 
 Join the organizations that are accelerating their business with Vertigo.
 
-![Vertigo-client-ab-inbev](/wp-content/uploads/2025/12/vertigo-cliente-ab-inbev-2.png)
+![Vertigo-client-ab-inbev](../../../assets/img/2025/12/vertigo-cliente-ab-inbev-2.png)
 
-![Vertigo-client-ambima](/wp-content/uploads/2025/12/vertigo-cliente-ambima-2.png)
+![Vertigo-client-ambima](../../../assets/img/2025/12/vertigo-cliente-ambima-2.png)
 
-![vertigo-client-arcelor-mittal](/wp-content/uploads/2025/12/vertigo-cliente-arcelor-mittal-2.png)
+![vertigo-client-arcelor-mittal](../../../assets/img/2025/12/vertigo-cliente-arcelor-mittal-2.png)
 
-![vertigo-cliente-b2w](/wp-content/uploads/2025/12/vertigo-cliente-b2w-2.png)
+![vertigo-cliente-b2w](../../../assets/img/2025/12/vertigo-cliente-b2w-2.png)
 
-![Vertigo-Client-Bank-Sofisa](/wp-content/uploads/2025/12/vertigo-cliente-banco-sofisa-2.png)
+![Vertigo-Client-Bank-Sofisa](../../../assets/img/2025/12/vertigo-cliente-banco-sofisa-2.png)
 
-![Vertigo-GPA Client](/wp-content/uploads/2025/12/vertigo-cliente-gpa-2.png)
+![Vertigo-GPA Client](../../../assets/img/2025/12/vertigo-cliente-gpa-2.png)
 
-![vertigo-cliente-b3](/wp-content/uploads/2025/12/vertigo-cliente-b3.png)
+![vertigo-cliente-b3](../../../assets/img/2025/12/vertigo-cliente-b3.png)
 
-![Vertigo-Client-Ben](/wp-content/uploads/2025/12/vertigo-cliente-ben.png)
+![Vertigo-Client-Ben](../../../assets/img/2025/12/vertigo-cliente-ben.png)
 
-![vertigo-cliente-bs2](/wp-content/uploads/2025/12/vertigo-cliente-bs2.png)
+![vertigo-cliente-bs2](../../../assets/img/2025/12/vertigo-cliente-bs2.png)
 
-![vertigo-cliente-credsystem](/wp-content/uploads/2025/12/vertigo-cliente-credsystem.png)
+![vertigo-cliente-credsystem](../../../assets/img/2025/12/vertigo-cliente-credsystem.png)
 
-![Vertigo-Client-Yara](/wp-content/uploads/2025/12/vertigo-cliente-yara.png)
+![Vertigo-Client-Yara](../../../assets/img/2025/12/vertigo-cliente-yara.png)
 
-![Vertigo-client-Araguaia](/wp-content/uploads/2025/12/vertigo-cliente-araguaia.png)
+![Vertigo-client-Araguaia](../../../assets/img/2025/12/vertigo-cliente-araguaia.png)
 
-![Vertigo-client-Engie](/wp-content/uploads/2025/12/vertigo-cliente-engie.png)
+![Vertigo-client-Engie](../../../assets/img/2025/12/vertigo-cliente-engie.png)
 
-![Vertigo - Client - Petropolis Group](/wp-content/uploads/2025/12/vertigo-cliente-grupo-petropolis.png)
+![Vertigo - Client - Petropolis Group](../../../assets/img/2025/12/vertigo-cliente-grupo-petropolis.png)
 
-![Vertigo-Icatu Client](/wp-content/uploads/2025/12/vertigo-cliente-icatu.png)
+![Vertigo-Icatu Client](../../../assets/img/2025/12/vertigo-cliente-icatu.png)
 
-![Vertigo-Client-Value](/wp-content/uploads/2025/12/vertigo-cliente-valia.png)
+![Vertigo-Client-Value](../../../assets/img/2025/12/vertigo-cliente-valia.png)
 
-![Vertigo-Client-Vicunha](/wp-content/uploads/2025/12/vertigo-cliente-vicunha.png)
+![Vertigo-Client-Vicunha](../../../assets/img/2025/12/vertigo-cliente-vicunha.png)
 
-![Vertigo-Client-Hispamar](/wp-content/uploads/2025/12/vertigo-cliente-hispamar.png)
+![Vertigo-Client-Hispamar](../../../assets/img/2025/12/vertigo-cliente-hispamar.png)
 
-![vertigo-cliente-pdteh](/wp-content/uploads/2025/12/vertigo-cliente-pdteh.png)
+![vertigo-cliente-pdteh](../../../assets/img/2025/12/vertigo-cliente-pdteh.png)
 
-![vertigo-cliente-rnp](/wp-content/uploads/2025/12/vertigo-cliente-rnp.png)
+![vertigo-cliente-rnp](../../../assets/img/2025/12/vertigo-cliente-rnp.png)
 
-![vertigo-cliente-edify](/wp-content/uploads/2025/12/vertigo-cliente-edify.png)
+![vertigo-cliente-edify](../../../assets/img/2025/12/vertigo-cliente-edify.png)
 
-![Vertigo - Monsanto Client](/wp-content/uploads/2025/12/vertigo-cliente-monsanto.png)
+![Vertigo - Monsanto Client](../../../assets/img/2025/12/vertigo-cliente-monsanto.png)
 
-![Vertigo-P&G Client](/wp-content/uploads/2025/12/vertigo-cliente-pg.png)
+![Vertigo-P&G Client](../../../assets/img/2025/12/vertigo-cliente-pg.png)
 
-![Vertigo - Philip Morris Client](/wp-content/uploads/2025/12/vertigo-cliente-philip-morris.png)
+![Vertigo - Philip Morris Client](../../../assets/img/2025/12/vertigo-cliente-philip-morris.png)
 
-![Vertigo Client Privacy Dynamics](/wp-content/uploads/2025/12/vertigo-cliente-privacy-dynamics.png)
+![Vertigo Client Privacy Dynamics](../../../assets/img/2025/12/vertigo-cliente-privacy-dynamics.png)
 
-![Vertigo-client-prominent](/wp-content/uploads/2025/12/vertigo-cliente-prominent.png)
+![Vertigo-client-prominent](../../../assets/img/2025/12/vertigo-cliente-prominent.png)
 
-![Vertigo-Client-Prudential](/wp-content/uploads/2025/12/vertigo-cliente-prudential.png)
+![Vertigo-Client-Prudential](../../../assets/img/2025/12/vertigo-cliente-prudential.png)
 
-![Vertigo - Client - Queiroz Galvão](/wp-content/uploads/2025/12/vertigo-cliente-queiroz-galvao.png)
+![Vertigo - Client - Queiroz Galvão](../../../assets/img/2025/12/vertigo-cliente-queiroz-galvao.png)
 
-![Vertigo Client Sharecare](/wp-content/uploads/2025/12/vertigo-cliente-sharecare.png)
+![Vertigo Client Sharecare](../../../assets/img/2025/12/vertigo-cliente-sharecare.png)
 
-![Vertigo-Sulamerica-Client](/wp-content/uploads/2025/12/vertigo-cliente-sulamerica.png)
+![Vertigo-Sulamerica-Client](../../../assets/img/2025/12/vertigo-cliente-sulamerica.png)
 
-![Vertigo-Tiger-Client](/wp-content/uploads/2025/12/vertigo-cliente-tigre.png)
+![Vertigo-Tiger-Client](../../../assets/img/2025/12/vertigo-cliente-tigre.png)
 
-![Vertigo-Tim-Customer](/wp-content/uploads/2025/12/vertigo-cliente-tim.png)
+![Vertigo-Tim-Customer](../../../assets/img/2025/12/vertigo-cliente-tim.png)
 
-![Vertigo-Customer-Mint](/wp-content/uploads/2025/12/vertigo-cliente-casa-da-moeda.png)
+![Vertigo-Customer-Mint](../../../assets/img/2025/12/vertigo-cliente-casa-da-moeda.png)
 
-![Vertigo-CNI Client](/wp-content/uploads/2025/12/vertigo-cliente-cni.png)
+![Vertigo-CNI Client](../../../assets/img/2025/12/vertigo-cliente-cni.png)
 
-![Vertigo-Ibge-Client](/wp-content/uploads/2025/12/vertigo-cliente-ibge.png)
+![Vertigo-Ibge-Client](../../../assets/img/2025/12/vertigo-cliente-ibge.png)
 
-![Vertigo-client-mprj](/wp-content/uploads/2025/12/vertigo-cliente-mprj.png)
+![Vertigo-client-mprj](../../../assets/img/2025/12/vertigo-cliente-mprj.png)
 
-![Vertigo-Client-Puravida](/wp-content/uploads/2025/12/vertigo-cliente-puravida.png)
+![Vertigo-Client-Puravida](../../../assets/img/2025/12/vertigo-cliente-puravida.png)
 
-![Vertigo - Banco do Brasil Client](/wp-content/uploads/2025/12/vertigo-cliente-banco-do-brasil-1.png)
+![Vertigo - Banco do Brasil Client](../../../assets/img/2025/12/vertigo-cliente-banco-do-brasil-1.png)
 
-![Vertigo-Client-CNP-Insurance](/wp-content/uploads/2025/12/vertigo-cliente-cnp-seguros-3.png)
+![Vertigo-Client-CNP-Insurance](../../../assets/img/2025/12/vertigo-cliente-cnp-seguros-3.png)
 
-![Vertigo - Client - Government - Rio de Janeiro](/wp-content/uploads/2025/12/vertigo-cliente-governo-rj-1.png)
+![Vertigo - Client - Government - Rio de Janeiro](../../../assets/img/2025/12/vertigo-cliente-governo-rj-1.png)
 
-![vertigo-cliente-grupo-livelo](/wp-content/uploads/2025/12/vertigo-cliente-grupo-livelo-1.png)
+![vertigo-cliente-grupo-livelo](../../../assets/img/2025/12/vertigo-cliente-grupo-livelo-1.png)
 
-![Vertigo-Ipiranga-Customer](/wp-content/uploads/2025/12/vertigo-cliente-ipiranga-1.png)
+![Vertigo-Ipiranga-Customer](../../../assets/img/2025/12/vertigo-cliente-ipiranga-1.png)
 
-![Vertigo-Itau-Customer](/wp-content/uploads/2025/12/vertigo-cliente-itau-3.png)
+![Vertigo-Itau-Customer](../../../assets/img/2025/12/vertigo-cliente-itau-3.png)
 
-![Vertigo - Petrobras Client](/wp-content/uploads/2025/12/vertigo-cliente-petrobras-1.png)
+![Vertigo - Petrobras Client](../../../assets/img/2025/12/vertigo-cliente-petrobras-1.png)
 
-![Vertigo - Client - City Hall - Rio de Janeiro](/wp-content/uploads/2025/12/vertigo-cliente-prefeitura-rj-1.png)
+![Vertigo - Client - City Hall - Rio de Janeiro](../../../assets/img/2025/12/vertigo-cliente-prefeitura-rj-1.png)
 
-![Vertigo - Unimed Client](/wp-content/uploads/2025/12/vertigo-cliente-unimed-1.png)
+![Vertigo - Unimed Client](../../../assets/img/2025/12/vertigo-cliente-unimed-1.png)
 
-![Vertigo-client-adasa](/wp-content/uploads/2025/12/vertigo-cliente-adasa.png)
+![Vertigo-client-adasa](../../../assets/img/2025/12/vertigo-cliente-adasa.png)
 
-![Vertigo - Client - Public Defender's Office - SP](/wp-content/uploads/2025/12/vertigo-cliente-defensoria-publica-sp.png)
+![Vertigo - Client - Public Defender's Office - SP](../../../assets/img/2025/12/vertigo-cliente-defensoria-publica-sp.png)
 
-![Vertigo-Firjan-Client](/wp-content/uploads/2025/12/vertigo-cliente-firjan.png)
+![Vertigo-Firjan-Client](../../../assets/img/2025/12/vertigo-cliente-firjan.png)
 
-![Vertigo-client-mpsp](/wp-content/uploads/2025/12/vertigo-cliente-mpsp.png)
+![Vertigo-client-mpsp](../../../assets/img/2025/12/vertigo-cliente-mpsp.png)
 
-![Vertigo-client-Rodonaves](/wp-content/uploads/2025/12/vertigo-cliente-rodonaves.png)
+![Vertigo-client-Rodonaves](../../../assets/img/2025/12/vertigo-cliente-rodonaves.png)
 
-![Vertigo-client-semad-mg](/wp-content/uploads/2025/12/vertigo-cliente-semad-mg.png)
+![Vertigo-client-semad-mg](../../../assets/img/2025/12/vertigo-cliente-semad-mg.png)
 
-![Vertigo-Client-Shankya](/wp-content/uploads/2025/12/vertigo-cliente-shankya.png)
+![Vertigo-Client-Shankya](../../../assets/img/2025/12/vertigo-cliente-shankya.png)
 
-![Vertigo-Client-Sompo](/wp-content/uploads/2025/12/vertigo-cliente-sompo.png)
+![Vertigo-Client-Sompo](../../../assets/img/2025/12/vertigo-cliente-sompo.png)
 
-![vertigo-cliente-tbg](/wp-content/uploads/2025/12/vertigo-cliente-tbg.png)
+![vertigo-cliente-tbg](../../../assets/img/2025/12/vertigo-cliente-tbg.png)
 
-![Vertigo-client-tjpr](/wp-content/uploads/2025/12/vertigo-cliente-tjpr.png)
+![Vertigo-client-tjpr](../../../assets/img/2025/12/vertigo-cliente-tjpr.png)
 
-![Vertigo-client-tjrj](/wp-content/uploads/2025/12/vertigo-cliente-tjrj.png)
+![Vertigo-client-tjrj](../../../assets/img/2025/12/vertigo-cliente-tjrj.png)
 
-![Vertigo-client-tjrr](/wp-content/uploads/2025/12/vertigo-cliente-tjrr.png)
+![Vertigo-client-tjrr](../../../assets/img/2025/12/vertigo-cliente-tjrr.png)
 
 ###### Feedbacks
 
@@ -355,31 +351,31 @@ Deputy Director of Specialized Digital Services at RNP
 
 Our technology partnerships strengthen the architecture of the solutions we deliver, ensuring interoperability, security, and scalability in critical environments.
 
-![AWS](/wp-content/uploads/2025/12/AWS.png)
+![AWS](../../../assets/img/2025/12/AWS.png)
 
-![Blip Partner - white](/wp-content/uploads/2025/12/Blip-Partner-branco.png)
+![Blip Partner - white](../../../assets/img/2025/12/Blip-Partner-branco.png)
 
-![Digibee-white-logo](/wp-content/uploads/2025/12/Digibee-logo-branca.png)
+![Digibee-white-logo](../../../assets/img/2025/12/Digibee-logo-branca.png)
 
-![Hashicorp Logo](/wp-content/uploads/2025/12/Logo_Hashicorp.svg)
+![Hashicorp Logo](../../../assets/img/2025/12/Logo_Hashicorp.svg)
 
-![Kong Logo](/wp-content/uploads/2025/12/Logo_Kong.svg)
+![Kong Logo](../../../assets/img/2025/12/Logo_Kong.svg)
 
-![Logo\_Liferay](/wp-content/uploads/2025/12/Logo_Liferay.svg)
+![Logo\_Liferay](../../../assets/img/2025/12/Logo_Liferay.svg)
 
-![Logo\_Mirantis](/wp-content/uploads/2025/12/Logo_Mirantis.svg)
+![Logo\_Mirantis](../../../assets/img/2025/12/Logo_Mirantis.svg)
 
-![neo4j](/wp-content/uploads/2025/12/neo4j.png)
+![neo4j](../../../assets/img/2025/12/neo4j.png)
 
-![veecode](/wp-content/uploads/2025/12/veecode.svg)
+![veecode](../../../assets/img/2025/12/veecode.svg)
 
-[Read more](/partners)
+Read more
 
 # Vertigo AI Journey
 
 Go beyond the hype. Implement, govern, and scale with method.
 
-![](/wp-content/uploads/2026/07/claude-ai-logo.png)
+![](../../../assets/img/2026/07/claude-ai-logo.png)
 
 Registered with the Claude Partner Network
 
@@ -389,9 +385,9 @@ In just a few minutes, you'll leave with a clear vision of what already works, w
 
 [Learn more](/en/ai-journey/)
 
-![](/wp-content/uploads/2026/07/84f17368-c746-41b4-9ca8-467f518aee85.jpg)
 
-![](/wp-content/uploads/2025/12/vertigo-veecode.jpg)
+
+![](../../../assets/img/2025/12/vertigo-veecode.jpg)
 
 ###### VeeCode
 
@@ -433,7 +429,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
-[](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 Chatbot Automates 5 Monthly Customer Service Interactions: Vertigo and Blip Partnership
 
@@ -441,7 +436,6 @@ Blip's chatbot automates 5 monthly customer service interactions at the Franca C
 
 ](https://materiais.vertigo.com.br/case-chatbot-prefeitura-de-franca-estado-de-sao-paulo)
 
-[](https://materiais.vertigo.com.br/case-chatbot-prefeitura-de-franca-estado-de-sao-paulo)
 
 Digital Transformation in a Multinational Life Insurance Company
 
@@ -453,7 +447,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-multinacional-seguros)
 
-[](https://materiais.vertigo.com.br/case-multinacional-seguros)
 
 Digital Transformation in a Multinational Tobacco Company
 
@@ -461,7 +454,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-multinacional-tabagista)
 
-[](https://materiais.vertigo.com.br/case-multinacional-tabagista)
 
 DevOps culture in a national financial institution.
 
@@ -473,7 +465,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
-[](https://materiais.vertigo.com.br/case-instituicao-financeira-nacional)
 
 Digital Transformation in a multinational healthcare and personal hygiene company.
 
@@ -481,7 +472,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
-[](https://materiais.vertigo.com.br/case-multinacional-saude-higiene-pessoal)
 
 How Araguaia increased lead generation using chatbots.
 
@@ -493,7 +483,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-araguaia-chatbot)
 
-[](https://materiais.vertigo.com.br/case-araguaia-chatbot)
 
 Digital Transformation in a Public Institution in Rio de Janeiro
 
@@ -501,7 +490,6 @@ Get the case study for free now and understand the Digital Transformation proces
 
 ](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-instituicao-publica-rj)
 
 [
 
@@ -511,7 +499,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 Vertigo played a key role in the systems integration at a multinational company in the construction materials sector.
 
@@ -519,7 +506,6 @@ Get the case study for free and see how Vertigo helped the multinational constru
 
 ](https://materiais.vertigo.com.br/case-transformacao-digital-multinacional-construcao)
 
-[](https://materiais.vertigo.com.br/case-transformacao-digital-multinacional-construcao)
 
 API Management Platform Comparison Veecode VS Competitors
 
@@ -531,7 +517,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/material-ebook-api-management-platform-comparison-veecode-vs-competitors)
 
-[](https://materiais.vertigo.com.br/material-ebook-api-management-platform-comparison-veecode-vs-competitors)
 
 How Vertigo Technology Helped CNP Seguradora Scale Its Digital Operation in the Insurance Sector
 
@@ -539,7 +524,6 @@ CNP Seguradora, the representative of the French group CNP Assurances in Brazil,
 
 ](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
 
-[](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
 
 API Management And Security Transformation Using Open Source Tools
 
@@ -551,7 +535,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/material-ebook-api-management-and-security-transformation-using-open-source-tools)
 
-[](https://materiais.vertigo.com.br/material-ebook-api-management-and-security-transformation-using-open-source-tools)
 
 Implementing AI Projects in Highly Regulated Environments
 
@@ -559,7 +542,6 @@ The content of this eBook is aimed at technical leaders, solution architects, an
 
 ](https://materiais.vertigo.com.br/material-ebook-implementando-projetos-de-ia-em-setores-regulamentados)
 
-[](https://materiais.vertigo.com.br/material-ebook-implementando-projetos-de-ia-em-setores-regulamentados)
 
 Fraud, Compliance, and Interoperability: The Biggest Challenges for the FSI Market
 
@@ -571,7 +553,6 @@ Read more
 
 ](https://materiais.vertigo.com.br/ebook-abm-fraudes-compliance-e-interoperabilidade-os-maiores-desafios-para-o-mercado-de-fsi)
 
-[](https://materiais.vertigo.com.br/ebook-abm-fraudes-compliance-e-interoperabilidade-os-maiores-desafios-para-o-mercado-de-fsi)
 
 How Financial Institutions Can Gain Efficiency with APIOps and DevSecOps
 
@@ -579,7 +560,6 @@ The content of this eBook is aimed at IT leaders, CTOs, and technology managers 
 
 ](https://materiais.vertigo.com.br/material-ebook-escalabilidade-como-institui%C3%A7%C3%B5es-financeiras-podem-ganhar-efici%C3%AAncia-com-apiops-e-devsecops)
 
-[](https://materiais.vertigo.com.br/material-ebook-escalabilidade-como-institui%C3%A7%C3%B5es-financeiras-podem-ganhar-efici%C3%AAncia-com-apiops-e-devsecops)
 
 Native Devsecops: How to Bring More Application Security to IDP
 
@@ -591,27 +571,26 @@ Read more
 
 ](https://materiais.vertigo.com.br/material-ebook-seguranca-em-aplicacoes-no-idp-estudo-de-caso-veecode)
 
-[](https://materiais.vertigo.com.br/material-ebook-seguranca-em-aplicacoes-no-idp-estudo-de-caso-veecode)
 
-[Talk to a Consultant](/en/us/)
+[Talk to a Consultant](/en/contato/)
 
 # certifications
 
 Our certifications reflect technical expertise, compliance with market standards, and the ability to operate safely and scalably in complex environments.
 
-![a6](/wp-content/uploads/2026/01/a6.png)
+![a6](../../../assets/img/2026/01/a6.png)
 
-![a3](/wp-content/uploads/2026/01/a3.png)
+![a3](../../../assets/img/2026/01/a3.png)
 
-![a4](/wp-content/uploads/2026/01/a4.png)
+![a4](../../../assets/img/2026/01/a4.png)
 
-![a5](/wp-content/uploads/2026/01/a5.png)
+![a5](../../../assets/img/2026/01/a5.png)
 
-![b1](/wp-content/uploads/2026/01/b1.png)
+![b1](../../../assets/img/2026/01/b1.png)
 
-![b2](/wp-content/uploads/2026/01/b2.png)
+![b2](../../../assets/img/2026/01/b2.png)
 
-![frame 141](/wp-content/uploads/2026/01/Frame-141.png)
+![frame 141](../../../assets/img/2026/01/Frame-141.png)
 
 # COME WORK WITH US
 
@@ -622,4 +601,4 @@ Our certifications reflect technical expertise, compliance with market standards
 Boost your potential at Vertigo by participating in innovative projects that generate real impact.
 Develop future-proof skills, grow in a collaborative environment, and build a career aligned with the speed of digital transformation.
 
-[Read more](/en/careers/)
+[Read more](/en/carreiras/)

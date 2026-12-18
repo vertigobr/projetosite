@@ -1,6 +1,7 @@
 ---
 title: "What should your intranet include?"
-slug: "o-que-nao-pode-faltar-na-sua-intranet"
+url: "/en/o-que-nao-pode-faltar-na-sua-intranet/"
+lang: "en"
 date: "2015-11-05T07:54:58"
 modified: "2026-02-02T20:42:13"
 status: "publish"
@@ -8,32 +9,28 @@ author: "admin"
 excerpt: "An intranet should offer certain functionalities to maximize its potential and justify the investment. These applications will benefit the company's productivity and are therefore important. In this post, you'll discover what your intranet shouldn't be without! Content management systems (CMS) are platforms that allow content publication. This is one of the functionalities of Liferay and […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "liferay", "plataforma-digital", "plataforma-digital-mobile-friendly"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
-wpId: 279
-originalUrl: "https://vertigo.com.br/o-que-nao-pode-faltar-na-sua-intranet/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
 seo:
   title: "Here's what your company's intranet should include:"
   description: "An intranet offers several features to maximize efficiency. These applications will benefit company productivity, and that's why they're important. In this post, you'll discover what your intranet shouldn't be without!"
   canonical: "https://vertigo.com.br/en/o-que-nao-pode-faltar-na-sua-intranet/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
+  ogImage: "2026/02/o-que-nao-pode-faltar-na-sua-intranet.png"
   robots: "index, follow"
 ---
 
-An **intranet** should offer certain functionalities to maximize its potential and justify the investment. These applications will benefit the company's productivity and are therefore important. In this post, you'll discover what your [intranet](/en/5-advantages-of-using-an-intranet-in-your-company./) shouldn't be without!
+An **intranet** should offer certain functionalities to maximize its potential and justify the investment. These applications will benefit the company's productivity and are therefore important. In this post, you'll discover what your [intranet](/en/5-vantagens-de-utilizar-intranet-na-sua-empresa/) shouldn't be without!
 
 ## Intranet as a content management system
 
-Content management systems (CMS) are platforms that allow content publication. This is one of the functionalities of [Liferay](/en/Liferay-or-WordPress/) and [Fluig](/en/Increase-your-company%27s-productivity-by-using-your-intranet-correctly./) , for example. This ensures that content production is done as on a website. The result of this type of approach includes greater integration and adherence to internet use, since the posted content will become more interesting and focused on the interests of employees.
+Content management systems (CMS) are platforms that allow content publication. This is one of the functionalities of [Liferay](/en/liferay-ou-wordpress/) and [Fluig](/en/aumente-produtividade-da-sua-empresa-usando-intranet-de-forma-correta/) , for example. This ensures that content production is done as on a website. The result of this type of approach includes greater integration and adherence to internet use, since the posted content will become more interesting and focused on the interests of employees.
 
-[Learn here what a CMS is.](/en/Portal-and-CMS%3A-what-is-the-difference/)
+[Learn here what a CMS is.](/en/portal-e-cms-qual-a-diferenca/)
 
 *Subscribe to our blog to be notified when we publish content like this!*
 
 An intranet can have its own content management system and, in addition, allow integration with external CMSs. Project announcements, newsletters, and market news are some of the possible uses of the intranet's CMS.
 
-![](/wp-content/uploads/2015/11/highlight-apps.png)
+
 
 ## Search Tool
 
@@ -74,7 +71,7 @@ With a permission hierarchy system, managers, for example, will be able to use t
 The presence of all these items in **Intranet** This will ensure good employee participation and provide greater integration and use of the Portal. Having an Intranet is an investment that is becoming increasingly necessary for those who want to have up-to-date, centralized information in one place.
 Your learning doesn't have to end here. For this reason, we offer you fantastic material to expand your knowledge about digital experiences. **In our eBook you will learn 4 key strategies.** that promote Transformation in the Customer Experience.  **To download, simply click on the image below.**
 
-[![](/wp-content/uploads/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Quatro Estretegias para Transformar](../../../assets/img/2015/11/MATERIAIS-Quatro-Estretegias-para-Transformar.png)](https://materiais.vertigo.com.br/ebook-quatro-estrategias-para-a-transformar-a-experiencia-do-seu-cliente?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!
 

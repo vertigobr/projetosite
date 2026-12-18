@@ -1,6 +1,7 @@
 ---
 title: "Flux, the GitOps operator for Kubernetes"
-slug: "flux-o-operador-gitops-para-kubernetes"
+url: "/en/flux-o-operador-gitops-para-kubernetes/"
+lang: "en"
 date: "2021-10-14T14:45:15"
 modified: "2026-02-02T20:39:27"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Have you heard of Flux, the GitOps operator for Kubernetes? Development teams that choose Kubernetes can use Flux as their GitOps operator. This is one of the most efficient ways to implement continuous deployment practices securely. Flux supports pull based application deployments and eliminates the need for IT teams to manage a separate process for […]"
 categories: ["kubernetes"]
 tags: ["gitops", "kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/flux-o-operador-gitops-para-kubernetes.png"
-wpId: 157423
-originalUrl: "https://vertigo.com.br/flux-o-operador-gitops-para-kubernetes/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/flux-o-operador-gitops-para-kubernetes.png"
 seo:
   title: "Flux, the GitOps operator for Kubernetes - Vertigo"
   description: "Meet Flux, the GitOps operator for Kubernetes. Learn how to configure and use it. Visit our blog to read more."
   canonical: "https://vertigo.com.br/en/flux-o-operador-gitops-para-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/flux-o-operador-gitops-para-kubernetes.png"
+  ogImage: "2026/02/flux-o-operador-gitops-para-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -29,12 +26,12 @@ In this article, we will demonstrate the value of this approach and explain how 
 
 **Read more**
 
-- [Discover how to improve the quality of your deployment with GitOps.](/en/Discover-how-to-improve-the-quality-of-your-deployment-with-Git-Tops./)
+- Discover how to improve the quality of your deployment with GitOps.
 - [Automating Kubernetes with GitOps](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops)
 
 ## Overview: What is GitOps?
 
-Created by Weaveworks, [GitOps](/en/Gitops-from-automation-to-continuous-integration/) is a configuration manager applied to a specific and restricted context, considering that the only source of truth is a Git repository.
+Created by Weaveworks, [GitOps](/en/gitops-da-automacao-a-integracao-continua/) is a configuration manager applied to a specific and restricted context, considering that the only source of truth is a Git repository.
 
 GitOps automatically manages infrastructure provisioning and deployment through Git pull requests. The Git repository contains system state information, clearly recording changes so they are visible and auditable.
 
@@ -44,7 +41,7 @@ It is primarily used in the Kubernetes community, but there are efforts from oth
 
 To get straight to the point, Flux is the GitOps operator for Kubernetes.
 
-Originally developed by [Weaveworks](/en/partnerships/weaveworks/) , Flux is an open-source tool that was later acquired by the Cloud Native Computing Foundation.
+Originally developed by [Weaveworks](/en/parceiros/) , Flux is an open-source tool that was later acquired by the Cloud Native Computing Foundation.
 
 Its execution takes place on the managed cluster, and its function is to observe remote repositories that describe the cluster's state. In this way, changes are reconciled to convert the current cluster state to the desired state.
 
@@ -111,11 +108,11 @@ As part of our service portfolio, we utilize the Weave Kubernetes Platform (WKP)
 
 Your company can simplify the entire process of configuring and managing clusters through a single platform, bringing together all the necessary tools, services, and components.
 
-Get in touch with our team of experts; we have an experienced and prepared team to implement GitOps [with Kubernetes](/en/How-Gitops-offers-high-speed-for-Kubernetes/) to boost your projects.
+Get in touch with our team of experts; we have an experienced and prepared team to implement GitOps [with Kubernetes](/en/como-gitops-oferece-alta-velocidade-para-kubernetes/) to boost your projects.
 
 *Publication adapted from the [Search IT Operations website.](https://searchitoperations.techtarget.com/tutorial/Try-out-this-GitOps-tutorial-with-Flux-and-Kubernetes)*
 
 **Read also**
 
-- [Applying observability in Kubernetes](/en/Applying-observability-in-Kubernetes/)
-- [Kubernetes: 6 key components of its architecture](/en/Kubernetes%3A-6-main-components-of-its-architecture./)
+- [Applying observability in Kubernetes](/en/aplicando-a-observabilidade-no-kubernetes/)
+- [Kubernetes: 6 key components of its architecture](/en/kubernetes-6-principais-componentes-da-sua-arquitetura/)

@@ -1,6 +1,7 @@
 ---
 title: "How to choose the right Application Performance Monitoring tool"
-slug: "como-escolher-aplicacao-de-monitoramento-de-performance-correta"
+url: "/en/como-escolher-aplicacao-de-monitoramento-de-performance-correta/"
+lang: "en"
 date: "2018-05-07T12:11:28"
 modified: "2026-02-02T20:37:01"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Stable systems mean secure and promising businesses. Monitoring the health of your systems is fundamental to the success of your digital journey. Application Performance Monitoring (APM) tools are responsible for anticipating scenarios and proposing optimization opportunities. Therefore, finding the right APM software is a difficult task. Several points need to be considered to make the […]"
 categories: ["blog", "gestao-de-performance-digital"]
 tags: ["amp", "aplicacao-de-monitoramento-de-performance", "apm", "monitoramento-de-sistema"]
-featuredImage: "/wp-content/uploads/2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
-wpId: 2423
-originalUrl: "https://vertigo.com.br/como-escolher-aplicacao-de-monitoramento-de-performance-correta/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
 seo:
   title: "The right Application Performance Monitoring tool!"
   description: "Stable systems mean secure and promising businesses. Application Performance Monitoring (APM) systems are responsible for anticipating scenarios and optimization opportunities. Therefore, finding the right application performance monitoring software is a difficult task."
   canonical: "https://vertigo.com.br/en/como-escolher-aplicacao-de-monitoramento-de-performance-correta/"
-  ogImage: "/wp-content/uploads/2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
+  ogImage: "2026/02/como-escolher-aplicacao-de-monitoramento-de-performance-correta.jpg"
   robots: "index, follow"
 ---
 
-Stable systems mean secure and promising businesses. [Monitoring the health of your systems is fundamental](/en/6-reasons-to-start-monitoring-your-application-performance/) to the success of your digital journey. **Application Performance Monitoring (APM)** tools are responsible for anticipating scenarios and proposing optimization opportunities. Therefore, finding the right APM software is a difficult task.
+Stable systems mean secure and promising businesses. [Monitoring the health of your systems is fundamental](/en/6-motivos-para-comecar-a-monitorar-a-performance-de-suas-aplicacoes/) to the success of your digital journey. **Application Performance Monitoring (APM)** tools are responsible for anticipating scenarios and proposing optimization opportunities. Therefore, finding the right APM software is a difficult task.
 
 Several points need to be considered to make the right choice. You can compare APM software by examining three main features: Monitoring, Reporting, and Analysis. Let's look at each of these points in detail below. 
 
@@ -43,14 +40,14 @@ Real User Monitoring (RUM) is a way to passively track and analyze all of a user
 
 RUM can check everything from network *request* speed to database query efficiency, depending on the capabilities of the APM software.
 
-As a general rule, APM vendors that offer web-based RUMs also tend to offer web-based performance monitoring. [**Dynatrace 's tool, for example, uses**](/en/dynatrace/) *browser-based* monitoring to identify JavaScript error messages and track browser latency for each request.
+As a general rule, APM vendors that offer web-based RUMs also tend to offer web-based performance monitoring. [**Dynatrace 's tool, for example, uses**](/en/tag/dynatrace/) *browser-based* monitoring to identify JavaScript error messages and track browser latency for each request.
 
 In this case, attention needs to be focused on high-traffic applications, which generate a significant amount of information and, due to the variability of browser versions, can overgeneralize web application performance metrics.
 
 **Synthetic monitoring**
 While RUM and web performance monitoring tracks actual application usage, synthetic monitoring tracks common application usage. This means that instead of tracking the behavior of an active user, it uses a pre-programmed procedure to identify changes in monitoring data. This can be useful for identifying potential problems before actual users encounter them.
 
-![](/wp-content/uploads/2018/05/estatistica-apm-1024x596-1.jpg)
+![](../../../assets/img/2018/05/estatistica-apm-1024x596-1.jpg)
 
 ## **Reports**
 
@@ -104,7 +101,7 @@ We sincerely hope you found this content helpful! If you'd like to learn more ab
 
 **Read more**
 
-- [Evolution of Digital Experience Management](/en/monitoring-the-digital-experience/)
-- [Why should I monitor my business's online performance?](/en/Why-should-I-monitor-my-business%27s-online-performance/)
+- Evolution of Digital Experience Management
+- [Why should I monitor my business's online performance?](/en/por-que-devo-monitorar-performance-online-do-meu-negocio/)
 
 Feel free to comment on our content. Don't miss our news and subscribe to our newsletter ! See you later!

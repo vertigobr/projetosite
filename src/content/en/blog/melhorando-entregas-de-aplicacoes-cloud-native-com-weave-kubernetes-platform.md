@@ -1,6 +1,7 @@
 ---
 title: "Improving cloud-native application delivery with Weave Kubernetes Platform"
-slug: "melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform"
+url: "/en/melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform/"
+lang: "en"
 date: "2020-12-02T13:44:49"
 modified: "2020-12-02T13:44:49"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In cloud native environments, you have the possibility to navigate a vast range of applications. Therefore, there are specific uses and business requirements that need to be considered, such as machine learning and natural language processing (NLP). Setting up and managing these custom platforms and ensuring that applications and their add ons work together so […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud", "cloud-native", "git", "gitops", "kubernetes", "transformacao-cloud-native", "transformacao-digital", "weave-kubernetes", "weaveworks"]
-featuredImage: "/wp-content/uploads/2020/12/blog-12.png"
-wpId: 5381
-originalUrl: "https://vertigo.com.br/melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/12/blog-12.png"
 seo:
   title: "Improving cloud-native application delivery with Weave Kubernetes Platform - Vertigo"
   description: "The key is to have a flexible and replicable cloud-native platform that can be adopted quickly and deployed with the right technologies."
   canonical: "https://vertigo.com.br/en/melhorando-entregas-de-aplicacoes-cloud-native-com-weave-kubernetes-platform/"
-  ogImage: "/wp-content/uploads/2020/12/blog-12.png"
+  ogImage: "2020/12/blog-12.png"
   robots: "index, follow"
 ---
 
@@ -25,7 +22,7 @@ In cloud-native environments, you have the possibility to navigate a vast range 
 
 Setting up and managing these custom platforms and ensuring that applications and their add-ons work together so that they can be reliably replicated without slowing down is a huge challenge for development teams.
 
-The key is to have a flexible and replicable [cloud-native](/en/Discover-the-6-pillars-for-building-cloud-native-applications./) platform that can be quickly adopted and deployed with the right technologies for your workflows, but operated wherever you want (on-premise, in public clouds, or in a hybrid cloud).
+The key is to have a flexible and replicable [cloud-native](/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/) platform that can be quickly adopted and deployed with the right technologies for your workflows, but operated wherever you want (on-premise, in public clouds, or in a hybrid cloud).
 
 Solving these problems requires more than just a cluster installer. It requires not only a framework to manage them throughout their lifecycle, but ideally, doing so with familiar tools that development teams use daily.
 
@@ -122,22 +119,22 @@ The “Cluster” tab provides a panoramic view of all clusters or even fleets c
 It's also possible to create a cluster from this view and attach the template you want to add to create a specialized platform. There's the option to combine templates to create different backends for multi-cloud configuration. Then, choose where you want to launch the cluster (public cloud or on-premise) and select the desired Kubernetes version.
 With a cluster configured, it's simple to scale directly from the WKP management console and then control the version of the change in Git, providing a complete audit trail.
 
-![](/wp-content/uploads/2020/12/Capturar.png)
+
 
 ### 3\. Manage and monitor the cluster.
 
 Once the cluster is created and started, clicking on its definition takes you to its dashboard. There, the added components are displayed with an instant analysis of their health. An easy way to drill down into individual configurations is also provided to view the history of what has been changed in the cluster via Git.
 With control and management supported by Git, clusters are fully compatible with auditable logs. Developers don't need to learn a new workflow for each new cluster creation in different environments. A single standard flow for application development and cluster operations can be applied, simplifying Kubernetes management.
 
-![](/wp-content/uploads/2020/12/Weaveworks-cluster-gitops-1.png)
+
 
 ## Conclusion
 
 Optimize cluster delivery and security while implementing proven best practices for development and policy management with GitOps workflow.
-Take advantage of flexible and repeatable Kubernetes cluster management across your entire infrastructure – in the cloud and on-premise. Reap the rewards of increased speed and reduced operational complexity with the support of... [our experts.](/en/us/) 
+Take advantage of flexible and repeatable Kubernetes cluster management across your entire infrastructure – in the cloud and on-premise. Reap the rewards of increased speed and reduced operational complexity with the support of... [our experts.](/en/contato/) 
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

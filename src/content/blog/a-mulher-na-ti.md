@@ -1,6 +1,7 @@
 ---
 title: "A mulher no mundo da TI: desafios e oportunidades"
-slug: "a-mulher-na-ti"
+url: "/a-mulher-na-ti/"
+lang: "pt"
 date: "2019-03-08T12:00:54"
 modified: "2019-03-08T12:00:54"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A mulher é minoria no mundo da tecnologia e isso não é nenhuma novidade. Porém, cada dia mais as mulheres têm conquistado seu espaço no mercado, o que nos leva a reflexão sobre quais os desafios e oportunidades encontrados pelas mulheres profissionais de TI e como superá-los. Organizações ao redor do mundo vêm criando medidas para dirimir […]"
 categories: ["a-vertigo", "blog"]
 tags: ["a-mulher-no-mundo-ti", "mulheres-na-ti", "mulheres-na-vertigo", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2019/03/Mulher-na-TI.jpg"
-wpId: 4307
-originalUrl: "https://vertigo.com.br/a-mulher-na-ti/"
-contentSource: "rest"
+featuredImage: "2019/03/Mulher-na-TI.jpg"
 seo:
   title: "Conheça os desafios e oportunidades da mulher no mundo da TI"
   description: "Neste artigo falamos um pouco dos desafios e oportunidades da mulher no mundo da TI, usando um pouco da ótica das mulheres de nossa equipe."
   canonical: "https://vertigo.com.br/a-mulher-na-ti/"
-  ogImage: "/wp-content/uploads/2019/03/Mulher-na-TI.jpg"
+  ogImage: "2019/03/Mulher-na-TI.jpg"
   robots: "index, follow"
 ---
 
@@ -36,7 +34,7 @@ A luta pelos direitos das mulheres no mercado é antiga e já houve muito avanç
 
 Um filme interessante que aborda esta temática é “Estrelas além do tempo”, que conta a história de três fortes mulheres que foram essenciais para o sucesso da missão que levou o homem à Lua. Se você ainda não viu este filme, vale à pena conferir.
 
-![](/wp-content/uploads/2019/03/estrelas-alm-do-tempo.png)
+![](../../assets/img/2019/03/estrelas-alm-do-tempo.png)
 
 Apesar dos avanços, ainda existe uma longa trilha a ser percorrida. Recentemente, uma pesquisa divulgada pela ONU (Organização das Nações Unidas) revelou que no Brasil o percentual de mulheres que ocupam as cadeiras dos cursos de tecnologia não chega a 20% do total de vagas oferecidas.
 
@@ -54,7 +52,7 @@ Paralelo a isto, as campanhas contra o assédio e a discriminação têm ajudado
 
 Uma série muito interessante que nos ajuda a ter uma visão do quanto as mulheres precisaram lutar para conquistar respeito e espaço no mercado é “Las chicas del cable” (em português, “As telefonistas”), produzida pela Netflix. Neste drama, situado na década de 20, quatro mulheres lutam e passam por dramas pessoais e profissionais para conquistar seu espaço em uma empresa de telefonia.
 
-![](/wp-content/uploads/2019/03/srie-sobre-as-mulheres-no-mercado-de-trabalho.png)
+![](../../assets/img/2019/03/srie-sobre-as-mulheres-no-mercado-de-trabalho.png)
 
 ## Movimentos em prol da mulher na TI
 

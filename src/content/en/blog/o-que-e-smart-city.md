@@ -1,6 +1,7 @@
 ---
 title: "What is a Smart City?"
-slug: "o-que-e-smart-city"
+url: "/en/o-que-e-smart-city/"
+lang: "en"
 date: "2016-02-16T07:24:16"
 modified: "2026-02-02T20:42:05"
 status: "publish"
@@ -8,28 +9,24 @@ author: "admin"
 excerpt: "Have you ever heard of the concept of a Smart City ? The idea involves sustainability, energy, waste management, traffic improvements, integration between public systems, provision of civil services, and so on. Basically, the concept of a \"smart city\" is to allow the evolution of the use of available resources, interpreting data and transforming that […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["carioca-digital", "cidadao", "cidade", "cidade-inteligente", "gestor-publico", "infovia-digital", "liferay", "smart-citizen", "smart-city"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-smart-city.png"
-wpId: 449
-originalUrl: "https://vertigo.com.br/o-que-e-smart-city/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/o-que-e-smart-city.png"
 seo:
   title: "What is a Smart City? Your life can become easier."
   description: "The idea of ​​a Smart City is to offer greater well-being and quality of life to citizens through technology and the advantages it provides. We discussed this concept extensively in our content. Check it all out here!"
   canonical: "https://vertigo.com.br/en/o-que-e-smart-city/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-smart-city.png"
+  ogImage: "2026/02/o-que-e-smart-city.png"
   robots: "index, follow"
 ---
 
 Have you ever heard of the concept of **a Smart *City*** ? The idea involves sustainability, energy, waste management, traffic improvements, integration between public systems, provision of civil services, and so on. Basically, the concept of a "smart city" is to allow the evolution of the use of available resources, interpreting data and transforming that data into useful information for those who live in that city. Many cities around the world are already following this concept. In Brazil, we also have initiatives of this nature. Rio de Janeiro, for example, stands out with the [Carioca Digital](http://carioca.rio.rj.gov.br/) project , implemented by the City Hall in partnership with us.
 
-![](/wp-content/uploads/2016/02/shutterstock_196087262-Converted.jpg)
+![](../../../assets/img/2016/02/shutterstock_196087262-Converted.jpg)
 
 ## Smart City: Understand more about the concept.
 
 We don't want to coin an academic concept, but the idea of ​​creating a smart city encompasses a huge number of factors/services that improve the lives of residents. Basically, everything, from a large project to small adjustments, can and should fit together to help create a **Smart** ***City** .* However, it is very important to emphasize that, like any Smart City project *, where the citizen is the focus* , it is very complicated to develop all the useful functionalities at once. In this case, the most important thing is: Think big, but start small and quickly scale your results.
 
-[API is also an important topic in relation to the public sector. See our article on the subject!](/en/How-APIs-can-be-useful-to-the-government./)
+API is also an important topic in relation to the public sector. See our article on the subject!
 
 - **Map the services most used by citizens;**
 - **Divide the project into phases;**

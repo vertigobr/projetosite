@@ -1,6 +1,7 @@
 ---
 title: "5 perguntas para fazer ao seu fornecedor de gateway de API"
-slug: "5-perguntas-para-fazer-ao-seu-gateway-de-api"
+url: "/5-perguntas-para-fazer-ao-seu-gateway-de-api/"
+lang: "pt"
 date: "2024-05-16T10:48:45"
 modified: "2024-05-16T10:48:45"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Sua empresa já utiliza um gateway de API? Em um cenário de negócios cada vez mais digitalizado, as experiências online dos clientes são determinadas pelas aplicações que utilizam para interagir com as empresas. Para facilitar essas interações, os gateways de API são essenciais, pois atuam como intermediários entre os serviços de back-end e os usuários […]"
 categories: ["apis"]
 tags: ["api", "api-gateway", "kong"]
-featuredImage: "/wp-content/uploads/2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
+featuredImage: "2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
 featuredImageAlt: "Confira as 5 perguntas para fazer ao seu gateway de API"
-wpId: 163467
-originalUrl: "https://vertigo.com.br/5-perguntas-para-fazer-ao-seu-gateway-de-api/"
-contentSource: "rest"
 seo:
   title: "5 perguntas para fazer ao seu fornecedor de gateway de API - Vertigo"
   description: "Confira as 5 perguntas que você deve fazer ao seu gateway de API e tenha melhores resultados nas aplicações da sua empresa. Leia mais."
   canonical: "https://vertigo.com.br/5-perguntas-para-fazer-ao-seu-gateway-de-api/"
-  ogImage: "/wp-content/uploads/2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
+  ogImage: "2024/05/5-perguntas-para-fazer-ao-seu-gateway-de-api.png"
   robots: "index, follow"
 ---
 
@@ -27,7 +25,7 @@ Este ebook, oferecido pela parceira de negócios Kong Inc e traduzido para o por
 
 Para obter uma compreensão mais profunda e acessar informações detalhadas, faça o download do ebook no banner abaixo.
 
-[![ebook 5 perguntas para fazer ao seu gateway de api](/wp-content/uploads/2024/05/banner-perguntas-para-fazer-ao-seu-gateway-de-api.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
+[![ebook 5 perguntas para fazer ao seu gateway de api](../../assets/img/2024/05/banner-perguntas-para-fazer-ao-seu-gateway-de-api.png)](https://materiais.vertigo.com.br/ebook-5-perguntas-para-fazer-ao-seu-fornecedor-de-gateway-de-api)
 
 ## Quais perguntas devo fazer ao meu gateway de API?
 

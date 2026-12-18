@@ -1,6 +1,7 @@
 ---
 title: "How GitOps delivers high speed for Kubernetes"
-slug: "como-gitops-oferece-alta-velocidade-para-kubernetes"
+url: "/en/como-gitops-oferece-alta-velocidade-para-kubernetes/"
+lang: "en"
 date: "2021-02-11T12:49:50"
 modified: "2021-02-11T12:49:50"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "GitOps is based on DevOps, with Git as a single source for declarative infrastructure and system wide applications. Kubernetes is an example of a modern, declarative tool that allows the entire set of configuration files to be version controlled within Git, meaning an entire infrastructure can be replicated on it. During the execution of our […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "git", "gitops", "kubernetes", "observabilidade", "transformacao-cloud-native", "weave-kubernetes", "weaveworks", "wkp"]
-featuredImage: "/wp-content/uploads/2021/02/Gitops-kubernetes.png"
-wpId: 5471
-originalUrl: "https://vertigo.com.br/como-gitops-oferece-alta-velocidade-para-kubernetes/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/02/Gitops-kubernetes.png"
 seo:
   title: "How GitOps delivers high speed for Kubernetes - Vertigo"
   description: "Managing clusters consistently across a heterogeneous infrastructure can be difficult—and error-prone—without the simplicity and automation that GitOps provides."
   canonical: "https://vertigo.com.br/en/como-gitops-oferece-alta-velocidade-para-kubernetes/"
-  ogImage: "/wp-content/uploads/2021/02/Gitops-kubernetes.png"
+  ogImage: "2021/02/Gitops-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -30,7 +27,7 @@ During the execution of our projects using some of Weaveworks' tools, we learned
 
 The main attributes of GitOps in [Weave Cloud](https://www.weave.works/product/cloud/)Git Cluster Synchronization, Weaveworks' automation and management platform for development and DevOps teams, provides CI/CD, continuous deployment, and version management tools that support Git cluster synchronization. 
 The Weave Cloud deployment was specifically designed for version control systems and declarative application stacks. Each developer can use Git to make pull requests, further accelerating and simplifying Kubernetes operational tasks.
-Organizations want to benefit from the increased speed and innovation that comes with adopting... [Kubernetes](/en/How-Kubernetes-can-reduce-cloud-complexity./)But for that, a solid strategy is needed.
+Organizations want to benefit from the increased speed and innovation that comes with adopting... [Kubernetes](/en/como-kubernetes-pode-reduzir-complexidade-da-nuvem/)But for that, a solid strategy is needed.
 An automated and consistent approach to cluster management is needed that can be executed efficiently, regardless of the number of clusters, clouds, or other configurations included in the combination.
 In this article, we'll explain how GitOps delivers high speed for Kubernetes. Enjoy reading!
 
@@ -96,7 +93,7 @@ The running system is observed in order to understand and control it, applying n
 ## Git-centric tools
 
 The goal of GitOps is to help teams accelerate delivery. Git-centric tools unify pipelines, allowing developers to perform operations in an easier, faster, and more lightweight way. 
-The function of a GitOps dashboard in Weave Cloud is to allow... [observability](/en/Why-observability-and-the-future-of-systems-monitoring/) and accelerate the understanding and validation of the system, as well as suggest mitigation actions. This speeds up the operations cycle.
+The function of a GitOps dashboard in Weave Cloud is to allow... [observability](/en/por-que-a-observabilidade-e-o-futuro-do-monitoramento-de-sistemas/) and accelerate the understanding and validation of the system, as well as suggest mitigation actions. This speeds up the operations cycle.
 
 ## Conclusion
 
@@ -104,10 +101,10 @@ GitOps is fundamental for implementing highly scalable Kubernetes strategies tha
 The consequence is that your configurations become inconsistent, which likely leads the team to make mistakes that create security problems. GitOps addresses all these challenges to enable a Kubernetes management strategy that is truly consistent and scalable.
 A [Weave Kubernetes Platform (WKP)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=cb445e0d-89fc-4623-8fbe-72abea1c06ea) It's a production-ready platform with GitOps as its underlying architecture. It simplifies the setup and management of clusters across your organization by bringing together – on a single platform – all the tools, services, and components your team needs to run.
 Together, as official partners in Brazil for Weaveworks resale and professional services, we can create a cloud-native reference architecture tailored to your business needs. You can benefit from an already validated design model, or you can design, review, and select technology options with our assistance.  
-Do you have questions about what you need to create a cloud-native platform? [Contact us!](/en/us/)
+Do you have questions about what you need to create a cloud-native platform? [Contact us!](/en/contato/)
 
 ## Learn how to perform frequent deployments more securely and with less overhead using GitOps.
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Kubernetes com GitOps](../../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -1,6 +1,7 @@
 ---
 title: "Conheça os 6 pilares para construir aplicativos cloud native"
-slug: "conheca-os-6-pilares-para-construir-aplicativos-cloud-native"
+url: "/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
+lang: "pt"
 date: "2020-09-10T14:55:17"
 modified: "2020-09-10T14:55:17"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A Transformação Cloud Native é um conjunto de abordagens digitais que tem como objetivo auxiliar organizações a conquistar mais velocidade e serem mais competitivas no mundo moderno. Essencialmente “cloud native” versa sobre como projetar, construir e operar aplicações sobre uma infraestrutura dinâmica que potencialize todas as vantagens da computação em nuvem. Arquiteturas cloud native em […]"
 categories: ["transformacao-cloud-native"]
 tags: ["aplicativos", "cloud", "cloud-native", "nuvem", "transformacao-cloud-native"]
-featuredImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
-wpId: 5137
-originalUrl: "https://vertigo.com.br/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
-contentSource: "rest"
+featuredImage: "2020/09/03-6-Pilares_blog.png"
 seo:
   title: "Conheça os 6 pilares para construir aplicativos cloud native - Vertigo"
   description: "Transformação Cloud Native requer investimento em uma nova maneira de pensar tecnologia com novos paradigmas de desenvolvimento."
   canonical: "https://vertigo.com.br/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
-  ogImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
+  ogImage: "2020/09/03-6-Pilares_blog.png"
   robots: "index, follow"
 ---
 
@@ -105,6 +103,6 @@ Uma lição importante é que **microsserviços devem ter prioridade**, ainda qu
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/cloud-native-assessment/)
+![cloud native quadrado](../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation for Show or Real Innovation?"
-slug: "transformacao-digital-real"
+url: "/en/transformacao-digital-real/"
+lang: "en"
 date: "2019-05-07T17:52:18"
 modified: "2019-05-07T17:52:18"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "As we know, technology has driven profound changes in society and business. In this sense, Digital Transformation comes as a great ally, implementing the necessary changes for companies to better adapt to the Digital Age. For many experts, Digital Transformation is not an end in itself, but rather a means to ensure survival. Because of […]"
 categories: ["devops", "gestao-de-performance-digital", "plataformas-de-integracao", "plataformas-digitais"]
 tags: ["4ps", "api", "apm", "cultura-de-inovacao", "devops", "dxp", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2019/05/transformacao-digital.jpg"
-wpId: 4348
-originalUrl: "https://vertigo.com.br/transformacao-digital-real/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2019/05/transformacao-digital.jpg"
 seo:
   title: "How can you implement true digital transformation in your company?"
   description: "Implementing your company's Digital Transformation is essential to remain competitive. Read this article and discover how to make this transition."
   canonical: "https://vertigo.com.br/en/transformacao-digital-real/"
-  ogImage: "/wp-content/uploads/2019/05/transformacao-digital.jpg"
+  ogImage: "2019/05/transformacao-digital.jpg"
   robots: "index, follow"
 ---
 
@@ -31,13 +28,13 @@ Here we have one point of agreement: the proper use of technology is indispensab
 
 How to balance this equation? On one hand, this professional needs to run the business; on the other, they need to meet the demands of digital transformation. A lack of balance means that neither of their objectives reaches its full potential. The business will be limited without the help of technology, and digital transformation, without practical results, is nothing more than a mere staged transformation. Only by balancing these two aspects can real innovation be achieved.
 
-![](/wp-content/uploads/2019/05/trade-off-imagem-768x432-1.jpg)
+
 
 ## Bimodal IT: How to find the balance?
 
 The challenge for this professional is significant; they have a lot to do: they need to learn how to divide their efforts, their mental space, define where to dedicate their energy, where to place their best talents, where to invest. How to meet two demands: they cannot let the business stop and, at the same time, they cannot fail to react to the demands that the market is bringing and driving.
 
-![](/wp-content/uploads/2019/05/sala-de-guerra-imagem-768x432-1.jpg)
+![](../../../assets/img/2019/05/sala-de-guerra-imagem-768x432-1.jpg)
 A common scene in large companies, where minutes of downtime can generate enormous losses, is these war room meetings. This is when the company's best professionals are taken away from their respective work areas to meet and discuss innovation, new service channels, or how to improve the service application, whether it's internet banking or a customer service center. Meanwhile, in the company's basements, employees are scrambling to process an order or generate an invoice.
 
 This is a very common problem: top executives in a room, not listening to those at the base. Even though complaints are frequent, nobody listens. Real innovation comes from the inside out; the main drivers of innovation are within the company. The people who truly know the processes are the people who make the business run, the people who serve the customers, and who best understand their needs. Often, a company launches an initiative like a chat board, a personal assistant, or a robot with the promise of solving all problems, but in reality, they are not listening to the customer or the employee, risking their investment falling flat due to strategic misalignment.
@@ -49,7 +46,7 @@ So, even more important than digital experiences is that these experiences are b
 ## 5 pillars of digital transformation to achieve real innovation
 
 To achieve true innovation, these are some of the key points that companies should consider:
-![](/wp-content/uploads/2019/05/cultura-de-inovacao-imagem-768x432-1.jpg)
+![](../../../assets/img/2019/05/cultura-de-inovacao-imagem-768x432-1.jpg)
 
 ### 1 – Culture of innovation
 
@@ -58,7 +55,7 @@ Peter Drucker famously said, "Culture eats strategy for breakfast." He could wel
 ### 2 – Digital Experiences Platforms (DXP)
 
 Easier to implement, these are tools through which it is possible to effectively bring practical results to the business.
-![](/wp-content/uploads/2019/05/4ps-imagem-768x432-1.jpg)
+
 To better understand them, it is first necessary to observe the change undergone by the traditional 4 Ps of marketing, now replaced by the 4 Es, which bring the new concepts of experience, exchange, everywhere, and evangelism to the market.
 
 #### And what does it mean?
@@ -71,7 +68,7 @@ APIs are a set of routines and programming standards for accessing a software ap
 
 Therefore, to meet its needs, it's necessary to have connectivity strategies that allow for agility in responding to market demands. Consider, for example, Facebook's API strategy, which has a multitude of applications interconnected to it through APIs. Having a good API strategy can guarantee new revenue from unimaginable sources; however, in practice, these are some of the problems found in the current business environment, and which should be avoided:
 
-![](/wp-content/uploads/2019/05/falta-de-integracao-imagem.png)
+
 
 ### 4 – DevOps
 

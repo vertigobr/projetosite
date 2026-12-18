@@ -1,6 +1,7 @@
 ---
 title: "How to reduce high computational demand with API gateways"
-slug: "como-reduzir-a-alta-demanda-computacional-com-gateways-de-api"
+url: "/en/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api/"
+lang: "en"
 date: "2023-03-14T14:33:08"
 modified: "2026-02-02T20:37:17"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "In today's landscape, companies are constantly seeking ways to optimize their processes and reduce costs without sacrificing the quality of their services and products. To achieve this, they often need technological solutions that automate tasks and scale their business. In this context, API gateways have become increasingly popular among companies, especially those with systems and […]"
 categories: ["apis"]
 tags: ["api"]
-featuredImage: "/wp-content/uploads/2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
-wpId: 161713
-originalUrl: "https://vertigo.com.br/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
 seo:
   title: "How to reduce high computational demand with API gateways - Vertigo"
   description: "In this article, we will discuss the impacts of high computational demand on companies' IT operations, as well as the advantages that API gateways can offer when used correctly."
   canonical: "https://vertigo.com.br/en/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api/"
-  ogImage: "/wp-content/uploads/2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
+  ogImage: "2026/02/como-reduzir-a-alta-demanda-computacional-com-gateways-de-api.png"
   robots: "index, follow"
 ---
 

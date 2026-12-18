@@ -1,6 +1,7 @@
 ---
 title: "WSO2 and the Internet of Things"
-slug: "wso2-e-a-internet-das-coisas"
+url: "/en/wso2-e-a-internet-das-coisas/"
+lang: "en"
 date: "2015-11-24T07:00:48"
 modified: "2015-11-24T07:00:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "When we talk about API integration, we can mention a wide variety of technologies that do this. One of them is WSO2. Although this open source tool has problems, such as a very steep learning curve, some companies like eBay, Cisco, HP, and others use WSO2 as a middleware tool . But what does all […]"
 categories: ["mundo-das-apis"]
 tags: ["api-management", "bps", "business-process-server", "data-services-server", "dss", "enterprise-service-bus", "esb", "message-broker-3-0", "wso2"]
-featuredImage: "/wp-content/uploads/2015/11/wso2-e-a-internet-das-coisas.png"
-wpId: 1576
-originalUrl: "https://vertigo.com.br/wso2-e-a-internet-das-coisas/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2015/11/wso2-e-a-internet-das-coisas.png"
 seo:
   title: "WSO2 and the Internet of Things"
   description: "When we talk about API integration, we can mention a wide variety of technologies that do this. One of them is WSO2. In our article you can see an in-depth report on this tool. Check it out here!"
   canonical: "https://vertigo.com.br/en/wso2-e-a-internet-das-coisas/"
-  ogImage: "/wp-content/uploads/2015/11/wso2-e-a-internet-das-coisas.png"
+  ogImage: "2015/11/wso2-e-a-internet-das-coisas.png"
   robots: "index, follow"
 ---
 
@@ -31,7 +28,7 @@ The **Internet of Things** is driving new business models in a variety of market
 - **WSO2 Business Process Server (WSO2 BPS) 3.5**It has an engine. *Open Source Activities* for business process management (BPM). This makes use of *Business Process Modeling Notation (BPMN) 2.0*, which is recognized as one of the most comprehensive *software* for process modeling.
 - **WSO2 Data Services Server** **(WSO2 DSS) 3.5**Adds support for the protocol. *Open Data* 4.0 (OData), thus providing the ability to query data from a variety of sources via standard, open RESTful APIs. These capabilities can work on both mobile devices and web systems, whether cloud-based or not.
 
-![](/wp-content/uploads/2015/11/das-overview.png)
+
 
 ## **Optimizing the new features**
 
@@ -72,7 +69,7 @@ With the version **3.5, WSO2 BPS** adds *motor Activiti BPM*, which supports BPM
 
 WSO2-*Data Services Server* allows database programmers to manage *web services* using company data.
 Version 3.5 enables the use of RESTful APIs to query data from a variety of sources. In addition to relational databases, it allows previously inaccessible data sources to be exposed as APIs. This includes SQL (NoSQL) databases, file systems, content management systems, and others. Using the **OAuth 2.0** for authorization, the **WSO2 DSS 3.5** It adds the ability to access data from Google Sheets through an API. The open APIs, available through OData 4.0 and OAuth 2.0, work across the many platforms that organizations use.
-We hope you enjoyed this comprehensive fact sheet about WSO2. As mentioned at the beginning of this content, there are several tools that handle integrations and APIs. Sensedia has extensive expertise in this area. [mulesoft](/en/mulesoft/), two excellent API platforms.
+We hope you enjoyed this comprehensive fact sheet about WSO2. As mentioned at the beginning of this content, there are several tools that handle integrations and APIs. Sensedia has extensive expertise in this area. [mulesoft](/en/tag/mulesoft/), two excellent API platforms.
 **We have some great material to offer you.** Since you seem interested in APIs, check out this great content about Mulesoft's API Any Point. Access it by clicking the image below!
 
-[![](/wp-content/uploads/2015/11/Anypoint-Platform-Guia-de-Inicio-Rapido-CTA.png)](https://materiais.vertigo.com.br/mulesoft-anypoint-platform-guia-rapido?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Anypoint Platform Guia de Inicio Rapido CTA](../../../assets/img/2015/11/Anypoint-Platform-Guia-de-Inicio-Rapido-CTA.png)](https://materiais.vertigo.com.br/mulesoft-anypoint-platform-guia-rapido?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

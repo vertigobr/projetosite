@@ -1,6 +1,7 @@
 ---
 title: "Como a transformação digital contribui para o open banking"
-slug: "como-a-transformacao-digital-contribui-para-o-open-banking"
+url: "/como-a-transformacao-digital-contribui-para-o-open-banking/"
+lang: "pt"
 date: "2020-08-14T16:52:08"
 modified: "2020-08-14T16:52:08"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Foi-se o tempo em que as instituições financeiras viam com desconfiança o conceito de open banking. Agora, ao invés de uma ameaça para os negócios, ele é visto como um processo fundamental, e sem volta, para oferecer maneiras mais rápidas, flexíveis e econômicas de atender às crescentes demandas de clientes cada vez mais exigentes. Os […]"
 categories: ["devops", "devsecops"]
 tags: ["devops", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2020/08/blog-5.png"
-wpId: 5104
-originalUrl: "https://vertigo.com.br/como-a-transformacao-digital-contribui-para-o-open-banking/"
-contentSource: "rest"
+featuredImage: "2020/08/blog-5.png"
 seo:
   title: "Como a transformação digital contribui para o open banking - Vertigo"
   description: "O open banking é uma mudança radical no mindset dos bancos tradicionais que veio impulsionada pela transformação digital e cultura DevOps."
   canonical: "https://vertigo.com.br/como-a-transformacao-digital-contribui-para-o-open-banking/"
-  ogImage: "/wp-content/uploads/2020/08/blog-5.png"
+  ogImage: "2020/08/blog-5.png"
   robots: "index, follow"
 ---
 
@@ -47,7 +45,7 @@ Segundo a [regulamentação do Banco Central (BC)](https://www.bcb.gov.br/pre/no
 
 O open banking sugere aos bancos tradicionais que é hora de inovar para que consigam absorver os benefícios propiciados pela abertura de suas APIs e dos dados que sempre estiverem sob sua posse. É momento também de entregar aos consumidores opções e ofertas mais competitivas dentro de um mercado em franco crescimento com a chegada de novas empresas. Do contrário, os bancos, como conhecemos hoje, deixarão de existir. 
 
-Porém, para que ele funcione perfeitamente e seja capaz de agregar diferentes funções, a  [integração de sistemas legados e uma boa estratégia de APIs](/integracao-de-sistemas-e-gerenciamento-de-apis/) é fundamental. Afinal, é isso que irá permitir à instituição financeira manter integração com empresas e aplicativos de terceiros que, por sua vez oferecem serviços específicos integrados à instituição.
+Porém, para que ele funcione perfeitamente e seja capaz de agregar diferentes funções, a  integração de sistemas legados e uma boa estratégia de APIs é fundamental. Afinal, é isso que irá permitir à instituição financeira manter integração com empresas e aplicativos de terceiros que, por sua vez oferecem serviços específicos integrados à instituição.
 
 ## **Open banking e a segurança das APIs**
 
@@ -71,6 +69,6 @@ Quando o assunto é segurança, diversas ferramentas são requisitadas no mercad
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

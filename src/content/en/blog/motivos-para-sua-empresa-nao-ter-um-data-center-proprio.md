@@ -1,6 +1,7 @@
 ---
 title: "Reasons why your company shouldn't have its own data center."
-slug: "motivos-para-sua-empresa-nao-ter-um-data-center-proprio"
+url: "/en/motivos-para-sua-empresa-nao-ter-um-data-center-proprio/"
+lang: "en"
 date: "2018-05-16T14:06:31"
 modified: "2026-02-02T20:41:12"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Data centers have historically established themselves as the best locations for storing information and running systems. The world's largest banks – a market that highly values ​​security – have their own dedicated spaces to house the machines that store their information. Nowadays, companies have the possibility of using adaptable structures in public clouds (such as […]"
 categories: ["blog", "devops"]
 tags: ["data-center", "docker", "docker-container"]
-featuredImage: "/wp-content/uploads/2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
-wpId: 2425
-originalUrl: "https://vertigo.com.br/motivos-para-sua-empresa-nao-ter-um-data-center-proprio/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
 seo:
   title: "Reasons why your company shouldn't have its own data center - Vertigo"
   description: "Data centers have historically established themselves as the best locations for storing information and running systems. The world's largest banks – a market that highly values ​​security – have their own dedicated spaces to house the machines that store their information. Nowadays, companies have the option of using adaptable structures in public clouds (such as […]"
   canonical: "https://vertigo.com.br/en/motivos-para-sua-empresa-nao-ter-um-data-center-proprio/"
-  ogImage: "/wp-content/uploads/2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
+  ogImage: "2026/02/motivos-para-sua-empresa-nao-ter-um-data-center-proprio.jpg"
   robots: "index, follow"
 ---
 
@@ -71,11 +68,11 @@ A bank needs to manage banking operations, Spotify needs to play your music, and
 
 The advantage of this, besides the cost, is that you only need to worry about your core business. There's no need to create an IT department within your company to manage a data center. The focus is entirely on your business.
 
-In conclusion, we would like to draw attention to the risks and obstacles of having your own infrastructure, as well as the techniques for migrating to the cloud. Tools that optimize infrastructure use and work both in the data center and in the cloud, such as [Docker](/en/What-is-Docker/) , can be of great help in this process.
+In conclusion, we would like to draw attention to the risks and obstacles of having your own infrastructure, as well as the techniques for migrating to the cloud. Tools that optimize infrastructure use and work both in the data center and in the cloud, such as [Docker](/en/o-que-e-docker/) , can be of great help in this process.
 
 If you're unfamiliar with Docker, we highly recommend the article we've written on the subject. It's very informative.
 
-*[Learn what Docker is in our super article.](/en/What-is-Docker/)*
+*[Learn what Docker is in our super article.](/en/o-que-e-docker/)*
 
 Stay up-to-date with our blog content. Subscribe to our newsletter!
 

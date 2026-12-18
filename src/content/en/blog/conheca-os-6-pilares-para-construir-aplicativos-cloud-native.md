@@ -1,6 +1,7 @@
 ---
 title: "Discover the 6 pillars for building cloud-native applications."
-slug: "conheca-os-6-pilares-para-construir-aplicativos-cloud-native"
+url: "/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
+lang: "en"
 date: "2020-09-10T14:55:17"
 modified: "2020-09-10T14:55:17"
 status: "publish"
@@ -8,27 +9,23 @@ author: "admin"
 excerpt: "Cloud Native Transformation is a set of digital approaches aimed at helping organizations achieve greater speed and competitiveness in the modern world . Essentially, \"cloud native\" refers to how to design, build, and operate applications on a dynamic infrastructure that leverages all the advantages of cloud computing. Cloud native architectures generally focus on task and […]"
 categories: ["transformacao-cloud-native"]
 tags: ["aplicativos", "cloud", "cloud-native", "nuvem", "transformacao-cloud-native"]
-featuredImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
-wpId: 5137
-originalUrl: "https://vertigo.com.br/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/09/03-6-Pilares_blog.png"
 seo:
   title: "Discover the 6 pillars for building cloud-native applications - Vertigo"
   description: "Cloud Native transformation requires investment in a new way of thinking about technology with new development paradigms."
   canonical: "https://vertigo.com.br/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/"
-  ogImage: "/wp-content/uploads/2020/09/03-6-Pilares_blog.png"
+  ogImage: "2020/09/03-6-Pilares_blog.png"
   robots: "index, follow"
 ---
 
-Cloud Native Transformation is a set of digital approaches aimed at helping organizations achieve **greater speed and competitiveness in the modern world** . Essentially, "cloud native" refers to how to design, build, and operate applications on a dynamic infrastructure that leverages all the advantages of cloud computing. Cloud native architectures generally focus on task and provisioning automation, [microservices](/en/What-are-microservices/) , containers and their orchestration, as well as various dynamic infrastructure management models.
+Cloud Native Transformation is a set of digital approaches aimed at helping organizations achieve **greater speed and competitiveness in the modern world** . Essentially, "cloud native" refers to how to design, build, and operate applications on a dynamic infrastructure that leverages all the advantages of cloud computing. Cloud native architectures generally focus on task and provisioning automation, [microservices](/en/o-que-sao-microsservicos/) , containers and their orchestration, as well as various dynamic infrastructure management models.
 
 A cloud-native corporate IT solution doesn't necessarily operate in the cloud – an organization can bring typical cloud practices to a private data center. Cloud-native applications leverage the qualities of this model (whether in the cloud or not) and drive new open-source tools and architectural concepts – since ease of experimentation is a typical and even non-negotiable factor.
 
-Transitioning your [traditional IT](/en/Traditional-IT-can-be-an-enemy-of-digital-transformation./) to a responsive, observable, and resilient Cloud Native IT solution brings several benefits, such as:
+Transitioning your [traditional IT](/en/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/) to a responsive, observable, and resilient Cloud Native IT solution brings several benefits, such as:
 
 – A culture of shared responsibility for deliverables;
-\- High [observability](/en/Observability-in-the-process-of-new-business-evolution./) the behavior of systems;
+\- High [observability](/en/a-observabilidade-no-processo-de-evolucao-dos-novos-negocios/) the behavior of systems;
 – Continuous improvement models;
 – Relentless pursuit of automating repetitive tasks;
 – Autonomous and multidisciplinary teams;
@@ -69,7 +66,7 @@ Despite a preference for a more agile methodology, application development in tr
 
 To make matters worse, IT operations are subdivided into teams and silos that also don't understand each other well: security, operating systems, storage, network, and monitoring.
 
-It's no longer news that [DevOps](/en/What-is-DevOps/) is a methodology and organizational structure aimed at implementing a culture, processes, and tools that enable continuous delivery and improvement models. The existence of these silos becomes irrelevant, as product teams begin to deal with self-service platforms and automated pipelines for building, testing, and delivering software.
+It's no longer news that [DevOps](/en/o-que-e-devops/) is a methodology and organizational structure aimed at implementing a culture, processes, and tools that enable continuous delivery and improvement models. The existence of these silos becomes irrelevant, as product teams begin to deal with self-service platforms and automated pipelines for building, testing, and delivering software.
 
 Delivering value becomes the mission of Corporate IT, and constant friction becomes a thing of the past. This leads to a greater focus on frequently releasing high-quality products and replacing cumbersome procedures and unnecessary bureaucracy.
 
@@ -78,7 +75,7 @@ Delivering value becomes the mission of Corporate IT, and constant friction beco
 
 Many development teams are still immersed in what is called Water Scrum Fall: a hybrid approach to the process management cycle, combining the concepts of Waterfall and Scrum. This is curious because both methodologies are contrasting and can cause problems for a project. The result of each update does not become a production-level deliverable because the organization, as a whole, is not integrated.
 
-To develop a Cloud Native application and obtain its structural benefits, a **complete shift to** [**Continuous Delivery**](/en/benefits-of-having-a-continuous-delivery-conveyor-belt/) is necessary . In this methodology, applications are automatically released multiple times a day, which facilitates the build, testing, and delivery of software releases, encouraging experimentation and continuous improvement – ​​the essence of DevOps culture.
+To develop a Cloud Native application and obtain its structural benefits, a **complete shift to** **Continuous Delivery** is necessary . In this methodology, applications are automatically released multiple times a day, which facilitates the build, testing, and delivery of software releases, encouraging experimentation and continuous improvement – ​​the essence of DevOps culture.
 
 By building product development pipelines that automate code integration and testing, the teams' only concern is whether deploying the application with the new changes makes sense for the organization's business.
 
@@ -90,7 +87,7 @@ Since a monolithic system is not well-suited for receiving good support in Cloud
 
 ### **5- Designing a service architecture**
 
-Cloud Native architecture is commonly seen as service-based, and these services are usually implemented as a collection of cloud services or [APIs](/en/What-is-API-Understand-it-in-a-simple-way./) . However, while these concepts are easily understood, many developers still have a strong tendency to create tightly coupled applications with no user interface binding. To effectively leverage the benefits of the cloud, **a Cloud Native application must have supporting functions that can be accessed independently**.
+Cloud Native architecture is commonly seen as service-based, and these services are usually implemented as a collection of cloud services or [APIs](/en/o-que-e-api-entenda-de-uma-maneira-simples/) . However, while these concepts are easily understood, many developers still have a strong tendency to create tightly coupled applications with no user interface binding. To effectively leverage the benefits of the cloud, **a Cloud Native application must have supporting functions that can be accessed independently**.
 
 When developing a cloud application, it must be built to interact with complex, disparate, and widely distributed systems capable of supporting various loosely coupled applications not locked into data. These services can be combined into composite applications that remain flexible and scalable.
 
@@ -104,10 +101,10 @@ It's necessary to decouple the data for the same reasons we know it's better to 
 
 Cloud Native transformation requires investment in a new way of thinking about technology with new development paradigms. However, many conventional concepts remain necessary, such as good design and automated testing.
 
-One important lesson is that **microservices should be prioritized** , even if they initially result in more extensive application development. The long-term efficiency gains make this the smartest investment your team can make, even if it means a temporary increase in budget. To better understand how to begin Cloud Native Transformation in your business, [talk to our experts.](/en/us/)
+One important lesson is that **microservices should be prioritized** , even if they initially result in more extensive application development. The long-term efficiency gains make this the smartest investment your team can make, even if it means a temporary increase in budget. To better understand how to begin Cloud Native Transformation in your business, [talk to our experts.](/en/contato/)
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

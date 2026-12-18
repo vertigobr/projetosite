@@ -1,6 +1,7 @@
 ---
 title: "What is Docker?"
-slug: "o-que-e-docker"
+url: "/en/o-que-e-docker/"
+lang: "en"
 date: "2018-07-10T12:09:19"
 modified: "2018-07-10T12:09:19"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Docker is an open source platform that allows applications to be packaged inside containers. From that point on, software can adapt and run on any machine that has this technology installed. Below you can check out the video presented by Thor Salgado, one of our great technology enthusiasts. He gives a super detailed overview of […]"
 categories: ["blog", "devops"]
 tags: ["container", "conteiner", "conteinerizacao", "docker", "o-que-e-docker"]
-featuredImage: "/wp-content/uploads/2018/07/o-que-e-docker.png"
-wpId: 2424
-originalUrl: "https://vertigo.com.br/o-que-e-docker/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2018/07/o-que-e-docker.png"
 seo:
   title: "Learn what Docker is - Modernize your company's IT!"
   description: "Docker is an open-source platform that allows applications to be packaged inside containers. From that point on, software can adapt and run on any machine that has this technology installed. Learn more about it here!"
   canonical: "https://vertigo.com.br/en/o-que-e-docker/"
-  ogImage: "/wp-content/uploads/2018/07/o-que-e-docker.png"
+  ogImage: "2018/07/o-que-e-docker.png"
   robots: "index, follow"
 ---
 
@@ -37,7 +34,7 @@ At runtime, a container is a way of isolating a process (a running program) at t
 
 When built, containers define the entire file system that the application sees, making predictable (and immutable) how the application executes and what it encounters around it. The files stored in this packaging are called "images," which are a kind of distribution and delivery format for applications.
 
-[Check out our content on DevOps here! The topic is all about Docker.](/en/What-is-DevOps/)
+[Check out our content on DevOps here! The topic is all about Docker.](/en/o-que-e-devops/)
 
 In other words, images are the way to distribute an application and, at the same time, the guarantee that the application will always find the same unchanging environment around it.
 
@@ -61,23 +58,22 @@ Using images makes it trivial to reproduce the original environment defined by t
 
 ### **Reduction in resource use**
 
-Using [Docker](/en/docker/) simplifies the use of on-demand infrastructure. In other words, not only is server provisioning trivial, but any public cloud provider will also be able to run the applications.
+Using [Docker](/en/tag/docker/) simplifies the use of on-demand infrastructure. In other words, not only is server provisioning trivial, but any public cloud provider will also be able to run the applications.
 
 The low cost of isolating an application in a container ensures the optimization of the use of available hardware resources. Unlike VMs, which demand far more resources to operate (due to their operating systems), Docker uses only what is necessary for the application. This applies to both *bare metal* and cloud environments.
 
 ### **Scalability**
 
-Cloud systems are a boon for businesses and ordinary users, reducing provisioning and management costs. In the case of companies, they can maximize the scalability of their systems, taking advantage of the available elasticity. E-commerce sites can use Docker to enhance and control their systems. With orchestrators – [Kubernetes](/en/docker-kubernetes-mesos/) or Swarm Mode, for example – it is possible to create systems that would quickly and efficiently meet extra demands for a particular service.
+Cloud systems are a boon for businesses and ordinary users, reducing provisioning and management costs. In the case of companies, they can maximize the scalability of their systems, taking advantage of the available elasticity. E-commerce sites can use Docker to enhance and control their systems. With orchestrators – [Kubernetes](/en/docker-kubernetes-mesos-orquestracao-de-containers/) or Swarm Mode, for example – it is possible to create systems that would quickly and efficiently meet extra demands for a particular service.
 
 ## **How about trying out some Docker?**
 
 As we mentioned at the beginning of our content, Docker is an open-source platform. This means it's open to the community, free of charge. The company itself provides tutorials and free container environments on the [**Play with Docker**](https://labs.play-with-docker.com/) website.
 
-We at Vertigo Tecnologia also want to contribute to your learning. We know that Java is one of the most widely used programming languages ​​in the world. Recently, the Development Package received some upgrades that facilitate its integration with [Docker](/en/docker/).
+We at Vertigo Tecnologia also want to contribute to your learning. We know that Java is one of the most widely used programming languages ​​in the world. Recently, the Development Package received some upgrades that facilitate its integration with [Docker](/en/tag/docker/).
 
 We've prepared detailed material explaining the improvements in depth. This will undoubtedly further pique your curiosity about the technology. To download, simply click on the image.
 
-[![](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](https://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 We hope you found this text interesting. We take this opportunity to invite you to subscribe to our newsletter to receive our content directly in your email. Simply enter your email address in the field located at the bottom of this page.
 

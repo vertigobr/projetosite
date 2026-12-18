@@ -1,21 +1,19 @@
 ---
 title: "As vantagens da arquitetura de Microsserviços"
-slug: "as-vantagens-da-arquitetura-de-microsservicos"
+url: "/as-vantagens-da-arquitetura-de-microsservicos/"
+lang: "pt"
 date: "2020-05-11T07:26:12"
 modified: "2020-05-11T07:26:12"
 status: "publish"
 author: "admin"
 excerpt: "Independentemente do setor em que você atue, já aprendeu isso ou em breve aprenderá: a era das arquiteturas monolíticas de serviços acabou. Ou seja, já se foi o tempo de um sistema complexo, onde todas as funções do negócio eram implementadas em um único processo. Portanto, como a necessidade de mais agilidade tem prioridade, organizações […]"
 categories: ["microsservicos"]
-featuredImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
-wpId: 4716
-originalUrl: "https://vertigo.com.br/as-vantagens-da-arquitetura-de-microsservicos/"
-contentSource: "rest"
+featuredImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
 seo:
   title: "As vantagens da arquitetura de Microsserviços - Vertigo"
   description: "Independentemente do setor em que você atue, já aprendeu isso ou em breve aprenderá: a era das arquiteturas monolíticas de serviços acabou. Ou seja, já se foi o tempo de um sistema complexo, onde todas as funções do negócio eram implementadas em um único processo. Portanto, como a necessidade de mais agilidade tem prioridade, organizações [&hellip;]"
   canonical: "https://vertigo.com.br/as-vantagens-da-arquitetura-de-microsservicos/"
-  ogImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
+  ogImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
   robots: "index, follow"
 ---
 
@@ -31,15 +29,15 @@ Da mesma forma, microsserviços obsoletos podem ser removidos da pilha mais faci
 
 ### **Qual é o objetivo dos microsserviços?**
 
-Na corrida para manter a competitividade, as empresas estão adotando cada vez mais novas metodologias de TI: [Agile](/agile-software-development/), [DevOps](/devops/), modelos de teste contínuo ou alguma combinação dessas três. No entanto, suas estruturas monolíticas de TI simplesmente não suportam essas atualizações. 
+Na corrida para manter a competitividade, as empresas estão adotando cada vez mais novas metodologias de TI: Agile, [DevOps](/tag/devops/), modelos de teste contínuo ou alguma combinação dessas três. No entanto, suas estruturas monolíticas de TI simplesmente não suportam essas atualizações. 
 
 Desse modo, estruturas monolíticas são mais difíceis de escalar, atualizar e manter, especialmente à medida que uma empresa cresce e evolui. Os usuários finais de hoje, além disso, esperam por experiências dinâmicas e consistentes em vários  de seus dispositivos. E para que isso aconteça, organizações de todos os tamanhos estão adotando uma arquitetura de microsserviços.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
 
 ### **Mais oportunidades para experiências exclusivas**
 
-Os microsserviços dividem cada aplicativo em conjuntos de serviços menores e interconectados, reduzindo o tempo necessário para que um departamento de TI construa, mantenha e atualize cada um deles. Portanto, isso dá a qualquer equipe de desenvolvimento mais oportunidades para personalizar essas experiências exclusivas do usuário final, conseguindo manter ainda o cronograma mais rígido exigido pelas versões do [Agile](/agile-software-development/).
+Os microsserviços dividem cada aplicativo em conjuntos de serviços menores e interconectados, reduzindo o tempo necessário para que um departamento de TI construa, mantenha e atualize cada um deles. Portanto, isso dá a qualquer equipe de desenvolvimento mais oportunidades para personalizar essas experiências exclusivas do usuário final, conseguindo manter ainda o cronograma mais rígido exigido pelas versões do Agile.
 
 ###
 
@@ -76,7 +74,7 @@ SOA é Arquitetura Orientada a Serviços – e os microsserviços também são c
 
 Os microsserviços foram chamados de “SOA de baixa granularidade”, o que é, portanto, um indicativo das semelhanças entre as duas arquiteturas, bem como da natureza leve e simplificada dos microsserviços individuais.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
 
 ### **Quais são as vantagens dos microsserviços?**
 
@@ -105,7 +103,7 @@ Um gateway de API pode servir como ponto de entrada único do cliente no sistema
 
 Tudo isso conduzido de maneira a parecer um ponto de contato universal com o aplicativo.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
 
 ### **Os serviços da web são microsserviços?**
 
@@ -113,11 +111,11 @@ Os microsserviços e os serviços da web são amplamente semelhantes, mas as def
 
 Por outro lado, a arquitetura de microsserviço é mais sobre a maneira como o aplicativo é criado e implantado – sua forma, e não sua função. Os serviços da Web podem ser microsserviços e os microsserviços podem ser serviços da Web, embora esse não seja necessariamente o caso 100% do tempo.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
+![](../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
 
 ### **Quais problemas podem surgir ao usar microsserviços?**
 
-Embora os microsserviços ofereçam ao [DevOps](/devops/) uma maior autonomia e responsabilidade, eles também aumentam a complexidade entre os sistemas e suas práticas. Portanto, para equipes acostumadas a sistemas legados e arquiteturas monolíticas, pode-se esperar uma certa quantidade de “choque cultural”.
+Embora os microsserviços ofereçam ao [DevOps](/tag/devops/) uma maior autonomia e responsabilidade, eles também aumentam a complexidade entre os sistemas e suas práticas. Portanto, para equipes acostumadas a sistemas legados e arquiteturas monolíticas, pode-se esperar uma certa quantidade de “choque cultural”.
 
 As equipes devem esperar maior complexidade na descoberta, bem como monitoramento, teste e rede de serviços. Desse modo essas equipes têm a tarefa de manter a paridade de desempenho entre cada serviço e gerenciar o fluxo de informações em toda a empresa. Para exemplificar, entre esses deveres novos ou ampliados estão:
 
@@ -134,7 +132,7 @@ Portanto, quanto mais cedo as equipes se acostumarem aos requisitos de uma arqui
 
 Os aplicativos de microsserviços apresentam dezenas, até centenas, de componentes separados. Eles geralmente estão rodando sob ciclos rápidos de produção e orçamentos apertados. Desse modo, os métodos rígidos, centralizados e de desenvolvimento de “caixa preta” simplesmente não oferecem a flexibilidade e adaptabilidade que o código aberto oferece.
 
-Além disso, como as soluções de código aberto permitem que seus aplicativos sejam modulares desde o início, eles liberam sua equipe de [DevOps](/devops/) para personalizar e estender seus aplicativos. Assim sendo, qualquer equipe pode desenvolver o serviço, modificando o código-fonte aberto para repará-lo ou melhorá-lo. O resultado: maior oportunidade de inovação e velocidade de solução.
+Além disso, como as soluções de código aberto permitem que seus aplicativos sejam modulares desde o início, eles liberam sua equipe de [DevOps](/tag/devops/) para personalizar e estender seus aplicativos. Assim sendo, qualquer equipe pode desenvolver o serviço, modificando o código-fonte aberto para repará-lo ou melhorá-lo. O resultado: maior oportunidade de inovação e velocidade de solução.
 
 Quer saber mais ?
 [Fale com nossos consultores](/contato/)! Eles com certeza vão propor uma solução para você!

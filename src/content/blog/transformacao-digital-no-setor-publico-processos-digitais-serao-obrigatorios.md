@@ -1,6 +1,7 @@
 ---
 title: "Transformação Digital no setor público: processos 100% digitais serão obrigatórios"
-slug: "transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios"
+url: "/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
+lang: "pt"
 date: "2021-10-07T11:28:14"
 modified: "2026-02-02T20:43:35"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O investimento nas áreas de inovação e Transformação Digital dentro do setor público segue como uma tendência em alta e acaba de desembarcar também no meio jurídico e seus tribunais. A partir de 1º de março de 2022, os tribunais brasileiros não poderão mais distribuir processos em meio físico. A nova regra determina que os […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
-wpId: 157334
-originalUrl: "https://vertigo.com.br/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
-contentSource: "rest"
+featuredImage: "2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
 seo:
   title: "Transformação Digital no setor público: processos 100% digitais serão obrigatórios -"
   description: "Transformação digital no setor público: processos digitais serão obrigatórios, segundo o CNJ! Leia o nosso artigo e confira!"
   canonical: "https://vertigo.com.br/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios/"
-  ogImage: "/wp-content/uploads/2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
+  ogImage: "2026/02/transformacao-digital-no-setor-publico-processos-digitais-serao-obrigatorios.png"
   robots: "index, follow"
 ---
 

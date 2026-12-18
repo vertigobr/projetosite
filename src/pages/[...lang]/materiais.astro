@@ -1,0 +1,24 @@
+---
+import { langPaths } from "../../lib/paths";
+export const getStaticPaths = langPaths;
+// /materiais/: cases e ebooks em grade, com filtro por categoria.
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../../components/ds/PageHero.astro";
+import Section from "../../components/ds/Section.astro";
+import MaterialGrid from "../../components/ds/MaterialGrid.astro";
+import { pageAt } from "../../lib/routes";
+import { materiais } from "../../lib/materiais";
+import { langOf, ui } from "../../lib/i18n";
+
+const lang = langOf(Astro.url);
+const t = ui(lang);
+const page = await pageAt("/materiais/", lang);
+const items = await materiais(lang);
+const all = lang === "en" ? "All" : "Todos";
+---
+<Layout title={t.materials} seo={page?.data.seo}>
+  <PageHero eyebrow={t.materials} title={lang === "en" ? "Our Case Studies and Ebooks" : "Nossos Cases e Ebooks"} />
+  <Section>
+    <MaterialGrid items={items} allLabel={all} filterLabel={t.category} emptyText={t.noMaterials} level={2} />
+  </Section>
+</Layout>

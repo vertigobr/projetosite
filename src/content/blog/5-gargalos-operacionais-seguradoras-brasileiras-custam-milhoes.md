@@ -1,6 +1,7 @@
 ---
 title: "5 gargalos operacionais das seguradoras brasileiras, que custam milhões"
-slug: "5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes"
+url: "/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
+lang: "pt"
 date: "2026-02-05T17:18:35"
 modified: "2026-02-05T17:26:09"
 status: "publish"
@@ -8,16 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Descubra os obstáculos operacionais críticos e como a tecnologia estratégica pode destravá-los."
 categories: ["setor-de-seguros"]
 tags: ["api", "setor-de-seguros", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
+featuredImage: "2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
 featuredImageAlt: "5 gargalos de seguradoras brasileiras"
-wpId: 169249
-originalUrl: "https://vertigo.com.br/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
-contentSource: "rest"
 seo:
   title: "5 gargalos operacionais de seguradoras brasileiras que custam milhões"
   description: "Descubra os 5 gargalos operacionais que custam milhões às seguradoras brasileiras e como a tecnologia pode transformar custos em crescimento."
   canonical: "https://vertigo.com.br/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
-  ogImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
+  ogImage: "2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
   robots: "index, follow"
 ---
 
@@ -69,7 +67,7 @@ Essa fragmentação também dificulta a manutenção. Atualizações precisam se
 
 Além disso, a falta de governança centralizada impede visibilidade completa sobre o que está sendo executado, quem está acessando quais sistemas e onde estão os principais pontos de risco operacional ou regulatório.
 
-[![Case da CNP Seguradoras com atuação da Vertigo](/wp-content/uploads/2026/02/banner_case_cnp.png)](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
+[![Case da CNP Seguradoras com atuação da Vertigo](../../assets/img/2026/02/banner_case_cnp.png)](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
 
 ## **Como a CNP Seguradora superou esses gargalos com tecnologia estratégica**
 

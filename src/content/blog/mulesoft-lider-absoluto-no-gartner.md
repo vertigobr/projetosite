@@ -1,25 +1,23 @@
 ---
 title: "MuleSoft duplamente líder no Gartner"
-slug: "mulesoft-lider-absoluto-no-gartner"
+url: "/mulesoft-lider-absoluto-no-gartner/"
+lang: "pt"
 date: "2019-04-26T16:52:28"
 modified: "2026-02-02T20:41:16"
 status: "publish"
 author: "admin"
 excerpt: "A MuleSoft, referência global em solução para conectividade entre sistemas e APIs, acabou de conquistar mais um grande feito. A empresa foi reconhecida como líder no Quadrante Mágico do Gartner, para Plataforma de Integração Empresarial como Serviço (iPaaS). A empresa também foi nomeada três vezes consecutivas como líder no Quadrante Mágico do Gartner para Full […]"
 categories: ["gartner"]
-featuredImage: "/wp-content/uploads/2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
-wpId: 4335
-originalUrl: "https://vertigo.com.br/mulesoft-lider-absoluto-no-gartner/"
-contentSource: "rest"
+featuredImage: "2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
 seo:
   title: "A MuleSoft tornou-se duplamente líder no Quadrante Mágico do Gartner"
   description: "A MuleSoft, referência global em solução para conectividade entre sistemas e APIs, acabou de conquistar mais um grande feito. A empresa foi reconhecida como líder no Quadrante Mágico do Gartner, para Plataforma de Integração Empresarial como Serviço (iPaaS) . A empresa também foi nomeada três vezes consecutivas como líder no Quadrante Mágico do Gartner para Full Life Cycle API Management."
   canonical: "https://vertigo.com.br/mulesoft-lider-absoluto-no-gartner/"
-  ogImage: "/wp-content/uploads/2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
+  ogImage: "2026/02/mulesoft-lider-absoluto-no-gartner.jpg"
   robots: "index, follow"
 ---
 
-A [MuleSoft](/mulesoft/), referência global em solução para conectividade entre sistemas e APIs, acabou de conquistar mais um grande feito. A empresa foi reconhecida como **líder no Quadrante Mágico do Gartner**, para **Plataforma de Integração Empresarial como Serviço** ([iPaaS](/o-que-e-ipaas/)). A empresa também foi nomeada três vezes consecutivas como líder no Quadrante Mágico do Gartner para **Full Life Cycle API Management**, tornando-se o único fornecedor reconhecido como líder em ambos os relatórios.
+A [MuleSoft](/tag/mulesoft/), referência global em solução para conectividade entre sistemas e APIs, acabou de conquistar mais um grande feito. A empresa foi reconhecida como **líder no Quadrante Mágico do Gartner**, para **Plataforma de Integração Empresarial como Serviço** ([iPaaS](/o-que-e-ipaas/)). A empresa também foi nomeada três vezes consecutivas como líder no Quadrante Mágico do Gartner para **Full Life Cycle API Management**, tornando-se o único fornecedor reconhecido como líder em ambos os relatórios.
 
 [Clique aqui e confira os relatórios na íntegra](https://www.mulesoft.com/lp/reports/gartner-magic-quadrant-leader)
 
@@ -40,7 +38,7 @@ A Anypoint Platform ™ da MuleSoft é uma plataforma de rede de aplicativos lí
 
 ## Quer saber mais sobre o Anypoint Platform da MuleSoft?
 
-Para saber mais sobre o Anypoint Platform da [MuleSoft](/mulesoft/), entre em contato com a Vertigo. Somos uma empresa com expertise na ferramenta da MuleSoft desde 2012. Além disso somos a empresa com mais cases de sucesso de implementação da plataforma no Brasil.
+Para saber mais sobre o Anypoint Platform da [MuleSoft](/tag/mulesoft/), entre em contato com a Vertigo. Somos uma empresa com expertise na ferramenta da MuleSoft desde 2012. Além disso somos a empresa com mais cases de sucesso de implementação da plataforma no Brasil.
 
 Nosso time possui a expertise necessária para tirar todas as suas dúvidas sobre a utilização do Anypoint e para ajudar no projeto de implementação da ferramenta que irá revolucionar a TI da sua empresa e aumentar exponencialmente os lucros do seu negócio.
 

@@ -1,6 +1,7 @@
 ---
 title: "10 examples of how to use the Portal platform."
-slug: "10-exemplos-de-uso-da-plataforma-de-portal"
+url: "/en/10-exemplos-de-uso-da-plataforma-de-portal/"
+lang: "en"
 date: "2016-01-21T07:56:07"
 modified: "2016-01-21T07:56:07"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "After presenting best practices for creating a portalNow is the time for you to discover which business solutions a Digital Platform can provide. In this article, you'll see 10 examples of how to use a Digital Platform. They can inspire you when looking for a Portal solution that meets your business needs. Read on! As […]"
 categories: ["plataformas-digitais"]
 tags: ["liferay", "liferay-portal", "plataforma-de-portal", "plataforma-digital"]
-featuredImage: "/wp-content/uploads/2016/01/Plataforma-de-Portal.jpg"
-wpId: 1584
-originalUrl: "https://vertigo.com.br/10-exemplos-de-uso-da-plataforma-de-portal/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2016/01/Plataforma-de-Portal.jpg"
 seo:
   title: "10 examples of how to use the Portal platform."
   description: "Discover 10 examples of how to use a Digital Platform. They can inspire you when looking for a Portal solution for your business."
   canonical: "https://vertigo.com.br/en/10-exemplos-de-uso-da-plataforma-de-portal/"
-  ogImage: "/wp-content/uploads/2016/01/Plataforma-de-Portal.jpg"
+  ogImage: "2016/01/Plataforma-de-Portal.jpg"
   robots: "index, follow"
 ---
 
-After presenting [best practices for creating a portal](https://blog.vertigo.com.br/as-melhores-praticas-para-criacao-de-portal/)Now is the time for you to discover which business solutions a Digital Platform can provide.
+After presenting [best practices for creating a portal](/en/as-melhores-praticas-para-criacao-de-portal/)Now is the time for you to discover which business solutions a Digital Platform can provide.
 In this article, you'll see 10 examples of how to use a Digital Platform. They can inspire you when looking for a Portal solution that meets your business needs. Read on!
 
 ## Why is creating a portal important for your company?

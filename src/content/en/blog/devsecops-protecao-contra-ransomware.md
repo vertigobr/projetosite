@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: the key to protection against ransomware attacks"
-slug: "devsecops-protecao-contra-ransomware"
+url: "/en/devsecops-protecao-contra-ransomware/"
+lang: "en"
 date: "2021-08-26T15:52:28"
 modified: "2026-02-02T20:38:17"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "DevSecOps culture has become a major ally in protecting against cyberattacks and data kidnapping, better known as ransomware. This criminal practice has affected large companies and has been drawing the attention of managers and information security professionals around the world. The recent cases involving Lojas Renner and JBS, which had their online services and websites […]"
 categories: ["devsecops"]
 tags: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
-wpId: 157176
-originalUrl: "https://vertigo.com.br/devsecops-protecao-contra-ransomware/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/devsecops-protecao-contra-ransomware.png"
 seo:
   title: "DevSecOps: the key to protection against ransomware attacks - Vertigo"
   description: "See how the DevSecOps philosophy, present in Vertigo solutions, can save your data from ransomware attacks. Read more."
   canonical: "https://vertigo.com.br/en/devsecops-protecao-contra-ransomware/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-protecao-contra-ransomware.png"
+  ogImage: "2026/02/devsecops-protecao-contra-ransomware.png"
   robots: "index, follow"
 ---
 
@@ -49,7 +46,7 @@ Monitoring allows the development team to intervene quickly when errors are dete
 
 **Security power via containers –** Containers require an effort in orchestration systems. They have layers of isolation between applications and between the application and the host.
 
-[Docker containers](/en/container-orchestration-tools/) create these layers that protect the host and the containers while reducing the host's surface area.
+[Docker containers](/en/ferramentas-de-orquestracao-de-containers/) create these layers that protect the host and the containers while reducing the host's surface area.
 
 Containerizing your applications offers greater security compared to virtual machines, provided they are deployed correctly; otherwise, it can leave your system vulnerable.
 
@@ -61,13 +58,13 @@ To increase the security and integrity of applications, it is recommended to est
 
 It is very common for employees within the company to be responsible for leaking confidential information, such as passwords, API tokens, application code snippets in code repositories, configuration files, or registry entries.
 
-Vertigo uses a great solution in its projects to promote security via containers and microservices through Vault, a [Hashicorp](/en/partnerships/hashicorp/) tool . Through this solution, it's possible to protect, store, and rigorously control employee access to tokens, passwords, certificates, and encryption keys to safeguard confidential information.
+Vertigo uses a great solution in its projects to promote security via containers and microservices through Vault, a [Hashicorp](/en/parceiros/) tool . Through this solution, it's possible to protect, store, and rigorously control employee access to tokens, passwords, certificates, and encryption keys to safeguard confidential information.
 
-[**CI/CD Pipeline**](/en/What-is-a-CD-ROM-pipeline-Understand-it./) **–** Having a chain of continuous integration and delivery steps until the final version of a software is released is a critical component for protecting your company. When considering security within the pipeline, we must focus on minimizing the attack surface for cyberattacks within the development infrastructure itself. This ensures that automated and manual checks occur as the various stages are executed.
+[**CI/CD Pipeline**](/en/o-que-e-um-pipeline-de-ci-cd-entenda/) **–** Having a chain of continuous integration and delivery steps until the final version of a software is released is a critical component for protecting your company. When considering security within the pipeline, we must focus on minimizing the attack surface for cyberattacks within the development infrastructure itself. This ensures that automated and manual checks occur as the various stages are executed.
 
 **Protecting access to code –** Reducing access to code and, consequently, the number of vulnerabilities within packages that can be deployed. Furthermore, it is recommended to limit the likelihood of code disclosure, minimizing the risk of malicious code being introduced into the environment. A common practice adopted by companies is the hybrid solution, which combines on-premises and cloud-native infrastructure to host and manage their code and artifacts.
 
-**Cloud-native solutions –** Migrating your architecture to the cloud requires careful planning, as it is very common for [leaders to make basic mistakes in cloud-native migration](/en/Cloud-Native%3A-6-main-mistakes-when-migrating-your-infrastructure-to-the-cloud./) when done without an experienced partner or without a correct vision of the project.
+**Cloud-native solutions –** Migrating your architecture to the cloud requires careful planning, as it is very common for [leaders to make basic mistakes in cloud-native migration](/en/cloud-native-6-principais-erros-ao-migrar-sua-infraestrutura-para-nuvem/) when done without an experienced partner or without a correct vision of the project.
 
 It is necessary to create Identity and Access Management (IAM) strategies, including separate accounts or subscriptions in business units. It is also important to have teams with well-defined roles within application development or in testing environments and network segmentation. These are undoubtedly important steps in building a security strategy that will be put to the test over time.
 

@@ -1,6 +1,7 @@
 ---
 title: "Modernização tecnológica no setor financeiro: como superar a resistência interna"
-slug: "modernizacao-tecnologica-no-setor-financeiro"
+url: "/modernizacao-tecnologica-no-setor-financeiro/"
+lang: "pt"
 date: "2026-04-17T10:00:00"
 modified: "2026-04-09T20:06:26"
 status: "publish"
@@ -8,16 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Poucos projetos no setor financeiro concentram tanta expectativa e, ao mesmo tempo, tanta fricção quanto às iniciativas de modernização tecnológica. A lógica técnica para modernizar é frequentemente clara: sistemas legados aumentam custos de manutenção, dificultam integrações, limitam o lançamento de novos produtos e expõem a instituição a riscos regulatórios crescentes. Ainda assim, projetos de modernização […]"
 categories: ["ia", "setor-financeiro"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
+featuredImage: "2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
 featuredImageAlt: "Modernização setor financeiro"
-wpId: 169662
-originalUrl: "https://vertigo.com.br/modernizacao-tecnologica-no-setor-financeiro/"
-contentSource: "rest"
 seo:
   title: "Modernização tecnológica no setor financeiro: como superar a resistência interna - Vertigo"
   description: "A modernização tecnológica no setor financeiro trava na resistência interna. Veja como superá-la com estratégia o e parceiro especializado."
   canonical: "https://vertigo.com.br/modernizacao-tecnologica-no-setor-financeiro/"
-  ogImage: "/wp-content/uploads/2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
+  ogImage: "2026/04/Modernizacao-tecnologica-no-financeiro-como-superar-a-resistencia-interna.jpg"
   robots: "index, follow"
 ---
 

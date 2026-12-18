@@ -1,6 +1,7 @@
 ---
 title: "Como implementar Self-Healing no Kubernetes"
-slug: "como-implementar-self-healing-no-kubernetes"
+url: "/como-implementar-self-healing-no-kubernetes/"
+lang: "pt"
 date: "2023-06-01T16:07:50"
 modified: "2026-02-02T20:37:05"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Durante uma longa jornada de 25 anos na indústria de desenvolvimento, indo desde a programação de sistemas à liderança de equipes, pude observar que alguns eventos nunca deixaram de ser recorrentes e nocivos a toda a cadeia de produção software. Se você está nesse mercado há algum tempo, já deve ter percebido que sistemas falham […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/como-implementar-self-healing-no-kubernetes.png"
-wpId: 162106
-originalUrl: "https://vertigo.com.br/como-implementar-self-healing-no-kubernetes/"
-contentSource: "rest"
+featuredImage: "2026/02/como-implementar-self-healing-no-kubernetes.png"
 seo:
   title: "Como implementar Self-Healing no Kubernetes - Vertigo"
   description: "Veja como implementar Self-Healing no Kubernetes e obter a capacidade de auto restauração dos seus pods. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/como-implementar-self-healing-no-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/como-implementar-self-healing-no-kubernetes.png"
+  ogImage: "2026/02/como-implementar-self-healing-no-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -86,7 +84,7 @@ Todo o ambiente de Kuberbernetes onde uma aplicação é executada precisa receb
 
 **2 – Notificar ao orquestrador se a aplicação pode receber requisições (Readness)** – todas as dependências de negócio e a capacidade disponível de processamento devem estar operacionais.
 
-![Kubernetes](/wp-content/uploads/2023/06/notificando_kubernetes.png)
+
 
 **Para implementar essa solução iremos utilizar uma simulação de três aplicações:**
 
@@ -154,7 +152,7 @@ spec:
 
 Após instalar as 3 aplicações com as configurações mencionadas neste artigo, vamos começar a realizar testes e observar o comportamento.
 
-![](/wp-content/uploads/2023/06/kubernetes2.png)
+
 
 1 – Remova a aplicação de **servico-de-persistencia** do nosso ambiente, simulando que ela se encontra indisponível. Isso é possível através deste comando:
 
@@ -164,7 +162,7 @@ $ kubectl scale deploy servico-de-persistencia-deployment --replicas=0
 
 2 – Agora observe que em alguns segundos a **aplicação api-internet** vai solicitar ao Kubernetes uma reposição, incrementando o número de restarts registrado:
 
-![](/wp-content/uploads/2023/06/kubernetes3.png)
+![](../../assets/img/2023/06/kubernetes3.png)
 
 3 – Retorne com a aplicação de **servico-de-persistencia**, tornando-a novamente disponível. Isso é possível através deste comando:
 
@@ -174,7 +172,7 @@ $ kubectl scale deploy servico-de-persistencia-deployment --replicas=1
 
 4 – Observe que agora a aplicação **api-internet** voltou a informar ao Kubernetes que está saudável e parou de solicitar reposição, após 2 solicitações.
 
-![](/wp-content/uploads/2023/06/kubernetes4.png)
+
 
 5 – Remova a aplicação de **servico-de-negocio** do nosso ambiente, simulando que ela se encontra disponível. Isso é possível através deste comando:
 
@@ -184,7 +182,7 @@ $ kubectl scale deploy servico-de-negocio-deployment --replicas=0
 
 6 – Agora observe que em alguns segundos a aplicação **api-internet** vai fechar o seu **tráfego** de rede impedindo novas requisições, porém não vai solicitar reposição pois está saudável, apenas não pode atender ao negócio:
 
-![](/wp-content/uploads/2023/06/kubernetes5.png)
+
 
 7 – Retorne com a aplicação de **servico-de-negocio**, tornando-a novamente disponível. Isso é possível através deste comando:
 
@@ -194,7 +192,7 @@ $ kubectl scale deploy servico-de-negocio-deployment --replicas=1
 
 8 – Agora observe que em alguns segundos a aplicação **api-internet** vai abrir o seu tráfego de rede permitindo novas requisições:
 
-![](/wp-content/uploads/2023/06/kubernetes6.png)
+
 
 A solução que apresentei tem a garantia de aprimorar e aumentar a resiliência de seu ambiente. Fazendo com que você e sua equipe deixem para trás o modelo tradicional de **observar** e **conter danos**.
 
@@ -206,7 +204,7 @@ A maturidade deste processo pode ser elevada, quando é possível contar com o s
 
 Há mais de duas décadas, a Vertigo tem atuado no mercado, proporcionando soluções revolucionárias e contribuindo para o aprimoramento dos resultados das empresas em diferentes setores.
 
-No nosso conjunto de colaborações, a [Mirantis Kubernetes](/parcerias/mirantis/) oferece soluções baseadas em containers que podem diminuir despesas e aprimorar a eficiência das equipes.
+No nosso conjunto de colaborações, a [Mirantis Kubernetes](/parceiros/) oferece soluções baseadas em containers que podem diminuir despesas e aprimorar a eficiência das equipes.
 
 Entre em contato com nossa equipe de profissionais especializados, esclareça suas dúvidas e tenha acesso às soluções mais eficazes para impulsionar os projetos da sua empresa.
 
@@ -214,4 +212,4 @@ Entre em contato com nossa equipe de profissionais especializados, esclareça su
 
 *Esse artigo é assinado pelo nosso Líder de Prática DevOps, Carlos Aiello*
 
-![](/wp-content/uploads/2023/06/Assinaturas-site_Aielo.png)
+![](../../assets/img/2023/06/Assinaturas-site_Aielo.png)

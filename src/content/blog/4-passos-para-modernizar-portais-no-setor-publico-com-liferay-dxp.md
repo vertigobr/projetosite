@@ -1,6 +1,7 @@
 ---
 title: "4 Passos para Modernizar Portais no Setor Público com Liferay DXP"
-slug: "4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp"
+url: "/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
+lang: "pt"
 date: "2024-11-14T15:25:16"
 modified: "2024-11-14T15:25:16"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A modernização de portais institucionais no setor público é uma estratégia fundamental para que as instituições ofereçam serviços mais ágeis e acessíveis aos cidadãos. Dentro desse contexto, a plataforma Liferay DXP se destaca como uma solução completa para facilitar o processo de transformação digital, permitindo integrar sistemas legados, reforçar a segurança e oferecer uma  melhor […]"
 categories: ["liferay"]
 tags: ["dxp", "liferay-dxp", "setor-publico"]
-featuredImage: "/wp-content/uploads/2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
-wpId: 165574
-originalUrl: "https://vertigo.com.br/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
-contentSource: "rest"
+featuredImage: "2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
 seo:
   title: "4 Passos para Modernizar Portais no Setor Público com Liferay DXP - Vertigo"
   description: "Veja como modernizar portais em instituições públicas com Liferay DXP e tenha melhores resultados. Saiba mais em nosso blog!"
   canonical: "https://vertigo.com.br/4-passos-para-modernizar-portais-no-setor-publico-com-liferay-dxp/"
-  ogImage: "/wp-content/uploads/2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
+  ogImage: "2024/11/4-Passos-para-Modernizar-Portais-no-Setor-Publico-com-Liferay-DXP.png"
   robots: "index, follow"
 ---
 
@@ -48,7 +46,7 @@ A interoperabilidade entre sistemas permite que as informações estejam sempre 
 
 A compatibilidade com sistemas modernos diminui o risco de falhas e fortalece a segurança do portal institucional, aumentando a capacidade do setor público de reagir rapidamente a novas necessidades e demandas do cidadão.
 
-[![Case de sucesso Vertigo Tecnologia Multinacional de gás](/wp-content/uploads/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
+[![Case de sucesso Vertigo Tecnologia Multinacional de gás](../../assets/img/2024/09/banner_multinacional_gas.jpg)](https://materiais.vertigo.com.br/case-multinacional-gas-natural)
 
 ## 2- Segurança e Compliance no Liferay DXP
 
@@ -94,7 +92,7 @@ A acessibilidade digital é uma prioridade para o setor público, e o Liferay DX
 
 Essa otimização melhora a inclusão digital e amplia o acesso aos serviços, refletindo o compromisso do setor público com a diversidade e a acessibilidade.
 
-[![Case de sucesso Vertigo Tecnologia instituição pública rj](/wp-content/uploads/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
+[![Case de sucesso Vertigo Tecnologia instituição pública rj](../../assets/img/2024/09/Ebook-Case-instituicao-publica-rj.jpg)](https://materiais.vertigo.com.br/case-transformacao-digital-orgao-publico-rj)
 
 ## 4 – Automação de Processos para Redução de Custos e Eficiência Operacional
 

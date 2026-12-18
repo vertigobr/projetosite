@@ -7,7 +7,7 @@ export const langOf = (url: URL | string): Lang => {
   return p === "/en" || p.startsWith("/en/") ? "en" : "pt";
 };
 
-const isAsset = (p: string) => /^\/(wp-content|theme|_astro|favicon)/.test(p);
+const isAsset = (p: string) => /^\/(_astro|favicon|files)/.test(p);
 
 /** Prefixa caminhos internos com /en quando o idioma é inglês. */
 export const href = (lang: Lang, path: string) =>
@@ -17,7 +17,8 @@ export const href = (lang: Lang, path: string) =>
 export const stripLang = (path: string) => (path === "/en" ? "/" : path.replace(/^\/en(?=\/)/, ""));
 
 /** O mesmo caminho no outro idioma (bandeiras). */
-export const pathIn = (lang: Lang, path: string) => href(lang, stripLang(path));
+// /404.html não existe em /en/: o seletor de idioma da página de erro leva à home de cada idioma.
+export const pathIn = (lang: Lang, path: string) => href(lang, /^\/404(\.html|\/)?$/.test(path) ? "/" : stripLang(path));
 
 const pt = {
   htmlLang: "pt-BR",

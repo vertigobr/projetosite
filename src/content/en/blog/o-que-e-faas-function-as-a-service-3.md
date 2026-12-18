@@ -1,6 +1,7 @@
 ---
 title: "What is FaaS (function-as-a-service)?"
-slug: "o-que-e-faas-function-as-a-service-3"
+url: "/en/o-que-e-faas-function-as-a-service-3/"
+lang: "en"
 date: "2018-05-27T09:37:15"
 modified: "2026-02-02T20:41:51"
 status: "publish"
@@ -8,28 +9,20 @@ author: "admin"
 excerpt: "27 May 2018 Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run. In detail, it derives from philosophy. Serverless, which delegates to the cloud computing provider the responsibility of provisioning a platform that allows the client to develop, run, […]"
 categories: ["blog"]
 tags: ["faas"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
-wpId: 3103
-originalUrl: "https://vertigo.com.br/o-que-e-faas-function-as-a-service-3/"
-contentSource: "live-html"
-lang: "en"
+featuredImage: "2026/02/o-que-e-faas-function-as-a-service-3.png"
 seo:
   title: "What is FaaS (function-as-a-service)? - Vertigo"
   description: "Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run."
   canonical: "https://vertigo.com.br/en/o-que-e-faas-function-as-a-service-3/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-faas-function-as-a-service-3.png"
+  ogImage: "2026/02/o-que-e-faas-function-as-a-service-3.png"
   robots: "index, follow"
 ---
 
-###### Blog
-
-# What is FaaS (function-as-a-service)?
-
 - 27 May 2018
 
-Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run. In detail, it derives from philosophy. [Serverless](/en/Learn-about-serverless-BAAS-FAAS-and-container./), which delegates to the cloud computing provider the responsibility of provisioning a platform that allows the client to develop, run, and manage applications. In this way, the complexity of a person having to assemble and maintain the infrastructure, the current standard in the entire corporate market, is reduced. By building an application with this pattern, we implement the Serverless theory and create a native microservices architecture.
+Function as a Service (FaaS) is a cloud computing service that seeks to abstract away the issue of servers and machines where your programs run. In detail, it derives from philosophy. [Serverless](/en/conheca-serverless-baas-faas-e-conteiner/), which delegates to the cloud computing provider the responsibility of provisioning a platform that allows the client to develop, run, and manage applications. In this way, the complexity of a person having to assemble and maintain the infrastructure, the current standard in the entire corporate market, is reduced. By building an application with this pattern, we implement the Serverless theory and create a native microservices architecture.
 
-# **Function-as-a-Service Providers**
+## **Function-as-a-Service Providers**
 
 FaaS is a very recent technology. It was first made available by Hook.io in 2014 and followed by major players: Amazon AWS Lambda, Google Cloud Functions, MS Azure Functions, IBM / Apache OpenWhisk, and recently even Oracle Cloud Functions. Using FaaS, your code runs in response to events you define. However, you don't manage or control the computing resources. You should focus on building applications that respond faster to changes and new information. An event that initiates the execution mentioned above would be one of parameters chosen by the developer, such as: a URL call, a timer, an image upload, or a connected device.
 
@@ -59,57 +52,57 @@ Share:
 
 #### Latest Articles
 
-[
 
-![How to use AI agents for credit analysis](/wp-content/uploads/2026/11/Agente-de-IA-analise-de-credito-300x167.jpg)
 
-](/en/AI-agents-in-credit-analysis/)
 
-[AI agents in credit analysis: faster decisions, healthier portfolios.](/en/AI-agents-in-credit-analysis/)
+
+
+
+AI agents in credit analysis: faster decisions, healthier portfolios.
 
 November 25th, 2026
 
-![the role of MCP Servers and AI Gateway](/wp-content/uploads/2026/11/Papel-dos-MCP-Servers-e-do-AI-Gateway-300x167.jpg)
+
 
 ](/en/AI-agents--legacy-systems--MCP-servers/)
 
-[How AI agents operate on legacy systems without requiring rewriting: the role of MCP Servers and the AI ​​Gateway.](/en/AI-agents--legacy-systems--MCP-servers/)
+How AI agents operate on legacy systems without requiring rewriting: the role of MCP Servers and the AI ​​Gateway.
 
 November 12th, 2026
 
-[
 
-![AI and People Management](/wp-content/uploads/2026/10/IA-e-Gestao-de-Pessoas-300x167.jpg)
 
-](/en/AI-and-people-management--upskilling--reskilling/)
 
-[AI and People Management: The Imperative of Upskilling, Reskilling, and Organizational Redesign](/en/AI-and-people-management--upskilling--reskilling/)
+
+
+
+AI and People Management: The Imperative of Upskilling, Reskilling, and Organizational Redesign
 
 October 22th, 2026
 
-![AI agents in financial compliance](/wp-content/uploads/2026/10/Agentes-de-IA-em-compliance-financeiro_-300x167.jpg)
+
 
 ](/en/AI-financial-compliance-agents/)
 
-[AI agents in financial compliance: how to automate regulatory monitoring without sacrificing auditability.](/en/AI-financial-compliance-agents/)
+AI agents in financial compliance: how to automate regulatory monitoring without sacrificing auditability.
 
 October 14th, 2026
 
 [
 
-![](/wp-content/uploads/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)
+![](../../../assets/img/2026/09/IA-Conversacional-em-Seguradoras-Chatbot-vs-Agente.jpg)
 
-](/en/Conversational-AI-in-insurance-companies%3A-chatbot-vs.-autonomous-agent/)
+](/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
-[Conversational AI in insurance companies: how to move from reactive chatbots to contextual agents.](/en/Conversational-AI-in-insurance-companies%3A-chatbot-vs.-autonomous-agent/)
+[Conversational AI in insurance companies: how to move from reactive chatbots to contextual agents.](/en/ia-conversacional-em-seguradoras-chatbot-vs-agente-autonomo/)
 
 September 28th, 2026
 
-![Salary transparency](/wp-content/uploads/2026/09/equidade-salarial-vertigo-2026.jpeg)
+![Salary transparency](../../../assets/img/2026/09/equidade-salarial-vertigo-2026.jpeg)
 
 ](/en/Transparency-report-on-equal-pay--2nd-semester-2026/)
 
-[Vertigo publishes Transparency and Equal Pay Report between Men and Women – 2nd Semester 2026](/en/Transparency-report-on-equal-pay--2nd-semester-2026/)
+[Vertigo publishes Transparency and Equal Pay Report between Men and Women – 2nd Semester 2026](/en/relatorio-transparencia-igualdade-salarial-2-semestre-2026/)
 
 September 22th, 2026
 

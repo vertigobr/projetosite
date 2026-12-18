@@ -1,6 +1,7 @@
 ---
 title: "Como GitOps oferece alta velocidade para Kubernetes"
-slug: "como-gitops-oferece-alta-velocidade-para-kubernetes"
+url: "/como-gitops-oferece-alta-velocidade-para-kubernetes/"
+lang: "pt"
 date: "2021-02-11T12:49:50"
 modified: "2021-02-11T12:49:50"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "GitOps baseia-se em DevOps com o Git como uma única fonte para infraestrutura declarativa e aplicações de todo o sistema. O Kubernetes é um exemplo de ferramenta moderna e declarativa que permite que todo o conjunto de arquivos de configuração possa ser controlado por versão no Git, ou seja, toda uma infraestrutura pode ser reproduzida […]"
 categories: ["transformacao-cloud-native"]
 tags: ["cloud-native", "git", "gitops", "kubernetes", "observabilidade", "transformacao-cloud-native", "weave-kubernetes", "weaveworks", "wkp"]
-featuredImage: "/wp-content/uploads/2021/02/Gitops-kubernetes.png"
-wpId: 5471
-originalUrl: "https://vertigo.com.br/como-gitops-oferece-alta-velocidade-para-kubernetes/"
-contentSource: "rest"
+featuredImage: "2021/02/Gitops-kubernetes.png"
 seo:
   title: "Como GitOps oferece alta velocidade para Kubernetes - Vertigo"
   description: "Gerenciar clusters de maneira consistente em uma infraestrutura heterogênea pode ser difícil - e sujeito a erros - sem a simplicidade e automação que o GitOps fornece."
   canonical: "https://vertigo.com.br/como-gitops-oferece-alta-velocidade-para-kubernetes/"
-  ogImage: "/wp-content/uploads/2021/02/Gitops-kubernetes.png"
+  ogImage: "2021/02/Gitops-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -107,6 +105,6 @@ Tem dúvidas sobre o que você precisa para criar uma plataforma cloud native? [
 
 ## Saiba como realizar deploys frequentes com mais segurança e com menos sobrecarga com GitOps
 
-[![](/wp-content/uploads/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Kubernetes com GitOps](../../assets/img/2021/01/Kubernetes-com-GitOps.png)](https://materiais.vertigo.com.br/automatizando-kubernetes-gitops?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

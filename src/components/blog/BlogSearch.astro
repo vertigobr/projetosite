@@ -1,0 +1,98 @@
+---
+// Busca do blog sobre /blog/busca.json. Sem JS o campo some e a lista paginada segue valendo.
+import Input from "../ds/Input.astro";
+import Icon from "../ds/Icon.astro";
+import { href, ui, type Lang } from "../../lib/i18n";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui(lang);
+const en = lang === "en";
+const labels = {
+  one: en ? "result" : "resultado", many: en ? "results" : "resultados", for: en ? "for" : "para",
+  more: en ? "Showing the first" : "Mostrando os primeiros", clear: en ? "Clear search" : "Limpar busca",
+  error: en ? "Search is unavailable right now. Use the list below." : "A busca está indisponível agora. Use a lista abaixo.", none: en ? "No articles found for" : "Nenhum artigo encontrado para",
+  hint: en ? "Try fewer words or a category above." : "Tente menos palavras ou uma categoria acima.",
+};
+---
+<form class="search" role="search" data-search data-index={href(lang, "/blog/busca.json")} data-labels={JSON.stringify(labels)} hidden>
+  <Input name="q" type="search" label={t.searchBlog} placeholder={t.search} autocomplete="off" id="blog-q">
+    <Icon slot="prefix" name="search" size={20} />
+  </Input>
+</form>
+<div class="status t-small" data-status role="status" aria-live="polite"></div>
+<div class="results" data-results hidden></div>
+
+<script>
+  type Hit = { t: string; u: string; e: string; c: string; i?: string };
+  const form = document.querySelector<HTMLFormElement>("[data-search]")!;
+  const input = form.querySelector("input")!;
+  const status = document.querySelector<HTMLElement>("[data-status]")!;
+  const results = document.querySelector<HTMLElement>("[data-results]")!;
+  const list = document.querySelector<HTMLElement>("[data-list]")!;
+  const L = JSON.parse(form.dataset.labels!);
+  const LIMIT = 30;
+  form.hidden = false;
+  let index: Hit[] | undefined;
+  let seq = 0;
+  const norm = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+  const card = (h: Hit) => {
+    const ex = h.e.replace(/\s*\[…\]$/, "…");
+    return `<article class="post vtg-card vtg-card--interactive">${h.i ? `<img class="thumb" src="${esc(h.i)}" alt="" loading="lazy" width="400" height="245">` : `<span class="thumb ph" aria-hidden="true"></span>`}<div class="body">${h.c ? `<p class="t-eyebrow">${esc(h.c)}</p>` : ""}<h2 class="t-h4"><a class="stretch" href="${esc(h.u)}">${esc(h.t)}</a></h2>${ex ? `<p class="excerpt">${esc(ex)}</p>` : ""}</div></article>`;
+  };
+  const reset = () => { seq++; results.hidden = true; results.innerHTML = ""; list.hidden = false; status.textContent = ""; status.classList.remove("sr-only"); };
+
+  const run = async () => {
+    const raw = input.value.trim();
+    const q = norm(raw);
+    if (!q) { reset(); return; }
+    const mine = ++seq;
+    try {
+      index ??= await fetch(form.dataset.index!).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+    } catch {
+      if (mine === seq) { status.classList.remove("sr-only"); status.textContent = L.error; }
+      return;
+    }
+    if (mine !== seq) return;
+    const terms = q.split(/\s+/);
+    const all = index!.filter((h) => { const hay = norm(`${h.t} ${h.e} ${h.c}`); return terms.every((x) => hay.includes(x)); });
+    const hits = all.slice(0, LIMIT);
+    list.hidden = true;
+    results.hidden = false;
+    const clear = `<button type="button" class="clear" data-clear>${L.clear}</button>`;
+    if (!hits.length) {
+      results.innerHTML = `<div class="empty"><p class="t-h4">${L.none} “${esc(raw)}”</p><p>${L.hint}</p>${clear}</div>`;
+      status.textContent = `${L.none} “${raw}”`;
+      status.classList.add("sr-only");
+    } else {
+      status.classList.remove("sr-only");
+      results.innerHTML = `<div class="posts-grid">${hits.map(card).join("")}</div>`;
+      status.textContent = `${all.length} ${all.length === 1 ? L.one : L.many} ${L.for} “${raw}”` + (all.length > LIMIT ? `. ${L.more} ${LIMIT}.` : "");
+    }
+    results.querySelector<HTMLButtonElement>("[data-clear]")?.addEventListener("click", () => { input.value = ""; reset(); input.focus(); });
+  };
+  let timer: number;
+  input.addEventListener("input", () => { clearTimeout(timer); timer = window.setTimeout(run, 200); });
+  input.addEventListener("keydown", (e) => { if (e.key === "Escape" && input.value) { input.value = ""; reset(); } });
+  form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(timer); run(); });
+  const initial = new URLSearchParams(location.search).get("q");
+  if (initial) { input.value = initial; run(); }
+</script>
+
+<style>
+  .search { max-width: 480px; }
+  .status { margin-top: var(--space-3); color: var(--text-muted); }
+  .results { margin-top: var(--space-6); }
+  .results :global(.posts-grid) { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .results :global(.posts-grid) { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .results :global(.posts-grid) { grid-template-columns: repeat(3, 1fr); } }
+  .results :global(.post) { position: relative; overflow: hidden; height: 100%; }
+  .results :global(.thumb) { width: 100%; aspect-ratio: 400 / 245; object-fit: cover; display: block; background: var(--surface-subtle); }
+  .results :global(.body) { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); flex: 1; }
+  .results :global(.stretch) { color: var(--text-strong); text-decoration: none; }
+  .results :global(.stretch::after) { content: ""; position: absolute; inset: 0; }
+  .results :global(.excerpt) { font: var(--text-type-body-sm); color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .results :global(.empty) { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); padding: var(--space-8); background: var(--surface-subtle); border-radius: var(--radius-lg); }
+  .results :global(.clear) { min-height: 40px; padding-inline: var(--space-4); border: 1px solid var(--border-default); border-radius: var(--radius-md); background: var(--surface-page); font: var(--text-type-body-sm); font-weight: var(--fw-medium); color: var(--text-body); cursor: pointer; }
+  .results :global(.clear:focus-visible) { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+</style>

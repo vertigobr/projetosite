@@ -1,6 +1,7 @@
 ---
 title: "Best practices for securing microservices at scale."
-slug: "praticas-recomendadas-para-proteger-microsservicos-em-escala"
+url: "/en/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
+lang: "en"
 date: "2020-12-14T13:16:24"
 modified: "2020-12-14T13:16:24"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "DevOps culture is becoming increasingly widespread among companies, forcing them to plan for higher levels of interactivity, as well as evolve their security measures. Microservices, for example, can be deployed anywhere, regardless of where they are hosted, so they require an effective and scalable security strategy. Delivering security at scale becomes difficult for organizations migrating […]"
 categories: ["microsservicos"]
 tags: ["api", "arquitetura-de-microsservicos", "devops", "docker", "kong", "microservices", "microsservicos", "plataformas-digitais"]
-featuredImage: "/wp-content/uploads/2020/12/microsservicos-3.png"
-wpId: 5386
-originalUrl: "https://vertigo.com.br/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/12/microsservicos-3.png"
 seo:
   title: "Best practices for securing microservices at scale - Vertigo"
   description: "A more established and experienced company will not necessarily have an advantage when dealing with the security or threat ecosystem of interconnected microservices."
   canonical: "https://vertigo.com.br/en/praticas-recomendadas-para-proteger-microsservicos-em-escala/"
-  ogImage: "/wp-content/uploads/2020/12/microsservicos-3.png"
+  ogImage: "2020/12/microsservicos-3.png"
   robots: "index, follow"
 ---
 
@@ -51,9 +48,9 @@ The first rule for securing microservices is to examine them. End-to-end monitor
 In addition to conducting periodic vulnerability and security scans, professionals should always keep in mind that the underlying container image itself can be corrupted after being infiltrated.
 To combat this, the container image signature should always be verified or, at least, locked until verification can occur. The use of unverified signatures for traffic within containers should be avoided at all costs, as it can lead to improper access or breaches. Automating regular container testing during production or CI processes becomes essential when running microservices at scale.
 Orchestration management can also help mitigate risks by producing abstractions that specify the number of containers needed to run a given image and the resources to host them.
-In our projects here at Vertigo, we generally use the [Docker orchestration manager](/en/Docker-EE-tutorial/)This technology provides an important layer of security in the multi-layered model. It enables a number of benefits at a very low cost compared to traditional IT approaches.
+In our projects here at Vertigo, we generally use the Docker orchestration managerThis technology provides an important layer of security in the multi-layered model. It enables a number of benefits at a very low cost compared to traditional IT approaches.
 
-- Reduced delivery time: The delivery method of an application is reduced to a common denominator (the container), regardless of the technology, framework, or language in which it is written. The use of images makes it possible to reproduce the original environment defined by the developer ([infrastructure as code](/en/Infrastructure-as-code%3A-a-competitive-advantage-in-retail./)This is trivial. In this way, it is not necessary to dedicate time from the infrastructure area to the installation and configuration of applications.
+- Reduced delivery time: The delivery method of an application is reduced to a common denominator (the container), regardless of the technology, framework, or language in which it is written. The use of images makes it possible to reproduce the original environment defined by the developer ([infrastructure as code](/en/infraestrutura-como-codigo-vantagem-competitiva-no-varejo/)This is trivial. In this way, it is not necessary to dedicate time from the infrastructure area to the installation and configuration of applications.
 - Reducing resource usage: Not only is server provisioning trivial, but any public cloud provider will be able to run the applications. The low cost of isolating an application in a container ensures optimized use of available hardware resources. Only what is necessary for the application is used. This applies to both... *bare metal*as much as for the cloud.
 - Scalability: Cloud-based systems greatly benefit businesses and individual users by reducing provisioning and management costs. In the case of companies, they can maximize the scalability of their systems, taking advantage of the available elasticity.
 
@@ -89,10 +86,10 @@ If you don't plan on hosting your own applications, be sure to verify that the p
 Examining each of the topics above and exploring their individualized implications for your own DevOps needs may yield some surprising insights and inspire much-needed changes in your understanding of your corporate IT culture.
 It is crucial to involve all stakeholders to understand how their individual and collective needs can simultaneously be best met by the right centralized monitoring tools.
 All the solutions presented in this article are available and implemented in our digital projects. Organizations such as B2W, Ipiranga, Grupo Petrópolis, Grupo Tigre, Sharecare, Icatu Seguros, the Public Prosecutor's Office of Rio de Janeiro, and the National Research Network have modernized their systems integration strategies with us.
-Become a success story too! If you don't take action now, your company will be left behind on the Digital Transformation journey. [Get in touch with our experts](/en/us/).
+Become a success story too! If you don't take action now, your company will be left behind on the Digital Transformation journey. [Get in touch with our experts](/en/contato/).
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![Cloud Native Assessment](/wp-content/uploads/2020/12/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![Cloud Native Assessment](../../../assets/img/2020/12/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

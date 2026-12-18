@@ -1,0 +1,31 @@
+---
+// Imagem otimizada (astro:assets): WebP, srcset por largura e lazy por padrão. `src` é uma chave de src/assets/img.
+import { Image } from "astro:assets";
+import { imageOf, isPassthrough } from "../../lib/img";
+interface Props {
+  src: string;
+  alt: string;
+  /** Largura de exibição em px; sem `widths`, gera 1x e 2x. */
+  width?: number;
+  height?: number;
+  /** Larguras do srcset para imagens fluidas (use junto com `sizes`). */
+  widths?: number[];
+  sizes?: string;
+  loading?: "lazy" | "eager";
+  fetchpriority?: "high" | "low" | "auto";
+  class?: string;
+  quality?: number;
+}
+const { src, alt, width, height, widths, sizes, loading = "lazy", fetchpriority, class: cls, quality = 78 } = Astro.props;
+const meta = await imageOf(src);
+// Sem altura explícita a proporção original é mantida; com largura e altura o Astro recorta (cover).
+const dw = Math.min(width ?? meta.width, meta.width);
+const dh = height && (width ?? meta.width) <= meta.width ? height : Math.round((dw * meta.height) / meta.width);
+const passthrough = isPassthrough(meta);
+const fluid = widths?.filter((x) => x <= meta.width);
+---
+{passthrough
+  ? <img src={meta.src} alt={alt} width={dw} height={dh} loading={loading} decoding="async" class={cls} fetchpriority={fetchpriority} />
+  : fluid && fluid.length > 0
+    ? <Image src={meta} alt={alt} width={dw} height={dh} widths={fluid} sizes={sizes} format="webp" quality={quality} loading={loading} class={cls} fetchpriority={fetchpriority} />
+    : <Image src={meta} alt={alt} width={dw} height={dh} densities={[1, 2]} format="webp" quality={quality} loading={loading} class={cls} fetchpriority={fetchpriority} />}

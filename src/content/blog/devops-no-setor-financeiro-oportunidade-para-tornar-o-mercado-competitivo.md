@@ -1,6 +1,7 @@
 ---
 title: "DevOps no setor financeiro: oportunidade para tornar o mercado competitivo"
-slug: "devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo"
+url: "/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo/"
+lang: "pt"
 date: "2022-02-16T16:08:25"
 modified: "2026-02-02T20:37:54"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A cultura DevOps está cada vez mais inserida dentro do contexto das empresas que buscam implementar ou dar consistência às estratégias de Transformação Digital. Diversos segmentos fazem uso da metodologia e, claro, o setor financeiro não é diferente. Sendo uma das áreas com maiores desafios na adoção de segurança digital, o setor financeiro vem passando […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
-wpId: 158063
-originalUrl: "https://vertigo.com.br/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo/"
-contentSource: "rest"
+featuredImage: "2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
 seo:
   title: "DevOps no setor financeiro: oportunidade para tornar o mercado competitivo - Vertigo"
   description: "Veja como o DevOps pode ajudar o setor financeiro a se tornar mais competitivo e a melhorar sua estrutura de atendimento. Leia mais!"
   canonical: "https://vertigo.com.br/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo/"
-  ogImage: "/wp-content/uploads/2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
+  ogImage: "2026/02/devops-no-setor-financeiro-oportunidade-para-tornar-o-mercado-competitivo.png"
   robots: "index, follow"
 ---
 

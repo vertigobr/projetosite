@@ -1,6 +1,7 @@
 ---
 title: "A Economia das APIs já está aqui! Você está pronto?"
-slug: "parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto"
+url: "/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/"
+lang: "pt"
 date: "2015-10-15T07:42:45"
 modified: "2015-10-15T07:42:45"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Vamos falar sobre a mágica que acontece no Mundo das APIs, em duas partes. Ao terminar, você verá que pensar em uma API é mais comum do que que se imagina. E pensar no mundo digital sem pensar em API pode não ser uma boa solução. Empresas que se desenvolveram originalmente no mundo digital usufruem desde cedo […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-mobile", "economia-das-apis", "saas"]
-featuredImage: "/wp-content/uploads/2015/10/api_inter_pro.png"
-wpId: 1572
-originalUrl: "https://vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/"
-contentSource: "rest"
+featuredImage: "2015/10/api_inter_pro.png"
 seo:
   title: "[Parte 1] A Economia das APIs já está aqui! Você está pronto?"
   description: "Vamos falar sobre a mágica que acontece no Mundo das APIs, em duas partes. Ao terminar, você verá que pensar em uma API é mais comum do que que se imagina."
-  canonical: "http://blog.vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/"
-  ogImage: "/wp-content/uploads/2015/10/api_inter_pro.png"
+  ogImage: "2015/10/api_inter_pro.png"
   robots: "index, follow"
 ---
 
 Vamos falar sobre a mágica que acontece no Mundo das APIs, em duas partes. Ao terminar, você verá que pensar em uma API é mais comum do que que se imagina. E pensar no mundo digital sem pensar em API pode não ser uma boa solução.
-Empresas que se desenvolveram originalmente no mundo digital usufruem desde cedo das vantagens que a tecnologia oferece para o crescimento do negócio, mas esse não é um privilégio só delas. A Economia das APIs ([O que é API?](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/)) marca um universo de oportunidades para centenas de organizações nos mais variados segmentos de atuação.
+Empresas que se desenvolveram originalmente no mundo digital usufruem desde cedo das vantagens que a tecnologia oferece para o crescimento do negócio, mas esse não é um privilégio só delas. A Economia das APIs ([O que é API?](/o-que-e-api-entenda-de-uma-maneira-simples/)) marca um universo de oportunidades para centenas de organizações nos mais variados segmentos de atuação.
 Redes sociais em alta, mudanças de hábitos dos usuários e indivíduos cada vez mais conectados através de dispositivos móveis compõem um cenário com o qual as empresas precisam aprender a lidar. Nesse sentido, as APIs podem ser verdadeiros motores de crescimento, fazendo com que a empresa desenvolva novos canais, amplie o seu alcance e difunda mais a sua marca. A pergunta é: A sua empresa está pronta para isso?
 
 ## Um pouco de História
@@ -34,7 +31,7 @@ O inglês Alan Turing, é o grande responsável por desenvolver uma máquina c
 
 ## APIs por toda parte
 
-O uso de APIs ([entenda o que é uma API](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/)) é mais comum do que se imagina e elas estão presentes nas ações mais corriqueiras dos usuários. Não são evidentes porque não atuam de uma forma visível quando você visita um site ou opera um software, mas são suas funções que permitem a interação entre os aplicativos, disponibilizando o acesso a algum recurso ou simplesmente viabilizando informações.
+O uso de APIs ([entenda o que é uma API](/o-que-e-api-entenda-de-uma-maneira-simples/)) é mais comum do que se imagina e elas estão presentes nas ações mais corriqueiras dos usuários. Não são evidentes porque não atuam de uma forma visível quando você visita um site ou opera um software, mas são suas funções que permitem a interação entre os aplicativos, disponibilizando o acesso a algum recurso ou simplesmente viabilizando informações.
 Quando se ingressa num site de um hotel, por exemplo, e lá se vê um [mapa do Google](https://developers.google.com/maps/) com a localização do lugar, é uma API que está por trás disso. Quando se deseja calcular o valor do frete de um produto numa loja online, há uma API dos Correios ali também. Importante deixar que existem APIs tanto para o mundo B2B como para o mundo B2C.
 Embora grande parte dos exemplos envolva nomes de grandes empresas, o uso de APIs traz vantagens competitivas reais e diferenciadas que estão disponíveis a qualquer organização que esteja preparada para pôr isso em prática.
 
@@ -45,7 +42,7 @@ Os aplicativos comunicam-se uns com os outros de maneira fluida, sem que o usuá
 Alguns exemplos de APIs que utilizamos todos os dias:
 
 - APIs que fazem parte das funcionalidades de um website, tipo o [Decolar](http://dev.despegar.com/);
-- APIs que são utilizadas em softwares online ([SaaS](http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/));
+- APIs que são utilizadas em softwares online ([SaaS](/o-que-voce-precisa-saber-sobre-saas/));
 - APIs suportam as aplicações móveis (Apps Mobile);
 - APIs e Internet das Coisas tem relação direta;
 
@@ -59,4 +56,4 @@ Gerenciar a API é tão importante quanto desenvolvê-la, afinal, abandonar a in
 
 Com o aumento no uso de dispositivos móveis e de aplicativos, a Economia das APIs anda bastante desenvolvida e ainda existe muita coisa para ser feita nessa área! É claro que o segmento de atuação e modelo de negócio da empresa vão influenciar a estratégia que a empresa pode desenvolver, mas preparar-se o quanto antes para lidar com essas novas perspectivas é fundamental.
 Fique atento, no próximo post desse tema, vamos falar sobre como funciona uma API de forma mais técnica.
-E então? Ainda acha que Economia das APIs é um assunto do futuro ou exclusivo de grandes empresas? Compartilhe suas dúvidas conosco, mande o seu comentário e entre em [contato conosco!](/entre-em-contato?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EconomiaAPI1)
+E então? Ainda acha que Economia das APIs é um assunto do futuro ou exclusivo de grandes empresas? Compartilhe suas dúvidas conosco, mande o seu comentário e entre em [contato conosco!](/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=EconomiaAPI1)

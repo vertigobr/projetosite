@@ -1,6 +1,7 @@
 ---
 title: "Cloud Native: você sabe a diferença entre os tipos de nuvens?"
-slug: "cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens"
+url: "/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
+lang: "pt"
 date: "2022-01-13T15:42:20"
 modified: "2022-01-13T15:42:20"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Soluções Cloud Native estão cada vez mais difundidas no mercado de tecnologias. Diversas aplicações se beneficiam de estruturas em nuvem, o que torna quase impossível pensar em Transformação Digital sem um ambiente dinamicamente alocado. Destacamos de forma simples e objetiva 4 tipos de nuvens, demonstrando de forma clara como cada uma se difere, com suas […]"
 categories: ["cloud-native"]
 tags: ["cloud-native"]
-featuredImage: "/wp-content/uploads/2022/01/cloud_native_4_tipos_de_nuvem.png"
+featuredImage: "2022/01/cloud_native_4_tipos_de_nuvem.png"
 featuredImageAlt: "4 tipos de nuvem"
-wpId: 157913
-originalUrl: "https://vertigo.com.br/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
-contentSource: "rest"
 seo:
   title: "Cloud Native: você sabe a diferença entre os tipos de nuvens? -"
   description: "Cloud Native: Você conhece os 4 tipos de soluções em nuvem e qual aplicar? Acesse o blog e leia o conteúdo completo."
   canonical: "https://vertigo.com.br/cloud-native-voce-sabe-a-diferenca-entre-os-tipos-de-nuvens/"
-  ogImage: "/wp-content/uploads/2022/01/cloud_native_4_tipos_de_nuvem.png"
+  ogImage: "2022/01/cloud_native_4_tipos_de_nuvem.png"
   robots: "index, follow"
 ---
 
@@ -97,7 +95,7 @@ A Transformação Digital e estruturas cloud native estão cada vez mais present
 
 Atuamos há mais de 20 anos no mercado de tecnologias, sendo parceiros de empresas do setor público e privado, implementando as melhores soluções e sendo braço direito de referências no segmento de TI.
 
-Quer implementar [soluções cloud native](/solucoes/cloud_native/) com maior segurança e confiabilidade? Entre em contato, o nosso time de especialistas está pronto para ajudar a sua empresa a realizar a Transformação Digital.
+Quer implementar [soluções cloud native](/solucoes/) com maior segurança e confiabilidade? Entre em contato, o nosso time de especialistas está pronto para ajudar a sua empresa a realizar a Transformação Digital.
 
 **Leia também**
 

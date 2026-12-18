@@ -1,6 +1,7 @@
 ---
 title: "Integração contínua e os desafios de custos na nuvem"
-slug: "integracao-continua-e-os-desafios-de-custos-na-nuvem"
+url: "/integracao-continua-e-os-desafios-de-custos-na-nuvem/"
+lang: "pt"
 date: "2020-11-30T13:17:14"
 modified: "2020-11-30T13:17:14"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Encontrar e analisar os erros de forma mais ágil, melhorar a qualidade do software, diminuir o tempo de validação e lançamento de novas atualizações do sistema são os principais objetivos da integração contínua (CI) em DevOps. Com ela, é possível ter o controle das versões e alterações feitas no código e, dessa forma, é possível […]"
 categories: ["devops"]
 tags: ["api", "arquitetura-de-microsservicos", "cloud", "cloud-native", "devops", "esteira-de-entregas-continuas", "nuvem"]
-featuredImage: "/wp-content/uploads/2020/11/integra-continua-nuvem-blog-V3.png"
-wpId: 5371
-originalUrl: "https://vertigo.com.br/integracao-continua-e-os-desafios-de-custos-na-nuvem/"
-contentSource: "rest"
+featuredImage: "2020/11/integra-continua-nuvem-blog-V3.png"
 seo:
   title: "Integração contínua e os desafios de custos na nuvem - Vertigo"
   description: "E para otimizar esses recursos, evitar desperdícios e controlar seus custos na nuvem quando se está trabalhando com integração contínua."
   canonical: "https://vertigo.com.br/integracao-continua-e-os-desafios-de-custos-na-nuvem/"
-  ogImage: "/wp-content/uploads/2020/11/integra-continua-nuvem-blog-V3.png"
+  ogImage: "2020/11/integra-continua-nuvem-blog-V3.png"
   robots: "index, follow"
 ---
 
@@ -66,6 +64,6 @@ Gostou deste conteúdo? Quer entender mais sobre DevOps, integração contínua,
 
 ## Descubra o quanto sua empresa é Cloud Native com este questionário e receba um relatório com propostas de aceleração
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/cloud-native-assessment/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

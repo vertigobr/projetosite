@@ -1,6 +1,7 @@
 ---
 title: "The relationship between application performance and customer loyalty."
-slug: "relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes"
+url: "/en/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
+lang: "en"
 date: "2016-09-21T07:15:17"
 modified: "2016-09-21T07:15:17"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Until recently, customer loyalty depended primarily on their experience entering physical stores, and while that contact remains very important, years have passed, and a large portion of consumers have migrated to another universe: the internet. This has significantly changed the relationship of loyalty with some brands. Today, consumers are visiting physical stores, banks, insurance companies, […]"
 categories: ["gestao-de-performance-digital"]
 tags: ["apm", "dynatrace", "falhas-na-aplicacao", "gestao-de-performance", "gestao-de-performance-digital"]
-featuredImage: "/wp-content/uploads/2016/09/0917.sdt-ruxit.gif"
-wpId: 1105
-originalUrl: "https://vertigo.com.br/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2016/09/0917.sdt-ruxit.gif"
 seo:
   title: "The relationship between application performance and customer loyalty."
   description: "When one digital channel fails, the entire business fails. Maintain customer loyalty. Read our blog now. Subscribe to our newsletter!"
   canonical: "https://vertigo.com.br/en/relacao-entre-performance-de-aplicacoes-e-fidelidade-de-clientes/"
-  ogImage: "/wp-content/uploads/2016/09/0917.sdt-ruxit.gif"
+  ogImage: "2016/09/0917.sdt-ruxit.gif"
   robots: "index, follow"
 ---
 
@@ -48,7 +45,7 @@ These and many other strategies are studied and implemented by companies that do
 
 To improve the performance of a website or application and deliver a great experience to demanding consumers, IT managers need to implement excellent management of digital platforms, and we know this is not simple! This includes monitoring users on these platforms, simulating visits to websites and mobile applications, comparing their performance with that of the company's competitors, among many other actions.
 
-It's clear that managers can't waste time collecting all this data manually, or by sampling it over specific periods. The best approach is to use a platform that automatically monitors digital performance, such as [Dynatrace](/en/dynatrace) or other market leaders like IBM, Oracle, AppDynamics, and so on. It's important to remember that performance improvement doesn't happen overnight, but it's possible to identify application flaws from week to week and then develop an action plan. In reality, it's a continuous study of users, and when this happens automatically, with clear indicators, it becomes easier to create an action plan.
+It's clear that managers can't waste time collecting all this data manually, or by sampling it over specific periods. The best approach is to use a platform that automatically monitors digital performance, such as [Dynatrace](/en/tag/dynatrace/) or other market leaders like IBM, Oracle, AppDynamics, and so on. It's important to remember that performance improvement doesn't happen overnight, but it's possible to identify application flaws from week to week and then develop an action plan. In reality, it's a continuous study of users, and when this happens automatically, with clear indicators, it becomes easier to create an action plan.
 
 ## How to improve user performance
 
@@ -56,29 +53,29 @@ It's clear that managers can't waste time collecting all this data manually, or 
 
 Identifying users through user tags, location, app usage, or other indicators needs to be simple and easy for those responsible, and this can be a shared task between IT and business areas. Having the results available quickly, especially if the complaining user is still interacting with your application, can be crucial in determining whether you'll be able to win back the customer or lose them, potentially temporarily or permanently, depending on the problem! It's not good to be flooded with complaints on Twitter, Facebook, or Reclame Aqui (Brazilian consumer complaint website)!
 
-![](/wp-content/uploads/2016/09/Identify-the-user-in-need-600x192-1.png)
+
 
 **Step 2: Understand the steps of the customer journey within your application!**
 
 It's not only critical to identify the user experiencing the problem, but it's also important to know each session they've opened, whether across different applications, devices, or locations. Determining the session duration and the number of interactions during that period are fundamental to developing a clear understanding of the user's frustration, in order to identify which session caused the error they're complaining about. Actions like these also help maintain customer loyalty.
 
-![](/wp-content/uploads/2016/09/Learn-about-the-user-journeys-600x272-1.png)
+
 
 **Step 3: Map the path to understand why the conversion didn't happen!**
 
 As seen in the example below, not being able to use the [date picker](http://www.devmedia.com.br/calendario-em-jquery-criando-calendarios-com-datepicker/37458) when trying to book a trip is a major problem. Try doing it manually, without the date picker (which formats the date for the user); this can be a huge challenge considering all the date formats used around the world. The example shows how a simple JavaScript error can prevent the customer from progressing through the conversion path, not generating the conversion/sale and even leading that customer to file a complaint on some social network.
 
-![](/wp-content/uploads/2016/09/User-session-with-JavaScript-error-600x337-1.png)
+![](../../../assets/img/2016/09/User-session-with-JavaScript-error-600x337-1.png)
 
 **Step 4: Collaborate with the Infrastructure and Systems team to share this information and fix the problem!**
 
 We often write about technical issues that bring down applications/channels/websites. The example below shows how a snippet of third-party JavaScript caused a major impact on the application, not only causing problems for a single user, but also affecting the entire website, causing more than 100 errors per minute! This can happen with the call to a specific third-party API.
 
-![](/wp-content/uploads/2016/09/JavaScript-erros-impacting-application-1000x1002-1.png)
 
-![](/wp-content/uploads/2016/09/JavaScript-error-with-stack-trace-1000x509-1.png)
 
-![](/wp-content/uploads/2016/09/JavaScript-error-overview-backed-up-with-stack-traces-1000x574-1.png)
+
+
+
 
 ## Conclusion
 

@@ -1,6 +1,7 @@
 ---
 title: "DXP, CMS ou Portal: Qual a melhor ferramenta para criar jornadas digitais impactantes?"
-slug: "dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes"
+url: "/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/"
+lang: "pt"
 date: "2021-10-05T15:14:59"
 modified: "2021-10-05T15:14:59"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Você sabe diferenciar soluções DXP, CMS ou Portal, no momento de escolher soluções disponíveis no mercado? Em um mundo corporativo cada vez mais competitivo, grandes empresas seguem a sua jornada para implementar a Transformação Digital e melhorar a experiência dos seus clientes. Entender a dor do seu público, entregar o serviço sob demanda e com […]"
 categories: ["devops", "plataformas-digitais"]
 tags: ["devops", "liferay", "liferay-dxp", "liferay-portal", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/10/BLOG_ImgDestaque-05-10-21.png"
+featuredImage: "2021/10/BLOG_ImgDestaque-05-10-21.png"
 featuredImageAlt: "DXP, CMS ou Portal? Veja qual solução escolher."
-wpId: 157322
-originalUrl: "https://vertigo.com.br/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/"
-contentSource: "rest"
 seo:
   title: "DXP, CMS ou Portal: Qual a melhor ferramenta para criar jornadas digitais impactantes? -"
   description: "DXP, CMS ou Portal? Qual a melhor ferramenta para criar jornadas digitais impactantes? Leia o artigo e descubra."
   canonical: "https://vertigo.com.br/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/"
-  ogImage: "/wp-content/uploads/2021/10/BLOG_ImgDestaque-05-10-21.png"
+  ogImage: "2021/10/BLOG_ImgDestaque-05-10-21.png"
   robots: "index, follow"
 ---
 

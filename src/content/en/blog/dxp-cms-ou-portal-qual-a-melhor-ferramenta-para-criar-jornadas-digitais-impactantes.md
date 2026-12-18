@@ -1,6 +1,7 @@
 ---
 title: "DXP, CMS, or Portal: Which is the best tool for creating impactful digital journeys?"
-slug: "dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes"
+url: "/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/"
+lang: "en"
 date: "2021-10-05T15:14:59"
 modified: "2021-10-05T15:14:59"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Do you know how to differentiate between DXP, CMS, and Portal solutions when choosing from those available on the market? In an increasingly competitive corporate world, large companies are on a journey to implement Digital Transformation and improve their customer experience. Understanding your audience's pain points and delivering on demand, effective service is just as […]"
 categories: ["devops", "plataformas-digitais"]
 tags: ["devops", "liferay", "liferay-dxp", "liferay-portal", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/10/BLOG_ImgDestaque-05-10-21.png"
+featuredImage: "2021/10/BLOG_ImgDestaque-05-10-21.png"
 featuredImageAlt: "DXP, CMS ou Portal? Veja qual solução escolher."
-wpId: 157322
-originalUrl: "https://vertigo.com.br/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "DXP, CMS, or Portal: Which is the best tool for creating impactful digital journeys?"
   description: "DXP, CMS, or Portal? Which is the best tool for creating impactful digital journeys? Read the article and find out."
   canonical: "https://vertigo.com.br/en/dxp-cms-ou-portal-qual-a-melhor-ferramenta-para-criar-jornadas-digitais-impactantes/"
-  ogImage: "/wp-content/uploads/2021/10/BLOG_ImgDestaque-05-10-21.png"
+  ogImage: "2021/10/BLOG_ImgDestaque-05-10-21.png"
   robots: "index, follow"
 ---
 
@@ -36,7 +33,7 @@ We've prepared this article to help you understand the solutions and promote uni
 
 **Read more**
 
-- [Vertigo Tecnologia is the first to receive the DXP Cloud Specialized Partner seal in Latin America.](/en/Vertigo-Tecnologia-is-the-first-to-receive-the-DXP-Cloud-Specialized-Partner-seal-in-Latin-America./)
+- [Vertigo Tecnologia is the first to receive the DXP Cloud Specialized Partner seal in Latin America.](/en/vertigo-tecnologia-e-a-primeira-a-receber-o-selo-dxp-cloud-specialized-partner-na-latam/)
 
 ## What is a CMS and Portal?
 
@@ -119,7 +116,7 @@ The Liferay DXP platform is known worldwide for its versatility in intelligent s
 
 Vertigo Tecnologia is the only company in Latin America to achieve Liferay's Platinum Partner seal, leading high-performance Digital Transformation projects and reaching the highest quality level in its projects.
 
-A good example of the applicability of digital experiences through the Liferay DXP platform is the [Carioca Digital](/en/Vertigo--a-liferay-from-Rio-de-Janeiro--digital./) case . Vertigo developed a large project for the City Hall of Rio de Janeiro, which provided an online service platform and strengthened the relationship between the public institution and its citizens.
+A good example of the applicability of digital experiences through the Liferay DXP platform is the [Carioca Digital](/en/vertigo-a-liferay-carioca-digital/) case . Vertigo developed a large project for the City Hall of Rio de Janeiro, which provided an online service platform and strengthened the relationship between the public institution and its citizens.
 
 Is your company ready to transform your customers' digital journey? Get ready and discover the power of digital transformation through Vertigo and Liferay DXP.
 

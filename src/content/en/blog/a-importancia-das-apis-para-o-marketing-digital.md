@@ -1,6 +1,7 @@
 ---
 title: "The importance of APIs for Digital Marketing"
-slug: "a-importancia-das-apis-para-o-marketing-digital"
+url: "/en/a-importancia-das-apis-para-o-marketing-digital/"
+lang: "en"
 date: "2015-12-08T07:42:28"
 modified: "2026-02-02T20:35:37"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "API in Digital Marketing Anyone familiar with the world of software development and new technological solutions probably knows what an API is . This type of code allows different systems to exchange information, enabling one to use the other as a basis for its operation. With this simple possibility, an API opens up new business […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "marketing-digital", "monetizacao", "publicidade-digital"]
-featuredImage: "/wp-content/uploads/2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
-wpId: 1579
-originalUrl: "https://vertigo.com.br/a-importancia-das-apis-para-o-marketing-digital/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
 seo:
   title: "The importance of APIs for Digital Marketing"
   description: "APIs in Digital Marketing: Digital marketing is being heavily impacted by the API economy. Click the link to learn more!"
   canonical: "https://vertigo.com.br/en/a-importancia-das-apis-para-o-marketing-digital/"
-  ogImage: "/wp-content/uploads/2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
+  ogImage: "2026/02/a-importancia-das-apis-para-o-marketing-digital.png"
   robots: "index, follow"
 ---
 
 API in Digital Marketing
 
-Anyone familiar with the world of software development and new technological solutions probably knows [what an API is](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) . This type of code allows different systems to exchange information, enabling one to use the other as a basis for its operation. With this simple possibility, an **API** opens up new business opportunities. You don't need to be a developer to take advantage of this market: **digital marketing** specialists already know that it's possible to leverage this solution in **advertising.**
+Anyone familiar with the world of software development and new technological solutions probably knows [what an API is](/en/o-que-e-api-entenda-de-uma-maneira-simples/) . This type of code allows different systems to exchange information, enabling one to use the other as a basis for its operation. With this simple possibility, an **API** opens up new business opportunities. You don't need to be a developer to take advantage of this market: **digital marketing** specialists already know that it's possible to leverage this solution in **advertising.**
 
 With the shift in advertising focus and the increasingly common use of **ads** within social networks and apps, knowing how to use an API to benefit your business and get ahead is essential. In this post, we'll show how this technology and advertising are related and why this is important. Keep reading!
 
@@ -58,4 +55,4 @@ In this way, it's possible to identify the niche of a blog's visitors, and integ
 
 Experiment with tools that can combine advertising and APIs, test different ad-focused solutions, and continue analyzing the results to achieve campaign success.
 
-Are you considering adopting an API solution? Are you structuring a project and want help from a specialist? [Talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital) . In addition to our official partnership with WSO2 here in Brazil, Vertigo has expertise in the Mulesoft platform, giving us extensive experience in projects of this nature.
+Are you considering adopting an API solution? Are you structuring a project and want help from a specialist? [Talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=API_Marketing_Digital) . In addition to our official partnership with WSO2 here in Brazil, Vertigo has expertise in the Mulesoft platform, giving us extensive experience in projects of this nature.

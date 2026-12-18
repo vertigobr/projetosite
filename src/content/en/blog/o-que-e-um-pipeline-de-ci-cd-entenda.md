@@ -1,6 +1,7 @@
 ---
 title: "What is a CI/CD pipeline? Understand it."
-slug: "o-que-e-um-pipeline-de-ci-cd-entenda"
+url: "/en/o-que-e-um-pipeline-de-ci-cd-entenda/"
+lang: "en"
 date: "2021-08-12T13:10:01"
 modified: "2026-02-02T20:42:10"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "At the heart of every successful DevOps workflow is the continuous integration and continuous delivery method, popularly known by the acronym CI/CD. Delivering applications frequently to customers is one of the premises of the DevOps culture , which makes software testing and delivery more stable and agile. A CI/CD pipeline represents a chain of steps […]"
 categories: ["devops"]
 tags: ["devops"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
-wpId: 157058
-originalUrl: "https://vertigo.com.br/o-que-e-um-pipeline-de-ci-cd-entenda/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
 seo:
   title: "What is a CI/CD pipeline? Understand it - Vertigo"
   description: "What is CI/CD? Understand the continuous integration and continuous delivery process that is part of DevOps culture. Read more on our blog!"
   canonical: "https://vertigo.com.br/en/o-que-e-um-pipeline-de-ci-cd-entenda/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
+  ogImage: "2026/02/o-que-e-um-pipeline-de-ci-cd-entenda.png"
   robots: "index, follow"
 ---
 
-At the heart of every successful DevOps workflow is the continuous integration and continuous delivery method, popularly known by the acronym CI/CD. Delivering applications frequently to customers is one of the premises of the [DevOps culture](/en/Discover-the-difference-between-DevOps--DevSecOps--and-NetOps./) , which makes software testing and delivery more stable and agile.
+At the heart of every successful DevOps workflow is the continuous integration and continuous delivery method, popularly known by the acronym CI/CD. Delivering applications frequently to customers is one of the premises of the [DevOps culture](/en/descubra-a-diferenca-entre-devops-devsecops-netops/) , which makes software testing and delivery more stable and agile.
 
 A CI/CD pipeline represents a chain of steps that are performed until the final version of a software is released. In this context, increasingly larger teams are involved in robust projects, and organizing the workflow is becoming increasingly necessary.
 
@@ -31,7 +28,7 @@ But you still don't know what a CI/CD pipeline is? No problem, read this article
 
 The CI/CD pipeline involves both monitoring and automation that are responsible for optimizing the application development process, including the initial testing phases, as well as the delivery and deployment stages.
 
-To ensure this is done effectively, continuous integration and [continuous delivery](/en/benefits-of-having-a-continuous-delivery-conveyor-belt/) (CI/CD) pipelines are defined, which consists of the practice of accelerating software delivery.
+To ensure this is done effectively, continuous integration and continuous delivery (CI/CD) pipelines are defined, which consists of the practice of accelerating software delivery.
 
 See how the continuous delivery pipeline via CI/CD, present in Vertigo solutions, can make the lives of development teams more practical and secure.
 
@@ -61,7 +58,7 @@ DevSecOps is an evolution of the DevOps movement. It consists of planning the en
 
 Seeking the highest security for your applications, we utilize the Hashicorp Vault cloud solution in our projects. Through it, your company will have advanced protection, data encryption, and complete secrets management.
 
-The [DevSecOps culture](/en/How-can-Devsecops-culture-help-in-the-process-of-adapting-to-the-LGPD-%28Brazilian-General-Data-Protection-Law%29/) promotes, in addition to continuous integration and testing, security at every stage of the process to ensure a secure and agile workflow. The Hashicorp Vault solution, for example, promotes continuous security and reduces vulnerabilities in the production environment. Furthermore:
+The [DevSecOps culture](/en/como-a-cultura-devsecops-pode-auxiliar-no-processo-de-adaptacao-a-lgpd/) promotes, in addition to continuous integration and testing, security at every stage of the process to ensure a secure and agile workflow. The Hashicorp Vault solution, for example, promotes continuous security and reduces vulnerabilities in the production environment. Furthermore:
 
 - Managing and protecting secrets: gain control over access levels for your applications with dynamic and centralized password access and distribution.
 

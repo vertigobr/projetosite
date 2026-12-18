@@ -1,6 +1,7 @@
 ---
 title: "AI agents in claims settlement: how to reduce analysis time and operational cost per process."
-slug: "agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional"
+url: "/en/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/"
+lang: "en"
 date: "2026-07-06T13:02:55"
 modified: "2026-07-16T12:42:50"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The claims settlement process is one of the biggest drivers of operational costs in the insurance sector. Manual validations, scattered documents, and approval queues make each claim slower and more expensive than it should be. AI agents change this scenario by working in an integrated way with the claims workflow, automating critical steps with full […]"
 categories: ["ia", "setor-de-seguros"]
 tags: ["ia", "seguradoras"]
-featuredImage: "/wp-content/uploads/2026/07/Agentes-de-IA-em-sinistros.png"
+featuredImage: "2026/07/Agentes-de-IA-em-sinistros.png"
 featuredImageAlt: "Agente de IA em sinistros"
-wpId: 169866
-originalUrl: "https://vertigo.com.br/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "AI Agents in Claims Settlement: How to Reduce Analysis Time and Operational Costs per Process - Vertigo"
   description: "The claims settlement process is one of the biggest drivers of operational costs in the insurance sector. Manual validations, scattered documents, and approval queues make each claim slower and more expensive than it should be. AI agents change this scenario by working in an integrated way with the claims workflow, automating […]"
   canonical: "https://vertigo.com.br/en/agentes-de-ia-na-regulacao-de-sinistros-como-reduzir-o-tempo-de-analise-e-o-custo-operacional/"
-  ogImage: "/wp-content/uploads/2026/07/Agentes-de-IA-em-sinistros.png"
+  ogImage: "2026/07/Agentes-de-IA-em-sinistros.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ The claims settlement process is one of the biggest drivers of operational costs
 
 ## **What are AI agents and why are they different from conventional automated systems?**
 
-**[AI agents](/en/agents-insurers-team-topologies/)** are systems capable of interpreting unstructured content, cross-referencing information from multiple sources, and suggesting or executing actions based on this analysis. They differ from traditional automation because they do not rely on fixed rules: they learn from historical patterns and can handle variations, non-standard documents, and situations that require contextual interpretation.
+**AI agents** are systems capable of interpreting unstructured content, cross-referencing information from multiple sources, and suggesting or executing actions based on this analysis. They differ from traditional automation because they do not rely on fixed rules: they learn from historical patterns and can handle variations, non-standard documents, and situations that require contextual interpretation.
 
 In practice, an AI agent applied to claims can read a photo of damage, identify the type and extent of the problem, cross-reference it with the policy coverage, and suggest a compensation amount. All this in seconds, without human intervention in the initial screening.
 
@@ -74,7 +71,7 @@ Three points determine whether the implementation will generate results or frust
 
 Insurance companies that structure the adoption of AI agents with technical planning and adequate governance can simultaneously reduce claims cycle time, lower operational costs per process, and strengthen regulatory compliance. The path doesn't require replacing the entire operation at once: it begins with identifying the most impactful steps, building a secure integration foundation, and gradually expanding the agent's capabilities over time.
 
-Vertigo supports insurance companies on this journey, from AI strategy to technical implementation with governance, secure integration, and alignment with regulatory requirements. Contact **[the Vertigo team](/en/us/)** and discover how to structure this transformation safely and effectively.
+Vertigo supports insurance companies on this journey, from AI strategy to technical implementation with governance, secure integration, and alignment with regulatory requirements. Contact **[the Vertigo team](/en/contato/)** and discover how to structure this transformation safely and effectively.
 
 ## **Frequently asked questions about AI agents in claims settlement.**
 

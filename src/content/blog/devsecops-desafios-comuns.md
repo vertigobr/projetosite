@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: desafios comuns de implementação, como superá-los?"
-slug: "devsecops-desafios-comuns"
+url: "/devsecops-desafios-comuns/"
+lang: "pt"
 date: "2023-05-05T17:24:31"
 modified: "2026-02-02T20:38:09"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Nos últimos anos, o DevSecOps ganhou notoriedade na medida que o modelo de infraestrutura da TI corporativa evoluiu de maneira exponencial. A mudança para plataformas cloud native, compartilhamento de dados e armazenamento e aplicações dinâmicas trazem grandes benefícios para as empresas. Contudo, apesar das aplicações serem desenvolvidas dentro de uma cultura DevOps, tendo escalabilidade, em […]"
 categories: ["devops", "devsecops"]
 tags: ["devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-desafios-comuns.png"
-wpId: 162031
-originalUrl: "https://vertigo.com.br/devsecops-desafios-comuns/"
-contentSource: "rest"
+featuredImage: "2026/02/devsecops-desafios-comuns.png"
 seo:
   title: "DevSecOps: desafios comuns de implementação, como superá-los? - Vertigo"
   description: "Veja os principais desafios para implementar o DevSecOps e saiba como superá-los para aumentar o nível de segurança da sua empresa."
   canonical: "https://vertigo.com.br/devsecops-desafios-comuns/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-desafios-comuns.png"
+  ogImage: "2026/02/devsecops-desafios-comuns.png"
   robots: "index, follow"
 ---
 
@@ -70,7 +68,7 @@ A segurança é um elemento fundamental para qualquer empresa que deseja desenvo
 
 A Vertigo é uma empresa especializada na implantação da cultura DevSecOps, contando com os melhores profissionais do mercado. Com um portfólio de serviços focado na segurança desde a etapa inicial, a Vertigo é a escolha ideal para empresas que buscam soluções de segurança integradas e contínuas.
 
-Uma das soluções oferecidas pela Vertigo é o Vault, da [Hashicorp,](/parcerias/hashicorp/) que possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais.
+Uma das soluções oferecidas pela Vertigo é o Vault, da [Hashicorp,](/parceiros/) que possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais.
 
 Investir em segurança interna contínua e integrada é fundamental para garantir ciclos de desenvolvimento e entrega curtos e frequentes, resultando em melhores resultados.
 

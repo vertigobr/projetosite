@@ -1,6 +1,7 @@
 ---
 title: "Terraform: Get your cloud infrastructure automated in code."
-slug: "terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo"
+url: "/en/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/"
+lang: "en"
 date: "2022-04-07T10:23:10"
 modified: "2022-04-07T10:23:10"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Have you heard of Terraform and its features? It's no secret that many companies have struggled to manage their cloud infrastructure at some level. HashiCorp's Terraform is an open source tool that enables the creation and modification of multiple versions of Infrastructure as Code (IaC) through secure and efficient processes. Widely used in DevOps culture, […]"
 categories: ["cloud-native", "hashicorp"]
 tags: ["hashicorp", "terraform"]
-featuredImage: "/wp-content/uploads/2022/04/BLOG_ImgDestaque_06-04-22.png"
+featuredImage: "2022/04/BLOG_ImgDestaque_06-04-22.png"
 featuredImageAlt: "Terraform, sua infraestrutura como código."
-wpId: 160435
-originalUrl: "https://vertigo.com.br/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Terraform: Get your cloud infrastructure automated in code - Vertigo"
   description: "Terraform: Get your infrastructure as code. Learn about the advantages of the tool developed by HashiCorp and how to implement it."
   canonical: "https://vertigo.com.br/en/terraform-tenha-sua-infraestrutura-cloud-automatizada-em-forma-de-codigo/"
-  ogImage: "/wp-content/uploads/2022/04/BLOG_ImgDestaque_06-04-22.png"
+  ogImage: "2022/04/BLOG_ImgDestaque_06-04-22.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +23,7 @@ Have you heard of Terraform and its features? It's no secret that many companies
 
 HashiCorp's Terraform is an open-source tool that enables the creation and modification of multiple versions of Infrastructure as Code (IaC) through secure and efficient processes.
 
-Widely used in [DevOps culture,](/en/DevOps-tools%3A-5-tips-for-you-to-use-in-2022/) one of the tool's main characteristics is the user's freedom of choice, as it is not tied to any provider. Therefore, we are talking about a multi-platform solution.
+Widely used in [DevOps culture,](/en/ferramentas-devops-5-dicas-para-voce-utilizar-em-2022/) one of the tool's main characteristics is the user's freedom of choice, as it is not tied to any provider. Therefore, we are talking about a multi-platform solution.
 
 We prepared this article to show what needs Terraform solves, as well as the challenges of automating your cloud infrastructure, and to present the main providers compatible with the solution.
 
@@ -40,7 +37,7 @@ Therefore, your company's cloud infrastructure, managed by Terraform, can be hos
 
 Having freedom of choice is important because it provides flexibility and adapts to various business models. The tool's objective is precisely to facilitate and provide scalability for companies.
 
-[HashiCorp's solution](/en/partnerships/hashicorp/) is a tool that delivers infrastructure in code, providing greater ease and agility for the infrastructure team to maintain optimal configurations.
+[HashiCorp's solution](/en/parceiros/) is a tool that delivers infrastructure in code, providing greater ease and agility for the infrastructure team to maintain optimal configurations.
 
 ## Can my cloud infrastructure run from anywhere?
 
@@ -48,7 +45,7 @@ One of the main advantages of Terraform is the ability to run your infrastructur
 
 Cloud providers typically offer their own native infrastructure, each with its own unique characteristics in how code is executed.
 
-As a consequence of the growth in the adoption of [cloud-native solutions](/en/Cloud-native-solutions-for-the-financial-sector%3A-the-challenges-of-digital-security./) , the use of hybrid clouds should increase, making it more efficient to adopt common tools and workflows to manage your company's infrastructure, regardless of the hosting location.
+As a consequence of the growth in the adoption of [cloud-native solutions](/en/solucoes-cloud-native-para-o-setor-financeiro-os-desafios-da-seguranca-digital/) , the use of hybrid clouds should increase, making it more efficient to adopt common tools and workflows to manage your company's infrastructure, regardless of the hosting location.
 
 ## What does Terraform solve?
 

@@ -1,6 +1,7 @@
 ---
 title: "Da TI tradicional para a TI moderna: as principais mudanças em relação às entregas contínuas"
-slug: "ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas"
+url: "/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
+lang: "pt"
 date: "2020-09-21T16:01:05"
 modified: "2020-09-21T16:01:05"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "No cenário competitivo moderno, a entrega de valor de uma companhia está intimamente ligada à sua capacidade de criar experiências excepcionais para seus clientes. Quase sempre isto significa que a capacidade de entregar software confiável continuamente é um diferencial competitivo indispensável: toda empresa é uma empresa de software.  Em uma TI moderna, as equipes responsáveis […]"
 categories: ["devops"]
 tags: ["cloud-native", "devops", "esteira-de-entregas-continuas", "ti-moderna", "ti-tradicional"]
-featuredImage: "/wp-content/uploads/2020/09/blog-6.png"
-wpId: 5162
-originalUrl: "https://vertigo.com.br/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
-contentSource: "rest"
+featuredImage: "2020/09/blog-6.png"
 seo:
   title: "Da TI tradicional para a TI moderna: as principais mudanças em relação às entregas contínuas - Vertigo"
   description: "Após a automação de compilações e testes de integração na CI, as entregas contínuas automatizam o lançamento desse código validado em um repositório. "
   canonical: "https://vertigo.com.br/ti-tradicional-ti-moderna-as-principais-mudancas-em-relacao-as-entregas-continuas/"
-  ogImage: "/wp-content/uploads/2020/09/blog-6.png"
+  ogImage: "2020/09/blog-6.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +24,7 @@ Em uma TI moderna, as equipes responsáveis por entregar aplicações assumiram 
 
 Portanto é impossível para uma organização, que pretende ser e se manter competitiva, ainda estar presa a uma [TI tradicional](/ti-tradicional-pode-ser-um-inimigo-da-transformacao-digital/) cujas práticas e modelo de gestão não estejam focados em qualidade e rapidez nas entregas.
 
-Neste contexto, os sistemas de trabalho propostos pelos métodos ágeis e pela cultura [DevOps](/devops/) trazem conceitos e ferramentas que, apesar de não serem novos, precisam ser encarados de uma nova forma. E esse é o caso das entregas contínuas.
+Neste contexto, os sistemas de trabalho propostos pelos métodos ágeis e pela cultura [DevOps](/tag/devops/) trazem conceitos e ferramentas que, apesar de não serem novos, precisam ser encarados de uma nova forma. E esse é o caso das entregas contínuas.
 
 Quer saber mais a respeito? Acompanhe nosso novo artigo. Boa leitura!
 
@@ -72,7 +70,7 @@ O objetivo das práticas contínuas é colocar o software para funcionar o mais 
 Os testes são focados em verificações técnicas da saída dos desenvolvedores (o código), ao invés de verificar se há melhorias (conversão, receita) ou impacto (participação no mercado, lucratividade, satisfação do cliente) nos resultados dos negócios. Ou seja, o DTPA tradicional não funciona para DevOps.
 
 Como não estamos mais construindo aplicativos utilizando métodos e silos tradicionais, não podemos usar ambientes de teste e aceitação de pré-produção estáticos para garantir que funcionem como pretendido. Isso ocorre devido à natureza independente dos microsserviços e de suas implantações. 
-No mais, muitas empresas, na pressa de aplicar a metodologia [DevOps](/devops/), acabam caindo em algumas armadilhas como, por exemplo, automatizar os processos errados. 
+No mais, muitas empresas, na pressa de aplicar a metodologia [DevOps](/tag/devops/), acabam caindo em algumas armadilhas como, por exemplo, automatizar os processos errados. 
 
 As empresas com processos já existentes, que precisam implantar uma TI moderna, devem migrar do desenvolvimento manual para o altamente automatizado de forma gradual. Essa transição pode levar meses para ser completada, por isso é importante saber como você irá adotar a entrega e a integração contínua.
 
@@ -87,6 +85,6 @@ Gostou do nosso conteúdo? Quer saber mais sobre TI moderna, DevOps, entregas co
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

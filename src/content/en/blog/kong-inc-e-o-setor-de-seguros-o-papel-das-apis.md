@@ -1,6 +1,7 @@
 ---
 title: "Kong Inc and the Insurance Sector: The Role of APIs in Modernization and Scalability"
-slug: "kong-inc-e-o-setor-de-seguros-o-papel-das-apis"
+url: "/en/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/"
+lang: "en"
 date: "2025-04-10T16:45:18"
 modified: "2026-02-02T20:40:16"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The insurance sector is undergoing a moment of reinvention. Driven by new demands from digital consumers and more agile entrants, the market faces the challenge of modernizing processes, integrating systems, and delivering connected experiences. This digital transformation, while inevitable, encounters structural barriers typical of established organizations, such as the use of legacy systems, low interoperability, […]"
 categories: ["kong", "setor-publico"]
 tags: ["kong", "setor-de-seguros"]
-featuredImage: "/wp-content/uploads/2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
-wpId: 165898
-originalUrl: "https://vertigo.com.br/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
 seo:
   title: "Kong Inc and the Insurance Sector: The Role of APIs"
   description: "See how using the Kong API in the insurance industry can help your company gain scalability and modernize."
   canonical: "https://vertigo.com.br/en/kong-inc-e-o-setor-de-seguros-o-papel-das-apis/"
-  ogImage: "/wp-content/uploads/2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
+  ogImage: "2026/02/kong-inc-e-o-setor-de-seguros-o-papel-das-apis.jpg"
   robots: "index, follow"
 ---
 
@@ -27,7 +24,7 @@ Furthermore, increasing regulatory complexity and the expectation of faster resp
 
 ## Why APIs are the backbone of modernization in insurance companies
 
-APIs [**play a central role**](/en/The-role-of-APIs-in-the-digital-transformation-process-of-society./) in digital transformation by enabling insurers to connect modern applications with their legacy internal systems without the need for complete rebuilds. They act as bridges between internal processes, external platforms, partners, and customers, enabling consistent and integrated digital journeys.
+APIs [**play a central role**](/en/o-papel-das-apis-no-processo-de-transformacao-digital-da-sociedade/) in digital transformation by enabling insurers to connect modern applications with their legacy internal systems without the need for complete rebuilds. They act as bridges between internal processes, external platforms, partners, and customers, enabling consistent and integrated digital journeys.
 
 Through an API platform for insurance, it's possible to release digital products quickly, automate contracting and claims processes, and create ecosystems with partners and brokers. Furthermore, the API-based architecture facilitates scalability, essential for handling usage peaks, and reduces application response time, improving the end-user experience.
 
@@ -47,7 +44,7 @@ Furthermore, Kong adopts an approach that values ​​API governance, offering 
 
 ## Kong use cases in insurance companies, from theory to practice.
 
-Kong's application in the [**insurance sector**](/en/Platform-engineering%3A-5-advantages-for-the-insurance-sector./) goes beyond infrastructure. It directly impacts the customer journey, operational flows, and innovation agility. Below, we highlight some real-world scenarios where Kong solutions make a difference:
+Kong's application in the [**insurance sector**](/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/) goes beyond infrastructure. It directly impacts the customer journey, operational flows, and innovation agility. Below, we highlight some real-world scenarios where Kong solutions make a difference:
 
 - Digital onboarding and real-time proposals
 - Omnichannel integration across channels such as brokers, mobile apps, and telephone customer service.
@@ -72,7 +69,7 @@ Among the main benefits are:
 
 Implementing an API-based architecture requires more than just choosing good technology. It's crucial to have partners who understand the specificities of the sector and possess the practical expertise to guarantee the solution's sustainability and continuous evolution.
 
-This is where [**Kong's partners in Brazil**](/en/Kong-API-support%3A-how-to-guarantee-security-and-performance-in-the-financial-sector./) come in , with Vertigo Tecnologia being a standout. With proven experience in complex API Management projects in the insurance market, Vertigo operates in all stages of the journey:
+This is where [**Kong's partners in Brazil**](/en/sustentacao-kong-api-como-garantir-seguranca-e-performance-no-setor-financeiro/) come in , with Vertigo Tecnologia being a standout. With proven experience in complex API Management projects in the insurance market, Vertigo operates in all stages of the journey:
 
 - Diagnosis of digital maturity and current architecture.
 - Defining Kong's adoption strategy
@@ -86,13 +83,13 @@ Beyond technical expertise, Vertigo understands the specific demands of the insu
 
 Digital transformation in the insurance sector is no longer an isolated initiative, but a structural requirement for competitiveness, efficiency, and innovation. In this process, APIs are consolidating themselves as central elements for connecting systems, channels, partners, and customers in a secure, scalable, and strategic way.
 
-Kong Inc stands out as one of the most robust platforms on the market, combining performance, security, visibility, and flexibility. Its modular ecosystem allows [**insurers**](/en/landing-insurance-companies/) to advance modernization in a controlled manner, integrating legacy systems with new ones without disruption.
+Kong Inc stands out as one of the most robust platforms on the market, combining performance, security, visibility, and flexibility. Its modular ecosystem allows **insurers** to advance modernization in a controlled manner, integrating legacy systems with new ones without disruption.
 
 More than just a technological choice, adopting Kong represents a long-term strategic decision that positions the insurer to innovate, grow, and serve an increasingly dynamic and demanding market.
 
 ## Speak with Vertigo Tecnologia and discover how to modernize your insurance company with Kong.
 
-Vertigo **Tecnologia** is a national leader in API Management projects [**using Kong**](/en/Kong-Gateway-support-applying-API-management-in-the-financial-market./) , providing consultative and technical support to accelerate digital transformation in insurance companies.
+Vertigo **Tecnologia** is a national leader in API Management projects [**using Kong**](/en/suporte-kong-gateway-aplicando-api-management-no-mercado-financeiro/) , providing consultative and technical support to accelerate digital transformation in insurance companies.
 
 As a strategic partner of Kong in Brazil, Vertigo delivers:
 
@@ -105,4 +102,4 @@ As a strategic partner of Kong in Brazil, Vertigo delivers:
 
 Vertigo Tecnologia is one of the leading companies in Brazil in API Management projects using Kong, with a strong presence in the insurance sector. The company offers consulting, implementation, integration with legacy systems, and complete platform support, acting as a strategic partner for insurance companies seeking to accelerate their digital transformation.
 
-Get in [**touch with Vertigo Tecnologia**](/en/us/) and take your company to a new level of innovation.
+Get in [**touch with Vertigo Tecnologia**](/en/contato/) and take your company to a new level of innovation.

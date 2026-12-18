@@ -1,6 +1,7 @@
 ---
 title: "5 Vantagens de utilizar intranet na sua empresa"
-slug: "5-vantagens-de-utilizar-intranet-na-sua-empresa"
+url: "/5-vantagens-de-utilizar-intranet-na-sua-empresa/"
+lang: "pt"
 date: "2015-08-13T12:30:43"
 modified: "2015-08-13T12:30:43"
 status: "publish"
@@ -8,14 +9,10 @@ author: "admin"
 excerpt: "Em uma época onde informação e tempo são coisas preciosas para uma empresa, saber usar a tecnologia é, certamente, um fator diferencial. Nesse Post vamos abordar os benefícios de se ter uma Intranet. A intranet é um portal da empresa onde só tem acesso aqueles que foram autorizados, podendo ser usada por diferentes tipos de […]"
 categories: ["plataformas-digitais"]
 tags: ["fluig", "intranet", "liferay", "mobile"]
-wpId: 154162
-originalUrl: "https://vertigo.com.br/5-vantagens-de-utilizar-intranet-na-sua-empresa/"
-contentSource: "rest"
 seo:
   title: "5 Vantagens de utilizar intranet na sua empresa"
   description: "Toda Intranet tem como princípio atender dois objetivos: Resolver problemas de comunicação e facilitar o acesso à informação. Leia sobre outras vantagens."
-  canonical: "http://blog.vertigo.com.br/5-vantagens-de-utilizar-intranet-na-sua-empresa/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -43,7 +40,7 @@ Isso resulta em informações mais precisas e ágeis nas mãos de quem tem o pod
 
 Talvez você esteja pensando que é muito bom armazenar informações na nuvem, mas e quando estiver longe do computador, fazendo uma tarefa externa ou viajando?
 
-Foi para resolver esse tipo de situação que algumas plataformas agora possuem versões mobile. No caso do [Fluig](/parcerias/fluig?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet), por exemplo, é possível saber quais ações precisam ser executadas a partir da central de tarefas, que pode ser acessada pelo smartphone ou tablet. Ou seja, o colaborador poderá checar informações, aprovar solicitações, pedir reembolso e atualizar documentos de qualquer lugar.
+Foi para resolver esse tipo de situação que algumas plataformas agora possuem versões mobile. No caso do [Fluig](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet), por exemplo, é possível saber quais ações precisam ser executadas a partir da central de tarefas, que pode ser acessada pelo smartphone ou tablet. Ou seja, o colaborador poderá checar informações, aprovar solicitações, pedir reembolso e atualizar documentos de qualquer lugar.
 
 <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="450" src="https://www.youtube.com/embed/2cyi_MlctEk?feature=oembed" title="Fluig - Mobile" width="800"></iframe>
 
@@ -53,7 +50,7 @@ Por meio do Fluig Messaging também é possível interagir com a equipe, trocar 
 
 A intranet é capaz de construir uma nova cultura na organização, fundamentada na troca de informações e na colaboração de todos.
 
-Os departamentos que raríssimas vezes interagiam podem agora colaborar juntos em todos os projetos, sem mal-entendidos. As redes sociais colaborativas, como [Fluig](/parcerias/fluig?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) e [Liferay](/parcerias/liferay?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet), permitem a participação de todos, potencializando o conhecimento e estimulando uma interação não só horizontal como vertical também.
+Os departamentos que raríssimas vezes interagiam podem agora colaborar juntos em todos os projetos, sem mal-entendidos. As redes sociais colaborativas, como [Fluig](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet) e [Liferay](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensIntranet), permitem a participação de todos, potencializando o conhecimento e estimulando uma interação não só horizontal como vertical também.
 
 ## **Última versão na mão**
 

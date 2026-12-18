@@ -1,6 +1,7 @@
 ---
 title: "DevOps – Os Benefícios de uma esteira de entregas contínuas"
-slug: "beneficios-de-ter-uma-esteira-de-entregas-continuas"
+url: "/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
+lang: "pt"
 date: "2018-07-11T15:07:42"
 modified: "2018-07-11T15:07:42"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Pipeline de projetos desafoga demandas das grandes empresas A necessidade de realizar entregas de alto impacto no menor tempo possível é praticamente uma exigência em diversos ramos do mercado e na TI não é diferente. Segundo o levantamento da State of DevOps de 2018, a maior motivação para adoção de DevOps é a necessidade de […]"
 categories: ["blog", "devops"]
 tags: ["beneficios-pipeline-devops", "esteira-de-entregas-continuas", "esteira-devops"]
-featuredImage: "/wp-content/uploads/2018/07/DevOps-Os-Beneficios.png"
-wpId: 2580
-originalUrl: "https://vertigo.com.br/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
-contentSource: "rest"
+featuredImage: "2018/07/DevOps-Os-Beneficios.png"
 seo:
   title: "DevOps - Os Benefícios de uma esteira de entregas contínuas"
   description: "“O mais rápido possível, de forma eficiente e segura! ”, isso te lembra alguma coisa? Profissionais de TI estão acostumados com essa frase. É grande a pressão no setor. Mas você sabia que não precisa ser assim? Os benefícios de DevOps sanam diversas dores desse setor. Confira em nosso quais são!"
   canonical: "https://vertigo.com.br/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
-  ogImage: "/wp-content/uploads/2018/07/DevOps-Os-Beneficios.png"
+  ogImage: "2018/07/DevOps-Os-Beneficios.png"
   robots: "index, follow"
 ---
 
@@ -26,7 +24,7 @@ A necessidade de realizar entregas de alto impacto no menor tempo possível é p
 
 Para cumprir estes desafios, sem perder agilidade no desenvolvimento, é evidente a necessidade de adotar uma esteira de entrega contínua (pipeline).
 
-Metodologias ágeis como DevOps, aliadas a [ferramentas similares ao Docker](/docker/), ajudam a produzir uma esteira de entrega contínua inerentemente portável e simpática à adoção de qualquer nova tecnologia ou linguagem de programação.
+Metodologias ágeis como DevOps, aliadas a [ferramentas similares ao Docker](/tag/docker/), ajudam a produzir uma esteira de entrega contínua inerentemente portável e simpática à adoção de qualquer nova tecnologia ou linguagem de programação.
 
 Esse conjunto de procedimentos otimiza os departamentos de tecnologia das empresas, que antes estavam sobrecarregadas com demandas de atualização dos sistemas, estabilidade e disponibilidade desses ambientes.
 
@@ -36,7 +34,7 @@ Veja benefícios que podem impactar de forma muito positiva seu negócio e capac
 
 A Right Scale – empresa de consultoria em TI – aponta o uso de tecnologias que otimizam o desenvolvimento de aplicações. O estudo aponta que a adoção de Docker cresceu 40%, em 2017, em relação ao ano anterior. Do total de entrevistados pela pesquisa, 96% utilizam algum tipo de nuvem. Os dados apontam uma movimentação do setor tecnológico para operar de uma maneira moderna. Ao que parece, a velha TI finalmente vem sendo abandonada. O gráfico abaixo mostra as motivações de empresas para a adoção de DevOps.
 
-![](/wp-content/uploads/2018/07/Beneficios-de-devops.png)
+
 
 A TI tradicional, burocrática e de alto custo, começa a dar lugar para formas mais rápidas, menos custosas e mais agradáveis de trabalhar. Como o gráfico acima demonstra, são várias dores que são sanadas com a adoção de DevOps. Essa maneira compreende um conjunto de práticas que, quando atuam em conjunto, são surpreendentes para toda a empresa e não apenas aos profissionais de tecnologia. Veja estes benefícios abaixo e surpreenda-se.
 
@@ -88,7 +86,7 @@ Como dissemos, diversas empresas estão adotando tecnologias que propiciem uma e
 
 O aprendizado não precisa terminar por aqui! Docker é uma ferramenta importantíssima para a implantação da prática DevOps! Em nosso material você confere o resultado da utilização de Docker em diversas empresas ao redor do mundo! **Basta clicar na imagem para baixar o seu material.**
 
-[![](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Cases Extraordinarios da Dockercon 2018 CTA](../../assets/img/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Até mais!
 

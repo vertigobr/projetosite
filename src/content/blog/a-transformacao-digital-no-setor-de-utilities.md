@@ -1,6 +1,7 @@
 ---
 title: "A Transformação Digital no setor de Utilities"
-slug: "a-transformacao-digital-no-setor-de-utilities"
+url: "/a-transformacao-digital-no-setor-de-utilities/"
+lang: "pt"
 date: "2021-08-10T11:43:07"
 modified: "2026-02-02T20:35:42"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Como causa e efeito da crise provocada pela pandemia da Covid-19, diversos mercados aceleraram seus processos de Transformação Digital em escala global. No Brasil, o setor de utilities, composto por serviços essenciais para sociedade como gás, energia e água, não foi diferente. O isolamento social provocou a necessidade de reinvenção das empresas que precisaram investir […]"
 categories: ["transformacao-digital"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/a-transformacao-digital-no-setor-de-utilities.png"
-wpId: 157021
-originalUrl: "https://vertigo.com.br/a-transformacao-digital-no-setor-de-utilities/"
-contentSource: "rest"
+featuredImage: "2026/02/a-transformacao-digital-no-setor-de-utilities.png"
 seo:
   title: "A Transformação Digital no setor de Utilities - Vertigo"
   description: "A Transformação Digital no setor de Utilities chegou para tornar o mercado mais competitivo. Leia o artigo e confira!"
   canonical: "https://vertigo.com.br/a-transformacao-digital-no-setor-de-utilities/"
-  ogImage: "/wp-content/uploads/2026/02/a-transformacao-digital-no-setor-de-utilities.png"
+  ogImage: "2026/02/a-transformacao-digital-no-setor-de-utilities.png"
   robots: "index, follow"
 ---
 
@@ -70,7 +68,7 @@ Integrar os diferentes canais de comunicação da sua empresa é um diferencial 
 
 Quando é necessário entrar em uma empresa de energia elétrica para emitir a segunda via da conta de luz, além de aplicativos mobile, também é provável que ao telefonar o sistema já identifique seus dados através de uma API que lê o seu número de telefone e faz a ponte com o cadastro.
 
-A Vertigo é [Platinum Service Partner Liferay](/vertigo-liferay-platinum/) e oferece as melhores soluções Omnichannel para entregar experiências incríveis em toda a jornada de atendimento ao cliente, através do [Liferay DXP](/project/5-maneiras-de-seguradoras-obterem-sucesso-atraves-do-liferay-dxp/).
+A Vertigo é [Platinum Service Partner Liferay](/vertigo-liferay-platinum/) e oferece as melhores soluções Omnichannel para entregar experiências incríveis em toda a jornada de atendimento ao cliente, através do [Liferay DXP](/materiais/).
 
 **Economia Compartilhada**
 

@@ -1,0 +1,49 @@
+---
+// Fundo da marca: varredura de luz sobre o gradiente Dark → Blue. Para capas e fechamentos.
+interface Props { class?: string; uid?: string }
+const { class: cls, uid = "bb" } = Astro.props;
+---
+<div class:list={["bb", cls]}>
+  <svg aria-hidden="true" viewBox="0 0 1000 563" preserveAspectRatio="xMinYMin slice">
+    <defs>
+      <linearGradient id={`${uid}b`} x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" style="stop-color:var(--vtg-dark)" />
+        <stop offset=".45" style="stop-color:var(--vtg-navy)" />
+        <stop offset=".78" style="stop-color:var(--vtg-blue)" />
+        <stop offset="1" style="stop-color:var(--blue-300)" />
+      </linearGradient>
+      <linearGradient id={`${uid}s`} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0">
+        <stop offset="0" style="stop-color:var(--vtg-light)" />
+        <stop offset=".1" style="stop-color:var(--blue-300)" />
+        <stop offset=".45" style="stop-color:var(--vtg-blue)" />
+        <stop offset=".95" style="stop-color:var(--vtg-navy)" />
+      </linearGradient>
+      <linearGradient id={`${uid}d`} gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="563">
+        <stop offset="0" style="stop-color:var(--vtg-navy);stop-opacity:0" />
+        <stop offset="1" style="stop-color:var(--vtg-navy);stop-opacity:.9" />
+      </linearGradient>
+      <linearGradient id={`${uid}t`} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="110">
+        <stop offset="0" style="stop-color:var(--blue-300);stop-opacity:.55" />
+        <stop offset=".55" style="stop-color:var(--blue-300);stop-opacity:.3" />
+        <stop offset="1" style="stop-color:var(--blue-300);stop-opacity:0" />
+      </linearGradient>
+      <radialGradient id={`${uid}r`} gradientUnits="userSpaceOnUse" cx="1000" cy="-300" r="1090">
+        <stop offset=".93" style="stop-color:var(--neutral-0)" />
+        <stop offset="1" style="stop-color:var(--neutral-0);stop-opacity:0" />
+      </radialGradient>
+      <mask id={`${uid}m`}><rect width="1000" height="563" fill={`url(#${uid}r)`} /></mask>
+    </defs>
+    <rect width="1000" height="563" fill={`url(#${uid}b)`} />
+    <g mask={`url(#${uid}m)`}>
+      <rect width="1000" height="563" fill={`url(#${uid}s)`} />
+      <rect width="1000" height="563" fill={`url(#${uid}d)`} />
+    </g>
+    <rect width="1000" height="110" fill={`url(#${uid}t)`} />
+  </svg>
+  <div class="bb-content"><slot /></div>
+</div>
+<style>
+  .bb { position: relative; overflow: hidden; background: var(--vtg-dark); }
+  .bb svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .bb-content { position: relative; height: 100%; }
+</style>

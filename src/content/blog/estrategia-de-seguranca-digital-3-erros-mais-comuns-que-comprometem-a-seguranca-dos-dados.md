@@ -1,6 +1,7 @@
 ---
 title: "Estratégia de Segurança Digital: 3 erros mais comuns que comprometem a segurança dos dados"
-slug: "estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados"
+url: "/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
+lang: "pt"
 date: "2022-03-30T15:31:29"
 modified: "2026-02-02T20:39:00"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "É preciso encarar o desafio de implementação da política de segurança digital com seriedade dentro de uma empresa. A estratégia DevSecOps está cada vez mais presente dentro do planejamento e estratégia para proteção de dados sigilosos. Dessa forma, ele é responsável por mitigar recursos ociosos e identificar limitações dentro da sua infraestrutura. A estratégia aumenta […]"
 categories: ["devsecops"]
 tags: ["devsecops", "hashicorp"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
-wpId: 160364
-originalUrl: "https://vertigo.com.br/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
-contentSource: "rest"
+featuredImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
 seo:
   title: "Estratégia de Segurança Digital: 3 erros mais comuns que comprometem a segurança dos dados  - Vertigo"
   description: "Segurança Digital: veja os 3 erros mais comuns que estão presentes em grandes empresas. Leia o blog e saiba mais."
   canonical: "https://vertigo.com.br/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados/"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
+  ogImage: "2026/02/estrategia-de-seguranca-digital-3-erros-mais-comuns-que-comprometem-a-seguranca-dos-dados.png"
   robots: "index, follow"
 ---
 
@@ -54,13 +52,12 @@ Neste [ebook](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecop
 
 Profissionais DevSecOps são responsáveis por implementar soluções bem fundamentadas e buscam ferramentas poderosas para ajudar nesse processo.
 
-Conheça as vantagens na implementação do [HashiCorp Vault](/parcerias/hashicorp/), presente nas soluções da Vertigo Tecnologia.
+Conheça as vantagens na implementação do [HashiCorp Vault](/parceiros/), presente nas soluções da Vertigo Tecnologia.
 
 Veja como os processos de segurança de uma empresa devem ser tratados com seriedade e planejados através de uma estratégia DevSecOps bem definida.
 
 Proteja os dados da sua empresa de hackers, [ataques ransomware](/devsecops-protecao-contra-ransomware/), fortaleça as barreiras de segurança para eliminar recursos ociosos e identificar limitações na sua infraestrutura.
 
-[![Ebook Segurança Digital DevSecOps](/wp-content/uploads/2022/03/Linkedin_Ad_Ebook-HashiCorp_30-03-22.png)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## Não custa lembrar: privacidade de dados agora é lei
 

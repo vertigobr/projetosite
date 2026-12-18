@@ -1,22 +1,19 @@
 ---
 title: "The advantages of Microservices architecture"
-slug: "as-vantagens-da-arquitetura-de-microsservicos"
+url: "/en/as-vantagens-da-arquitetura-de-microsservicos/"
+lang: "en"
 date: "2020-05-11T07:26:12"
 modified: "2020-05-11T07:26:12"
 status: "publish"
 author: "admin"
 excerpt: "Regardless of the sector you work in, you've already learned this or will soon: the era of monolithic service architectures is over. In other words, the time of a complex system where all business functions were implemented in a single process is gone. Therefore, as the need for greater agility takes priority, organizations of all […]"
 categories: ["microsservicos"]
-featuredImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
-wpId: 4716
-originalUrl: "https://vertigo.com.br/as-vantagens-da-arquitetura-de-microsservicos/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
 seo:
   title: "The advantages of Microservices architecture - Vertigo"
   description: "Regardless of the sector you work in, you've already learned this or will soon: the era of monolithic service architectures is over. In other words, the time of a complex system where all business functions were implemented in a single process is gone. Therefore, as the need for greater agility takes priority, organizations […]"
   canonical: "https://vertigo.com.br/en/as-vantagens-da-arquitetura-de-microsservicos/"
-  ogImage: "/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
+  ogImage: "2020/05/Vertigo-Post-Blog-Microservicos_Capa-1.png"
   robots: "index, follow"
 ---
 
@@ -32,15 +29,15 @@ Similarly, obsolete microservices can be removed from the stack more easily, whe
 
 ### **What is the purpose of microservices?**
 
-In the race to remain competitive, companies are increasingly adopting new IT methodologies: [Agile](/en/agile-software-development/) , [DevOps](/en/devops/) , continuous testing models, or some combination of these three. However, their monolithic IT structures simply cannot support these updates.
+In the race to remain competitive, companies are increasingly adopting new IT methodologies: Agile , [DevOps](/en/tag/devops/) , continuous testing models, or some combination of these three. However, their monolithic IT structures simply cannot support these updates.
 
 Thus, monolithic structures are more difficult to scale, update, and maintain, especially as a company grows and evolves. Furthermore, today's end users expect dynamic and consistent experiences across multiple devices. And to make this happen, organizations of all sizes are adopting a microservices architecture.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-1.png)
 
 ### **More opportunities for exclusive experiences.**
 
-Microservices break down each application into smaller, interconnected sets of services, reducing the time it takes for an IT department to build, maintain, and update each one. Therefore, this gives any development team more opportunities to customize these unique end-user experiences while still adhering to the tighter schedules required by release schedules. [Agile](/en/agile-software-development/).
+Microservices break down each application into smaller, interconnected sets of services, reducing the time it takes for an IT department to build, maintain, and update each one. Therefore, this gives any development team more opportunities to customize these unique end-user experiences while still adhering to the tighter schedules required by release schedules. Agile.
 
 ### **What are the benefits of microservices architecture?**
 
@@ -73,7 +70,7 @@ SOA stands for Service-Oriented Architecture – and microservices are also clea
 
 Microservices have been called "low-granularity SOA," which is therefore indicative of the similarities between the two architectures, as well as the lightweight and simplified nature of individual microservices.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos_Blog-Lk-copia-1-1024x618-1.png)
 
 ### **What are the advantages of microservices?**
 
@@ -102,7 +99,7 @@ An API gateway can serve as a single point of entry for the client into the syst
 
 All of this is conducted in a way that makes it seem like a universal point of contact with the application.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-03-1.png)
 
 ### **Are web services microservices?**
 
@@ -110,11 +107,11 @@ Microservices and web services are broadly similar, but their definitions differ
 
 On the other hand, microservice architecture is more about how the application is built and deployed – its form, not its function. Web services can be microservices and microservices can be web services, although this is not necessarily the case 100% of the time.
 
-![](/wp-content/uploads/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
+![](../../../assets/img/2020/05/Vertigo-Post-Blog-Microservicos-04-4.png)
 
 ### **What problems can arise when using microservices?**
 
-While microservices offer [DevOps](/en/devops/) greater autonomy and accountability, they also increase the complexity between systems and their practices. Therefore, teams accustomed to legacy systems and monolithic architectures can expect a certain amount of "culture shock."
+While microservices offer [DevOps](/en/tag/devops/) greater autonomy and accountability, they also increase the complexity between systems and their practices. Therefore, teams accustomed to legacy systems and monolithic architectures can expect a certain amount of "culture shock."
 
 Teams should expect greater complexity in discovery, as well as monitoring, testing, and service networking. Therefore, these teams are tasked with maintaining performance parity across each service and managing the flow of information throughout the enterprise. For example, these new or expanded duties include:
 
@@ -131,7 +128,7 @@ Therefore, the sooner teams become accustomed to the requirements of a microserv
 
 Microservices applications feature dozens, even hundreds, of separate components. They typically run under rapid production cycles and tight budgets. Therefore, rigid, centralized, and "black box" development methods simply don't offer the flexibility and adaptability that open source provides.
 
-Furthermore, because open-source solutions allow your applications to be modular from the start, they free up your [DevOps](/en/devops/) team to customize and extend your applications. Therefore, any team can develop the service, modifying the open-source code to fix or improve it. The result: greater opportunity for innovation and speed of resolution.
+Furthermore, because open-source solutions allow your applications to be modular from the start, they free up your [DevOps](/en/tag/devops/) team to customize and extend your applications. Therefore, any team can develop the service, modifying the open-source code to fix or improve it. The result: greater opportunity for innovation and speed of resolution.
 
 Want to know more?
-[Contact our consultants](/en/us/)They will definitely come up with a solution for you!
+[Contact our consultants](/en/contato/)They will definitely come up with a solution for you!

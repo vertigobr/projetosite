@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps: 5 passos para implementar"
-slug: "devsecops-5-passos-para-implementar"
+url: "/devsecops-5-passos-para-implementar/"
+lang: "pt"
 date: "2021-11-11T14:28:31"
 modified: "2026-02-02T20:38:00"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "No momento em que a pandemia fez grandes empresas repensarem as suas estratégias de negócio, muitas buscam implementar a cultura DevOps e DevSecOps, dentro da jornada de Transformação Digital. Neste processo, a preocupação com a segurança é um passo decisivo e determinante para o sucesso de toda operação. É nesta etapa que começamos a desbravar […]"
 categories: ["devsecops"]
 tags: ["devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-5-passos-para-implementar.png"
-wpId: 157748
-originalUrl: "https://vertigo.com.br/devsecops-5-passos-para-implementar/"
-contentSource: "rest"
+featuredImage: "2026/02/devsecops-5-passos-para-implementar.png"
 seo:
   title: "DevSecOps: 5 passos para implementar - Vertigo"
   description: "DevSecOps: Veja 5 passos para implementar de forma simples e eficiente. Leia a blog e saiba mais detalhes."
   canonical: "https://vertigo.com.br/devsecops-5-passos-para-implementar/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-5-passos-para-implementar.png"
+  ogImage: "2026/02/devsecops-5-passos-para-implementar.png"
   robots: "index, follow"
 ---
 
@@ -98,7 +96,7 @@ Sua empresa precisa desenvolver soluções baseadas em sólidos pilares de segur
 
 A Vertigo tem os melhores profissionais para a implantação da cultura DevSecOps, veja o nosso portfólio de serviços com o foco na segurança da sua empresa desde a etapa inicial.
 
-A [solução Vault](/parcerias/hashicorp/), da Hashicorp, possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais. Invista em segurança interna contínua e integrada e tenha ciclos de desenvolvimento e entrega curtos e frequentes, para obter melhores resultados.
+A [solução Vault](/parceiros/), da Hashicorp, possibilita a implementação de uma sólida política de acessos e permissões, além de criar chaves criptografadas para a proteção de dados confidenciais. Invista em segurança interna contínua e integrada e tenha ciclos de desenvolvimento e entrega curtos e frequentes, para obter melhores resultados.
 
 Entre em contato com o nosso time, realize a automação de segurança e a proteção dos seus dados através das nossas soluções. Teremos prazer em te ajudar a ser uma empresa mais segura e caminharmos juntos no processo de Transformação Digital para líderes inovadores!
 

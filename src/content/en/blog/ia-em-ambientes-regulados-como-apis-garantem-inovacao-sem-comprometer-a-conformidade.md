@@ -1,6 +1,7 @@
 ---
 title: "AI in regulated environments: how APIs ensure innovation without compromising compliance."
-slug: "ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade"
+url: "/en/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/"
+lang: "en"
 date: "2025-10-10T13:11:14"
 modified: "2025-10-10T13:11:14"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Artificial Intelligence is transforming how institutions operate, make decisions, and innovate. However, when we talk about AI in regulated environments, the challenge goes far beyond technology. Legal requirements, data governance, and the need to protect sensitive information without slowing down innovation come into play. Sectors such as finance, healthcare, insurance, and government face a dilemma: […]"
 categories: ["apis", "ia"]
 tags: ["api", "ia", "inteligencia-artificial"]
-featuredImage: "/wp-content/uploads/2025/10/IA-em-ambientes-regulados.jpg"
+featuredImage: "2025/10/IA-em-ambientes-regulados.jpg"
 featuredImageAlt: "IA em ambientes regulamentados"
-wpId: 166208
-originalUrl: "https://vertigo.com.br/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "AI in regulated environments: how APIs ensure innovation without compromising compliance - Vertigo"
   description: "AI in regulated environments requires a balance of innovation. See how APIs ensure security, traceability, and operational efficiency."
   canonical: "https://vertigo.com.br/en/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/"
-  ogImage: "/wp-content/uploads/2025/10/IA-em-ambientes-regulados.jpg"
+  ogImage: "2025/10/IA-em-ambientes-regulados.jpg"
   robots: "index, follow"
 ---
 
@@ -49,7 +46,7 @@ Furthermore, legacy systems and weak integrations reduce responsiveness and dela
 ### **Integrating AI into regulated environments with secure APIs.**
 
 This is where APIs take on a strategic role.
-They standardize and control the [**data access**](/en/DevSecOps%3A-How-can-public-agencies-protect-their-cloud-infrastructure/), creating an auditable channel between AI systems and models.
+They standardize and control the [**data access**](/en/devsecops-como-orgaos-publicos-podem-proteger-suas-infraestruturas-na-nuvem/), creating an auditable channel between AI systems and models.
 
 With centralized authentication, versioning, and logs, it's possible to ensure that AI uses only authorized information, with complete traceability—something essential in sectors that depend on trust and compliance.
 
@@ -66,7 +63,7 @@ With APIs mediating access to clinical databases, the entire workflow remains se
 
 ### **AI in regulated environments for fraud detection.**
 
-No [**financial and insurance sector**](/en/Risks-and-complexity-in-the-financial-and-insurance-sector/)AI is already a key ally in the fight against fraud.
+No **financial and insurance sector**AI is already a key ally in the fight against fraud.
 Machine learning-based systems analyze thousands of transactions in real time, identifying suspicious patterns and preventing losses before they occur.
 When these solutions are integrated with secure APIs, the model learns continuously without exposing sensitive data, maintaining compliance with the LGPD (Brazilian General Data Protection Law) and other privacy regulations.
 
@@ -147,4 +144,4 @@ With the right APIs, governance ceases to be an obstacle and becomes a bridge be
 Organizations that adopt this vision build a sustainable competitive advantage based on trust, transparency, and data security.
 This is how Artificial Intelligence establishes itself as a strategic ally, not only for efficiency but also for credibility.
 
-Get in touch with the [**Vertigo Tecnologia team**](/en/us/) and discover how to apply AI in regulated environments in a safe, scalable, and fully compliant way.
+Get in touch with the [**Vertigo Tecnologia team**](/en/contato/) and discover how to apply AI in regulated environments in a safe, scalable, and fully compliant way.

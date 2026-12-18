@@ -1,6 +1,7 @@
 ---
 title: "Summary of DockerCon 2017 – Perspective of a Brazilian Consulting Partner"
-slug: "resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro"
+url: "/en/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro/"
+lang: "en"
 date: "2017-11-06T17:47:28"
 modified: "2026-02-02T20:42:47"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "We're back to Vertigo Technology After a week in Copenhagen, Denmark, where the European edition of DockerCon took place, our teams received two backpacks full of goodies and stickers, much to their delight. Personally, I was a little worried that DockerCon EU wouldn't bring many new things, but since Vertigo didn't attend the American DockerCon […]"
 categories: ["devops"]
 tags: ["docker"]
-featuredImage: "/wp-content/uploads/2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
-wpId: 1674
-originalUrl: "https://vertigo.com.br/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
 seo:
   title: "Summary of DockerCon 2017 - Perspective of a Brazilian Consulting Partner - Vertigo"
   description: "We're back at Vertigo Tecnologia after a week in Copenhagen, Denmark, where the European edition of DockerCon took place. Two backpacks full of goodies and stickers delighted our teams. Personally, I was a little worried that DockerCon EU wouldn't bring many new things, but since Vertigo didn't attend the American DockerCon (in Austin), we went […]"
   canonical: "https://vertigo.com.br/en/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro/"
-  ogImage: "/wp-content/uploads/2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
+  ogImage: "2026/02/resumo-da-dockercon-2017-visao-de-um-consulting-partner-brasileiro.jpg"
   robots: "index, follow"
 ---
 
@@ -30,7 +27,7 @@ I'm sharing our findings here.
 DockerCon took place over two days of simultaneous talks covering diverse areas of knowledge. The content was so rich that my company, Vertigo Tecnologia, sent two people – and even then, the choice was always difficult.
 As interesting as the lectures on the two main days of the event were the... *summit* (exclusive events that took place before and after DockerCon) – *Organizer Summit* (for the organizers of *meetups* in the world), *Enterprise Summit* (for those interested in deploying Docker EE with the MTA strategy, which we will discuss later) and *Moby Summit* (for those interested in the ecosystem of open-source projects that comprise or revolve around Docker).
 In addition to the lectures and summits, we also had... *Hallway Tracks* – scheduled one-on-one or group meetings to discuss topics suggested by the participants themselves. It was at a Hallway Track that I was able to speak personally with the director of MetLife, Jeff Murr, about his ambitious initiative to modernize traditional Java/JEE applications, which I will discuss later.
-![](/wp-content/uploads/2017/11/docker_2-768x577-1.jpg)
+![](../../../assets/img/2017/11/docker_2-768x577-1.jpg)
 
 ## A DockerCon “Enterprise”…
 
@@ -56,7 +53,7 @@ Several "stars" of the Docker universe were present, showcasing their successful
 I always hope that the Exhibition Hall will give me the opportunity to learn more about the products that make up the immense ecosystem of container solutions, both as a potential customer and as a potential partner/reseller/representative in Brazil. However, the Hall functions more as a distribution center for giveaways and raffles of toys and drones. Red Hat was the red hat factory, jFrog was the cafeteria, Sysdig distributed Legos and Drones, the rest were shirt manufacturers. The discussions we managed to have with vendors about their products were very superficial and rushed – not to mention that there was nothing new there.
 At every DockerCon it's like this: the people who know what they're doing aren't in the Exhibit Hall – they're out there giving talks.
 
-![](/wp-content/uploads/2017/11/docker_3-768x577-1.jpg)
+
 
 ## The News
 
@@ -86,7 +83,7 @@ With an MTA proof of concept, it's possible to migrate a traditional application
 Docker Captains are a group of Docker experts with a well-known dedication to the developer community, a title bestowed upon them by Docker itself. With extensive field experience and independent vendor perspectives, any opportunity to speak with a Docker Captain is always rich in information and experience.
 Several Captains were available for direct conversations on the Hallway Track. I had the pleasure of speaking directly with @chanwit, @jeffmur, @spiddy, and @bretfisher – in all cases, this interaction was more fruitful than the talks I missed at the same time.
 
-![](/wp-content/uploads/2017/11/docker_4-768x577-1.jpg)
+
 
 ## Case Studies
 
@@ -99,6 +96,6 @@ A new certification for Docker professionals was launched at DockerCon EU, and i
 Of course I wouldn't miss this chance!
 It wasn't easy (the test requires knowledge of Docker's internal mechanisms, Swarm Mode, and Docker EE components), but Docker provided a study guide that was sufficient.
 
-![](/wp-content/uploads/2017/11/docker_6-768x593-1.jpg)
+
 
 New, more demanding certifications will be launched in the future, but this is certainly a good start for those who want to stand out in the market.

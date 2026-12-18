@@ -1,6 +1,7 @@
 ---
 title: "Containerização: 6 erros comuns de segurança"
-slug: "containerizacao-6-erros-comuns-de-seguranca"
+url: "/containerizacao-6-erros-comuns-de-seguranca/"
+lang: "pt"
 date: "2021-09-21T11:32:12"
 modified: "2021-09-21T11:32:12"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Muitas empresas realizam a containerização das suas aplicações transferindo os dados do projeto para infraestruturas em nuvem. Este processo, depende de containers que empacotam o código para que as aplicações sejam executadas, durante a migração de um ambiente para outro. Estruturas containerizadas, como as soluções Docker, tornam o processo de distribuição de permissões de acesso […]"
 categories: ["containers", "devops", "dockeree", "kubernetes"]
 tags: ["devops", "docker", "kubernetes", "orquestracao-de-containers"]
-featuredImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+featuredImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
 featuredImageAlt: "6 erros na containerização"
-wpId: 157299
-originalUrl: "https://vertigo.com.br/containerizacao-6-erros-comuns-de-seguranca/"
-contentSource: "rest"
 seo:
   title: "Containerização: 6 erros comuns de segurança - Vertigo"
   description: "Containerização: veja os 6 erros mais comuns de segurança ao adotar a estratégia. Leia o nosso blog e fique por dentro do melhor conteúdo."
   canonical: "https://vertigo.com.br/containerizacao-6-erros-comuns-de-seguranca/"
-  ogImage: "/wp-content/uploads/2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
+  ogImage: "2021/09/BLOG_ImgDestaque_ContainerizacaoErros_21-09-21.png"
   robots: "index, follow"
 ---
 
@@ -92,7 +90,7 @@ Antes de implementar um container, é necessário avaliar se a imagem dele é de
 
 A Vertigo é parceira de empresas do setor público e privado, sendo o braço direito de líderes inovadores que buscam implementar a Transformação Digital e se destacar no competitivo mercado de tecnologias.
 
-Através dos nossos parceiros estratégicos [Docker](/parcerias/docker/) e [Weaveworks](/parcerias/weaveworks/), o processo de containerização de aplicações pode ser implementada com máxima eficiência por profissionais capacitados e experientes na [filosofia DevOps](/indice-de-maturidade-devops/).
+Através dos nossos parceiros estratégicos [Docker](/parceiros/) e [Weaveworks](/parceiros/), o processo de containerização de aplicações pode ser implementada com máxima eficiência por profissionais capacitados e experientes na filosofia DevOps.
 
 Entre em contato com nosso time comercial. Teremos o prazer em tornar as suas aplicações mais seguras e fazer a sua empresa se destacar em meio a concorrência.
 

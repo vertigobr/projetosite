@@ -1,6 +1,7 @@
 ---
 title: "The main steps to automate software release management."
-slug: "as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software"
+url: "/en/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
+lang: "en"
 date: "2020-12-18T17:36:07"
 modified: "2020-12-18T17:36:07"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Software developers face the difficult task of making decisions based on data that is often incomplete. Depending on the organization, there may be several different roles (such as software engineers, infrastructure operators, and sometimes legal authorities within the company) involved in the decision to release or not release software, complicating the process. These roles are […]"
 categories: ["desenvolvimento-de-software"]
 tags: ["cloud-native", "desenvolvimento-de-software", "produtos-digitais", "slo", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2020/12/gerenciamento-releases-software.png"
-wpId: 5406
-originalUrl: "https://vertigo.com.br/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2020/12/gerenciamento-releases-software.png"
 seo:
   title: "The main steps to automate software release management - Vertigo"
   description: "Several questions arise when the risk of a new software release is assessed, and efforts are made to make this process more transparent and measurable."
   canonical: "https://vertigo.com.br/en/as-principais-etapas-para-automatizar-gerenciamento-de-releases-de-software/"
-  ogImage: "/wp-content/uploads/2020/12/gerenciamento-releases-software.png"
+  ogImage: "2020/12/gerenciamento-releases-software.png"
   robots: "index, follow"
 ---
 
@@ -89,10 +86,10 @@ Establishing monitoring definitions in pre-production allows for a safe and robu
 When agile methodologies are adopted, agility generally stops the moment the application reaches the final stage of development. However, the software provides no value until it is in production.
 Organizations cannot truly claim to be agile until they apply the principles and practices for the release and operations management process. The indicated approach is designed to make release management an integral part of the delivery process, ensuring that software is production-ready from the start of the project, so that releases become frequent, reliable, and low-risk.
 We have an agile development team for customized, containerized, and secure digital products, from planning to support. Count on our expertise to create incredible digital products. Leave the planning, execution, and support of your application to us, and achieve the full potential your project needs!
-[Talk to our experts](/en/us/) and achieve much more secure and effective deployments of customized applications.
+[Talk to our experts](/en/contato/) and achieve much more secure and effective deployments of customized applications.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-[![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)](/en/cloud-native-assessment/)
+![cloud native quadrado](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

@@ -1,6 +1,7 @@
 ---
 title: "DevSecOps no desenvolvimento de APIs: 4 dicas de segurança digital para sua aplicação"
-slug: "devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao"
+url: "/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/"
+lang: "pt"
 date: "2023-01-17T10:52:26"
 modified: "2026-02-02T20:38:12"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Sua empresa implementa práticas DevSecOps no desenvolvimento de APIs? Quando falamos de segurança digital, os desenvolvedores precisam adotar diversas condutas para que as aplicações sejam confiáveis e com menor risco de exploração de exploits. Utilizar práticas de segurança pautadas na cultura DevSecOps, otimizam o andamento do projeto desde o início do seu desenvolvimento, durante o […]"
 categories: ["apis", "devops", "devsecops", "hashicorp", "seguranca-digital"]
 tags: ["apis", "devops", "devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
-wpId: 161641
-originalUrl: "https://vertigo.com.br/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/"
-contentSource: "rest"
+featuredImage: "2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
 seo:
   title: "DevSecOps no desenvolvimento de APIs: 4 dicas de segurança digital para sua aplicação - Vertigo"
   description: "Veja como o DevSecOps é importante para a segurança da suas APIs. Implemente uma maior segurança digital hoje mesmo. Leia mais!"
   canonical: "https://vertigo.com.br/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao/"
-  ogImage: "/wp-content/uploads/2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
+  ogImage: "2026/02/devsecops-no-desenvolvimento-de-apis-4-dicas-de-seguranca-digital-para-sua-aplicacao.png"
   robots: "index, follow"
 ---
 
@@ -28,7 +26,7 @@ Veja a seguir algumas dicas que podem ajudar a sua empresa a implementar uma est
 
 ## DevSecOps: o que ele resolve?
 
-O DevSecOps torna a preocupação com segurança o pilar principal para o desenvolvimento de aplicações e [integração de APIs](/parcerias/veecode-platform/) dentro da empresa.
+O DevSecOps torna a preocupação com segurança o pilar principal para o desenvolvimento de aplicações e [integração de APIs](/parceiros/) dentro da empresa.
 
 Antes de mais nada, precisamos entender que o DevSecOps não é uma ferramenta ou um software, trata-se de uma cultura que surgiu com base no DevOps, sendo uma associada a outra e que engloba diversas áreas.
 
@@ -36,7 +34,6 @@ Sendo assim, as equipes que antes trabalhavam separadas agora operam de maneira 
 
 Dessa forma, é possível que todos os envolvidos no projeto estejam alinhados e considerem a segurança seja a prioridade máxima na empresa.
 
-[![](/wp-content/uploads/2023/01/Como-reduzir-custos-na-nuvem-e-manter-sua-empresa-segura-com-DevSecOps_BANNER_INTERNO.jpg)](https://materiais.vertigo.com.br/ebook-empresa-segura-com-devsecops-hashicorp)
 
 ## DevSecOps para APIs
 
@@ -60,7 +57,7 @@ Assim, a empresa terá uma base para criação de estratégias DevSecOps que pod
 
 ### 3 – Utilize soluções DevSecOps
 
-Através de poderosas ferramentas, implementar o DevSecOps fica muito mais simples. O [HashiCorp Vault](/parcerias/hashicorp/), presente nas soluções da Vertigo Tecnologia, é uma excelente opção para quem deseja aumentar o nível de segurança.
+Através de poderosas ferramentas, implementar o DevSecOps fica muito mais simples. O [HashiCorp Vault](/parceiros/), presente nas soluções da Vertigo Tecnologia, é uma excelente opção para quem deseja aumentar o nível de segurança.
 
 Ter um controle de acesso a senhas com políticas de segurança rígidas, é um dos principais recursos das soluções da HashiCorp.
 

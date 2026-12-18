@@ -1,6 +1,7 @@
 ---
 title: "How to optimize your journey to the cloud with VeeCode Platform and Kong Gateway."
-slug: "jornada-para-nuvem-com-veecode-platform-e-kong-gateway"
+url: "/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
+lang: "en"
 date: "2024-06-19T10:11:05"
 modified: "2026-02-02T20:40:05"
 status: "publish"
@@ -8,20 +9,16 @@ author: "admin"
 excerpt: "Digital transformation is a necessity for modern organizations that wish to remain competitive. In this context, the use of APIs (Application Programming Interfaces) becomes essential for the integration and automation of processes. Kong Gateway, together with the VeeCode Platform , offers a robust solution for managing and optimizing APIs, facilitating the implementation of APIOps practices […]"
 categories: ["apis", "cloud-native"]
 tags: ["api", "cloud-native", "platform-engineering"]
-featuredImage: "/wp-content/uploads/2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
-wpId: 163496
-originalUrl: "https://vertigo.com.br/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
 seo:
   title: "How to Optimize Your Journey to the Cloud with VeeCode Platform and Kong Gateway - Vertigo"
   description: "Learn how your company can optimize its journey to the cloud with VeeCode Platform and Kong Gateway. Read more on our blog."
   canonical: "https://vertigo.com.br/en/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
-  ogImage: "/wp-content/uploads/2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
+  ogImage: "2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
   robots: "index, follow"
 ---
 
-Digital transformation is a necessity for modern organizations that wish to remain competitive. In this context, the use of APIs (Application Programming Interfaces) becomes essential for the integration and automation of processes. Kong Gateway, together with the **[VeeCode Platform](/en/Veecode-platform/)** , offers a robust solution for managing and optimizing APIs, facilitating the implementation of APIOps practices and ensuring security and efficiency in development.
+Digital transformation is a necessity for modern organizations that wish to remain competitive. In this context, the use of APIs (Application Programming Interfaces) becomes essential for the integration and automation of processes. Kong Gateway, together with the **[VeeCode Platform](/en/veecode-platform/)** , offers a robust solution for managing and optimizing APIs, facilitating the implementation of APIOps practices and ensuring security and efficiency in development.
 
 Therefore, check out [**our ebook**](https://materiais.vertigo.com.br/ebook-como-otimizar-sua-jornada-para-a-nuvem-com-veecode-platform-e-kong-gateway) "How to Optimize Your Journey to the Cloud with VeeCode Platform and Kong Gateway" and learn how your company can benefit from platform engineering technology.
 
@@ -83,7 +80,7 @@ Security is a critical aspect of API management, as APIs often expose sensitive 
 
 ### **What is Platform Engineering?**
 
-[**Platform engineering**](/en/Why-use-platform-engineering/) is an approach that aims to create an efficient and automated technological infrastructure to support software development and operation. This discipline involves creating internal platforms that provide tools, services, and standards for developers, facilitating continuous delivery and management of complex systems.
+[**Platform engineering**](/en/porque-utilizar-uma-platform-engineering/) is an approach that aims to create an efficient and automated technological infrastructure to support software development and operation. This discipline involves creating internal platforms that provide tools, services, and standards for developers, facilitating continuous delivery and management of complex systems.
 
 ### **Benefits of Platform Engineering**
 
@@ -101,7 +98,7 @@ VeeCode Platform utilizes Backstage, an open-source tool developed by Spotify, t
 
 ### **APIOps Automation**
 
-The VeeCode Platform simplifies the adoption of APIOps, allowing teams to implement DevOps practices in API development and management without facing significant learning curves. With integrated tools such as Argo CD, Prometheus, and Grafana, the platform offers a complete solution for continuous delivery and **[API monitoring](/en/5-questions-to-ask-your-API-gateway/)**.
+The VeeCode Platform simplifies the adoption of APIOps, allowing teams to implement DevOps practices in API development and management without facing significant learning curves. With integrated tools such as Argo CD, Prometheus, and Grafana, the platform offers a complete solution for continuous delivery and **[API monitoring](/en/5-perguntas-para-fazer-ao-seu-gateway-de-api/)**.
 
 ## **Examples of Use Cases**
 
@@ -111,7 +108,7 @@ Technology companies can use the VeeCode Platform to accelerate the development 
 
 ### **Financial sector**
 
-In the financial sector, security and compliance are critical. The VeeCode Platform, with its advanced security and access control features, ensures that **[APIs](/en/5-questions-to-ask-your-API-gateway/)** are protected against threats, while facilitating integration with legacy systems and new services.
+In the financial sector, security and compliance are critical. The VeeCode Platform, with its advanced security and access control features, ensures that **[APIs](/en/5-perguntas-para-fazer-ao-seu-gateway-de-api/)** are protected against threats, while facilitating integration with legacy systems and new services.
 
 ### **Health and Biotechnology**
 
@@ -123,4 +120,4 @@ Managing APIs effectively is crucial for successful digital transformation. With
 
 The VeeCode Platform not only simplifies the adoption of Kong Gateway, but also provides a complete solution for API management, from creation to security and monitoring. This allows development teams to focus on what really matters: delivering business value.
 
-To learn more about how the VeeCode Platform can help your organization achieve excellence in API management, contact **[us](/en/us/)** and discover all the possibilities our platform has to offer.
+To learn more about how the VeeCode Platform can help your organization achieve excellence in API management, contact **[us](/en/contato/)** and discover all the possibilities our platform has to offer.

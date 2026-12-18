@@ -1,24 +1,14 @@
 ---
+import PageHero from "../ds/PageHero.astro";
+import Button from "../ds/Button.astro";
+import Icon from "../ds/Icon.astro";
 import { homeOf } from "../../lib/home";
+import Logo from "../ds/Logo.astro";
+import { site } from "../../data/site";
 import { langOf } from "../../lib/i18n";
-const home = homeOf(langOf(Astro.url));
-const { hero } = home;
+const { hero } = homeOf(langOf(Astro.url));
 ---
-<section class="hero" style={`--img:url('${hero.image}')`}>
-  <div class="container inner">
-    <h1 class="t-display" data-anim="fadeInUp" data-delay="300">{hero.title}</h1>
-    <p data-anim="fadeInUp" data-delay="350">{hero.subtitle}</p>
-    <div data-anim="fadeInUp" data-delay="375"><a class="btn btn-primary" href={hero.cta.href}>{hero.cta.label}</a></div>
-  </div>
-</section>
-<style>
-  .hero { position: relative; isolation: isolate; min-height: 550px; display: flex; align-items: center; background: var(--vt-ink) var(--img) center / cover no-repeat; color: var(--vt-white); }
-  .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(16 24 32 / .5); } /* overlay do Elementor */
-  .inner { padding-left: 24px; }
-  h1 { margin: 0 0 20px; }
-  p { font-size: var(--fs-large); line-height: 1.4; max-width: 440px; margin: 0 0 24px; }
-  @media (max-width: 767px) {
-    .hero { min-height: 548px; background-position: 60% center; text-align: center; }
-    .inner { padding-left: var(--vt-gutter); display: flex; flex-direction: column; align-items: center; }
-  }
-</style>
+<PageHero title={hero.title} lead={hero.subtitle}>
+  <div slot="before"><Logo variant="color-dark" tagline height={64} alt={`${site.name} — ${site.tagline}`} /></div>
+  <div><Button href={hero.cta.href} size="lg"><Icon slot="right" name="arrow_forward" size={20} />{hero.cta.label}</Button></div>
+</PageHero>

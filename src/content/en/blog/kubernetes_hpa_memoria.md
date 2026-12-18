@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes: Configuring the HPA with CPU and memory limits"
-slug: "kubernetes_hpa_memoria"
+url: "/en/kubernetes_hpa_memoria/"
+lang: "en"
 date: "2023-05-15T16:07:26"
 modified: "2026-02-02T20:40:34"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "Managing resources is an important step in ensuring applications function properly. When we define CPU and memory limits within an application that uses Kubernetes clusters , we achieve operational gains, greater stability, and reduced costs. See below for the importance of intelligent resource management and the benefits of configuring the HPA with CPU and memory […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes_hpa_memoria.png"
-wpId: 162048
-originalUrl: "https://vertigo.com.br/kubernetes_hpa_memoria/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/kubernetes_hpa_memoria.png"
 seo:
   title: "Kubernetes: Configuring the HPA with CPU and memory limits - Vertigo"
   description: "Kubernetes: Learn how to configure HPA with memory limits and get the best performance for your applications."
   canonical: "https://vertigo.com.br/en/kubernetes_hpa_memoria/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes_hpa_memoria.png"
+  ogImage: "2026/02/kubernetes_hpa_memoria.png"
   robots: "index, follow"
 ---
 
 Managing resources is an important step in ensuring applications function properly.
 
-When we define CPU and memory limits within an application that uses [Kubernetes](/en/Veecode-platform/) clusters , we achieve operational gains, greater stability, and reduced costs.
+When we define CPU and memory limits within an application that uses [Kubernetes](/en/veecode-platform/) clusters , we achieve operational gains, greater stability, and reduced costs.
 
 See below for the importance of intelligent resource management and the benefits of configuring the HPA with CPU and memory limits.
 
@@ -141,7 +138,7 @@ We recommend that you apply these principles and techniques to your Kubernetes d
 
 ## Do you want to use Kubernetes in your company?
 
-Vertigo, a strategic partner to [major companies](/en/partnerships/) for over two decades, understands the importance of observability in the process of building projects in successful business models. A container orchestration solution like [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) can offer numerous advantages to your company.
+Vertigo, a strategic partner to [major companies](/en/parceiros/) for over two decades, understands the importance of observability in the process of building projects in successful business models. A container orchestration solution like [Kubernetes](https://materiais.vertigo.com.br/ebook-kubernetes) can offer numerous advantages to your company.
 
 By using Kubernetes, it's possible to automate the deployment, scaling, and management of containerized applications, ensuring your applications are always available and performing at a high level. By leveraging Kubernetes solutions offered by partners like Docker and Weaveworks, Vertigo can help your company achieve a successful digital transformation.
 
@@ -151,4 +148,4 @@ It's also highly portable, meaning you can run your applications on different cl
 
 *This article was written by our DevOps Analyst, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-1.png)
+

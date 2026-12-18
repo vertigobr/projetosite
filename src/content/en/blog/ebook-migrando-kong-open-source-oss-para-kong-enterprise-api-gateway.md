@@ -1,6 +1,7 @@
 ---
 title: "eBook – Migrating Kong Open Source (OSS) to Kong Enterprise API Gateway"
-slug: "ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway"
+url: "/en/ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway/"
+lang: "en"
 date: "2024-10-24T09:57:45"
 modified: "2024-10-24T09:57:45"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Kong API Gateway is an open source API management platform that acts as an intermediary for API requests between clients (such as mobile or web applications) and APIs. It is designed to optimize and manage API traffic, offering a range of features to improve the security, performance, and scalability of applications. This ebook is a […]"
 categories: ["apis", "kong", "kubernetes"]
 tags: ["api", "kong", "kubernetes"]
-featuredImage: "/wp-content/uploads/2024/10/Blog-migrando-kong-open-source.webp"
+featuredImage: "2024/10/Blog-migrando-kong-open-source.webp"
 featuredImageAlt: "Migrando Kong Open Source"
-wpId: 165242
-originalUrl: "https://vertigo.com.br/ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "eBook - Migrating Kong Open Source (OSS) to Kong Enterprise API Gateway - Vertigo"
   description: "Learn how to migrate from Kong Open Source to Kong Enterprise and explore the advantages, new plugins, and features for a robust API Gateway."
   canonical: "https://vertigo.com.br/en/ebook-migrando-kong-open-source-oss-para-kong-enterprise-api-gateway/"
-  ogImage: "/wp-content/uploads/2024/10/Blog-migrando-kong-open-source.webp"
+  ogImage: "2024/10/Blog-migrando-kong-open-source.webp"
   robots: "index, follow"
 ---
 
@@ -34,7 +31,6 @@ In this way, we explore crucial aspects such as configuration, migration, and po
 
 We thank Kong Inc. for creating the original content that made this translation possible. We will explore how to migrate an installed system from OSS to Enterprise.
 
-[![APIops Banner](/wp-content/uploads/2024/10/banner_-APIOps-automatizando-o-ciclo-de-vida-de-APIs.webp)](https://materiais.vertigo.com.br/ebook-apiops)
 
 ## **2 - Why Kong Gateway Enterprise?**
 
@@ -76,7 +72,6 @@ The overall Kong migration process basically boils down to updating the current 
 
 When using a database, migrating changes to it is automated via a set of "kong migrations" commands, discussed in the final section of this article.
 
-[![How do I deploy an API Gateway in a Kubernetes cluster?](/wp-content/uploads/2024/10/Banner_Como-implantar-um-Gateway-de-API-em-um-cluster-Kubernetes.png)](https://materiais.vertigo.com.br/ebook-como-implantar-um-gateway-de-api-em-um-cluster-kubernetes)
 
 ## **4 – Installing and Migrating Kong OSS to Kong Enterprise**
 
@@ -214,7 +209,7 @@ curl -I -X GET http://localhost:8000/mock
 
 At this point, you should have a fully functional Kong OSS Gateway instance running, with a sample route and service. This creates a baseline environment to ensure that, after the migration to Enterprise is complete, we still have a working route.
 
-[![The difference between API Gateways and Service Mesh\_BANNER\_INTERNO](/wp-content/uploads/2024/10/A-diferenca-entre-Gateways-de-API-e-Service-Mesh_BANNER_INTERNO.webp)](https://materiais.vertigo.com.br/ebook-a-diferenca-entre-gateways-de-api-e-service-mesh)
+[![The difference between API Gateways and Service Mesh\_BANNER\_INTERNO](../../../assets/img/2024/10/A-diferenca-entre-Gateways-de-API-e-Service-Mesh_BANNER_INTERNO.webp)](https://materiais.vertigo.com.br/ebook-a-diferenca-entre-gateways-de-api-e-service-mesh)
 
 ## **6 – Migration to Enterprise**
 
@@ -279,7 +274,6 @@ curl -X GET http://localhost:8001/services/example\_service/routes | jq
 
 curl -I -X GET [http://localhost:8000/mock](http://localhost:8000/mock)
 
-[![Migrating Kong Open Source (OSS) to Kong Enterprise API Gateway](/wp-content/uploads/2024/10/Banner_Migrando-Kong-Open-Source-OSS-para-Kong-Enterprise-API-Gateway.webp)](https://materiais.vertigo.com.br/ebook-migrando-para-kong-enterprise-api-gateway)
 
 ## **7 - Conclusion**
 
@@ -289,4 +283,4 @@ Try this exercise on a simple virtual machine today, or contact Kong to discuss 
 
 *This ebook is a translation of the* [*original article*](https://konghq.com/blog/engineering/how-and-why-to-migrate-from-kong-open-source-to-kong-enterprise-api-gateway) *written by the Kong team.*
 
-*To access other Kong content and implement API integration within your company, contact the Vertigo Tecnologia* [*technical team*](/en/us/) *. We're ready to help!*
+*To access other Kong content and implement API integration within your company, contact the Vertigo Tecnologia* [*technical team*](/en/contato/) *. We're ready to help!*

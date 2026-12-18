@@ -1,6 +1,7 @@
 ---
 title: "How to use custom metrics in Kubernetes Horizontal Pod Autoscaler (HPA)"
-slug: "como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes"
+url: "/en/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
+lang: "en"
 date: "2023-05-08T15:54:41"
 modified: "2026-02-02T20:37:30"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Custom metrics are user defined performance indicators that extend the standard resource metrics (e.g., CPU and memory) supported by the Horizontal Pod Autoscaler (HPA) in Kubernetes. By default, HPA bases its scaling decisions on pod resource requests, which represent the minimum resources required for the pod to run. However, this approach may not be ideal […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
-wpId: 162035
-originalUrl: "https://vertigo.com.br/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
 seo:
   title: "How to use custom metrics in Kubernetes Horizontal Pod Autoscaler (HPA) - Vertigo"
   description: "Learn how to use custom metrics in Kubernetes' Horizontal Pod Autoscaler (HPA). Read more on our blog."
   canonical: "https://vertigo.com.br/en/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes/"
-  ogImage: "/wp-content/uploads/2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
+  ogImage: "2026/02/como-utilizar-metricas-personalizadas-no-horizontal-pod-autoscaler-hpa-do-kubernetes.png"
   robots: "index, follow"
 ---
 
@@ -31,7 +28,7 @@ Custom metrics enable more granular and application-specific automated scaling d
 
 ## Why are custom Kubernetes metrics necessary?
 
-[While the metrics that Kubernetes](/en/Kubernetes-solutions-with-Mirantis/) provides by default , such as CPU and memory usage based on resource requests, are useful for many scenarios, they may not be sufficient for all applications.
+[While the metrics that Kubernetes](/en/solucoes-kubernetes-com-a-mirantis/) provides by default , such as CPU and memory usage based on resource requests, are useful for many scenarios, they may not be sufficient for all applications.
 
 Scaling based on resource limits ensures your application can handle variable workloads without reaching its maximum allowed resources. Custom metrics allow you to tailor HPA scaling behavior based on your application's specific needs, enabling more accurate and efficient automatic scaling.
 
@@ -57,7 +54,7 @@ To use custom metrics in HPA, you need to:
 
 **Use case** : an e-commerce platform that experiences fluctuations in user activity and needs to scale its services accordingly.
 
-In summary, custom metrics in HPA allow for more precise and specific automatic scaling of the application, extending the resource metrics that are supported by [Kubernetes](/en/Applying-observability-in-Kubernetes/) by default.
+In summary, custom metrics in HPA allow for more precise and specific automatic scaling of the application, extending the resource metrics that are supported by [Kubernetes](/en/aplicando-a-observabilidade-no-kubernetes/) by default.
 
 By leveraging custom metrics, you can optimize resource utilization and performance across a wide variety of applications and use cases.
 
@@ -65,10 +62,10 @@ By leveraging custom metrics, you can optimize resource utilization and performa
 
 Vertigo has been operating in the market for over 20 years, providing innovative solutions and helping to achieve better results for companies in various sectors.
 
-Within our portfolio of partnerships, [Mirantis Kubernetes](/en/partnerships/Mirantis/) delivers containerized solutions capable of reducing costs and improving team performance.
+Within our portfolio of partnerships, [Mirantis Kubernetes](/en/parceiros/) delivers containerized solutions capable of reducing costs and improving team performance.
 
 Talk to our team of experts, get your questions answered, and have access to the best solutions to boost your company's projects.
 
 *Technical content authored by our DevOps Analyst, Caio Barbieri.*
 
-![](/wp-content/uploads/2023/05/Assinaturas-site_Caio-300x100.png)
+

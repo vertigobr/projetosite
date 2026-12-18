@@ -1,6 +1,7 @@
 ---
 title: "Terraform Cloud: Why use it?"
-slug: "terraform-cloud-por-que-usar"
+url: "/en/terraform-cloud-por-que-usar/"
+lang: "en"
 date: "2023-06-01T17:22:36"
 modified: "2023-06-01T17:22:36"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "When we talk about Terraform, we are referring to an open source software tool capable of generating \"Infrastructure as Code\" (IaC), a solution created by HashiCorp. Vertigo Tecnologia has already implemented Terraform for international clients, such as the successful case of Privacy Dynamics , an American startup specializing in data protection, which was able to […]"
 categories: ["cloud-native", "hashicorp", "nao-categorizado"]
 tags: ["cloud", "terraform"]
-featuredImage: "/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "Terraform Cloud"
-wpId: 162124
-originalUrl: "https://vertigo.com.br/terraform-cloud-por-que-usar/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Terraform Cloud: Why use it? - Vertigo"
   description: "See why you should use Terraform Cloud and learn what advantages your company will have after upgrading the service. Read more!"
   canonical: "https://vertigo.com.br/en/terraform-cloud-por-que-usar/"
-  ogImage: "/wp-content/uploads/2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/06/Blogpost-Terraform-Cloud_Por-que-usar_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +31,7 @@ Therefore, Terraform allows you to easily provision infrastructure in multi-clou
 
 HashiCorp recently implemented a list of updates to Terraform Cloud, with features that even include a free plan; see more details in this article.
 
-Companies considering implementing a solution that utilizes a hybrid or multi-cloud environment will be very interested in learning about and trying Terraform, which is part of Vertigo Tecnologia's [portfolio of solutions .](/en/partnerships/hashicorp/)
+Companies considering implementing a solution that utilizes a hybrid or multi-cloud environment will be very interested in learning about and trying Terraform, which is part of Vertigo Tecnologia's [portfolio of solutions .](/en/parceiros/)
 
 ## Advantages of automating your infrastructure with Terraform
 
@@ -60,7 +57,7 @@ Within Terraform's paid plans, we have **Terraform Cloud Standard** , which is h
 
 Terraform **Cloud Plus** offers everything at the Standard level, plus additional features for continuous infrastructure management.
 
-For more details, speak to one of [our specialists](/en/us/).
+For more details, speak to one of [our specialists](/en/contato/).
 
 ### For customers already using Terraform Cloud.
 
@@ -76,4 +73,4 @@ Does your company need a cloud solution that helps reduce costs and offers a sec
 
 Vertigo Tecnologia specializes in cloud-native solutions like HashiCorp Cloud, bringing greater security and satisfaction to its partners.
 
-Speak to our [team of experts;](/en/us/) we're ready to answer your questions.
+Speak to our [team of experts;](/en/contato/) we're ready to answer your questions.

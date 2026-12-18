@@ -1,6 +1,7 @@
 ---
 title: "Docker Enterprise 2.1 at DigitalOcean – Part I"
-slug: "digitalocean-parte-1"
+url: "/en/digitalocean-parte-1/"
+lang: "en"
 date: "2018-11-28T16:42:51"
 modified: "2026-02-02T20:38:23"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "I have deep admiration for DigitalOcean, always my first choice for bootstrapping anything, or even when I want to teach cloud computing related topics. While all cloud providers collectively impose a huge \"confusopoly\" (an oligopoly based on the impossibility of simple cost comparison by regular customers), DigitalOcean remains true to its value proposition: cost predictability. […]"
 categories: ["blog", "devops", "dockeree"]
 tags: ["cloud", "devops", "digitalocean", "docker", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/digitalocean-parte-1.png"
-wpId: 3279
-originalUrl: "https://vertigo.com.br/digitalocean-parte-1/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/digitalocean-parte-1.png"
 seo:
   title: "Docker Enterprise 2.1 on DigitalOcean - Part I - Vertigo"
   description: "I have deep admiration for DigitalOcean; it's always my first choice for bootstrapping anything, or even when I want to teach cloud computing-related topics. Keep reading this article."
   canonical: "https://vertigo.com.br/en/digitalocean-parte-1/"
-  ogImage: "/wp-content/uploads/2026/02/digitalocean-parte-1.png"
+  ogImage: "2026/02/digitalocean-parte-1.png"
   robots: "index, follow"
 ---
 
@@ -35,7 +32,7 @@ Since it's not possible to use Docker Enterprise on third-party Kubernetes, this
 
 With Docker Enterprise you can have Swarm mode and Kubernetes simultaneously on Linux and Windows servers. Another reason is that everything in Docker Enterprise is designed with developer productivity in mind. And, of course, because Docker Enterprise is really cool.
 
-## ![](/wp-content/uploads/2018/11/imagem-interna1.png)
+## 
 
 ## **What do you need?**
 
@@ -168,7 +165,7 @@ ansible-playbook install-swarm.yml
 
 The “do-worker1” and “do-worker2” nodes will be added quickly, but the CPU will take a little longer to adjust appropriately.
 
-![](/wp-content/uploads/2018/11/Digital-Ocean-18.png)
+
 
 ## **Step 6: Change orchestrators as desired.**
 
@@ -176,11 +173,11 @@ The default orchestrator for new nodes is Swarm Mode. This can be changed in the
 
 In “Shared Resources/Nodes/\[do-worker2\]/Edit Node”, for example, you can change your orchestrator from “Swarm” to “Kubernetes”:
 
-![](/wp-content/uploads/2018/11/Digital-Ocean-19.png)
+![](../../../assets/img/2018/11/Digital-Ocean-19.png)
 
 The node will be enabled for Kubernetes workloads almost immediately.
 
-![](/wp-content/uploads/2018/11/Digital-Ocean-20.png)
+
 
 ## **Step 7: Use the Client Bundle**
 
@@ -211,4 +208,4 @@ Have fun!
 
 Download this amazing material now!
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Reduza custos de TI CTA 2](../../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

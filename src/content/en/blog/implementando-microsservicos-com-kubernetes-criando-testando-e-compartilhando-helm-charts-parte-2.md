@@ -1,6 +1,7 @@
 ---
 title: "Implementing Microservices with Kubernetes: Creating, Testing, and Sharing Helm Charts (Part 2)"
-slug: "implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2"
+url: "/en/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
+lang: "en"
 date: "2023-05-18T09:36:54"
 modified: "2023-05-18T09:36:54"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "In the second part of this series, we will explore the process of creating, testing, and sharing Helm Charts for microservices in Kubernetes. Learn about the main components of a Helm Chart, how to create one from scratch, and how to test and share it with other developers and teams. This text is the second […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE2.png"
+featuredImage: "2023/05/BLOG_IMAGEM_DESTAQUE2.png"
 featuredImageAlt: "Kubernetes"
-wpId: 162069
-originalUrl: "https://vertigo.com.br/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Implementing Microservices with Kubernetes: Creating, Testing, and Sharing Helm Charts (Part 2) - Vertigo"
   description: "Learn about the main components of a Helm Chart, how to create one from scratch, and how to test and share it with other developers and teams."
   canonical: "https://vertigo.com.br/en/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
-  ogImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE2.png"
+  ogImage: "2023/05/BLOG_IMAGEM_DESTAQUE2.png"
   robots: "index, follow"
 ---
 
@@ -34,7 +31,7 @@ A typical Helm Chart consists of the following components:
 
 **1 – Chart.yaml:** metadata file containing information about the Chart, such as name, version, and description.
 
-**2 – Templates:** directory containing [Kubernetes](/en/Veecode-platform/) resource templates and configuration files.
+**2 – Templates:** directory containing [Kubernetes](/en/veecode-platform/) resource templates and configuration files.
 
 **3 – values.yaml:** file containing the default values ​​for the Chart templates.
 
@@ -177,7 +174,7 @@ In the third part of this series, we will explore how to automate the management
 
 ## Implement Kubernetes in your company.
 
-Kubernetes presents itself as an indispensable solution for container orchestration, enabling more efficient application management in cloud environments. Furthermore, the use of [containerized solutions](/en/partnerships/Mirantis/) allows companies to manage their applications in a simplified and scalable way, ensuring greater availability and resilience for applications in production.
+Kubernetes presents itself as an indispensable solution for container orchestration, enabling more efficient application management in cloud environments. Furthermore, the use of [containerized solutions](/en/parceiros/) allows companies to manage their applications in a simplified and scalable way, ensuring greater availability and resilience for applications in production.
 
 Vertigo Tecnologia is a strategic partner for companies that want to adopt Kubernetes in their operations, offering expertise and technical support for the secure and efficient implementation of the technology.
 

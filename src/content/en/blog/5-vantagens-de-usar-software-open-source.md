@@ -1,6 +1,7 @@
 ---
 title: "Discover the 5 advantages of using Open Source software."
-slug: "5-vantagens-de-usar-software-open-source"
+url: "/en/5-vantagens-de-usar-software-open-source/"
+lang: "en"
 date: "2015-08-27T07:30:42"
 modified: "2015-08-27T07:30:42"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Do you know the advantages of using open source software ? As the business world and government organizations embrace the open source philosophy, it's becoming clear that the benefits of adopting this concept aren't limited to just price. After reading this, you'll probably wonder why you haven't already started enjoying the advantages of using open […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["confiabilidade", "interoperabilidade", "open-source", "personalizacao", "suporte", "tco", "vertigo"]
-featuredImage: "/wp-content/uploads/2015/08/software-opensource.png"
-wpId: 166962
-originalUrl: "https://vertigo.com.br/5-vantagens-de-usar-software-open-source/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2015/08/software-opensource.png"
 seo:
   title: "5 advantages of using open source software | Vertigo Blog"
   description: "Discover 5 advantages of using open source in your professional life. Many companies already use this type of solution; click to find out why!"
   canonical: "https://vertigo.com.br/en/5-vantagens-de-usar-software-open-source/"
-  ogImage: "/wp-content/uploads/2015/08/software-opensource.png"
+  ogImage: "2015/08/software-opensource.png"
   robots: "index, follow"
 ---
 
@@ -59,7 +56,7 @@ In most cases, we can say that Open Source **is cheaper than proprietary softwar
 
 ## **Signing Off**
 
-Do you understand why companies are increasingly adopting open source policies? We at [Vertigo Tecnologia](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) use open source solutions extensively!
+Do you understand why companies are increasingly adopting open source policies? We at [Vertigo Tecnologia](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=5VantagensOpenSource) use open source solutions extensively!
 
 With our content, you can already say you have a good understanding of open source. It's time to take it a step further. The mobile world frequently uses this type of software.
 

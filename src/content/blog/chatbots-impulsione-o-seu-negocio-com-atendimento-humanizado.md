@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: impulsione o seu negócio com atendimento humanizado"
-slug: "chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado"
+url: "/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
+lang: "pt"
 date: "2022-02-03T14:57:29"
 modified: "2026-02-02T20:36:41"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Você já se perguntou a importância dos chatbots para a gerar excelência no atendimento e tornar a sua jornada especial para o cliente? Essa tendência está mais aquecida do que nunca, sendo o foco de muitas corporações ao redor do mundo. De acordo com o estudo feito pela Gartner, 85% das empresas irão aumentar ou […]"
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["chatbot", "take-blip"]
-featuredImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
-wpId: 157948
-originalUrl: "https://vertigo.com.br/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-contentSource: "rest"
+featuredImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
 seo:
   title: "Chatbots: impulsione o seu negócio com atendimento humanizado - Vertigo"
   description: "Sua empresa utiliza chatbots para realizar um atendimento humanizado? Saiba as vantagens em aplicar essa metodologia no seu negócio."
   canonical: "https://vertigo.com.br/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-  ogImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
+  ogImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
   robots: "index, follow"
 ---
 
@@ -95,7 +93,7 @@ A Vertigo Tecnologia é especialista na implementação da Transformação Digit
 
 Empresas que buscam humanizar o seu atendimento, através da integração de APIs de atendimento, com soluções de chatbots humanizados precisam de parceiros com a qualificação necessária para conseguir os resultados desejados.
 
-Em 2021, firmamos mais uma parceria de sucesso, junto a [Take Blip](/parcerias/take-blip/), especialistas em serviços de interface conversacional.
+Em 2021, firmamos mais uma parceria de sucesso, junto a [Take Blip](/parceiros/), especialistas em serviços de interface conversacional.
 
 Implemente chatbots humanizados com equipes experientes no mercado. Entre em contato agora mesmo com o nosso time de especialistas!
 

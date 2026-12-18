@@ -1,6 +1,7 @@
 ---
 title: "24 Anos de Vertigo Tecnologia: uma Jornada de Inovação, Adaptação e Conquistas"
-slug: "24-anos-de-vertigo-tecnologia"
+url: "/24-anos-de-vertigo-tecnologia/"
+lang: "pt"
 date: "2023-07-21T14:29:06"
 modified: "2023-07-21T14:29:06"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "No cenário de constante evolução do mercado corporativo, a Vertigo Tecnologia celebra 24 anos de existência com uma trajetória repleta de aprendizados e conquistas. Dessa forma, nossos C-Levels, André Fernandes (CPO), Bruno Badini (CEO) e Vinicius Siani (CTO), dividiram um pouco da sua visão envolvendo passado, presente e futuro da Vertigo Tecnologia. Importância das tendências […]"
 categories: ["a-vertigo"]
 tags: ["vertigo", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2023/07/aniversario_vertigo_24.png"
-wpId: 162367
-originalUrl: "https://vertigo.com.br/24-anos-de-vertigo-tecnologia/"
-contentSource: "rest"
+featuredImage: "2023/07/aniversario_vertigo_24.png"
 seo:
   title: "24 Anos de Vertigo Tecnologia: uma Jornada de Inovação, Adaptação e Conquistas - Vertigo"
   description: "A Vertigo Tecnologia celebra 24 anos de vida! Obrigado a todos que fizeram parte da nossa história! Leia mais."
   canonical: "https://vertigo.com.br/24-anos-de-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2023/07/aniversario_vertigo_24.png"
+  ogImage: "2023/07/aniversario_vertigo_24.png"
   robots: "index, follow"
 ---
 
@@ -56,7 +54,7 @@ Nosso CTO, **Vinicius Siani**, compartilhou os planos e metas empolgantes da Ver
 
 *Sermos grandes, dessa forma, a ponto de nos tornarmos referência mundial no que fazemos, é sem dúvida um sonho! To infinity and beyond!”*
 
-![](/wp-content/uploads/2023/07/entrevista-c-levels.png)
+
 
 ## Quer fazer parte da nossa história?
 

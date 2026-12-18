@@ -1,6 +1,7 @@
 ---
 title: "APIs and the Internet of Things – you need to understand this relationship."
-slug: "api-e-internet-das-coisas"
+url: "/en/api-e-internet-das-coisas/"
+lang: "en"
 date: "2015-11-10T07:08:56"
 modified: "2015-11-10T07:08:56"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The Internet of Things works with a simple yet ingenious concept: everything is always connected and can be controlled, managed, and analyzed through computers or mobile devices such as smartphones and tablets . Smart light bulbs, fully automated homes, and even connected factories can be managed remotely. The future looks promising, and the technologies already […]"
 categories: ["mundo-das-apis", "novidades-na-ti"]
 tags: ["api", "api-management", "api-mobile", "cloud", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
-wpId: 1575
-originalUrl: "https://vertigo.com.br/api-e-internet-das-coisas/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
 seo:
   title: "APIs and the Internet of Things: understand this relationship."
   description: "Understand the relationship between APIs and the Internet of Things. These are complementary topics that are increasingly relevant. What used to be just an idea has now become a new market."
   canonical: "https://vertigo.com.br/en/api-e-internet-das-coisas/"
-  ogImage: "/wp-content/uploads/2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
+  ogImage: "2015/11/A_Internet_das_Coisas_MI_Marketing_e_Internet.png"
   robots: "index, follow"
 ---
 
@@ -38,7 +35,7 @@ This new market is not expected to remain a small slice of investment for long: 
 
 With initial investment in APIs that enable connectivity between various objects and systems, companies can create an environment ready for the Internet of Things to be better leveraged and for various current challenges to be overcome. The current climate encourages developers to experiment with this medium and better understand how they can take advantage of its capabilities, so that it is possible to create intelligent and profitable solutions from these platforms. 
 
-This environment is expected to grow in the coming years to support the billions of objects and devices that are expected to be connected by the end of this decade. To achieve this, the use of APIs facilitates the creation of interfaces that allow connections between a network with high data transfer rates and the various necessary receivers. Some API management platforms (Mulesoft, WSO2, Red Hat, and others) already offer [cloud-](https://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/) based options , and this growth is expected to be constant.
+This environment is expected to grow in the coming years to support the billions of objects and devices that are expected to be connected by the end of this decade. To achieve this, the use of APIs facilitates the creation of interfaces that allow connections between a network with high data transfer rates and the various necessary receivers. Some API management platforms (Mulesoft, WSO2, Red Hat, and others) already offer [cloud-](/en/solucoes-em-nuvem-4-razoes-para-adotar/) based options , and this growth is expected to be constant.
 
 ## The future of the Internet of Things
 
@@ -46,10 +43,10 @@ This environment is expected to grow in the coming years to support the billions
 
 ##  Conclusion
 
-The internet has now reached a point where entrepreneurs can easily utilize various intelligent solutions for their businesses: [SaaS](https://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/) and [cloud computing](https://blog.vertigo.com.br/solucoes-em-nuvem-4-razoes-para-adotar/) are increasingly common, mobile devices are changing how people interact with services and brands. Traditional ways of partnering are also changing, thanks to [APIs](https://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/) . The advantages have always been with those who have managed to find quick and efficient solutions, anticipating the needs of their audience, and the Internet of Things is no different.
+The internet has now reached a point where entrepreneurs can easily utilize various intelligent solutions for their businesses: [SaaS](/en/o-que-voce-precisa-saber-sobre-saas/) and [cloud computing](/en/solucoes-em-nuvem-4-razoes-para-adotar/) are increasingly common, mobile devices are changing how people interact with services and brands. Traditional ways of partnering are also changing, thanks to [APIs](/en/o-que-e-api-entenda-de-uma-maneira-simples/) . The advantages have always been with those who have managed to find quick and efficient solutions, anticipating the needs of their audience, and the Internet of Things is no different.
 
 Now is the time to invest and prepare the environment for emerging new technologies, create APIs to keep your platforms optimized, and get devices ready so they can be pioneers in this stage of the technological revolution.
 
-Are you starting to create an API strategy and already thinking about the Internet of Things? [Talk to us](/en/contact?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIeInternetDasCoisas) , we can discuss your project.
+Are you starting to create an API strategy and already thinking about the Internet of Things? [Talk to us](/en/contato/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=APIeInternetDasCoisas) , we can discuss your project.
 
-Did you enjoy the post? Follow our [Company Page on LinkedIn](https://www.linkedin.com/company/vertigo-tecnologia) and subscribe to the [Blog](https://blog.vertigo.com.br/) to receive more content like this!
+Did you enjoy the post? Follow our [Company Page on LinkedIn](https://www.linkedin.com/company/vertigo-tecnologia) and subscribe to the [Blog](/en/) to receive more content like this!

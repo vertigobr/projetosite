@@ -1,6 +1,7 @@
 ---
 title: "Leak of confidential information: impacts on increased costs for the company."
-slug: "vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa"
+url: "/en/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa/"
+lang: "en"
 date: "2023-04-20T17:29:27"
 modified: "2026-02-02T20:43:46"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The leakage of confidential information is one of the main problems faced by companies today. With easy access to technology and the growing need for collaboration, information is more exposed than ever. The result is the exposure of confidential data that can harm not only the company's image, but also lead to serious financial consequences. […]"
 categories: ["blog"]
 tags: ["seguranca-digital"]
-featuredImage: "/wp-content/uploads/2026/02/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa.png"
-wpId: 161944
-originalUrl: "https://vertigo.com.br/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa.png"
 seo:
   title: "Leaks of confidential information: impacts on increased costs for the company - Vertigo"
   description: "The leakage of confidential information is one of the main problems faced by companies today. With easy access to technology and the growing need for collaboration, information is more exposed than ever. The result is the exposure of confidential data that can harm not only the company's image, […]"
   canonical: "https://vertigo.com.br/en/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa/"
-  ogImage: "/wp-content/uploads/2026/02/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa.png"
+  ogImage: "2026/02/vazamento-de-informacoes-sigilosas-impactos-no-aumento-de-custos-para-a-empresa.png"
   robots: "index, follow"
 ---
 
@@ -103,4 +100,4 @@ Vertigo is a company that stands out in the technology market for offering innov
 
 Such leaks are a serious problem that can have significant impacts on company costs. To address this issue, it is necessary to invest in cutting-edge security technologies, such as HashiCorp Vault Enterprise, and adopt best practices for data security.
 
-Vertigo is a company that can help businesses meet this challenge by offering cutting-edge software development and security solutions. [Contact us](/en/us/) to learn more about how we can help your company protect its most valuable information.
+Vertigo is a company that can help businesses meet this challenge by offering cutting-edge software development and security solutions. [Contact us](/en/contato/) to learn more about how we can help your company protect its most valuable information.

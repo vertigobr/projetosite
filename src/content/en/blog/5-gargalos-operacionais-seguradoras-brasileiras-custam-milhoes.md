@@ -1,6 +1,7 @@
 ---
 title: "5 operational bottlenecks in Brazilian insurance companies that cost millions."
-slug: "5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes"
+url: "/en/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
+lang: "en"
 date: "2026-02-05T17:18:35"
 modified: "2026-02-05T17:26:09"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The insurance sector in Brazil is experiencing a paradox that exposes the fragility of its operational structures. In 2024, companies in the segment recorded record revenue of R$ 207,6 billion, a growth of 10,2% compared to the previous year. But at the same time, net profit fell 4,1%, from R$ 37,4 billion to R$ 35,9 […]"
 categories: ["setor-de-seguros"]
 tags: ["api", "setor-de-seguros", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
+featuredImage: "2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
 featuredImageAlt: "5 gargalos de seguradoras brasileiras"
-wpId: 169249
-originalUrl: "https://vertigo.com.br/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "5 operational bottlenecks in Brazilian insurance companies that cost millions."
   description: "Discover the 5 operational bottlenecks that cost Brazilian insurance companies millions and how technology can transform costs into growth."
   canonical: "https://vertigo.com.br/en/5-gargalos-operacionais-seguradoras-brasileiras-custam-milhoes/"
-  ogImage: "/wp-content/uploads/2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
+  ogImage: "2026/02/5-gargalos-operacionais-das-seguradoras-brasileiras-que-custam-milhoes.jpg"
   robots: "index, follow"
 ---
 
@@ -56,7 +53,7 @@ Furthermore, the lack of technical scalability limits insurers' ability to serve
 
 ## **4 – Difficulty in customizing and controlling branding in partnerships**
 
-Expansion through partnerships requires a delicate balance between partner autonomy and **[insurer governance](/en/APIS-insurance-and-finance-sector-innovation-with-Vertigo-technology/)** . Many companies struggle to offer customized digital environments that maintain the visual identity and brand experience of each partner without relinquishing control over processes, security, and regulatory compliance.
+Expansion through partnerships requires a delicate balance between partner autonomy and **insurer governance** . Many companies struggle to offer customized digital environments that maintain the visual identity and brand experience of each partner without relinquishing control over processes, security, and regulatory compliance.
 
 This limitation directly affects the attractiveness of partnerships. Strategic partners seek solutions that allow them to strengthen their own brand in their relationship with the end customer, but without compromising operational agility. When this is not technically feasible, negotiations cool down or the experience delivered to the consumer becomes fragmented.
 
@@ -70,7 +67,7 @@ This fragmentation also makes maintenance difficult. Updates need to be manually
 
 Furthermore, the lack of centralized governance prevents complete visibility into what is being executed, who is accessing which systems, and where the main operational or regulatory risk points are.
 
-[![Case study of CNP Seguradoras with Vertigo's involvement.](/wp-content/uploads/2026/02/banner_case_cnp.png)](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
+[![Case study of CNP Seguradoras with Vertigo's involvement.](../../../assets/img/2026/02/banner_case_cnp.png)](https://materiais.vertigo.com.br/case-como-a-vertigo-tecnologia-ajudou-a-cnp-a-escalar-sua-opera%C3%A7%C3%A3o-digital)
 
 ## **How CNP Seguradora overcame these bottlenecks with strategic technology.**
 
@@ -90,4 +87,4 @@ The operational bottlenecks hindering the growth of Brazilian insurance companie
 
 Overcoming these obstacles requires more than just investment in technology. It demands strategic vision, partnerships with those who deeply understand the insurance sector, and the implementation of solutions that balance innovation, governance, and operational efficiency. The case of CNP Seguradora demonstrates that it is possible to transform complex structures into modern, flexible platforms prepared to accelerate growth with sustainability.
 
-If your insurance company is facing challenges in scaling operations, activating partners quickly, or reducing operational costs, **[talk to the Vertigo technical team](/en/us/)** . With proven expertise in digital transformation for the insurance sector, we help companies build solid technological foundations that unlock growth and generate concrete results.
+If your insurance company is facing challenges in scaling operations, activating partners quickly, or reducing operational costs, **[talk to the Vertigo technical team](/en/contato/)** . With proven expertise in digital transformation for the insurance sector, we help companies build solid technological foundations that unlock growth and generate concrete results.

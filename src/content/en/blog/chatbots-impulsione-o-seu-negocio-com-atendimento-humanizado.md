@@ -1,6 +1,7 @@
 ---
 title: "Chatbots: Boost your business with humanized customer service."
-slug: "chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado"
+url: "/en/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
+lang: "en"
 date: "2022-02-03T14:57:29"
 modified: "2026-02-02T20:36:41"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "Have you ever wondered about the importance of chatbots in generating excellent customer service and making your customer journey special? This trend is hotter than ever, and is the focus of many corporations around the world. According to a study by Gartner, 85% of companies will increase or maintain hyper automation strategies as early as […]"
 categories: ["chatbot", "mensageria", "take-blip"]
 tags: ["chatbot", "take-blip"]
-featuredImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
-wpId: 157948
-originalUrl: "https://vertigo.com.br/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
 seo:
   title: "Chatbots: Boost your business with humanized customer service - Vertigo"
   description: "Does your company use chatbots to provide humanized customer service? Learn about the advantages of applying this methodology to your business."
   canonical: "https://vertigo.com.br/en/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado/"
-  ogImage: "/wp-content/uploads/2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
+  ogImage: "2026/02/chatbots-impulsione-o-seu-negocio-com-atendimento-humanizado.png"
   robots: "index, follow"
 ---
 
@@ -33,8 +30,8 @@ We've prepared this article to help you understand how humanized chatbot custome
 
 **Read more**
 
-- [Boost your business: 5 tips for serving customers via chatbots](/en/Boost-your-business%3A-5-tips-for-serving-customers-via-chatbots/)
-- [What is needed to implement a chatbot?](/en/What-is-needed-to-implement-a-chatbot-Check-it-out%21/)
+- [Boost your business: 5 tips for serving customers via chatbots](/en/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/)
+- [What is needed to implement a chatbot?](/en/o-que-e-necessario-para-implementar-um-chatbot-confira/)
 
 ## Many companies need to relieve pressure on their customer service departments.
 
@@ -50,7 +47,7 @@ We already know that using chatbots reduces customer service wait times and that
 
 By making chatbot integration a project to humanize customer service, the company tends to improve the quality of its approach and increase customer retention.
 
-Technologies like [Take Blip,](/en/Vertigo%27s-new-partnership-is-now-Take-Blip-Partner./) which is part of Vertigo's portfolio of solutions, specialize in generating customized customer service flows that will add value to your company.
+Technologies like [Take Blip,](/en/nova-parceria-vertigo-agora-e-take-blip-partner/) which is part of Vertigo's portfolio of solutions, specialize in generating customized customer service flows that will add value to your company.
 
 Humanizing your chatbot can also be a good argument for creating a virtual assistant with empathy to meet customer needs.
 
@@ -76,7 +73,7 @@ Map out all the possible outcomes within the dialogues and prepare the chatbot t
 
 **3 – Create personalized interactions**
 
-Using [artificial intelligence](/en/utilities-sector-digital-transformation-through-artificial-intelligence/) is a possibility that improves the customer service experience. Through it, we can identify and memorize important customer information such as their name, address, birthday, and preferred products, thus enabling a personalized conversation.
+Using [artificial intelligence](/en/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/) is a possibility that improves the customer service experience. Through it, we can identify and memorize important customer information such as their name, address, birthday, and preferred products, thus enabling a personalized conversation.
 
 The chatbot can wish you a happy birthday, ask if the delivery address is the same as the one used for your last purchase, call the customer by name, and even suggest products based on their search history.
 
@@ -96,11 +93,11 @@ Vertigo Tecnologia specializes in implementing Digital Transformation, operating
 
 Companies seeking to humanize their customer service through the integration of customer service APIs with humanized chatbot solutions need partners with the necessary qualifications to achieve the desired results.
 
-In 2021, we established another successful partnership with [Take Blip](/en/partnerships/take-blip/) , specialists in conversational interface services.
+In 2021, we established another successful partnership with [Take Blip](/en/parceiros/) , specialists in conversational interface services.
 
 Implement humanized chatbots with experienced teams in the market. Contact our team of experts today!
 
 **Read also**
 
-- [ChatOps: Optimizing DevOps via Chatbots](/en/Chatbots-optimizing-DevOps-via-chatbots/)
-- [How can chatbots optimize your sales?](/en/How-chatbots-can-optimize-your-sales./)
+- [ChatOps: Optimizing DevOps via Chatbots](/en/chatops-otimizando-o-devops-via-chatbots/)
+- [How can chatbots optimize your sales?](/en/como-chatbots-podem-otimizar-suas-vendas/)

@@ -1,6 +1,7 @@
 ---
 title: "APIs no setor de seguros e financeiro: da dor da governança à inovação com a Vertigo Tecnologia"
-slug: "apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia"
+url: "/apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia/"
+lang: "pt"
 date: "2025-09-03T15:17:33"
 modified: "2025-09-03T15:17:33"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "O setor de seguros e financeiro depende cada vez mais da integração de sistemas para oferecer serviços digitais completos, seguros e centrados no cliente. Essa integração só é possível graças às APIs, que funcionam como conectores entre instituições, plataformas e ecossistemas digitais. No entanto, apesar do papel central, a gestão de APIs ainda é fonte […]"
 categories: ["apis", "kong", "setor-financeiro"]
 tags: ["api", "kong", "setor-de-seguros", "setor-financeiro", "veecode"]
-featuredImage: "/wp-content/uploads/2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
+featuredImage: "2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
 featuredImageAlt: "APIs no setor de seguros e financeiro com a vertigo tecnologia"
-wpId: 166176
-originalUrl: "https://vertigo.com.br/apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia/"
-contentSource: "rest"
 seo:
   title: "APIs no setor de seguros e financeiro inovação com a Vertigo Tecnologia"
   description: "Transforme a gestão de APIs no setor de seguros e financeiro com o VeeCode API Manager da Vertigo Tecnologia, baseado em Kong e integrado à VeeCode Platform."
   canonical: "https://vertigo.com.br/apis-setor-de-seguros-e-financeiro-inovacao-com-a-vertigo-tecnologia/"
-  ogImage: "/wp-content/uploads/2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
+  ogImage: "2025/09/APIs-no-setor-de-seguros-e-financeiro.jpg"
   robots: "index, follow"
 ---
 
@@ -87,6 +85,6 @@ O VeeCode API Manager, aliado à VeeCode Platform, permite que APIs deixem de se
 
 As APIs são a espinha dorsal da transformação digital no setor de seguros e financeiro. No entanto, sem governança, monitoramento e padronização, elas deixam de ser alavancas de crescimento para se tornarem fontes de risco e ineficiência.
 
-A Vertigo Tecnologia se posiciona como parceira estratégica para ajudar instituições a superar essas dores. Com o [**VeeCode API Manager baseado em Kong**](/project/veecode-platfform-kong-gateway-otimize-sua-jornada-a-nuvem/), integrado à VeeCode Platform, a empresa oferece uma abordagem que combina segurança, automação e escalabilidade, permitindo que bancos, seguradoras e fintechs criem ecossistemas digitais mais confiáveis e competitivos.
+A Vertigo Tecnologia se posiciona como parceira estratégica para ajudar instituições a superar essas dores. Com o [**VeeCode API Manager baseado em Kong**](/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/), integrado à VeeCode Platform, a empresa oferece uma abordagem que combina segurança, automação e escalabilidade, permitindo que bancos, seguradoras e fintechs criem ecossistemas digitais mais confiáveis e competitivos.
 
 Entre em [**contato com a Vertigo Tecnologia**](/contato/) e descubra como transformar a gestão de APIs em diferencial competitivo para sua instituição do setor de seguros e financeiro.

@@ -1,6 +1,7 @@
 ---
 title: "O TOP 10 do blog da Vertigo em 2018"
-slug: "top-10-artigos-2018"
+url: "/top-10-artigos-2018/"
+lang: "pt"
 date: "2019-01-10T10:42:21"
 modified: "2019-01-10T10:42:21"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "No ano passado a nossa produção de conteúdo do blog da Vertigo foi bastante intensa. Nossa equipe se empenhou para produzir conteúdos de qualidade que façam a diferença no dia-a-dia dos nossos leitores. Temas como APIs, Kubernets e DevOps estão entre os conteúdos de maior interesse do nosso público. Por isto, fizemos um TOP 10 […]"
 categories: ["blog"]
 tags: ["blog-da-vertigo-apis", "devops", "docker"]
-featuredImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
-wpId: 3603
-originalUrl: "https://vertigo.com.br/top-10-artigos-2018/"
-contentSource: "rest"
+featuredImage: "2019/01/blog-da-Vertigo-2.png"
 seo:
   title: "O TOP 10 do blog da Vertigo em 2018 - Vertigo"
   description: "No ano passado, nossa produção de conteúdo do blog da Vertigo foi bastante intensa, nossa equipe se empenhou em levar ao leitor todas as novidades do mundo da transformação digital. Temas como APIs, Kubernets e DevOps estão entre os conteúdos de maior interesse do nosso público."
   canonical: "https://vertigo.com.br/top-10-artigos-2018/"
-  ogImage: "/wp-content/uploads/2019/01/blog-da-Vertigo-2.png"
+  ogImage: "2019/01/blog-da-Vertigo-2.png"
   robots: "index, follow"
 ---
 
@@ -42,7 +40,7 @@ O open source é uma filosofia alternativa de negócios, e não apenas a disponi
 
 Nos deparamos com muitas perguntas quando o assunto é DevOps, certo? Quando o assunto é colocar em prática os conceitos abordados pelo tema, entra em discussão o papel de cada ferramenta e qual é a melhor de todas. A verdade é que existem diversas ferramentas no mercado e, a cada momento, um novo release é lançado. Grandes empresas apostam numa determinada tecnologia, outras criam o próprio combo de ferramenta. A parte boa é que não existe a melhor ferramenta. É importante conhecer os principais aspectos e qual a diferença entre: Docker, Kubernetes e Apache Mesos.
 
-[https://vertigo.com.br/docker-kubernetes-mesos/](/docker-kubernetes-mesos/)
+[https://vertigo.com.br/docker-kubernetes-mesos/](/docker-kubernetes-mesos-orquestracao-de-containers/)
 
 ## #07 8 sites para encontrar a API ideal para você
 

@@ -1,6 +1,7 @@
 ---
 title: "Digital Transformation: Gartner reveals strategic technology trends for 2022."
-slug: "transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022"
+url: "/en/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
+lang: "en"
 date: "2022-01-11T14:39:24"
 modified: "2022-01-11T14:39:24"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "The year 2022 has arrived, bringing with it new opportunities to boost the Digital Transformation of your business. Gartner, a company specializing in technology consulting, has mapped the main trends for the sector. We've prepared this article with 12 strategic trends that will help business leaders pursue growth, digitalization, and efficiency in their projects, as […]"
 categories: ["transformacao-digital", "trends"]
 tags: ["transformacao-digital"]
-featuredImage: "/wp-content/uploads/2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
+featuredImage: "2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
 featuredImageAlt: "Vejas as tendências de tecnologias mapeadas pela Gartner."
-wpId: 157906
-originalUrl: "https://vertigo.com.br/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Digital Transformation: Gartner reveals strategic technology trends for 2022 - Vertigo"
   description: "See the main technology trends for 2022, as mapped by Gartner. Read more on our blog."
   canonical: "https://vertigo.com.br/en/transformacao-digital-gartner-revela-tendencias-de-tecnologia-estrategica-para-2022/"
-  ogImage: "/wp-content/uploads/2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
+  ogImage: "2022/01/Tendencias-2022_mapeadas_pela_gartner.png"
   robots: "index, follow"
 ---
 
@@ -30,8 +27,8 @@ We know that the start of each year signifies the renewal of cycles, representin
 
 **Read more**
 
-- [Utilities Sector: Digital Transformation through Artificial Intelligence](/en/utilities-sector-digital-transformation-through-artificial-intelligence/)
-- [Digital transformation in the insurance sector and the use of chatbots.](/en/Digital-transformation-in-the-insurance-sector-and-the-use-of-chatbots./)
+- [Utilities Sector: Digital Transformation through Artificial Intelligence](/en/setor-de-utilities-transformacao-digital-atraves-da-inteligencia-artificial/)
+- [Digital transformation in the insurance sector and the use of chatbots.](/en/transformacao-digital-no-setor-de-seguros-e-o-uso-de-chatbots/)
 
 ## A favorable scenario for new Digital Transformation strategies.
 
@@ -69,7 +66,7 @@ Cloud-native platforms are technologies that enable the construction of new, res
 
 Cloud-native platforms improve upon the traditional approach of migrating an infrastructure to the cloud, which often results in an inefficient process, fails to leverage the benefits of cloud computing, and adds complexity to maintenance.
 
-You can learn more about cloud-native solutions through this [link](/en/solutions/cloud_native/).
+You can learn more about cloud-native solutions through this [link](/en/solucoes/).
 
 **5 – Composable Applications**
 
@@ -131,5 +128,5 @@ Get in touch; our sales team is ready to help your company achieve Digital Trans
 
 **Read also**
 
-- [ChatOps: Optimizing DevOps via Chatbots](/en/Chatbots-optimizing-DevOps-via-chatbots/)
-- [Applying Digital Transformation via Cloud Computing and DevOps](/en/Applying-digital-transformation-via-cloud-computing-and-DevOps./)
+- [ChatOps: Optimizing DevOps via Chatbots](/en/chatops-otimizando-o-devops-via-chatbots/)
+- [Applying Digital Transformation via Cloud Computing and DevOps](/en/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/)

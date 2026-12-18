@@ -1,6 +1,7 @@
 ---
 title: "The financial sector in 2026: AI, Open Finance, BaaS, and the trends that are already changing the rules."
-slug: "setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias"
+url: "/en/setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias/"
+lang: "en"
 date: "2026-04-14T10:00:00"
 modified: "2026-04-09T17:40:34"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "The Brazilian financial sector is undergoing a transformation that is neither linear nor gradual. It is simultaneous, structural, and, to a large extent, irreversible. The forces shaping this scenario—the consolidation of Open Finance, the accelerated adoption of artificial intelligence, the advancement of Banking as a Service (BaaS), and the intensification of regulatory pressure—do not operate […]"
 categories: ["ia", "setor-financeiro"]
 tags: ["ia", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
+featuredImage: "2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
 featuredImageAlt: "Setor Financeiro"
-wpId: 169659
-originalUrl: "https://vertigo.com.br/setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "The financial sector in 2026: AI, Open Finance, BaaS, and the trends that are already changing the rules - Vertigo"
   description: "AI, Open Finance, and BaaS are already changing the rules of the financial sector. Understand the trends and how to position your institution ahead."
   canonical: "https://vertigo.com.br/en/setor-financeiro-em-2026-ia-open-finance-baas-e-as-tendencias/"
-  ogImage: "/wp-content/uploads/2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
+  ogImage: "2026/04/Setor-financeiro-em-2026-IA-Open-Finance-BaaS.jpg"
   robots: "index, follow"
 ---
 
@@ -32,7 +29,7 @@ Open Finance has ceased to be a regulatory obligation and has become a strategic
 
 ### **API infrastructure as a strategic asset**
 
-Enabling for Open Finance required institutions to build or modernize their API layers. This investment, initially made with a regulatory focus, now creates a foundation that can be reused for a variety of initiatives: offering customization, **[partner integration](/en/Veecode-platform/)** , development of new channels, and expansion of embedded financial services. Institutions that understand this treat their API Management layer not as cost infrastructure, but as a growth platform.
+Enabling for Open Finance required institutions to build or modernize their API layers. This investment, initially made with a regulatory focus, now creates a foundation that can be reused for a variety of initiatives: offering customization, **[partner integration](/en/veecode-platform/)** , development of new channels, and expansion of embedded financial services. Institutions that understand this treat their API Management layer not as cost infrastructure, but as a growth platform.
 
 ### **Data portability as a driver of competition.**
 
@@ -40,7 +37,7 @@ Open Finance's data portability places customer experience at the heart of compe
 
 ## **Artificial intelligence: from experimentation to operation**
 
-[**Artificial intelligence**](/en/AI-in-regulated-environments-such-as-APIs-ensures-innovation-without-compromising-compliance./) has moved beyond being a roadmap topic and has become an operational reality in growing segments of the financial sector. However, the speed of this transition is not uniform. While some institutions are already reaping concrete results with AI in fraud detection, credit analysis, and automated customer service, others are still in the use case evaluation phase.
+[**Artificial intelligence**](/en/ia-em-ambientes-regulados-como-apis-garantem-inovacao-sem-comprometer-a-conformidade/) has moved beyond being a roadmap topic and has become an operational reality in growing segments of the financial sector. However, the speed of this transition is not uniform. While some institutions are already reaping concrete results with AI in fraud detection, credit analysis, and automated customer service, others are still in the use case evaluation phase.
 
 ### **AI in fraud detection and risk management**
 
@@ -64,7 +61,7 @@ Retailers, fintechs, e-commerce platforms, and technology companies are using Ba
 
 ### **Technical and regulatory qualification for BaaS**
 
-Offering **[BaaS infrastructure](/en/Learn-about-serverless-BAAS-FAAS-and-container./)** requires a robust API architecture capable of supporting multiple partners with different integration needs, access levels, and security requirements. API governance, granular access control, and traceability of each transaction are non-negotiable requirements in this model. Institutions that have invested in modernizing their integration layer are therefore better positioned to explore BaaS as an additional revenue stream.
+Offering **[BaaS infrastructure](/en/conheca-serverless-baas-faas-e-conteiner/)** requires a robust API architecture capable of supporting multiple partners with different integration needs, access levels, and security requirements. API governance, granular access control, and traceability of each transaction are non-negotiable requirements in this model. Institutions that have invested in modernizing their integration layer are therefore better positioned to explore BaaS as an additional revenue stream.
 
 ## **Regulation as an accelerating force, not a brake.**
 
@@ -78,4 +75,4 @@ Analyzing trends in isolation is useful, but insufficient. What truly distinguis
 
 Vertigo operates precisely at this intersection, combining over 25 years of experience in the financial sector with technical expertise in API & Integration, AI Strategy & Operations, Go to Cloud, and Platform Engineering. The approach always begins with a precise diagnosis of the current environment and evolves in a structured way, with measurable impact at each stage.
 
-If the trends described in this article connect with your institution's challenges, the next step is to speak with an expert. **[Talk to Vertigo](/en/us/)** and discover how to transform these trends into a competitive advantage.
+If the trends described in this article connect with your institution's challenges, the next step is to speak with an expert. **[Talk to Vertigo](/en/contato/)** and discover how to transform these trends into a competitive advantage.

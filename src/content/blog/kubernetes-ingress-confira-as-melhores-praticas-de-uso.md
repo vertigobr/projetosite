@@ -1,6 +1,7 @@
 ---
 title: "Kubernetes Ingress: confira as melhores práticas de uso"
-slug: "kubernetes-ingress-confira-as-melhores-praticas-de-uso"
+url: "/kubernetes-ingress-confira-as-melhores-praticas-de-uso/"
+lang: "pt"
 date: "2023-09-26T16:31:24"
 modified: "2026-02-02T20:40:26"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O Kubernetes Ingress é uma poderosa ferramenta de gerenciamento de tráfego e roteamento em um cluster Kubernetes. Quando aplicações são implementadas em um ambiente Kubernetes, é comum que os desenvolvedores se deparem com diversas instâncias de serviços que precisam ser acessadas de forma confiável e segura por meio da rede. Mas como realizar tal processo com […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
-wpId: 162853
-originalUrl: "https://vertigo.com.br/kubernetes-ingress-confira-as-melhores-praticas-de-uso/"
-contentSource: "rest"
+featuredImage: "2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
 seo:
   title: "Kubernetes Ingress: confira as melhores práticas de uso - Vertigo"
   description: "Veja as melhores práticas para Kubernetes Ingress, uma poderosa ferramenta de gerenciamento de tráfego e roteamento em um cluster Kubernetes."
   canonical: "https://vertigo.com.br/kubernetes-ingress-confira-as-melhores-praticas-de-uso/"
-  ogImage: "/wp-content/uploads/2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
+  ogImage: "2026/02/kubernetes-ingress-confira-as-melhores-praticas-de-uso.png"
   robots: "index, follow"
 ---
 
@@ -114,7 +112,6 @@ Já o [Caddy](https://github.com/caddyserver/ingress) é um controlador de Ingre
 
 Em geral, cada [controlador de Ingress](https://www.reddit.com/r/kubernetes/comments/x57uvn/what_are_the_most_popular_ingress_controllers/) tem suas próprias vantagens e desvantagens, e a escolha do controlador de Ingress depende das necessidades específicas do ambiente Kubernetes e dos recursos necessários para a implantação.
 
-[![](/wp-content/uploads/2023/09/BANNER_CASE_PRIVACY.png)](https://materiais.vertigo.com.br/case-privacy-dynamics)
 
 ## Como utilizar o Ingress na sua empresa?
 

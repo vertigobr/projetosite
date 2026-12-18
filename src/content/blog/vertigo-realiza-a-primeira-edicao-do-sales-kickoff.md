@@ -1,21 +1,19 @@
 ---
 title: "Vertigo realiza a primeira edição do Sales Kickoff"
-slug: "vertigo-realiza-a-primeira-edicao-do-sales-kickoff"
+url: "/vertigo-realiza-a-primeira-edicao-do-sales-kickoff/"
+lang: "pt"
 date: "2023-02-10T13:44:46"
 modified: "2026-02-02T20:44:15"
 status: "publish"
 author: "admin"
 excerpt: "Nos dias 7 e 8/02, a Vertigo Tecnologia promoveu a primeira edição do Sales Kickoff, um encontro interno que reuniu as lideranças da empresa para debater o Planejamento Estratégico de 2023. O evento, realizado no Rio de Janeiro e conduzido pelos C-Levels Bruno Badini (CEO), André Fernandes (CPO) e Vinicius Siani (CTO), foi uma oportunidade […]"
 categories: ["a-vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
-wpId: 161688
-originalUrl: "https://vertigo.com.br/vertigo-realiza-a-primeira-edicao-do-sales-kickoff/"
-contentSource: "rest"
+featuredImage: "2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
 seo:
   title: "Vertigo realiza a primeira edição do Sales Kickoff - Vertigo"
   description: "A Vertigo Tecnologia realizou a primeira edição do Sales Kickoff. O evento foi uma oportunidade para desenvolvimento de novas estratégias."
   canonical: "https://vertigo.com.br/vertigo-realiza-a-primeira-edicao-do-sales-kickoff/"
-  ogImage: "/wp-content/uploads/2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
+  ogImage: "2026/02/vertigo-realiza-a-primeira-edicao-do-sales-kickoff.png"
   robots: "index, follow"
 ---
 

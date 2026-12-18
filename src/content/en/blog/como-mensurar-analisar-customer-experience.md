@@ -1,6 +1,7 @@
 ---
 title: "How to measure and analyze Customer Experience"
-slug: "como-mensurar-analisar-customer-experience"
+url: "/en/como-mensurar-analisar-customer-experience/"
+lang: "en"
 date: "2018-05-28T15:29:19"
 modified: "2018-05-28T15:29:19"
 status: "publish"
@@ -8,22 +9,18 @@ author: "admin"
 excerpt: "Customer Experience is a term that is part of the daily lives of leaders in the world's leading companies. It's a key theme emphasized in many digital transformation manuals worldwide. Click here to learn what Digital Transformation means for Vertigo Tecnologia. Regardless of the sector, customer experiences that meet the needs of the target audience […]"
 categories: ["blog", "plataformas-digitais"]
 tags: ["customer-experience", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
-wpId: 2427
-originalUrl: "https://vertigo.com.br/como-mensurar-analisar-customer-experience/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
 seo:
   title: "Understand how to measure and analyze Customer Experience."
   description: "Customer Experience is a term that's part of the daily lives of leaders at the world's leading companies. It's a key theme in many Digital Transformation manuals worldwide. Click here to learn more about it!"
   canonical: "https://vertigo.com.br/en/como-mensurar-analisar-customer-experience/"
-  ogImage: "/wp-content/uploads/2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
+  ogImage: "2018/05/COMO-MENSURAR-E-ANALISAR-CUSTOMER-EXPERIENCE-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
 **Customer Experience** is a term that is part of the daily lives of leaders in the world's leading companies. It's a key theme emphasized in many **digital transformation manuals** worldwide.
 
-> [Click here to learn what Digital Transformation means for Vertigo Tecnologia.](/en/Digital-transformation%3A-are-you-ready/)
+> [Click here to learn what Digital Transformation means for Vertigo Tecnologia.](/en/transformacao-digital-voce-esta-pronto/)
 
 Regardless of the sector, **customer experiences** that meet the needs of the target audience and help convert them into customers are a crucial part of commercial success. However, regardless of the nature of the business, valuing companies is often difficult. This complicates determining their value and making fine adjustments that improve ROI (Return on Investment).
 
@@ -33,7 +30,7 @@ Considering these facts, check out below some ideal points for you who want to i
 
 ## **How does your customer perceive your brand?**
 
-![](/wp-content/uploads/2018/05/441-768x480-1.jpg)
+![](../../../assets/img/2018/05/441-768x480-1.jpg)
 
 What's going wrong? What's working well? What new things can be created? These are questions that companies concerned with Customer Experience are constantly chasing answers to.
 
@@ -71,8 +68,8 @@ Net Promoter Score (NPS) is a metric that aims to measure customer satisfaction 
 
 We hope that by the end of our content you will be able to answer the question above. As we have discussed throughout this content, the consumer is empowered, and it is essential to have a good customer relationship strategy. One of the strategies to improve Customer Experience is through Digital Platforms.
 
-They provide contact between your company and your customers. We also recommend that you read [about Liferay DXP](/en/Liferay) , for which we have produced [content discussing various features](/en/Liferay-DXP-features/) that can help your business strategy.
+They provide contact between your company and your customers. We also recommend that you read [about Liferay DXP](/en/tag/liferay/) , for which we have produced [content discussing various features](/en/funcionalidades-liferay-dxp/) that can help your business strategy.
 
-We hope you enjoyed our content. Stay up-to-date with technology and [subscribe to our newsletter](/en/us/)!
+We hope you enjoyed our content. Stay up-to-date with technology and [subscribe to our newsletter](/en/contato/)!
 
 Until later!

@@ -1,0 +1,20 @@
+---
+// Sumário de documento longo (política, termos): links para os h2 do Markdown.
+import { langOf, tr } from "../../lib/i18n";
+
+interface Props { headings: { depth: number; slug: string; text: string }[] }
+const { headings } = Astro.props;
+const items = headings.filter((h) => h.depth === 2);
+const label = tr(langOf(Astro.url), { pt: "Neste documento", en: "In this document" });
+---
+<nav class="toc" aria-label={label}>
+  <span class="t-eyebrow">{label}</span>
+  <ol>{items.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+</nav>
+<style>
+  .toc { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); background: var(--surface-subtle); border-radius: var(--radius-lg); }
+  .toc .t-eyebrow { color: var(--blue-700); }
+  ol { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-1); }
+  a { display: block; padding-block: var(--space-2); font: var(--text-type-body-sm); color: var(--text-body); text-decoration: none; }
+  a:hover { color: var(--text-accent); text-decoration: underline; }
+</style>

@@ -1,6 +1,7 @@
 ---
 title: "DevOps – The Benefits of a Continuous Delivery Pipeline"
-slug: "beneficios-de-ter-uma-esteira-de-entregas-continuas"
+url: "/en/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
+lang: "en"
 date: "2018-07-11T15:07:42"
 modified: "2018-07-11T15:07:42"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The need to deliver high impact results in the shortest possible time is practically a requirement in various market sectors, and IT is no different. According to the 2018 State of DevOps survey , the biggest motivation for adopting DevOps is the need to improve the quality and performance of applications. To meet these challenges […]"
 categories: ["blog", "devops"]
 tags: ["beneficios-pipeline-devops", "esteira-de-entregas-continuas", "esteira-devops"]
-featuredImage: "/wp-content/uploads/2018/07/DevOps-Os-Beneficios.png"
-wpId: 2580
-originalUrl: "https://vertigo.com.br/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2018/07/DevOps-Os-Beneficios.png"
 seo:
   title: "DevOps - The Benefits of a Continuous Delivery Pipeline"
   description: "\"As fast as possible, efficiently and securely!\" Does that ring a bell? IT professionals are used to hearing this phrase. The pressure in the sector is immense. But did you know it doesn't have to be this way? The benefits of DevOps address many of the pain points in this sector. Check out what they are in our article!"
   canonical: "https://vertigo.com.br/en/beneficios-de-ter-uma-esteira-de-entregas-continuas/"
-  ogImage: "/wp-content/uploads/2018/07/DevOps-Os-Beneficios.png"
+  ogImage: "2018/07/DevOps-Os-Beneficios.png"
   robots: "index, follow"
 ---
 
@@ -27,17 +24,17 @@ The need to deliver high-impact results in the shortest possible time is practic
 
 To meet these challenges without sacrificing development agility, the need to adopt a continuous delivery pipeline is evident.
 
-Agile methodologies like DevOps, combined with [tools similar to Docker](/en/docker/) , help produce a continuous delivery pipeline that is inherently portable and receptive to the adoption of any new technology or programming language.
+Agile methodologies like DevOps, combined with [tools similar to Docker](/en/tag/docker/) , help produce a continuous delivery pipeline that is inherently portable and receptive to the adoption of any new technology or programming language.
 
 This set of procedures optimizes the technology departments of companies, which were previously overwhelmed with demands for system updates, stability, and availability of these environments.
 
 Discover benefits that can positively impact your business and innovation capabilities. To learn all about them, keep reading.
 
-[Click here and learn all about DevOps in our super article.](/en/What-is-DevOps/)
+[Click here and learn all about DevOps in our super article.](/en/o-que-e-devops/)
 
 Right Scale – an IT consulting firm – points to the use of technologies that optimize application development. The study indicates that Docker adoption grew by 40% in 2017 compared to the previous year. Of those surveyed, 96% use some type of cloud. The data points to a shift in the technology sector towards modern operations. It seems that old IT is finally being abandoned. The graph below shows the motivations of companies for adopting DevOps.
 
-![](/wp-content/uploads/2018/07/Beneficios-de-devops.png)
+
 
 Traditional, bureaucratic, and costly IT is beginning to give way to faster, less expensive, and more enjoyable ways of working. As the graph above demonstrates, several pain points are alleviated with the adoption of DevOps. This approach comprises a set of practices that, when working together, are surprisingly beneficial for the entire company, not just technology professionals. See these benefits below and be amazed.
 
@@ -85,11 +82,11 @@ If you've made it this far, you're probably amazed by the advantages DevOps offe
 
 As we mentioned, many companies are adopting technologies that enable a continuous delivery pipeline. This operating model is essential for being a modern company, capable of adapting to new business models. Here at Vertigo Tecnologia, we offer a methodology for modernizing corporate IT through the implementation of DevOps and Docker. This methodology certainly addresses the indispensable aspects of culture, processes, and tools, but above all, it is quite pragmatic, ensuring that the innovation process is self-funded ("self-funding innovation").
 
-[In this content you will understand what Docker is in a very simple way.](/en/What-is-Docker/)
+[In this content you will understand what Docker is in a very simple way.](/en/o-que-e-docker/)
 
 Learning doesn't have to end here! Docker is a crucial tool for implementing DevOps practices! In our material, you can see the results of using Docker in various companies around the world! **Just click on the image to download your material.**
 
-[![](/wp-content/uploads/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![Cases Extraordinarios da Dockercon 2018 CTA](../../../assets/img/2018/07/Cases-Extraordinarios-da-Dockercon-2018-CTA.png)](https://materiais.vertigo.com.br/cases-de-sucesso-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Until later!
 

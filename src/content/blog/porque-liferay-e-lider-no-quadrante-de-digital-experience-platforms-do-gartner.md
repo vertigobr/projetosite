@@ -1,6 +1,7 @@
 ---
 title: "A Liferay é eleita líder do Quadrante Mágico da Gartner pela 10ª vez consecutiva"
-slug: "porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner"
+url: "/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
+lang: "pt"
 date: "2020-03-06T11:58:33"
 modified: "2020-03-06T11:58:33"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A plataforma Liferay foi considerada pela décima vez consecutiva líder em Plataformas de Experiência Digital no quadrante mágico da Gartner, uma das empresas de consultoria e aconselhamento de tecnologia mais respeitadas do mundo.  A Gartner avaliou no relatório 14 provedores de plataformas de experiência digital com base nos critérios de Abrangência de Visão e Capacidade […]"
 categories: ["plataformas-digitais"]
 tags: ["digital-experience-platforms", "liferay-dxp", "plataformas-digitais"]
-featuredImage: "/wp-content/uploads/2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
-wpId: 2426
-originalUrl: "https://vertigo.com.br/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
-contentSource: "rest"
+featuredImage: "2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
 seo:
   title: "A Liferay é Líder no quadrante de DXP do Gartner - Saiba os motivos aqui!"
   description: "A plataforma da Liferay é utilizada por empresas ao redor do mundo. A NASA, a seguradora Allianz e a telecom Orange são exemplos. No Brasil, temos empresas como a Avianca e o Banco Santander. A plataforma ocupa uma posição notável no Gartner. Nosso texto descreve as razões para isso. Confira aqui!"
   canonical: "https://vertigo.com.br/porque-liferay-e-lider-no-quadrante-de-digital-experience-platforms-do-gartner/"
-  ogImage: "/wp-content/uploads/2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
+  ogImage: "2020/03/PORQUE-A-LIFERAY-E-LIDER-NO-QUADRANTE-DE-DIGITAL-EXPERIENCE-PLATFORMS-DO-GARTNER.jpg"
   robots: "index, follow"
 ---
 
@@ -24,7 +22,7 @@ A plataforma Liferay foi considerada pela décima vez consecutiva líder em Plat
 
 A Gartner avaliou no relatório 14 provedores de plataformas de experiência digital com base nos critérios de Abrangência de Visão e Capacidade de Execução.
 
-![](/wp-content/uploads/2015/10/Liferay-Post_Gartner.png)
+![](../../assets/img/2015/10/Liferay-Post_Gartner.png)
 
 ### **O que é o Quadrante Mágico da Gartner?**
 

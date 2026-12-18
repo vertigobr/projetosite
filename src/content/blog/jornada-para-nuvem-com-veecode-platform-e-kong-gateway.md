@@ -1,6 +1,7 @@
 ---
 title: "Como otimizar sua Jornada para a Nuvem com VeeCode Platform e Kong Gateway"
-slug: "jornada-para-nuvem-com-veecode-platform-e-kong-gateway"
+url: "/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
+lang: "pt"
 date: "2024-06-19T10:11:05"
 modified: "2026-02-02T20:40:05"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A transformação digital é uma necessidade para as organizações modernas que desejam manter-se competitivas. Neste contexto, a utilização de APIs (Application Programming Interfaces) torna-se essencial para a integração e automação de processos. O Kong Gateway, juntamente com a VeeCode Platform, oferece uma solução robusta para a gestão e otimização de APIs, facilitando a implementação de práticas […]"
 categories: ["apis", "cloud-native"]
 tags: ["api", "cloud-native", "platform-engineering"]
-featuredImage: "/wp-content/uploads/2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
-wpId: 163496
-originalUrl: "https://vertigo.com.br/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
-contentSource: "rest"
+featuredImage: "2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
 seo:
   title: "Como otimizar sua Jornada para a Nuvem com VeeCode Platform e Kong Gateway - Vertigo"
   description: "Saiba como a sua empresa pode otimizar sua Jornada para a Nuvem com VeeCode Platform e Kong Gateway. Leia mais em nosso blog."
   canonical: "https://vertigo.com.br/jornada-para-nuvem-com-veecode-platform-e-kong-gateway/"
-  ogImage: "/wp-content/uploads/2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
+  ogImage: "2026/02/jornada-para-nuvem-com-veecode-platform-e-kong-gateway.png"
   robots: "index, follow"
 ---
 

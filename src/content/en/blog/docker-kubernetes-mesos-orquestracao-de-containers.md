@@ -1,6 +1,7 @@
 ---
 title: "Docker, Kubernetes, and Mesos – Find out who's who?"
-slug: "docker-kubernetes-mesos-orquestracao-de-containers"
+url: "/en/docker-kubernetes-mesos-orquestracao-de-containers/"
+lang: "en"
 date: "2017-08-18T14:44:41"
 modified: "2026-02-02T20:38:38"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "We encounter many questions when the subject is... DevOps and Container Orchestration Right? When it comes to putting the concepts discussed in the topic into practice, the role of each tool and which one is the best of all comes into discussion. The truth is that there are many tools on the market and, all […]"
 categories: ["devops"]
 tags: ["apache-mesos", "devops", "docker", "kubernetes", "marathon", "orquestracao-de-containers", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
-wpId: 1596
-originalUrl: "https://vertigo.com.br/docker-kubernetes-mesos-orquestracao-de-containers/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
 seo:
   title: "Containers | Docker, Kubernetes, and Mesos - It's time to find out who's who"
   description: "What are the differences between Container Orchestrators? Learn about the benefits and differences between Docker, Kubernetes, and Mesos. See the best way to use each of these orchestrators and how they can help containerize your applications."
   canonical: "https://vertigo.com.br/en/docker-kubernetes-mesos-orquestracao-de-containers/"
-  ogImage: "/wp-content/uploads/2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
+  ogImage: "2026/02/docker-kubernetes-mesos-orquestracao-de-containers.png"
   robots: "index, follow"
 ---
 
@@ -28,13 +25,13 @@ Check out this article for important information that will provide useful insigh
 
 ## [Docker](http://docker.com)
 
-![](/wp-content/uploads/2017/08/docker02.png)
+![](../../../assets/img/2017/08/docker02.png)
 
 Docker Inc. started as a *PaaS* (platform-as-a-service) startup and evolved into a company called DotCloud. The DotCloud team tackled the well-known application development problem of managing numerous applications and their dependencies, which always required significant maintenance and evolution efforts.
 
 The solution they found was to base it on some of the features of *Linux Cgroups* . The goal was to build a packaging format that would make applications easier to use and allow them to run consistently on any infrastructure.
 
-[Check out our full content about Docker here.](/en/What-is-Docker/)
+[Check out our full content about Docker here.](/en/o-que-e-docker/)
 
 ### This package provides the following features:
 
@@ -56,7 +53,7 @@ Docker grew in popularity, and developers trusted running containers beyond lapt
 - Docker Swarm, (Docker Official);
 - Nomad
 
-[See our content here about myths and truths about containers. Are they safe?](/en/Truths--myths--modernization-of-containerized-applications/)
+See our content here about myths and truths about containers. Are they safe?
 
 Docker, which has at its core the simple and open-source "docker file," has developed several tools for the community to complement and support development, deployment, and maintenance. Check out some of them below:
 
@@ -67,7 +64,7 @@ Docker, which has at its core the simple and open-source "docker file," has deve
 
 ## Orchestrator [Kubernetes](https://kubernetes.io/)
 
-![](/wp-content/uploads/2017/08/Kubernetes2.png)
+
 
 Google recognized the potential of Docker technology early on and sought to offer "container as a service" orchestration on the Google Cloud platform. Google already had tremendous experience with containers (having previously participated in the creation of Cgroups on Linux), and they coupled existing container technologies and distributed computing tools like Borg directly to their infrastructure. In this way, Google built Kubernetes from scratch.
 Kubernetes was launched in 2015 with the following goals and considerations:
@@ -84,7 +81,7 @@ Looking to the future, there are multiple initiatives aimed at expanding the pro
 
 ## Orchestrator [Apache Mesos](http://mesos.apache.org/)
 
-![](/wp-content/uploads/2017/08/mesos-logo.png)
+![](../../../assets/img/2017/08/mesos-logo.png)
 Mesos began as a project at the University of Berkeley to create a new technology. This included clustering, managing, and applying all the lessons learned. All of this with cloud technologies and distributed computing infrastructures (Google's Borg and Facebook's Tupperware).
 While Borg and Tupperware had a monolithic architecture and were proprietary, closed-source technologies tied to physical infrastructure, Mesos introduced a modular architecture with an open-source development approach designed to be completely infrastructure-independent. Mesos was adopted by Twitter, Uber, and many other technology companies to support microservices orientation, big data, real-time analytics, and elastic scaling.
 As a cluster manager, Mesos was designed to solve the following challenges:
@@ -107,7 +104,7 @@ Mesos is not dedicated to container orchestration. For it, what runs "on top" of
 
 ### Marathon on Mesos
 
-![](/wp-content/uploads/2017/08/Captura-de-Tela-2017-08-17-às-18.12.05.png)
+
 
 The company invented the current container technology and then built a platform (secure and simple). In addition to providing the necessary support with SLAs to the corporate market, it promotes cost savings, agility, and performance. Kubernetes and Mesos alone do not offer CaaS.
 
@@ -118,8 +115,8 @@ Finally, with Docker EE we have the full benefits of CaaS, orchestration, and co
 ### Container Evolution Cycle
 
 We believe it will always start from Docker and extend to the others, as shown in the image below:
-![](/wp-content/uploads/2017/08/Captura-de-Tela-2017-08-18-às-11.02.55.png)
+
 
 We've reached the end of our content. We truly hope you enjoyed it. Your learning about the functionalities of containers doesn't have to stop here. For that reason, we're offering you some great material.
 
-[![](/wp-content/uploads/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![CTAs O que os lideres de TI querem saber sobre Docker](../../../assets/img/2017/08/CTAs-O-que-os-lideres-de-TI-querem-saber-sobre-Docker.png)](https://materiais.vertigo.com.br/ebook-top-questions-docker?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)

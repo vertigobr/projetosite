@@ -1,10 +1,13 @@
 ---
-// Arquivo de categoria/tag do blog: hero com o termo, grade de posts e paginação.
-import BaseLayout from "../layouts/BaseLayout.astro";
-import PageHero from "./PageHero.astro";
-import PostCard from "./PostCard.astro";
-import Pagination from "./Pagination.astro";
-import { metaOf, type PostEntry } from "../lib/routes";
+// Arquivo de categoria/tag do blog: hero com o termo, navegação, grade de posts e paginação.
+import Layout from "../layouts/Layout.astro";
+import PageHero from "./ds/PageHero.astro";
+import Section from "./ds/Section.astro";
+import Pagination from "./ds/Pagination.astro";
+import BlogGrid from "./blog/BlogGrid.astro";
+import BlogBreadcrumb from "./blog/BlogBreadcrumb.astro";
+import BlogCategoryNav from "./blog/BlogCategoryNav.astro";
+import type { PostEntry } from "../lib/routes";
 import { href, langOf } from "../lib/i18n";
 import { taxLabel, termPath, type TaxKind } from "../lib/taxonomy";
 
@@ -20,23 +23,22 @@ const seo = {
   canonical: current > 1 ? undefined : `https://vertigo.com.br${base}`,
   robots: "index, follow",
 };
+const count = `${total} ${en ? (total === 1 ? "article" : "articles") : (total === 1 ? "artigo" : "artigos")}`;
+const meta = current > 1 ? `${count} · ${en ? `page ${current} of ${last}` : `página ${current} de ${last}`}` : count;
 ---
-<BaseLayout title={name} seo={seo}>
-  <PageHero eyebrow={taxLabel(kind, lang)} title={name} image={metaOf("/blog/").heroImage} />
-  <section class="section">
-    <div class="container">
-      <p class="count">{total} {en ? (total === 1 ? "article" : "articles") : (total === 1 ? "artigo" : "artigos")} · <a href={href(lang, "/blog/")}>{en ? "See all articles" : "Ver todos os artigos"}</a></p>
-      <div class="grid">
-        {posts.map((post) => <PostCard post={post} />)}
-      </div>
-      <Pagination current={current} last={last} base={base} />
-    </div>
-  </section>
-</BaseLayout>
-
+<Layout title={name} seo={seo}>
+  <PageHero eyebrow={taxLabel(kind, lang)} title={name} meta={meta}>
+    <BlogBreadcrumb slot="before" lang={lang} trail={current > 1 ? [{ label: name, href: base }] : []} current={current > 1 ? (en ? `Page ${current}` : `Página ${current}`) : name} />
+  </PageHero>
+  <Section>
+    {kind === "category" && <div class="tools"><BlogCategoryNav lang={lang} active={slug} /></div>}
+    <BlogGrid posts={posts} />
+    <Pagination current={current} last={last} base={base} />
+    <p class="all"><a href={href(lang, "/blog/")}>{en ? "See all articles" : "Ver todos os artigos"}</a></p>
+  </Section>
+</Layout>
 <style>
-  .count { color: #5f6368; margin: 0 0 40px; }
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
-  @media (max-width: 1024px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
-  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  .tools { margin-bottom: var(--space-8); }
+  .all { margin-top: var(--space-8); text-align: center; }
+  .all a { color: var(--text-accent); font-weight: var(--fw-medium); }
 </style>

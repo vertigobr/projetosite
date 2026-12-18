@@ -1,6 +1,7 @@
 ---
 title: "The six best cloud-native practices for IT leaders"
-slug: "as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti"
+url: "/en/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
+lang: "en"
 date: "2021-03-31T10:43:08"
 modified: "2021-03-31T10:43:08"
 status: "publish"
@@ -8,27 +9,23 @@ author: "admin"
 excerpt: "As companies adopt new cloud technologies, they begin to face several challenges. This is mainly because there are disagreements between leaders and developers about what the priorities are – or should be – for cloud native migrations. There are several practices that developers want IT leaders to understand and apply to address the challenges faced […]"
 categories: ["transformacao-cloud-native"]
 tags: ["arquitetura-de-microsservicos", "cloud-native", "devops", "microsservicos", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/03/cloud-native-1200x675-1.jpg"
-wpId: 5505
-originalUrl: "https://vertigo.com.br/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2021/03/cloud-native-1200x675-1.jpg"
 seo:
   title: "The six best cloud-native practices for IT leaders - Vertigo"
   description: "Primarily because there are disagreements between leaders and developers about what the priorities are—or should be—for cloud-native migrations."
   canonical: "https://vertigo.com.br/en/as-seis-melhores-praticas-de-cloud-native-para-lideres-de-ti/"
-  ogImage: "/wp-content/uploads/2021/03/cloud-native-1200x675-1.jpg"
+  ogImage: "2021/03/cloud-native-1200x675-1.jpg"
   robots: "index, follow"
 ---
 
 As companies adopt new cloud technologies, they begin to face several challenges. This is mainly because there are disagreements between leaders and developers about what the priorities are – or should be – for cloud-native migrations.
-There are several practices that developers want IT leaders to understand and apply to address the challenges faced by companies undergoing this transition. [cloud-native technologies](/en/Discover-the-6-pillars-for-building-cloud-native-applications./).
+There are several practices that developers want IT leaders to understand and apply to address the challenges faced by companies undergoing this transition. [cloud-native technologies](/en/conheca-os-6-pilares-para-construir-aplicativos-cloud-native/).
 In this article, we've compiled some best practices recommended by IT professionals to prepare your organization for success. Enjoy your reading!
 
 ## Understand what technology cannot achieve.
 
 A common discussion among developers is that leaders need to understand that cloud computing isn't magic. In other words, solving business problems doesn't depend solely on it. 
-Migrate applications to [containers](/en/Learn-about-serverless-BAAS-FAAS-and-container./) One example is serverless architecture, but it doesn't necessarily save your organization money or free up work time for your developers. Spend some time with your team and understand what cannot be solved purely with technical solutions.
+Migrate applications to [containers](/en/conheca-serverless-baas-faas-e-conteiner/) One example is serverless architecture, but it doesn't necessarily save your organization money or free up work time for your developers. Spend some time with your team and understand what cannot be solved purely with technical solutions.
 Put your business goals first and think about how technology can best serve each of them, but without believing that its implementation alone will solve everything.
 
 ## Finance your projects correctly.
@@ -38,7 +35,7 @@ This means dedicating the necessary resources to redesigning or replacing applic
 
 ## Create new applications in microservices.
 
-Os [microservices](/en/How-to-ensure-your-microservices-are-functioning-correctly./) They allow their developers to move forward more quickly, working autonomously on different features without worrying about breaking other teams' code. 
+Os microservices They allow their developers to move forward more quickly, working autonomously on different features without worrying about breaking other teams' code. 
 It's also possible to prevent your teams from replicating each other's work, because any application can utilize a well-designed microservice, regardless of where it was created.
 This means software. **more reliable**built **more quickly** by a team of developers **more satisfied** with your work. 
 Start by creating new applications with a microservices-oriented architecture. As your teams reorient themselves toward this new way of building, it will be easier to reorganize existing applications to microservices.
@@ -64,11 +61,11 @@ It is important that everyone understands the trade-offs involved in both cases 
 
 We can summarize these best practices in a single word: **communication**The shift towards cloud-native environments is one of the biggest in the history of software development. 
 IT leaders need to work closely with technical teams to ensure everyone understands the business objectives and how the technology strategy fits into each situation or moment.
-Cloud-native technology requires investment in a [A new way of thinking about IT.](/en/Transform-your-corporate-IT-into-an-innovation-enabler-with-cloud-native-technology./)with new construction paradigms. However, many conventional concepts remain necessary, such as good design and automated testing.
-Did you like our content? [Talk to one of our experts](/en/us/) to discover how Vertigo can help transform your IT into a powerful enabler of innovation.
+Cloud-native technology requires investment in a [A new way of thinking about IT.](/en/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/)with new construction paradigms. However, many conventional concepts remain necessary, such as good design and automated testing.
+Did you like our content? [Talk to one of our experts](/en/contato/) to discover how Vertigo can help transform your IT into a powerful enabler of innovation.
 
 ## Discover how Cloud Native your company is with this questionnaire and receive a report with acceleration proposals.
 
-![](/wp-content/uploads/2021/03/cloud-native-quadrado.png)
+![](../../../assets/img/2021/03/cloud-native-quadrado.png)
 
 ## Fill out the form to speak with our experts and learn how these methods can help your company achieve success.**.**

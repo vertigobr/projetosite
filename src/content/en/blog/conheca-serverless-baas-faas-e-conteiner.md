@@ -1,6 +1,7 @@
 ---
 title: "Discover the Serverless BaaS, FaaS, and Container models!"
-slug: "conheca-serverless-baas-faas-e-conteiner"
+url: "/en/conheca-serverless-baas-faas-e-conteiner/"
+lang: "en"
 date: "2018-08-15T14:23:37"
 modified: "2026-02-02T20:37:35"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "With the modernization of resources and the popularization of Cloud Computing, IT companies have realized the importance and advantages of adapting to these new models of provisioning, management, and consumption. Serverless is one of the models that is proving very popular with IT professionals. These changes allowed companies to rely on cloud computing and storage […]"
 categories: ["blog", "devops"]
 tags: ["docker", "serverless-container", "serverless-conteiner", "serverless-faas"]
-featuredImage: "/wp-content/uploads/2026/02/conheca-serverless-baas-faas-e-conteiner.png"
-wpId: 2752
-originalUrl: "https://vertigo.com.br/conheca-serverless-baas-faas-e-conteiner/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/conheca-serverless-baas-faas-e-conteiner.png"
 seo:
   title: "Discover our Serverless BaaS, FaaS, and Container models here!"
   description: "With the modernization of resources and the popularization of Cloud Computing, IT companies have realized the importance and advantages of adapting to these new models of provisioning, management, and consumption. Serverless is one of the models that is proving very popular with IT professionals. Learn more about it here!"
   canonical: "https://vertigo.com.br/en/conheca-serverless-baas-faas-e-conteiner/"
-  ogImage: "/wp-content/uploads/2026/02/conheca-serverless-baas-faas-e-conteiner.png"
+  ogImage: "2026/02/conheca-serverless-baas-faas-e-conteiner.png"
   robots: "index, follow"
 ---
 
@@ -74,7 +71,7 @@ Their inherent portability and predictable behavior make containers a fundamenta
 
 Containers also work in hybrid environments (public and private clouds) and across multiple platforms, making it possible to manage environments that span multiple clouds ( *multi-cloud* ).
 
-[Are containers unsafe? Of course not! Learn more in our content!](/en/Truths--myths--modernization-of-containerized-applications/)
+Are containers unsafe? Of course not! Learn more in our content!
 
 Several cloud providers have responded to the great popularity of containers by offering container orchestration in various provisioning and billing models (which we could call **CaaS** – *Containers as a Service* ). Currently, virtually all of them offer some proprietary way to publish containers (such as Amazon ECS), but there is a noticeable consolidation around container offerings managed by the most widespread orchestrator, Kubernetes.
 
@@ -84,7 +81,7 @@ A new generation of cloud provider-managed Kubernetes cluster offerings is emerg
 
 For a company to transition to the use of disruptive and high-impact productivity technologies (such as various *serverless approaches), IT teams need to prepare for the new changes. This is because traditional IT is usually sized and designed based on roles that will be transformed, both by the adoption of* *serverless* infrastructure models and by development and delivery models known as DevOps.
 
-[Learn all about DevOps here! This practice is boosting software delivery for many companies.](/en/What-is-DevOps/)
+[Learn all about DevOps here! This practice is boosting software delivery for many companies.](/en/o-que-e-devops/)
 
 Planning is important because there's a risk that the company may not be technologically adapted or equipped for new practices. However, over-planning without action is detrimental, and these practices and models are absorbed "in the field," making their adoption a constant learning process. Training employees in Serverless and DevOps without them practicing on real projects is a waste of time and money.
 
@@ -126,6 +123,6 @@ A more intangible value that is often ignored by traditional IT is "time-to-mark
 
 We've reached the end of our content. We hope you've learned the concepts presented. However, learning doesn't have to stop here, so we've made available a great resource to increase your knowledge about Docker, one of the most important tools today. Check out the numbers and a great case study that shows what this technology can do for you and your company. Just click on the image below.
 
-[![](/wp-content/uploads/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
+[![MATERIAIS Reduza custos de TI e acelere a modernizacao de suas aplicacoes com Docker](../../../assets/img/2018/08/MATERIAIS-Reduza-custos-de-TI-e-acelere-a-modernizacao-de-suas-aplicacoes-com-Docker.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 We hope to see you soon. Bye!

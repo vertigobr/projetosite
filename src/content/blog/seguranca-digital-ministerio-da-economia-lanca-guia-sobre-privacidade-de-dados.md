@@ -1,6 +1,7 @@
 ---
 title: "Segurança Digital: Ministério da Economia lança guia sobre privacidade de dados"
-slug: "seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados"
+url: "/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
+lang: "pt"
 date: "2022-06-29T14:35:25"
 modified: "2026-02-02T20:42:54"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A privacidade de dados é pauta recorrente a toda e qualquer empresa que se preocupa com a segurança digital dos dados da organização e clientes, e no setor público não é diferente. Preservar a privacidade de dados é um desafio constante para as organizações, afinal, com o crescimento da demanda por novas tecnologias, como por […]"
 categories: ["devsecops", "seguranca-digital"]
 tags: ["devsecops"]
-featuredImage: "/wp-content/uploads/2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
-wpId: 160594
-originalUrl: "https://vertigo.com.br/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
-contentSource: "rest"
+featuredImage: "2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
 seo:
   title: "Segurança Digital: Ministério da Economia lança guia sobre privacidade de dados - Vertigo"
   description: "Segurança Digital: Ministério da Economia lança guia sobre privacidade de dados. Leia o artigo e saiba mais detalhes!"
   canonical: "https://vertigo.com.br/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados/"
-  ogImage: "/wp-content/uploads/2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
+  ogImage: "2026/02/seguranca-digital-ministerio-da-economia-lanca-guia-sobre-privacidade-de-dados.png"
   robots: "index, follow"
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "5 reasons to use chatbots in Fintechs"
-slug: "5-razoes-para-o-uso-de-chatbots-em-fintechs"
+url: "/en/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
+lang: "en"
 date: "2023-03-17T13:09:48"
 modified: "2023-03-17T13:09:48"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "The adoption of chatbots in the financial sector, especially in fintech companies, is a trend among businesses seeking to improve the quality of service and the user experience. But the advantages don't stop there. The use of artificial intelligence (AI) along with chatbots is a competitive advantage for fintechs, since the algorithm can constantly identify […]"
 categories: ["apis", "chatbot", "take-blip"]
 tags: ["chatbot"]
-featuredImage: "/wp-content/uploads/2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
-wpId: 161722
-originalUrl: "https://vertigo.com.br/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
 seo:
   title: "5 reasons to use chatbots in Fintechs - Vertigo"
   description: "See how chatbots can help fintechs achieve better results. Access now and learn more details."
   canonical: "https://vertigo.com.br/en/5-razoes-para-o-uso-de-chatbots-em-fintechs/"
-  ogImage: "/wp-content/uploads/2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/03/Chatbot-e-a-inteligencia-artificial_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -25,7 +22,7 @@ The adoption of chatbots in the financial sector, especially in fintech companie
 
 The use of artificial intelligence (AI) along with chatbots is a competitive advantage for fintechs, since the algorithm can constantly identify new variables and patterns from the history of conversations during interactions with users, improving its ability to provide accurate and relevant answers.
 
-We can already see large companies adopting this practice, such as [Take Blip](/en/partnerships/take-blip/) , a partner of Vertigo Tecnologia in conversational interface solutions.
+We can already see large companies adopting this practice, such as [Take Blip](/en/parceiros/) , a partner of Vertigo Tecnologia in conversational interface solutions.
 
 We prepared this article to show how the financial sector and fintechs can benefit from the use of chatbots integrated with artificial intelligence, thus boosting their business model. Enjoy your reading!
 
@@ -37,7 +34,7 @@ In the fintech world, chatbots are used both for lead qualification and for impr
 
 ### 1 – Cost reduction
 
-Chatbots help reduce operational costs by having the ability to serve more customers 24 hours a day, 7 days a week, thus maintaining a quality standard through around-the-clock availability[.](/en/Boost-your-business%3A-5-tips-for-serving-customers-via-chatbots/)
+Chatbots help reduce operational costs by having the ability to serve more customers 24 hours a day, 7 days a week, thus maintaining a quality standard through around-the-clock availability[.](/en/impulsione-seu-negocio-5-dicas-para-atender-clientes-via-chatbots/)
 
 ### 2 – Strategic decision-making
 
@@ -69,7 +66,7 @@ Vertigo Tecnologia's partner already uses GPT-3 technology in its chatbot, the s
 
 In this way, fintechs and other financial institutions can integrate a chatbot with artificial intelligence technology into their operations.
 
-Vertigo [Tecnologia has teams of experts](/en/partnerships/take-blip/) in implementing this type of solution with chatbots, thus providing suggestions for accurate and agile answers, based on the history of the conversation between the customer and the agent, generating a satisfactory service flow and thus improving the customer relationship.
+Vertigo [Tecnologia has teams of experts](/en/parceiros/) in implementing this type of solution with chatbots, thus providing suggestions for accurate and agile answers, based on the history of the conversation between the customer and the agent, generating a satisfactory service flow and thus improving the customer relationship.
 
 ## The importance of chatbots for Fintechs
 
@@ -81,6 +78,6 @@ In this way, the adoption of chatbots brings benefits to companies in the financ
 
 Vertigo Tecnologia has been operating in the technology market for over two decades and has professionals specializing in the implementation of chatbots.
 
-Through our [partnership with Take Blip](/en/partnerships/take-blip/) , our team of technicians performs the entire implementation quickly and securely, in addition to offering support packages tailored to the needs of each business.
+Through our [partnership with Take Blip](/en/parceiros/) , our team of technicians performs the entire implementation quickly and securely, in addition to offering support packages tailored to the needs of each business.
 
 Speak to our sales team; we're ready to help you.

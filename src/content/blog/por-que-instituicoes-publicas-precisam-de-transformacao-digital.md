@@ -1,6 +1,7 @@
 ---
 title: "Por que instituições públicas precisam de Transformação Digital?"
-slug: "por-que-instituicoes-publicas-precisam-de-transformacao-digital"
+url: "/por-que-instituicoes-publicas-precisam-de-transformacao-digital/"
+lang: "pt"
 date: "2021-03-09T12:39:45"
 modified: "2021-03-09T12:39:45"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "A Transformação Digital não se resume apenas à Tecnologia da Informação. É, na verdade, uma mudança da cultura institucional com foco em agilidade, entregas constantes e Customer Experience. Não diferente dos outros setores da economia, é fundamental que inovação e tecnologia sejam combinadas para a melhoria das políticas públicas. Em instituições públicas, a Transformação Digital torna […]"
 categories: ["transformacao-digital"]
 tags: ["cloud-native", "customer-experience", "devops", "dxp", "liferay", "transformacao-cloud-native", "transformacao-digital"]
-featuredImage: "/wp-content/uploads/2021/03/instituicao-publico-transf-digital-V2.png"
-wpId: 5490
-originalUrl: "https://vertigo.com.br/por-que-instituicoes-publicas-precisam-de-transformacao-digital/"
-contentSource: "rest"
+featuredImage: "2021/03/instituicao-publico-transf-digital-V2.png"
 seo:
   title: "Por que instituições públicas precisam de Transformação Digital? - Vertigo"
   description: "Transformação Digital é tema estratégico para o desenvolvimento das nações e tem ocupado posição nas agendas governamentais e organismos internacionais."
   canonical: "https://vertigo.com.br/por-que-instituicoes-publicas-precisam-de-transformacao-digital/"
-  ogImage: "/wp-content/uploads/2021/03/instituicao-publico-transf-digital-V2.png"
+  ogImage: "2021/03/instituicao-publico-transf-digital-V2.png"
   robots: "index, follow"
 ---
 
@@ -78,7 +76,7 @@ Atualmente, é preciso ferramentas e métodos inteligentes para prevenir, detect
 
 ## O melhor da Transformação Digital
 
-O [**Liferay Digital Experience Platform (DXP)**](/parcerias/liferay/) continua revolucionando operações de diversas instituições públicas brasileiras, possibilitando crescimento de seus negócios. Nós, da Vertigo Tecnologia, acompanhamos de perto essas potencialidades com o trabalho que executamos no portal [Carioca Digital](/vertigo-a-liferay-carioca-digital/), da Prefeitura do Rio e em plataforma da Rede Nacional de Pesquisa (RNP), além de cases de sucesso junto ao TJRJ, MPRJ, TST, TRT1, entre outras casas públicas
+O [**Liferay Digital Experience Platform (DXP)**](/parceiros/) continua revolucionando operações de diversas instituições públicas brasileiras, possibilitando crescimento de seus negócios. Nós, da Vertigo Tecnologia, acompanhamos de perto essas potencialidades com o trabalho que executamos no portal [Carioca Digital](/vertigo-a-liferay-carioca-digital/), da Prefeitura do Rio e em plataforma da Rede Nacional de Pesquisa (RNP), além de cases de sucesso junto ao TJRJ, MPRJ, TST, TRT1, entre outras casas públicas
 O software oferece suporte ao seus clientes, parceiros e funcionários com uma única plataforma flexível de experiência digital que entrega valor aos seus negócios e usuários.
 Sua instituição consegue fornecer experiências digitais conectadas, personalizadas e omnichannel; intranets nas quais funcionários possam compartilhar informações de maneira fácil, ágil e centralizada; além de portais web e aplicativos móveis integrados de maneira moderna e responsiva.
 Conheça alguns dos benefícios da DXP:
@@ -100,6 +98,6 @@ Se você quiser saber mais sobre como nossos serviços de plataformas digitais, 
 
 ### Avalie o nível de adoção e maturidade DevOps na sua empresa e entenda os pontos fortes, fracos, lacunas e oportunidades de aprimoramento.
 
-[![](/wp-content/uploads/2021/05/Sem-Titulo-1.png)](/indice-de-maturidade-devops/)
+![Sem Titulo 1](../../assets/img/2021/05/Sem-Titulo-1.png)
 
 ## Preencha o formulário para conversar com os nossos especialistas e saber como esses métodos podem ajudar a sua empresa chegar ao sucesso**.**

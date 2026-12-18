@@ -1,6 +1,7 @@
 ---
 title: "Cloud Computing: 5 dicas para aumentar a segurança no ambiente AWS"
-slug: "cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws"
+url: "/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/"
+lang: "pt"
 date: "2022-07-21T15:32:44"
 modified: "2026-02-02T20:36:49"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Implementar soluções de cloud computing é um passo importante para a estratégia de transformação digital. Ao utilizar AWS as empresas têm a sua disposição um serviço bastante utilizado, sendo sinônimo de eficiência. Dessa forma, quando líderes de TI dão o primeiro passo para adotar soluções de cloud computing, precisam pensar o movimento com estratégias de […]"
 categories: ["cloud-native"]
 tags: ["aws", "cloud-computing", "cloud-native"]
-featuredImage: "/wp-content/uploads/2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
-wpId: 160652
-originalUrl: "https://vertigo.com.br/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/"
-contentSource: "rest"
+featuredImage: "2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
 seo:
   title: "Cloud Computing: 5 dicas para aumentar a segurança no ambiente AWS - Vertigo"
   description: "Veja como aumentar a segurança do seu ambiente AWS e aproveitar os benefícios do seu ambiente em nuvem. Leia mais!"
   canonical: "https://vertigo.com.br/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws/"
-  ogImage: "/wp-content/uploads/2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
+  ogImage: "2026/02/cloud-computing-5-dicas-para-aumentar-a-seguranca-no-ambiente-aws.png"
   robots: "index, follow"
 ---
 

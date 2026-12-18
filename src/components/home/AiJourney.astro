@@ -1,34 +1,34 @@
 ---
+import Section from "../ds/Section.astro";
+import Button from "../ds/Button.astro";
+import Badge from "../ds/Badge.astro";
+import Wing from "../ds/Wing.astro";
+import Img from "../ds/Img.astro";
 import { homeOf } from "../../lib/home";
 import { langOf } from "../../lib/i18n";
 const lang = langOf(Astro.url);
-const home = homeOf(lang);
-const ai = home.aiJourney;
+const ai = homeOf(lang).aiJourney;
 ---
-<section class="ai">
-  <div class="container grid">
-    <div>
-      <h2 class="title" data-anim="fadeInUp" data-delay="300">{ai.title}</h2>
-      <p class="sub" data-anim="fadeInUp" data-delay="350">{ai.subtitle}</p>
-      {ai.logo && <img class="logo" src={ai.logo} alt="Claude" width="150" height="36" loading="lazy" />}
-      <p class="badge" data-anim="fadeInUp" data-delay="350">{ai.badge}</p>
+<Section>
+  <div class="panel">
+    <Wing variant="tone" class="wing" />
+    <div class="copy">
+      <Badge tone="blue" variant="solid">{ai.badge}</Badge>
+      <h2 class="t-h2">{ai.title}</h2>
+      <p class="sub t-lead">{ai.subtitle}</p>
       {ai.paragraphs.map((p) => <p>{p}</p>)}
-      <a class="btn btn-light" href={ai.href}>{lang === "en" ? "Learn more" : "Saiba Mais"}</a>
+      <div><Button href={ai.href}>{lang === "en" ? "Learn more" : "Saiba mais"}</Button></div>
     </div>
-    {ai.image && <img class="shot" src={ai.image} alt={lang === "en" ? "AI maturity diagnosis" : "Diagnóstico de maturidade em IA"} loading="lazy" width="627" height="518" />}
+    {ai.image && <Img class="shot" src={ai.image} alt={lang === "en" ? "AI maturity diagnosis" : "Diagnóstico de maturidade em IA"} widths={[480, 627, 1254]} sizes="(min-width: 1024px) 627px, 100vw" />}
   </div>
-</section>
+</Section>
 <style>
-  .ai { background: linear-gradient(140deg, var(--vt-navy) 0%, var(--vt-blue) 100%); color: var(--vt-white); padding: 60px 0; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding-left: 10px; }
-  .title { font-size: var(--fs-section); font-weight: 700; line-height: 1; text-transform: uppercase; letter-spacing: -1px; margin: 0 0 12px; }
-  .sub { font-size: var(--fs-large); line-height: 1.4; margin: 0 0 24px; }
-  .logo { width: 150px; filter: brightness(0) invert(1); margin-bottom: 8px; }
-  .badge { font-size: 15px; line-height: 1.4; margin-bottom: 24px; }
-  p { font-size: 18px; font-weight: 500; line-height: 1.5; }
-  .sub, .badge { font-weight: 400; }
-  @media (max-width: 767px) { .badge { font-size: 16px; } }
-  .btn { margin-top: 12px; font-weight: 400; }
-  .shot { border-radius: 8px; width: 100%; box-shadow: 0 20px 60px rgb(0 0 0 / .3); }
-  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  .panel { position: relative; overflow: hidden; display: grid; gap: var(--space-8); align-items: center; padding: var(--space-8); border-radius: var(--radius-xl); background: var(--gradient-brand-deep); color: var(--text-on-dark); }
+  @media (min-width: 900px) { .panel { grid-template-columns: 1.1fr 1fr; padding: var(--space-16); } }
+  .panel :global(.wing) { position: absolute; right: -6%; bottom: -50%; height: 180%; pointer-events: none; }
+  .copy { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-4); }
+  .copy h2 { color: var(--neutral-0); margin: 0; }
+  .copy p { margin: 0; }
+  .sub { color: var(--text-on-dark); }
+  :global(.shot) { position: relative; width: 100%; height: auto; border-radius: var(--radius-lg); }
 </style>

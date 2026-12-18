@@ -1,6 +1,7 @@
 ---
 title: "Implementando Microsserviços com Kubernetes: criando, testando e compartilhando Helm Charts (parte 2)"
-slug: "implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2"
+url: "/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
+lang: "pt"
 date: "2023-05-18T09:36:54"
 modified: "2023-05-18T09:36:54"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "Na segunda parte desta série, exploraremos o processo de criação, teste e compartilhamento de Helm Charts para microsserviços em Kubernetes. Veja os principais componentes de um Helm Chart, como criar um Chart a partir do zero e como testá-lo e compartilhá-lo com outros desenvolvedores e equipes. Esse texto é o segundo de uma série que […]"
 categories: ["kubernetes"]
 tags: ["kubernetes"]
-featuredImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE2.png"
+featuredImage: "2023/05/BLOG_IMAGEM_DESTAQUE2.png"
 featuredImageAlt: "Kubernetes"
-wpId: 162069
-originalUrl: "https://vertigo.com.br/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
-contentSource: "rest"
 seo:
   title: "Implementando Microsserviços com Kubernetes: criando, testando e compartilhando Helm Charts (parte 2)  - Vertigo"
   description: "Veja os principais componentes de um Helm Chart, como criar um Chart a partir do zero e como testá-lo e compartilhá-lo com outros desenvolvedores e equipes."
   canonical: "https://vertigo.com.br/implementando-microsservicos-com-kubernetes-criando-testando-e-compartilhando-helm-charts-parte-2/"
-  ogImage: "/wp-content/uploads/2023/05/BLOG_IMAGEM_DESTAQUE2.png"
+  ogImage: "2023/05/BLOG_IMAGEM_DESTAQUE2.png"
   robots: "index, follow"
 ---
 
@@ -196,7 +194,7 @@ Na terceira parte desta série, exploraremos como automatizar o gerenciamento de
 
 ## Implemente Kubernetes na sua empresa
 
-O Kubernetes se apresenta como uma solução indispensável para a orquestração de containers, permitindo uma gestão mais eficiente de aplicações em ambientes de nuvem. Além disso, a utilização de [soluções containerizadas](/parcerias/mirantis/) permite que as empresas gerenciem suas aplicações de forma simplificada e escalável, garantindo maior disponibilidade e resiliência para as aplicações em produção.
+O Kubernetes se apresenta como uma solução indispensável para a orquestração de containers, permitindo uma gestão mais eficiente de aplicações em ambientes de nuvem. Além disso, a utilização de [soluções containerizadas](/parceiros/) permite que as empresas gerenciem suas aplicações de forma simplificada e escalável, garantindo maior disponibilidade e resiliência para as aplicações em produção.
 
 A Vertigo Tecnologia é uma parceira estratégica para empresas que desejam adotar o Kubernetes em suas operações, oferecendo expertise e suporte técnico para a implementação da tecnologia de forma segura e eficiente.
 

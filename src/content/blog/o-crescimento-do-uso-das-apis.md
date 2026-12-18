@@ -1,6 +1,7 @@
 ---
 title: "O crescimento do uso das APIS"
-slug: "o-crescimento-do-uso-das-apis"
+url: "/o-crescimento-do-uso-das-apis/"
+lang: "pt"
 date: "2016-06-29T07:46:04"
 modified: "2026-02-02T20:41:38"
 status: "publish"
@@ -8,25 +9,22 @@ author: "admin"
 excerpt: "Desde os primórdios da computação, os sistemas já “conversavam” uns com os outros, a fim de compartilharem informações e resolverem questões dos mais variados tipos, [A Economia das APIs já está aqui! Você está pronto?] clique conheça a origem de uma API. Essa conexão entre empresas vem crescendo muito ao longo dos últimos anos, principalmente devido à utilização […]"
 categories: ["mundo-das-apis"]
 tags: ["api-management", "api-manager", "economia-das-apis", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/o-crescimento-do-uso-das-apis.jpg"
-wpId: 912
-originalUrl: "https://vertigo.com.br/o-crescimento-do-uso-das-apis/"
-contentSource: "rest"
+featuredImage: "2026/02/o-crescimento-do-uso-das-apis.jpg"
 seo:
   title: "O crescimento do uso das APIS por vários setores!"
   description: "O crescimento do uso das APIS. Elas estão revolucionando diversos negócios e criando novos negócios digitais!"
   canonical: "https://vertigo.com.br/o-crescimento-do-uso-das-apis/"
-  ogImage: "/wp-content/uploads/2026/02/o-crescimento-do-uso-das-apis.jpg"
+  ogImage: "2026/02/o-crescimento-do-uso-das-apis.jpg"
   robots: "index, follow"
 ---
 
-Desde os primórdios da computação, os sistemas já “conversavam” uns com os outros, a fim de compartilharem informações e resolverem questões dos mais variados tipos, [[A Economia das APIs já está aqui! Você está pronto?]](http://blog.vertigo.com.br/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) clique conheça a origem de uma API. Essa conexão entre empresas vem crescendo muito ao longo dos últimos anos, principalmente devido à utilização cada vez maior de APIs – interfaces capazes de estender o alcance dos ativos de uma empresa e permitir que eles sejam compartilhados, reutilizados ou revendidos. Sim, pode se tornar uma nova fonte de receita para a empresa, [[Estratégia de Monetização de API]](http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/) clique veja como!
+Desde os primórdios da computação, os sistemas já “conversavam” uns com os outros, a fim de compartilharem informações e resolverem questões dos mais variados tipos, [[A Economia das APIs já está aqui! Você está pronto?]](/parte-1-a-economia-das-apis-ja-esta-aqui-voce-esta-pronto/) clique conheça a origem de uma API. Essa conexão entre empresas vem crescendo muito ao longo dos últimos anos, principalmente devido à utilização cada vez maior de APIs – interfaces capazes de estender o alcance dos ativos de uma empresa e permitir que eles sejam compartilhados, reutilizados ou revendidos. Sim, pode se tornar uma nova fonte de receita para a empresa, [[Estratégia de Monetização de API]](/estrategia-de-monetizacao-das-apis/) clique veja como!
 E da mesma forma que tecnologias como Cloud Computing e Big Data, as APIs estão evoluindo de maneira rápida e sendo disseminadas por quase todas as regiões do planeta, pois elas permitem que soluções assim sejam desenvolvidas. Com base em algumas pesquisas, decidimos mostrar no post de hoje alguns números que comprovam o crescimento acelerado do uso das APIs e explicar o porquê dessa tecnologia estar evoluindo tão rapidamente.
 
 ## O número de APIs disponíveis
 
 Em uma pesquisa realizada em 2012, a GetElastic e a Monetate estimaram que seguindo com o crescimento do uso das APIS, [até 2016, veríamos cerca de 30 mil APIs](http://www.getelastic.com/the-rise-of-shopping-apis-infographic/). Além disso, elas afirmaram que, a cada semana, 100 novas APIs seriam lançadas. Já outro estudo feito pela [ProgrammableWeb](http://www.programmableweb.com/apis/directory) mostrou que apenas 2 mil APIs foram adicionados em seu diretório em 2015. Hoje, ele conta com mais de 18 mil APIs, enquanto que o diretório [ApiHound](http://apihound.com/apifinder) possui mais de 50 mil APIs.
-Como você pôde ver, existe uma certa confusão entre os dados apresentados por essas pesquisas. Isto porque elas levam em consideração apenas os APIs disponíveis publicamente, não refletindo assim o crescimento das APIs privadas [[API pública ou Privada, como escolher?]](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber/). Além disso, muitas organizações só permitem acesso a sua API por meio de contas premium, o que as torna menos visíveis do que as APIs públicas.
+Como você pôde ver, existe uma certa confusão entre os dados apresentados por essas pesquisas. Isto porque elas levam em consideração apenas os APIs disponíveis publicamente, não refletindo assim o crescimento das APIs privadas [[API pública ou Privada, como escolher?]](/api-publica-ou-privada-como-saber/). Além disso, muitas organizações só permitem acesso a sua API por meio de contas premium, o que as torna menos visíveis do que as APIs públicas.
 Alguns especialistas afirmam, inclusive, que o crescimento das APIs privadas superam o das APIs públicas. As pesquisas também não levam em conta o fato de que muitos desenvolvedores preferem utilizar APIs de terceiros, ao invés de construírem uma solução interna. Resumindo, ainda não foram disponibilizas pesquisas claras sobre o uso das APIs. Mas o seu crescimento ao longo dos últimos anos é, de fato, uma realidade.
 Como exemplo, podemos citar o caso do [MailChimp API](http://blog.mailchimp.com/10m-api-calls-per-day-more/), que em 2007 possuía apenas 102 usuários. Mas no começo de 2016, sua versão mais recente atingiu a marca de 80 milhões usuários. Outro exemplo é do [Netflix API](http://techblog.netflix.com/2011/02/redesigning-netflix-api.html). Somente em 2010, esse API disponibilizado pela companhia Netflix cresceu cerca de 37 vezes, em comparação com o ano anterior. Estes foram apenas dois dos vários APIs cujo uso teve um enorme crescimento.
 

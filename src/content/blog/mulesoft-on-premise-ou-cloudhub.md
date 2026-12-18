@@ -1,6 +1,7 @@
 ---
 title: "Mulesoft On-Premise ou Cloudhub – Qual o melhor cenário para a sua operação?"
-slug: "mulesoft-on-premise-ou-cloudhub"
+url: "/mulesoft-on-premise-ou-cloudhub/"
+lang: "pt"
 date: "2018-08-21T14:23:57"
 modified: "2026-02-02T20:41:19"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O barramento de serviços (ESB) da MuleSoft é oferecido em três formas principais: Mule ESB Enterprise Edition (versão comercial, on-premise), Cloudhub (versão comercial PaaS) e Mule ESB Community Edition (versão open source, on-premise). São três opções super interessantes, possuem diferenças entre si e se adequam melhor em diferentes tipos de ambientes e negócios. Esse é […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "cloudhub", "mulesoft", "mulesoft-cloudhub", "mulesoft-on-premise", "mulesoft-runtime", "review-mule-cloudhub", "review-mule-on-premise"]
-featuredImage: "/wp-content/uploads/2026/02/mulesoft-on-premise-ou-cloudhub.png"
-wpId: 2375
-originalUrl: "https://vertigo.com.br/mulesoft-on-premise-ou-cloudhub/"
-contentSource: "rest"
+featuredImage: "2026/02/mulesoft-on-premise-ou-cloudhub.png"
 seo:
   title: "Mulesoft On-Premise ou Cloudhub - Descubra qual cenário é melhor"
   description: "Você provavelmente já sabe, ou ouviu falar, da qualidade dos produtos da Mulesoft. Mas qual o melhor cenário para as suas necessidades de integração de sistemas? Em nosso conteúdo você vai obter informações que podem ajudar a ver a melhor solução para o seu tipo de negócio. Vem com a gente!"
   canonical: "https://vertigo.com.br/mulesoft-on-premise-ou-cloudhub/"
-  ogImage: "/wp-content/uploads/2026/02/mulesoft-on-premise-ou-cloudhub.png"
+  ogImage: "2026/02/mulesoft-on-premise-ou-cloudhub.png"
   robots: "index, follow"
 ---
 
@@ -94,10 +92,9 @@ Estamos chegando ao final do conteúdo. Esperamos que tenha ajudado em seu proce
 
 O texto foi interessante para você? Se você gostou desse conteúdo sobre **Mulesoft**, vai adorar também nosso material que fala sobre **5 melhores padrões de integração Salesforce**. Para ter acesso basta clicar na imagem abaixo.
 
-[![](/wp-content/uploads/2018/08/PAPER-BLOG-300x169-1.png)](http://materiais.vertigo.com.br/paper-mulesoft-os-5-melhores-padroes-de-integracao-com-salesforce?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Nós da Vertigo Tecnologia somos especialistas em Mulesoft. Empresas como a Ipiranga Petróleo, a ABInbev e a B2W já constataram conosco o poder das integrações feitas pela Mulesoft. Você tem problemas com integrações de sistemas ou gostaria potencializar seu negócio possibilitando a comunicação entre ambientes diferentes? Agende um contato conosco clicando no ícone abaixo. Nossos especialistas com total certeza terão um solução para sua dor.
 
-[![](/wp-content/uploads/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/contato/)
+[![CONTATO HIPERLINK](../../assets/img/2018/08/CONTATO-HIPERLINK-300x50-1.png)](/contato/)
 
 Até mais!

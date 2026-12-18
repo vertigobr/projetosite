@@ -1,6 +1,7 @@
 ---
 title: "API Economy: Como usar a TI de forma estratégica"
-slug: "api-economy-como-usar-ti-de-forma-estrategica"
+url: "/api-economy-como-usar-ti-de-forma-estrategica/"
+lang: "pt"
 date: "2016-06-01T08:24:35"
 modified: "2016-06-01T08:24:35"
 status: "publish"
@@ -8,14 +9,11 @@ author: "admin"
 excerpt: "Você com certeza sabe da importância da Tecnologia da Informação para a sua empresa. Mas você já parou para pensar se sua equipe de TI está sendo utilizada de forma estratégica? Muitas vezes, as empresas entendem que o foco da TI deva ser residindo somente nas ações internas ao negócio e de forma pontual, quando […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-manager", "mulesoft"]
-wpId: 902
-originalUrl: "https://vertigo.com.br/api-economy-como-usar-ti-de-forma-estrategica/"
-contentSource: "rest"
 seo:
   title: "API Economy: como usar a TI de forma estratégica"
   description: "As maiores empresas do mundo se valem da Tecnologia da Informação para se manterem no topo. Como você estimula a sua TI para te ajudar a chegar no Topo?"
   canonical: "https://vertigo.com.br/api-economy-como-usar-ti-de-forma-estrategica/"
-  ogImage: "/wp-content/uploads/2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
+  ogImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
   robots: "index, follow"
 ---
 
@@ -51,7 +49,7 @@ As APIs não só melhoram a forma como as empresas trocam informações, mas tam
 
 Claro, uma estratégia de API não é uma decisão binária (para usar sim ou não). Existe o conceito de **API pública e privada**, mas quando utilizar uma em detrimento da outra?
 
-[Conheça mais sobre API pública ou Privada](http://blog.vertigo.com.br/api-publica-ou-privada-como-saber/)
+[Conheça mais sobre API pública ou Privada](/api-publica-ou-privada-como-saber/)
 
 Existem **APIs livres** (o Google, possui algumas, embora ele cobre em determinadas circunstâncias), algumas com taxa fixa ou outras com partilha de receita advinda daquela API ([Como monetizar uma API](/estrategia-de-monetizacao-das-apis)). Não existe certo ou errado e nem mais ou menos modernos. O que existe são determinadas informações e serviços que você quer que seus parceiros tenham acesso. Mas, outras informações, você quer manter apenas para você.
 
@@ -59,7 +57,7 @@ Em suma, a sua organização precisa debater os vários elementos de uma estrat�
 
 ## **Ferramenta**
 
-Para ajudar a executar esse processo, nada melhor do que ter ferramentas que te ajudem na implantação e controle desse novo modelo de negócio que você está criando. Aqui na Vertigo, para implementar nos nossos clientes, nós utilizamos o [Mulesoft](/parcerias/mulesoft), que é uma ferramenta utilizada por empresas como: Ipiranga, ABInbev, Ebay, Coca-Cola, e outras. Nós implementamos essa solução na Ipiranga e na ABInbev.
+Para ajudar a executar esse processo, nada melhor do que ter ferramentas que te ajudem na implantação e controle desse novo modelo de negócio que você está criando. Aqui na Vertigo, para implementar nos nossos clientes, nós utilizamos o [Mulesoft](/parceiros/), que é uma ferramenta utilizada por empresas como: Ipiranga, ABInbev, Ebay, Coca-Cola, e outras. Nós implementamos essa solução na Ipiranga e na ABInbev.
 
 Além da ferramenta, é sempre bom ter a equipe interna trocando informação com alguma outra empresa, ou área de negócio que já tenha feito esse tipo de trabalho antes. Essa troca de informação ajuda da seguinte forma:
 
@@ -84,6 +82,6 @@ Como resultado, você deve buscar os seguintes benefícios:
 
 É hora de avançar nos seus conhecimentos sobre APIs. Vamos disponibilizar um super material que tem tudo a ver com o conteúdo que você acabou de ler. **Clicando na imagem abaixo você terá acesso ao Ebook: A Revolução da TI no Varejo.**Tenha uma excelente leitura!
 
-[![](/wp-content/uploads/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
+[![A Revolucao da TI no Varejo CTA](../../assets/img/2017/01/A-Revolucao-da-TI-no-Varejo-CTA.png)](https://materiais.vertigo.com.br/ebook-a-revolucao-da-ti-no-varejo)
 
 Até mais!

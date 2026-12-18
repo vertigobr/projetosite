@@ -1,6 +1,7 @@
 ---
 title: "Liferay como Plataforma de Portal"
-slug: "liferay-como-ferramenta-de-portal"
+url: "/liferay-como-ferramenta-de-portal/"
+lang: "pt"
 date: "2015-11-12T07:03:34"
 modified: "2015-11-12T07:03:34"
 status: "publish"
@@ -8,24 +9,21 @@ author: "admin"
 excerpt: "Estar conectado significa estar disponível para novas oportunidades de negócio, com um contato maior com clientes, parceiros comerciais e colaboradores internos. Saber construir um bom Portal (saiba mais sobre Portal) é fundamental para a competitividade de qualquer negócio. Já uma boa intranet aumenta a integração entre setores, aumenta a produtividade entre colaboradores e a disseminação de informação. Confira […]"
 categories: ["plataformas-digitais"]
 tags: ["ibm", "integracao", "intranet", "liferay", "mobile", "plataforma-digital", "portal"]
-featuredImage: "/wp-content/uploads/2015/11/Liferay-Portal-01a.jpg"
-wpId: 1574
-originalUrl: "https://vertigo.com.br/liferay-como-ferramenta-de-portal/"
-contentSource: "rest"
+featuredImage: "2015/11/Liferay-Portal-01a.jpg"
 seo:
   title: "Liferay como Plataforma de Portal"
   description: "O Liferay é uma plataforma de portal baseado em Java. Existem diversas funcionalidades e aplicações que você pode desenvolver utilizando essa plataforma. Clique aqui e saiba mais!"
   canonical: "https://vertigo.com.br/liferay-como-ferramenta-de-portal/"
-  ogImage: "/wp-content/uploads/2015/11/Liferay-Portal-01a.jpg"
+  ogImage: "2015/11/Liferay-Portal-01a.jpg"
   robots: "index, follow"
 ---
 
-Estar conectado significa estar disponível para novas oportunidades de negócio, com um contato maior com clientes, parceiros comerciais e colaboradores internos. Saber construir um bom Portal ([saiba mais sobre Portal](http://blog.vertigo.com.br/portal-e-cms-qual-a-diferenca/)) é fundamental para a competitividade de qualquer negócio. Já uma boa intranet aumenta a integração entre setores, aumenta a produtividade entre colaboradores e a disseminação de informação.
+Estar conectado significa estar disponível para novas oportunidades de negócio, com um contato maior com clientes, parceiros comerciais e colaboradores internos. Saber construir um bom Portal ([saiba mais sobre Portal](/portal-e-cms-qual-a-diferenca/)) é fundamental para a competitividade de qualquer negócio. Já uma boa intranet aumenta a integração entre setores, aumenta a produtividade entre colaboradores e a disseminação de informação.
 Confira neste artigo como construir seu portal
 
 ## Vantagens da Plataforma de Portal
 
-Um sistema pode ser tanto proprietário quanto open source, e a forma de licenciamento definirá a liberdade que a companhia terá para modificar, redistribuir e compilar o produto. Softwares com licença proprietária, como é o caso do Windows, não podem ser modificados ou redistribuídos, já o [software livre](http://blog.vertigo.com.br/5-vantagens-de-usar-software-open-source/), que normalmente tem menor custo, pode ser adaptado facilmente às necessidades do usuário. No caso dos sistemas de intranet e web, as vantagens são ainda maiores. Entre elas, podemos destacar:
+Um sistema pode ser tanto proprietário quanto open source, e a forma de licenciamento definirá a liberdade que a companhia terá para modificar, redistribuir e compilar o produto. Softwares com licença proprietária, como é o caso do Windows, não podem ser modificados ou redistribuídos, já o [software livre](/5-vantagens-de-usar-software-open-source/), que normalmente tem menor custo, pode ser adaptado facilmente às necessidades do usuário. No caso dos sistemas de intranet e web, as vantagens são ainda maiores. Entre elas, podemos destacar:
 
 ### Desenvolvimento Simplificado de Interface
 
@@ -53,17 +51,17 @@ Algumas ferramentas de portal, por serem open source, passam a ser uma solução
 
 ## Liferay na construção de portais & intranet
 
-A [intranet](http://blog.vertigo.com.br/5-vantagens-de-utilizar-intranet-na-sua-empresa/) tornou-se uma ferramenta de alto valor para empresas que buscam unir colaboradores e parceiros em busca de novas soluções. É importante ressaltar que a centralização da informação também é algo vital para quem está implementando uma Intranet. Ela permite que funcionários acessem facilmente informações sobre a companhia, regras de negócio, informativos e outros dados relevantes. Uma boa intranet, portanto, deve ter uma navegação simples e ser focada na eficiência e usabilidade em todas as etapas.
-Nesse cenário, o [Liferay](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) permite que empresas criem os seus portais ou intranet utilizando uma única ferramenta. Ele permite que modificações sejam feitas diretamente no código fonte, criação de portlet, tornando o sistema mais adequado às suas necessidades. Além disso, é possível, criar diversos sites dentro da plataforma, integrar blogs, bases de dados (seja Oracle, Microsoft ou IBM), protocolos de comunicação entre setores, regra de aprovação de conteúdo, biblioteca de Documentos, Integração com Salesforce e por aí vai.
+A [intranet](/5-vantagens-de-utilizar-intranet-na-sua-empresa/) tornou-se uma ferramenta de alto valor para empresas que buscam unir colaboradores e parceiros em busca de novas soluções. É importante ressaltar que a centralização da informação também é algo vital para quem está implementando uma Intranet. Ela permite que funcionários acessem facilmente informações sobre a companhia, regras de negócio, informativos e outros dados relevantes. Uma boa intranet, portanto, deve ter uma navegação simples e ser focada na eficiência e usabilidade em todas as etapas.
+Nesse cenário, o [Liferay](/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) permite que empresas criem os seus portais ou intranet utilizando uma única ferramenta. Ele permite que modificações sejam feitas diretamente no código fonte, criação de portlet, tornando o sistema mais adequado às suas necessidades. Além disso, é possível, criar diversos sites dentro da plataforma, integrar blogs, bases de dados (seja Oracle, Microsoft ou IBM), protocolos de comunicação entre setores, regra de aprovação de conteúdo, biblioteca de Documentos, Integração com Salesforce e por aí vai.
 Empresas podem beneficiar-se do alto nível de customização dessa ferramenta. Além disso, administradores podem editar a interface da intranet para respeitar a identidade visual de site, ou seja, em uma única plataforma você pode ter 10 sites e eles não precisam ser iguais.
 
 ## O melhor Portal para a sua empresa
 
-O [Liferay Portal](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) é uma ferramenta de Portal bem robusta, desenvolvida em Java e usada por empresas como: [IplanRio (Carioca Digital)](http://www.liferay.com/pt/products/liferay-portal/stories/iplanrio), [Allianz Seguros](http://www.liferay.com/pt/products/liferay-portal/stories/allianz-insurance), [Azul](http://www.liferay.com/pt/products/liferay-portal/stories/azul-linhas-aereas), [Lufthansa](http://www.liferay.com/pt/products/liferay-portal/stories/lufthansa), [Mapfre](http://www.liferay.com/pt/products/liferay-portal/stories/mapfre-insurance), [Banco do Nordeste](http://www.liferay.com/pt/products/liferay-portal/stories/banco-do-nordeste), [Carrefour](http://www.liferay.com/pt/products/liferay-portal/stories/carrefour). Essa solução funciona como um framework, permitindo administrar conteúdos de blogs, portais e sites com facilidade. Entre as principais características do Liferay, podemos destacar:
+O [Liferay Portal](/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) é uma ferramenta de Portal bem robusta, desenvolvida em Java e usada por empresas como: [IplanRio (Carioca Digital)](http://www.liferay.com/pt/products/liferay-portal/stories/iplanrio), [Allianz Seguros](http://www.liferay.com/pt/products/liferay-portal/stories/allianz-insurance), [Azul](http://www.liferay.com/pt/products/liferay-portal/stories/azul-linhas-aereas), [Lufthansa](http://www.liferay.com/pt/products/liferay-portal/stories/lufthansa), [Mapfre](http://www.liferay.com/pt/products/liferay-portal/stories/mapfre-insurance), [Banco do Nordeste](http://www.liferay.com/pt/products/liferay-portal/stories/banco-do-nordeste), [Carrefour](http://www.liferay.com/pt/products/liferay-portal/stories/carrefour). Essa solução funciona como um framework, permitindo administrar conteúdos de blogs, portais e sites com facilidade. Entre as principais características do Liferay, podemos destacar:
 
 - Integração com plataformas de CRM, tais como: Salesforce e SugarCRM
 - Conexão com outros ERPs como: IBM, Microsoft e Oracle
-- Facilmente integrável com ferramentas de barramento: [Mulesoft](/parcerias/mulesoft?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), [WSO2](/parcerias/wso2?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a) e outras.
+- Facilmente integrável com ferramentas de barramento: [Mulesoft](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a), [WSO2](/parceiros/?utm_source=BlogVertigo&utm_medium=Post&utm_campaign=PortalxCMSQualDiferen%C3%A7a) e outras.
 - sistema de tagueamento de conteúdo nativo;
 - integração com Microsoft Office;
 - suporte a usuários com diferenciação de privilégios;
@@ -74,8 +72,7 @@ O [Liferay Portal](http://blog.vertigo.com.br/liferay-lider-em-portais-horizonta
 - Páginas públicas e privadas;
 - Páginas de comunidade.
 
-O [Liferay](http://blog.vertigo.com.br/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) pode ser definido como uma ferramenta de portal bem completa, afinal aparece pelo sexto ano consecutivo como líder no quadrante mágico do Gartner ([entre nesse link e veja a publicação completa](https://www.liferay.com/pt/about-us/awards/gartnermq-portals)).  Entre nesse link e conheça as principais funcionalidades do Liferay.
+O [Liferay](/liferay-lider-em-portais-horizontais-pelo-sexto-ano/) pode ser definido como uma ferramenta de portal bem completa, afinal aparece pelo sexto ano consecutivo como líder no quadrante mágico do Gartner ([entre nesse link e veja a publicação completa](https://www.liferay.com/pt/about-us/awards/gartnermq-portals)).  Entre nesse link e conheça as principais funcionalidades do Liferay.
 
-[![](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](http://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 E você, está querendo construir um portal, mas quer ajuda de um especialista para avaliar qual a melhor ferramenta para você? Converse conosco, nós podemos te ajudar nessa tarefa!

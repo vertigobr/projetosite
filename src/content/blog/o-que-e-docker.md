@@ -1,6 +1,7 @@
 ---
 title: "O que é Docker?"
-slug: "o-que-e-docker"
+url: "/o-que-e-docker/"
+lang: "pt"
 date: "2018-07-10T12:09:19"
 modified: "2018-07-10T12:09:19"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Docker é uma plataforma Open Source que possibilita o empacotamento de uma aplicação dentro de um contêiner. A partir desse momento, um software consegue se adequar e rodar em qualquer máquina que tenha essa tecnologia instalada. Abaixo você pode conferir o vídeo apresentado por Thor Salgado, um dos nossos grandes entusiastas da tecnologia. Ele dá um […]"
 categories: ["blog", "devops"]
 tags: ["container", "conteiner", "conteinerizacao", "docker", "o-que-e-docker"]
-featuredImage: "/wp-content/uploads/2018/07/o-que-e-docker.png"
-wpId: 2424
-originalUrl: "https://vertigo.com.br/o-que-e-docker/"
-contentSource: "rest"
+featuredImage: "2018/07/o-que-e-docker.png"
 seo:
   title: "Aprenda o que é Docker - Modernize a TI da sua empresa!"
   description: "Docker é uma plataforma Open Source que possibilita o empacotamento de uma aplicação dentro de contêineres. A partir desse momento um software consegue se adequar e rodar em qualquer máquina que tenha essa tecnologia instalada.Saiba mais sobre o assunto aqui!"
   canonical: "https://vertigo.com.br/o-que-e-docker/"
-  ogImage: "/wp-content/uploads/2018/07/o-que-e-docker.png"
+  ogImage: "2018/07/o-que-e-docker.png"
   robots: "index, follow"
 ---
 
@@ -60,23 +58,22 @@ A ferramenta **Docker Compose**, por exemplo, executa múltiplos contêineres de
 
 ### **Redução do uso de recursos**
 
-O uso de [Docker](/docker/) simplifica o uso de infraestrutura sob demanda. Ou seja, não apenas o provisionamento de servidores é trivial, como também qualquer provedor de nuvem pública também será capaz de rodar as aplicações.
+O uso de [Docker](/tag/docker/) simplifica o uso de infraestrutura sob demanda. Ou seja, não apenas o provisionamento de servidores é trivial, como também qualquer provedor de nuvem pública também será capaz de rodar as aplicações.
 
 O baixo custo do isolamento de uma aplicação em contêiner garante a otimização do uso de recursos de hardware disponíveis. Diferente de VMs que demandam muito mais recursos para operar (por conta dos seus sistemas operacionais), com o Docker utiliza-se apenas o necessário para a aplicação. Isso vale tanto para *bare metal*, quanto para nuvem.
 
 ### **Escalabilidade**
 
-Sistemas em nuvem são uma mão na roda para empresas e usuários comuns, barateando provisionamento e gestão. No caso das companhias, elas conseguem potencializar a escalabilidade dos seus sistemas, contando com a elasticidade disponível. Sites de e-commerce podem utilizar Docker para potencializar e controlar seus sistemas. Com os orquestradores – [Kubernetes](/docker-kubernetes-mesos/) ou Swarm Mode, por exemplo – é possível criar sistemas que atenderiam, de forma rápida e eficiente, demandas extras por um determinado serviço.
+Sistemas em nuvem são uma mão na roda para empresas e usuários comuns, barateando provisionamento e gestão. No caso das companhias, elas conseguem potencializar a escalabilidade dos seus sistemas, contando com a elasticidade disponível. Sites de e-commerce podem utilizar Docker para potencializar e controlar seus sistemas. Com os orquestradores – [Kubernetes](/docker-kubernetes-mesos-orquestracao-de-containers/) ou Swarm Mode, por exemplo – é possível criar sistemas que atenderiam, de forma rápida e eficiente, demandas extras por um determinado serviço.
 
 ## **Que tal experimentar um pouco Docker?**
 
 Como dissemos no início do nosso conteúdo, Docker é uma plataforma open source. Isso significa que ela é aberta para a comunidade, sem custos. A própria empresa disponibiliza tutoriais e ambientes gratuitos de contêineres no site [**Play with Docker**](https://labs.play-with-docker.com/).
 
-Nós da Vertigo Tecnologia também queremos contribuir com seu aprendizado. Sabemos que Java é uma das linguagens de programação mais utilizadas no mundo. Recentemente, o Pacote de Desenvolvimento teve alguns upgrades, que facilitam sua integração com [Docker](/docker/).
+Nós da Vertigo Tecnologia também queremos contribuir com seu aprendizado. Sabemos que Java é uma das linguagens de programação mais utilizadas no mundo. Recentemente, o Pacote de Desenvolvimento teve alguns upgrades, que facilitam sua integração com [Docker](/tag/docker/).
 
 Elaboramos um material detalhados explicando as melhorias a fundo. Você, com toda certeza, vai aumentar ainda mais sua curiosidade sobre a tecnologia. Para baixar basta clicar na imagem.
 
-[![](/wp-content/uploads/2018/07/IMAGEM-BLOG-1-768x432-1.png)](http://materiais.vertigo.com.br/paper-integracao-docker-java?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 Esperamos que esse texto tenha sido interessante para você. Aproveitamos sua atenção para te convidar a fazer parte da nossa newsletter para receber nossos conteúdos diretamente em seu e-mail. Basta inserir seu endereço eletrônico no campo localizado no rodapé desta página.
 

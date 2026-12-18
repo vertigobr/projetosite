@@ -6,7 +6,7 @@
       "label": "Converse com um Consultor",
       "href": "/contato/"
     },
-    "image": "/theme/bg/vertigo-hero-home.jpg"
+    "image": "site/bg/vertigo-hero-home.jpg"
   },
   "intro": {
     "headline": [
@@ -36,32 +36,32 @@
   ],
   "especialistas": [
     {
-      "icon": "/wp-content/uploads/2025/12/Estrategia-de-tecnologia-de-IA.svg",
+      "icon": "2025/12/Estrategia-de-tecnologia-de-IA.svg",
       "title": "Estratégia de Tecnologia e IA",
       "href": null
     },
     {
-      "icon": "/wp-content/uploads/2025/12/Modernizacao-e-Jornada-para-Cloud.svg",
+      "icon": "2025/12/Modernizacao-e-Jornada-para-Cloud.svg",
       "title": "Modernização e Jornada para Cloud",
       "href": null
     },
     {
-      "icon": "/wp-content/uploads/2025/12/Aceleracao-Digital-de-Negocios.svg",
+      "icon": "2025/12/Aceleracao-Digital-de-Negocios.svg",
       "title": "Aceleração Digital de Negócios",
       "href": null
     },
     {
-      "icon": "/wp-content/uploads/2025/12/Solucoes-para-setores-Regulados.svg",
+      "icon": "2025/12/Solucoes-para-setores-Regulados.svg",
       "title": "Soluções para Setores Regulados",
       "href": null
     },
     {
-      "icon": "/wp-content/uploads/2025/12/Engenharia-de-Plataformas.svg",
+      "icon": "2025/12/Engenharia-de-Plataformas.svg",
       "title": "Engenharia de Plataformas",
       "href": null
     },
     {
-      "icon": "/wp-content/uploads/2025/12/Dados-Integracao-e-IA.svg",
+      "icon": "2025/12/Dados-Integracao-e-IA.svg",
       "title": "Dados, Integração e Inteligência Artificial",
       "href": null
     }
@@ -206,235 +206,235 @@
   ],
   "clientes": [
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-ab-inbev-2.png",
+      "src": "2025/12/vertigo-cliente-ab-inbev-2.png",
       "alt": "vertigo-cliente-ab-inbev"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-ambima-2.png",
+      "src": "2025/12/vertigo-cliente-ambima-2.png",
       "alt": "vertigo-cliente-ambima"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-arcelor-mittal-2.png",
+      "src": "2025/12/vertigo-cliente-arcelor-mittal-2.png",
       "alt": "vertigo-cliente-arcelor-mittal"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-b2w-2.png",
+      "src": "2025/12/vertigo-cliente-b2w-2.png",
       "alt": "vertigo-cliente-b2w"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-banco-sofisa-2.png",
+      "src": "2025/12/vertigo-cliente-banco-sofisa-2.png",
       "alt": "vertigo-cliente-banco-sofisa"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-gpa-2.png",
+      "src": "2025/12/vertigo-cliente-gpa-2.png",
       "alt": "vertigo-cliente-gpa"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-b3.png",
+      "src": "2025/12/vertigo-cliente-b3.png",
       "alt": "vertigo-cliente-b3"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-ben.png",
+      "src": "2025/12/vertigo-cliente-ben.png",
       "alt": "vertigo-cliente-ben"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-bs2.png",
+      "src": "2025/12/vertigo-cliente-bs2.png",
       "alt": "vertigo-cliente-bs2"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-credsystem.png",
+      "src": "2025/12/vertigo-cliente-credsystem.png",
       "alt": "vertigo-cliente-credsystem"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-yara.png",
+      "src": "2025/12/vertigo-cliente-yara.png",
       "alt": "vertigo-cliente-yara"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-araguaia.png",
+      "src": "2025/12/vertigo-cliente-araguaia.png",
       "alt": "vertigo-cliente-araguaia"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-engie.png",
+      "src": "2025/12/vertigo-cliente-engie.png",
       "alt": "vertigo-cliente-engie"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-grupo-petropolis.png",
+      "src": "2025/12/vertigo-cliente-grupo-petropolis.png",
       "alt": "vertigo-cliente-grupo-petropolis"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-icatu.png",
+      "src": "2025/12/vertigo-cliente-icatu.png",
       "alt": "vertigo-cliente-icatu"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-valia.png",
+      "src": "2025/12/vertigo-cliente-valia.png",
       "alt": "vertigo-cliente-valia"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-vicunha.png",
+      "src": "2025/12/vertigo-cliente-vicunha.png",
       "alt": "vertigo-cliente-vicunha"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-hispamar.png",
+      "src": "2025/12/vertigo-cliente-hispamar.png",
       "alt": "vertigo-cliente-hispamar"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-pdteh.png",
+      "src": "2025/12/vertigo-cliente-pdteh.png",
       "alt": "vertigo-cliente-pdteh"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-rnp.png",
+      "src": "2025/12/vertigo-cliente-rnp.png",
       "alt": "vertigo-cliente-rnp"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-edify.png",
+      "src": "2025/12/vertigo-cliente-edify.png",
       "alt": "vertigo-cliente-edify"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-monsanto.png",
+      "src": "2025/12/vertigo-cliente-monsanto.png",
       "alt": "vertigo-cliente-monsanto"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-pg.png",
+      "src": "2025/12/vertigo-cliente-pg.png",
       "alt": "vertigo-cliente-p&g"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-philip-morris.png",
+      "src": "2025/12/vertigo-cliente-philip-morris.png",
       "alt": "vertigo-cliente-philip-morris"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-privacy-dynamics.png",
+      "src": "2025/12/vertigo-cliente-privacy-dynamics.png",
       "alt": "vertigo-cliente-privacy-dynamics"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-prominent.png",
+      "src": "2025/12/vertigo-cliente-prominent.png",
       "alt": "vertigo-cliente-prominent"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-prudential.png",
+      "src": "2025/12/vertigo-cliente-prudential.png",
       "alt": "vertigo-cliente-prudential"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-queiroz-galvao.png",
+      "src": "2025/12/vertigo-cliente-queiroz-galvao.png",
       "alt": "vertigo-cliente-queiroz-galvao"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-sharecare.png",
+      "src": "2025/12/vertigo-cliente-sharecare.png",
       "alt": "vertigo-cliente-sharecare"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-sulamerica.png",
+      "src": "2025/12/vertigo-cliente-sulamerica.png",
       "alt": "vertigo-cliente-sulamerica"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-tigre.png",
+      "src": "2025/12/vertigo-cliente-tigre.png",
       "alt": "vertigo-cliente-tigre"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-tim.png",
+      "src": "2025/12/vertigo-cliente-tim.png",
       "alt": "vertigo-cliente-tim"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-casa-da-moeda.png",
+      "src": "2025/12/vertigo-cliente-casa-da-moeda.png",
       "alt": "vertigo-cliente-casa da moeda"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-cni.png",
+      "src": "2025/12/vertigo-cliente-cni.png",
       "alt": "vertigo-cliente-cni"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-ibge.png",
+      "src": "2025/12/vertigo-cliente-ibge.png",
       "alt": "vertigo-cliente-ibge"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-mprj.png",
+      "src": "2025/12/vertigo-cliente-mprj.png",
       "alt": "vertigo-cliente-mprj"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-puravida.png",
+      "src": "2025/12/vertigo-cliente-puravida.png",
       "alt": "vertigo-cliente-puravida"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-banco-do-brasil-1.png",
+      "src": "2025/12/vertigo-cliente-banco-do-brasil-1.png",
       "alt": "vertigo-cliente-banco-do-brasil"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-cnp-seguros-3.png",
+      "src": "2025/12/vertigo-cliente-cnp-seguros-3.png",
       "alt": "vertigo-cliente-cnp-seguros"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-governo-rj-1.png",
+      "src": "2025/12/vertigo-cliente-governo-rj-1.png",
       "alt": "vertigo-cliente-governo-rj"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-grupo-livelo-1.png",
+      "src": "2025/12/vertigo-cliente-grupo-livelo-1.png",
       "alt": "vertigo-cliente-grupo-livelo"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-ipiranga-1.png",
+      "src": "2025/12/vertigo-cliente-ipiranga-1.png",
       "alt": "vertigo-cliente-ipiranga"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-itau-3.png",
+      "src": "2025/12/vertigo-cliente-itau-3.png",
       "alt": "vertigo-cliente-itau"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-petrobras-1.png",
+      "src": "2025/12/vertigo-cliente-petrobras-1.png",
       "alt": "vertigo-cliente-petrobras"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-prefeitura-rj-1.png",
+      "src": "2025/12/vertigo-cliente-prefeitura-rj-1.png",
       "alt": "vertigo-cliente-prefeitura-rj"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-unimed-1.png",
+      "src": "2025/12/vertigo-cliente-unimed-1.png",
       "alt": "vertigo-cliente-unimed"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-adasa.png",
+      "src": "2025/12/vertigo-cliente-adasa.png",
       "alt": "vertigo-cliente-adasa"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-defensoria-publica-sp.png",
+      "src": "2025/12/vertigo-cliente-defensoria-publica-sp.png",
       "alt": "vertigo-cliente-defensoria-publica-sp"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-firjan.png",
+      "src": "2025/12/vertigo-cliente-firjan.png",
       "alt": "vertigo-cliente-firjan"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-mpsp.png",
+      "src": "2025/12/vertigo-cliente-mpsp.png",
       "alt": "vertigo-cliente-mpsp"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-rodonaves.png",
+      "src": "2025/12/vertigo-cliente-rodonaves.png",
       "alt": "vertigo-cliente-rodonaves"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-semad-mg.png",
+      "src": "2025/12/vertigo-cliente-semad-mg.png",
       "alt": "vertigo-cliente-semad-mg"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-shankya.png",
+      "src": "2025/12/vertigo-cliente-shankya.png",
       "alt": "vertigo-cliente-shankya"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-sompo.png",
+      "src": "2025/12/vertigo-cliente-sompo.png",
       "alt": "vertigo-cliente-sompo"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-tbg.png",
+      "src": "2025/12/vertigo-cliente-tbg.png",
       "alt": "vertigo-cliente-tbg"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-tjpr.png",
+      "src": "2025/12/vertigo-cliente-tjpr.png",
       "alt": "vertigo-cliente-tjpr"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-tjrj.png",
+      "src": "2025/12/vertigo-cliente-tjrj.png",
       "alt": "vertigo-cliente-tjrj"
     },
     {
-      "src": "/wp-content/uploads/2025/12/vertigo-cliente-tjrr.png",
+      "src": "2025/12/vertigo-cliente-tjrr.png",
       "alt": "vertigo-cliente-tjrr"
     }
   ],
@@ -452,39 +452,39 @@
   ],
   "parceiros": [
     {
-      "src": "/wp-content/uploads/2025/12/AWS.png",
+      "src": "2025/12/AWS.png",
       "alt": "AWS"
     },
     {
-      "src": "/wp-content/uploads/2025/12/Blip-Partner-branco.png",
+      "src": "2025/12/Blip-Partner-branco.png",
       "alt": "Blip Partner - branco"
     },
     {
-      "src": "/wp-content/uploads/2025/12/Digibee-logo-branca.png",
+      "src": "2025/12/Digibee-logo-branca.png",
       "alt": "Digibee-logo-branca"
     },
     {
-      "src": "/wp-content/uploads/2025/12/Logo_Hashicorp.svg",
+      "src": "2025/12/Logo_Hashicorp.svg",
       "alt": "Logo_Hashicorp"
     },
     {
-      "src": "/wp-content/uploads/2025/12/Logo_Kong.svg",
+      "src": "2025/12/Logo_Kong.svg",
       "alt": "Logo_Kong"
     },
     {
-      "src": "/wp-content/uploads/2025/12/Logo_Liferay.svg",
+      "src": "2025/12/Logo_Liferay.svg",
       "alt": "Logo_Liferay"
     },
     {
-      "src": "/wp-content/uploads/2025/12/Logo_Mirantis.svg",
+      "src": "2025/12/Logo_Mirantis.svg",
       "alt": "Logo_Mirantis"
     },
     {
-      "src": "/wp-content/uploads/2025/12/neo4j.png",
+      "src": "2025/12/neo4j.png",
       "alt": "neo4j"
     },
     {
-      "src": "/wp-content/uploads/2025/12/veecode.svg",
+      "src": "2025/12/veecode.svg",
       "alt": "veecode"
     }
   ],
@@ -493,8 +493,8 @@
     "subtitle": "Vá além do hype. Implante, governe e escale com método.",
     "badge": "Registrada no Claude Partner Network",
     "href": "/ai-journey/",
-    "logo": "/wp-content/uploads/2026/07/claude-ai-logo.png",
-    "image": "/wp-content/uploads/2026/07/Diagnostico-VAIM.jpg",
+    "logo": "2026/07/claude-ai-logo.png",
+    "image": "2026/07/Diagnostico-VAIM.jpg",
     "paragraphs": [
       "Faça um diagnóstico gratuito e mapeie o nível de maturidade da sua organização em IA. Identifique os principais gaps e conheça os caminhos mais eficientes para avançar com segurança.",
       "Em poucos minutos, você sai com uma visão clara do que já funciona, do que precisa evoluir e por onde começar."
@@ -505,7 +505,7 @@
     "title": "Experimente o VeeCode DevPortal agora e transforme o trabalho do seu time de TI",
     "text": "Nossa solução open source oferece transparência, flexibilidade e facilidade de implantação. Para suporte dedicado, contamos com opções personalizadas com SLA, garantindo desempenho excepcional.",
     "cta": "Conheça a VeeCode",
-    "image": "/wp-content/uploads/2025/12/vertigo-veecode.jpg",
+    "image": "2025/12/vertigo-veecode.jpg",
     "href": "https://platform.vee.codes/pt/?utm_source=site-vertigo"
   },
   "diferenciais": [
@@ -528,31 +528,31 @@
   ],
   "certificacoes": [
     {
-      "src": "/wp-content/uploads/2026/01/a6.png",
+      "src": "2026/01/a6.png",
       "alt": "a6"
     },
     {
-      "src": "/wp-content/uploads/2026/01/a3.png",
+      "src": "2026/01/a3.png",
       "alt": "a3"
     },
     {
-      "src": "/wp-content/uploads/2026/01/a4.png",
+      "src": "2026/01/a4.png",
       "alt": "a4"
     },
     {
-      "src": "/wp-content/uploads/2026/01/a5.png",
+      "src": "2026/01/a5.png",
       "alt": "a5"
     },
     {
-      "src": "/wp-content/uploads/2026/01/b1.png",
+      "src": "2026/01/b1.png",
       "alt": "b1"
     },
     {
-      "src": "/wp-content/uploads/2026/01/b2.png",
+      "src": "2026/01/b2.png",
       "alt": "b2"
     },
     {
-      "src": "/wp-content/uploads/2026/01/Frame-141.png",
+      "src": "2026/01/Frame-141.png",
       "alt": "Frame 141"
     }
   ],
@@ -565,7 +565,7 @@
       "Desenvolva habilidades do futuro, cresça em um ambiente colaborativo e construa uma carreira alinhada à velocidade da transformação digital."
     ],
     "href": "/carreiras/",
-    "image": "/wp-content/uploads/2026/02/vertigo-driven-pg-carreiras.jpeg",
-    "background": "/theme/bg/fundo-trabalhe.jpg"
+    "image": "2026/02/vertigo-driven-pg-carreiras.jpeg",
+    "background": "site/bg/fundo-trabalhe.jpg"
   }
 }

@@ -1,6 +1,7 @@
 ---
 title: "Primeiro a API e depois o Device!"
-slug: "primeiro-a-api-e-depois-o-device"
+url: "/primeiro-a-api-e-depois-o-device/"
+lang: "pt"
 date: "2016-03-10T07:29:55"
 modified: "2016-03-10T07:29:55"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "O desenvolvimento de aplicativos vem sendo moldado com tanta intensidade pelas tendências de dispositivos móveis nos últimos anos, que tornou-se comum muitas empresas focarem primeiramente em tablets e smartphones, naquilo que passamos a chamar de “mobile first”. Embora essa seja uma abordagem acertada para os  dias atuais, uma certa falta de planejamento tem feito com […]"
 categories: ["mundo-das-apis"]
 tags: ["api", "api-first", "internet-das-coisas", "iot", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2016/03/Xbox-Music-API-Integration.png"
-wpId: 1589
-originalUrl: "https://vertigo.com.br/primeiro-a-api-e-depois-o-device/"
-contentSource: "rest"
+featuredImage: "2016/03/Xbox-Music-API-Integration.png"
 seo:
   title: "Primeiro a API e depois o Device!"
   description: "Desenvolvedores apoiam fortemente a abordagem API-First, porque elimina configurações redundantes e retrabalho de projeto. Pense na API e depois no Device!"
   canonical: "https://vertigo.com.br/primeiro-a-api-e-depois-o-device/"
-  ogImage: "/wp-content/uploads/2016/03/Xbox-Music-API-Integration.png"
+  ogImage: "2016/03/Xbox-Music-API-Integration.png"
   robots: "index, follow"
 ---
 
@@ -48,11 +46,11 @@ Buscar quem seja especializado no assunto é sempre a melhor forma de desenvolve
 
 Para os leitores não familiarizados com as estratégias de negócios API, Bortenschlager dá quatro casos de uso demonstrando diferentes benefícios de oferecer uma API:
 
-API como fonte de receita adicional: O Google disponibiliza as APIS do Google Maps para que o Uber, 99 Taxi ou outras empresas usem essas dados para mostrar, para o passageiro, onde o carro solicitado se encontra, é possível ter um zoom no mapa e até saber a previsão de chegada. Isso tudo gera uma receita adicional para o Google. Saiba mais em: [Monetização das APIs](http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis/)
+API como fonte de receita adicional: O Google disponibiliza as APIS do Google Maps para que o Uber, 99 Taxi ou outras empresas usem essas dados para mostrar, para o passageiro, onde o carro solicitado se encontra, é possível ter um zoom no mapa e até saber a previsão de chegada. Isso tudo gera uma receita adicional para o Google. Saiba mais em: [Monetização das APIs](/estrategia-de-monetizacao-das-apis/)
 
-API aumenta a notoriedade da marca: TripAdvisor usa API para disponibilizar fotos, comentários e dados de cada review, bem como um conjunto de APIs específicas para mostrar a disponibilidade de cada Hotel no período solicitado. Saiba mais em: [O que é uma API](http://blog.vertigo.com.br/entenda-o-que-e-uma-api/)
+API aumenta a notoriedade da marca: TripAdvisor usa API para disponibilizar fotos, comentários e dados de cada review, bem como um conjunto de APIs específicas para mostrar a disponibilidade de cada Hotel no período solicitado. Saiba mais em: [O que é uma API](/entenda-o-que-e-uma-api/)
 
-API promove a inovação aberta: Diversas cidades, ao redor do mundo, estão disponibilizam APIs para que desenvolvedores usem essas dados para criar apps e outras soluções que precisem de dados públicos. Saiba mais em: [O Governo o Cidadão e os Dados](http://blog.vertigo.com.br/o-governo-os-cidadaos-e-os-dados/)
+API promove a inovação aberta: Diversas cidades, ao redor do mundo, estão disponibilizam APIs para que desenvolvedores usem essas dados para criar apps e outras soluções que precisem de dados públicos. Saiba mais em: [O Governo o Cidadão e os Dados](/o-governo-os-cidadaos-e-os-dados/)
 
 ## Conclusão
 

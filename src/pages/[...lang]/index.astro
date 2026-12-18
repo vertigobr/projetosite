@@ -1,0 +1,53 @@
+---
+import { langPaths } from "../../lib/paths";
+export const getStaticPaths = langPaths;
+import Layout from "../../layouts/Layout.astro";
+import Hero from "../../components/home/Hero.astro";
+import Intro from "../../components/home/Intro.astro";
+import Especialistas from "../../components/home/Especialistas.astro";
+import Solucoes from "../../components/home/Solucoes.astro";
+import LogoStrip from "../../components/home/LogoStrip.astro";
+import Depoimentos from "../../components/home/Depoimentos.astro";
+import AiJourney from "../../components/home/AiJourney.astro";
+import VeeCode from "../../components/home/VeeCode.astro";
+import Diferenciais from "../../components/home/Diferenciais.astro";
+import Materiais from "../../components/home/Materiais.astro";
+import Carreiras from "../../components/home/Carreiras.astro";
+import { homeOf } from "../../lib/home";
+import { pageAt } from "../../lib/routes";
+import { href, langOf } from "../../lib/i18n";
+
+// Home construída como componentes (Markdown puro não expressa tabs nem carrosséis);
+// src/content/pages/index.md fornece apenas o SEO. Dados: src/data/home.json.
+const lang = langOf(Astro.url);
+const en = lang === "en";
+const home = homeOf(lang);
+const page = await pageAt("/", lang);
+---
+<Layout title="Home" seo={page?.data.seo}>
+  <Hero />
+  <Intro />
+  <Especialistas />
+  <Solucoes />
+  <LogoStrip title={en ? "Clients" : "Clientes"} lead={en ? "Join the organizations that are accelerating their business with Vertigo." : "Faça parte das organizações que estão acelerando seus negócios com a Vertigo."} logos={home.clientes} />
+  <Depoimentos />
+  <LogoStrip
+    title={en ? "Partners" : "Parceiros"}
+    lead={en ? "Our technology partnerships strengthen the architecture of the solutions we deliver, ensuring interoperability, security, and scalability in critical environments." : "Nossas parcerias tecnológicas fortalecem a arquitetura das soluções que entregamos, garantindo interoperabilidade, segurança e escala em ambientes críticos."}
+    logos={home.parceiros}
+    logoHeight={60}
+    cta={{ label: en ? "Learn more" : "Saiba mais", href: href(lang, "/parceiros/") }}
+  />
+  <AiJourney />
+  <VeeCode />
+  <Diferenciais />
+  <Materiais />
+  <LogoStrip
+    title={en ? "Certifications" : "Certificações"}
+    lead={en ? "Our certifications reflect technical expertise, compliance with market standards, and the ability to operate safely and scalably in complex environments." : "Nossas certificações refletem experiência técnica, conformidade com padrões de mercado e capacidade de atuar em ambientes complexos com segurança e escala."}
+    logos={home.certificacoes}
+    tone="page"
+    logoHeight={120}
+  />
+  <Carreiras />
+</Layout>

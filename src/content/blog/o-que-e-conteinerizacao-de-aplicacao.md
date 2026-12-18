@@ -1,6 +1,7 @@
 ---
 title: "O que é Conteinerização de aplicação?"
-slug: "o-que-e-conteinerizacao-de-aplicacao"
+url: "/o-que-e-conteinerizacao-de-aplicacao/"
+lang: "pt"
 date: "2018-09-04T12:22:44"
 modified: "2018-09-04T12:22:44"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Agilidade e produtividade são palavras que andam cada vez mais juntas. Isso ocorre graças às constantes tecnologias que aparecem de forma a facilitar os processos de empresas mundo afora. A conteinerização de aplicações é uma delas. Conteinerização de Aplicações é um dos caminhos para a prática de DevOps. Confira nosso conteúdo completo sobre O que […]"
 categories: ["blog", "devops"]
 tags: ["conteineres-docker", "conteinerizacao-de-aplicacao", "docker", "modernizacao-de-aplicacao", "modernizacao-de-aplicacoes"]
-featuredImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL6.png"
-wpId: 2899
-originalUrl: "https://vertigo.com.br/o-que-e-conteinerizacao-de-aplicacao/"
-contentSource: "rest"
+featuredImage: "2018/09/DEVOPS-CONCEITUAL6.png"
 seo:
   title: "O que é Conteinerização de aplicação? A sua TI precisa!"
   description: "Agilidade e produtividade são palavras que andam cada vez mais juntas. Isso ocorre graças às constantes tecnologias que aparecem de forma a facilitar os processos de empresas mundo afora, a conteinerização de aplicações é uma delas. Confira nosso conteúdo que define este conceito e fala sobre suas vantagens!"
   canonical: "https://vertigo.com.br/o-que-e-conteinerizacao-de-aplicacao/"
-  ogImage: "/wp-content/uploads/2018/09/DEVOPS-CONCEITUAL6.png"
+  ogImage: "2018/09/DEVOPS-CONCEITUAL6.png"
   robots: "index, follow"
 ---
 
@@ -70,7 +68,7 @@ Um de seus maiores trunfos é a capacidade de trabalhar em quaisquer plataformas
 
 Essa tecnologia, empregada aos métodos de DevOps, funciona muito bem para quem necessita de segurança e conta com a necessidade de aplicar ferramentas tecnológicas numa empresa acostumada com antigos métodos. De fato, a adoção de contêineres é um excelente atalho para quem estiver adotando DevOps tardiamente.
 
-**Veja nossa página sobre [Docker](/parcerias/mirantis/) e [DevOps](/solucoes/). Aqui você encontra a expertise que precisa!**
+**Veja nossa página sobre [Docker](/parceiros/) e [DevOps](/solucoes/). Aqui você encontra a expertise que precisa!**
 
 ## **Conclusão**
 
@@ -78,4 +76,4 @@ Essa tecnologia, empregada aos métodos de DevOps, funciona muito bem para quem 
 
 A seguradora Metlife é um exemplo de empresa que utilizou Docker e colheu muitos benefícios. Você precisa ver esse super material que possui dados impressionantes sobre a ferramenta e os resultados obtidos pela seguradora. **Clique na imagem abaixo e baixe nosso material!**
 
-[![](/wp-content/uploads/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)
+[![Reduza custos de TI CTA 2](../../assets/img/2018/11/Reduza-custos-de-TI-CTA-2-300x240-1.png)](https://materiais.vertigo.com.br/reduzir-custos-ti-docker-ee?_fs=bd050c62-68df-4dbb-8ab1-2d4fd215c6f8)

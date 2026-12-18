@@ -1,6 +1,7 @@
 ---
 title: "Black Friday: a importância do monitoramento"
-slug: "black-friday-apm"
+url: "/black-friday-apm/"
+lang: "pt"
 date: "2018-11-23T11:22:15"
 modified: "2026-02-02T20:36:35"
 status: "publish"
@@ -8,15 +9,12 @@ author: "admin"
 excerpt: "Algumas datas comemorativas são tão importantes para o varejo que colocam em xeque toda a operação de TI da companhia. Dentre elas, a Black Friday representa uma das datas mais importantes do ano, deixando muitos times de TI em “operação de guerra” para garantir a disponibilidade e operação de todos os sistemas. Este cenário é […]"
 categories: ["blog", "gestao-de-performance-digital"]
 tags: ["apm", "black-friday", "dynatrace", "e-commerce", "monitoramento-de-performance", "vertigo-tecnologia"]
-featuredImage: "/wp-content/uploads/2026/02/black-friday-apm.png"
-wpId: 3248
-originalUrl: "https://vertigo.com.br/black-friday-apm/"
-contentSource: "rest"
+featuredImage: "2026/02/black-friday-apm.png"
 seo:
   title: "Black Friday: a importância do monitoramento - Vertigo"
   description: "Algumas datas comemorativas são tão importantes para o varejo que colocam em cheque toda a operação de TI da companhia. Dentre elas, a Black Friday representa uma das datas mais importantes do ano, deixando muitos times de TI em ‘operação de guerra’ para garantir a disponibilidade de todos os sistemas."
   canonical: "https://vertigo.com.br/black-friday-apm/"
-  ogImage: "/wp-content/uploads/2026/02/black-friday-apm.png"
+  ogImage: "2026/02/black-friday-apm.png"
   robots: "index, follow"
 ---
 
@@ -90,7 +88,7 @@ A fidelidade do cliente que compra pela internet costuma estar atrelada a preço
 
 O sucesso de uma promoção online depende, dentre outros fatores, do alinhamento da equipe de marketing com a equipe de TI. A adoção de uma solução de monitoramento de performance de aplicação promove verdadeira revolução nas TIs corporativas. Além de mitigar os riscos das campanhas, gera valiosas métricas para se promover a melhoria contínua dos ambientes virtuais.
 
-A **Vertigo** é especializada em ajudar empresas a obter todos os benefícios da solução de APM que mais cresce no mercado. A [Dynatrace](/dynatrace/) é líder no quadrante mágico do Gartner e é utilizada pelas empresas mais digitais do mundo. Com a Vertigo e a Dynatrace, problemas são detectados em 94% menos tempo.
+A **Vertigo** é especializada em ajudar empresas a obter todos os benefícios da solução de APM que mais cresce no mercado. A [Dynatrace](/tag/dynatrace/) é líder no quadrante mágico do Gartner e é utilizada pelas empresas mais digitais do mundo. Com a Vertigo e a Dynatrace, problemas são detectados em 94% menos tempo.
 
 ## **Quer uma demonstração ao vivo do Dynatrace?**
 

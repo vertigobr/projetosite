@@ -1,6 +1,7 @@
 ---
 title: "Aplicando a Transformação Digital via Cloud Computing e DevOps"
-slug: "aplicando-a-transformacao-digital-via-cloud-computing-e-devops"
+url: "/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
+lang: "pt"
 date: "2021-11-25T12:24:27"
 modified: "2021-11-25T12:24:27"
 status: "publish"
@@ -8,16 +9,13 @@ author: "admin"
 excerpt: "A dupla Cloud Computing e DevOps já está presente em grande parte dos projetos de TI. Essa tendência segue em crescimento, à medida que as vantagens na adoção dessas soluções estão cada vez mais claras e definidas. Empresas que implementam a Transformação Digital beneficiam as suas equipes de TI com o ganho de velocidade no […]"
 categories: ["cloud-native", "devops"]
 tags: ["cloud", "cloud-native", "devops"]
-featuredImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+featuredImage: "2021/11/DevOps_Cloud.png"
 featuredImageAlt: "DevOps e Cloud Computing."
-wpId: 157820
-originalUrl: "https://vertigo.com.br/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
-contentSource: "rest"
 seo:
   title: "Aplicando a Transformação Digital via Cloud Computing e DevOps -"
   description: "Veja como a Cloud Computing e o DevOps atual lado a lado para potencializar bons resultados da Transformação Digital do seu negócio. Leia."
   canonical: "https://vertigo.com.br/aplicando-a-transformacao-digital-via-cloud-computing-e-devops/"
-  ogImage: "/wp-content/uploads/2021/11/DevOps_Cloud.png"
+  ogImage: "2021/11/DevOps_Cloud.png"
   robots: "index, follow"
 ---
 
@@ -77,7 +75,7 @@ Dessa forma, o DevOps torna-se muito mais poderoso quando aplicado junto ao Clou
 
 ## Sua empresa está preparada para o Cloud Computing?
 
-A sua empresa já tem uma estrutura própria para implementar o DevOps junto a Cloud Computing? Faça o [teste de maturidade cloud native](/cloud-native-assessment/?_fs=c0277692-98ec-4cf1-aa78-6dcd13a14aba) e veja em que estágio a sua empresa se encontra.
+A sua empresa já tem uma estrutura própria para implementar o DevOps junto a Cloud Computing? Faça o teste de maturidade cloud native e veja em que estágio a sua empresa se encontra.
 
 Implementar a Transformação Digital através de soluções em nuvem, aumenta a produtividade das equipes de desenvolvimento e simplifica sua sustentação.
 
@@ -87,7 +85,7 @@ Grandes líderes têm a oportunidade de aplicar uma nova cultura, práticas e fe
 
 A Vertigo Tecnologia é conhecida por inovar e ajudar líderes de grandes empresas a obterem sucesso através da Transformação Digital, há mais de 20 anos no mercado.
 
-Para obter segurança em nuvem, a [solução Vault](/parcerias/hashicorp/), da Hashicorp, possibilita a implementação de políticas de acessos e permissões nas suas aplicações, além da criação de chaves criptografadas para a proteção de dados.
+Para obter segurança em nuvem, a [solução Vault](/parceiros/), da Hashicorp, possibilita a implementação de políticas de acessos e permissões nas suas aplicações, além da criação de chaves criptografadas para a proteção de dados.
 
 Fale com o nosso time de especialistas e comece a planejar o futuro da sua empresa. Estamos prontos para ser o braço direito de empresas que almejam se destacar em meio ao mercado competitivo.
 

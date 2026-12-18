@@ -1,6 +1,7 @@
 ---
 title: "Vertigo is recognized as Liferay's Partner of the Year in Marketing Excellence."
-slug: "vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence"
+url: "/en/vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence/"
+lang: "en"
 date: "2026-02-10T13:50:34"
 modified: "2026-02-10T13:53:13"
 status: "publish"
@@ -8,17 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "Vertigo was named Liferay's Partner of the Year 2025 in the Marketing Excellence category, an award that recognizes partners who develop integrated, strategic marketing programs with measurable results for Liferay solutions. The award was presented on February 3, 2026, during Liferay's Sales Kickoff event in Vienna, Austria, and was received by Bruno Badini, CEO of […]"
 categories: ["a-vertigo", "liferay"]
 tags: ["liferay", "vertigo"]
-featuredImage: "/wp-content/uploads/2026/02/Vertigo-Parceiro-Liferay.jpeg"
+featuredImage: "2026/02/Vertigo-Parceiro-Liferay.jpeg"
 featuredImageAlt: "Vertigo recebe premio Liferay"
-wpId: 169288
-originalUrl: "https://vertigo.com.br/vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Vertigo is recognized as Liferay's Partner of the Year in Marketing Excellence - Vertigo"
   description: "Vertigo is recognized as Liferay's Partner of the Year in Marketing Excellence. Its integrated insurance strategy led to the award received in Vienna."
   canonical: "https://vertigo.com.br/en/vertigo-e-reconhecida-como-parceiro-do-ano-da-liferay-em-marketing-excellence/"
-  ogImage: "/wp-content/uploads/2026/02/Vertigo-Parceiro-Liferay.jpeg"
+  ogImage: "2026/02/Vertigo-Parceiro-Liferay.jpeg"
   robots: "index, follow"
 ---
 
@@ -32,7 +29,7 @@ The Marketing Excellence Partner of the Year award is given by Liferay to partne
 
 Recognition goes beyond tactical execution. Liferay seeks to identify partners who understand market dynamics, develop consistent narratives, and are able to translate strategy into concrete results. Winners are selected through a rigorous process that evaluates not only the volume of actions, but primarily the quality, coherence, and impact of the campaigns developed.
 
-![](/wp-content/uploads/2026/02/Bruno-Badini-e-Vinicius-Siani-scaled.jpeg)
+![](../../../assets/img/2026/02/Bruno-Badini-e-Vinicius-Siani-scaled.jpeg)
 
 Bruno Badini (CEO) & Vinicius Siani (CTO) receiving the Partner of the Year Award on behalf of Vertigo.
 

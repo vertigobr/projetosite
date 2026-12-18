@@ -1,6 +1,7 @@
 ---
 title: "As 10 maiores dores do setor financeiro: como a tecnologia resolve todas"
-slug: "10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve"
+url: "/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
+lang: "pt"
 date: "2026-03-09T20:02:08"
 modified: "2026-03-09T20:02:09"
 status: "publish"
@@ -8,16 +9,13 @@ author: "Marketing Vertigo"
 excerpt: "O setor financeiro ocupa uma posição paradoxal no cenário corporativo brasileiro. De um lado, figura entre os que mais investem em tecnologia, com orçamentos expressivos destinados à inovação, segurança e digitalização. Do outro, ainda convive com gargalos operacionais que se arrastam há anos, muitas vezes décadas, enraizados em processos manuais, sistemas legados e culturas organizacionais […]"
 categories: ["apis", "cloud-native", "ia", "inteligencia-artificial", "setor-financeiro"]
 tags: ["api", "cloud-native", "ia", "platform-engineering", "setor-financeiro"]
-featuredImage: "/wp-content/uploads/2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
+featuredImage: "2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
 featuredImageAlt: "Como resolver as 10 maiores dores do setor financeiro com tecnologia"
-wpId: 169617
-originalUrl: "https://vertigo.com.br/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
-contentSource: "rest"
 seo:
   title: "As 10 maiores dores do setor financeiro: como a tecnologia resolve todas - Vertigo"
   description: "Conheça as 10 maiores dores do setor financeiro e veja como a tecnologia resolve cada gargalo operacional em ambientes regulados."
   canonical: "https://vertigo.com.br/10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve/"
-  ogImage: "/wp-content/uploads/2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
+  ogImage: "2026/03/As-10-maiores-dores-do-setor-financeiro-como-a-tecnologia-resolve-todas.jpg"
   robots: "index, follow"
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "Modernize your infrastructure with Platform Engineering and DevPortal: Discover the VeeCode Platform"
-slug: "veecode-platform"
+url: "/en/veecode-platform/"
+lang: "en"
 date: "2023-02-22T16:45:13"
 modified: "2023-02-22T16:45:13"
 status: "publish"
@@ -8,17 +9,13 @@ author: "admin"
 excerpt: "Have you ever imagined having a platform capable of accelerating the modernization of your infrastructure without requiring your team to handle complex technical aspects or undergo lengthy learning cycles? VeeCode Platform is a complete API Platform, built to deliver much more than isolated templates and tools. It combines Platform Engineering, an integrated DevPortal, support for […]"
 categories: ["apis", "kong", "kubernetes"]
 tags: ["api", "cloud", "kong"]
-featuredImage: "/wp-content/uploads/2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
+featuredImage: "2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
 featuredImageAlt: "Vee Code Platform"
-wpId: 161693
-originalUrl: "https://vertigo.com.br/veecode-platform/"
-contentSource: "rest"
-lang: "en"
 seo:
   title: "Modernize your infrastructure with Platform Engineering and DevPortal: Discover the VeeCode Platform - Vertigo"
   description: "VeeCode Platform: Discover the product hub developed to modernize IT management in an agile way. Read more."
   canonical: "https://vertigo.com.br/en/veecode-platform/"
-  ogImage: "/wp-content/uploads/2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
+  ogImage: "2023/02/VeeCode-Platform_BLOG_IMAGEM_DESTAQUE.png"
   robots: "index, follow"
 ---
 
@@ -28,7 +25,7 @@ VeeCode Platform is a complete API Platform, built to deliver much more than iso
 
 ## **Why is VeeCode Platform a strategic ally?**
 
-In a scenario where [**DevOps**](/en/How-can-AI-optimize-DevOps/) culture demands collaboration, dynamism, and continuous delivery, relying on specialists at each operational stage is no longer sustainable.
+In a scenario where [**DevOps**](/en/como-a-ia-pode-otimizar-o-devops/) culture demands collaboration, dynamism, and continuous delivery, relying on specialists at each operational stage is no longer sustainable.
 
 ### **Infrastructure as a product**
 
@@ -80,10 +77,10 @@ With expert support and a guaranteed SLA, VeeCode ensures high performance, avai
 
 ## **You don't need to reinvent the wheel. With the VeeCode Platform, you deliver more, with less effort and much more control.**
 
-VeeCode Platform brings together the best of [**Platform Engineering**](/en/Platform-engineering%3A-5-advantages-for-the-insurance-sector./) , API integration, DevOps and GitOps practices, and governance in one place.
+VeeCode Platform brings together the best of [**Platform Engineering**](/en/platform-engineering-5-vantagens-para-o-setor-de-seguros/) , API integration, DevOps and GitOps practices, and governance in one place.
 
 This allows your company to modernize its infrastructure without complexity and in full alignment with the cloud-native model.
 
 Do you want to transform your IT into an engine of innovation?
 
-Speak to the [**Vertigo Tecnologia sales team**](/en/us/) now and discover how the VeeCode Platform can scale with your company.
+Speak to the [**Vertigo Tecnologia sales team**](/en/contato/) now and discover how the VeeCode Platform can scale with your company.

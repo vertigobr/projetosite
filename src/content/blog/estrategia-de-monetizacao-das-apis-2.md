@@ -1,6 +1,7 @@
 ---
 title: "Você sabe o que é uma Estratégia de monetização das APIs?"
-slug: "estrategia-de-monetizacao-das-apis-2"
+url: "/estrategia-de-monetizacao-das-apis-2/"
+lang: "pt"
 date: "2018-05-09T07:45:56"
 modified: "2026-02-02T20:38:56"
 status: "publish"
@@ -8,19 +9,15 @@ author: "admin"
 excerpt: "Em alguns programas e sistemas que utilizamos, há um conjunto de rotinas e padrões que permite a conexão com outros sistemas sem a intervenção direta do usuário. Isso acontece por causa das APIs, que são utilizadas por empresas que desejam que seus softwares possam ser associados a outros tipos de serviços. Muitas organizações estão gerando […]"
 categories: ["blog", "mundo-das-apis"]
 tags: ["api", "api-management", "api-netflix", "bmw-api", "mulesoft", "philips-api", "uol-api", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/estrategia-de-monetizacao-das-apis-2.png"
-wpId: 2419
-originalUrl: "https://vertigo.com.br/estrategia-de-monetizacao-das-apis-2/"
-contentSource: "rest"
+featuredImage: "2026/02/estrategia-de-monetizacao-das-apis-2.png"
 seo:
   title: "Você sabe o que é uma Estratégia de monetização das APIs?"
   description: "Muitas organizações estão gerando dinheiro e ampliando seu poder de mercado dessa maneira. Gigantes como o UOL, Google, Philips, Samsung, BMW, Mailchimp e o Serasa estão tendo ganhos significativos com estratégias de monetização de API."
-  canonical: "http://blog.vertigo.com.br/estrategia-de-monetizacao-das-apis"
-  ogImage: "/wp-content/uploads/2026/02/estrategia-de-monetizacao-das-apis-2.png"
+  ogImage: "2026/02/estrategia-de-monetizacao-das-apis-2.png"
   robots: "index, follow"
 ---
 
-Em alguns programas e sistemas que utilizamos, há um conjunto de rotinas e padrões que permite a conexão com outros sistemas sem a intervenção direta do usuário. Isso acontece por causa das [APIs](http://blog.vertigo.com.br/o-que-e-api-entenda-de-uma-maneira-simples/), que são utilizadas por empresas que desejam que seus softwares possam ser associados a outros tipos de serviços.
+Em alguns programas e sistemas que utilizamos, há um conjunto de rotinas e padrões que permite a conexão com outros sistemas sem a intervenção direta do usuário. Isso acontece por causa das [APIs](/o-que-e-api-entenda-de-uma-maneira-simples/), que são utilizadas por empresas que desejam que seus softwares possam ser associados a outros tipos de serviços.
 
 Muitas organizações estão gerando dinheiro e ampliando seu poder de mercado dessa maneira. Gigantes como o UOL, [Google](https://developers.google.com/apis-explorer/#p/), Philips, Samsung, BMW, Mailchimp e o Serasa estão tendo ganhos significativos com **estratégias de monetização de API**.
 
@@ -44,7 +41,7 @@ A monetização de APIs pode ter lógicas de negócio distintas. Enquanto uma po
 
 ### Receita Direta
 
-Esse formato é um dos mais utilizados para cobrar pelo acesso a uma API. É bastante utilizado por empresas que disponibilizam seus serviços via [Saas (Software as a Service)](http://blog.vertigo.com.br/o-que-voce-precisa-saber-sobre-saas/).
+Esse formato é um dos mais utilizados para cobrar pelo acesso a uma API. É bastante utilizado por empresas que disponibilizam seus serviços via [Saas (Software as a Service)](/o-que-voce-precisa-saber-sobre-saas/).
 
 Nesse modelo, costuma-se criar um valor equivalente a um número de chamadas que pode ser feitas na sua API. É uma relação direta entre volume e valor a ser pago, podendo, esse valor, ser fixo ou não. Algumas empresa reduzem o custo da chamada ou dão gratuidade de acesso por um tempos. Dessa maneira o desenvolvedor pode testar a **API**.
 
@@ -75,8 +72,8 @@ Tenha duas questões claras quando for adotar uma estratégia de monetização d
 
 Como qualquer iniciativa de TI, certifique-se de que sua estratégia de monetização está diretamente alinhada com seus objetivos de negócio. Se não estiver alinhada com seus objetivos, não perca seu tempo, e foque em outras ações.
 
-Que tal agora continuar estudando sobre o assunto? Descubra na sequência [como aumentar suas vendas usando APIs](http://blog.vertigo.com.br/aumente-suas-vendas-usando-api/)!
+Que tal agora continuar estudando sobre o assunto? Descubra na sequência [como aumentar suas vendas usando APIs](/aumente-suas-vendas-usando-api/)!
 
 Este texto foi interessante para você? Então clique no botão azul abaixo e receba o nosso conteúdo direto no seu e-mail, sem spam, é claro!
 
-[![](/wp-content/uploads/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)
+[![NEWSLETTER HIPERLINK](../../assets/img/2018/05/NEWSLETTER-HIPERLINK.png)](/contato/)

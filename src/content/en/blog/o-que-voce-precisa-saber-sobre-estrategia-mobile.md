@@ -1,6 +1,7 @@
 ---
 title: "What you need to know about Mobile Strategy"
-slug: "o-que-voce-precisa-saber-sobre-estrategia-mobile"
+url: "/en/o-que-voce-precisa-saber-sobre-estrategia-mobile/"
+lang: "en"
 date: "2016-01-19T07:38:01"
 modified: "2026-02-02T20:42:20"
 status: "publish"
@@ -8,16 +9,12 @@ author: "admin"
 excerpt: "How is your company planning to adopt a digital strategy, and is mobile part of that initiative? Some data shows that more than half of web traffic in the US and more than a third of global traffic comes from mobile devices. Is your website prepared to take advantage of these benefits and changes in […]"
 categories: ["mundo-das-apis", "plataformas-digitais"]
 tags: ["digital-plataform", "liferay", "mobile", "mulesoft", "wso2"]
-featuredImage: "/wp-content/uploads/2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
-wpId: 1583
-originalUrl: "https://vertigo.com.br/o-que-voce-precisa-saber-sobre-estrategia-mobile/"
-contentSource: "rest"
-lang: "en"
+featuredImage: "2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
 seo:
   title: "What you need to know about Mobile Strategy"
   description: "MOBILITY AS A STRATEGY How is your company planning to adopt a digital strategy, and is mobile part of that initiative? Some data shows that more than half of web traffic in the US and more than a third of global traffic comes from mobile devices. Is your website prepared to take advantage of this?"
   canonical: "https://vertigo.com.br/en/o-que-voce-precisa-saber-sobre-estrategia-mobile/"
-  ogImage: "/wp-content/uploads/2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
+  ogImage: "2026/02/o-que-voce-precisa-saber-sobre-estrategia-mobile.jpg"
   robots: "index, follow"
 ---
 
@@ -47,7 +44,6 @@ Native apps offer a good user experience. With access to features such as GPS, c
 
 Regardless of your company's choice, it should prepare to have a mobile strategy. Today, more than a third of web traffic comes from mobile devices. In the coming years, this number is expected to double with the popularization of smartphones.
 
-[![](/wp-content/uploads/2016/01/Guia-Plataforma-Digital.png)](https://materiais.vertigo.com.br/checklist-plataforma-digital?_fs=87bb9e17-c4e8-4975-b9a7-feb2e4aad195)
 
 With a long-term strategy, companies can create good mobile websites. They should make use of best development practices, such as responsive layouts and always secure connections.
 
