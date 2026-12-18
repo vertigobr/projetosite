@@ -13,6 +13,9 @@ Hospedagem: Cloudflare Pages (preview em https://vertigo-site-pages.pages.dev/, 
 - **Importação do que o site atual tem a mais:** 4 posts de agentes de IA, 10 cases em `/cases/<slug>/`, `/cases/`,
   `/categorias/cases/`, `/categorias/ebooks/`; redirects `/sobre/` → `/carreiras/` e `/o-que-sao-microsservicos/` → `/as-vantagens-da-arquitetura-de-microsservicos/`;
   título e description de `/parceiros/`.
+- **Consentimento de cookies:** banner próprio (`CookieConsent.astro`) com as 5 categorias do CookieYes, cookie `vtg_consent` (365 dias), link "Preferências de cookies" no rodapé e
+  Google Consent Mode v2 (`src/scripts/consent-default.js`, tudo negado até a escolha). Falta o lado do GTM (ver pendência 3).
+- **Dados estruturados:** JSON-LD (`src/lib/schema.ts`) em todas as páginas: Organization, WebSite, WebPage; nos 722 posts também Article e BreadcrumbList.
 - **Idioma:** posts sem tradução desabilitam o botão do outro idioma e não emitem `hreflang`.
 - **Lighthouse local (mobile):** performance 99–100, acessibilidade 100, SEO 100.
 
@@ -21,7 +24,8 @@ Hospedagem: Cloudflare Pages (preview em https://vertigo-site-pages.pages.dev/, 
    (HubSpot ou outro) e criar os formulários. Especificação e passos em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`.
    Enquanto isso as páginas mostram um aviso com o e-mail de cada canal; remover o aviso ao ligar o formulário.
 2. **Plano de corte de DNS** (hoje não existe): ver "Corte de DNS" abaixo.
-3. **Consentimento de cookies:** definir o CMP (ver "Pesquisas e decisões abertas"). O site atual tem banner e o novo não.
+3. **GTM respeitar o consentimento:** o site já envia o Consent Mode v2, mas cada tag do container `GTM-M7B49TS` precisa ter "Consent Settings" (analytics_storage, ad_storage…).
+   Exige acesso ao GTM; exportar o container e revisar tag por tag. Rever também o texto da Política de Privacidade (cookies) com o jurídico.
 4. **Confirmar em produção** (não dá para testar no sandbox): formulário HubSpot do `/contato/` renderiza, GTM `GTM-M7B49TS` dispara, redirects com o domínio real.
 
 ## Tarefa manual: tag de arquivo do WordPress
@@ -47,11 +51,9 @@ Transformar `cmp2.mjs` (hoje só no scratchpad da sessão) numa ferramenta em `t
 compara status, redirects, title, description, canonical e texto com o preview e lista diferenças. Rodar no dia do corte e logo depois, contra o domínio real.
 
 ## Pesquisas e decisões abertas
-- **Consentimento de cookies (verificado).** O site atual usa o plugin CookieYes (`cookie-law-info` 3.5.10): banner "Aceitar todos", categorias
-  Necessário, Funcional, Analíticos, Desempenho e Anúncio, todas desligadas por padrão. O GTM (`GTM-M7B49TS`) carrega sempre; não dá para ver daqui se o
-  container respeita o consentimento (a configuração está no GTM, e o sandbox não o alcança). O site novo não tem banner e carrega o GTM também.
-  Como a configuração do plugin mora no banco do WordPress, não há chave para reaproveitar. Pesquisar: CMP gerenciado (CookieYes cloud, Cookiebot, banner do HubSpot,
-  que já temos) + Google Consent Mode v2 no GTM; revisar a Política de Privacidade. Pedir a alguém com acesso que exporte o container do GTM e a lista de tags.
+- **Consentimento de cookies: implementado, falta validar.** O site atual usava o CookieYes (plugin `cookie-law-info`); o novo tem banner próprio e Consent Mode v2.
+  Limites conhecidos: o CookieYes mantinha registro de consentimentos e geolocalização (não replicados); os formulários do HubSpot podem gravar o cookie `hubspotutk`
+  (avaliar `_hsp.push(['doNotTrack'])` ou categoria Funcional); decidir se vale migrar para um CMP gerenciado (CookieYes cloud, Cookiebot) se o jurídico exigir prova de consentimento.
 - **Feed RSS.** Hoje `/feed/` e variantes redirecionam para a home. Pesquisar: `@astrojs/rss` gerando `/feed.xml` (PT) e `/en/feed.xml`, com `<link rel="alternate" type="application/rss+xml">`
   no `<head>`; manter `/feed/` com um rewrite 200 no `_redirects` para o XML (leitores de feed antigos pedem `/feed/`); decidir se o feed leva o texto completo ou só o resumo; feeds por categoria.
 - **Fluxo de publicação (decisão).** Hoje é Markdown no Git. Pesquisar: (a) Cloudflare Pages com preview por branch (`<branch>.vertigo-site-pages.pages.dev`), com uma branch `staging`
@@ -71,10 +73,7 @@ compara status, redirects, title, description, canonical e texto com o preview e
 - Meta description dos posts é gerada do resumo e às vezes sai ruim (ex.: Política de Privacidade).
 
 ## Backlog técnico e de SEO
-- **Dados estruturados (JSON-LD).** Não é sitemap: é um bloco `<script type="application/ld+json">` no `<head>` com dados schema.org que o Google usa para entender a página
-  e gerar resultados enriquecidos. O site atual emite (Yoast): WebPage, Article nos posts, Organization e WebSite. No Astro: um componente `JsonLd.astro` recebe um objeto e emite
-  `JSON.stringify` (escapando `<`), usado em `Layout.astro` (Organization, WebSite) e `PostLayout.astro` (Article com autor, datas, imagem e `mainEntityOfPage`, mais BreadcrumbList).
-  Validar com o Rich Results Test e comparar com o schema do site atual. Esforço: pequeno, sem dependência.
+- **JSON-LD (feito):** validar uma amostra no Rich Results Test e no validador do schema.org depois que houver URL pública, e comparar com o schema do site atual (o Yoast também emitia `Person` do autor e `ImageObject` por página).
 - Cabeçalhos de segurança além do básico (CSP, HSTS) no `_headers`, depois de inventariar os hosts de GTM, HubSpot e fontes.
 - Core Web Vitals reais (Cloudflare Web Analytics ou Search Console) depois do corte; orçamento de performance no CI (Lighthouse CI).
 - `hreflang` também no sitemap (hoje só no `<head>`).
