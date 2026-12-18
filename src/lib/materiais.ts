@@ -1,9 +1,6 @@
-// Lista de materiais (cases e ebooks) na ordem do site atual.
-// Os 10 cases publicados depois do dump vêm de src/data/materiais-novos.json (imagens em src/assets/img/2026/11/,
-// baixadas de vertigo.com.br); os demais vêm da coleção "cases" do dump.
+// Lista de materiais (cases e ebooks), do mais novo para o mais antigo, vinda da coleção "cases".
 import { getCollection } from "astro:content";
 import categorias from "../../data/case-categorias.json";
-import novos from "../data/materiais-novos.json";
 import en from "../data/materiais-en.json";
 import { href, type Lang } from "./i18n";
 import { isPublished } from "./routes";
@@ -21,7 +18,7 @@ export interface Material {
 
 export async function materiais(lang: Lang = "pt"): Promise<Material[]> {
   const t = (id: string | number | undefined) => (lang === "en" && id != null ? (en as Tr)[String(id)] : undefined);
-  const dump = (await getCollection("cases"))
+  const items = (await getCollection("cases"))
     .filter(isPublished)
     .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0))
     .map((item) => ({
@@ -32,8 +29,7 @@ export async function materiais(lang: Lang = "pt"): Promise<Material[]> {
       external: !!item.data.externalUrl,
       categories: item.data.caseCategories,
     }));
-  const extra = novos.map((n) => ({ ...n, ...t(n.id), external: true }));
-  return [...extra, ...dump];
+  return items;
 }
 
 export interface CategoryOption { slug: string; name: string; count: number }

@@ -9,6 +9,7 @@ import WhatsAppButton from "../components/ds/WhatsAppButton.astro";
 import { site } from "../data/site";
 import { ogImageUrl } from "../lib/img";
 import { langOf, pathIn, ui } from "../lib/i18n";
+import { counterpart } from "../lib/routes";
 
 export interface Seo { title?: string; description?: string; canonical?: string; ogImage?: string; robots?: string }
 interface Props { title: string; seo?: Seo; type?: "website" | "article"; publishedTime?: Date; modifiedTime?: Date }
@@ -19,11 +20,14 @@ const canonical = seo.canonical ?? new URL(Astro.url.pathname, site.url).href;
 const ogImage = seo.ogImage ? await ogImageUrl(seo.ogImage) : undefined;
 const lang = langOf(Astro.url);
 const t = ui(lang);
-const alternates = [
+// Sem tradução (posts só em português) não há alternate: hreflang tem de apontar para uma página que existe e se refere de volta.
+const other = lang === "pt" ? "en" : "pt";
+const hasTwin = (await counterpart(Astro.url.pathname, other)) === pathIn(other, Astro.url.pathname);
+const alternates = hasTwin ? [
   { hreflang: "pt-BR", href: new URL(pathIn("pt", Astro.url.pathname), site.url).href },
   { hreflang: "en-US", href: new URL(pathIn("en", Astro.url.pathname), site.url).href },
   { hreflang: "x-default", href: new URL(pathIn("pt", Astro.url.pathname), site.url).href },
-];
+] : [];
 const icons = [
   { rel: "icon", href: "/favicon/favicon-32.png", sizes: "32x32" },
   { rel: "icon", href: "/favicon/favicon-192.png", sizes: "192x192" },

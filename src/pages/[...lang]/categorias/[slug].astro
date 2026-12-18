@@ -1,0 +1,7 @@
+---
+import MaterialArchiveLayout from "../../../layouts/MaterialArchiveLayout.astro";
+import { bothLangs } from "../../../lib/paths";
+export const getStaticPaths = bothLangs(() => [{ params: { slug: "cases" } }, { params: { slug: "ebooks" } }]);
+const { slug } = Astro.params;
+---
+<MaterialArchiveLayout category={slug === "ebooks" ? "ebooks" : "cases"} />

@@ -72,7 +72,7 @@ The issue of speed has many facets that can be explored. In this sense, we will 
 - The customer will also benefit from the shorter response time in their service. Among other things, this reduces the risk of customer dissatisfaction.
 - Within the product context, it promotes a reduction in ***time to market.*** *O*In other words, it reduces the time it takes from product conception to when it is ready for commercialization.
 
-\[idea\] Spotify is using an API-led connectivity approach to deploy a reusable API and [microservices](/en/o-que-sao-microsservicos/) architecture – allowing them to accelerate application development and integrate existing systems, including data warehouses and ERP. \[/idea\]
+\[idea\] Spotify is using an API-led connectivity approach to deploy a reusable API and [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/) architecture – allowing them to accelerate application development and integrate existing systems, including data warehouses and ERP. \[/idea\]
 
 ## **It guarantees cost reduction with investments.**
 

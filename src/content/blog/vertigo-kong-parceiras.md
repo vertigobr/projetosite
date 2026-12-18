@@ -18,7 +18,7 @@ seo:
 ---
 
 A Vertigo Tecnologia e Kong Inc. firmam parceria para oferecer ao mercado da América Latina suas soluções de gerenciamento de APIs para arquiteturas modernas de aplicações multi-nuvem e híbridas. Sendo a principal no segmento global, a solução [**Kong Enterprise**](/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/) está presente em mais de 190 empresas, contendo mais de 150 milhões de downloads. 
-Projetada sobre uma base open source, Kong Enterprise é uma plataforma completa de gestão de APIs que gerencia todo o ciclo de serviços, permitindo proteger, conectar, monetizar e orquestrar suas APIs e seus [microsserviços](/o-que-sao-microsservicos/).
+Projetada sobre uma base open source, Kong Enterprise é uma plataforma completa de gestão de APIs que gerencia todo o ciclo de serviços, permitindo proteger, conectar, monetizar e orquestrar suas APIs e seus [microsserviços](/as-vantagens-da-arquitetura-de-microsservicos/).
 
 “Ao unir forças, Vertigo Tecnologia e Kong Inc. irão ajudar grandes e pequenas empresas na América Latina a acelerar a jornada para microsserviços e quaisquer arquiteturas futuras”, disse Mia Blank, Diretora de vendas de canais globais da Kong Inc. 
 

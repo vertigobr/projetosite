@@ -5,6 +5,7 @@ import Icon from "./Icon.astro";
 import Button from "./Button.astro";
 import { mainNav, site } from "../../data/site";
 import { href, langOf, pathIn, ui } from "../../lib/i18n";
+import { counterpart } from "../../lib/routes";
 
 const current = Astro.url.pathname;
 const lang = langOf(Astro.url);
@@ -16,8 +17,8 @@ const isActive = (h: string, hasChildren: boolean) => (h === home ? current === 
 // O catálogo /_ds/ não tem versão EN: o seletor leva à home do idioma.
 const switchPath = current.startsWith("/_ds/") ? "/" : current;
 const langs = [
-  { lang: "pt", label: "PT", name: t.langPt, href: pathIn("pt", switchPath), hreflang: "pt-BR" },
-  { lang: "en", label: "EN", name: t.langEn, href: pathIn("en", switchPath), hreflang: "en-US" },
+  { lang: "pt", label: "PT", name: t.langPt, href: await counterpart(switchPath, "pt"), hreflang: "pt-BR" },
+  { lang: "en", label: "EN", name: t.langEn, href: await counterpart(switchPath, "en"), hreflang: "en-US" },
 ] as const;
 ---
 <header class="site-header" data-header>

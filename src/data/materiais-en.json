@@ -27,44 +27,40 @@
     "title": "API Management Platform Comparison Veecode VS Competitors",
     "description": "API management is one of the biggest challenges for development teams in modern organizations. As APIs and integrated systems become more common, the need for a platform that simplifies the development, publication, and monitoring of these APIs is essential to maintaining organizational efficiency."
   },
-  "case-transformacao-digital-multinacional-construcao": {
-    "title": "Vertigo played a key role in the systems integration at a multinational company in the construction materials sector.",
-    "description": "Get the case study for free and see how Vertigo helped the multinational construction materials company meet the challenge of generating more agility in its processes."
-  },
-  "case-transformacao-digital-orgao-publico-rj": {
-    "title": "Digital Transformation in a Public Institution in Rio de Janeiro",
-    "description": "Vertigo modernized the digital presence of a public institution in Rio de Janeiro, generating savings of R$ 2.7 million with Liferay DXP. Learn more about the case study."
-  },
-  "case-transformacao-digital-instituicao-publica-rj": {
-    "title": "Digital Transformation in a Public Institution in Rio de Janeiro",
-    "description": "Get the case study for free now and understand the Digital Transformation process in a public institution in Rio de Janeiro."
-  },
-  "case-araguaia-chatbot": {
-    "title": "How Araguaia increased lead generation using chatbots.",
-    "description": "Get the free case study and understand how Vertigo, in partnership with Blip, increased Araguaia's lead conversion rate with the implementation of a chatbot."
-  },
-  "case-multinacional-saude-higiene-pessoal": {
-    "title": "Digital Transformation in a multinational healthcare and personal hygiene company.",
-    "description": "Get the case study for free now and understand the Digital Transformation process in a multinational company in the health and personal hygiene sector."
-  },
-  "case-instituicao-financeira-nacional": {
-    "title": "DevOps culture in a national financial institution.",
-    "description": "Get the free case study and understand how Vertigo improved the efficiency of a banking institution's financial services through DevOps practices."
-  },
-  "case-multinacional-tabagista": {
-    "title": "Digital Transformation in a Multinational Tobacco Company",
-    "description": "Get the case study for free now and understand the Digital Transformation process carried out by Vertigo in a multinational tobacco company."
-  },
-  "case-multinacional-seguros": {
-    "title": "Digital Transformation in a Multinational Life Insurance Company",
-    "description": "Free case study: see how Vertigo optimized processes between the insurance company's teams by implementing an assessment to introduce cloud-native solutions."
-  },
-  "case-chatbot-prefeitura-de-franca-estado-de-sao-paulo": {
+  "chatbot-automatiza-5-mil-atendimentos-mensais-parceria-vertigo-e-blip": {
     "title": "Chatbot Automates 5,000 Monthly Customer Service Interactions: Vertigo and Blip Partnership",
     "description": "Blip's chatbot automates 5,000 monthly customer service interactions at the Franca City Hall's Health Department, offering accessibility and speed to citizens."
   },
-  "case-multinacional-gas-natural": {
+  "como-a-araguaia-aumentou-a-geracao-de-leads-com-o-uso-de-chatbot": {
+    "title": "How Araguaia increased lead generation using chatbots.",
+    "description": "Get the free case study and understand how Vertigo, in partnership with Blip, increased Araguaia's lead conversion rate with the implementation of a chatbot."
+  },
+  "cultura-devops-em-instituicao-financeira-nacional": {
+    "title": "DevOps culture in a national financial institution.",
+    "description": "Get the free case study and understand how Vertigo improved the efficiency of a banking institution's financial services through DevOps practices."
+  },
+  "transformacao-digital-em-instituicao-publica-do-rio-de-janeiro": {
+    "title": "Digital Transformation in a Public Institution in Rio de Janeiro",
+    "description": "Get the case study for free now and understand the Digital Transformation process in a public institution in Rio de Janeiro."
+  },
+  "transformacao-digital-em-multinacional-de-saude-e-higiene-pessoal": {
+    "title": "Digital Transformation in a multinational healthcare and personal hygiene company.",
+    "description": "Get the case study for free now and understand the Digital Transformation process in a multinational company in the health and personal hygiene sector."
+  },
+  "transformacao-digital-em-multinacional-de-seguros-de-vida": {
+    "title": "Digital Transformation in a Multinational Life Insurance Company",
+    "description": "Free case study: see how Vertigo optimized processes between the insurance company's teams by implementing an assessment to introduce cloud-native solutions."
+  },
+  "transformacao-digital-em-multinacional-do-segmento-de-gas-natural": {
     "title": "Digital Transformation in a Multinational Natural Gas Company",
     "description": "Vertigo modernized the portals of a multinational natural gas company with Liferay, creating innovative Digital Experience Platforms. Download the free case study."
+  },
+  "transformacao-digital-em-multinacional-tabagista": {
+    "title": "Digital Transformation in a Multinational Tobacco Company",
+    "description": "Get the case study for free now and understand the Digital Transformation process carried out by Vertigo in a multinational tobacco company."
+  },
+  "trasnformacao-digital-em-orgao-publico-do-rio-de-janeiro": {
+    "title": "Digital Transformation in a Public Institution in Rio de Janeiro",
+    "description": "Vertigo modernized the digital presence of a public institution in Rio de Janeiro, generating savings of R$ 2.7 million with Liferay DXP. Learn more about the case study."
   }
 }

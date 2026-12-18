@@ -1,0 +1,35 @@
+---
+// Arquivo de materiais de uma categoria (/cases/, /categorias/cases/, /categorias/ebooks/): grade sem filtro, só os itens da categoria.
+import Layout from "./Layout.astro";
+import PageHero from "../components/ds/PageHero.astro";
+import Section from "../components/ds/Section.astro";
+import MaterialCard from "../components/ds/MaterialCard.astro";
+import Button from "../components/ds/Button.astro";
+import { materiais } from "../lib/materiais";
+import { href, langOf, ui } from "../lib/i18n";
+
+interface Props { category: "cases" | "ebooks" }
+const { category } = Astro.props;
+const lang = langOf(Astro.url);
+const t = ui(lang);
+const en = lang === "en";
+const items = (await materiais(lang)).filter((m) => m.categories.includes(category));
+const name = category === "cases" ? "Cases" : "Ebooks";
+const title = en ? `${name}: Vertigo materials` : `${name}: materiais da Vertigo`;
+const description = category === "cases"
+  ? en ? "Vertigo case studies in digital transformation, cloud, APIs and AI. Download them for free." : "Cases da Vertigo em transformação digital, cloud, APIs e inteligência artificial. Baixe gratuitamente."
+  : en ? "Vertigo ebooks on APIs, DevSecOps, platform engineering and AI. Download them for free." : "Ebooks da Vertigo sobre APIs, DevSecOps, engenharia de plataforma e inteligência artificial. Baixe gratuitamente.";
+---
+<Layout title={title} seo={{ title: `${en ? "Archive of" : "Arquivo de"} ${name} - Vertigo`, description }}>
+  <PageHero eyebrow={t.materials} title={name} />
+  <Section>
+    <div class="cards">{items.map((item) => <MaterialCard item={item} level={2} />)}</div>
+    <p class="all"><Button href={href(lang, "/materiais/")} variant="secondary">{en ? "See all materials" : "Ver todos os materiais"}</Button></p>
+  </Section>
+</Layout>
+<style>
+  .cards { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+  .all { margin-top: var(--space-8); }
+  @media (min-width: 640px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+</style>

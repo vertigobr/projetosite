@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import categories from "../../data/categories.json";
-import type { Lang } from "./i18n";
+import { href, langOf, pathIn, stripLang, type Lang } from "./i18n";
 
 type Entry = CollectionEntry<"pages" | "blog" | "cases" | "pagesEn" | "blogEn" | "casesEn">;
 export type PageEntry = CollectionEntry<"pages" | "pagesEn">;
@@ -70,3 +70,22 @@ export function sortPosts<T extends PostEntry>(posts: T[]): T[] {
 
 /** Posts por página no índice do blog (/blog/ e /blog/page/N/). */
 export const PER_PAGE = 9;
+
+/** Caminho da página no outro idioma. Post ou página de /blog/ sem tradução cai em /blog/, em vez de uma URL que não existe. */
+export async function counterpart(path: string, to: Lang): Promise<string> {
+  const target = pathIn(to, path);
+  const bare = stripLang(path);
+  const from = langOf(path);
+  const fallback = href(to, "/blog/");
+  const page = bare.match(/^\/blog\/page\/(\d+)\/$/);
+  if (page) {
+    const last = Math.ceil((await postsOf(to)).filter(isPublished).length / PER_PAGE);
+    return Number(page[1]) > last ? fallback : target;
+  }
+  if (/^\/[^/]+\/$/.test(bare)) {
+    const isPost = (await postsOf(from)).some((e) => stripLang(pathOf(e)) === bare);
+    const hasTwin = (await postsOf(to)).some((e) => stripLang(pathOf(e)) === bare);
+    if (isPost && !hasTwin) return fallback;
+  }
+  return target;
+}

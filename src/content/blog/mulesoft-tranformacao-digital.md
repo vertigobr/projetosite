@@ -72,7 +72,7 @@ O quesito velocidade tem muitas vertentes que podem ser exploradas. Neste sentid
 - O cliente também será beneficiado pelo encurtamento do tempo de resposta em seu atendimento. Dentre outras coisas,  isso diminui o risco de insatisfação do cliente;
 - No âmbito do produto, promove redução do ***time to market.*** *O*u seja, reduz o tempo que leva entre a concepção do produto até que ele fique pronto para ser comercializado.
 
-[idea]O Spotify está usando uma abordagem baseada em [API-led connectivity](/integracao-de-sistemas/) com objetivo de implantar uma arquitetura de APIs e [microsserviços](/o-que-sao-microsservicos/) reutilizáveis ​​- permitindo que eles acelerem o desenvolvimento de aplicativos e integrem os sistemas existentes, incluindo data warehouses e ERP.[/idea]
+[idea]O Spotify está usando uma abordagem baseada em [API-led connectivity](/integracao-de-sistemas/) com objetivo de implantar uma arquitetura de APIs e [microsserviços](/as-vantagens-da-arquitetura-de-microsservicos/) reutilizáveis ​​- permitindo que eles acelerem o desenvolvimento de aplicativos e integrem os sistemas existentes, incluindo data warehouses e ERP.[/idea]
 
 ## **Garante redução de custos com investimentos**
 

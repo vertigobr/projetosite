@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-A Transformação Cloud Native é um conjunto de abordagens digitais que tem como objetivo auxiliar organizações a conquistar **mais velocidade e serem mais competitivas no mundo moderno**. Essencialmente “cloud native” versa sobre como projetar, construir e operar aplicações sobre uma infraestrutura dinâmica que potencialize todas as vantagens da computação em nuvem. Arquiteturas cloud native em geral focam em automação de tarefas e de provisionamento, [Microsserviços](/o-que-sao-microsservicos/), Contêineres e sua Orquestração, além de diversos modelos de gerenciamento dinâmico de infraestrutura.
+A Transformação Cloud Native é um conjunto de abordagens digitais que tem como objetivo auxiliar organizações a conquistar **mais velocidade e serem mais competitivas no mundo moderno**. Essencialmente “cloud native” versa sobre como projetar, construir e operar aplicações sobre uma infraestrutura dinâmica que potencialize todas as vantagens da computação em nuvem. Arquiteturas cloud native em geral focam em automação de tarefas e de provisionamento, [Microsserviços](/as-vantagens-da-arquitetura-de-microsservicos/), Contêineres e sua Orquestração, além de diversos modelos de gerenciamento dinâmico de infraestrutura.
 
 Uma TI Corporativa cloud native não necessariamente opera em nuvem – uma organização pode trazer para um datacenter privado as práticas típicas de nuvem. As aplicações cloud native exploram as qualidades deste modelo (estando em nuvem ou não) e impulsionam novas ferramentas de código aberto e de conceitos arquitetônicos – posto que a facilidade para a experimentação é um fator típico e até mesmo inegociável.
 
