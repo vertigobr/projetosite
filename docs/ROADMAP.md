@@ -1,7 +1,7 @@
 # Roadmap da migração do site da Vertigo
 
 Estado em 18/12/2026. Decisões e método: `docs/PLANO-MIGRACAO-DS.md`. Operação e verificação: `README.md`.
-Hospedagem: Cloudflare Pages (preview em https://vertigo-site-pages.pages.dev/, ainda sem o domínio de produção).
+Decisões de arquitetura: `docs/adr/` (índice abaixo). Hospedagem: Cloudflare Pages (preview em https://vertigo-site-pages.pages.dev/, ainda sem o domínio de produção).
 
 ## Já feito
 - **Fases 0 a 5** (PR `vertigobr/projetosite#1`, na `main`): Astro 7 sobre o Vertigo Design System, Markdown como fonte da verdade,
@@ -20,7 +20,7 @@ Hospedagem: Cloudflare Pages (preview em https://vertigo-site-pages.pages.dev/, 
 - **Lighthouse local (mobile):** performance 99–100, acessibilidade 100, SEO 100.
 
 ## Pendências que bloqueiam o corte de DNS
-1. **Formulários de Ouvidoria e Canal de Denúncias.** No site atual são Elementor Pro, não HubSpot. Falta decidir o destino
+1. **Formulários de Ouvidoria e Canal de Denúncias** (ADR 0009, proposto). No site atual são Elementor Pro, não HubSpot. Falta decidir o destino
    (HubSpot ou outro) e criar os formulários. Especificação e passos em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`.
    Enquanto isso as páginas mostram um aviso com o e-mail de cada canal; remover o aviso ao ligar o formulário.
 2. **Plano de corte de DNS** (hoje não existe): ver "Corte de DNS" abaixo.
@@ -98,3 +98,14 @@ Footer, carrossel, hero de página interna, paginação, card de post, chip de f
 tokens de tint por tom para Badge e Alert; cores de texto de sucesso e alerta não passam 4,5:1; `text-accent` com 4,23:1 sobre `surface-subtle`;
 Navbar sem mega menu nem seletor de idioma; escala de espaçamento sem `space-5/10/14`; colisão com a classe global `.grid`;
 Input sem `role=search`; Icon como SVG inline; subconjunto de fonte divergente.
+
+## ADRs
+- 0001 Cloudflare Pages e redirects
+- 0002 Markdown como fonte da verdade
+- 0003 Imagens otimizadas no repositório
+- 0004 URLs atuais como contrato
+- 0005 Redesenho sobre o Design System
+- 0006 Internacionalização
+- 0007 Consentimento de cookies
+- 0008 Datas do frontmatter
+- 0009 Formulários de Ouvidoria e Denúncias (proposto)
