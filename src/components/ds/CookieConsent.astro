@@ -1,0 +1,91 @@
+---
+// Banner de consentimento (substitui o CookieYes do WordPress). A escolha vira o cookie `vtg_consent` (365 dias) e alimenta o
+// Google Consent Mode v2; o estado inicial (tudo negado) é definido em consent-default.js antes do GTM carregar.
+import Button from "./Button.astro";
+import { langOf, ui } from "../../lib/i18n";
+import { href } from "../../lib/i18n";
+const lang = langOf(Astro.url);
+const c = ui(lang).cookies;
+const cats = ["necessary", "functional", "analytics", "performance", "advertisement"] as const;
+---
+<div class="cc" role="region" aria-labelledby="cc-title" data-cc hidden>
+  <div class="container inner">
+    <div class="msg">
+      <h2 id="cc-title" class="t-h4">{c.title}</h2>
+      <p class="t-small">{c.text} <a href={href(lang, "/politica-de-privacidade/")}>{c.policy}</a>.</p>
+    </div>
+    <fieldset class="prefs" id="cc-prefs" data-cc-prefs hidden>
+      <legend class="sr-only">{c.customize}</legend>
+      {cats.map((k) => (
+        <label class="cat">
+          <input type="checkbox" name={k} checked={k === "necessary"} disabled={k === "necessary"} />
+          <span><strong>{c.cats[k][0]}</strong>{k === "necessary" && <em> ({c.always})</em>}<br /><small>{c.cats[k][1]}</small></span>
+        </label>
+      ))}
+    </fieldset>
+    <div class="actions">
+      <Button variant="ghost" size="sm" data-cc-customize aria-expanded="false" aria-controls="cc-prefs">{c.customize}</Button>
+      <Button variant="secondary" size="sm" data-cc-reject>{c.rejectAll}</Button>
+      <Button variant="secondary" size="sm" data-cc-save hidden>{c.save}</Button>
+      <Button size="sm" data-cc-accept>{c.acceptAll}</Button>
+    </div>
+  </div>
+</div>
+<script>
+  type Cat = "functional" | "analytics" | "performance" | "advertisement";
+  const CATS: Cat[] = ["functional", "analytics", "performance", "advertisement"];
+  const root = document.querySelector<HTMLElement>("[data-cc]")!;
+  const prefs = root.querySelector<HTMLElement>("[data-cc-prefs]")!;
+  const boxes = [...prefs.querySelectorAll<HTMLInputElement>("input")];
+  const customize = root.querySelector<HTMLButtonElement>("[data-cc-customize]")!;
+  const save = root.querySelector<HTMLButtonElement>("[data-cc-save]")!;
+  let lastFocus: HTMLElement | null = null;
+  const read = (): Record<Cat, boolean> | null => {
+    const m = document.cookie.match(/(?:^|; )vtg_consent=([^;]*)/);
+    if (!m) return null;
+    try { const v = JSON.parse(decodeURIComponent(m[1])); return v && typeof v === "object" ? v : null; } catch { return null; }
+  };
+  const store = (v: Record<Cat, boolean>) => {
+    document.cookie = `vtg_consent=${encodeURIComponent(JSON.stringify(v))}; max-age=31536000; path=/; SameSite=Lax; Secure`;
+    (window as any).vtgConsentUpdate?.(v);
+    root.hidden = true;
+    lastFocus?.focus();
+  };
+  const choose = (all: boolean | null) =>
+    store(Object.fromEntries(CATS.map((k) => [k, all ?? boxes.find((b) => b.name === k)!.checked])) as Record<Cat, boolean>);
+  const open = (opener?: HTMLElement) => {
+    lastFocus = opener ?? null;
+    prefs.hidden = true; save.hidden = true; customize.setAttribute("aria-expanded", "false");
+    const v = read();
+    boxes.forEach((b) => { if (b.name !== "necessary") b.checked = !!v?.[b.name as Cat]; });
+    root.hidden = false;
+    (root.querySelector("[data-cc-accept]") as HTMLElement).focus();
+  };
+  root.querySelector("[data-cc-accept]")!.addEventListener("click", () => choose(true));
+  root.querySelector("[data-cc-reject]")!.addEventListener("click", () => choose(false));
+  save.addEventListener("click", () => choose(null));
+  customize.addEventListener("click", () => {
+    const show = prefs.hidden;
+    prefs.hidden = !show;
+    save.hidden = !show;
+    customize.setAttribute("aria-expanded", String(show));
+  });
+  document.addEventListener("click", (e) => { const t = (e.target as HTMLElement).closest<HTMLElement>("[data-cookie-prefs]"); if (t) open(t); });
+  root.addEventListener("keydown", (e) => { if (e.key === "Escape" && read()) { root.hidden = true; lastFocus?.focus(); } });
+  if (!read()) root.hidden = false;
+</script>
+<style>
+  .cc { position: fixed; inset: auto 0 0 0; z-index: 70; background: var(--surface-card); border-top: 1px solid var(--border-default); box-shadow: var(--shadow-lg); max-height: 90vh; overflow-y: auto; }
+  .cc[hidden], .cc :global([hidden]) { display: none !important; }
+  .inner { display: grid; gap: var(--space-4); padding-block: var(--space-6); }
+  .msg h2 { margin: 0 0 var(--space-1); color: var(--text-strong); }
+  .msg p { margin: 0; color: var(--text-body); }
+  .prefs { border: 0; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+  .prefs[hidden] { display: none; }
+  .cat { display: flex; gap: var(--space-3); align-items: flex-start; }
+  .cat input { margin-top: var(--space-1); width: 20px; height: 20px; accent-color: var(--vtg-blue); }
+  .cat small { color: var(--text-muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: flex-end; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (min-width: 900px) { .inner { grid-template-columns: 1fr auto; align-items: center; } .prefs { grid-column: 1 / -1; grid-template-columns: repeat(2, 1fr); } }
+</style>

@@ -28,7 +28,7 @@ Good reading!
 
 ### Microservices-based applications
 
-[Microservices-](/en/o-que-sao-microsservicos/) based applications can overcome the major limitations found in traditional monolithic applications.
+[Microservices-](/en/as-vantagens-da-arquitetura-de-microsservicos/) based applications can overcome the major limitations found in traditional monolithic applications.
 
 A monolithic application contains the programming of all its services and features in a single, indivisible codebase that manages them all. However, as developers add new services and features to the existing structure, it becomes more difficult to modify, update, and resize that application. In this case, a small change in one area can negatively affect other areas, requiring the entire system to be restarted from scratch.
 

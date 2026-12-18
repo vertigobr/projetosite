@@ -5,6 +5,7 @@ import Icon from "./Icon.astro";
 import Button from "./Button.astro";
 import { mainNav, site } from "../../data/site";
 import { href, langOf, pathIn, ui } from "../../lib/i18n";
+import { counterpart } from "../../lib/routes";
 
 const current = Astro.url.pathname;
 const lang = langOf(Astro.url);
@@ -15,10 +16,14 @@ const cta = href(lang, site.cta.href);
 const isActive = (h: string, hasChildren: boolean) => (h === home ? current === home : current.startsWith(h) || (hasChildren && /-tier-/.test(current)));
 // O catálogo /_ds/ não tem versão EN: o seletor leva à home do idioma.
 const switchPath = current.startsWith("/_ds/") ? "/" : current;
-const langs = [
-  { lang: "pt", label: "PT", name: t.langPt, href: pathIn("pt", switchPath), hreflang: "pt-BR" },
-  { lang: "en", label: "EN", name: t.langEn, href: pathIn("en", switchPath), hreflang: "en-US" },
-] as const;
+// Sem tradução, o idioma do outro lado fica desabilitado (counterpart devolveria a lista /blog/, que não é a mesma página).
+const langs = await Promise.all(([
+  { lang: "pt", label: "PT", name: t.langPt, hreflang: "pt-BR" },
+  { lang: "en", label: "EN", name: t.langEn, hreflang: "en-US" },
+] as const).map(async (l) => {
+  const href = await counterpart(switchPath, l.lang);
+  return { ...l, href, available: href === pathIn(l.lang, switchPath) };
+}));
 ---
 <header class="site-header" data-header>
   <div class="container bar">
@@ -48,7 +53,9 @@ const langs = [
         })}
       </ul>
       <div class="langs" role="group" aria-label={t.langPt + " / " + t.langEn}>
-        {langs.map((l) => <a href={l.href} hreflang={l.hreflang} lang={l.lang} title={l.name} aria-label={l.name} aria-current={l.lang === lang ? "true" : undefined}>{l.label}</a>)}
+        {langs.map((l) => l.available
+          ? <a href={l.href} hreflang={l.hreflang} lang={l.lang} title={l.name} aria-label={l.name} aria-current={l.lang === lang ? "true" : undefined}>{l.label}</a>
+          : <span lang={l.lang} role="link" aria-disabled="true" title={t.noTranslation} aria-label={`${l.name}: ${t.noTranslation}`} class="off">{l.label}</span>)}
       </div>
       <Button href={cta} size="sm" class="cta">{t.cta}</Button>
     </nav>
@@ -87,6 +94,7 @@ const langs = [
   .nav > ul > li { position: relative; display: flex; align-items: center; height: 64px; }
   .langs { display: flex; gap: var(--space-1); }
   .langs a { padding: var(--space-1) var(--space-2); border-radius: var(--radius-sm); font-size: var(--fs-caption); font-weight: var(--fw-medium); letter-spacing: var(--tr-overline); color: var(--text-muted); }
+  .langs .off { padding: var(--space-1) var(--space-2); font-size: var(--fs-caption); font-weight: var(--fw-medium); letter-spacing: var(--tr-overline); color: var(--text-placeholder); text-decoration: line-through; cursor: not-allowed; }
   .langs a[aria-current] { background: var(--blue-50); color: var(--blue-700); }
 
   .mega {

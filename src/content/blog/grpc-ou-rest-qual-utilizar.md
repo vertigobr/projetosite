@@ -28,7 +28,7 @@ Boa leitura!
 
 ### As aplicações baseadas em microsserviços
 
-As aplicações baseados em [microsserviços](/o-que-sao-microsservicos/) conseguem superar as maiores limitações existentes em aplicações tradicionais monolíticas.
+As aplicações baseados em [microsserviços](/as-vantagens-da-arquitetura-de-microsservicos/) conseguem superar as maiores limitações existentes em aplicações tradicionais monolíticas.
 
 Uma aplicação monolítica contém a programação de todos os seus serviços e recursos em uma única base de código indivisível que gerencia todos eles. No entanto, à medida que os desenvolvedores acrescentam novos serviços e recursos à estrutura existente, fica mais difícil modificar, atualizar e redimensionar essa aplicação. Nesse caso, uma pequena alteração em determinada área pode afetar de forma negativa outras áreas, sendo necessário reiniciar todo o sistema a partir do zero.
 

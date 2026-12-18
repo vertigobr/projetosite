@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Cloud Native Transformation is a set of digital approaches aimed at helping organizations achieve **greater speed and competitiveness in the modern world** . Essentially, "cloud native" refers to how to design, build, and operate applications on a dynamic infrastructure that leverages all the advantages of cloud computing. Cloud native architectures generally focus on task and provisioning automation, [microservices](/en/o-que-sao-microsservicos/) , containers and their orchestration, as well as various dynamic infrastructure management models.
+Cloud Native Transformation is a set of digital approaches aimed at helping organizations achieve **greater speed and competitiveness in the modern world** . Essentially, "cloud native" refers to how to design, build, and operate applications on a dynamic infrastructure that leverages all the advantages of cloud computing. Cloud native architectures generally focus on task and provisioning automation, [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/) , containers and their orchestration, as well as various dynamic infrastructure management models.
 
 A cloud-native corporate IT solution doesn't necessarily operate in the cloud – an organization can bring typical cloud practices to a private data center. Cloud-native applications leverage the qualities of this model (whether in the cloud or not) and drive new open-source tools and architectural concepts – since ease of experimentation is a typical and even non-negotiable factor.
 

@@ -40,7 +40,7 @@ const year = new Date().getFullYear();
   </div>
   <div class="bottom">
     <div class="container row">
-      <p>{t.copyright(year)}</p>
+      <p>{t.copyright(year)} · <button type="button" class="linkish" data-cookie-prefs>{t.cookies.manage}</button></p>
       <a href={site.credits.href} target="_blank" rel="noopener">{t.credits} Mov4</a>
     </div>
   </div>
@@ -63,4 +63,6 @@ const year = new Date().getFullYear();
   .bottom { border-top: 1px solid rgb(255 255 255 / 0.1); }
   .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-3); padding-block: var(--space-6); font-size: var(--fs-caption); color: var(--vtg-grey); }
   .row a { color: var(--vtg-grey); }
+  .linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--vtg-grey); text-decoration: underline; cursor: pointer; }
+  .linkish:hover { color: var(--blue-300); }
 </style>

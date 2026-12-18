@@ -33,4 +33,4 @@ A Ouvidoria da Vertigo existe para garantir transparência, respeito e melhoria 
 
 Sua participação é fundamental para fortalecermos nossa cultura organizacional.
 
-
+> **Formulário temporariamente indisponível.** Enquanto ele é migrado para o novo site, envie sua manifestação para [ouvidoria@vertigo.com.br](mailto:ouvidoria@vertigo.com.br).

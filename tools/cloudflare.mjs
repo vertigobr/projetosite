@@ -18,8 +18,12 @@ const dynamic = [
   "/:a/:b/:c/feed/ / 301",
   "/author/* / 301",
 ];
-const redirects = [...dynamic, ...images];
-const staticCount = images.length + 1;
+const map = JSON.parse(readFileSync("data/url-map.json", "utf8"));
+const moved = map
+  .filter((e) => e.redirectTo)
+  .flatMap((e) => [`${e.path} ${e.redirectTo} 301`, `/en${e.path} /en${e.redirectTo} 301`]);
+const redirects = [...dynamic, ...moved, ...images];
+const staticCount = images.length + moved.length + 1;
 if (staticCount > 2000) throw new Error(`${staticCount} redirects estáticos: o Cloudflare Pages aceita 2000`);
 if (redirects.some((l) => l.length > 1000)) throw new Error("linha de _redirects com mais de 1000 caracteres");
 writeFileSync("dist/_redirects", redirects.join("\n") + "\n");
@@ -35,4 +39,4 @@ writeFileSync(
   Referrer-Policy: strict-origin-when-cross-origin
 `,
 );
-console.log(`cloudflare: _redirects com ${redirects.length} regras (${images.length} de imagens/PDFs) e _headers`);
+console.log(`cloudflare: _redirects com ${redirects.length} regras (${images.length} de imagens/PDFs, ${moved.length} de páginas movidas) e _headers`);

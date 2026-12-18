@@ -136,8 +136,8 @@
     "url": "https://vertigo.com.br/sobre/",
     "path": "/sobre/",
     "type": "pages",
-    "file": "src/content/pages/sobre.md",
-    "legacyId": 70
+    "legacyId": 70,
+    "redirectTo": "/carreiras/"
   },
   {
     "url": "https://vertigo.com.br/",
@@ -1921,8 +1921,8 @@
     "url": "https://vertigo.com.br/o-que-sao-microsservicos/",
     "path": "/o-que-sao-microsservicos/",
     "type": "posts",
-    "file": "src/content/blog/o-que-sao-microsservicos.md",
-    "legacyId": 3856
+    "legacyId": 3856,
+    "redirectTo": "/as-vantagens-da-arquitetura-de-microsservicos/"
   },
   {
     "url": "https://vertigo.com.br/tudo-sobre-esb/",
@@ -2714,5 +2714,104 @@
     "type": "posts",
     "file": "src/content/blog/inauguracao-blog-vertigo.md",
     "legacyId": 565
+  },
+  {
+    "url": "https://vertigo.com.br/agentes-de-ia-compliance-financeiro/",
+    "path": "/agentes-de-ia-compliance-financeiro/",
+    "type": "posts",
+    "file": "src/content/blog/agentes-de-ia-compliance-financeiro.md"
+  },
+  {
+    "url": "https://vertigo.com.br/agentes-de-ia-na-analise-de-credito/",
+    "path": "/agentes-de-ia-na-analise-de-credito/",
+    "type": "posts",
+    "file": "src/content/blog/agentes-de-ia-na-analise-de-credito.md"
+  },
+  {
+    "url": "https://vertigo.com.br/agentes-de-ia-sistemas-legados-mcp-servers/",
+    "path": "/agentes-de-ia-sistemas-legados-mcp-servers/",
+    "type": "posts",
+    "file": "src/content/blog/agentes-de-ia-sistemas-legados-mcp-servers.md"
+  },
+  {
+    "url": "https://vertigo.com.br/ia-e-gestao-de-pessoas-upskilling-reskilling/",
+    "path": "/ia-e-gestao-de-pessoas-upskilling-reskilling/",
+    "type": "posts",
+    "file": "src/content/blog/ia-e-gestao-de-pessoas-upskilling-reskilling.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/case-transformacao-digital-multinacional-construcao/",
+    "path": "/cases/case-transformacao-digital-multinacional-construcao/",
+    "type": "cases",
+    "file": "src/content/cases/case-transformacao-digital-multinacional-construcao.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/chatbot-automatiza-5-mil-atendimentos-mensais-parceria-vertigo-e-blip/",
+    "path": "/cases/chatbot-automatiza-5-mil-atendimentos-mensais-parceria-vertigo-e-blip/",
+    "type": "cases",
+    "file": "src/content/cases/chatbot-automatiza-5-mil-atendimentos-mensais-parceria-vertigo-e-blip.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/como-a-araguaia-aumentou-a-geracao-de-leads-com-o-uso-de-chatbot/",
+    "path": "/cases/como-a-araguaia-aumentou-a-geracao-de-leads-com-o-uso-de-chatbot/",
+    "type": "cases",
+    "file": "src/content/cases/como-a-araguaia-aumentou-a-geracao-de-leads-com-o-uso-de-chatbot.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/cultura-devops-em-instituicao-financeira-nacional/",
+    "path": "/cases/cultura-devops-em-instituicao-financeira-nacional/",
+    "type": "cases",
+    "file": "src/content/cases/cultura-devops-em-instituicao-financeira-nacional.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/transformacao-digital-em-instituicao-publica-do-rio-de-janeiro/",
+    "path": "/cases/transformacao-digital-em-instituicao-publica-do-rio-de-janeiro/",
+    "type": "cases",
+    "file": "src/content/cases/transformacao-digital-em-instituicao-publica-do-rio-de-janeiro.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/transformacao-digital-em-multinacional-de-saude-e-higiene-pessoal/",
+    "path": "/cases/transformacao-digital-em-multinacional-de-saude-e-higiene-pessoal/",
+    "type": "cases",
+    "file": "src/content/cases/transformacao-digital-em-multinacional-de-saude-e-higiene-pessoal.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/transformacao-digital-em-multinacional-de-seguros-de-vida/",
+    "path": "/cases/transformacao-digital-em-multinacional-de-seguros-de-vida/",
+    "type": "cases",
+    "file": "src/content/cases/transformacao-digital-em-multinacional-de-seguros-de-vida.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/transformacao-digital-em-multinacional-do-segmento-de-gas-natural/",
+    "path": "/cases/transformacao-digital-em-multinacional-do-segmento-de-gas-natural/",
+    "type": "cases",
+    "file": "src/content/cases/transformacao-digital-em-multinacional-do-segmento-de-gas-natural.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/transformacao-digital-em-multinacional-tabagista/",
+    "path": "/cases/transformacao-digital-em-multinacional-tabagista/",
+    "type": "cases",
+    "file": "src/content/cases/transformacao-digital-em-multinacional-tabagista.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/trasnformacao-digital-em-orgao-publico-do-rio-de-janeiro/",
+    "path": "/cases/trasnformacao-digital-em-orgao-publico-do-rio-de-janeiro/",
+    "type": "cases",
+    "file": "src/content/cases/trasnformacao-digital-em-orgao-publico-do-rio-de-janeiro.md"
+  },
+  {
+    "url": "https://vertigo.com.br/cases/",
+    "path": "/cases/",
+    "type": "archive"
+  },
+  {
+    "url": "https://vertigo.com.br/categorias/cases/",
+    "path": "/categorias/cases/",
+    "type": "archive"
+  },
+  {
+    "url": "https://vertigo.com.br/categorias/ebooks/",
+    "path": "/categorias/ebooks/",
+    "type": "archive"
   }
 ]

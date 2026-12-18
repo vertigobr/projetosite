@@ -2,7 +2,7 @@
 // _redirects não casa query string, por isso isto não pode ser um redirect estático. Qualquer outro acesso a "/" segue para o site estático.
 import map from "../data/url-map.json";
 
-const byId = new Map(map.map((e) => [String(e.legacyId), e.path]));
+const byId = new Map(map.map((e) => [String(e.legacyId), e.redirectTo ?? e.path]));
 
 export function onRequest({ request, next }) {
   const url = new URL(request.url);

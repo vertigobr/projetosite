@@ -41,4 +41,4 @@ Para reclamações, sugestões, elogios, solicitações e críticas construtivas
 
 Sua contribuição é essencial para que possamos continuar construindo uma Vertigo íntegra, ética e respeitada.
 
-
+> **Formulário temporariamente indisponível.** Enquanto ele é migrado para o novo site, envie sua manifestação para [comite.integridade@vertigo.com.br](mailto:comite.integridade@vertigo.com.br).

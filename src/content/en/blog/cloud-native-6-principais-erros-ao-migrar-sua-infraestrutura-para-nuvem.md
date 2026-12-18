@@ -18,7 +18,7 @@ seo:
   robots: "index, follow"
 ---
 
-Cloud native is an application development model optimized for cloud computing. It functions as a set of independent [microservices](/en/o-que-sao-microsservicos/) that are encapsulated, facilitating migration to different environments.
+Cloud native is an application development model optimized for cloud computing. It functions as a set of independent [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/) that are encapsulated, facilitating migration to different environments.
 
 The advantages of migrating [infrastructure to the cloud](/en/transforme-sua-ti-corporativa-em-uma-facilitadora-de-inovacao-com-cloud-native/) are numerous, as it makes the process of building and operating applications more dynamic. Cloud-native architecture generally focuses on task and provisioning automation, containers, and their orchestration.
 

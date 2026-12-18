@@ -18,7 +18,7 @@ seo:
 ---
 
 Vertigo Tecnologia and Kong Inc. have partnered to offer the Latin American market their API management solutions for modern multi-cloud and hybrid application architectures. As a leader in the global segment, the solution... [**Kong Enterprise**](/en/disponibilidade-geral-da-kong-enterprise-2020-a-plataforma-que-controla-o-ciclo-de-vida-completo-do-servico/) It is present in more than 190 companies, with over 150 million downloads. 
-Built on an open-source foundation, Kong Enterprise is a complete API management platform that manages the entire service lifecycle, allowing you to secure, connect, monetize, and orchestrate your APIs and their... [microservices](/en/o-que-sao-microsservicos/).
+Built on an open-source foundation, Kong Enterprise is a complete API management platform that manages the entire service lifecycle, allowing you to secure, connect, monetize, and orchestrate your APIs and their... [microservices](/en/as-vantagens-da-arquitetura-de-microsservicos/).
 
 “By joining forces, Vertigo Tecnologia and Kong Inc. will help large and small companies in Latin America accelerate their journey to microservices and any future architectures,” said Mia Blank, Director of Global Channel Sales at Kong Inc. 
 
