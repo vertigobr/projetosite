@@ -21,19 +21,16 @@ Decisões de arquitetura: `docs/adr/` (índice abaixo). Hospedagem: Cloudflare P
 
 ## Pendências que bloqueiam o corte de DNS
 1. **Formulários de Ouvidoria e Canal de Denúncias** (ADR 0009). Implementados: Pages Function `functions/api/manifestacao.js` com Turnstile e Resend, formulário nas 4 páginas, testes (`npm test`).
-   Estado em 21/12/2026:
-   - Domínio de envio `avisos.vertigo.com.br` verificado no Resend (São Paulo). Chave de API só de envio, restrita a esse domínio.
-   - Site Turnstile "Site Vertigo - Ouvidoria e Denuncias" criado na conta Cloudflare da Vertigo (`vertigo.com.br` e `vertigo-site-pages.pages.dev`).
-   - No Pages, o ambiente de **preview** tem as variáveis do formulário, com `DESTINO_OUVIDORIA` e `DESTINO_DENUNCIA` apontando para a equipe e o assunto marcado `[TESTE]`; a lista completa por ambiente está em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`. O ambiente de **produção** foi ligado em 21/12/2026, com os destinos reais (`ouvidoria@` e `comite.integridade@`), a mesma chave do Resend do preview e sem `ASSUNTO_PREFIXO`. Verificado em `vertigo-site-pages.pages.dev`: o formulário aparece nas 4 páginas e o endpoint recusa envio sem token do Turnstile (400). **Não verificado:** um envio real na produção; mandar uma manifestação de verdade e confirmar a chegada nas duas listas.
-   - O Comitê aprovou o destino por e-mail (21/12/2026).
-   - O primeiro teste no preview foi entregue pelo Resend ao servidor de e-mail da Vertigo, mas não apareceu na caixa `ouvidoria@`: investigar no Admin do Google (grupo com postagem restrita, spam ou quarentena) antes de ligar a produção.
-   - **Não verificado:** o endpoint no ar, o widget real do Turnstile e o envio real pelo Resend (o sandbox das sessões do Claude não alcança esses hosts). Fazer um envio de teste em cada canal no preview.
+   Estado em 21/12/2026: **no ar na produção** (`vertigo-site-pages.pages.dev`); o Comitê aprovou o destino por e-mail e o ADR 0009 está aceito.
+   - Domínio de envio `avisos.vertigo.com.br` verificado no Resend (São Paulo). Uma chave de API só de envio, restrita a esse domínio, usada nos dois ambientes do Pages (se for revogada, atualizar nos dois).
+   - Site Turnstile "Site Vertigo - Ouvidoria e Denuncias" na conta Cloudflare da Vertigo (`vertigo.com.br` e `vertigo-site-pages.pages.dev`).
+   - Variáveis por ambiente no Pages (tabela em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`). O **preview** envia para a equipe com `[TESTE]` no assunto; a **produção** envia para `ouvidoria@vertigo.com.br` e `comite.integridade@vertigo.com.br`, sem prefixo.
+   - **Verificado:** envio real no preview nos dois canais (os e-mails chegaram aos destinos de teste); na produção, o formulário aparece nas 4 páginas e o endpoint recusa envio sem token do Turnstile (400).
    Falta:
-   - (a) o Comitê e o jurídico aprovarem o destino por e-mail (perguntas no ADR 0009);
-   - (b) testar um envio real em cada canal no preview e conferir que o e-mail cai na caixa de entrada, não no spam. Avisar quem lê as caixas, porque o teste chega de verdade;
-   - (c) liberar o remetente `avisos.vertigo.com.br` no filtro de spam das duas caixas (quem administra o e-mail);
-   - (d) feito: variáveis gravadas no ambiente de produção do Pages e novo deploy da `main` (a chave do Resend é a mesma do preview; se for revogada, atualizar nos dois ambientes);
-   - (e) exportar o que o Elementor guardou antes de desligar o WordPress.
+   - (a) enviar uma manifestação de verdade em cada canal na produção, com "TESTE" na descrição, e confirmar a chegada nas duas listas. O primeiro teste enviado direto a `ouvidoria@` (antes de existirem as variáveis de destino) constava como entregue no Resend mas não foi visto na caixa; a lista é tratada como funcionando por decisão do André, e este envio confirma. Avisar quem lê as listas;
+   - (b) perguntas ao jurídico do ADR 0009 (Resend como operador, retenção do log, texto de anonimato) e registrar quem acessa cada caixa e por quanto tempo se guarda;
+   - (c) exportar o que o Elementor guardou antes de desligar o WordPress;
+   - (d) testar o formulário em `vertigo.com.br` depois do corte de DNS.
 
    **Sem rate limit por enquanto.** A conta Cloudflare da Vertigo não tem nenhuma zona (o DNS ainda está no Route 53), então não há regra de WAF para `POST /api/manifestacao`. Até o corte de DNS a única proteção contra abuso é o Turnstile, mais o campo-isca e a validação no servidor.
    Se a zona `vertigo.com.br` for para a Cloudflare no corte, criar a regra (por exemplo, poucas requisições por minuto por IP). No plano gratuito o rate limiting tem limites menores; conferir o que o plano permite.
@@ -123,4 +120,4 @@ Input sem `role=search`; Icon como SVG inline; subconjunto de fonte divergente.
 - 0006 Internacionalização
 - 0007 Consentimento de cookies
 - 0008 Datas do frontmatter
-- 0009 Formulários de Ouvidoria e Denúncias (proposto; implementado, falta aprovação e configuração)
+- 0009 Formulários de Ouvidoria e Denúncias (aceito; no ar na produção)
