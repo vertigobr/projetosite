@@ -24,7 +24,7 @@ Decisões de arquitetura: `docs/adr/` (índice abaixo). Hospedagem: Cloudflare P
    Estado em 21/12/2026:
    - Domínio de envio `avisos.vertigo.com.br` verificado no Resend (São Paulo). Chave de API só de envio, restrita a esse domínio.
    - Site Turnstile "Site Vertigo - Ouvidoria e Denuncias" criado na conta Cloudflare da Vertigo (`vertigo.com.br` e `vertigo-site-pages.pages.dev`).
-   - No Pages, o ambiente de **preview** tem as variáveis do formulário, com `DESTINO_OUVIDORIA` e `DESTINO_DENUNCIA` apontando para a equipe e o assunto marcado `[TESTE]`; a lista completa por ambiente está em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`. O ambiente de **produção** está sem elas até ligarmos o formulário.
+   - No Pages, o ambiente de **preview** tem as variáveis do formulário, com `DESTINO_OUVIDORIA` e `DESTINO_DENUNCIA` apontando para a equipe e o assunto marcado `[TESTE]`; a lista completa por ambiente está em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`. O ambiente de **produção** foi ligado em 21/12/2026, com os destinos reais (`ouvidoria@` e `comite.integridade@`), a mesma chave do Resend do preview e sem `ASSUNTO_PREFIXO`. Verificado em `vertigo-site-pages.pages.dev`: o formulário aparece nas 4 páginas e o endpoint recusa envio sem token do Turnstile (400). **Não verificado:** um envio real na produção; mandar uma manifestação de verdade e confirmar a chegada nas duas listas.
    - O Comitê aprovou o destino por e-mail (21/12/2026).
    - O primeiro teste no preview foi entregue pelo Resend ao servidor de e-mail da Vertigo, mas não apareceu na caixa `ouvidoria@`: investigar no Admin do Google (grupo com postagem restrita, spam ou quarentena) antes de ligar a produção.
    - **Não verificado:** o endpoint no ar, o widget real do Turnstile e o envio real pelo Resend (o sandbox das sessões do Claude não alcança esses hosts). Fazer um envio de teste em cada canal no preview.
@@ -32,7 +32,7 @@ Decisões de arquitetura: `docs/adr/` (índice abaixo). Hospedagem: Cloudflare P
    - (a) o Comitê e o jurídico aprovarem o destino por e-mail (perguntas no ADR 0009);
    - (b) testar um envio real em cada canal no preview e conferir que o e-mail cai na caixa de entrada, não no spam. Avisar quem lê as caixas, porque o teste chega de verdade;
    - (c) liberar o remetente `avisos.vertigo.com.br` no filtro de spam das duas caixas (quem administra o e-mail);
-   - (d) gravar as variáveis no ambiente de **produção** do Pages, com os destinos reais e uma chave própria do Resend (a do preview só existe cifrada no Pages), e fazer um novo deploy da `main`;
+   - (d) feito: variáveis gravadas no ambiente de produção do Pages e novo deploy da `main` (a chave do Resend é a mesma do preview; se for revogada, atualizar nos dois ambientes);
    - (e) exportar o que o Elementor guardou antes de desligar o WordPress.
 
    **Sem rate limit por enquanto.** A conta Cloudflare da Vertigo não tem nenhuma zona (o DNS ainda está no Route 53), então não há regra de WAF para `POST /api/manifestacao`. Até o corte de DNS a única proteção contra abuso é o Turnstile, mais o campo-isca e a validação no servidor.
