@@ -10,7 +10,7 @@ interface Props { canal: keyof typeof CANAIS }
 const { canal } = Astro.props;
 const lang = langOf(Astro.url);
 const m = ui(lang).manifestacao;
-const { destino, tipos } = CANAIS[canal];
+const { emailPublico: destino, tipos } = CANAIS[canal];
 const siteKey: string | undefined = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
 const i18n = {
   erros: m.erros, corrija: m.corrija, captcha: m.captcha, falha: m.falha(destino),

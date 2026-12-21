@@ -1,6 +1,6 @@
 import { test, describe, beforeEach, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { CANAIS, LIMITES, montarEmail, nomeSeguro, paraBase64, protocoloDe, validar } from "../src/lib/manifestacao.js";
+import { CANAIS, LIMITES, listarDestinos, montarEmail, nomeSeguro, paraBase64, protocoloDe, validar } from "../src/lib/manifestacao.js";
 import { onRequestPost } from "../functions/api/manifestacao.js";
 
 const base = {
@@ -91,9 +91,15 @@ describe("montarEmail", () => {
   const ctx = { protocolo: "AB12CD34", agora: new Date("2026-12-21T18:04:00Z") };
   const valor = (extra) => validar({ ...base, ...extra }).valor;
 
-  test("cada canal vai para a sua caixa", () => {
-    assert.equal(montarEmail(valor(), ctx).to, CANAIS.ouvidoria.destino);
-    assert.equal(montarEmail(valor({ canal: "denuncia", tipo: "assedio-moral" }), ctx).to, "comite.integridade@vertigo.com.br");
+  test("o e-mail público de cada canal é o da página, e o destino do envio não está no texto", () => {
+    assert.equal(CANAIS.ouvidoria.emailPublico, "ouvidoria@vertigo.com.br");
+    assert.equal(CANAIS.denuncia.emailPublico, "comite.integridade@vertigo.com.br");
+    assert.equal(montarEmail(valor(), ctx).to, undefined);
+  });
+
+  test("prefixo da configuração abre o assunto e perde quebras de linha", () => {
+    assert.equal(montarEmail(valor(), { ...ctx, prefixo: "[TESTE] " }).subject, "[TESTE] [Ouvidoria · AB12CD34] Reclamação");
+    assert.equal(montarEmail(valor(), { ...ctx, prefixo: "[T]\nBcc: x " }).subject.includes("\n"), false);
   });
 
   test("assunto leva canal, protocolo e tipo da lista, nunca texto livre", () => {
@@ -121,6 +127,21 @@ describe("montarEmail", () => {
   });
 });
 
+describe("listarDestinos", () => {
+  test("aceita um endereço ou uma lista separada por vírgula, sem repetição e em minúsculas", () => {
+    assert.deepEqual(listarDestinos("a@vertigo.com.br"), { ok: true, enderecos: ["a@vertigo.com.br"] });
+    assert.deepEqual(listarDestinos(" A@vertigo.com.br , b@vee.codes,a@vertigo.com.br "), { ok: true, enderecos: ["a@vertigo.com.br", "b@vee.codes"] });
+  });
+  test("variável ausente, vazia ou com endereço inválido é erro, nunca um palpite", () => {
+    for (const v of [undefined, null, "", " , ", "a@b", "a@vertigo.com.br,lixo", "a@vertigo.com.br;b@vertigo.com.br"]) {
+      assert.deepEqual(listarDestinos(v), { ok: false }, String(v));
+    }
+  });
+  test("recusa lista grande demais", () => {
+    assert.equal(listarDestinos(Array.from({ length: 6 }, (_, i) => `u${i}@vertigo.com.br`).join(",")).ok, false);
+  });
+});
+
 test("paraBase64 confere com Buffer em arquivo grande", () => {
   const bytes = Uint8Array.from({ length: 100_003 }, (_, i) => i % 251);
   assert.equal(paraBase64(bytes), Buffer.from(bytes).toString("base64"));
@@ -131,7 +152,10 @@ test("protocolo são 8 caracteres do id, em maiúsculas", () => {
 });
 
 describe("POST /api/manifestacao", () => {
-  const env = { RESEND_API_KEY: "re_teste", MAIL_FROM: "Site <nao-responder@avisos.vertigo.com.br>", TURNSTILE_SECRET: "segredo" };
+  const env = {
+    RESEND_API_KEY: "re_teste", MAIL_FROM: "Site <nao-responder@avisos.vertigo.com.br>", TURNSTILE_SECRET: "segredo",
+    DESTINO_OUVIDORIA: "ouvidoria@vertigo.com.br", DESTINO_DENUNCIA: "comite.integridade@vertigo.com.br",
+  };
   const realFetch = globalThis.fetch;
   const realError = console.error;
   let chamadas;
@@ -182,6 +206,33 @@ describe("POST /api/manifestacao", () => {
     assert.match(init.headers["Idempotency-Key"], /^[0-9a-f-]{36}$/);
     assert.equal(protocoloDe(init.headers["Idempotency-Key"]), protocolo);
     assert.equal(init.headers.Authorization, "Bearer re_teste");
+  });
+
+  test("cada canal usa a sua variável de destino, aceita lista e não leva prefixo se não houver", async () => {
+    await chamar(pedido({ canal: "denuncia", tipo: "assedio-moral" }), { ...env, DESTINO_DENUNCIA: "a@vertigo.com.br, b@vee.codes" });
+    const corpo = JSON.parse(resendCalls()[0].init.body);
+    assert.deepEqual(corpo.to, ["a@vertigo.com.br", "b@vee.codes"]);
+    assert.equal(corpo.subject.startsWith("[Denúncia"), true);
+  });
+
+  test("ASSUNTO_PREFIXO marca o assunto, como no preview", async () => {
+    await chamar(pedido(), { ...env, ASSUNTO_PREFIXO: "[TESTE] " });
+    assert.match(JSON.parse(resendCalls()[0].init.body).subject, /^\[TESTE\] \[Ouvidoria · /);
+  });
+
+  test("sem destino do canal, ou com destino inválido, responde 503 antes do Turnstile e do Resend", async () => {
+    for (const ruim of [undefined, "", "lixo", "a@vertigo.com.br,lixo"]) {
+      const res = await chamar(pedido(), { ...env, DESTINO_OUVIDORIA: ruim });
+      assert.equal(res.status, 503, String(ruim));
+      assert.equal((await res.json()).erro, "indisponivel");
+    }
+    assert.equal(chamadas.length, 0);
+  });
+
+  test("destino ausente de um canal não afeta o outro", async () => {
+    const res = await chamar(pedido({ canal: "denuncia", tipo: "assedio-moral" }), { ...env, DESTINO_OUVIDORIA: undefined });
+    assert.equal(res.status, 200);
+    assert.deepEqual(JSON.parse(resendCalls()[0].init.body).to, ["comite.integridade@vertigo.com.br"]);
   });
 
   test("anexa o arquivo em base64", async () => {

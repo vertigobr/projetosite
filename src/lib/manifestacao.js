@@ -1,9 +1,10 @@
 // Regras do formulário de Ouvidoria e do Canal de Denúncias, sem dependência de framework.
 // O navegador usa para mostrar e esconder campos e para avisar antes de enviar; a Function (functions/api/manifestacao.js) usa para decidir de verdade.
 
+// `emailPublico` é o endereço mostrado na página como alternativa ao formulário. Para onde o envio vai decide o ambiente (DESTINO_OUVIDORIA e DESTINO_DENUNCIA no Pages), para o preview não escrever na caixa real.
 export const CANAIS = {
   ouvidoria: {
-    destino: "ouvidoria@vertigo.com.br",
+    emailPublico: "ouvidoria@vertigo.com.br",
     rotulo: "Ouvidoria",
     tipos: [
       { id: "reclamacao", pt: "Reclamação", en: "Complaint" },
@@ -18,7 +19,7 @@ export const CANAIS = {
     ],
   },
   denuncia: {
-    destino: "comite.integridade@vertigo.com.br",
+    emailPublico: "comite.integridade@vertigo.com.br",
     rotulo: "Denúncia",
     tipos: [
       { id: "corrupcao", pt: "Corrupção, fraude ou suborno", en: "Corruption, fraud or bribery" },
@@ -141,12 +142,26 @@ export function validar(entrada, anexo = null) {
 
 const tamanho = (bytes) => (bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`);
 
+const MAX_DESTINOS = 5;
+
 /**
- * E-mail em texto puro para a caixa do canal. O assunto só leva valores controlados (canal, protocolo, tipo da lista), nunca texto livre.
- * @param {Manifestacao} m
- * @param {{ protocolo: string, agora: Date }} ctx
+ * Lista de destinatários vinda de uma variável de ambiente: endereços separados por vírgula.
+ * Vazia, com endereço inválido ou com mais de MAX_DESTINOS vira erro: é configuração quebrada, e quem recebe uma denúncia não pode ser um palpite.
+ * @param {unknown} valor
+ * @returns {{ ok: true, enderecos: string[] } | { ok: false }}
  */
-export function montarEmail(m, { protocolo, agora }) {
+export function listarDestinos(valor) {
+  const enderecos = [...new Set(String(valor ?? "").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean))];
+  const valida = enderecos.length > 0 && enderecos.length <= MAX_DESTINOS && enderecos.every((e) => EMAIL.test(e));
+  return valida ? { ok: true, enderecos } : { ok: false };
+}
+
+/**
+ * E-mail em texto puro para a caixa do canal. O assunto só leva valores controlados (prefixo da configuração, canal, protocolo, tipo da lista), nunca texto livre.
+ * @param {Manifestacao} m
+ * @param {{ protocolo: string, agora: Date, prefixo?: string }} ctx
+ */
+export function montarEmail(m, { protocolo, agora, prefixo = "" }) {
   const canal = CANAIS[m.canal];
   const quandoRecebeu = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", dateStyle: "short", timeStyle: "short" }).format(agora);
   const linhas = [
@@ -166,8 +181,7 @@ export function montarEmail(m, { protocolo, agora }) {
     m.anexo ? `Anexo: ${m.anexo.name} (${tamanho(m.anexo.size)})` : "Anexo: nenhum",
   ];
   return {
-    to: canal.destino,
-    subject: `[${canal.rotulo} · ${protocolo}] ${m.tipoRotulo}`,
+    subject: `${prefixo.replace(/[\r\n]/g, "")}[${canal.rotulo} · ${protocolo}] ${m.tipoRotulo}`,
     text: linhas.join("\n"),
     replyTo: m.identificado && EMAIL.test(m.contato) ? m.contato : undefined,
   };

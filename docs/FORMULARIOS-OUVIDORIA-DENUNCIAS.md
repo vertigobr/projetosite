@@ -10,9 +10,22 @@ As páginas `ouvidoria` e `canal-de-denuncias` (PT e EN) escolhem o canal pelo c
 
 1. Criar o site Turnstile (`vertigo.com.br` e `vertigo-site-pages.pages.dev`).
 2. Variável de build `PUBLIC_TURNSTILE_SITE_KEY` (chave pública). Sem ela o formulário não aparece e a página mostra o aviso com o e-mail.
-3. Secrets `RESEND_API_KEY` (permissão só de envio, restrita ao domínio `avisos.vertigo.com.br`) e `TURNSTILE_SECRET`; variável `MAIL_FROM`.
+3. Variáveis e secrets do projeto, em Settings > Variables and Secrets (o painel alterna entre Production e Preview): ver a tabela abaixo. A chave do Resend deve ser só de envio e restrita ao domínio `avisos.vertigo.com.br`, uma por ambiente.
 4. Rate limit para `POST /api/manifestacao` e liberação do remetente nas caixas dos canais.
 5. Fazer um deploy e testar um envio real em cada canal (anônimo e identificado, com anexo).
+
+
+| Variável | Tipo | Produção | Preview |
+|---|---|---|---|
+| `PUBLIC_TURNSTILE_SITE_KEY` | texto (usada no build) | chave pública do site Turnstile | a mesma |
+| `TURNSTILE_SECRET` | secret | secret do site Turnstile | o mesmo |
+| `RESEND_API_KEY` | secret | chave própria da produção (só envio, domínio `avisos.vertigo.com.br`) | chave do preview |
+| `MAIL_FROM` | texto | `Site Vertigo <nao-responder@avisos.vertigo.com.br>` | o mesmo |
+| `DESTINO_OUVIDORIA` | texto | `ouvidoria@vertigo.com.br` | endereço(s) de teste da equipe |
+| `DESTINO_DENUNCIA` | texto | `comite.integridade@vertigo.com.br` | endereço(s) de teste da equipe |
+| `ASSUNTO_PREFIXO` | texto | não definir | `[TESTE] ` |
+
+Os destinos aceitam até 5 endereços separados por vírgula. Não existe destino padrão no código: sem a variável do canal, ou com endereço inválido, o endpoint responde 503 e o formulário mostra o e-mail público do canal. Assim um preview esquecido sem a variável nunca escreve na caixa real.
 
 Decisão de compliance (ADR 0009): as manifestações chegam por e-mail às caixas `ouvidoria@` e `comite.integridade@`; confirmar com o Comitê quem acessa e por quanto tempo se guarda.
 

@@ -40,6 +40,6 @@ Desenho:
 Não há trilha de caso nem status, como em qualquer opção por e-mail. Se o Comitê exigir isso, a opção 3 (plataforma de canal de denúncia) volta à mesa e só o `send()` e o formulário mudam.
 
 ## Consequências
-- Sem a chave pública do Turnstile no build, as páginas continuam mostrando o aviso com o e-mail do canal. Ligar é configurar `PUBLIC_TURNSTILE_SITE_KEY`, `RESEND_API_KEY`, `TURNSTILE_SECRET` e `MAIL_FROM` no Pages (README) e fazer um deploy.
+- Sem a chave pública do Turnstile no build, as páginas continuam mostrando o aviso com o e-mail do canal. Ligar é configurar no Pages as sete variáveis (tabela em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`) e fazer um deploy. O destino do envio é variável por ambiente (`DESTINO_OUVIDORIA`, `DESTINO_DENUNCIA`), sem valor padrão no código: o preview envia para a equipe com o assunto marcado `[TESTE]`, e só a produção aponta para as caixas reais.
 - Mais uma Function e um terceiro (Resend) no caminho de um canal sigiloso: monitorar falhas de envio e testar o fluxo depois de cada mudança de domínio ou de chave.
 - Bloqueia o corte de DNS até o Comitê aprovar e o fluxo ser testado em produção (`docs/ROADMAP.md`).
