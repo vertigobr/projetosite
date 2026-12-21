@@ -1,10 +1,13 @@
 // POST /api/manifestacao: recebe o formulário da Ouvidoria e do Canal de Denúncias e envia por e-mail (Resend).
-// Segredos no Pages: RESEND_API_KEY, TURNSTILE_SECRET. Variável: MAIL_FROM.
+// Segredos no Pages: RESEND_API_KEY, TURNSTILE_SECRET. Variáveis: MAIL_FROM, DESTINO_OUVIDORIA e DESTINO_DENUNCIA (endereços separados por vírgula),
+// e, só fora da produção, ASSUNTO_PREFIXO (por exemplo "[TESTE] "). Sem o destino do canal não há envio: nunca existe destino padrão no código.
 // Sigilo: nada do conteúdo, do IP nem do anexo vai para log; o IP não é repassado ao Turnstile nem ao e-mail.
-import { LIMITES, montarEmail, novoId, nomeSeguro, paraBase64, protocoloDe, validar } from "../../src/lib/manifestacao.js";
+import { LIMITES, listarDestinos, montarEmail, novoId, nomeSeguro, paraBase64, protocoloDe, validar } from "../../src/lib/manifestacao.js";
 
 const json = (corpo, status = 200) =>
   new Response(JSON.stringify(corpo), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+
+const VARIAVEL_DESTINO = { ouvidoria: "DESTINO_OUVIDORIA", denuncia: "DESTINO_DENUNCIA" };
 
 // Folga sobre o anexo máximo para os demais campos e o envelope multipart.
 const MAX_CORPO = LIMITES.anexoBytes + 256 * 1024;
@@ -84,20 +87,24 @@ export async function onRequestPost({ request, env }) {
   const r = validar(entrada, arquivo);
   if (!r.ok) return json({ erro: "validacao", campos: r.erros }, 400);
 
+  // Antes do Turnstile, para um erro de configuração não gastar o token da pessoa.
+  const destinos = listarDestinos(env[VARIAVEL_DESTINO[r.valor.canal]]);
+  if (!destinos.ok) return json({ erro: "indisponivel" }, 503);
+
   if ((await verificarTurnstile(String(form.get("cf-turnstile-response") ?? ""), env.TURNSTILE_SECRET)) === "invalido") {
     return json({ erro: "captcha" }, 400);
   }
 
   const id = novoId();
   const protocolo = protocoloDe(id);
-  const email = montarEmail(r.valor, { protocolo, agora: new Date() });
+  const email = montarEmail(r.valor, { protocolo, agora: new Date(), prefixo: env.ASSUNTO_PREFIXO });
   const anexos = arquivo && r.valor.anexo
     ? [{ filename: nomeSeguro(arquivo.name), content: paraBase64(new Uint8Array(await arquivo.arrayBuffer())) }]
     : [];
 
   const enviado = await enviarEmail(
     env,
-    { from: env.MAIL_FROM, to: [email.to], subject: email.subject, text: email.text, reply_to: email.replyTo, attachments: anexos },
+    { from: env.MAIL_FROM, to: destinos.enderecos, subject: email.subject, text: email.text, reply_to: email.replyTo, attachments: anexos },
     id,
   );
   return enviado ? json({ ok: true, protocolo }) : json({ erro: "envio" }, 502);
