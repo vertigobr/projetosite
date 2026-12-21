@@ -12,7 +12,7 @@ npm run check:links      # nenhum link/asset interno quebrado em dist/ (falha se
 npm run check:tokens     # todo var(--x) usado nos estilos está definido nos tokens
 ```
 
-Node 22 (`.node-version`). O CI (`.github/workflows/ci.yml`) roda build e os três checks a cada push e PR.
+Node 22 (`.node-version`). O CI (`.github/workflows/ci.yml`) roda `npm test`, o build e os três checks a cada push e PR.
 
 ## Publicação (Cloudflare Pages)
 
@@ -22,6 +22,10 @@ Node 22 (`.node-version`). O CI (`.github/workflows/ci.yml`) roda build e os tr�
   `/feed/` e `/author/*` → `/`. Limites do Pages: 2000 regras estáticas, 100 dinâmicas; o script falha se estourar.
 - `functions/index.js` (Pages Function, só para `/`): `/?p=ID` e `/?page_id=ID` → 301 para a URL do conteúdo
   (`data/url-map.json`, campo `legacyId`). `_redirects` não casa query string, por isso é uma Function.
+- `functions/api/manifestacao.js` (`POST /api/manifestacao`): recebe os formulários da Ouvidoria e do Canal de Denúncias, confere o Turnstile e envia por e-mail (Resend). Regras compartilhadas com o navegador em `src/lib/manifestacao.js`; testes em `test/` (`npm test`). Configuração no Pages:
+  - variável de build `PUBLIC_TURNSTILE_SITE_KEY` (chave pública do site Turnstile). Sem ela as páginas não mostram o formulário e exibem o aviso com o e-mail do canal. Para testar, a Cloudflare publica a chave `1x00000000000000000000AA` (sempre passa);
+  - secrets `RESEND_API_KEY` e `TURNSTILE_SECRET`, e variável `MAIL_FROM` (por exemplo `Site Vertigo <nao-responder@avisos.vertigo.com.br>`, domínio já verificado no Resend, região São Paulo). Sem elas o endpoint responde 503 e o formulário mostra o e-mail do canal;
+  - regra de rate limit do Cloudflare para `POST /api/manifestacao` (por exemplo 5 por minuto por IP), configurada no painel.
 - `_headers`: cache imutável em `/_astro/*` e cabeçalhos básicos de segurança.
 - `/robots.txt` e `sitemap-index.xml` (`@astrojs/sitemap`).
 - O catálogo `/_ds/` só entra no build com `SITE_DS=1`.
@@ -67,6 +71,6 @@ O site veio de um dump estático do WordPress/Elementor. Os scripts do dump, o H
 ## Pendências de conteúdo
 
 - `/sobre/` em português é texto de exemplo (lorem ipsum) e precisa de conteúdo real.
-- `/canal-de-denuncias/` e `/ouvidoria/` prometem um formulário que não existe; falta o ID do formulário HubSpot ou reescrever o texto.
+- `/canal-de-denuncias/` e `/ouvidoria/`: o formulário só aparece depois de configurar o Turnstile e o Resend no Pages (ver Publicação) e de o Comitê aprovar o destino (ADR 0009).
 - Os formulários HubSpot continuam em português, exceto o do WhatsApp em `/en/`.
 - Texto alternativo de muitas imagens deriva do nome do arquivo.

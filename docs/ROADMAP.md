@@ -20,9 +20,22 @@ Decisões de arquitetura: `docs/adr/` (índice abaixo). Hospedagem: Cloudflare P
 - **Lighthouse local (mobile):** performance 99–100, acessibilidade 100, SEO 100.
 
 ## Pendências que bloqueiam o corte de DNS
-1. **Formulários de Ouvidoria e Canal de Denúncias** (ADR 0009, proposto). No site atual são Elementor Pro, não HubSpot. Falta decidir o destino
-   (HubSpot ou outro) e criar os formulários. Especificação e passos em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`.
-   Enquanto isso as páginas mostram um aviso com o e-mail de cada canal; remover o aviso ao ligar o formulário.
+1. **Formulários de Ouvidoria e Canal de Denúncias** (ADR 0009). Implementados: Pages Function `functions/api/manifestacao.js` com Turnstile e Resend, formulário nas 4 páginas, testes (`npm test`).
+   Estado em 21/12/2026:
+   - Domínio de envio `avisos.vertigo.com.br` verificado no Resend (São Paulo). Chave de API só de envio, restrita a esse domínio.
+   - Site Turnstile "Site Vertigo - Ouvidoria e Denuncias" criado na conta Cloudflare da Vertigo (`vertigo.com.br` e `vertigo-site-pages.pages.dev`).
+   - No Pages, o ambiente de **preview** já tem `PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET`, `RESEND_API_KEY` e `MAIL_FROM`; o deploy da branch `claude/gallant-carson-dk7o6k` usa as quatro. O ambiente de **produção** está sem elas de propósito: o formulário só liga na `main` depois que o Comitê aprovar.
+   - **Não verificado:** o endpoint no ar, o widget real do Turnstile e o envio real pelo Resend (o sandbox das sessões do Claude não alcança esses hosts). Fazer um envio de teste em cada canal no preview.
+   Falta:
+   - (a) o Comitê e o jurídico aprovarem o destino por e-mail (perguntas no ADR 0009);
+   - (b) testar um envio real em cada canal no preview e conferir que o e-mail cai na caixa de entrada, não no spam. Avisar quem lê as caixas, porque o teste chega de verdade;
+   - (c) liberar o remetente `avisos.vertigo.com.br` no filtro de spam das duas caixas (quem administra o e-mail);
+   - (d) copiar as quatro variáveis para o ambiente de **produção** do Pages (a chave do Resend e o secret do Turnstile só existem no Pages; para repetir, criar uma chave nova no Resend);
+   - (e) exportar o que o Elementor guardou antes de desligar o WordPress.
+
+   **Sem rate limit por enquanto.** A conta Cloudflare da Vertigo não tem nenhuma zona (o DNS ainda está no Route 53), então não há regra de WAF para `POST /api/manifestacao`. Até o corte de DNS a única proteção contra abuso é o Turnstile, mais o campo-isca e a validação no servidor.
+   Se a zona `vertigo.com.br` for para a Cloudflare no corte, criar a regra (por exemplo, poucas requisições por minuto por IP). No plano gratuito o rate limiting tem limites menores; conferir o que o plano permite.
+   Sem a chave pública do Turnstile no build, as páginas mostram o aviso com o e-mail de cada canal.
 2. **Plano de corte de DNS** (hoje não existe): ver "Corte de DNS" abaixo.
 3. **GTM respeitar o consentimento:** o site já envia o Consent Mode v2, mas cada tag do container `GTM-M7B49TS` precisa ter "Consent Settings" (analytics_storage, ad_storage…).
    Exige acesso ao GTM; exportar o container e revisar tag por tag. Rever também o texto da Política de Privacidade (cookies) com o jurídico.
@@ -108,4 +121,4 @@ Input sem `role=search`; Icon como SVG inline; subconjunto de fonte divergente.
 - 0006 Internacionalização
 - 0007 Consentimento de cookies
 - 0008 Datas do frontmatter
-- 0009 Formulários de Ouvidoria e Denúncias (proposto)
+- 0009 Formulários de Ouvidoria e Denúncias (proposto; implementado, falta aprovação e configuração)

@@ -7,6 +7,7 @@
     "dev": "astro dev",
     "build": "astro build && node tools/prune-originals.mjs && node tools/cloudflare.mjs",
     "preview": "astro preview",
+    "test": "node --test \"test/*.test.mjs\"",
     "check:routes": "node tools/check-routes.mjs",
     "check:tokens": "node tools/check-tokens.mjs",
     "check:links": "node tools/check-links.mjs",
