@@ -9,6 +9,7 @@ author: "admin"
 excerpt: "Ouvidoria Canal de Ouvidoria Este canal é exclusivo para o registro e o encaminhamento de manifestações como reclamações, sugestões, elogios, solicitações e críticas construtivas, garantindo transparência e agilidade no tratamento das demandas. A Ouvidoria atua como segunda instância. Antes de registrar sua manifestação, recomendamos que você utilize os canais primários de atendimento da área responsável. […]"
 featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "Ouvidoria"
+manifestacao: "ouvidoria"
 seo:
   title: "Vertigo - Ouvidoria"
   description: "Canal exclusivo para o registro e o encaminhamento de manifestações como reclamações, sugestões, elogios, solicitações."
@@ -32,5 +33,3 @@ O Canal de Ouvidoria não deve ser utilizado para solicitações de suporte téc
 A Ouvidoria da Vertigo existe para garantir transparência, respeito e melhoria contínua em nossos processos e relacionamentos.
 
 Sua participação é fundamental para fortalecermos nossa cultura organizacional.
-
-> **Formulário temporariamente indisponível.** Enquanto ele é migrado para o novo site, envie sua manifestação para [ouvidoria@vertigo.com.br](mailto:ouvidoria@vertigo.com.br).

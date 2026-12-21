@@ -10,6 +10,7 @@ excerpt: "This channel is exclusively for registering and forwarding feedback su
 featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "Ombudsman Office"
 formTitle: "Send your statement."
+manifestacao: "ouvidoria"
 seo:
   title: "Vertigo - Ombudsman"
   description: "Exclusive channel for registering and forwarding feedback such as complaints, suggestions, compliments, and requests."
@@ -33,5 +34,3 @@ The Customer Service Channel should not be used for technical support requests. 
 Vertigo's Ombudsman's Office exists to guarantee transparency, respect, and continuous improvement in our processes and relationships.
 
 Your participation is essential for strengthening our organizational culture.
-
-> **Form temporarily unavailable.** While it is migrated to the new site, please send your message to [ouvidoria@vertigo.com.br](mailto:ouvidoria@vertigo.com.br).

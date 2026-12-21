@@ -40,6 +40,8 @@ const pages = defineCollection({
     formTitle: z.string().optional(),
     heroImage: z.string().optional(),
     hubspotForm: z.string().optional(),
+    // Canal do formulário próprio (src/components/ds/ManifestacaoForm.astro); a página do canal usa o layout doc.
+    manifestacao: z.enum(["ouvidoria", "denuncia"]).optional(),
   }),
 });
 

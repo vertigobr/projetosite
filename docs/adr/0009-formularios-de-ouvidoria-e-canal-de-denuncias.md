@@ -1,6 +1,6 @@
 # 0009. Destino dos formulários de Ouvidoria e Canal de Denúncias
 
-- **Status:** Proposto (aguarda decisão do Comitê de Integridade e do jurídico)
+- **Status:** Proposto (implementado na branch; aguarda a aprovação do Comitê de Integridade e do jurídico para ligar)
 - **Data:** 2026-12-18
 - **Decisores:** André (Vertigo), Comitê de Integridade, jurídico
 
@@ -19,8 +19,27 @@ O conteúdo é sensível: denúncias podem envolver assédio, fraude e dados pes
 Quem pode ler as manifestações e por quanto tempo; se o anonimato precisa ser garantido tecnicamente; se anexos podem passar por um CRM; exigências de LGPD e do Código de Conduta; quem opera e responde.
 
 ## Decisão
-Pendente. Recomendação provisória: opção 1 se o Comitê aprovar guardar no HubSpot com acesso restrito, por reaproveitar infraestrutura pronta; caso contrário, opção 3. A opção 2 só se houver quem mantenha o envio com monitoramento.
+Opção 2, na forma mais simples: uma Pages Function (`functions/api/manifestacao.js`) que valida, confere o Turnstile e envia por e-mail pelo Resend para a caixa de cada canal. A opção 1 (HubSpot) foi descartada por André: um CRM de marketing não é lugar para manifestações sigilosas.
+
+Desenho:
+- Domínio de envio `avisos.vertigo.com.br`, verificado no Resend na região São Paulo (`sa-east-1`). Os registros ficam só sob o subdomínio; MX, SPF e DMARC do apex não mudam.
+- Sem armazenamento próprio (sem R2, KV ou banco): a Function só responde "enviado" se o Resend confirmar, e responde erro caso contrário, com o e-mail do canal como alternativa. O e-mail é o único registro.
+- Turnstile contra robôs. Se o serviço de verificação estiver fora do ar, o envio passa, porque perder uma denúncia custa mais que deixar passar um robô. O IP não é repassado ao Turnstile nem ao e-mail, e nada do conteúdo vai para log.
+- Rastreamento de abertura e de clique desligado no domínio. Um protocolo de 8 caracteres identifica a manifestação no assunto do e-mail e na confirmação.
+- Anonimato: quem escolhe permanecer anônimo não informa nome nem contato, e o servidor descarta esses campos mesmo que venham no envio. O anonimato é perante a empresa; a Cloudflare e o Resend, como operadores, enxergam o tráfego e o e-mail.
+- O campo "Possui documentos?" do formulário antigo virou só o campo de arquivo opcional (até 5 MB; imagem, PDF, Word, TXT ou CSV).
+- O assunto e o destino dependem só do canal e do tipo escolhido na lista, nunca de texto livre.
+
+### Perguntas para o Comitê e o jurídico (bloqueiam ligar o formulário)
+1. As manifestações podem ficar como e-mail nas caixas `ouvidoria@` e `comite.integridade@`? Quem tem acesso a cada caixa e por quanto tempo se guarda?
+2. O Resend (operador nos EUA, com os dados trafegando pelo serviço) é aceitável? Qual o prazo de retenção do log de envio e o que consta no contrato (LGPD, transferência internacional)?
+3. O texto sobre anonimato nas páginas precisa de revisão jurídica.
+4. O formulário antigo (Elementor Pro) guarda submissões no banco do WordPress? Se guarda, exportar antes de desligar o servidor.
+
+### O que não resolve
+Não há trilha de caso nem status, como em qualquer opção por e-mail. Se o Comitê exigir isso, a opção 3 (plataforma de canal de denúncia) volta à mesa e só o `send()` e o formulário mudam.
 
 ## Consequências
-- Até a decisão, as páginas mostram o aviso com o e-mail; ao ligar o formulário, remover o aviso (PT e EN) e preencher `hubspotForm` (opção 1).
-- Bloqueia o corte de DNS (`docs/ROADMAP.md`).
+- Sem a chave pública do Turnstile no build, as páginas continuam mostrando o aviso com o e-mail do canal. Ligar é configurar `PUBLIC_TURNSTILE_SITE_KEY`, `RESEND_API_KEY`, `TURNSTILE_SECRET` e `MAIL_FROM` no Pages (README) e fazer um deploy.
+- Mais uma Function e um terceiro (Resend) no caminho de um canal sigiloso: monitorar falhas de envio e testar o fluxo depois de cada mudança de domínio ou de chave.
+- Bloqueia o corte de DNS até o Comitê aprovar e o fluxo ser testado em produção (`docs/ROADMAP.md`).

@@ -20,9 +20,11 @@ Decisões de arquitetura: `docs/adr/` (índice abaixo). Hospedagem: Cloudflare P
 - **Lighthouse local (mobile):** performance 99–100, acessibilidade 100, SEO 100.
 
 ## Pendências que bloqueiam o corte de DNS
-1. **Formulários de Ouvidoria e Canal de Denúncias** (ADR 0009, proposto). No site atual são Elementor Pro, não HubSpot. Falta decidir o destino
-   (HubSpot ou outro) e criar os formulários. Especificação e passos em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`.
-   Enquanto isso as páginas mostram um aviso com o e-mail de cada canal; remover o aviso ao ligar o formulário.
+1. **Formulários de Ouvidoria e Canal de Denúncias** (ADR 0009). Implementados: Pages Function `functions/api/manifestacao.js` com Turnstile e Resend, formulário nas 4 páginas, testes (`npm test`).
+   Domínio de envio `avisos.vertigo.com.br` já verificado no Resend (São Paulo). Falta: (a) o Comitê e o jurídico aprovarem o destino por e-mail (perguntas no ADR 0009);
+   (b) criar o site Turnstile e configurar no Pages `PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET`, `RESEND_API_KEY` e `MAIL_FROM`; (c) rate limit do Cloudflare para `POST /api/manifestacao`;
+   (d) liberar o remetente nas duas caixas e testar um envio real em preview; (e) exportar o que o Elementor guardou antes de desligar o WordPress.
+   Sem a chave pública do Turnstile no build, as páginas mostram o aviso com o e-mail de cada canal.
 2. **Plano de corte de DNS** (hoje não existe): ver "Corte de DNS" abaixo.
 3. **GTM respeitar o consentimento:** o site já envia o Consent Mode v2, mas cada tag do container `GTM-M7B49TS` precisa ter "Consent Settings" (analytics_storage, ad_storage…).
    Exige acesso ao GTM; exportar o container e revisar tag por tag. Rever também o texto da Política de Privacidade (cookies) com o jurídico.
@@ -108,4 +110,4 @@ Input sem `role=search`; Icon como SVG inline; subconjunto de fonte divergente.
 - 0006 Internacionalização
 - 0007 Consentimento de cookies
 - 0008 Datas do frontmatter
-- 0009 Formulários de Ouvidoria e Denúncias (proposto)
+- 0009 Formulários de Ouvidoria e Denúncias (proposto; implementado, falta aprovação e configuração)

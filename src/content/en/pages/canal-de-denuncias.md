@@ -10,6 +10,7 @@ excerpt: "Vertigo believes that ethics, respect, and transparency are fundamenta
 featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "Allegations"
 formTitle: "Send your statement."
+manifestacao: "denuncia"
 seo:
   title: "Vertigo - Whistleblowing Channel"
   description: "A safe and confidential channel for reporting conduct that may violate ethical principles, internal policies, or applicable laws."
@@ -41,5 +42,3 @@ Complaints made in bad faith, containing false or unfounded information, may res
 For complaints, suggestions, compliments, requests, and constructive criticism, please use the appropriate page [**by clicking here**](/en/ouvidoria/).
 
 Your contribution is essential so that we can continue building a Vertigo that is honest, ethical, and respected.
-
-> **Form temporarily unavailable.** While it is migrated to the new site, please send your message to [comite.integridade@vertigo.com.br](mailto:comite.integridade@vertigo.com.br).

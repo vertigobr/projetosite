@@ -9,6 +9,7 @@ author: "admin"
 excerpt: "Denúncias Canal de Denúncias A Vertigo acredita que a ética, o respeito e a transparência são pilares fundamentais para a construção de um ambiente de trabalho saudável e confiável. O Canal de Denúncias foi criado para garantir que colaboradores, parceiros, clientes e fornecedores tenham um meio seguro e confidencial para relatar condutas que possam violar […]"
 featuredImage: "2026/01/Banner-de-compartilhamento-Vertigo-Webp.webp"
 eyebrow: "Denúncias"
+manifestacao: "denuncia"
 seo:
   title: "Vertigo - Canal de Denúncias"
   description: "Um canal seguro e confidencial para relatar condutas que possam violar princípios éticos, políticas internas ou legislações vigentes."
@@ -40,5 +41,3 @@ Denúncias de má-fé, contendo informações falsas ou sem fundamento, podem ge
 Para reclamações, sugestões, elogios, solicitações e críticas construtivas, utilize a página apropriada [**clicando aqui**](/ouvidoria/).
 
 Sua contribuição é essencial para que possamos continuar construindo uma Vertigo íntegra, ética e respeitada.
-
-> **Formulário temporariamente indisponível.** Enquanto ele é migrado para o novo site, envie sua manifestação para [comite.integridade@vertigo.com.br](mailto:comite.integridade@vertigo.com.br).

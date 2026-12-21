@@ -1,0 +1,221 @@
+---
+// Formulário da Ouvidoria e do Canal de Denúncias. Envia para /api/manifestacao (functions/api/manifestacao.js).
+// Sem PUBLIC_TURNSTILE_SITE_KEY no build o formulário não aparece e a página mostra o aviso com o e-mail do canal.
+import Alert from "./Alert.astro";
+import Button from "./Button.astro";
+import { CANAIS, LIMITES } from "../../lib/manifestacao.js";
+import { href, langOf, ui } from "../../lib/i18n";
+
+interface Props { canal: keyof typeof CANAIS }
+const { canal } = Astro.props;
+const lang = langOf(Astro.url);
+const m = ui(lang).manifestacao;
+const { destino, tipos } = CANAIS[canal];
+const siteKey: string | undefined = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
+const i18n = {
+  erros: m.erros, corrija: m.corrija, captcha: m.captcha, falha: m.falha(destino),
+  sucesso: m.sucesso("{protocolo}"), enviar: m.enviar, enviando: m.enviando,
+};
+---
+{!siteKey ? (
+  <Alert tone="warning">{m.indisponivel(destino)} <a href={`mailto:${destino}`}>{destino}</a></Alert>
+) : (
+  <>
+  <form class="manifestacao" data-manifestacao data-i18n={JSON.stringify(i18n)} method="post" action="/api/manifestacao" enctype="multipart/form-data" novalidate>
+    <noscript><Alert tone="warning">{m.semJs(destino)}</Alert></noscript>
+    <div data-campos>
+      <input type="hidden" name="canal" value={canal} />
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+
+      <fieldset class="field" data-campo="identificar">
+        <legend>{m.identificar}</legend>
+        <div class="opcoes">
+          <label><input type="radio" name="identificar" value="sim" required aria-describedby="e-identificar" /> {m.identificarSim}</label>
+          <label><input type="radio" name="identificar" value="anonimo" /> {m.identificarAnonimo}</label>
+        </div>
+        <span class="erro" id="e-identificar" data-erro hidden></span>
+      </fieldset>
+
+      <div data-grupo="identificado" hidden>
+        <div class="field" data-campo="nome">
+          <label for="m-nome">{m.nome}</label>
+          <input id="m-nome" name="nome" type="text" autocomplete="name" maxlength={LIMITES.curto} required disabled aria-describedby="e-nome" />
+          <span class="erro" id="e-nome" data-erro hidden></span>
+        </div>
+        <div class="field" data-campo="contato">
+          <label for="m-contato">{m.contato}</label>
+          <input id="m-contato" name="contato" type="text" autocomplete="email" maxlength={LIMITES.curto} required disabled aria-describedby="e-contato" />
+          <span class="erro" id="e-contato" data-erro hidden></span>
+        </div>
+        <fieldset class="field" data-campo="retorno">
+          <legend>{m.retorno}</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="retorno" value="sim" required disabled aria-describedby="e-retorno" /> {m.retornoSim}</label>
+            <label><input type="radio" name="retorno" value="nao" disabled /> {m.retornoNao}</label>
+          </div>
+          <span class="erro" id="e-retorno" data-erro hidden></span>
+        </fieldset>
+      </div>
+
+      <div class="field" data-campo="tipo">
+        <label for="m-tipo">{m.tipo}</label>
+        <select id="m-tipo" name="tipo" required aria-describedby="e-tipo">
+          <option value="">{m.selecione}</option>
+          {tipos.map((t) => <option value={t.id}>{t[lang]}</option>)}
+        </select>
+        <span class="erro" id="e-tipo" data-erro hidden></span>
+      </div>
+      <div class="field" data-grupo="outro" data-campo="tipoOutro" hidden>
+        <label for="m-tipo-outro">{m.tipoOutro}</label>
+        <input id="m-tipo-outro" name="tipoOutro" type="text" maxlength={LIMITES.curto} required disabled aria-describedby="e-tipoOutro" />
+        <span class="erro" id="e-tipoOutro" data-erro hidden></span>
+      </div>
+
+      <div class="field" data-campo="descricao">
+        <label for="m-descricao">{m.descricao}</label>
+        <textarea id="m-descricao" name="descricao" rows="6" maxlength={LIMITES.descricao} required aria-describedby="e-descricao"></textarea>
+        <span class="erro" id="e-descricao" data-erro hidden></span>
+      </div>
+
+      <div class="field" data-campo="quando">
+        <label for="m-quando">{m.quando}</label>
+        <input id="m-quando" name="quando" type="text" maxlength={LIMITES.curto} required aria-describedby="e-quando" />
+        <span class="erro" id="e-quando" data-erro hidden></span>
+      </div>
+
+      <div class="field" data-campo="anexo">
+        <label for="m-anexo">{m.anexo}</label>
+        <input id="m-anexo" name="anexo" type="file" accept={LIMITES.extensoes.map((e) => `.${e}`).join(",")} aria-describedby="a-anexo e-anexo" />
+        <span class="ajuda" id="a-anexo">{m.anexoAjuda}</span>
+        <span class="erro" id="e-anexo" data-erro hidden></span>
+      </div>
+
+      <div class="field" data-campo="aceite">
+        <label class="aceite"><input type="checkbox" name="aceite" required aria-describedby="e-aceite" /> <span>{m.aceite} <a href={href(lang, "/politica-de-privacidade/")}>{m.politica}</a>.</span></label>
+        <span class="erro" id="e-aceite" data-erro hidden></span>
+      </div>
+
+      <div class="cf-turnstile" data-sitekey={siteKey} data-language={lang === "en" ? "en" : "pt-br"}></div>
+      <Button type="submit" size="lg" data-enviar>{m.enviar}</Button>
+    </div>
+
+    <div class="status" data-falha hidden><Alert tone="error" title={m.erroTitulo}><span data-texto></span></Alert></div>
+    <div class="status" data-sucesso tabindex="-1" hidden><Alert tone="success" title={m.sucessoTitulo}><span data-texto></span></Alert></div>
+  </form>
+  <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  </>
+)}
+
+<script>
+  import { validar } from "../../lib/manifestacao.js";
+
+  const form = document.querySelector<HTMLFormElement>("form[data-manifestacao]");
+  if (form) {
+    const i18n = JSON.parse(form.dataset.i18n ?? "{}");
+    const campos = form.querySelector<HTMLElement>("[data-campos]")!;
+    const falha = form.querySelector<HTMLElement>("[data-falha]")!;
+    const sucesso = form.querySelector<HTMLElement>("[data-sucesso]")!;
+    const botao = form.querySelector<HTMLButtonElement>("[data-enviar]")!;
+    const rotuloBotao = botao.querySelector("span")!;
+
+    const alternar = (grupo: string, aberto: boolean) => {
+      const el = form.querySelector<HTMLElement>(`[data-grupo="${grupo}"]`)!;
+      el.hidden = !aberto;
+      el.querySelectorAll<HTMLInputElement>("input").forEach((i) => (i.disabled = !aberto));
+    };
+    const sincronizar = () => {
+      const dados = new FormData(form);
+      alternar("identificado", dados.get("identificar") === "sim");
+      alternar("outro", dados.get("tipo") === "outro");
+    };
+    form.addEventListener("change", sincronizar);
+
+    const limparErros = () => {
+      falha.hidden = true;
+      form.querySelectorAll<HTMLElement>("[data-erro]").forEach((e) => ((e.hidden = true), (e.textContent = "")));
+      form.querySelectorAll("[aria-invalid]").forEach((e) => e.removeAttribute("aria-invalid"));
+    };
+    const mostrarErros = (erros: Record<string, string>) => {
+      let primeiro: HTMLElement | null = null;
+      for (const [campo, codigo] of Object.entries(erros)) {
+        const caixa = form.querySelector<HTMLElement>(`[data-campo="${campo}"]`);
+        if (!caixa) continue;
+        const msg = caixa.querySelector<HTMLElement>("[data-erro]")!;
+        msg.textContent = i18n.erros[codigo] ?? i18n.erros.invalido;
+        msg.hidden = false;
+        const controle = caixa.querySelector<HTMLElement>("input:not([disabled]), select, textarea");
+        controle?.setAttribute("aria-invalid", "true");
+        primeiro ??= controle;
+      }
+      primeiro?.focus();
+    };
+    const avisarFalha = (texto: string) => {
+      falha.querySelector("[data-texto]")!.textContent = texto;
+      falha.hidden = false;
+    };
+    const reiniciarTurnstile = () => (window as any).turnstile?.reset();
+
+    form.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      limparErros();
+      const dados = new FormData(form);
+      const entrada = Object.fromEntries([...dados].filter(([, v]) => typeof v === "string"));
+      const arquivo = dados.get("anexo") as File | null;
+      const r = validar(entrada, arquivo);
+      if (!r.ok) {
+        mostrarErros(r.erros);
+        avisarFalha(i18n.corrija);
+        return;
+      }
+      if (!dados.get("cf-turnstile-response")) return avisarFalha(i18n.captcha);
+
+      botao.disabled = true;
+      rotuloBotao.textContent = i18n.enviando;
+      try {
+        const res = await fetch(form.action, { method: "POST", body: dados });
+        const corpo = await res.json().catch(() => ({}));
+        if (res.ok && corpo.ok) {
+          campos.hidden = true;
+          sucesso.querySelector("[data-texto]")!.textContent = String(i18n.sucesso).replace("{protocolo}", corpo.protocolo);
+          sucesso.hidden = false;
+          sucesso.focus();
+          return;
+        }
+        if (corpo.erro === "validacao") {
+          mostrarErros(corpo.campos ?? {});
+          avisarFalha(i18n.corrija);
+        } else avisarFalha(corpo.erro === "captcha" ? i18n.captcha : i18n.falha);
+      } catch {
+        avisarFalha(i18n.falha);
+      }
+      reiniciarTurnstile();
+      botao.disabled = false;
+      rotuloBotao.textContent = i18n.enviar;
+    });
+    sincronizar();
+  }
+</script>
+
+<style>
+  .manifestacao { display: grid; gap: var(--space-4); }
+  [data-campos] { display: grid; gap: var(--space-4); }
+  [data-grupo="identificado"] { display: grid; gap: var(--space-4); }
+  [hidden] { display: none !important; }
+  .field { display: flex; flex-direction: column; gap: 6px; border: 0; padding: 0; margin: 0; min-width: 0; }
+  label, legend { font: var(--text-type-body-sm); font-weight: var(--fw-medium); color: var(--text-strong); padding: 0; }
+  input[type="text"], select, textarea {
+    width: 100%; min-height: 44px; padding: var(--space-3); font: var(--text-type-body); color: var(--text-body);
+    background: var(--surface-page); border: 1px solid var(--border-default); border-radius: var(--radius-md);
+  }
+  textarea { resize: vertical; }
+  input[type="file"] { font: var(--text-type-body-sm); color: var(--text-body); }
+  input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 0; border-color: var(--vtg-blue); box-shadow: 0 0 0 3px var(--blue-100); }
+  [aria-invalid="true"] { border-color: var(--error); }
+  .opcoes { display: flex; flex-direction: column; gap: var(--space-2); }
+  .opcoes label, .aceite { display: flex; align-items: flex-start; gap: var(--space-2); font-weight: var(--fw-regular, 400); color: var(--text-body); }
+  input[type="radio"], input[type="checkbox"] { accent-color: var(--vtg-blue); margin-top: 3px; flex: none; }
+  .ajuda { font: var(--text-type-caption); color: var(--text-muted); }
+  .erro { font: var(--text-type-caption); color: var(--error-text); }
+  .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+  .status:focus { outline: 0; }
+</style>
