@@ -1,6 +1,6 @@
 # 0009. Destino dos formulários de Ouvidoria e Canal de Denúncias
 
-- **Status:** Proposto (implementado na branch; aguarda a aprovação do Comitê de Integridade e do jurídico para ligar)
+- **Status:** Aceito (o Comitê de Integridade aprovou o destino por e-mail em 21/12/2026; no ar na produção; as perguntas ao jurídico abaixo seguem abertas)
 - **Data:** 2026-12-18
 - **Decisores:** André (Vertigo), Comitê de Integridade, jurídico
 
@@ -30,7 +30,8 @@ Desenho:
 - O campo "Possui documentos?" do formulário antigo virou só o campo de arquivo opcional (até 5 MB; imagem, PDF, Word, TXT ou CSV).
 - O assunto e o destino dependem só do canal e do tipo escolhido na lista, nunca de texto livre.
 
-### Perguntas para o Comitê e o jurídico (bloqueiam ligar o formulário)
+### Perguntas para o Comitê e o jurídico
+O Comitê aprovou que as manifestações cheguem por e-mail às caixas dos canais. Seguem sem registro o acesso a cada caixa, o prazo de guarda e a resposta do jurídico às perguntas 2 e 3.
 1. As manifestações podem ficar como e-mail nas caixas `ouvidoria@` e `comite.integridade@`? Quem tem acesso a cada caixa e por quanto tempo se guarda?
 2. O Resend (operador nos EUA, com os dados trafegando pelo serviço) é aceitável? Qual o prazo de retenção do log de envio e o que consta no contrato (LGPD, transferência internacional)?
 3. O texto sobre anonimato nas páginas precisa de revisão jurídica.
@@ -42,4 +43,4 @@ Não há trilha de caso nem status, como em qualquer opção por e-mail. Se o Co
 ## Consequências
 - Sem a chave pública do Turnstile no build, as páginas continuam mostrando o aviso com o e-mail do canal. Ligar é configurar no Pages as sete variáveis (tabela em `docs/FORMULARIOS-OUVIDORIA-DENUNCIAS.md`) e fazer um deploy. O destino do envio é variável por ambiente (`DESTINO_OUVIDORIA`, `DESTINO_DENUNCIA`), sem valor padrão no código: o preview envia para a equipe com o assunto marcado `[TESTE]`, e só a produção aponta para as caixas reais.
 - Mais uma Function e um terceiro (Resend) no caminho de um canal sigiloso: monitorar falhas de envio e testar o fluxo depois de cada mudança de domínio ou de chave.
-- Bloqueia o corte de DNS até o Comitê aprovar e o fluxo ser testado em produção (`docs/ROADMAP.md`).
+- Antes do corte de DNS, o fluxo precisa de um envio real na produção em cada canal e de um teste no domínio real (`docs/ROADMAP.md`).
